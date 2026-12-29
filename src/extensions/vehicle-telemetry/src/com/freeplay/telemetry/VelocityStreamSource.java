@@ -21,6 +21,7 @@ import java.util.function.LongSupplier;
  */
 public final class VelocityStreamSource implements VehicleSpeedSource {
     private static final long POLL_INTERVAL_MS = 100L;
+    private static final long LATEST_STALE_MS = 2_000L;
     private static final int GEAR_EVERY_READS = 10;
     private static final int MAX_BUFFERED_SAMPLES = 40;
 
@@ -35,8 +36,10 @@ public final class VelocityStreamSource implements VehicleSpeedSource {
     private boolean startedReaderDirectly;
     private volatile VehicleGear currentGear;
     private int pollTick;
+    private int sessionGen;
     private volatile int speedReads;
     private volatile Double latestMps;
+    private volatile long latestSampleAtMs;
     private volatile boolean running;
 
     public VelocityStreamSource(
@@ -57,8 +60,11 @@ public final class VelocityStreamSource implements VehicleSpeedSource {
             return;
         }
         running = true;
+        final int myGen = ++sessionGen;
         pollTick = 0;
         currentGear = null;
+        latestMps = null;
+        latestSampleAtMs = 0L;
         samples.clear();
         try {
             if (controller != null && appContext != null) {
@@ -72,7 +78,7 @@ public final class VelocityStreamSource implements VehicleSpeedSource {
                 t.setDaemon(true);
                 return t;
             });
-            executor.scheduleWithFixedDelay(this::fpTickSampleSafe, 0L, POLL_INTERVAL_MS, TimeUnit.MILLISECONDS);
+            executor.scheduleWithFixedDelay(() -> fpTickSampleSafe(myGen), 0L, POLL_INTERVAL_MS, TimeUnit.MILLISECONDS);
         } catch (Throwable t) {
             // 启动异常时彻底回收租约、后端和线程池，防止线程与连接泄露
             running = false;
@@ -103,6 +109,7 @@ public final class VelocityStreamSource implements VehicleSpeedSource {
             return;
         }
         running = false;
+        sessionGen++;
         ScheduledExecutorService exec = executor;
         executor = null;
         if (exec != null) {
@@ -123,6 +130,7 @@ public final class VelocityStreamSource implements VehicleSpeedSource {
         samples.clear();
         currentGear = null;
         latestMps = null;
+        latestSampleAtMs = 0L;
     }
 
     @Override
@@ -138,7 +146,16 @@ public final class VelocityStreamSource implements VehicleSpeedSource {
 
     @Override
     public Double latest() {
-        return running ? latestMps : null;
+        if (!running) {
+            return null;
+        }
+        Double spd = latestMps;
+        long ts = latestSampleAtMs;
+        if (spd == null || ts <= 0L) {
+            return null;
+        }
+        long age = clockMs.getAsLong() - ts;
+        return (age >= 0L && age <= LATEST_STALE_MS) ? spd : null;
     }
 
     @Override
@@ -163,30 +180,41 @@ public final class VelocityStreamSource implements VehicleSpeedSource {
 
     /** 供单测同步触发一次采样。 */
     public void fpTickSampleForTest() {
-        fpTickSampleSafe();
+        int curGen;
+        synchronized (this) {
+            curGen = sessionGen;
+        }
+        fpTickSampleSafe(curGen);
     }
 
-    private void fpTickSampleSafe() {
-        if (!running) {
-            return;
+    private void fpTickSampleSafe(int expectedGen) {
+        boolean queryGear;
+        synchronized (this) {
+            if (!running || sessionGen != expectedGen) {
+                return;
+            }
+            queryGear = (pollTick % GEAR_EVERY_READS == 0);
+            pollTick++;
         }
         try {
-            if (pollTick % GEAR_EVERY_READS == 0) {
+            if (queryGear) {
                 VehicleGear gear = reader.fpQueryGear();
                 if (gear != null) {
                     synchronized (this) {
-                        currentGear = gear;
+                        if (running && sessionGen == expectedGen) {
+                            currentGear = gear;
+                        }
                     }
                 }
             }
-            pollTick++;
 
             Float speedMps = reader.fpSampleVelocityMps();
             if (speedMps != null) {
                 long now = clockMs.getAsLong();
                 double mps = speedMps.doubleValue();
+                boolean accepted;
                 synchronized (this) {
-                    if (!running) {
+                    if (!running || sessionGen != expectedGen) {
                         return;
                     }
                     if (samples.size() >= MAX_BUFFERED_SAMPLES) {
@@ -194,9 +222,11 @@ public final class VelocityStreamSource implements VehicleSpeedSource {
                     }
                     samples.add(new VehicleSpeedSample(now, mps));
                     latestMps = mps;
+                    latestSampleAtMs = now;
                     speedReads++;
+                    accepted = true;
                 }
-                if (controller != null) {
+                if (accepted && controller != null) {
                     controller.fpForwardVelocity(speedMps);
                 }
             }

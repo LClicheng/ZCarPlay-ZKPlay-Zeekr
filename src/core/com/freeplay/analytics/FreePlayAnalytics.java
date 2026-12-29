@@ -722,7 +722,7 @@ public final class FreePlayAnalytics {
             }
             Object raw = null;
             try {
-                raw = cblCls.getMethod("getLastExtensionRestoreErrors").invoke(cbl);
+                raw = cblCls.getMethod("extensionRestoreErrors").invoke(cbl);
             } catch (Throwable ignored) {
                 try {
                     Field f = cblCls.getDeclaredField("lastExtensionRestoreErrors");
@@ -928,11 +928,13 @@ public final class FreePlayAnalytics {
                             if (!fpIsRelevantLogcatLine(trimmed)) {
                                 continue;
                             }
-                            if (matched.size() >= MAX_LOGCAT_LINES) {
-                                matched.pollFirst();
+                            synchronized (matched) {
+                                if (matched.size() >= MAX_LOGCAT_LINES) {
+                                    matched.pollFirst();
+                                }
+                                matched.offerLast("[logcat] " + AnalyticsPolicy.fpTrimUtf8Bytes(
+                                        AnalyticsPolicy.fpScrubSensitive(trimmed, AnalyticsConfig.API_KEY), 380));
                             }
-                            matched.offerLast("[logcat] " + AnalyticsPolicy.fpTrimUtf8Bytes(
-                                    AnalyticsPolicy.fpScrubSensitive(trimmed, AnalyticsConfig.API_KEY), 380));
                         }
                     } catch (Throwable ignored) {
                     } finally {
@@ -951,8 +953,10 @@ public final class FreePlayAnalytics {
             if (Build.VERSION.SDK_INT >= 26) {
                 proc.waitFor(300L, TimeUnit.MILLISECONDS);
             }
-            for (String s : matched) {
-                out.put(s);
+            synchronized (matched) {
+                for (String s : matched) {
+                    out.put(s);
+                }
             }
         } catch (Throwable ignored) {
         } finally {
@@ -966,7 +970,7 @@ public final class FreePlayAnalytics {
     }
 
     private static boolean fpIsRelevantLogcatLine(String line) {
-        if (line.contains("ZCarPlay") || line.contains("ZCarPlay") || line.contains("CarDsp")
+        if (line.contains("FreePlay") || line.contains("ZCarPlay") || line.contains("CarDsp")
                 || line.contains("Telemetry") || line.contains("Megaphone") || line.contains("BlindSpot")
                 || line.contains("SpatialDolby") || line.contains("AirPlay") || line.contains("CarPlay")
                 || line.contains("DiPlay") || line.contains("AndroidRuntime") || line.contains("System.err")

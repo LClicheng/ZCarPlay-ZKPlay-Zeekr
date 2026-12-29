@@ -166,6 +166,7 @@ public final class BinderSignalChannel implements SignalChannel, ServiceConnecti
             binder = null;
             lastError = "空绑定";
             fpDetachServiceLocked();
+            nextRebindAtMs = SystemClock.elapsedRealtime() + 30_000L;
         }
     }
 

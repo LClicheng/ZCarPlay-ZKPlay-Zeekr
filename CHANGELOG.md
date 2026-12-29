@@ -1,5 +1,25 @@
 # Changelog
 
+## v1.0.6 (`versionCode = 10006`)
+
+### 跨模块与四路深度审计修复（含扩展字节码与车况链路全面加固）
+- **修复 3 项扩展浮窗/副屏日夜主题同步失效**：在 `AppAppearanceRuntime` 补齐 `isNight()` 反射兼容委托（转发至 `fpPeerDark()`），使 AirPlay 影院、车外喊话与流媒体后视镜在浮窗/副屏/服务 Context 下也能正确跟随应用内手动或定时日夜主题，不再回退系统 `uiMode`。
+- **修复全应用弹窗、更新弹窗与扩展页交互缺陷**：
+  - `AuroraDialogBuilder` 与 `AppUpdateController` 优先读取宿主 `getCurrentAppNight()` 与 `AppAppearanceRuntime.fpPeerDark()`，2 参 `themeResId` 构造尊重显式深浅主题；修复单选列表点击高亮误用 `childOffset` 错位问题；
+  - `ExtensionSwitchController` 改为先移除 `IN_FLIGHT` 再触发 UI 刷新，并为「一键启用全部」补齐并发占位保护；
+  - `DiPlayActivity` 隐藏扩展管理页中因离线版移除远程下发逻辑而失效的远程导入按钮（`zcplay-ext-remote-import`）。
+- **修复 3 项内置扩展跨插件与生命周期缺陷**：
+  - `ext-blind-spot`（`vCode 10023`）：为 `BlindSpotCalibrationDialog` 补齐 `setOwnerActivity(activity)`，并将 `fpReleaseSharedCamThread()` 移至 `BlindSpotController.detach$lambda$5` 异步关相机完成后释放，消除热卸载反向泄漏与退出竞态；
+  - `ext-streaming-mirror`（`vCode 20109`）：补齐公开委托 `currentMirrorCameraId()` 恢复转向补盲与流媒体后视镜并行切相机联动，并在 `fpDismissOldPresentation()` 中置空 `activePresentation` 防止失效句柄残留；
+  - `ext-performance`（`vCode 10104`）：将 `Screen.onStart()` / `onStop()` 中的 `removeCallbacksAndMessages(null)` 恢复为精准 `removeCallbacks(watch)`，避免误清 `onActivityResult` 与其他 UI 回调。
+- **修复诊断上报、日志抓取与队列可靠性问题**：
+  - `FreePlayAnalytics` 改调公开方法 `CoreBootLoader.extensionRestoreErrors()`，同步保护 logcat `ArrayDeque` 避免并发 `ConcurrentModificationException`，并将进程日志过滤修正为同时匹配 `FreePlay` 与 `ZCarPlay`；
+  - `DeviceProfileCollector` 补齐 `fpProbeEcarxSilent` `finally` 中 `dev.disconnect()` 与 `Car.createCar` 单次等待防泄漏；
+  - `TelemetryQueueClient` 为交互式问题反馈收紧超时总预算（12 秒），重传队列改为按优先级降序与原子替换落盘并对系统时钟回跳做退避钳制。
+- **加固车况与轮速后端（`ext-vehicle-telemetry vCode 20103`）**：
+  - `CarSensorSignalChannel`、`CarPropertySignalChannel` 与 `AdaptApiSignalChannel` 移除 `start()` 中的主线程同步建连，避免 `Activity.onStart()` 主线程调用 `Car.createCar(..., 0L, listener)` 阻塞主 Looper 引发 1.5s–6s 自死锁；`fpCreateCarSafe` 移出同步锁并在主线程直接跳过、4 参建连超时后不再穿透丢失断连监听的 1/2 参旧重载，仅在非空非极氪传感器表或确定性权限/隐藏 API 异常时持久锁定 `permanentlyUnavailable`，防止冷启动空表误锁；
+  - `CabinStatusPanel` 保留异常胎压黄色警示色不被日夜切换覆盖，并在重附着窗口时重放最新状态；`VelocityStreamSource` 为 `latest()` 增加 2 秒过期判断与 `sessionGen` 启停代次保护；`BinderSignalChannel` 补齐 `onNullBinding` 30 秒退避。
+
 ## v1.0.5 (`versionCode = 10005`)
 
 ### 基于 v1.0.4 真车线上日志的崩溃与 SELinux 刷屏修复

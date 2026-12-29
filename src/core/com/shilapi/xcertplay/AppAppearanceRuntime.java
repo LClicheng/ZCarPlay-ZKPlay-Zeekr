@@ -20,6 +20,11 @@ public final class AppAppearanceRuntime {
         return bool;
     }
 
+    /** 兼容反射查询接口（供 AirPlay 影院 / 车外喊话 / 流媒体后视镜与自制弹框同步应用内手动日夜模式）。 */
+    public final java.lang.Boolean isNight() {
+        return fpPeerDark();
+    }
+
     public final void fpPublishPeer(java.lang.Object obj, boolean z) {
         java.util.List listEmptyList;
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(obj, "owner");

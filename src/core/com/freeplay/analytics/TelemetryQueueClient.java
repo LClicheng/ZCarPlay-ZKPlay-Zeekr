@@ -113,6 +113,9 @@ public final class TelemetryQueueClient {
     private static final String QUEUE_DIR_NAME = "fp_telemetry_queue";
     private static final int CONNECT_TIMEOUT_MS = 10_000;
     private static final int READ_TIMEOUT_MS = 15_000;
+    private static final int FEEDBACK_CONNECT_TIMEOUT_MS = 3_500;
+    private static final int FEEDBACK_READ_TIMEOUT_MS = 6_000;
+    private static final long FEEDBACK_TOTAL_BUDGET_MS = 12_000L;
 
     private static final TelemetryQueueClient INSTANCE = new TelemetryQueueClient();
     private static volatile String lastSuccessRoute = "";
@@ -439,7 +442,8 @@ public final class TelemetryQueueClient {
                 payload.put("client_record_id", recId);
             }
             byte[] plainUtf8 = AnalyticsPolicy.fpFitJsonPayloadBytes(payload, AnalyticsPolicy.MAX_SINGLE_PAYLOAD_BYTES);
-            SendOutcome outcome = fpPostGzipJsonDetailed(plainUtf8);
+            SendOutcome outcome = fpPostGzipJsonDetailed(
+                    plainUtf8, FEEDBACK_CONNECT_TIMEOUT_MS, FEEDBACK_READ_TIMEOUT_MS, FEEDBACK_TOTAL_BUDGET_MS);
             if (outcome.classified == 0) {
                 fpDeliverFeedbackResult(callback, 0, "反馈已提交，感谢支持！");
                 return;
@@ -603,7 +607,27 @@ public final class TelemetryQueueClient {
         if (files == null || files.length == 0) {
             return;
         }
-        Arrays.sort(files, NAME_FILE_COMPARATOR);
+        // 按优先级降序、创建时间升序消费，避免旧低优埋点队头阻塞新入队的高优崩溃/反馈记录
+        final Map<String, Integer> drainPrio = new HashMap<String, Integer>();
+        synchronized (queueLock) {
+            for (File f : files) {
+                JSONObject w = fpReadJsonFile(f);
+                drainPrio.put(f.getName(), w != null ? w.optInt("priority", 1) : 0);
+            }
+        }
+        Arrays.sort(files, new Comparator<File>() {
+            @Override
+            public int compare(File a, File b) {
+                Integer paObj = drainPrio.get(a.getName());
+                Integer pbObj = drainPrio.get(b.getName());
+                int pa = paObj != null ? paObj.intValue() : 0;
+                int pb = pbObj != null ? pbObj.intValue() : 0;
+                if (pa != pb) {
+                    return pb - pa;
+                }
+                return a.getName().compareTo(b.getName());
+            }
+        });
 
         long earliestNextRetryMs = Long.MAX_VALUE;
         for (File file : files) {
@@ -623,6 +647,11 @@ public final class TelemetryQueueClient {
             }
             long createdAt = wrapper.optLong("created_at_ms", 0L);
             long nextRetryAt = wrapper.optLong("next_retry_at_ms", 0L);
+            // 车机 RTC 时钟回拨保护：将超长 nextRetryAt 夹紧至 now + 最大退避时长
+            long maxRetryAt = now + AnalyticsPolicy.fpComputeBackoffMs(10);
+            if (nextRetryAt > maxRetryAt) {
+                nextRetryAt = maxRetryAt;
+            }
             int attempts = wrapper.optInt("attempts", 0);
             String payloadJson = wrapper.optString("payload_json", "");
 
@@ -651,16 +680,22 @@ public final class TelemetryQueueClient {
                     file.delete();
                 }
             } else {
-                // 网络错误、429 或 5xx：记录退避时间并终止本轮剩余队列（避免无网连撞）
+                // 网络错误、429 或 5xx：原子写回退避元数据，防止车机掉电半写损毁队列文件
                 int nextAttempts = attempts + 1;
                 long delay = AnalyticsPolicy.fpComputeBackoffMs(nextAttempts);
                 long retryAt = System.currentTimeMillis() + delay;
                 try {
                     wrapper.put("attempts", nextAttempts);
                     wrapper.put("next_retry_at_ms", retryAt);
+                    byte[] updatedBytes = wrapper.toString().getBytes(StandardCharsets.UTF_8);
                     synchronized (queueLock) {
                         if (file.isFile()) {
-                            fpWriteBytes(file, wrapper.toString().getBytes(StandardCharsets.UTF_8));
+                            File tmp = new File(file.getParentFile(), file.getName() + ".upd.tmp");
+                            fpWriteBytes(tmp, updatedBytes);
+                            if (!tmp.renameTo(file)) {
+                                fpWriteBytes(file, updatedBytes);
+                                tmp.delete();
+                            }
                         }
                     }
                 } catch (Throwable ignored) {
@@ -685,10 +720,10 @@ public final class TelemetryQueueClient {
      * -2 = 永久拒绝（400/401/403/404/413 或业务明确 4xx 拒绝，丢弃避免死循环）。
      */
     private int fpPostGzipJson(byte[] plainUtf8) {
-        return fpPostGzipJsonDetailed(plainUtf8).classified;
+        return fpPostGzipJsonDetailed(plainUtf8, CONNECT_TIMEOUT_MS, READ_TIMEOUT_MS, 0L).classified;
     }
 
-    private SendOutcome fpPostGzipJsonDetailed(byte[] plainUtf8) {
+    private SendOutcome fpPostGzipJsonDetailed(byte[] plainUtf8, int connectTimeoutMs, int readTimeoutMs, long totalBudgetMs) {
         if (!AnalyticsConfig.fpIsEnabled()) {
             return new SendOutcome(-2, 0, "disabled");
         }
@@ -701,11 +736,15 @@ public final class TelemetryQueueClient {
             return new SendOutcome(-2, 0, "invalid_payload");
         }
 
+        long deadlineMs = totalBudgetMs > 0L ? (android.os.SystemClock.elapsedRealtime() + totalBudgetMs) : 0L;
         List<String> routes = EdgeRouteManager.fpBuildStagedRoutes(appContext);
         SendOutcome lastOutcome = new SendOutcome(-1, 0, "network_error");
         for (int i = 0; i < routes.size(); i++) {
+            if (deadlineMs > 0L && i > 0 && android.os.SystemClock.elapsedRealtime() >= deadlineMs) {
+                break;
+            }
             String pinnedIp = routes.get(i);
-            SendOutcome res = fpPostSingleRouteDetailed(url, gz, pinnedIp);
+            SendOutcome res = fpPostSingleRouteDetailed(url, gz, pinnedIp, connectTimeoutMs, readTimeoutMs);
             if (res.classified == 0) {
                 lastSuccessRoute = (pinnedIp == null || pinnedIp.isEmpty()) ? "direct" : pinnedIp;
                 EdgeRouteManager.fpMarkRouteSuccess(appContext, pinnedIp);
@@ -720,13 +759,14 @@ public final class TelemetryQueueClient {
         return lastOutcome;
     }
 
-    private SendOutcome fpPostSingleRouteDetailed(URL url, byte[] gz, String pinnedIp) {
+    private SendOutcome fpPostSingleRouteDetailed(
+            URL url, byte[] gz, String pinnedIp, int connectTimeoutMs, int readTimeoutMs) {
         HttpsURLConnection conn = null;
         try {
             conn = EdgeRouteManager.fpOpenPinnedConnection(url, pinnedIp);
             conn.setRequestMethod("POST");
-            conn.setConnectTimeout(CONNECT_TIMEOUT_MS);
-            conn.setReadTimeout(READ_TIMEOUT_MS);
+            conn.setConnectTimeout(connectTimeoutMs);
+            conn.setReadTimeout(readTimeoutMs);
             conn.setDoOutput(true);
             conn.setUseCaches(false);
             conn.setInstanceFollowRedirects(false);

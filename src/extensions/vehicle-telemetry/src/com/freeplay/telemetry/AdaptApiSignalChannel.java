@@ -65,9 +65,7 @@ public final class AdaptApiSignalChannel implements SignalChannel {
                 nextAttemptAtMs = 0L;
             }
         }
-        if (sensorManager == null) {
-            fpResolveSensorHub();
-        }
+        // 不在 Activity.onStart() 主线程同步执行 AdaptAPI 反射建连，交由后台线程首次采样建连
     }
 
     @Override

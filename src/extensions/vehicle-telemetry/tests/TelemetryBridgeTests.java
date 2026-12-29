@@ -654,6 +654,80 @@ public final class TelemetryBridgeTests {
         adapt.start(fakeCtx);
         assertTrue(!adapt.isReady(), "AdaptAPI 不可用时 isReady 应为 false");
         adapt.stop();
+
+        // 验证 CarSensorSignalChannel / CarPropertySignalChannel 真实反射分支：
+        // 1) 非车机 JVM 下探针为 false 且 stop 后保持持久锁定；
+        // 2) 真实 fpHandleCarDisconnected 释放旧 Car 句柄计数精确；
+        // 3) VelocityStreamSource.latest() 在断流超 2s 后返回 null（不返回陈旧高速值）。
+        CarSensorSignalChannel sensorCh = new CarSensorSignalChannel(clock::get);
+        assertTrue(!sensorCh.fpProbeAvailable(fakeCtx), "非车机 JVM 环境下 CarSensor 探测应为 false");
+        sensorCh.start(fakeCtx);
+        assertTrue(!sensorCh.isReady(), "CarSensor 不可用时 isReady 应为 false");
+        final AtomicInteger sensorCarDisc = new AtomicInteger(0);
+        Object fakeSensorCar = new Object() {
+            @SuppressWarnings("unused")
+            public void disconnect() {
+                sensorCarDisc.incrementAndGet();
+            }
+        };
+        java.lang.reflect.Field sensorCarField = CarSensorSignalChannel.class.getDeclaredField("carInstance");
+        sensorCarField.setAccessible(true);
+        sensorCarField.set(sensorCh, fakeSensorCar);
+        sensorCh.fpHandleCarDisconnected(fakeSensorCar);
+        assertEq(sensorCarDisc.get(), 1, "CarSensor 断连回调必须主动释放旧 Car 句柄");
+        assertNull(sensorCarField.get(sensorCh), "CarSensor 断连回调后 carInstance 必须清空");
+        sensorCh.fpHandleCarDisconnected(fakeSensorCar);
+        assertEq(sensorCarDisc.get(), 1, "重复断连回调不得重复释放同一旧句柄");
+
+        java.lang.reflect.Field permSensorField = CarSensorSignalChannel.class.getDeclaredField("permanentlyUnavailable");
+        permSensorField.setAccessible(true);
+        permSensorField.setBoolean(sensorCh, true);
+        java.lang.reflect.Field errSensorField = CarSensorSignalChannel.class.getDeclaredField("lastError");
+        errSensorField.setAccessible(true);
+        errSensorField.set(sensorCh, "非极氪8295传感器表");
+        sensorCh.stop();
+        assertTrue(permSensorField.getBoolean(sensorCh), "CarSensor stop 后仍应保持 permanentlyUnavailable 锁定");
+        assertEq(errSensorField.get(sensorCh), "非极氪8295传感器表", "CarSensor 持久不可用 stop 后应保留原因");
+
+        CarPropertySignalChannel propCh = new CarPropertySignalChannel();
+        assertTrue(!propCh.fpProbeAvailable(fakeCtx), "非车机 JVM 环境下 CarProperty 探测应为 false");
+        propCh.start(fakeCtx);
+        assertTrue(!propCh.isReady(), "CarProperty 不可用时 isReady 应为 false");
+        final AtomicInteger propCarDisc = new AtomicInteger(0);
+        Object fakePropCar = new Object() {
+            @SuppressWarnings("unused")
+            public void disconnect() {
+                propCarDisc.incrementAndGet();
+            }
+        };
+        java.lang.reflect.Field propCarField = CarPropertySignalChannel.class.getDeclaredField("carInstance");
+        propCarField.setAccessible(true);
+        propCarField.set(propCh, fakePropCar);
+        propCh.fpHandleCarDisconnected(fakePropCar);
+        assertEq(propCarDisc.get(), 1, "CarProperty 断连回调必须主动释放旧 Car 句柄");
+        assertNull(propCarField.get(propCh), "CarProperty 断连回调后 carInstance 必须清空");
+
+        java.lang.reflect.Field permPropField = CarPropertySignalChannel.class.getDeclaredField("permanentlyUnavailable");
+        permPropField.setAccessible(true);
+        permPropField.setBoolean(propCh, true);
+        java.lang.reflect.Field errPropField = CarPropertySignalChannel.class.getDeclaredField("lastError");
+        errPropField.setAccessible(true);
+        errPropField.set(propCh, "SecurityException");
+        propCh.stop();
+        assertTrue(permPropField.getBoolean(propCh), "CarProperty stop 后仍应保持 permanentlyUnavailable 锁定");
+        assertEq(errPropField.get(propCh), "SecurityException", "CarProperty 持久不可用 stop 后应保留原因");
+
+        // 验证 VelocityStreamSource.latest() 过期校验（断流 > 2000ms 返回 null）
+        FakeBackend speedOnly = new FakeBackend("zeekr_binder");
+        speedOnly.floats.put(SignalCatalog.SENSOR_SPEED, 18.0f);
+        TelemetryAggregator spdReader = new TelemetryAggregator(Collections.singletonList(speedOnly), clock::get);
+        VelocityStreamSource vss = new VelocityStreamSource(null, null, spdReader, clock::get);
+        vss.start();
+        vss.fpTickSampleForTest();
+        assertEq(vss.latest(), 18.0d, "刚采样时 VelocityStreamSource.latest() 应返回实时车速");
+        clock.addAndGet(2500L);
+        assertNull(vss.latest(), "断流超过 2000ms 后 VelocityStreamSource.latest() 应返回 null");
+        vss.stop();
     }
 
     private static void assertTrue(boolean cond, String msg) {

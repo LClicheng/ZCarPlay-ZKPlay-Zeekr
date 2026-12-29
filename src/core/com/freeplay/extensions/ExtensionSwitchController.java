@@ -473,20 +473,20 @@ public final class ExtensionSwitchController {
                             ok = !fpIsExtensionLoadedReflect(spec.extId);
                         }
                     }
-                    // 即使热状态未变动也通知 PluginRegistry 触发页面重绘，确保开关状态与列表始终同步
-                    fpNotifyRegistryChangedReflect();
                 } catch (Throwable t) {
                     Log.w("FreePlayExt", "toggle failed: " + spec.extId + " -> " + targetEnabled, t);
                 } finally {
                     long elapsedMs = Math.max(0L, SystemClock.elapsedRealtime() - startMs);
                     Log.i("FreePlayExt", "toggle " + spec.extId + " enabled=" + targetEnabled
                             + " persisted=" + persisted + " hotOk=" + ok + " elapsedMs=" + elapsedMs);
+                    // 务必先移除 IN_FLIGHT 再通知 PluginRegistry 重绘，避免 80ms 防抖回调读到 busy=true 导致开关永久灰置
+                    IN_FLIGHT.remove(spec.extId);
+                    fpNotifyRegistryChangedReflect();
                     try {
                         com.freeplay.analytics.FreePlayAnalytics.fpReportExtensionToggle(
                                 app, spec.extId, targetEnabled, ok, elapsedMs);
                     } catch (Throwable ignored) {
                     }
-                    IN_FLIGHT.remove(spec.extId);
                     final boolean finalOk = ok;
                     final boolean finalPersisted = persisted;
                     MAIN_HANDLER.post(new Runnable() {
@@ -518,6 +518,15 @@ public final class ExtensionSwitchController {
 
     private static void fpEnableAllAsync(final Activity activity, final boolean zh) {
         final Context app = activity.getApplicationContext();
+        final Set<String> reserved = new HashSet<String>();
+        for (ExtSpec spec : BUILTIN_SPECS) {
+            if (IN_FLIGHT.add(spec.extId)) {
+                reserved.add(spec.extId);
+            }
+        }
+        if (reserved.isEmpty()) {
+            return;
+        }
         WORKER.execute(new Runnable() {
             @Override
             public void run() {
@@ -538,13 +547,16 @@ public final class ExtensionSwitchController {
                         }
                     }
                     ok = allPersisted && (loadedAfter == BUILTIN_SPECS.length);
-                    fpNotifyRegistryChangedReflect();
                 } catch (Throwable t) {
                     Log.w("FreePlayExt", "enableAll failed", t);
                 } finally {
                     long elapsedMs = Math.max(0L, SystemClock.elapsedRealtime() - startMs);
                     Log.i("FreePlayExt", "enableAll hotOk=" + ok + " loaded=" + loadedAfter
                             + "/" + BUILTIN_SPECS.length + " elapsedMs=" + elapsedMs);
+                    for (String id : reserved) {
+                        IN_FLIGHT.remove(id);
+                    }
+                    fpNotifyRegistryChangedReflect();
                     try {
                         com.freeplay.analytics.FreePlayAnalytics.fpReportExtensionToggle(
                                 app, "all", true, ok, elapsedMs);

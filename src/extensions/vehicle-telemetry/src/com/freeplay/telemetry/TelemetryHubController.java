@@ -34,8 +34,8 @@ public final class TelemetryHubController implements VehicleTelemetryController 
     private final LongSupplier clockMs;
 
     private final Object lifecycleLock = new Object();
-    private int totalLeases;
-    private int speedLeases;
+    private volatile int totalLeases;
+    private volatile int speedLeases;
     private boolean channelsActivatedWithContext;
     private ScheduledExecutorService executor;
     private ScheduledFuture<?> snapshotTask;

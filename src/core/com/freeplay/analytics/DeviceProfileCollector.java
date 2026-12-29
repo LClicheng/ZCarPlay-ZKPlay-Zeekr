@@ -27,6 +27,7 @@ import org.json.JSONArray;
 import org.json.JSONObject;
 
 import java.lang.reflect.InvocationHandler;
+import java.lang.reflect.InvocationTargetException;
 import java.lang.reflect.Method;
 import java.lang.reflect.Proxy;
 import java.security.MessageDigest;
@@ -826,21 +827,56 @@ public final class DeviceProfileCollector {
                         }
                     });
             Method m4 = carCls.getMethod("createCar", Context.class, Handler.class, long.class, listenerCls);
-            Object car = m4.invoke(null, app, null, Long.valueOf(1800L), listener);
+            Object car = m4.invoke(null, app, null, Long.valueOf(0L), listener);
             if (car != null) {
+                boolean ready = false;
                 try {
-                    readyLatch.await(1500L, TimeUnit.MILLISECONDS);
+                    ready = readyLatch.await(1500L, TimeUnit.MILLISECONDS);
                 } catch (InterruptedException ignored) {
                     Thread.currentThread().interrupt();
                 }
-                return car;
+                if (ready || fpIsCarConnected(car)) {
+                    return car;
+                }
+                try {
+                    car.getClass().getMethod("disconnect").invoke(car);
+                } catch (Throwable ignored) {
+                }
             }
-        } catch (Throwable ignored) {
+            // 4 参 API 存在但冷启动超时或返回空，不穿透 1 参阻塞重载
+            return null;
+        } catch (Throwable t) {
+            Throwable cause = (t instanceof InvocationTargetException && t.getCause() != null) ? t.getCause() : t;
+            if (!(cause instanceof NoSuchMethodException) && !(cause instanceof ClassNotFoundException)) {
+                return null;
+            }
         }
         try {
-            return carCls.getMethod("createCar", Context.class).invoke(null, app);
+            Object car = carCls.getMethod("createCar", Context.class).invoke(null, app);
+            if (car != null) {
+                if (fpIsCarConnected(car)) {
+                    return car;
+                }
+                try {
+                    car.getClass().getMethod("disconnect").invoke(car);
+                } catch (Throwable ignored) {
+                }
+            }
+            return null;
         } catch (Throwable ignored) {
             return null;
+        }
+    }
+
+    private static boolean fpIsCarConnected(Object car) {
+        if (car == null) {
+            return false;
+        }
+        try {
+            Object res = car.getClass().getMethod("isConnected").invoke(car);
+            return Boolean.TRUE.equals(res);
+        } catch (Throwable ignored) {
+            return true;
         }
     }
 
@@ -1092,9 +1128,10 @@ public final class DeviceProfileCollector {
         if (ecarxDeviceBlocked) {
             return;
         }
+        Object dev = null;
         try {
             Class<?> devCls = Class.forName("com.ecarx.xui.adaptapi.device.Device");
-            Object dev = devCls.getMethod("create", Context.class).invoke(null, app);
+            dev = devCls.getMethod("create", Context.class).invoke(null, app);
             if (dev == null) {
                 return;
             }
@@ -1124,6 +1161,13 @@ public final class DeviceProfileCollector {
         } catch (SecurityException e) {
             ecarxDeviceBlocked = true;
         } catch (Throwable ignored) {
+        } finally {
+            if (dev != null) {
+                try {
+                    dev.getClass().getMethod("disconnect").invoke(dev);
+                } catch (Throwable ignored) {
+                }
+            }
         }
     }
 

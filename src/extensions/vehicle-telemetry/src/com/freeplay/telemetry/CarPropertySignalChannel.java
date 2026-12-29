@@ -1,10 +1,19 @@
 package com.freeplay.telemetry;
 
+import android.content.ComponentName;
 import android.content.Context;
+import android.content.ServiceConnection;
+import android.os.Handler;
+import android.os.IBinder;
+import android.os.Looper;
 import android.os.SystemClock;
 import com.shilapi.xcertplay.transport.VehicleGear;
+import java.lang.reflect.InvocationHandler;
 import java.lang.reflect.InvocationTargetException;
 import java.lang.reflect.Method;
+import java.lang.reflect.Proxy;
+import java.util.concurrent.CountDownLatch;
+import java.util.concurrent.TimeUnit;
 
 /**
  * 标准 AAOS CarPropertyManager 反射只读后端（第三优先级，兜底）。
@@ -43,6 +52,7 @@ public final class CarPropertySignalChannel implements SignalChannel {
     private long nextAttemptAtMs;
     private volatile String lastError;
     private volatile Boolean presentCache;
+    private volatile boolean permanentlyUnavailable;
 
     @Override
     public String name() {
@@ -81,9 +91,7 @@ public final class CarPropertySignalChannel implements SignalChannel {
                 nextAttemptAtMs = 0L;
             }
         }
-        if (propertyManager == null) {
-            fpResolvePropertyHub();
-        }
+        // 不在 Activity.onStart() 主线程同步执行 Car.createCar，交由遥测后台线程立即建连，避免主线程 Looper 自死锁
     }
 
     @Override
@@ -91,7 +99,9 @@ public final class CarPropertySignalChannel implements SignalChannel {
         synchronized (lock) {
             started = false;
             nextAttemptAtMs = 0L;
-            lastError = null;
+            if (!permanentlyUnavailable) {
+                lastError = null;
+            }
             fpReleaseCarLocked();
             propertyManager = null;
             getFloatPropertyMethod = null;
@@ -221,11 +231,15 @@ public final class CarPropertySignalChannel implements SignalChannel {
         if (current != null) {
             return current;
         }
+        if (permanentlyUnavailable || fpIsMainThread()) {
+            return null;
+        }
+        Context ctx;
         synchronized (lock) {
             if (propertyManager != null) {
                 return propertyManager;
             }
-            if (!started || appContext == null || !fpProbeAvailable(appContext)) {
+            if (permanentlyUnavailable || !started || appContext == null || !fpProbeAvailable(appContext)) {
                 return null;
             }
             long now = SystemClock.elapsedRealtime();
@@ -233,25 +247,40 @@ public final class CarPropertySignalChannel implements SignalChannel {
                 return null;
             }
             nextAttemptAtMs = now + RETRY_COOLDOWN_MS;
-            Object localCar = null;
-            boolean committed = false;
-            try {
-                Class<?> carCls = Class.forName(CAR_CLASS);
-                Method createCar = carCls.getMethod("createCar", Context.class);
-                localCar = createCar.invoke(null, appContext);
-                if (localCar == null) {
+            ctx = appContext;
+        }
+
+        Object localCar = null;
+        boolean committed = false;
+        try {
+            Class<?> carCls = Class.forName(CAR_CLASS);
+            Throwable[] createErr = new Throwable[1];
+            localCar = fpCreateCarSafe(carCls, ctx, createErr);
+            if (localCar == null) {
+                Throwable cause = createErr[0];
+                if (cause != null) {
+                    lastError = cause.getClass().getSimpleName();
+                    if (fpIsPermanentFailure(cause)) {
+                        permanentlyUnavailable = true;
+                    }
+                } else {
                     lastError = "Car.createCar为空";
-                    return null;
                 }
-                Method getCarManager = carCls.getMethod("getCarManager", String.class);
-                Object manager = getCarManager.invoke(localCar, "property");
-                if (manager == null) {
-                    lastError = "property服务为空";
-                    return null;
+                return null;
+            }
+            Method getCarManager = carCls.getMethod("getCarManager", String.class);
+            Object manager = getCarManager.invoke(localCar, "property");
+            if (manager == null) {
+                lastError = "property服务为空";
+                return null;
+            }
+            Class<?> propCls = Class.forName(PROPERTY_MANAGER_CLASS);
+            Method floatMethod = propCls.getMethod("getFloatProperty", int.class, int.class);
+            Method intMethod = propCls.getMethod("getIntProperty", int.class, int.class);
+            synchronized (lock) {
+                if (!started || propertyManager != null) {
+                    return propertyManager;
                 }
-                Class<?> propCls = Class.forName(PROPERTY_MANAGER_CLASS);
-                Method floatMethod = propCls.getMethod("getFloatProperty", int.class, int.class);
-                Method intMethod = propCls.getMethod("getIntProperty", int.class, int.class);
                 carInstance = localCar;
                 propertyManager = manager;
                 getFloatPropertyMethod = floatMethod;
@@ -259,15 +288,192 @@ public final class CarPropertySignalChannel implements SignalChannel {
                 lastError = null;
                 committed = true;
                 return manager;
-            } catch (Throwable t) {
-                Throwable cause = (t instanceof InvocationTargetException && t.getCause() != null) ? t.getCause() : t;
-                lastError = cause.getClass().getSimpleName();
-                return null;
-            } finally {
-                if (!committed && localCar != null) {
-                    fpCloseCarHandle(localCar);
-                }
             }
+        } catch (Throwable t) {
+            Throwable cause = (t instanceof InvocationTargetException && t.getCause() != null) ? t.getCause() : t;
+            lastError = cause.getClass().getSimpleName();
+            if (fpIsPermanentFailure(cause)) {
+                permanentlyUnavailable = true;
+            }
+            return null;
+        } finally {
+            if (!committed && localCar != null) {
+                fpCloseCarHandle(localCar);
+            }
+        }
+    }
+
+    private static boolean fpIsMainThread() {
+        try {
+            Looper main = Looper.getMainLooper();
+            return main != null && Looper.myLooper() == main;
+        } catch (Throwable ignored) {
+            return false;
+        }
+    }
+
+    private static boolean fpIsPermanentFailure(Throwable cause) {
+        return cause instanceof NoSuchMethodException
+                || cause instanceof ClassNotFoundException
+                || cause instanceof SecurityException;
+    }
+
+    private Object fpCreateCarSafe(Class<?> carCls, Context app, Throwable[] outLastErr) {
+        Throwable permanentErr = null;
+        boolean sawTransientFailure = false;
+        try {
+            Class<?> listenerCls = Class.forName("android.car.Car$CarServiceLifecycleListener");
+            final CountDownLatch latch = new CountDownLatch(1);
+            Object listener = Proxy.newProxyInstance(
+                    listenerCls.getClassLoader(),
+                    new Class<?>[] { listenerCls },
+                    new InvocationHandler() {
+                        @Override
+                        public Object invoke(Object p, Method m, Object[] args) {
+                            String n = m.getName();
+                            if ("onLifecycleChanged".equals(n) && args != null && args.length >= 2) {
+                                if (Boolean.TRUE.equals(args[1])) {
+                                    latch.countDown();
+                                } else {
+                                    fpHandleCarDisconnected(args[0]);
+                                }
+                                return null;
+                            }
+                            if ("toString".equals(n)) return "FpPropertyCarLifecycle";
+                            if ("hashCode".equals(n)) return System.identityHashCode(p);
+                            if ("equals".equals(n)) return args != null && args.length == 1 && p == args[0];
+                            return null;
+                        }
+                    });
+            Method m4 = carCls.getMethod("createCar", Context.class, Handler.class, long.class, listenerCls);
+            Object car = m4.invoke(null, app, null, 0L, listener);
+            if (car != null) {
+                boolean ready = false;
+                try {
+                    ready = latch.await(1500L, TimeUnit.MILLISECONDS);
+                } catch (InterruptedException ignored) {
+                    Thread.currentThread().interrupt();
+                }
+                if (ready || fpIsCarConnected(car)) {
+                    return car;
+                }
+                fpCloseCarHandle(car);
+                // 4 参 API 已存在但本次 CarService 冷启动超时，直接返回 null 交由退避重试，不再穿透丢失断连监听的 1/2 参旧重载
+                return null;
+            }
+            return null;
+        } catch (Throwable t) {
+            Throwable cause = (t instanceof InvocationTargetException && t.getCause() != null) ? t.getCause() : t;
+            if (cause instanceof NoSuchMethodException || cause instanceof ClassNotFoundException) {
+                permanentErr = cause;
+            } else if (cause instanceof SecurityException) {
+                if (outLastErr != null && outLastErr.length > 0) {
+                    outLastErr[0] = cause;
+                }
+                return null;
+            } else {
+                return null;
+            }
+        }
+        try {
+            Object car = carCls.getMethod("createCar", Context.class).invoke(null, app);
+            if (car != null) {
+                if (fpIsCarConnected(car)) {
+                    return car;
+                }
+                fpCloseCarHandle(car);
+            }
+            sawTransientFailure = true;
+        } catch (Throwable t) {
+            Throwable cause = (t instanceof InvocationTargetException && t.getCause() != null) ? t.getCause() : t;
+            if (fpIsPermanentFailure(cause)) {
+                if (permanentErr == null || cause instanceof SecurityException) {
+                    permanentErr = cause;
+                }
+            } else {
+                sawTransientFailure = true;
+            }
+        }
+        try {
+            final CountDownLatch connLatch = new CountDownLatch(1);
+            final Object[] carHolder = new Object[1];
+            ServiceConnection conn = new ServiceConnection() {
+                @Override
+                public void onServiceConnected(ComponentName name, IBinder service) {
+                    connLatch.countDown();
+                }
+
+                @Override
+                public void onServiceDisconnected(ComponentName name) {
+                    fpHandleCarDisconnected(carHolder[0]);
+                }
+            };
+            Object car = carCls.getMethod("createCar", Context.class, ServiceConnection.class).invoke(null, app, conn);
+            carHolder[0] = car;
+            if (car != null) {
+                try {
+                    carCls.getMethod("connect").invoke(car);
+                } catch (Throwable ignored) {
+                }
+                boolean ready = false;
+                try {
+                    ready = connLatch.await(1500L, TimeUnit.MILLISECONDS);
+                } catch (InterruptedException ignored) {
+                    Thread.currentThread().interrupt();
+                }
+                if (ready || fpIsCarConnected(car)) {
+                    return car;
+                }
+                sawTransientFailure = true;
+                fpCloseCarHandle(car);
+            }
+        } catch (Throwable t) {
+            Throwable cause = (t instanceof InvocationTargetException && t.getCause() != null) ? t.getCause() : t;
+            if (fpIsPermanentFailure(cause)) {
+                if (permanentErr == null || cause instanceof SecurityException) {
+                    permanentErr = cause;
+                }
+            } else {
+                sawTransientFailure = true;
+            }
+        }
+        if (outLastErr != null && outLastErr.length > 0 && !sawTransientFailure && permanentErr != null) {
+            outLastErr[0] = permanentErr;
+        }
+        return null;
+    }
+
+    private static boolean fpIsCarConnected(Object car) {
+        if (car == null) {
+            return false;
+        }
+        try {
+            Object ret = car.getClass().getMethod("isConnected").invoke(car);
+            return Boolean.TRUE.equals(ret);
+        } catch (Throwable ignored) {
+            return false;
+        }
+    }
+
+    void fpHandleCarDisconnected(Object disconnectedCar) {
+        Object carToClose = null;
+        synchronized (lock) {
+            if (disconnectedCar != null && carInstance != null && carInstance != disconnectedCar) {
+                return;
+            }
+            propertyManager = null;
+            getFloatPropertyMethod = null;
+            getIntPropertyMethod = null;
+            cachedBatteryCapacityWh = null;
+            if (disconnectedCar == null || carInstance == disconnectedCar) {
+                carToClose = carInstance;
+                carInstance = null;
+            }
+            nextAttemptAtMs = 0L;
+            lastError = "服务已断开";
+        }
+        if (carToClose != null) {
+            fpCloseCarHandle(carToClose);
         }
     }
 

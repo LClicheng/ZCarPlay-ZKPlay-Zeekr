@@ -31,6 +31,9 @@ public final class CabinStatusPanel implements VehiclePanelViewHandle {
     private static final long SIGNAL_STALE_MS = 15_000L;
     private static final float TIRE_LOW_KPA = 200.0f;
     private static final float TIRE_HIGH_KPA = 310.0f;
+    private static final int PRIMARY_DARK = Color.rgb(241, 246, 250);
+    private static final int PRIMARY_LIGHT = Color.rgb(15, 23, 42);
+    private static final int TIRE_WARN_COLOR = Color.rgb(245, 158, 11);
 
     private final Context context;
     private final Handler mainHandler = new Handler(Looper.getMainLooper());
@@ -65,9 +68,14 @@ public final class CabinStatusPanel implements VehiclePanelViewHandle {
     private final TextView[] tireLabels = new TextView[4];
     private final TextView[] tireValues = new TextView[4];
     private final LinearLayout[] tireCells = new LinearLayout[4];
+    private final boolean[] tireAbnormal = new boolean[4];
 
-    private boolean nightMode;
+    private volatile boolean nightMode;
     private volatile boolean detached;
+    private volatile Map<Integer, Pair<Float, Long>> lastReadings;
+    private volatile String lastStatus;
+    private volatile boolean lastPluginInstalled;
+    private volatile boolean hasPendingRender;
 
     public CabinStatusPanel(Context context, boolean darkMode, Function0<Unit> onCollapse) {
         this.context = Objects.requireNonNull(context, "context 不能为空");
@@ -222,15 +230,18 @@ public final class CabinStatusPanel implements VehiclePanelViewHandle {
 
     @Override
     public void render(Map<Integer, Pair<Float, Long>> readingsBySignalId, String status, boolean pluginInstalled) {
+        final Map<Integer, Pair<Float, Long>> snapshotCopy =
+                readingsBySignalId != null ? new HashMap<>(readingsBySignalId) : null;
+        this.lastReadings = snapshotCopy;
+        this.lastStatus = status;
+        this.lastPluginInstalled = pluginInstalled;
+        this.hasPendingRender = true;
         if (detached) {
             return;
         }
         if (Looper.myLooper() == Looper.getMainLooper()) {
-            fpPaintTelemetry(readingsBySignalId, status, pluginInstalled);
+            fpPaintTelemetry(snapshotCopy, status, pluginInstalled);
         } else {
-            // 跨线程投递前做浅拷贝，防止后台线程并发修改 Map 导致竞态或持有调用方大对象
-            final Map<Integer, Pair<Float, Long>> snapshotCopy =
-                    readingsBySignalId != null ? new HashMap<>(readingsBySignalId) : null;
             mainHandler.post(() -> {
                 if (!detached) {
                     fpPaintTelemetry(snapshotCopy, status, pluginInstalled);
@@ -241,6 +252,7 @@ public final class CabinStatusPanel implements VehiclePanelViewHandle {
 
     @Override
     public void applyNight(boolean night) {
+        this.nightMode = night;
         if (detached) {
             return;
         }
@@ -252,6 +264,13 @@ public final class CabinStatusPanel implements VehiclePanelViewHandle {
                     fpApplyTheme(night);
                 }
             });
+        }
+    }
+
+    void fpReplayStateOnAttach() {
+        fpApplyTheme(this.nightMode);
+        if (this.hasPendingRender) {
+            fpPaintTelemetry(this.lastReadings, this.lastStatus, this.lastPluginInstalled);
         }
     }
 
@@ -294,15 +313,16 @@ public final class CabinStatusPanel implements VehiclePanelViewHandle {
                 SignalCatalog.SENSOR_TIRE_RL,
                 SignalCatalog.SENSOR_TIRE_RR
         };
-        int primaryColor = nightMode ? Color.rgb(240, 245, 250) : Color.rgb(24, 32, 42);
-        int warnColor = Color.rgb(245, 158, 11);
+        int primaryColor = nightMode ? PRIMARY_DARK : PRIMARY_LIGHT;
         for (int i = 0; i < 4; i++) {
             Float kpa = fpResolveMetric(readings, tireIds[i], now, SIGNAL_STALE_MS);
             if (kpa != null) {
                 tireValues[i].setText(String.format(Locale.US, "%.2f", kpa / 100.0f));
                 boolean abnormal = kpa < TIRE_LOW_KPA || kpa > TIRE_HIGH_KPA;
-                tireValues[i].setTextColor(abnormal ? warnColor : primaryColor);
+                tireAbnormal[i] = abnormal;
+                tireValues[i].setTextColor(abnormal ? TIRE_WARN_COLOR : primaryColor);
             } else {
+                tireAbnormal[i] = false;
                 tireValues[i].setText("--");
                 tireValues[i].setTextColor(primaryColor);
             }
@@ -312,7 +332,7 @@ public final class CabinStatusPanel implements VehiclePanelViewHandle {
     private void fpApplyTheme(boolean night) {
         this.nightMode = night;
         // 统一对齐 FreePlay 极光液态碳黑（Aurora Liquid Carbon）视觉色板
-        int primary = night ? Color.rgb(241, 246, 250) : Color.rgb(15, 23, 42);
+        int primary = night ? PRIMARY_DARK : PRIMARY_LIGHT;
         int secondary = night ? Color.rgb(143, 160, 181) : Color.rgb(71, 85, 105);
         int accent = night ? Color.rgb(56, 232, 198) : Color.rgb(13, 148, 136);
         int cardBg = night ? Color.argb(232, 17, 24, 36) : Color.argb(244, 255, 255, 255);
@@ -353,7 +373,7 @@ public final class CabinStatusPanel implements VehiclePanelViewHandle {
         for (int i = 0; i < 4; i++) {
             tireCells[i].setBackground(fpMakeRoundedBg(cellBg, cardStroke, dp(12)));
             tireLabels[i].setTextColor(secondary);
-            tireValues[i].setTextColor(primary);
+            tireValues[i].setTextColor(tireAbnormal[i] ? TIRE_WARN_COLOR : primary);
         }
     }
 
@@ -437,6 +457,7 @@ public final class CabinStatusPanel implements VehiclePanelViewHandle {
             CabinStatusPanel owner = ownerRef.get();
             if (owner != null) {
                 owner.detached = false;
+                owner.fpReplayStateOnAttach();
             }
         }
 

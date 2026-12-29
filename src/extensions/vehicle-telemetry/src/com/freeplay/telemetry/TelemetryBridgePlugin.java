@@ -27,7 +27,7 @@ public final class TelemetryBridgePlugin
     public static final String EXTENSION_ID = "vehicle_telemetry_gps";
     public static final String MODULE_ID = "ext-vehicle-telemetry";
     public static final String VERSION_NAME = "1.0";
-    public static final int VERSION_CODE = 20102;
+    public static final int VERSION_CODE = 20103;
     private static final String LOG_TAG = "ZCarPlay-VehicleTelemetry";
 
     private final PluginMeta meta = new PluginMeta(

@@ -5,6 +5,7 @@ import android.content.Context;
 import android.content.ServiceConnection;
 import android.os.Handler;
 import android.os.IBinder;
+import android.os.Looper;
 import android.os.SystemClock;
 import com.shilapi.xcertplay.transport.VehicleGear;
 import java.lang.reflect.Field;
@@ -94,6 +95,7 @@ public final class CarSensorSignalChannel implements SignalChannel {
     private long nextAttemptAtMs;
     private volatile String lastError;
     private volatile Boolean presentCache;
+    private volatile boolean permanentlyUnavailable;
 
     public CarSensorSignalChannel() {
         this(SystemClock::elapsedRealtime);
@@ -140,9 +142,7 @@ public final class CarSensorSignalChannel implements SignalChannel {
                 nextAttemptAtMs = 0L;
             }
         }
-        if (sensorManager == null) {
-            fpResolveSensorHub();
-        }
+        // 不在 Activity.onStart() 主线程同步执行 Car.createCar，交由遥测后台线程立即建连，避免主线程 Looper 自死锁
     }
 
     @Override
@@ -150,7 +150,9 @@ public final class CarSensorSignalChannel implements SignalChannel {
         synchronized (lock) {
             started = false;
             nextAttemptAtMs = 0L;
-            lastError = null;
+            if (!permanentlyUnavailable) {
+                lastError = null;
+            }
             fpUnregisterListenerLocked();
             fpReleaseCarLocked();
             sensorManager = null;
@@ -281,6 +283,7 @@ public final class CarSensorSignalChannel implements SignalChannel {
     /** 供 JVM 单元测试直接挂载受控模拟 CarSensorManager，验证断流过期、轮询降级与逐项注销。 */
     void fpAttachManagerForTest(Object manager, int[] rawSupported) {
         synchronized (lock) {
+            permanentlyUnavailable = false;
             started = true;
             presentCache = Boolean.TRUE;
             Set<Integer> supSet = new HashSet<>();
@@ -307,12 +310,14 @@ public final class CarSensorSignalChannel implements SignalChannel {
         }
     }
 
-    /** CarService 断连时立即失效旧会话和缓存，允许下一次读取按冷却重建连接。 */
+    /** CarService 断连时立即失效旧会话和缓存，并在锁外安全释放旧 Car 句柄，允许下一次读取重建连接。 */
     void fpHandleCarDisconnected(Object disconnectedCar) {
+        Object carToClose = null;
         synchronized (lock) {
             if (disconnectedCar != null && carInstance != null && carInstance != disconnectedCar) {
                 return;
             }
+            fpUnregisterListenerLocked();
             sensorManager = null;
             sensorListener = null;
             getLatestEventMethod = null;
@@ -320,11 +325,15 @@ public final class CarSensorSignalChannel implements SignalChannel {
             registeredSensors = new HashSet<>();
             cache.clear();
             lastAcceptedMovingSpeedTsNs = 0L;
-            if (carInstance == disconnectedCar) {
+            if (disconnectedCar == null || carInstance == disconnectedCar) {
+                carToClose = carInstance;
                 carInstance = null;
             }
             nextAttemptAtMs = 0L;
             lastError = "服务已断开";
+        }
+        if (carToClose != null) {
+            fpCloseCarHandle(carToClose);
         }
     }
 
@@ -427,9 +436,7 @@ public final class CarSensorSignalChannel implements SignalChannel {
             }
 
             // 运动车速经 getLatestSensorEvent 拉取到与最近一次已接受运动样本完全相同 timestamp 的旧 lastEvent 时，
-            // 即使 cache 中的过期样本已被淘汰，仍必须依据独立的 lastAcceptedMovingSpeedTsNs 持续拒绝续期，
-            // 彻底杜绝断流后每隔一帧就把旧车速重新标为当前时间送入轮速缓冲；
-            // 静止零速（<=0.05 km/h）及慢变车况在传感器在线且 availability 合法时允许轮询续期。
+            // 说明硬件尚未产出新 CAN 帧（轮询频率高于车速帧率或发生断流），拒绝把旧样本再次续期为新样本
             if (sensorType == VENDOR_SPEED_KMH && fVal != null) {
                 if (fVal > MOVING_SPEED_KMH_THRESHOLD) {
                     long prevTs = lastAcceptedMovingSpeedTsNs;
@@ -457,11 +464,15 @@ public final class CarSensorSignalChannel implements SignalChannel {
         if (current != null) {
             return current;
         }
+        if (permanentlyUnavailable || fpIsMainThread()) {
+            return null;
+        }
+        Context ctx;
         synchronized (lock) {
             if (sensorManager != null) {
                 return sensorManager;
             }
-            if (!started || appContext == null || !fpProbeAvailable(appContext)) {
+            if (permanentlyUnavailable || !started || appContext == null || !fpProbeAvailable(appContext)) {
                 return null;
             }
             long now = clockMs.getAsLong();
@@ -469,38 +480,59 @@ public final class CarSensorSignalChannel implements SignalChannel {
                 return null;
             }
             nextAttemptAtMs = now + RETRY_COOLDOWN_MS;
-            Object localCar = null;
-            boolean committed = false;
-            try {
-                Class<?> carCls = Class.forName(CAR_CLASS);
-                localCar = fpCreateCarSafe(carCls, appContext);
-                if (localCar == null) {
+            ctx = appContext;
+        }
+
+        // 在锁外执行可能耗时 1.5s 的 Car.createCar 建连，避免阻塞主线程生命周期回调与 stop()
+        Object localCar = null;
+        boolean committed = false;
+        try {
+            Class<?> carCls = Class.forName(CAR_CLASS);
+            Throwable[] createErr = new Throwable[1];
+            localCar = fpCreateCarSafe(carCls, ctx, createErr);
+            if (localCar == null) {
+                Throwable cause = createErr[0];
+                if (cause != null) {
+                    lastError = cause.getClass().getSimpleName();
+                    if (fpIsPermanentFailure(cause)) {
+                        permanentlyUnavailable = true;
+                    }
+                } else {
                     lastError = "Car创建为空";
-                    return null;
                 }
-                Method getCarManager = carCls.getMethod("getCarManager", String.class);
-                Object manager = getCarManager.invoke(localCar, "sensor");
-                if (manager == null) {
-                    lastError = "sensor服务为空";
-                    return null;
+                return null;
+            }
+            Method getCarManager = carCls.getMethod("getCarManager", String.class);
+            Object manager = getCarManager.invoke(localCar, "sensor");
+            if (manager == null) {
+                lastError = "sensor服务为空";
+                return null;
+            }
+            Method getSupported = manager.getClass().getMethod("getSupportedSensors");
+            int[] rawSupported = (int[]) getSupported.invoke(manager);
+            if (!fpHasZeekrVendorSensors(rawSupported)) {
+                lastError = (rawSupported == null || rawSupported.length == 0) ? "传感器表为空" : "非极氪8295传感器表";
+                // 仅当明确返回非空且不含 0x6000xxxx 的非极氪传感器表时才持久锁定；空数组视作冷启动服务未就绪可重试
+                if (rawSupported != null && rawSupported.length > 0) {
+                    permanentlyUnavailable = true;
                 }
-                Method getSupported = manager.getClass().getMethod("getSupportedSensors");
-                int[] rawSupported = (int[]) getSupported.invoke(manager);
-                if (!fpHasZeekrVendorSensors(rawSupported)) {
-                    lastError = "非极氪8295传感器表";
-                    return null;
+                return null;
+            }
+            Set<Integer> supSet = new HashSet<>();
+            for (int id : rawSupported) {
+                supSet.add(id);
+            }
+            Method latestMethod = null;
+            try {
+                latestMethod = manager.getClass().getMethod("getLatestSensorEvent", int.class);
+            } catch (Throwable ignored) {
+            }
+            Set<Integer> regSet = new HashSet<>();
+            Object listenerProxy = fpRegisterSensorListeners(manager, supSet, regSet);
+            synchronized (lock) {
+                if (!started || sensorManager != null) {
+                    return sensorManager;
                 }
-                Set<Integer> supSet = new HashSet<>();
-                for (int id : rawSupported) {
-                    supSet.add(id);
-                }
-                Method latestMethod = null;
-                try {
-                    latestMethod = manager.getClass().getMethod("getLatestSensorEvent", int.class);
-                } catch (Throwable ignored) {
-                }
-                Set<Integer> regSet = new HashSet<>();
-                Object listenerProxy = fpRegisterSensorListeners(manager, supSet, regSet);
                 carInstance = localCar;
                 sensorManager = manager;
                 sensorListener = listenerProxy;
@@ -510,16 +542,34 @@ public final class CarSensorSignalChannel implements SignalChannel {
                 lastError = null;
                 committed = true;
                 return manager;
-            } catch (Throwable t) {
-                Throwable cause = (t instanceof InvocationTargetException && t.getCause() != null) ? t.getCause() : t;
-                lastError = cause.getClass().getSimpleName();
-                return null;
-            } finally {
-                if (!committed && localCar != null) {
-                    fpCloseCarHandle(localCar);
-                }
+            }
+        } catch (Throwable t) {
+            Throwable cause = (t instanceof InvocationTargetException && t.getCause() != null) ? t.getCause() : t;
+            lastError = cause.getClass().getSimpleName();
+            if (fpIsPermanentFailure(cause)) {
+                permanentlyUnavailable = true;
+            }
+            return null;
+        } finally {
+            if (!committed && localCar != null) {
+                fpCloseCarHandle(localCar);
             }
         }
+    }
+
+    private static boolean fpIsMainThread() {
+        try {
+            Looper main = Looper.getMainLooper();
+            return main != null && Looper.myLooper() == main;
+        } catch (Throwable ignored) {
+            return false;
+        }
+    }
+
+    private static boolean fpIsPermanentFailure(Throwable cause) {
+        return cause instanceof NoSuchMethodException
+                || cause instanceof ClassNotFoundException
+                || cause instanceof SecurityException;
     }
 
     private Object fpRegisterSensorListeners(Object manager, Set<Integer> supSet, Set<Integer> outRegistered) {
@@ -573,7 +623,9 @@ public final class CarSensorSignalChannel implements SignalChannel {
         }
     }
 
-    private Object fpCreateCarSafe(Class<?> carCls, Context app) {
+    private Object fpCreateCarSafe(Class<?> carCls, Context app, Throwable[] outLastErr) {
+        Throwable permanentErr = null;
+        boolean sawTransientFailure = false;
         try {
             Class<?> listenerCls = Class.forName("android.car.Car$CarServiceLifecycleListener");
             final CountDownLatch latch = new CountDownLatch(1);
@@ -598,24 +650,56 @@ public final class CarSensorSignalChannel implements SignalChannel {
                             return null;
                         }
                     });
+            // waitTimeoutMs 传 0L 避免系统阻塞与 latch.await 叠加，统一由 latch.await(1500ms) 控制超时
             Method m4 = carCls.getMethod("createCar", Context.class, Handler.class, long.class, listenerCls);
-            Object car = m4.invoke(null, app, null, 1500L, listener);
+            Object car = m4.invoke(null, app, null, 0L, listener);
             if (car != null) {
+                boolean ready = false;
                 try {
-                    latch.await(1500L, TimeUnit.MILLISECONDS);
+                    ready = latch.await(1500L, TimeUnit.MILLISECONDS);
                 } catch (InterruptedException ignored) {
                     Thread.currentThread().interrupt();
                 }
-                return car;
+                if (ready || fpIsCarConnected(car)) {
+                    return car;
+                }
+                fpCloseCarHandle(car);
+                // 4 参 API 已存在但本次 CarService 冷启动超时，直接返回 null 交由退避重试，不再穿透丢失断连监听的 1/2 参旧重载
+                return null;
             }
-        } catch (Throwable ignored) {
+            return null;
+        } catch (Throwable t) {
+            Throwable cause = (t instanceof InvocationTargetException && t.getCause() != null) ? t.getCause() : t;
+            if (cause instanceof NoSuchMethodException || cause instanceof ClassNotFoundException) {
+                permanentErr = cause;
+            } else if (cause instanceof SecurityException) {
+                if (outLastErr != null && outLastErr.length > 0) {
+                    outLastErr[0] = cause;
+                }
+                return null;
+            } else {
+                // 4 参 API 可用但遇到瞬时运行异常，交由退避重试而非降级丢失生命周期回调
+                return null;
+            }
         }
         try {
             Object car = carCls.getMethod("createCar", Context.class).invoke(null, app);
             if (car != null) {
-                return car;
+                if (fpIsCarConnected(car)) {
+                    return car;
+                }
+                fpCloseCarHandle(car);
             }
-        } catch (Throwable ignored) {
+            sawTransientFailure = true;
+        } catch (Throwable t) {
+            Throwable cause = (t instanceof InvocationTargetException && t.getCause() != null) ? t.getCause() : t;
+            if (fpIsPermanentFailure(cause)) {
+                if (permanentErr == null || cause instanceof SecurityException) {
+                    permanentErr = cause;
+                }
+            } else {
+                sawTransientFailure = true;
+            }
         }
         try {
             final CountDownLatch connLatch = new CountDownLatch(1);
@@ -638,16 +722,44 @@ public final class CarSensorSignalChannel implements SignalChannel {
                     carCls.getMethod("connect").invoke(car);
                 } catch (Throwable ignored) {
                 }
+                boolean ready = false;
                 try {
-                    connLatch.await(1500L, TimeUnit.MILLISECONDS);
+                    ready = connLatch.await(1500L, TimeUnit.MILLISECONDS);
                 } catch (InterruptedException ignored) {
                     Thread.currentThread().interrupt();
                 }
-                return car;
+                if (ready || fpIsCarConnected(car)) {
+                    return car;
+                }
+                sawTransientFailure = true;
+                fpCloseCarHandle(car);
             }
-        } catch (Throwable ignored) {
+        } catch (Throwable t) {
+            Throwable cause = (t instanceof InvocationTargetException && t.getCause() != null) ? t.getCause() : t;
+            if (fpIsPermanentFailure(cause)) {
+                if (permanentErr == null || cause instanceof SecurityException) {
+                    permanentErr = cause;
+                }
+            } else {
+                sawTransientFailure = true;
+            }
+        }
+        if (outLastErr != null && outLastErr.length > 0 && !sawTransientFailure && permanentErr != null) {
+            outLastErr[0] = permanentErr;
         }
         return null;
+    }
+
+    private static boolean fpIsCarConnected(Object car) {
+        if (car == null) {
+            return false;
+        }
+        try {
+            Object ret = car.getClass().getMethod("isConnected").invoke(car);
+            return Boolean.TRUE.equals(ret);
+        } catch (Throwable ignored) {
+            return false;
+        }
     }
 
     private static Object fpReadField(Object target, String fieldName) {

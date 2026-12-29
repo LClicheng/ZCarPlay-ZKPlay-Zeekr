@@ -375,6 +375,27 @@ public final class AppUpdateController {
     }
 
     private static boolean fpIsNightConfig(Context ctx) {
+        if (ctx == null) {
+            return true;
+        }
+        try {
+            Object val = ctx.getClass().getMethod("getCurrentAppNight").invoke(ctx);
+            if (val instanceof Boolean) {
+                return ((Boolean) val).booleanValue();
+            }
+        } catch (Throwable ignored) {
+        }
+        try {
+            Class<?> rtCls = Class.forName("com.shilapi.xcertplay.AppAppearanceRuntime");
+            Object inst = rtCls.getField("INSTANCE").get(null);
+            if (inst != null) {
+                Object val = rtCls.getMethod("fpPeerDark").invoke(inst);
+                if (val instanceof Boolean) {
+                    return ((Boolean) val).booleanValue();
+                }
+            }
+        } catch (Throwable ignored) {
+        }
         try {
             int mode = ctx.getResources().getConfiguration().uiMode
                     & android.content.res.Configuration.UI_MODE_NIGHT_MASK;

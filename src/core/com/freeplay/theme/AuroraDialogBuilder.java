@@ -63,9 +63,9 @@ public final class AuroraDialogBuilder extends AlertDialog.Builder {
         this(context, fpResolveDarkMode(context));
     }
 
-    /** 兼容 2 参 AlertDialog.Builder(Context, int themeResId) 构造签名，统一接管业务直接创建的系统弹框。 */
+    /** 兼容 2 参 AlertDialog.Builder(Context, int themeResId) 构造签名，优先尊重显式深浅主题再回退宿主主题。 */
     public AuroraDialogBuilder(Context context, int themeResId) {
-        this(context, fpResolveDarkMode(context));
+        this(context, fpResolveDarkModeWithTheme(context, themeResId));
     }
 
     public AuroraDialogBuilder(Context context, boolean darkMode) {
@@ -137,9 +137,47 @@ public final class AuroraDialogBuilder extends AlertDialog.Builder {
         }
     }
 
+    private static boolean fpResolveDarkModeWithTheme(Context ctx, int themeResId) {
+        if (ctx != null && themeResId != 0) {
+            try {
+                String entry = ctx.getResources().getResourceEntryName(themeResId);
+                if (entry != null) {
+                    String lower = entry.toLowerCase(java.util.Locale.US);
+                    if (lower.contains("light")) {
+                        return false;
+                    }
+                    if (lower.contains("dark") || lower.contains("night")) {
+                        return true;
+                    }
+                }
+            } catch (Throwable ignored) {
+            }
+        }
+        return fpResolveDarkMode(ctx);
+    }
+
     private static boolean fpResolveDarkMode(Context ctx) {
         if (ctx == null) {
             return true;
+        }
+        // 优先同步宿主应用内手动/定时日夜模式，再回退系统 uiMode，避免弹框与应用主题割裂
+        try {
+            Object val = ctx.getClass().getMethod("getCurrentAppNight").invoke(ctx);
+            if (val instanceof Boolean) {
+                return ((Boolean) val).booleanValue();
+            }
+        } catch (Throwable ignored) {
+        }
+        try {
+            Class<?> rtCls = Class.forName("com.shilapi.xcertplay.AppAppearanceRuntime");
+            Object inst = rtCls.getField("INSTANCE").get(null);
+            if (inst != null) {
+                Object val = rtCls.getMethod("fpPeerDark").invoke(inst);
+                if (val instanceof Boolean) {
+                    return ((Boolean) val).booleanValue();
+                }
+            }
+        } catch (Throwable ignored) {
         }
         try {
             int mode = ctx.getResources().getConfiguration().uiMode & Configuration.UI_MODE_NIGHT_MASK;
@@ -522,6 +560,7 @@ public final class AuroraDialogBuilder extends AlertDialog.Builder {
             if (listItems != null && listItems.length > 0) {
                 final List<TextView> itemViews = new ArrayList<TextView>(listItems.length);
                 final List<View> dotViews = new ArrayList<View>(listItems.length);
+                final List<View> rowViews = new ArrayList<View>(listItems.length);
                 for (int i = 0; i < listItems.length; i++) {
                     CharSequence itemLabel = listItems[i] == null ? "" : listItems[i];
                     boolean selected = isSingleChoice && i == checkedIndex;
@@ -534,6 +573,7 @@ public final class AuroraDialogBuilder extends AlertDialog.Builder {
                     row.setClickable(true);
                     row.setFocusable(true);
                     row.setBackground(fpItemRowBg(ctx, selected, darkMode, surfaceBg, surfaceBorder, accent));
+                    rowViews.add(row);
 
                     View dot = null;
                     if (isSingleChoice) {
@@ -554,7 +594,7 @@ public final class AuroraDialogBuilder extends AlertDialog.Builder {
                     itemViews.add(tv);
 
                     row.setOnClickListener(new ListItemClickListener(
-                            this, i, isSingleChoice, itemsListener, bodyCol, itemViews, dotViews,
+                            this, i, isSingleChoice, itemsListener, rowViews, itemViews, dotViews,
                             darkMode, surfaceBg, surfaceBorder, textPrimary, accent));
 
                     LinearLayout.LayoutParams rowLp = new LinearLayout.LayoutParams(
@@ -790,7 +830,7 @@ public final class AuroraDialogBuilder extends AlertDialog.Builder {
         private final int index;
         private final boolean singleChoice;
         private final DialogInterface.OnClickListener listener;
-        private final LinearLayout parentCol;
+        private final List<View> rowViews;
         private final List<TextView> itemViews;
         private final List<View> dotViews;
         private final boolean dark;
@@ -804,7 +844,7 @@ public final class AuroraDialogBuilder extends AlertDialog.Builder {
                 int index,
                 boolean singleChoice,
                 DialogInterface.OnClickListener listener,
-                LinearLayout parentCol,
+                List<View> rowViews,
                 List<TextView> itemViews,
                 List<View> dotViews,
                 boolean dark,
@@ -816,7 +856,7 @@ public final class AuroraDialogBuilder extends AlertDialog.Builder {
             this.index = index;
             this.singleChoice = singleChoice;
             this.listener = listener;
-            this.parentCol = parentCol;
+            this.rowViews = rowViews;
             this.itemViews = itemViews;
             this.dotViews = dotViews;
             this.dark = dark;
@@ -833,7 +873,6 @@ public final class AuroraDialogBuilder extends AlertDialog.Builder {
             if (singleChoice) {
                 dlg.fpSetCheckedIndex(index);
                 Context ctx = dlg.getContext();
-                int childOffset = parentCol.getChildCount() - itemViews.size();
                 for (int i = 0; i < itemViews.size(); i++) {
                     boolean sel = (i == index);
                     TextView tv = itemViews.get(i);
@@ -843,10 +882,11 @@ public final class AuroraDialogBuilder extends AlertDialog.Builder {
                     if (dot != null) {
                         dot.setBackground(fpRadioDot(ctx, sel, accent, surfaceBorder));
                     }
-                    int rowIdx = childOffset + i;
-                    if (rowIdx >= 0 && rowIdx < parentCol.getChildCount()) {
-                        View rowV = parentCol.getChildAt(rowIdx);
-                        rowV.setBackground(fpItemRowBg(ctx, sel, dark, surfaceBg, surfaceBorder, accent));
+                    if (rowViews != null && i < rowViews.size()) {
+                        View rowV = rowViews.get(i);
+                        if (rowV != null) {
+                            rowV.setBackground(fpItemRowBg(ctx, sel, dark, surfaceBg, surfaceBorder, accent));
+                        }
                     }
                 }
             }
