@@ -2906,7 +2906,7 @@ public final class CarPlayController implements java.io.Closeable {
                                                                                     try {
                                                                                         FpLaunchRadioAp.debugLog("wireless RFCOMM connected address=" + bluetoothDeviceFpSelectRadioBtNode.getAddress());
                                                                                         FpLaunchRadioAp.fpTraceBtConnSnapshot(bluetoothDeviceFpSelectRadioBtNode, "after-connect");
-                                                                                        thread.join();
+                                                                                        fpJoinBonjourStart(thread);
                                                                                         java.lang.Throwable th6 = (java.lang.Throwable) atomicReference2.get();
                                                                                         if (th6 != null) {
                                                                                             throw th6;
@@ -4079,7 +4079,7 @@ public final class CarPlayController implements java.io.Closeable {
             carPlayController.pendingUsbAdbGrants.remove(str);
             if (result.getCode() == com.shilapi.xcertplay.transport.IphoneUsbAdbGrant.Code.ADB_UNAVAILABLE || result.getCode() == com.shilapi.xcertplay.transport.IphoneUsbAdbGrant.Code.DENIED || result.getCode() == com.shilapi.xcertplay.transport.IphoneUsbAdbGrant.Code.UNSUPPORTED) {
                 carPlayController.adbUsbGrantUnavailable = true;
-                if (result.getCode() == com.shilapi.xcertplay.transport.IphoneUsbAdbGrant.Code.ADB_UNAVAILABLE || result.getCode() == com.shilapi.xcertplay.transport.IphoneUsbAdbGrant.Code.UNSUPPORTED) {
+                if (result.getCode() == com.shilapi.xcertplay.transport.IphoneUsbAdbGrant.Code.UNSUPPORTED) {
                     processAdbUsbGrantUnavailable.set(true);
                 }
             }
@@ -4167,26 +4167,30 @@ public final class CarPlayController implements java.io.Closeable {
                 if (this.this$0.closed || i != this.this$0.permissionPollGeneration) {
                     return;
                 }
-                if (this.this$0.fpRequireBusMgr().hasPermission(usbDevice)) {
-                    com.shilapi.xcertplay.transport.IphoneUsbHost.INSTANCE.clearInFlightPermission$shared(this.this$0.fpRequireBusMgr(), usbDevice.getDeviceName());
-                    this.this$0.onIphonePermission(new com.shilapi.xcertplay.transport.IphoneUsbHost.PermissionResult.Granted(usbDevice));
-                    return;
-                }
-                if (java.lang.System.nanoTime() >= jNanoTime) {
-                    com.shilapi.xcertplay.transport.IphoneUsbHost.INSTANCE.clearInFlightPermission$shared(this.this$0.fpRequireBusMgr(), usbDevice.getDeviceName());
-                    if (this.this$0.permissionGrant.compareAndSet(false, true)) {
-                        com.shilapi.xcertplay.orchestration.CarPlayController carPlayController = this.this$0;
-                        if (z) {
-                            str = "The head unit's standard USB authorization page is unavailable, and neither approved ADB nor its system permission request granted iPhone access";
-                        } else {
-                            str = "iPhone USB permission was not granted; tap Reconnect iPhone to retry";
-                        }
-                        com.shilapi.xcertplay.orchestration.CarPlayController.onStatus$default(carPlayController, new com.shilapi.xcertplay.orchestration.CarPlayStatus.Failed(str, false, null, null, 14, null), null, 2, null);
+                try {
+                    if (this.this$0.fpRequireBusMgr().hasPermission(usbDevice)) {
+                        com.shilapi.xcertplay.transport.IphoneUsbHost.INSTANCE.clearInFlightPermission$shared(this.this$0.fpRequireBusMgr(), usbDevice.getDeviceName());
+                        this.this$0.onIphonePermission(new com.shilapi.xcertplay.transport.IphoneUsbHost.PermissionResult.Granted(usbDevice));
                         return;
                     }
-                    return;
+                    if (java.lang.System.nanoTime() >= jNanoTime) {
+                        com.shilapi.xcertplay.transport.IphoneUsbHost.INSTANCE.clearInFlightPermission$shared(this.this$0.fpRequireBusMgr(), usbDevice.getDeviceName());
+                        if (this.this$0.permissionGrant.compareAndSet(false, true)) {
+                            com.shilapi.xcertplay.orchestration.CarPlayController carPlayController = this.this$0;
+                            if (z) {
+                                str = "The head unit's standard USB authorization page is unavailable, and neither approved ADB nor its system permission request granted iPhone access";
+                            } else {
+                                str = "iPhone USB permission was not granted; tap Reconnect iPhone to retry";
+                            }
+                            com.shilapi.xcertplay.orchestration.CarPlayController.onStatus$default(carPlayController, new com.shilapi.xcertplay.orchestration.CarPlayStatus.Failed(str, false, null, null, 14, null), null, 2, null);
+                            return;
+                        }
+                        return;
+                    }
+                    this.this$0.mainHandler.postDelayed(this, 50L);
+                } catch (java.lang.Throwable th) {
+                    com.shilapi.xcertplay.orchestration.CarPlayController.fail$default(this.this$0, th, null, 2, null);
                 }
-                this.this$0.mainHandler.postDelayed(this, 50L);
             }
         }, 50L);
     }
@@ -6635,5 +6639,16 @@ public final class CarPlayController implements java.io.Closeable {
             throw new kotlin.NoWhenBranchMatchedException();
         }
         return "ERROR " + ((com.shilapi.xcertplay.orchestration.CarPlayStatus.Failed) carPlayStatus).getMessage();
+    }
+
+    private static void fpJoinBonjourStart(java.lang.Thread thread) throws java.lang.InterruptedException {
+        if (thread == null) {
+            return;
+        }
+        thread.join(6000L);
+        if (thread.isAlive()) {
+            thread.interrupt();
+            com.shilapi.xcertplay.DiagnosticLog.w("DiPlayRadio", "carplay-bonjour-start join timed out after 6000ms");
+        }
     }
 }

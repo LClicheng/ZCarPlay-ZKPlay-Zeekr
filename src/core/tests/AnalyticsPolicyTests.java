@@ -90,6 +90,34 @@ public final class AnalyticsPolicyTests {
         check(!scrubbed.contains("myPass123"), "password 字段必须被脱敏");
         check(!scrubbed.contains("tok_abc"), "JSON token 字段必须被脱敏");
         check(!scrubbed.contains("xyz123"), "Cookie 字段必须被脱敏");
+        String scrubbedExt = AnalyticsPolicy.fpScrubSensitive(
+                "mac=AA:BB:CC:DD:EE:FF ip=192.168.43.10 v6=fe80::1a2b%wlan0 ula=fd00::1234 vin=L6T79Z2C4RN000123 "
+                        + "psk='secret wifi' passphrase=\"test phrase\" x-api-key=abc_9988 auth_code=778899 "
+                        + "phoneName=Alice-iPhone deviceName=\"Bob iPhone\" {\"deviceName\":\"Test Phone\"} "
+                        + "keep=1.0.8 ts=23:30:28.307 cpp=Foo::bar",
+                "secret_token_123456");
+        check(!scrubbedExt.contains("AA:BB:CC:DD:EE:FF"), "MAC 地址必须被脱敏");
+        check(!scrubbedExt.contains("192.168.43.10"), "IPv4 地址必须被脱敏");
+        check(!scrubbedExt.contains("fe80::1a2b%wlan0"), "IPv6 链路本地地址必须被脱敏");
+        check(!scrubbedExt.contains("fd00::1234"), "IPv6 ULA 压缩地址必须被脱敏");
+        check(!scrubbedExt.contains("L6T79Z2C4RN000123"), "VIN 必须被脱敏");
+        check(!scrubbedExt.contains("secret wifi"), "单引号 psk 必须完整脱敏");
+        check(!scrubbedExt.contains("test phrase") && scrubbedExt.contains("passphrase=<REDACTED_SECRET>"), "双引号含空格 passphrase 必须完整脱敏");
+        check(!scrubbedExt.contains("abc_9988"), "x-api-key 必须被脱敏");
+        check(!scrubbedExt.contains("778899"), "auth_code 必须被脱敏");
+        check(!scrubbedExt.contains("Alice-iPhone"), "phoneName 必须被脱敏");
+        check(!scrubbedExt.contains("Bob iPhone"), "带引号含空格 deviceName 必须被脱敏");
+        check(!scrubbedExt.contains("Test Phone"), "JSON 格式 deviceName 必须被脱敏");
+        check(scrubbedExt.contains("1.0.8"), "版本号不得被 IPv4 正则误伤");
+        check(scrubbedExt.contains("23:30:28.307"), "时间戳不得被 IPv6 正则误伤");
+        check(scrubbedExt.contains("Foo::bar"), "C++ 符号不得被 IPv6 正则误伤");
+        String longTok = "a".repeat(320);
+        String longScrub = AnalyticsPolicy.fpScrubSensitive(
+                "\"access_token\":\"" + longTok + "\" psk='" + "b".repeat(257) + "' raw_psk=wifiPlain99",
+                "secret_token_123456");
+        check(!longScrub.contains("a".repeat(16)) && !longScrub.contains("b".repeat(16)), "超过 256 字符的带引号令牌必须完整脱敏");
+        check(longScrub.contains("\"access_token\":<REDACTED_SECRET>"), "长令牌脱敏占位应保留键名");
+        check(AnalyticsPolicy.fpScrubSensitive("psk=wifiPlain99", "").equals("psk=<REDACTED_SECRET>"), "无引号 psk 仍应脱敏");
         checkEq("中文", AnalyticsPolicy.fpTrimUtf8Bytes("中文测试", 7), "UTF-8 字节裁剪不得劈断中文字符");
 
         // 7. JSON 级安全体积裁剪

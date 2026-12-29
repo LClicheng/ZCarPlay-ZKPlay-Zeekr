@@ -13,6 +13,9 @@ public final class LauncherBubble {
     private static final long SHOW_DELAY_MILLIS = 600;
     public static final java.lang.String TAG = "DiPlay-Bubble";
     private static android.content.Context appContext;
+    private static android.animation.ValueAnimator activeAnimator;
+    private static com.shilapi.xcertplay.LauncherBubble.BubbleLabel activeLabel;
+    private static android.view.WindowManager activeWindowManager;
     private static android.view.View root;
     public static final com.shilapi.xcertplay.LauncherBubble INSTANCE = new com.shilapi.xcertplay.LauncherBubble();
     private static final android.os.Handler main = new android.os.Handler(android.os.Looper.getMainLooper());
@@ -176,6 +179,8 @@ public final class LauncherBubble {
             kotlin.Result.box-impl(obj);
         }
         objectRef.element = null;
+        activeLabel = null;
+        activeWindowManager = null;
     }
 
     private static final void show$showLabel(android.content.Context context, int i, int i2, android.view.WindowManager.LayoutParams layoutParams, int i3, android.util.DisplayMetrics displayMetrics, kotlin.jvm.internal.Ref.ObjectRef<com.shilapi.xcertplay.LauncherBubble.BubbleLabel> objectRef, android.view.WindowManager windowManager, java.lang.String str) {
@@ -198,6 +203,8 @@ public final class LauncherBubble {
         }
         if (kotlin.Result.isSuccess-impl(obj)) {
             objectRef.element = bubbleLabel;
+            activeLabel = bubbleLabel;
+            activeWindowManager = windowManager;
         }
         java.lang.Throwable th2 = kotlin.Result.exceptionOrNull-impl(obj);
         if (th2 != null) {
@@ -211,6 +218,7 @@ public final class LauncherBubble {
             valueAnimator.cancel();
         }
         objectRef.element = null;
+        activeAnimator = null;
         bubbleView.setProgress(0.0f);
         show$hideLabel(objectRef2, windowManager);
     }
@@ -237,7 +245,8 @@ public final class LauncherBubble {
             @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
             public void onAnimationEnd(android.animation.Animator animation) {
                 kotlin.jvm.internal.Intrinsics.checkNotNullParameter(animation, "animation");
-                if (this.cancelled) {
+                com.shilapi.xcertplay.LauncherBubble.fpClearActiveAnimator();
+                if (this.cancelled || !com.shilapi.xcertplay.LauncherBubble.fpIsActiveBubble(bubbleView)) {
                     return;
                 }
                 booleanRef.element = true;
@@ -253,6 +262,7 @@ public final class LauncherBubble {
             }
         });
         objectRef.element = duration;
+        activeAnimator = duration;
         duration.start();
     }
 
@@ -317,6 +327,7 @@ public final class LauncherBubble {
     }
 
     public final void hide() {
+        fpClearActivePress();
         android.view.View view = root;
         if (view == null) {
             return;
@@ -337,6 +348,35 @@ public final class LauncherBubble {
             kotlin.Result.constructor-impl(kotlin.ResultKt.createFailure(th));
         }
         com.shilapi.xcertplay.DiagnosticLog.i(TAG, "bubble hidden");
+    }
+
+    public static final void fpClearActiveAnimator() {
+        activeAnimator = null;
+    }
+
+    public static final boolean fpIsActiveBubble(com.shilapi.xcertplay.LauncherBubble.BubbleView bubbleView) {
+        return root == bubbleView;
+    }
+
+    private static void fpClearActivePress() {
+        android.animation.ValueAnimator animator = activeAnimator;
+        activeAnimator = null;
+        if (animator != null) {
+            try {
+                animator.cancel();
+            } catch (Throwable ignored) {
+            }
+        }
+        com.shilapi.xcertplay.LauncherBubble.BubbleLabel label = activeLabel;
+        android.view.WindowManager wm = activeWindowManager;
+        activeLabel = null;
+        activeWindowManager = null;
+        if (label != null && wm != null) {
+            try {
+                wm.removeViewImmediate(label);
+            } catch (Throwable ignored) {
+            }
+        }
     }
 
     private final android.view.WindowManager.LayoutParams fpViewportParams(int i, int i2) {

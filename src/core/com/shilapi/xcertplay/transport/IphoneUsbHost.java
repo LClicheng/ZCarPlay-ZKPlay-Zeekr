@@ -951,7 +951,8 @@ public final class IphoneUsbHost {
     private final android.app.PendingIntent fpGrantQueuedAct() {
         android.content.Intent intent = new android.content.Intent(this.permissionAction).setPackage(this.appContext.getPackageName());
         kotlin.jvm.internal.Intrinsics.checkNotNullExpressionValue(intent, "setPackage(...)");
-        android.app.PendingIntent broadcast = android.app.PendingIntent.getBroadcast(this.appContext, 0, intent, 201326592);
+        int flags = (android.os.Build.VERSION.SDK_INT >= 31 ? android.app.PendingIntent.FLAG_MUTABLE : 0) | android.app.PendingIntent.FLAG_UPDATE_CURRENT;
+        android.app.PendingIntent broadcast = android.app.PendingIntent.getBroadcast(this.appContext, 0, intent, flags);
         kotlin.jvm.internal.Intrinsics.checkNotNullExpressionValue(broadcast, "getBroadcast(...)");
         return broadcast;
     }

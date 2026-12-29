@@ -44,7 +44,7 @@ public final class PhoneBluetoothReceiver extends android.content.BroadcastRecei
                     long jElapsedRealtime = android.os.SystemClock.elapsedRealtime();
                     long j = sharedPreferences.getLong("last_launch_elapsed", 0L);
                     if (!sharedPreferences.contains("last_launch_elapsed") || jElapsedRealtime < j || jElapsedRealtime - j >= 15000) {
-                        sharedPreferences.edit().putLong("last_launch_elapsed", jElapsedRealtime).commit();
+                        sharedPreferences.edit().putLong("last_launch_elapsed", jElapsedRealtime).apply();
                         com.shilapi.xcertplay.PhoneWakeDiagnostics.record$default(com.shilapi.xcertplay.PhoneWakeDiagnostics.INSTANCE, context, "matched", null, 4, null);
                         android.content.Intent intent2 = new android.content.Intent(context, (java.lang.Class<?>) com.shilapi.xcertplay.DiPlayActivity.class);
                         intent2.putExtra(EXTRA_AUTO_CONNECT, launchToken);

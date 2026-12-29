@@ -974,8 +974,15 @@ public final class FreePlayAnalytics {
                 || line.contains("Telemetry") || line.contains("Megaphone") || line.contains("BlindSpot")
                 || line.contains("SpatialDolby") || line.contains("AirPlay") || line.contains("CarPlay")
                 || line.contains("DiPlay") || line.contains("AndroidRuntime") || line.contains("System.err")
-                || line.contains("FATAL") || line.contains("Exception")) {
+                || line.contains("FATAL") || line.contains("Exception") || line.contains("TIMED_OUT")) {
             return true;
+        }
+        // 过滤高频车机 HAL 噪音（兼容 logcat -v time 带 PID 的标签格式），避免挤出近期诊断窗口
+        if ((line.contains("Choreographer") && line.contains("Frame time is"))
+                || line.contains("detachBuffer: slot ")
+                || line.contains("Codec2Client")
+                || line.contains("Adreno-GSL_RPC")) {
+            return false;
         }
         // 同时保留自有进程的 E/W 级别日志（time 格式形如 "12-28 14:06:49.514 E/Tag( 123): ..."）
         return line.contains(" E/") || line.contains(" W/") || line.contains(" F/");

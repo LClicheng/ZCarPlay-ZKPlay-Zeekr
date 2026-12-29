@@ -76,25 +76,31 @@ public final class CarPlayBackgroundSession {
 
     public final void stop(kotlin.jvm.functions.Function0<kotlin.Unit> completion) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(completion, "completion");
+        kotlin.jvm.functions.Function1<? super kotlin.jvm.functions.Function0<kotlin.Unit>, kotlin.Unit> function1;
         synchronized (this) {
             if (stopping) {
                 stopWaiters.add(completion);
                 return;
             }
-            kotlin.jvm.functions.Function1<? super kotlin.jvm.functions.Function0<kotlin.Unit>, kotlin.Unit> function1 = stopAction;
+            function1 = stopAction;
             if (function1 != null) {
                 stopping = true;
                 stopWaiters.add(completion);
             }
             kotlin.Unit unit = kotlin.Unit.INSTANCE;
-            if (function1 == null) {
-                completion.invoke();
-            } else {
+        }
+        if (function1 == null) {
+            completion.invoke();
+        } else {
+            try {
                 function1.invoke(new kotlin.jvm.functions.Function0() { // from class: com.shilapi.xcertplay.CarPlayBackgroundSession$$ExternalSyntheticLambda0
                     public final java.lang.Object invoke() {
                         return com.shilapi.xcertplay.CarPlayBackgroundSession.stop$lambda$5();
                     }
                 });
+            } catch (java.lang.Throwable th) {
+                com.shilapi.xcertplay.DiagnosticLog.w("DiPlaySession", "background session stop callback threw; releasing stop waiters", th);
+                stop$lambda$5();
             }
         }
     }

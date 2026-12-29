@@ -5,6 +5,7 @@ package com.shilapi.xcertplay.media;
 public final class SharedMapOutput implements java.lang.AutoCloseable {
     private android.opengl.EGLContext context;
     private final int[] dimensions;
+    private boolean eglInitialized;
     private final android.opengl.EGLDisplay display;
     private final kotlin.jvm.functions.Function1<java.lang.Throwable, kotlin.Unit> failed;
     private final android.os.Handler handler;
@@ -45,6 +46,7 @@ public final class SharedMapOutput implements java.lang.AutoCloseable {
         if (kotlin.jvm.internal.Intrinsics.areEqual(this.display, android.opengl.EGL14.EGL_NO_DISPLAY) || !android.opengl.EGL14.eglInitialize(this.display, null, 0, null, 0)) {
             throw new java.lang.IllegalStateException("Check failed.");
         }
+        this.eglInitialized = true;
         android.opengl.EGLConfig[] eGLConfigArr = new android.opengl.EGLConfig[1];
         if (!android.opengl.EGL14.eglChooseConfig(this.display, new int[]{12324, 8, 12323, 8, 12322, 8, 12352, 4, 12339, 4, 12344}, 0, eGLConfigArr, 0, 1, this.dimensions, 0) || this.dimensions[0] <= 0) {
             throw new java.lang.IllegalStateException("Check failed.");
@@ -143,6 +145,7 @@ public final class SharedMapOutput implements java.lang.AutoCloseable {
         android.opengl.GLES20.glGetShaderiv(iGlCreateShader, 35713, this.dimensions, 0);
         if (this.dimensions[0] == 0) {
             java.lang.String strGlGetShaderInfoLog = android.opengl.GLES20.glGetShaderInfoLog(iGlCreateShader);
+            android.opengl.GLES20.glDeleteShader(iGlCreateShader);
             kotlin.jvm.internal.Intrinsics.checkNotNullExpressionValue(strGlGetShaderInfoLog, "glGetShaderInfoLog(...)");
             throw new java.lang.IllegalStateException(strGlGetShaderInfoLog.toString());
         }
@@ -173,7 +176,7 @@ public final class SharedMapOutput implements java.lang.AutoCloseable {
         this.lastDrawNs = java.lang.System.nanoTime();
         int i = this.lastDrawNs - jNanoTime > 55000000 ? this.slowFrames + 1 : 0;
         this.slowFrames = i;
-        if (i >= 6) {
+        if (i >= 12) {
             throw new java.lang.IllegalStateException("map compositor slow".toString());
         }
     }
@@ -206,7 +209,12 @@ public final class SharedMapOutput implements java.lang.AutoCloseable {
         if (!kotlin.jvm.internal.Intrinsics.areEqual(this.context, android.opengl.EGL14.EGL_NO_CONTEXT)) {
             android.opengl.EGL14.eglDestroyContext(this.display, this.context);
         }
+        this.context = android.opengl.EGL14.EGL_NO_CONTEXT;
+        this.program = 0;
         android.opengl.EGL14.eglReleaseThread();
-        android.opengl.EGL14.eglTerminate(this.display);
+        if (this.eglInitialized) {
+            this.eglInitialized = false;
+            android.opengl.EGL14.eglTerminate(this.display);
+        }
     }
 }

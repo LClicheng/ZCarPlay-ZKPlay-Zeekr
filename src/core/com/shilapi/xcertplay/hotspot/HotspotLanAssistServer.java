@@ -560,6 +560,8 @@ public final class HotspotLanAssistServer {
                 kotlin.Result.Companion companion2 = kotlin.Result.Companion;
                 kotlin.Result.constructor-impl(kotlin.ResultKt.createFailure(th));
             }
+            this.openSockets.remove(socket);
+            return;
         }
         try {
             try {

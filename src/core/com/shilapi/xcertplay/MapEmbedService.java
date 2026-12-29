@@ -203,12 +203,14 @@ public final class MapEmbedService extends android.app.Service {
                 try {
                     kotlin.Result.Companion companion = kotlin.Result.Companion;
                     com.shilapi.xcertplay.MapEmbedService mapEmbedService = this;
-                    client.getBinder().linkToDeath(new android.os.IBinder.DeathRecipient() { // from class: com.shilapi.xcertplay.MapEmbedService$$ExternalSyntheticLambda0
+                    android.os.IBinder.DeathRecipient deathRecipient = new android.os.IBinder.DeathRecipient() { // from class: com.shilapi.xcertplay.MapEmbedService$$ExternalSyntheticLambda0
                         @Override // android.os.IBinder.DeathRecipient
                         public final void binderDied() {
                             com.shilapi.xcertplay.MapEmbedService.attach$lambda$9$lambda$8(this.f$0, client);
                         }
-                    }, 0);
+                    };
+                    client.getBinder().linkToDeath(deathRecipient, 0);
+                    embed.attachDeathRecipient(deathRecipient);
                     kotlin.Result.constructor-impl(kotlin.Unit.INSTANCE);
                 } catch (java.lang.Throwable th) {
                     kotlin.Result.Companion companion2 = kotlin.Result.Companion;
@@ -379,10 +381,28 @@ public final class MapEmbedService extends android.app.Service {
                 return;
             }
             this.released = true;
+            fpUnlinkDeath();
             com.shilapi.xcertplay.MapMirrors.INSTANCE.removeStreamListener(this.streamListener);
             com.shilapi.xcertplay.MapMirrors.INSTANCE.removeAspectListener(this.aspectListener);
             com.shilapi.xcertplay.MapMirrors.INSTANCE.set(this.key, (android.view.Surface) null);
             this.host.release();
+        }
+
+        private android.os.IBinder.DeathRecipient deathRecipient;
+
+        public final void attachDeathRecipient(android.os.IBinder.DeathRecipient recipient) {
+            this.deathRecipient = recipient;
+        }
+
+        private final void fpUnlinkDeath() {
+            android.os.IBinder.DeathRecipient recipient = this.deathRecipient;
+            this.deathRecipient = null;
+            if (recipient != null) {
+                try {
+                    this.client.getBinder().unlinkToDeath(recipient, 0);
+                } catch (Throwable ignored) {
+                }
+            }
         }
 
         public final void fpOpSharingDisabled() {

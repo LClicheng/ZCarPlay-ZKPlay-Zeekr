@@ -403,10 +403,7 @@ public final class CarPlayBonjour implements java.io.Closeable {
                             arrayList.add(thread2);
                             i = i2;
                         }
-                        java.util.Iterator it = arrayList.iterator();
-                        while (it.hasNext()) {
-                            ((java.lang.Thread) it.next()).join();
-                        }
+                        fpJoinRegThreads(arrayList, excArr);
                         java.lang.Exception exc = (java.lang.Exception) kotlin.collections.CollectionsKt.firstOrNull(kotlin.collections.ArraysKt.filterNotNull(excArr));
                         if (exc != null) {
                             throw exc;
@@ -1625,6 +1622,23 @@ public final class CarPlayBonjour implements java.io.Closeable {
         }
 
         private Companion() {
+        }
+    }
+
+    private static void fpJoinRegThreads(java.util.List<java.lang.Thread> threads, java.lang.Exception[] errors) throws java.lang.InterruptedException {
+        long deadline = java.lang.System.nanoTime() + 5_000_000_000L;
+        for (java.lang.Thread t : threads) {
+            long remMs = Math.max(1L, (deadline - java.lang.System.nanoTime()) / 1_000_000L);
+            t.join(remMs);
+            if (t.isAlive()) {
+                t.interrupt();
+                for (int i = 0; i < errors.length; i++) {
+                    if (errors[i] == null) {
+                        errors[i] = new java.net.SocketTimeoutException("mDNS registration timed out");
+                        break;
+                    }
+                }
+            }
         }
     }
 }

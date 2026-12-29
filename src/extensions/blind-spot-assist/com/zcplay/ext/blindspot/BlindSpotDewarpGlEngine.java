@@ -893,7 +893,7 @@ public final class BlindSpotDewarpGlEngine {
 
     public final void fpLaunchGlSess(final Object obj, int i, int i2) {
         Intrinsics.checkNotNullParameter(obj, "nativeWindow");
-        fpHaltGlSess(0L);
+        fpHaltGlSess(180L);
         this.viewportW = RangesKt.coerceAtLeast(i, 1);
         this.viewportH = RangesKt.coerceAtLeast(i2, 1);
         BlindSpotDewarpGlEngine blindSpotDewarpGlEngine = this.source;

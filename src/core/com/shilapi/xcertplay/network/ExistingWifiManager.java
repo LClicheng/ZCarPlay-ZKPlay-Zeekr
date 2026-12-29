@@ -419,7 +419,10 @@ public final class ExistingWifiManager implements com.shilapi.xcertplay.network.
         synchronized (this.lock) {
             this.closed = true;
             if (this.callbackRegistered) {
-                this.connectivity.unregisterNetworkCallback(this.callback);
+                try {
+                    this.connectivity.unregisterNetworkCallback(this.callback);
+                } catch (IllegalArgumentException ignored) {
+                }
                 this.callbackRegistered = false;
             }
             kotlin.Unit unit = kotlin.Unit.INSTANCE;

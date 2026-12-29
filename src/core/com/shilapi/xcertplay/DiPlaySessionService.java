@@ -24,9 +24,11 @@ public final class DiPlaySessionService extends android.app.Service {
             stopSelf();
             return 2;
         }
-        com.shilapi.xcertplay.modular.ModuleManagerHostBridge.INSTANCE.ensureLocalExtensionsLoaded(diPlaySessionService);
         if (android.os.Build.VERSION.SDK_INT >= 26) {
-            ((android.app.NotificationManager) getSystemService(android.app.NotificationManager.class)).createNotificationChannel(new android.app.NotificationChannel(CHANNEL, "CarPlay connection", 2));
+            android.app.NotificationManager nm = (android.app.NotificationManager) getSystemService(android.app.NotificationManager.class);
+            if (nm != null) {
+                nm.createNotificationChannel(new android.app.NotificationChannel(CHANNEL, "CarPlay connection", 2));
+            }
             priority = new android.app.Notification.Builder(diPlaySessionService, CHANNEL);
         } else {
             priority = new android.app.Notification.Builder(diPlaySessionService).setPriority(-1);
@@ -41,16 +43,45 @@ public final class DiPlaySessionService extends android.app.Service {
         }
         android.app.Notification notificationBuild = priority.setSmallIcon(com.shilapi.xcertplay.host.R.drawable.ic_diplay_notification).setContentTitle(com.freeplay.analytics.AnalyticsConfig.APP_DISPLAY_NAME).setContentText("CarPlay connection running").setContentIntent(activity).setOngoing(true).addAction(new android.app.Notification.Action.Builder((android.graphics.drawable.Icon) null, "Disconnect", service).build()).build();
         kotlin.jvm.internal.Intrinsics.checkNotNullExpressionValue(notificationBuild, "build(...)");
+        boolean fgOk;
         if (android.os.Build.VERSION.SDK_INT >= 29) {
             int i = (android.os.Build.VERSION.SDK_INT < 30 || checkSelfPermission("android.permission.RECORD_AUDIO") != 0) ? 18 : 146;
             if (com.shilapi.xcertplay.media.VehicleTelemetryPluginManager.INSTANCE.isInstalled(diPlaySessionService) && com.shilapi.xcertplay.AirPlayPersistence.INSTANCE.fpPullGeoReportingEnabled(diPlaySessionService) && checkSelfPermission("android.permission.ACCESS_FINE_LOCATION") == 0) {
                 i |= 8;
             }
-            startForeground(1, notificationBuild, i);
+            fgOk = fpStartForegroundSafe(1, notificationBuild, i);
         } else {
-            startForeground(1, notificationBuild);
+            fgOk = fpStartForegroundSafe(1, notificationBuild, 0);
         }
+        if (!fgOk) {
+            stopSelf();
+            return 2;
+        }
+        com.shilapi.xcertplay.modular.ModuleManagerHostBridge.INSTANCE.ensureLocalExtensionsLoaded(diPlaySessionService);
         return 2;
+    }
+
+    private boolean fpStartForegroundSafe(int id, android.app.Notification notification, int fgType) {
+        if (android.os.Build.VERSION.SDK_INT >= 29 && fgType != 0) {
+            try {
+                startForeground(id, notification, fgType);
+                return true;
+            } catch (Throwable th) {
+                com.shilapi.xcertplay.DiagnosticLog.w("ZCarPlay-Session", "startForeground(full) failed: " + th.getMessage());
+                try {
+                    startForeground(id, notification, 2);
+                    return true;
+                } catch (Throwable ignored) {
+                }
+            }
+        }
+        try {
+            startForeground(id, notification);
+            return true;
+        } catch (Throwable th) {
+            com.shilapi.xcertplay.DiagnosticLog.w("ZCarPlay-Session", "startForeground failed: " + th.getMessage());
+            return false;
+        }
     }
 
     @Override // android.app.Service

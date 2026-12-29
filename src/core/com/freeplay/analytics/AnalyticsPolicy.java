@@ -43,7 +43,17 @@ public final class AnalyticsPolicy {
     private static final Pattern BEARER_PATTERN = Pattern.compile("(?i)(Bearer\\s+)[A-Za-z0-9._~+/=-]{4,}");
     private static final Pattern HEADER_COOKIE_PATTERN = Pattern.compile("(?i)((?:Cookie|Set-Cookie|Authorization)\\s*[:=]\\s*)([^\\r\\n;,]{4,})");
     private static final Pattern KV_SECRET_PATTERN = Pattern.compile(
-            "(?i)((?:\"?(?:password|passwd|pwd|token|access_token|refresh_token|secret|api_key|apikey)\"?\\s*[:=]\\s*\"?))([^\\s\"',;&}\\]]{2,})");
+            "(?i)(\"?(?:password|passwd|pwd|psk|passphrase|wifi_password|token|access_token|refresh_token|secret|client_secret|api_key|apikey|x-api-key|auth_code|private_key|session_id)\"?\\s*[:=]\\s*)(?:\"[^\"\\r\\n]+\"|'[^'\\r\\n]+'|[^\\s\"',;&}\\]]{2,})");
+    private static final Pattern NAME_KV_PATTERN = Pattern.compile(
+            "(?i)(\"?(?:phone|device|peer|host)name\"?\\s*[:=]\\s*)(?:\"[^\"\\r\\n]{1,64}\"|'[^'\\r\\n]{1,64}'|[^\\s\"',;&}\\]]{1,64})");
+    private static final Pattern MAC_PATTERN = Pattern.compile(
+            "(?i)(?<![0-9a-f])(?:[0-9a-f]{2}:){5}[0-9a-f]{2}(?![0-9a-f])");
+    private static final Pattern IPV4_INLINE_PATTERN = Pattern.compile(
+            "(?<![0-9.])(?:(?:25[0-5]|2[0-4]\\d|1\\d\\d|[1-9]?\\d)\\.){3}(?:25[0-5]|2[0-4]\\d|1\\d\\d|[1-9]?\\d)(?![0-9.])");
+    private static final Pattern IPV6_INLINE_PATTERN = Pattern.compile(
+            "(?i)(?<![0-9a-z_:])(?:(?:[0-9a-f]{1,4}:){7}[0-9a-f]{1,4}|(?:fe80|fc[0-9a-f]{2}|fd[0-9a-f]{2}):(?:[0-9a-f]{0,4}:){0,6}[0-9a-f]{0,4}(?:%[a-z0-9_.-]+)?|(?:[0-9a-f]{1,4}:){2,6}:[0-9a-f]{0,4}(?::[0-9a-f]{1,4}){0,4}(?:%[a-z0-9_.-]+)?|(?=[0-9a-f:]*\\d)[0-9a-f]{1,4}::[0-9a-f]{1,4}(?::[0-9a-f]{1,4}){0,4}(?:%[a-z0-9_.-]+)?|::(?:[0-9a-f]{1,4}:){1,6}[0-9a-f]{1,4})(?![0-9a-z_:])");
+    private static final Pattern VIN_INLINE_PATTERN = Pattern.compile(
+            "(?<![A-Za-z0-9_])(?=[A-HJ-NPR-Z0-9]*\\d)(?=[A-HJ-NPR-Z0-9]*[A-HJ-NPR-Z])[A-HJ-NPR-Z0-9]{17}(?![A-Za-z0-9_])");
 
     private AnalyticsPolicy() {
     }
@@ -479,7 +489,7 @@ public final class AnalyticsPolicy {
         return clean.isEmpty() ? fallback : clean;
     }
 
-    /** 清理日志和错误文本中的密钥、鉴权令牌、口令、Cookie、手机号与邮箱等敏感信息。 */
+    /** 清理日志和错误文本中的密钥、鉴权令牌、口令、Cookie、手机号、邮箱、MAC、IP、VIN 与设备名等敏感信息。 */
     public static String fpScrubSensitive(String text, String secretKey) {
         if (text == null || text.isEmpty()) {
             return "";
@@ -491,6 +501,11 @@ public final class AnalyticsPolicy {
         out = BEARER_PATTERN.matcher(out).replaceAll("$1<REDACTED_TOKEN>");
         out = HEADER_COOKIE_PATTERN.matcher(out).replaceAll("$1<REDACTED_SECRET>");
         out = KV_SECRET_PATTERN.matcher(out).replaceAll("$1<REDACTED_SECRET>");
+        out = NAME_KV_PATTERN.matcher(out).replaceAll("$1<REDACTED_NAME>");
+        out = MAC_PATTERN.matcher(out).replaceAll("<REDACTED_MAC>");
+        out = IPV6_INLINE_PATTERN.matcher(out).replaceAll("<REDACTED_IP>");
+        out = IPV4_INLINE_PATTERN.matcher(out).replaceAll("<REDACTED_IP>");
+        out = VIN_INLINE_PATTERN.matcher(out).replaceAll("<REDACTED_VIN>");
         out = PHONE_PATTERN.matcher(out).replaceAll("<REDACTED_PHONE>");
         out = EMAIL_PATTERN.matcher(out).replaceAll("<REDACTED_EMAIL>");
         return out;

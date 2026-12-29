@@ -1,5 +1,28 @@
 # Changelog
 
+## v1.0.8 (`versionCode = 10008`)
+
+### 四路深度体检与实车线上日志修复（稳定性 / 编解码内存 / 脱敏合规）
+- **USB 权限授权与本地 ADB 恢复加固（`zcplay-core 1323`）**：
+  - 修复 `IphoneUsbHost` 与 `Ch341UsbHost` 申请 USB 权限时误用 `PendingIntent.FLAG_IMMUTABLE`（`0x0C000000`）的问题，Android 12+ 改为 `FLAG_MUTABLE | FLAG_UPDATE_CURRENT`（低版本 `FLAG_UPDATE_CURRENT`），消除拒绝授权后空转轮询 120 秒与 CH341 授权广播丢失；
+  - `CarPlayController.pollIphonePermission$check$1` 为主线程 `UsbManager.hasPermission()` 轮询补齐异常捕获并走 `fail$default` 收口，防止热拔插或定制 ROM 异常导致主线程闪退；
+  - 区分瞬态 `ADB_UNAVAILABLE` 与 `UNSUPPORTED`，车机冷启动/休眠唤醒瞬间 `adbd` 未就绪不再永久禁用整个进程生命周期的本地 ADB USB 自动授权。
+- **视频离屏缓冲回收与 EGL / Binder / 浮窗稳定性加固（`zcplay-video 1320`、`zcplay-core 1323`、`ext-blind-spot 10024`）**：
+  - `VideoDecoder` 的 `outputSurface` 与 `parking` 标记为 `volatile`，并在切回真实前台渲染面后立即关闭释放 `ParkingOutput`（`ImageReader(w, h, 34, 3)` 及后台 `HandlerThread`），直接应对实车线上日志暴露的 `ImageReader dequeueBuffer,TIMED_OUT` 与 Native PSS 冲高；
+  - `SharedMapOutput` 增加 `eglInitialized` 标记避免未初始化成功时误调 `eglTerminate(DEFAULT_DISPLAY)`，在 shader 编译失败分支释放句柄，并将连续慢帧降级阈值从 6 帧放宽至 12 帧以减少多屏瞬间抖动导致整会话永久停用共享渲染；
+  - `BlindSpotDewarpGlEngine.fpLaunchGlSess()` 将异步 `fpHaltGlSess(0L)` 改为有界等待 `fpHaltGlSess(180L)`，避免快速重建表面时旧线程尚未销毁 EGLSurface 触发 `EGL_BAD_ALLOC`；
+  - `MapEmbedService` 保存并配对在 `Embed.release()` 中执行 `unlinkToDeath`，防止桌面地图反复重连泄漏 `DeathRecipient`；
+  - `LauncherBubble.hide()` 主动取消长按动画并移除残留 `BubbleLabel` 浮窗，同时在动画结束回调校验当前活跃气泡避免误翻转锁定状态。
+- **前台服务、mDNS 超时与连接/广播健壮性修复**：
+  - `DiPlaySessionService.onStartCommand()` 将 `startForeground()` 提前至 `ensureLocalExtensionsLoaded()` 之前并补充 `NotificationManager` 判空与三级安全回退（全量类型 → `mediaPlayback` → 2 参传统启动），避免冷启动扩展加载挤压 5 秒前台契约或引发未捕获崩溃；
+  - `CarPlayBackgroundSession.stop()` 捕获回调异常并确保复位 `stopping`、唤醒全部 `stopWaiters`；
+  - `CarPlayBonjour.start()` 为多网卡注册线程增加 5 秒有界总超时并中断超时线程，`CarPlayController.fpRunRadio()` 为 `carplay-bonjour-start` 增加 6 秒有界 `join`；
+  - `HotspotLanAssistServer.handleClient()` 在已关闭分支移除并直接返回；`ExistingWifiManager.close()` 捕获 `IllegalArgumentException`；`PhoneBluetoothReceiver.onReceive()` 改用异步 `apply()`。
+- **诊断脱敏增强、日志降噪与最小权限收敛**：
+  - `AnalyticsPolicy.fpScrubSensitive()` 新增 MAC/BSSID、IPv4/IPv6（含单段前缀压缩地址）、VIN、双/单引号含空格且不限长度 `psk`/`passphrase`/`wifi_password`/`x-api-key`/`auth_code`/`private_key`/`client_secret`/`session_id` 及 `phoneName`/`deviceName`/`peerName`/`hostName`（含 JSON 格式）脱敏，并通过新增 JVM 单测验证（`AnalyticsPolicyTests` 共 118 项断言）；
+  - `FreePlayAnalytics.fpIsRelevantLogcatLine()` 保留 `TIMED_OUT`/异常/业务标签，过滤 `Choreographer` `Frame time is`（兼容 `logcat -v time` 带 PID 格式）、`detachBuffer: slot `、`Codec2Client`、`Adreno-GSL_RPC` 高频噪音，防止关键上下文被挤出窗口；
+  - `AndroidManifest.xml` 移除未引用的 `android.car.permission.CONTROL_CAR_CLIMATE` 并为 `READ_EXTERNAL_STORAGE` 补齐 `maxSdkVersion="32"`，同步更新 `README.md` 诊断采集说明。
+
 ## v1.0.7 (`versionCode = 10007`)
 
 ### 基于 v1.0.6 极氪 007GT 实车线上日志的流媒体后视镜前台服务崩溃修复

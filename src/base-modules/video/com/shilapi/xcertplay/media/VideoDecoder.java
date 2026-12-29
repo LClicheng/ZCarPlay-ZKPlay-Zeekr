@@ -103,11 +103,11 @@ public final class VideoDecoder implements Closeable {
     private int operatingRate;
     private volatile Exception outputFailure;
     private final Object outputLock;
-    private Surface outputSurface;
+    private volatile Surface outputSurface;
     private final Thread outputThread;
     private final FramePacer pacer;
     private final PacingDelay pacingDelay;
-    private ParkingOutput parking;
+    private volatile ParkingOutput parking;
     private final Function0<Unit> pluginRegistryListener;
     private final boolean preferSoftwareHevcDecoder;
     private final VideoDecodeQueue queue;
@@ -1993,12 +1993,14 @@ public final class VideoDecoder implements Closeable {
                         Result.Companion companion4 = Result.Companion;
                         Result.constructor-impl(ResultKt.createFailure(th2));
                     }
+                    fpCloseParkingIfUnused();
                     return;
                 } catch (Exception e) {
                     DiagnosticLog.w(TAG, "video decoder output surface update failed; reconfiguring", e);
                 }
             }
             releaseDecoder();
+            fpCloseParkingIfUnused();
             this.queue.fpDiscardActiveChain();
             this.referenceChain.reset();
             VideoJob.Config config = this.lastConfig;
@@ -2006,6 +2008,22 @@ public final class VideoDecoder implements Closeable {
                 fpConfigureUnpacker(config);
             }
             Unit unit = Unit.INSTANCE;
+        }
+    }
+
+    private final void fpCloseParkingIfUnused() {
+        ParkingOutput current = this.parking;
+        if (current == null) {
+            return;
+        }
+        Surface target = this.outputSurface;
+        if (target != null && target != current.getSurface()) {
+            this.parking = null;
+            try {
+                current.close();
+            } catch (Throwable th) {
+                DiagnosticLog.w(TAG, "parking output close failed", th);
+            }
         }
     }
 
