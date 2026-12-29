@@ -19,20 +19,17 @@
   </p>
 
   <p>
-    <a href="https://github.com/oox0241-sketch/ZCarPlay-ZKPlay-Zeekr/stargazers">
-      <img src="https://img.shields.io/github/stars/oox0241-sketch/ZCarPlay-ZKPlay-Zeekr?style=flat-square&logo=github&label=Stars" alt="GitHub Stars" />
+    <a href="https://gitlab.com/oox0241/ZCarPlay-ZKPlay-Zeekr/-/starrers">
+      <img src="https://img.shields.io/gitlab/stars/oox0241/ZCarPlay-ZKPlay-Zeekr?style=flat-square&logo=gitlab&label=Stars" alt="GitLab Stars" />
     </a>
-    <a href="https://github.com/oox0241-sketch/ZCarPlay-ZKPlay-Zeekr/network/members">
-      <img src="https://img.shields.io/github/forks/oox0241-sketch/ZCarPlay-ZKPlay-Zeekr?style=flat-square&logo=github&label=Forks" alt="GitHub Forks" />
+    <a href="https://gitlab.com/oox0241/ZCarPlay-ZKPlay-Zeekr/-/forks">
+      <img src="https://img.shields.io/gitlab/forks/oox0241/ZCarPlay-ZKPlay-Zeekr?style=flat-square&logo=gitlab&label=Forks" alt="GitLab Forks" />
     </a>
-    <a href="https://github.com/oox0241-sketch/ZCarPlay-ZKPlay-Zeekr/releases">
-      <img src="https://img.shields.io/github/downloads/oox0241-sketch/ZCarPlay-ZKPlay-Zeekr/total?style=flat-square&logo=github&label=Downloads&color=16A34A" alt="GitHub Downloads" />
+    <a href="https://gitlab.com/oox0241/ZCarPlay-ZKPlay-Zeekr/-/tags">
+      <img src="https://img.shields.io/gitlab/v/tag/oox0241/ZCarPlay-ZKPlay-Zeekr?style=flat-square&logo=gitlab&label=Version&color=16A34A" alt="Latest Tag" />
     </a>
-    <a href="https://github.com/oox0241-sketch/ZCarPlay-ZKPlay-Zeekr/releases/latest">
-      <img src="https://img.shields.io/github/v/release/oox0241-sketch/ZCarPlay-ZKPlay-Zeekr?style=flat-square&label=Release" alt="Latest Release" />
-    </a>
-    <a href="https://github.com/oox0241-sketch/ZCarPlay-ZKPlay-Zeekr/commits">
-      <img src="https://img.shields.io/github/last-commit/oox0241-sketch/ZCarPlay-ZKPlay-Zeekr?style=flat-square&label=Last%20Commit" alt="Last Commit" />
+    <a href="https://gitlab.com/oox0241/ZCarPlay-ZKPlay-Zeekr/-/commits/main">
+      <img src="https://img.shields.io/gitlab/last-commit/oox0241/ZCarPlay-ZKPlay-Zeekr?style=flat-square&label=Last%20Commit" alt="Last Commit" />
     </a>
   </p>
 
@@ -41,12 +38,12 @@
       <img src="https://img.shields.io/badge/%E5%AE%98%E6%96%B9%E7%BD%91%E7%AB%99%20%C2%B7%20CDN%20%E6%9E%81%E9%80%9F%E4%B8%8B%E8%BD%BD-zeekrplay.cyou-0D9488?style=for-the-badge&logo=cloudflare&logoColor=white" alt="官方网站 CDN 极速下载" />
     </a>
     &nbsp;
-    <a href="https://github.com/oox0241-sketch/ZCarPlay-ZKPlay-Zeekr/releases/latest/download/ZCarPlay-v1.0.4.apk">
-      <img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20GitHub%20%E7%9B%B4%E9%93%BE%E4%B8%8B%E8%BD%BD-ZCarPlay%20v1.0.4-16A34A?style=for-the-badge&logo=android&logoColor=white" alt="直接下载最新 APK" />
+    <a href="https://zeekrplay.cyou/downloads/ZCarPlay-v1.0.4.apk">
+      <img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20CDN%20%E7%9B%B4%E9%93%BE%E4%B8%8B%E8%BD%BD-ZCarPlay%20v1.0.4-16A34A?style=for-the-badge&logo=android&logoColor=white" alt="直接下载最新 APK" />
     </a>
     &nbsp;
-    <a href="https://github.com/oox0241-sketch/ZCarPlay-ZKPlay-Zeekr/releases/latest">
-      <img src="https://img.shields.io/badge/%E6%9F%A5%E7%9C%8B%20Release%20%E5%8F%91%E5%B8%83%E9%A1%B5-Latest-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="查看 Release 发布页" />
+    <a href="https://gitlab.com/oox0241/ZCarPlay-ZKPlay-Zeekr/-/raw/main/ZCarPlay-v1.0.4.apk?inline=false">
+      <img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20GitLab%20%E5%A4%87%E7%94%A8%E4%B8%8B%E8%BD%BD-v1.0.4-2563EB?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab 备用直链下载" />
     </a>
   </p>
 
@@ -137,8 +134,8 @@
 ### 第一步：获取安装包
 
 - **官方网站（推荐，含全球 CDN 加速）**：👉 [**https://zeekrplay.cyou**](https://zeekrplay.cyou/)（直链下载：[`ZCarPlay-v1.0.4.apk`](https://zeekrplay.cyou/downloads/ZCarPlay-v1.0.4.apk)）
-- **GitHub Release 一键直链下载**：👉 [**点击直接下载 `ZCarPlay-v1.0.4.apk`**](https://github.com/oox0241-sketch/ZCarPlay-ZKPlay-Zeekr/releases/latest/download/ZCarPlay-v1.0.4.apk)
-- **查看发布版本与更新说明**：前往本仓库 [**Releases 最新版本页**](https://github.com/oox0241-sketch/ZCarPlay-ZKPlay-Zeekr/releases/latest)（或直接使用仓库根目录的 [`ZCarPlay-v1.0.4.apk`](./ZCarPlay-v1.0.4.apk)）
+- **GitLab 备用一键直链下载**：👉 [**点击直接下载 `ZCarPlay-v1.0.4.apk`**](https://gitlab.com/oox0241/ZCarPlay-ZKPlay-Zeekr/-/raw/main/ZCarPlay-v1.0.4.apk?inline=false)
+- **查看发布版本与标签记录**：前往本仓库 [**Tags / 版本发布页**](https://gitlab.com/oox0241/ZCarPlay-ZKPlay-Zeekr/-/tags)（或直接使用仓库根目录的 [`ZCarPlay-v1.0.4.apk`](./ZCarPlay-v1.0.4.apk)）
 
 > 💡 后续有新版本发布时，应用内会提示前往官方网站 **[https://zeekrplay.cyou](https://zeekrplay.cyou/)** 获取最新安装包（不在应用内静默下载或强制安装）。
 
