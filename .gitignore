@@ -1,0 +1,24 @@
+# macOS / OS
+.DS_Store
+._*
+Thumbs.db
+
+# IDE / Editors
+.idea/
+.vscode/
+*.iml
+
+# Build outputs & temp files
+build/
+out/
+dist/
+*.idsig
+*.log
+*.tmp
+
+# Signing keys & local secrets (never commit!)
+*.keystore
+*.jks
+*.pk8
+*.p12
+local.properties

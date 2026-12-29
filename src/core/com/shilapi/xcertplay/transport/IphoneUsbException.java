@@ -1,0 +1,70 @@
+package com.shilapi.xcertplay.transport;
+
+/* JADX INFO: compiled from: IphoneUsbHost.kt */
+@kotlin.Metadata(d1 = {"\u0000*\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\u0003\n\u0002\b\u0006\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\b6\u0018\u00002\u00020\u0001:\u0004\b\t\n\u000bB\u001d\b\u0004\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\n\b\u0002\u0010\u0004\u001a\u0004\u0018\u00010\u0005¢\u0006\u0004\b\u0006\u0010\u0007\u0082\u0001\u0004\f\r\u000e\u000f¨\u0006\u0010"}, d2 = {"Lcom/shilapi/xcertplay/transport/IphoneUsbException;", "Ljava/io/IOException;", "message", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "cause", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Ljava/lang/String;Ljava/lang/Throwable;)V", "PermissionDenied", "DeviceUnavailable", "TimedOut", "Protocol", "Lcom/shilapi/xcertplay/transport/IphoneUsbException$DeviceUnavailable;", "Lcom/shilapi/xcertplay/transport/IphoneUsbException$PermissionDenied;", "Lcom/shilapi/xcertplay/transport/IphoneUsbException$Protocol;", "Lcom/shilapi/xcertplay/transport/IphoneUsbException$TimedOut;", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
+public abstract class IphoneUsbException extends java.io.IOException {
+    public /* synthetic */ IphoneUsbException(java.lang.String str, java.lang.Throwable th, kotlin.jvm.internal.DefaultConstructorMarker defaultConstructorMarker) {
+        this(str, th);
+    }
+
+    /* JADX INFO: compiled from: IphoneUsbHost.kt */
+    @kotlin.Metadata(d1 = {"\u0000\u0018\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\u0003\n\u0002\b\u0003\u0018\u00002\u00020\u0001B\u001b\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\n\b\u0002\u0010\u0004\u001a\u0004\u0018\u00010\u0005¢\u0006\u0004\b\u0006\u0010\u0007¨\u0006\b"}, d2 = {"Lcom/shilapi/xcertplay/transport/IphoneUsbException$PermissionDenied;", "Lcom/shilapi/xcertplay/transport/IphoneUsbException;", "message", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "cause", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Ljava/lang/String;Ljava/lang/Throwable;)V", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
+    public static final class PermissionDenied extends com.shilapi.xcertplay.transport.IphoneUsbException {
+        /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+        public PermissionDenied(java.lang.String str, java.lang.Throwable th) {
+            super(str, th, null);
+            kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, "message");
+        }
+
+        public /* synthetic */ PermissionDenied(java.lang.String str, java.lang.Throwable th, int i, kotlin.jvm.internal.DefaultConstructorMarker defaultConstructorMarker) {
+            this(str, (i & 2) != 0 ? null : th);
+        }
+    }
+
+    private IphoneUsbException(java.lang.String str, java.lang.Throwable th) {
+        super(str, th);
+    }
+
+    public /* synthetic */ IphoneUsbException(java.lang.String str, java.lang.Throwable th, int i, kotlin.jvm.internal.DefaultConstructorMarker defaultConstructorMarker) {
+        this(str, (i & 2) != 0 ? null : th, null);
+    }
+
+    /* JADX INFO: compiled from: IphoneUsbHost.kt */
+    @kotlin.Metadata(d1 = {"\u0000\u0018\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\u0003\n\u0002\b\u0003\u0018\u00002\u00020\u0001B\u001b\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\n\b\u0002\u0010\u0004\u001a\u0004\u0018\u00010\u0005¢\u0006\u0004\b\u0006\u0010\u0007¨\u0006\b"}, d2 = {"Lcom/shilapi/xcertplay/transport/IphoneUsbException$DeviceUnavailable;", "Lcom/shilapi/xcertplay/transport/IphoneUsbException;", "message", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "cause", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Ljava/lang/String;Ljava/lang/Throwable;)V", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
+    public static final class DeviceUnavailable extends com.shilapi.xcertplay.transport.IphoneUsbException {
+        /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+        public DeviceUnavailable(java.lang.String str, java.lang.Throwable th) {
+            super(str, th, null);
+            kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, "message");
+        }
+
+        public /* synthetic */ DeviceUnavailable(java.lang.String str, java.lang.Throwable th, int i, kotlin.jvm.internal.DefaultConstructorMarker defaultConstructorMarker) {
+            this(str, (i & 2) != 0 ? null : th);
+        }
+    }
+
+    /* JADX INFO: compiled from: IphoneUsbHost.kt */
+    @kotlin.Metadata(d1 = {"\u0000\u0018\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\u0003\n\u0002\b\u0003\u0018\u00002\u00020\u0001B\u001b\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\n\b\u0002\u0010\u0004\u001a\u0004\u0018\u00010\u0005¢\u0006\u0004\b\u0006\u0010\u0007¨\u0006\b"}, d2 = {"Lcom/shilapi/xcertplay/transport/IphoneUsbException$TimedOut;", "Lcom/shilapi/xcertplay/transport/IphoneUsbException;", "message", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "cause", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Ljava/lang/String;Ljava/lang/Throwable;)V", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
+    public static final class TimedOut extends com.shilapi.xcertplay.transport.IphoneUsbException {
+        /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+        public TimedOut(java.lang.String str, java.lang.Throwable th) {
+            super(str, th, null);
+            kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, "message");
+        }
+
+        public /* synthetic */ TimedOut(java.lang.String str, java.lang.Throwable th, int i, kotlin.jvm.internal.DefaultConstructorMarker defaultConstructorMarker) {
+            this(str, (i & 2) != 0 ? null : th);
+        }
+    }
+
+    /* JADX INFO: compiled from: IphoneUsbHost.kt */
+    @kotlin.Metadata(d1 = {"\u0000\u0012\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0002\b\u0003\u0018\u00002\u00020\u0001B\u000f\u0012\u0006\u0010\u0002\u001a\u00020\u0003¢\u0006\u0004\b\u0004\u0010\u0005¨\u0006\u0006"}, d2 = {"Lcom/shilapi/xcertplay/transport/IphoneUsbException$Protocol;", "Lcom/shilapi/xcertplay/transport/IphoneUsbException;", "message", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Ljava/lang/String;)V", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
+    public static final class Protocol extends com.shilapi.xcertplay.transport.IphoneUsbException {
+        /* JADX WARN: Illegal instructions before constructor call */
+        public Protocol(java.lang.String str) {
+            kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, "message");
+            java.lang.Throwable th = null;
+            super(str, th, 2, th);
+        }
+    }
+}

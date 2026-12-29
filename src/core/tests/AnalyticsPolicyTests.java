@@ -1,0 +1,226 @@
+import com.freeplay.analytics.AnalyticsConfig;
+import com.freeplay.analytics.AnalyticsPolicy;
+import org.json.JSONArray;
+import org.json.JSONObject;
+
+import java.nio.charset.StandardCharsets;
+import java.util.Arrays;
+import java.util.Collections;
+import java.util.HashMap;
+import java.util.Map;
+
+/**
+ * FreePlay 埋点与诊断上报策略 JVM 单元测试（纯离线执行，无 Android 运行时依赖）。
+ */
+public final class AnalyticsPolicyTests {
+    private static int passed = 0;
+
+    private static void check(boolean cond, String msg) {
+        if (!cond) {
+            throw new AssertionError("断言失败：" + msg);
+        }
+        passed++;
+    }
+
+    private static void checkEq(Object expected, Object actual, String msg) {
+        if (expected == null ? actual != null : !expected.equals(actual)) {
+            throw new AssertionError("断言失败：" + msg + " | expected=" + expected + ", actual=" + actual);
+        }
+        passed++;
+    }
+
+    public static void main(String[] args) throws Exception {
+        // 1. 源码占位配置安全校验（绝不含硬编码密钥）
+        check(!AnalyticsConfig.fpIsEnabled(), "源码占位配置默认必须关闭，不得包含真实密钥");
+        checkEq("freeplay", AnalyticsConfig.APP_ID, "app_id 应为 freeplay");
+        checkEq("X-Api-Key", AnalyticsConfig.API_KEY_HEADER, "默认鉴权头应为 X-Api-Key");
+
+        // 2. HTTPS 域名校验（拒绝明文 HTTP、IPv4/IPv6、localhost）
+        check(AnalyticsPolicy.fpIsValidHttpsDomain("https://telemetry.example.com/v1/telemetry"), "合法 HTTPS 域名应放行");
+        check(!AnalyticsPolicy.fpIsValidHttpsDomain("http://telemetry.example.com/v1/telemetry"), "明文 HTTP 必须拒绝");
+        check(!AnalyticsPolicy.fpIsValidHttpsDomain("https://198.51.100.10/v1/telemetry"), "直连 IPv4 必须拒绝");
+        check(!AnalyticsPolicy.fpIsValidHttpsDomain("https://[::1]/v1/telemetry"), "IPv6 地址必须拒绝");
+        check(!AnalyticsPolicy.fpIsValidHttpsDomain("https://localhost/v1/telemetry"), "localhost 必须拒绝");
+        check(!AnalyticsPolicy.fpIsValidHttpsDomain(""), "空地址必须拒绝");
+
+        // 3. 非 AOSP 稳定 vehicle_id 优先级与降级校验
+        String[] byVin = AnalyticsPolicy.fpResolveVehicleId("L6T79Z12345678901", "IHU999", "a1b2c3d4e5f60708", "inst01");
+        check(byVin[0].startsWith("CAR-") && byVin[0].length() == 16, "VIN 生成 vehicle_id 格式正确");
+        checkEq("vin", byVin[1], "有 VIN 时来源应为 vin");
+
+        String[] byAid = AnalyticsPolicy.fpResolveVehicleId("unknown", "", "a1b2c3d4e5f60708", "inst01");
+        check(byAid[0].startsWith("CAR-") && byAid[0].length() == 16, "ANDROID_ID 降级 vehicle_id 格式正确");
+        checkEq("android_id", byAid[1], "无 VIN/IHU 时平滑降级为 android_id");
+
+        String[] byInst = AnalyticsPolicy.fpResolveVehicleId("", "", "9774d56d682e549c", "inst_abcd1234");
+        check(byInst[0].startsWith("CAR-") && byInst[0].length() == 16, "占位 ANDROID_ID 降级为 install_id");
+        checkEq("install_id", byInst[1], "占位 ANDROID_ID 来源应降级为 install_id");
+
+        // 4. 极氪车型与芯片平台归一化
+        checkEq("极氪001", AnalyticsPolicy.fpMapZeekrModel("DC1E-A2-BASE", "DHU7A", ""), "DC1E 映射极氪001");
+        checkEq("极氪7X", AnalyticsPolicy.fpMapZeekrModel("CX1E", "", ""), "CX1E 映射极氪7X");
+        checkEq("SA8295P", AnalyticsPolicy.fpNormalizeSocPlatform("msmnile_gvmq", "DC1E-A2-BASE", "DHU7A", "aptiv", "zeekr_dhu", 32), "8295 虚拟化 msmnile 正确归一化");
+        checkEq("极氪001 (DC1E-A2-BASE) [SA8295P]",
+                AnalyticsPolicy.fpBuildDisplayLabel("DC1E-A2-BASE", "DHU7A", "Zeekr DHU", "SA8295P", ""),
+                "车型展示名格式正确");
+
+        // 5. 队列优先级、退避、过期与节流
+        checkEq(3, AnalyticsPolicy.fpEventPriority("crash"), "崩溃优先级最高为 3");
+        checkEq(2, AnalyticsPolicy.fpEventPriority("carplay_error"), "报错优先级为 2");
+        checkEq(1, AnalyticsPolicy.fpEventPriority("startup_baseline"), "基线优先级为 1");
+        checkEq(15_000L, AnalyticsPolicy.fpComputeBackoffMs(1), "第 1 次失败退避 15s");
+        checkEq(900_000L, AnalyticsPolicy.fpComputeBackoffMs(9), "退避封顶 15m");
+        check(AnalyticsPolicy.fpIsRecordExpired(1000L, 10, 2000L), "达到最大重试次数应判定过期");
+        check(!AnalyticsPolicy.fpIsRecordExpired(1000L, 1, 2000L), "未超重试与 TTL 不应过期");
+
+        Map<String, Long> hist = new HashMap<String, Long>();
+        check(!AnalyticsPolicy.fpShouldThrottle("err:1", 10_000L, 60_000L, hist), "首次事件不应被节流");
+        check(AnalyticsPolicy.fpShouldThrottle("err:1", 20_000L, 60_000L, hist), "窗口内重复事件应节流");
+        check(!AnalyticsPolicy.fpShouldThrottle("err:1", 80_000L, 60_000L, hist), "超过窗口后应放行");
+
+        // 6. 敏感信息脱敏与 UTF-8 安全裁剪
+        String scrubbed = AnalyticsPolicy.fpScrubSensitive(
+                "key=secret_token_123456 phone=13800138000 mail=test@example.com "
+                        + "Authorization: Bearer demo_jwt_9988 password=myPass123 \"token\":\"tok_abc\" Cookie: sid=xyz123",
+                "secret_token_123456");
+        check(!scrubbed.contains("secret_token_123456"), "密钥必须被脱敏");
+        check(!scrubbed.contains("13800138000"), "手机号必须被脱敏");
+        check(!scrubbed.contains("test@example.com"), "邮箱必须被脱敏");
+        check(!scrubbed.contains("demo_jwt_9988"), "Bearer 令牌必须被脱敏");
+        check(!scrubbed.contains("myPass123"), "password 字段必须被脱敏");
+        check(!scrubbed.contains("tok_abc"), "JSON token 字段必须被脱敏");
+        check(!scrubbed.contains("xyz123"), "Cookie 字段必须被脱敏");
+        checkEq("中文", AnalyticsPolicy.fpTrimUtf8Bytes("中文测试", 7), "UTF-8 字节裁剪不得劈断中文字符");
+
+        // 7. JSON 级安全体积裁剪
+        JSONObject big = new JSONObject();
+        big.put("app_id", "freeplay");
+        JSONArray logs = new JSONArray();
+        for (int i = 0; i < 600; i++) {
+            logs.put("line-" + i + "-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa");
+        }
+        big.put("logs", logs);
+        byte[] fitted = AnalyticsPolicy.fpFitJsonPayloadBytes(big, 8 * 1024);
+        check(fitted.length <= 8 * 1024, "裁剪后 JSON 字节数不得超上限");
+        JSONObject reparsed = new JSONObject(new String(fitted, StandardCharsets.UTF_8));
+        checkEq("freeplay", reparsed.getString("app_id"), "裁剪后 JSON 必须保持完整可解析");
+
+        // 8. 优选 IPv4 合法性校验（拒绝私网/环回/畸形地址）
+        check(AnalyticsPolicy.fpIsValidIpv4("162.159.137.42"), "公网 Cloudflare IPv4 应放行");
+        check(AnalyticsPolicy.fpIsValidIpv4("104.18.21.69"), "公网 IPv4 应放行");
+        check(!AnalyticsPolicy.fpIsValidIpv4("127.0.0.1"), "环回地址必须拒绝");
+        check(!AnalyticsPolicy.fpIsValidIpv4("192.168.1.1"), "局域网 192.168 必须拒绝");
+        check(!AnalyticsPolicy.fpIsValidIpv4("10.0.0.1"), "局域网 10.x 必须拒绝");
+        check(!AnalyticsPolicy.fpIsValidIpv4("172.16.0.1"), "局域网 172.16 必须拒绝");
+        check(!AnalyticsPolicy.fpIsValidIpv4("999.1.1.1"), "越界 IPv4 必须拒绝");
+
+        // 9. 服务端 HTTP 响应契约校验（不吞 HTTP 200 业务拒绝或坏 JSON）
+        checkEq(0, AnalyticsPolicy.fpClassifyHttpResult(200, "{\"code\":0,\"id\":\"abc\",\"nodes\":[\"162.159.137.42\"]}"), "HTTP 200 且 code=0 应判成功");
+        checkEq(0, AnalyticsPolicy.fpClassifyHttpResult(200, "{\"ok\":true}"), "HTTP 200 且 ok=true 兼容判成功");
+        checkEq(-2, AnalyticsPolicy.fpClassifyHttpResult(200, "{\"code\":400,\"error\":\"invalid_app_id\"}"), "HTTP 200 携带 4xx 业务码应判不可重试拒绝");
+        checkEq(-1, AnalyticsPolicy.fpClassifyHttpResult(200, "{\"code\":502,\"error\":\"upstream\"}"), "HTTP 200 携带 5xx 业务码应判可重试");
+        checkEq(-1, AnalyticsPolicy.fpClassifyHttpResult(200, "not-json"), "HTTP 200 非 JSON 响应不得静默判成功");
+        checkEq(-1, AnalyticsPolicy.fpClassifyHttpResult(200, ""), "HTTP 200 空响应不得静默判成功");
+        checkEq(-1, AnalyticsPolicy.fpClassifyHttpResult(429, "{}"), "HTTP 429 应判退避重试");
+        checkEq(-1, AnalyticsPolicy.fpClassifyHttpResult(503, "{}"), "HTTP 503 应判退避重试");
+        checkEq(-2, AnalyticsPolicy.fpClassifyHttpResult(404, ""), "HTTP 404 应判丢弃防死循环");
+
+        // 10. 17 位标准 VIN 校验与四通道优先级选取
+        check(AnalyticsPolicy.fpIsValidVin("L6T79Z12345678901"), "标准 17 位极氪 VIN 应通过");
+        check(AnalyticsPolicy.fpIsValidVin("l6t79j98765432109"), "小写合法 17 位 VIN 应通过");
+        check(!AnalyticsPolicy.fpIsValidVin("L6T79I12345678901"), "含非法字母 I 的 VIN 必须拒绝");
+        check(!AnalyticsPolicy.fpIsValidVin("L6T79O12345678901"), "含非法字母 O 的 VIN 必须拒绝");
+        check(!AnalyticsPolicy.fpIsValidVin("00000000000000000"), "全零占位 VIN 必须拒绝");
+        check(!AnalyticsPolicy.fpIsValidVin("AAAAAAAAAAAAAAAAA"), "单字符重复占位 VIN 必须拒绝");
+        check(!AnalyticsPolicy.fpIsValidVin("SHORT123"), "长度不足 17 位必须拒绝");
+        checkEq("L6T79Z12345678901",
+                AnalyticsPolicy.fpFirstValidVin("unknown", "00000000000000000", "l6t79z12345678901", "L6T79J99999999999"),
+                "应跳过无效占位并取首个合法 17 位 VIN 且转大写");
+
+        // 11. 应用内意见反馈契约校验（对齐服务端 carlog_sanitize_feedback）
+        checkEq(3, AnalyticsPolicy.fpEventPriority("feedback"), "用户反馈事件应拥有最高优先级 3");
+        check(AnalyticsPolicy.fpSanitizeFeedback(Collections.<String>emptyList(), "   \r\n ", "", true, "secret_key_123456") == null,
+                "空标签且空内容必须拒绝");
+        JSONObject fbTagsOnly = AnalyticsPolicy.fpSanitizeFeedback(
+                Arrays.asList("CarPlay连接", "CarPlay连接", "音频/杜比/环绕", "   ", "t4", "t5", "t6", "t7", "t8", "t9", "t10"),
+                "",
+                "wx_tester_01@example.com",
+                false,
+                "secret_key_123456");
+        check(fbTagsOnly != null, "仅选标签应通过校验");
+        checkEq(8, fbTagsOnly.getJSONArray("tags").length(), "标签应自动去重并限制最多 8 项");
+        checkEq("CarPlay连接", fbTagsOnly.getJSONArray("tags").getString(0), "首个标签保留原顺序");
+        checkEq("wx_tester_01@example.com", fbTagsOnly.getString("contact"), "用户主动填写的联系方式不应被误脱敏");
+        checkEq(false, fbTagsOnly.getBoolean("include_diagnostics"), "取消附带诊断日志开关应如实保留");
+
+        StringBuilder longContent = new StringBuilder();
+        for (int i = 0; i < 1050; i++) {
+            longContent.append('极');
+        }
+        JSONObject fbLong = AnalyticsPolicy.fpSanitizeFeedback(
+                Collections.<String>emptyList(),
+                "前缀\u0000key=secret_key_123456\r\n" + longContent.toString(),
+                "13800138000",
+                true,
+                "secret_key_123456");
+        check(fbLong != null, "仅填内容应通过校验");
+        String cleanedFbContent = fbLong.getString("content");
+        check(cleanedFbContent.length() == 1000, "反馈正文应安全截断至 1000 字符");
+        check(!cleanedFbContent.contains("secret_key_123456"), "反馈正文中的内置密钥必须脱敏");
+        check(cleanedFbContent.contains("\n") && !cleanedFbContent.contains("\r"), "正文换行应归一化为 LF");
+        checkEq("13800138000", fbLong.getString("contact"), "联系方式中的手机号不应被误脱敏");
+        String fbReason = AnalyticsPolicy.fpBuildFeedbackReason(fbTagsOnly);
+        check(fbReason.contains("CarPlay连接") && fbReason.contains("用户反馈"), "反馈 reason 摘要应包含分类标签");
+
+        // 12. 车机多分辨率自制弹框自适应尺寸校验（极氪 8295 2.5K / 8155 1080p / 分屏 / 竖屏）
+        int[] b8295 = AnalyticsPolicy.fpComputeAdaptiveDialogBoundsPx(2560, 1600, 2.0f, 840, 0.86f);
+        check(b8295[0] >= 1080 && b8295[0] <= 1680, "8295 2.5K 横屏弹框宽度应控制在舒适阅读区间");
+        check(b8295[1] <= (int) (1600 * 0.85f), "8295 横屏弹框最大高度不得超 85% 屏幕高度");
+
+        int[] b8155 = AnalyticsPolicy.fpComputeAdaptiveDialogBoundsPx(1920, 1080, 1.5f, 640, 0.86f);
+        check(b8155[0] >= 690 && b8155[0] <= 1320, "8155 1080p 横屏弹框宽度合理");
+        check(b8155[1] <= (int) (1080 * 0.87f), "8155 横屏弹框最大高度合理");
+
+        int[] bSplit = AnalyticsPolicy.fpComputeAdaptiveDialogBoundsPx(960, 1080, 1.5f, 640, 0.86f);
+        check(bSplit[0] >= 700 && bSplit[0] <= 910, "车机分屏模式弹框宽度应充分自适应");
+
+        int[] bPortrait = AnalyticsPolicy.fpComputeAdaptiveDialogBoundsPx(1080, 2400, 3.0f, 640, 0.88f);
+        check(bPortrait[0] >= 900 && bPortrait[0] <= 1020, "竖屏窄窗口弹框应占 ~92% 屏宽");
+
+        // 13. 专属站点版本更新清单强校验（防跨站 APK 劫持与坏哈希）
+        String validRel = "{\"code\":0,\"version_code\":1320,\"version_name\":\"0.5.4\",\"title\":\"ZCarPlay v0.5.4\","
+                + "\"changelog\":\"修复问题\",\"apk_url\":\"https://release.example.com/v1/release/download/app.apk\","
+                + "\"sha256\":\"0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\","
+                + "\"size_bytes\":15000000,\"force\":false}";
+        JSONObject relOk = AnalyticsPolicy.fpParseReleaseManifest(validRel, 1318L, "release.example.com");
+        check(relOk != null && relOk.getBoolean("has_update"), "高版本同源清单应识别有更新");
+        JSONObject relSame = AnalyticsPolicy.fpParseReleaseManifest(validRel, 1320L, "release.example.com");
+        check(relSame != null && !relSame.getBoolean("has_update"), "同版本清单应判无更新");
+        check(AnalyticsPolicy.fpParseReleaseManifest(validRel, 1318L, "other.example.com") == null,
+                "跨域名 APK 下载地址必须拒绝");
+        check(AnalyticsPolicy.fpParseReleaseManifest(
+                validRel.replace("https://release.example.com/", "https://release.example.com:8443/"),
+                1318L, "release.example.com") == null,
+                "非 443 端口同主机地址必须拒绝");
+        check(AnalyticsPolicy.fpParseReleaseManifest(
+                validRel.replace("https://release.example.com/", "https://user@release.example.com/"),
+                1318L, "release.example.com") == null,
+                "含 userinfo 的伪造地址必须拒绝");
+        check(AnalyticsPolicy.fpParseReleaseManifest(validRel.replace("0123456789abcdef", "zzzzzzzzzzzzzzzz"), 1318L, "release.example.com") == null,
+                "非法 SHA-256 必须拒绝");
+
+        // 14. CoreService protobuf field 1 字符串解码与扩展开关事件优先级校验
+        byte[] vinBytes = "L6T79ZCE0XX000001   ".getBytes(StandardCharsets.UTF_8);
+        byte[] protoVin = new byte[2 + vinBytes.length];
+        protoVin[0] = 0x0A; // field 1, wire type 2
+        protoVin[1] = (byte) vinBytes.length;
+        System.arraycopy(vinBytes, 0, protoVin, 2, vinBytes.length);
+        checkEq("L6T79ZCE0XX000001", AnalyticsPolicy.fpDecodeProtoField1String(protoVin), "protobuf field 1 应正确解码并去尾空格");
+        checkEq("", AnalyticsPolicy.fpDecodeProtoField1String(new byte[0]), "0 字节 proto3 空串应返回空字符串");
+        check(AnalyticsPolicy.fpDecodeProtoField1String(null) == null, "null 载荷返回 null");
+        check(AnalyticsPolicy.fpDecodeProtoField1String(new byte[] { 0x0A, 0x20, 0x41 }) == null, "截断 protobuf 必须拒绝");
+        checkEq(1, AnalyticsPolicy.fpEventPriority("extension_toggle"), "扩展开关事件优先级为 1");
+
+        System.out.println("全部埋点策略 JVM 单元测试通过：共 " + passed + " 项断言");
+    }
+}
