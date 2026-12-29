@@ -1,10 +1,10 @@
 <div align="center">
   <img src="./assets/banner.svg" alt="ZCarPlay — Zeekr CarPlay Banner" width="100%" />
 
-  <h1>ZCarPlay · 极氪车机无线 / 有线 CarPlay</h1>
+  <h1>ZCarPlay（ZKPlay / ZeekrPlay）· 极氪车机无线 / 有线 CarPlay 免盒子套件</h1>
 
   <p>
-    <strong>面向极氪全系（001 / 007 / 007GT / 009 / 7X / 9X / X / MIX，适配极氪 8295 及通用 Android 10+ / AAOS 车机）的无线 / 有线 Apple CarPlay 一体化套件，免盒子单包即用。内置杜比全景声、7.1.4 环绕上混、10 段参量声学引擎、AirPlay 影院、转向补盲、流媒体后视镜、副屏投屏、车外喊话、性能测试、车况面板与 GPS / 轮速融合导航。</strong>
+    <strong>面向极氪全系（极氪 001 / 007 / 007GT / 009 / 7X / 9X / X / MIX，深度适配高通 8295 座舱及通用 Android 10+ / AAOS 车机）的无线 / 有线 Apple CarPlay 一体化 APK 套件，免 CarPlay 盒子、免 Root 单包直装。内置杜比全景声、7.1.4 环绕上混、10 段参量声学 EQ、AirPlay 影院、转向补盲、流媒体后视镜、副屏投屏、车外喊话、性能测试、车况面板与 GPS / 轮速融合导航。</strong>
   </p>
 
   <p>
@@ -217,14 +217,14 @@ ZCarPlay/
 
 ---
 
-## 🌐 English Summary
+## 🌐 English Summary & Search Guide
 
-**ZCarPlay (ZKPlay / ZeekrPlay)** is an all-in-one wired & 5GHz wireless **Apple CarPlay** suite built for **Zeekr** head units (**001 / 007 / 007GT / 009 / 7X / 9X / X / MIX**, Qualcomm **8295** / Android 10+ / AAOS) — no external CarPlay dongle, no root, single APK ready out of the box.
+**ZCarPlay (ZKPlay / ZeekrPlay)** is an all-in-one wired & 5GHz wireless **Apple CarPlay APK** suite built for **Zeekr** head units (**Zeekr 001 / Zeekr 007 / Zeekr 007GT / Zeekr 009 / Zeekr 7X / Zeekr 9X / Zeekr X / Zeekr MIX**, Qualcomm Snapdragon **8295** / Android 10+ / AAOS) — boxless (no external CarPlay dongle), no root, single APK ready out of the box via ZEELoad or ADB.
 
-- **Wireless & Wired CarPlay + Native Wheel-Speed Navigation (`$PASCD`)**: Read-only vehicle bus integration for accurate tunnel/garage navigation and live vehicle telemetry sidebar.
+- **Wireless & Wired CarPlay + Native Wheel-Speed Navigation (`$PASCD`)**: Read-only vehicle bus integration for accurate tunnel/garage GPS navigation, cluster map projection, steering wheel keys, and live vehicle telemetry sidebar.
 - **10 Built-in Hot-Toggleable Extensions**: 7.1.4 Surround Upmix, 10-band Parametric Car DSP EQ with SVC, Native Dolby Atmos (APAC / E-AC-3 JOC), Turn-Signal Blind-Spot Camera, 1080p Streaming Rearview Mirror, AirPlay Cinema & DLNA, Secondary-Screen Casting, Performance Telemetry, and Speed-Unlimited Exterior Megaphone.
-- **Official Website & Global CDN**: [https://zeekrplay.cyou](https://zeekrplay.cyou/)
-- **Keywords**: `ZCarPlay`, `ZKPlay`, `ZeekrPlay`, `Zeekr CarPlay`, `极氪 CarPlay`, `极氪 8295 CarPlay`
+- **Official Website & Global CDN Download**: [https://zeekrplay.cyou](https://zeekrplay.cyou/)
+- **Keywords**: `ZCarPlay`, `ZKPlay`, `ZeekrPlay`, `Zeekr CarPlay`, `Zeekr 001 CarPlay`, `Zeekr 007 CarPlay`, `Zeekr 7X CarPlay`, `Zeekr 009 CarPlay`, `Zeekr 8295 CarPlay`, `Wireless CarPlay APK`, `AAOS CarPlay`, `极氪 CarPlay`, `极氪无线 CarPlay`, `极氪免盒子 CarPlay`, `极氪 8295 CarPlay`, `极氪转向补盲`, `极氪流媒体后视镜`
 
 ---
 
