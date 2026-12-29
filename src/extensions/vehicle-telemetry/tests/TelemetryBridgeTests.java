@@ -93,6 +93,7 @@ public final class TelemetryBridgeTests {
         testWheelSpeedSourceSamplingAndDrain();
         testNullSafetyAndLifecycleCleanup();
         testPluginMetaAndSettingsContract();
+        testMultiLeaseNonNullContextSingleActivate();
         System.out.println("全部 JVM 单元测试通过：共 " + passed + " 项断言");
     }
 
@@ -602,6 +603,57 @@ public final class TelemetryBridgeTests {
         assertEq(items.size(), 1, "VEHICLE_TELEMETRY 锚点应提供状态诊断项");
         assertTrue(plugin.contributeSettings(PluginSettingsAnchor.AUDIO_DSP, null).isEmpty(), "无关锚点不注入设置项");
         plugin.onPluginDetach();
+    }
+
+    private static final class StubContext extends android.content.ContextWrapper {
+        private StubContext() {
+            super(null);
+        }
+
+        @Override
+        public Context getApplicationContext() {
+            return this;
+        }
+    }
+
+    private static Context fpAllocateFakeContext() throws Exception {
+        java.lang.reflect.Field f = sun.misc.Unsafe.class.getDeclaredField("theUnsafe");
+        f.setAccessible(true);
+        sun.misc.Unsafe u = (sun.misc.Unsafe) f.get(null);
+        return (Context) u.allocateInstance(StubContext.class);
+    }
+
+    private static void testMultiLeaseNonNullContextSingleActivate() throws Exception {
+        AtomicLong clock = new AtomicLong(600_000L);
+        FakeBackend binder = new FakeBackend("zeekr_binder");
+        TelemetryAggregator reader = new TelemetryAggregator(Collections.singletonList(binder), clock::get);
+        TelemetryHubController controller = new TelemetryHubController(reader, clock::get);
+
+        // 验证非空 Context 下多租约共享不会重复触发 backend.start()
+        Context fakeCtx = fpAllocateFakeContext();
+        AutoCloseable lease1 = controller.acquire(fakeCtx, false);
+        AutoCloseable lease2 = controller.acquire(fakeCtx, true);
+        AutoCloseable lease3 = controller.acquire(fakeCtx, false);
+        assertEq(binder.startCount, 1, "非空 Context 多租约共享只应启动一次后端");
+
+        lease3.close();
+        lease2.close();
+        assertEq(binder.stopCount, 0, "仍有存活租约时不应停用后端");
+        lease1.close();
+        assertEq(binder.stopCount, 1, "最后一份租约释放后应停用后端");
+
+        // 释放完毕后再重新申请，应可再次正常启动一次
+        AutoCloseable lease4 = controller.acquire(fakeCtx, false);
+        assertEq(binder.startCount, 2, "全部释放后重新申请应再次启动后端");
+        lease4.close();
+        controller.fpTeardown();
+
+        // 验证 AdaptApiSignalChannel 在类不存在/隐藏 API 拦截后永久锁定不可用，stop/start 后不重复探测
+        AdaptApiSignalChannel adapt = new AdaptApiSignalChannel();
+        assertTrue(!adapt.fpProbeAvailable(fakeCtx), "非车机 JVM 环境下 AdaptAPI 探测应为 false");
+        adapt.start(fakeCtx);
+        assertTrue(!adapt.isReady(), "AdaptAPI 不可用时 isReady 应为 false");
+        adapt.stop();
     }
 
     private static void assertTrue(boolean cond, String msg) {

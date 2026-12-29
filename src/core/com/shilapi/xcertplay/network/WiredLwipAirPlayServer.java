@@ -596,7 +596,7 @@ public final class WiredLwipAirPlayServer implements java.io.Closeable {
                 }
                 airPlaySession.start();
             } catch (java.io.IOException e) {
-                if (!this.active.get() || (attachment = this.attachment) == null || (listener = attachment.getListener()) == null) {
+                if (!this.active.get() || generation != this.attachGeneration || (attachment = this.attachment) == null || (listener = attachment.getListener()) == null) {
                     return;
                 }
                 fpOnLinkFault(generation, listener, e);

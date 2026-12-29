@@ -36,6 +36,7 @@ public final class TelemetryHubController implements VehicleTelemetryController 
     private final Object lifecycleLock = new Object();
     private int totalLeases;
     private int speedLeases;
+    private boolean channelsActivatedWithContext;
     private ScheduledExecutorService executor;
     private ScheduledFuture<?> snapshotTask;
     private ScheduledFuture<?> speedTask;
@@ -76,8 +77,11 @@ public final class TelemetryHubController implements VehicleTelemetryController 
                 speedLeases++;
             }
             try {
-                if (firstLease || appCtx != null) {
+                if (firstLease || (!channelsActivatedWithContext && appCtx != null)) {
                     reader.fpActivateChannels(appCtx);
+                    if (appCtx != null) {
+                        channelsActivatedWithContext = true;
+                    }
                 }
                 if (firstLease) {
                     fpEnsureSchedulerLocked();
@@ -100,6 +104,7 @@ public final class TelemetryHubController implements VehicleTelemetryController 
                     speedTask = null;
                 }
                 if (totalLeases == 0) {
+                    channelsActivatedWithContext = false;
                     fpCancelTasksLocked();
                     reader.fpDeactivateChannels();
                 }
@@ -209,6 +214,7 @@ public final class TelemetryHubController implements VehicleTelemetryController 
         synchronized (lifecycleLock) {
             totalLeases = 0;
             speedLeases = 0;
+            channelsActivatedWithContext = false;
             latestSpeedMps = null;
             latestSpeedAtMs = 0L;
             fpCancelTasksLocked();
@@ -260,6 +266,7 @@ public final class TelemetryHubController implements VehicleTelemetryController 
                 speedTask = null;
             }
             if (totalLeases == 0) {
+                channelsActivatedWithContext = false;
                 fpCancelTasksLocked();
                 reader.fpDeactivateChannels();
             }

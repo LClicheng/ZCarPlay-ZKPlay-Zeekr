@@ -62,6 +62,7 @@ public final class FreePlayAnalytics {
     private static final AtomicInteger LIVE_ACTIVITIES = new AtomicInteger(0);
     private static final AtomicInteger SESSION_CONNECTED_COUNT = new AtomicInteger(0);
     private static final AtomicInteger SESSION_ERROR_COUNT = new AtomicInteger(0);
+    private static final Object SESSION_STATS_LOCK = new Object();
 
     private static volatile Context appContext;
     private static volatile long processStartElapsedMs;
@@ -373,13 +374,22 @@ public final class FreePlayAnalytics {
                     currentSessionStartMs = now;
                 }
             } else if ("active".equals(state)) {
-                currentSessionActiveMs = now;
-                if (currentSessionStartMs == 0L) {
-                    currentSessionStartMs = now;
+                synchronized (SESSION_STATS_LOCK) {
+                    if (currentSessionActiveMs > 0L) {
+                        totalConnectedDurationSec += Math.max(0L, (now - currentSessionActiveMs) / 1000L);
+                    }
+                    currentSessionActiveMs = now;
+                    if (currentSessionStartMs == 0L) {
+                        currentSessionStartMs = now;
+                    }
                 }
                 SESSION_CONNECTED_COUNT.incrementAndGet();
             } else if ("video_ready".equals(state)) {
-                long firstFrameMs = currentSessionActiveMs > 0L ? Math.max(0L, now - currentSessionActiveMs) : -1L;
+                long activeMs;
+                synchronized (SESSION_STATS_LOCK) {
+                    activeMs = currentSessionActiveMs;
+                }
+                long firstFrameMs = activeMs > 0L ? Math.max(0L, now - activeMs) : -1L;
                 String reason = "CarPlay 首帧就绪"
                         + (lastPeerModel.isEmpty() ? "" : (" (" + lastPeerModel + ")"))
                         + (firstFrameMs >= 0L ? (" 耗时=" + firstFrameMs + "ms") : "");
@@ -392,12 +402,14 @@ public final class FreePlayAnalytics {
                         60_000L);
             } else if ("ended".equals(state)) {
                 long durSec = 0L;
-                if (currentSessionActiveMs > 0L) {
-                    durSec = Math.max(0L, (now - currentSessionActiveMs) / 1000L);
-                    totalConnectedDurationSec += durSec;
+                synchronized (SESSION_STATS_LOCK) {
+                    if (currentSessionActiveMs > 0L) {
+                        durSec = Math.max(0L, (now - currentSessionActiveMs) / 1000L);
+                        totalConnectedDurationSec += durSec;
+                    }
+                    currentSessionActiveMs = 0L;
+                    currentSessionStartMs = 0L;
                 }
-                currentSessionActiveMs = 0L;
-                currentSessionStartMs = 0L;
                 String reason = "CarPlay 会话结束（持续 " + durSec + "s"
                         + (lastPeerModel.isEmpty() ? "" : (", " + lastPeerModel)) + "）";
                 TelemetryQueueClient.fpInstance().fpEnqueueAsync(
@@ -412,8 +424,13 @@ public final class FreePlayAnalytics {
                 String safeErr = AnalyticsPolicy.fpScrubSensitive(
                         AnalyticsPolicy.fpTrimUtf8Bytes(detail, 512), AnalyticsConfig.API_KEY);
                 lastTransportError = safeErr;
-                currentSessionActiveMs = 0L;
-                currentSessionStartMs = 0L;
+                synchronized (SESSION_STATS_LOCK) {
+                    if (currentSessionActiveMs > 0L) {
+                        totalConnectedDurationSec += Math.max(0L, (now - currentSessionActiveMs) / 1000L);
+                    }
+                    currentSessionActiveMs = 0L;
+                    currentSessionStartMs = 0L;
+                }
                 TelemetryQueueClient.fpInstance().fpEnqueueAsync(
                         "carplay_error",
                         "CarPlay 传输异常: " + (safeErr.isEmpty() ? "unknown" : AnalyticsPolicy.fpTrimUtf8Bytes(safeErr, 120)),
@@ -582,7 +599,15 @@ public final class FreePlayAnalytics {
             st.put("session_state", lastSessionState);
             st.put("session_connected_count", SESSION_CONNECTED_COUNT.get());
             st.put("session_error_count", SESSION_ERROR_COUNT.get());
-            st.put("session_connected_duration_sec", totalConnectedDurationSec);
+            long totalSecSnapshot;
+            synchronized (SESSION_STATS_LOCK) {
+                long activeStartMs = currentSessionActiveMs;
+                long liveSec = activeStartMs > 0L
+                        ? Math.max(0L, (SystemClock.elapsedRealtime() - activeStartMs) / 1000L)
+                        : 0L;
+                totalSecSnapshot = totalConnectedDurationSec + liveSec;
+            }
+            st.put("session_connected_duration_sec", totalSecSnapshot);
             if (!lastPeerModel.isEmpty()) {
                 st.put("peer_device_model", lastPeerModel);
             }

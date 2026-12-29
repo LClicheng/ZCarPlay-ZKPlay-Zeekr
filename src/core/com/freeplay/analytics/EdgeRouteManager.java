@@ -60,10 +60,12 @@ public final class EdgeRouteManager {
     /**
      * 强制锁定 TLS SNI 的 SSLSocket 代理包装：
      * Android 7~14 内置 OkHttp RealConnection 在 createSocket 返回后会调用 Platform.configureTlsExtensions，
-     * 将 IP 文本回写到 Conscrypt setHostname 导致 SNI 丢失；通过包装 SSLSocket 并在 startHandshake 前
-     * 再次写入标准 SNIHostName 与 Conscrypt setHostname，确保握手阶段始终携带原始域名 SNI。
+     * 将 IP 文本回写到 Conscrypt 导致 SNI 丢失；通过包装 SSLSocket 并在 startHandshake 前
+     * 再次写入标准 API 24+ SNIHostName，仅在旧系统或标准 API 失败时回退反射 setHostname，
+     * 避免在 Android 11+ 上反复触发 max-target-q 隐藏 API 反射拦截告警。
      */
     private static final class SniPinnedSslSocket extends SSLSocket {
+        private static volatile boolean legacySetHostnameBlocked;
         private final SSLSocket delegate;
         private final String sniHost;
 
@@ -77,20 +79,28 @@ public final class EdgeRouteManager {
             if (socket == null || host == null || host.isEmpty()) {
                 return;
             }
+            boolean standardApplied = false;
             if (Build.VERSION.SDK_INT >= 24) {
                 try {
                     SSLParameters params = socket.getSSLParameters();
                     if (params != null) {
                         params.setServerNames(Collections.<SNIServerName>singletonList(new SNIHostName(host)));
                         socket.setSSLParameters(params);
+                        standardApplied = true;
                     }
                 } catch (Throwable ignored) {
                 }
             }
-            try {
-                Method setHost = socket.getClass().getMethod("setHostname", String.class);
-                setHost.invoke(socket, host);
-            } catch (Throwable ignored) {
+            if (!standardApplied && !legacySetHostnameBlocked) {
+                try {
+                    Method setHost = socket.getClass().getMethod("setHostname", String.class);
+                    setHost.invoke(socket, host);
+                } catch (NoSuchMethodException e) {
+                    legacySetHostnameBlocked = true;
+                } catch (SecurityException e) {
+                    legacySetHostnameBlocked = true;
+                } catch (Throwable ignored) {
+                }
             }
         }
 

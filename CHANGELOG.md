@@ -1,5 +1,18 @@
 # Changelog
 
+## v1.0.4 (`versionCode = 10004`)
+
+### 基于真车线上诊断日志的稳定性与底层修复
+- **修复有线/无线断连与重连竞态**：
+  - `NcmUsbBridge.readChunk()` 在 `requestWait` 返回 `null` 前先执行 `checkOpen()`，避免主动关闭通道取消 URB 时误报 `Android returned no NCM read request`。
+  - `WiredLwipAirPlayServer` 与 `CarPlayVpnService` 的 `acceptLoop` 异常回调增加 `generation == attachGeneration` 校验，杜绝快速重连切换代次时旧监听线程误触发 `Socket closed` 传输异常。
+  - `FreePlayAnalytics` 修复活跃会话在重连/异常结束/进程退后台时的在线时长累计逻辑，消除连接中上报 `session_connected_duration_sec = 0` 的统计偏差。
+- **消除 Android 10+ SELinux `sysfs_net` 刷屏**：`ManualHotspotInterfaces.sample()` 在非特权应用（`UID >= 10000`）下跳过 `/sys/class/net/<iface>/wireless` 探测，彻底消除 `zcplay-wifi-ip-probe` 每 2 秒刷出 `avc: denied` 淹没真车诊断日志的问题。
+- **消除极氪 8295 车机隐藏 API 反射拦截告警与重复探测**：
+  - `EdgeRouteManager.SniPinnedSslSocket` 在标准 API 24+ `SSLParameters.setServerNames` 生效后不再无条件反射调用 `ConscryptEngineSocket.setHostname`，并对受限环境持久锁定，消除单次优选探测 36 条反射拦截日志。
+  - `AdaptApiSignalChannel` 与 `EcarxWheelSpeed` 在遇到 `NoSuchMethodException` / 隐藏 API 拦截后持久锁定不可用状态（跨 `stop()`/`start()` 不再反复重试 `Car.create`）；`TelemetryHubController.acquire()` 修复非空 `Context` 多租约重复激活后端的缺陷。
+  - `DeviceProfileCollector` 在遇到 `Device.create` 隐藏 API 拦截后持久锁定，且在已由 `car_device` 成功获取真实 VIN 时不再对 `zeekr_coreservice` 的 `no_device_service` 做无效重试。
+
 ## v1.0.3 (`versionCode = 10003`)
 
 ### 品牌视觉与完整度升级

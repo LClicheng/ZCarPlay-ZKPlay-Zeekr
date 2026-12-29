@@ -26,6 +26,7 @@ public final class AdaptApiSignalChannel implements SignalChannel {
     private long nextAttemptAtMs;
     private volatile String lastError;
     private volatile Boolean presentCache;
+    private volatile boolean permanentlyUnavailable;
 
     @Override
     public String name() {
@@ -74,7 +75,9 @@ public final class AdaptApiSignalChannel implements SignalChannel {
         synchronized (lock) {
             started = false;
             nextAttemptAtMs = 0L;
-            lastError = null;
+            if (!permanentlyUnavailable) {
+                lastError = null;
+            }
             fpReleaseCarLocked();
             sensorManager = null;
             getSensorLatestValueMethod = null;
@@ -141,11 +144,14 @@ public final class AdaptApiSignalChannel implements SignalChannel {
         if (current != null) {
             return current;
         }
+        if (permanentlyUnavailable) {
+            return null;
+        }
         synchronized (lock) {
             if (sensorManager != null) {
                 return sensorManager;
             }
-            if (!started || appContext == null || !fpProbeAvailable(appContext)) {
+            if (permanentlyUnavailable || !started || appContext == null || !fpProbeAvailable(appContext)) {
                 return null;
             }
             long now = SystemClock.elapsedRealtime();
@@ -184,6 +190,12 @@ public final class AdaptApiSignalChannel implements SignalChannel {
             } catch (Throwable t) {
                 Throwable cause = (t instanceof InvocationTargetException && t.getCause() != null) ? t.getCause() : t;
                 lastError = cause.getClass().getSimpleName();
+                if (cause instanceof NoSuchMethodException
+                        || cause instanceof ClassNotFoundException
+                        || cause instanceof SecurityException) {
+                    // Android 12+ 隐藏 API 拦截或接口不存在属于进程级持久不可用，永久锁定避免周期性重试刷日志
+                    permanentlyUnavailable = true;
+                }
                 return null;
             } finally {
                 if (!committed && localCar != null) {

@@ -9,7 +9,7 @@
 
   <p>
     <img src="https://img.shields.io/badge/Platform-Android%2010%2B%20Head%20Unit-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Platform" />
-    <img src="https://img.shields.io/badge/App-ZCarPlay%20v1.0.3-0D9488?style=flat-square" alt="App Version" />
+    <img src="https://img.shields.io/badge/App-ZCarPlay%20v1.0.4-0D9488?style=flat-square" alt="App Version" />
     <img src="https://img.shields.io/badge/Extensions-10%20Built--in-2563EB?style=flat-square" alt="Extensions" />
     <img src="https://img.shields.io/badge/UI-Aurora%20Liquid%20Carbon-16A34A?style=flat-square" alt="Aurora UI" />
   </p>
@@ -41,8 +41,8 @@
       <img src="https://img.shields.io/badge/%E5%AE%98%E6%96%B9%E7%BD%91%E7%AB%99%20%C2%B7%20CDN%20%E6%9E%81%E9%80%9F%E4%B8%8B%E8%BD%BD-zeekrplay.cyou-0D9488?style=for-the-badge&logo=cloudflare&logoColor=white" alt="官方网站 CDN 极速下载" />
     </a>
     &nbsp;
-    <a href="https://github.com/oox0241-sketch/ZCarPlay-ZKPlay-Zeekr/releases/latest/download/ZCarPlay-v1.0.3.apk">
-      <img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20GitHub%20%E7%9B%B4%E9%93%BE%E4%B8%8B%E8%BD%BD-ZCarPlay%20v1.0.3-16A34A?style=for-the-badge&logo=android&logoColor=white" alt="直接下载最新 APK" />
+    <a href="https://github.com/oox0241-sketch/ZCarPlay-ZKPlay-Zeekr/releases/latest/download/ZCarPlay-v1.0.4.apk">
+      <img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20GitHub%20%E7%9B%B4%E9%93%BE%E4%B8%8B%E8%BD%BD-ZCarPlay%20v1.0.4-16A34A?style=for-the-badge&logo=android&logoColor=white" alt="直接下载最新 APK" />
     </a>
     &nbsp;
     <a href="https://github.com/oox0241-sketch/ZCarPlay-ZKPlay-Zeekr/releases/latest">
@@ -136,9 +136,9 @@
 
 ### 第一步：获取安装包
 
-- **官方网站（推荐，含全球 CDN 加速）**：👉 [**https://zeekrplay.cyou**](https://zeekrplay.cyou/)（直链下载：[`ZCarPlay-v1.0.3.apk`](https://zeekrplay.cyou/downloads/ZCarPlay-v1.0.3.apk)）
-- **GitHub Release 一键直链下载**：👉 [**点击直接下载 `ZCarPlay-v1.0.3.apk`**](https://github.com/oox0241-sketch/ZCarPlay-ZKPlay-Zeekr/releases/latest/download/ZCarPlay-v1.0.3.apk)
-- **查看发布版本与更新说明**：前往本仓库 [**Releases 最新版本页**](https://github.com/oox0241-sketch/ZCarPlay-ZKPlay-Zeekr/releases/latest)（或直接使用仓库根目录的 [`ZCarPlay-v1.0.3.apk`](./ZCarPlay-v1.0.3.apk)）
+- **官方网站（推荐，含全球 CDN 加速）**：👉 [**https://zeekrplay.cyou**](https://zeekrplay.cyou/)（直链下载：[`ZCarPlay-v1.0.4.apk`](https://zeekrplay.cyou/downloads/ZCarPlay-v1.0.4.apk)）
+- **GitHub Release 一键直链下载**：👉 [**点击直接下载 `ZCarPlay-v1.0.4.apk`**](https://github.com/oox0241-sketch/ZCarPlay-ZKPlay-Zeekr/releases/latest/download/ZCarPlay-v1.0.4.apk)
+- **查看发布版本与更新说明**：前往本仓库 [**Releases 最新版本页**](https://github.com/oox0241-sketch/ZCarPlay-ZKPlay-Zeekr/releases/latest)（或直接使用仓库根目录的 [`ZCarPlay-v1.0.4.apk`](./ZCarPlay-v1.0.4.apk)）
 
 > 💡 后续有新版本发布时，应用内会提示前往官方网站 **[https://zeekrplay.cyou](https://zeekrplay.cyou/)** 获取最新安装包（不在应用内静默下载或强制安装）。
 
@@ -153,16 +153,16 @@
 - 备用镜像：[ZEELoad (`lsyhsxn/ZEELoad`)](https://github.com/lsyhsxn/ZEELoad)
 
 > 💡 **不会配环境 / 不懂命令行？直接交给 AI 来搞！**
-> 打开 **WorkBuddy** 等桌面 AI 助手（或 ChatGPT / Claude / Codex），把上面的 ZEELoad 仓库链接和 `ZCarPlay-v1.0.3.apk` 一起丢给它，直接复制发送下面这段话：
+> 打开 **WorkBuddy** 等桌面 AI 助手（或 ChatGPT / Claude / Codex），把上面的 ZEELoad 仓库链接和 `ZCarPlay-v1.0.4.apk` 一起丢给它，直接复制发送下面这段话：
 >
 > ```text
-> 帮我按 https://github.com/jxza/Z 跑起来 ZEELoad，把桌面/下载里的 ZCarPlay-v1.0.3.apk 安装到我的极氪车机上，一步步带我操作。
+> 帮我按 https://github.com/jxza/Z 跑起来 ZEELoad，把桌面/下载里的 ZCarPlay-v1.0.4.apk 安装到我的极氪车机上，一步步带我操作。
 > ```
 
 #### 方式 B：已开启车机 ADB 的进阶用户
 
 ```bash
-adb install -r ZCarPlay-v1.0.3.apk
+adb install -r ZCarPlay-v1.0.4.apk
 ```
 
 ---
@@ -182,7 +182,7 @@ ZCarPlay/
 ├── assets/
 │   ├── banner.svg                    # 项目矢量头图
 │   └── icon.png                      # ZCarPlay 应用图标（512px）
-├── ZCarPlay-v1.0.3.apk               # 全扩展整合成品安装包（14.85 MB）
+├── ZCarPlay-v1.0.4.apk               # 全扩展整合成品安装包（14.87 MB）
 ├── SHA256SUMS.txt                    # 安装包 SHA-256 校验清单
 ├── CHANGELOG.md                      # 版本变更记录
 ├── README.md                         # 项目文档
@@ -198,9 +198,9 @@ ZCarPlay/
 ## ❓ 常见问题
 
 <details>
-<summary><b>Q1：从旧版本升级到 ZCarPlay v1.0.3 需要卸载吗？</b></summary>
+<summary><b>Q1：从旧版本升级到 ZCarPlay v1.0.4 需要卸载吗？</b></summary>
 
-不需要。`ZCarPlay v1.0.3` 延续原正式版签名，旧版本直接覆盖安装即可升级为全新 `ZCarPlay` 图标与界面；少量个性化偏好（如手动热点 IP、仪表导航、通话路由、转向补盲等）首次升级后按需重新确认一次即可。若此前装过其他签名版本导致安装冲突，请先卸载后再安装。
+不需要。`ZCarPlay v1.0.4` 延续原正式版签名，旧版本直接覆盖安装即可升级为全新 `ZCarPlay` 图标与界面；少量个性化偏好（如手动热点 IP、仪表导航、通话路由、转向补盲等）首次升级后按需重新确认一次即可。若此前装过其他签名版本导致安装冲突，请先卸载后再安装。
 </details>
 
 <details>

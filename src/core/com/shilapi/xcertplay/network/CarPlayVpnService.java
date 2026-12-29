@@ -620,7 +620,7 @@ public final class CarPlayVpnService extends android.app.Service {
                 }
                 airPlaySession.start();
             } catch (java.io.IOException e) {
-                if (!this.active.get() || (airPlayAttachment = this.attachment) == null || (listener = airPlayAttachment.getListener()) == null) {
+                if (!this.active.get() || generation != this.attachGeneration || (airPlayAttachment = this.attachment) == null || (listener = airPlayAttachment.getListener()) == null) {
                     return;
                 }
                 fpOnLinkFault(generation, listener, e);

@@ -129,12 +129,17 @@ public final class ManualHotspotInterfaces implements java.io.Closeable {
                             java.lang.String name2 = networkInterface.getName();
                             kotlin.jvm.internal.Intrinsics.checkNotNullExpressionValue(name2, "getName(...)");
                             if (!com.shilapi.xcertplay.network.ManualHotspotInterfacesKt.fpRadioInterfaceTag(name2)) {
-                                java.lang.String name3 = networkInterface.getName();
-                                java.lang.StringBuilder sb = new java.lang.StringBuilder();
-                                sb.append("/sys/class/net/");
-                                sb.append(name3);
-                                sb.append("/wireless");
-                                z2 = new java.io.File(sb.toString()).isDirectory();
+                                // Android 10+ 普通应用（UID >= 10000）被 SELinux 禁止访问 /sys/class/net，跳过探测避免 avc denied 刷屏
+                                if (android.os.Process.myUid() < 10000) {
+                                    java.lang.String name3 = networkInterface.getName();
+                                    java.lang.StringBuilder sb = new java.lang.StringBuilder();
+                                    sb.append("/sys/class/net/");
+                                    sb.append(name3);
+                                    sb.append("/wireless");
+                                    z2 = new java.io.File(sb.toString()).isDirectory();
+                                } else {
+                                    z2 = false;
+                                }
                             }
                             hotspotInterfaceSnapshot = new com.shilapi.xcertplay.network.HotspotInterfaceSnapshot(name, index, zIsUp, arrayList3, z2);
                         }

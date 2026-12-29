@@ -227,6 +227,7 @@ public final class DeviceProfileCollector {
     private static volatile String cachedZeekrCoreStatus = "";
     private static volatile boolean cachedZeekrCoreRetryable;
     private static volatile int cachedZeekrCoreAttempts;
+    private static volatile boolean ecarxDeviceBlocked;
     private static volatile long cachedIpcAtMs;
     private static volatile boolean cachedIpcUseful;
     private static volatile String cachedAndroidId;
@@ -694,12 +695,20 @@ public final class DeviceProfileCollector {
                         String st = zeekrCoreStatusHolder[0];
                         cachedZeekrCoreStatus = st;
                         cachedZeekrCoreAttempts++;
-                        // 仅对暂时性失败（绑定超时/初始化中/空响应）允许最多 3 次退避重试；明确 absent/denied/ok 不再重试
-                        cachedZeekrCoreRetryable = immCore.isEmpty()
-                                && ("bind_timeout".equals(st) || "no_device_service".equals(st)
-                                || "init_failed".equals(st) || "empty".equals(st) || "error".equals(st));
                         boolean infoUseful = !fpFilterStubCarInfo(immInfo.get("INFO_MODEL")).isEmpty()
                                 || !AnalyticsPolicy.fpFirstValidVin(immInfo.get("INFO_VIN")).isEmpty();
+                        boolean hasValidVin = !AnalyticsPolicy.fpFirstValidVin(
+                                immDev.get("getVIN"),
+                                immDev.get("getVin"),
+                                immInfo.get("INFO_VIN"),
+                                immEcarx.get("getVin"),
+                                immEcarx.get("getVIN")).isEmpty();
+                        // 仅对暂时性失败（绑定超时/初始化中/空响应）允许最多 3 次退避重试；
+                        // 若已通过其他通道拿到真实 VIN 且 zeekr_coreservice 返回 no_device_service，则不再重复绑定重试
+                        boolean zeekrTransient = "bind_timeout".equals(st)
+                                || ("no_device_service".equals(st) && !hasValidVin)
+                                || "init_failed".equals(st) || "empty".equals(st) || "error".equals(st);
+                        cachedZeekrCoreRetryable = immCore.isEmpty() && zeekrTransient;
                         cachedIpcUseful = !immDev.isEmpty() || infoUseful || !immEcarx.isEmpty() || !immCore.isEmpty();
                         cachedIpcAtMs = SystemClock.elapsedRealtime();
                     } catch (Throwable ignored) {
@@ -1086,6 +1095,9 @@ public final class DeviceProfileCollector {
     }
 
     private static void fpProbeEcarxSilent(Context app, Map<String, String> ecarxOut) {
+        if (ecarxDeviceBlocked) {
+            return;
+        }
         try {
             Class<?> devCls = Class.forName("com.ecarx.xui.adaptapi.device.Device");
             Object dev = devCls.getMethod("create", Context.class).invoke(null, app);
@@ -1111,6 +1123,12 @@ public final class DeviceProfileCollector {
                 } catch (Throwable ignored) {
                 }
             }
+        } catch (ClassNotFoundException e) {
+            ecarxDeviceBlocked = true;
+        } catch (NoSuchMethodException e) {
+            ecarxDeviceBlocked = true;
+        } catch (SecurityException e) {
+            ecarxDeviceBlocked = true;
         } catch (Throwable ignored) {
         }
     }

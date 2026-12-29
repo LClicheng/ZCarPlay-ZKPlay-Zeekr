@@ -729,6 +729,7 @@ public final class NcmUsbBridge implements java.io.Closeable {
                 try {
                     android.hardware.usb.UsbRequest usbRequestAwait = this.readRequests.await(kotlin.ranges.RangesKt.coerceAtLeast(timeoutMillis, 1L));
                     if (usbRequestAwait == null) {
+                        checkOpen();
                         throw failSession$default(this, "Android returned no NCM read request", null, 2, null);
                     }
                     if (usbRequestAwait != usbRequest) {

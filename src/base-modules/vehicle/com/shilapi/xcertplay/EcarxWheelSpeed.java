@@ -150,7 +150,6 @@ public final class EcarxWheelSpeed implements VehicleSpeedSource {
         reads = 0;
         firstSampleLogged = false;
         failure = null;
-        hidden = false;
         movementSeen = false;
         speedReads = 0;
         lastRaw = null;
