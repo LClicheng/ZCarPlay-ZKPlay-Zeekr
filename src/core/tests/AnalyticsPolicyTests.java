@@ -221,6 +221,20 @@ public final class AnalyticsPolicyTests {
         check(AnalyticsPolicy.fpDecodeProtoField1String(new byte[] { 0x0A, 0x20, 0x41 }) == null, "截断 protobuf 必须拒绝");
         checkEq(1, AnalyticsPolicy.fpEventPriority("extension_toggle"), "扩展开关事件优先级为 1");
 
+        // 15. DeviceProfileCollector 禁止读取已知在极氪 8295 触发 SELinux avc denied 的私有属性
+        java.lang.reflect.Field propsField = Class.forName("com.freeplay.analytics.DeviceProfileCollector")
+                .getDeclaredField("SAFE_SYSTEM_PROPS");
+        propsField.setAccessible(true);
+        java.util.List<String> safeProps = java.util.Arrays.asList((String[]) propsField.get(null));
+        check(!safeProps.contains("persist.zeekr.device.vin"), "不得包含 persist_device_prop 受限属性 persist.zeekr.device.vin");
+        check(!safeProps.contains("persist.zeekr.device.year"), "不得包含 persist_device_prop 受限属性 persist.zeekr.device.year");
+        check(!safeProps.contains("persist.vehicle.vin"), "不得包含 persist_vehicle_prop 受限属性 persist.vehicle.vin");
+        check(!safeProps.contains("persist.zeekr.vehiclecode"), "不得包含 persist_vehicle_prop 受限属性 persist.zeekr.vehiclecode");
+        check(!safeProps.contains("persist.zeekr.platform.name"), "不得包含 persist_platform_prop 受限属性 persist.zeekr.platform.name");
+        check(!safeProps.contains("vendor.zeekr.vin"), "不得包含 vendor 受限属性 vendor.zeekr.vin");
+        check(safeProps.contains("persist.sys.vehiclecode") && safeProps.contains("persist.sys.platform.name"),
+                "必须保留极氪 8295 公开可读的车型与平台属性");
+
         System.out.println("全部埋点策略 JVM 单元测试通过：共 " + passed + " 项断言");
     }
 }

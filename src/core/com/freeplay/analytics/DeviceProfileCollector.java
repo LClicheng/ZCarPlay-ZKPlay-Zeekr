@@ -65,19 +65,13 @@ public final class DeviceProfileCollector {
 
     /** 仅读取普通应用可读的车型代号、平台、系统版本与部分固件公开的 VIN 属性（无权限时静默返回空串，不触发崩溃）。 */
     private static final String[] SAFE_SYSTEM_PROPS = {
-            "persist.zeekr.device.vin",
             "persist.zeekr.vin",
             "persist.sys.vin",
-            "persist.vehicle.vin",
             "ro.zeekr.vin",
             "ro.vehicle.vin",
             "ro.ecarx.vin",
-            "vendor.zeekr.vin",
-            "persist.zeekr.vehiclecode",
             "persist.sys.vehiclecode",
-            "persist.zeekr.platform.name",
             "persist.sys.platform.name",
-            "persist.zeekr.device.year",
             "persist.sys.hmi.version",
             "ro.vendor.dhu_type",
             "ro.zeekr.vehicle.type",

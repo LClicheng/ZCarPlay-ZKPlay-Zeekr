@@ -10888,7 +10888,14 @@ public class CarPlayHostActivity extends androidx.activity.ComponentActivity {
                 kotlin.Result.Companion companion4 = kotlin.Result.Companion;
                 kotlin.Result.constructor-impl(kotlin.ResultKt.createFailure(th2));
             }
-            com.shilapi.xcertplay.orchestration.CarPlayRuntimeConfig carPlayRuntimeConfigFpSpawnRuntimeSpec = fpSpawnRuntimeSpec();
+            com.shilapi.xcertplay.orchestration.CarPlayRuntimeConfig carPlayRuntimeConfigFpSpawnRuntimeSpec;
+            try {
+                carPlayRuntimeConfigFpSpawnRuntimeSpec = fpSpawnRuntimeSpec();
+            } catch (java.lang.IllegalArgumentException e) {
+                appendLog("CarPlay startup blocked (invalid config): " + e.getMessage());
+                fpPresentDiStreamHome("connection");
+                return;
+            }
             fpMemoSplitViewport(displaySize);
             com.shilapi.xcertplay.CarPlayHostActivity.DisplaySize displaySizeFpKnownFullscreenDim = fpKnownFullscreenDim(displaySize);
             if (!fpVerifyMultiViewportLive() || ((com.shilapi.xcertplay.AirPlayPersistence.INSTANCE.fpPullAdaptPipResolution(context) && !com.shilapi.xcertplay.SplitScreenSettings.INSTANCE.enabled(context) && !com.shilapi.xcertplay.SidePanelSettings.INSTANCE.enabled(context)) || displaySizeFpKnownFullscreenDim == null || displaySizeFpKnownFullscreenDim.getWidth() < displaySize.getWidth() || displaySizeFpKnownFullscreenDim.getHeight() < displaySize.getHeight() || (displaySizeFpKnownFullscreenDim.getWidth() <= displaySize.getWidth() && displaySizeFpKnownFullscreenDim.getHeight() <= displaySize.getHeight()))) {
@@ -11910,7 +11917,7 @@ public class CarPlayHostActivity extends androidx.activity.ComponentActivity {
         if (!com.shilapi.xcertplay.DiPlayPreferences.INSTANCE.fpBaseConnProfile(context).getAllowsWireless() || !com.shilapi.xcertplay.CarPlayBackgroundSession.INSTANCE.isOwner(this) || this.shuttingDown.get() || this.menuOpen || this.handshakeResetInProgress) {
             return;
         }
-        if (this.wirelessHotspotMode == com.shilapi.xcertplay.orchestration.WirelessHotspotMode.MANUAL && !fpInspectCustomApPrefs()) {
+        if ((this.wirelessHotspotMode == com.shilapi.xcertplay.orchestration.WirelessHotspotMode.MANUAL || this.wirelessHotspotMode == com.shilapi.xcertplay.orchestration.WirelessHotspotMode.EXISTING_WIFI) && !fpInspectCustomApPrefs()) {
             fpPresentDiStreamHome("connection");
             return;
         }

@@ -7,6 +7,8 @@ public final class DiPlayBluetooth {
     private static final java.lang.String PREFS = "zcplay";
     public static final com.shilapi.xcertplay.DiPlayBluetooth INSTANCE = new com.shilapi.xcertplay.DiPlayBluetooth();
     private static final kotlin.text.Regex MAC_RE = new kotlin.text.Regex("(?i)([0-9a-f]{2}:){5}[0-9a-f]{2}");
+    private static volatile boolean sSysPropsProbed = false;
+    private static volatile java.lang.String sCachedSysPropAddr = null;
 
     private DiPlayBluetooth() {
     }
@@ -94,35 +96,45 @@ public final class DiPlayBluetooth {
             obj2 = null;
         }
         java.lang.String str2 = (java.lang.String) obj2;
-        try {
-            kotlin.Result.Companion companion5 = kotlin.Result.Companion;
-            com.shilapi.xcertplay.DiPlayBluetooth diPlayBluetooth3 = this;
-            java.lang.reflect.Method method = java.lang.Class.forName("android.os.SystemProperties").getMethod("get", java.lang.String.class);
-            java.util.List listListOf = kotlin.collections.CollectionsKt.listOf(new java.lang.String[]{"persist.service.bdroid.bdaddr", "ro.boot.btmacaddr", "persist.bluetooth.bdaddr"});
-            java.util.ArrayList arrayList = new java.util.ArrayList();
-            java.util.Iterator it = listListOf.iterator();
-            while (it.hasNext()) {
-                java.lang.Object objInvoke = method.invoke(null, (java.lang.String) it.next());
-                java.lang.String str3 = objInvoke instanceof java.lang.String ? (java.lang.String) objInvoke : null;
-                if (str3 != null) {
-                    arrayList.add(str3);
-                }
-            }
-            java.util.Iterator it2 = arrayList.iterator();
-            do {
-                if (!it2.hasNext()) {
-                    next2 = null;
-                    break;
-                }
-                next2 = it2.next();
-            } while (kotlin.text.StringsKt.isBlank((java.lang.String) next2));
-            obj3 = kotlin.Result.constructor-impl((java.lang.String) next2);
-        } catch (java.lang.Throwable th3) {
-            kotlin.Result.Companion companion6 = kotlin.Result.Companion;
-            obj3 = kotlin.Result.constructor-impl(kotlin.ResultKt.createFailure(th3));
-        }
-        if (kotlin.Result.isFailure-impl(obj3)) {
+        if (sSysPropsProbed) {
+            obj3 = sCachedSysPropAddr;
+        } else if (android.os.Process.myUid() >= 10000) {
+            sSysPropsProbed = true;
+            sCachedSysPropAddr = null;
             obj3 = null;
+        } else {
+            try {
+                kotlin.Result.Companion companion5 = kotlin.Result.Companion;
+                com.shilapi.xcertplay.DiPlayBluetooth diPlayBluetooth3 = this;
+                java.lang.reflect.Method method = java.lang.Class.forName("android.os.SystemProperties").getMethod("get", java.lang.String.class);
+                java.util.List listListOf = kotlin.collections.CollectionsKt.listOf(new java.lang.String[]{"persist.service.bdroid.bdaddr", "ro.boot.btmacaddr", "persist.bluetooth.bdaddr"});
+                java.util.ArrayList arrayList = new java.util.ArrayList();
+                java.util.Iterator it = listListOf.iterator();
+                while (it.hasNext()) {
+                    java.lang.Object objInvoke = method.invoke(null, (java.lang.String) it.next());
+                    java.lang.String str3 = objInvoke instanceof java.lang.String ? (java.lang.String) objInvoke : null;
+                    if (str3 != null) {
+                        arrayList.add(str3);
+                    }
+                }
+                java.util.Iterator it2 = arrayList.iterator();
+                do {
+                    if (!it2.hasNext()) {
+                        next2 = null;
+                        break;
+                    }
+                    next2 = it2.next();
+                } while (kotlin.text.StringsKt.isBlank((java.lang.String) next2));
+                obj3 = kotlin.Result.constructor-impl((java.lang.String) next2);
+            } catch (java.lang.Throwable th3) {
+                kotlin.Result.Companion companion6 = kotlin.Result.Companion;
+                obj3 = kotlin.Result.constructor-impl(kotlin.ResultKt.createFailure(th3));
+            }
+            if (kotlin.Result.isFailure-impl(obj3)) {
+                obj3 = null;
+            }
+            sCachedSysPropAddr = (java.lang.String) obj3;
+            sSysPropsProbed = true;
         }
         java.util.Iterator it3 = kotlin.collections.CollectionsKt.listOfNotNull(new java.lang.String[]{str, str2, (java.lang.String) obj3}).iterator();
         do {

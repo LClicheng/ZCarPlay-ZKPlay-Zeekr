@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.0.5 (`versionCode = 10005`)
+
+### 基于 v1.0.4 真车线上日志的崩溃与 SELinux 刷屏修复
+- **修复手动热点 / 已有 Wi-Fi 未完成配置时的主线程闪退**：`CarPlayHostActivity.fpLaunchAutoStream()` 在构造 `CarPlayRuntimeConfig` 时捕获 `IllegalArgumentException`（如手动热点未填写 SSID、密码或信道不合法等），记录日志并引导回到连接设置页，彻底杜绝未捕获异常闪退；同步为 `fpSwitchToRadioFromBusAwait()` 补齐 `EXISTING_WIFI` 切换前校验。
+- **消除真车 `bluetooth_prop` 周期性 SELinux 刷屏**：`DiPlayBluetooth.fpDetectSysAddr()` 在普通应用权限（`UID >= 10000`）下跳过受限的 `persist.service.bdroid.bdaddr` / `ro.boot.btmacaddr` / `persist.bluetooth.bdaddr` 属性探测并增加进程级单次缓存，彻底消除真车每 16 秒刷出 3 条 `avc: denied` 的日志噪声。
+- **消除建连阶段 `sysfs_net` / `proc_net` SELinux 拒绝**：`WirelessReceiveDiagnosticsKt.readBoundedDiagnosticFile()` 在非特权应用下直接拒绝访问 `/sys/class/net/*` 与 `/proc/net/snmp*`，由上层优雅降级且不再产生内核审计告警。
+- **收敛冷启动受限系统属性探测**：`DeviceProfileCollector` 移除在极氪 8295 车机上已证实全量无权读取的 6 项私有 `persist_*` / `vendor_*` 属性，保留公开可读的车型与平台属性。
+
 ## v1.0.4 (`versionCode = 10004`)
 
 ### 基于真车线上诊断日志的稳定性与底层修复

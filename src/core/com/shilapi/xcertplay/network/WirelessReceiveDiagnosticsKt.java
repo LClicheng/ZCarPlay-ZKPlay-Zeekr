@@ -5,6 +5,9 @@ package com.shilapi.xcertplay.network;
 public final class WirelessReceiveDiagnosticsKt {
     public static final java.lang.String readBoundedDiagnosticFile(java.lang.String str, int i) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, "path");
+        if (android.os.Process.myUid() >= 10000 && (str.startsWith("/sys/class/net/") || str.startsWith("/proc/net/snmp"))) {
+            throw new java.io.IOException("selinux_restricted");
+        }
         java.io.FileInputStream fileInputStream = new java.io.FileInputStream(new java.io.File(str));
         try {
             java.io.FileInputStream fileInputStream2 = fileInputStream;
