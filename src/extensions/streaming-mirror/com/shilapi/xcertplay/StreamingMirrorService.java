@@ -36,37 +36,86 @@ public final class StreamingMirrorService extends Service {
     }
 
     @Override // android.app.Service
+    public void onCreate() {
+        super.onCreate();
+        // 即使 startForegroundService() 后紧跟 stopService()，先在 onCreate() 满足 Android 12+ 前台服务契约，杜绝 ForegroundServiceDidNotStartInTimeException
+        fpEnsureForeground();
+    }
+
+    private boolean fpEnsureForeground() {
+        Notification notificationBuild;
+        StreamingMirrorService streamingMirrorService = this;
+        try {
+            Notification.Builder builder;
+            if (Build.VERSION.SDK_INT >= 26) {
+                NotificationManager nm = (NotificationManager) getSystemService(NotificationManager.class);
+                if (nm != null) {
+                    nm.createNotificationChannel(new NotificationChannel(CHANNEL, getString(R.string.settings_streaming_mirror), 2));
+                }
+                builder = new Notification.Builder(streamingMirrorService, CHANNEL);
+            } else {
+                builder = new Notification.Builder(streamingMirrorService).setPriority(-1);
+            }
+            notificationBuild = builder
+                    .setSmallIcon(R.drawable.ic_diplay_notification)
+                    .setContentTitle(getString(R.string.settings_streaming_mirror_notification_title))
+                    .setContentText(getString(R.string.settings_streaming_mirror_notification_text))
+                    .setContentIntent(PendingIntent.getActivity(streamingMirrorService, NOTIFICATION_ID, new Intent(streamingMirrorService, (Class<?>) DiPlayActivity.class).addFlags(536870912), 201326592))
+                    .setOngoing(true)
+                    .addAction(new Notification.Action.Builder((Icon) null, getString(R.string.settings_streaming_mirror_stop_action), PendingIntent.getService(streamingMirrorService, 80, new Intent(streamingMirrorService, (Class<?>) StreamingMirrorService.class).setAction(ACTION_STOP), 201326592)).build())
+                    .build();
+        } catch (Throwable th) {
+            DiagnosticLog.w(TAG, "build notification failed: " + th.getMessage());
+            Notification.Builder fallback = Build.VERSION.SDK_INT >= 26
+                    ? new Notification.Builder(streamingMirrorService, CHANNEL)
+                    : new Notification.Builder(streamingMirrorService);
+            notificationBuild = fallback.setSmallIcon(R.drawable.ic_diplay_notification).setContentTitle("ZCarPlay").setOngoing(true).build();
+        }
+        boolean hasCamera = checkSelfPermission("android.permission.CAMERA") == 0;
+        if (Build.VERSION.SDK_INT >= 30 && hasCamera) {
+            try {
+                startForeground(NOTIFICATION_ID, notificationBuild, 64);
+                return true;
+            } catch (Throwable th) {
+                DiagnosticLog.w(TAG, "startForeground(camera) failed, fallback to dataSync: " + th.getMessage());
+            }
+        }
+        if (Build.VERSION.SDK_INT >= 29) {
+            try {
+                startForeground(NOTIFICATION_ID, notificationBuild, 1);
+                return true;
+            } catch (Throwable th) {
+                DiagnosticLog.w(TAG, "startForeground(dataSync) failed, fallback to legacy: " + th.getMessage());
+            }
+        }
+        try {
+            startForeground(NOTIFICATION_ID, notificationBuild);
+            return true;
+        } catch (Throwable th) {
+            DiagnosticLog.w(TAG, "startForeground failed: " + th.getMessage());
+            return false;
+        }
+    }
+
+    @Override // android.app.Service
     public int onStartCommand(Intent intent, int flags, int startId) {
-        Notification.Builder priority;
         StreamingMirrorService streamingMirrorService = this;
         AirPlayPersistence.INSTANCE.syncDiagnosticReportingState(streamingMirrorService);
+        boolean fgOk = fpEnsureForeground();
         if (Intrinsics.areEqual(intent != null ? intent.getAction() : null, ACTION_STOP)) {
             AirPlayPersistence.INSTANCE.saveStreamingMirrorEnabled(streamingMirrorService, false);
             StreamingMirrorPresenterImpl.INSTANCE.stop(false);
-            stopSelf();
-            return 2;
-        }
-        if (Build.VERSION.SDK_INT >= 26) {
-            ((NotificationManager) getSystemService(NotificationManager.class)).createNotificationChannel(new NotificationChannel(CHANNEL, getString(R.string.settings_streaming_mirror), 2));
-            priority = new Notification.Builder(streamingMirrorService, CHANNEL);
-        } else {
-            priority = new Notification.Builder(streamingMirrorService).setPriority(-1);
-        }
-        Notification notificationBuild = priority.setSmallIcon(R.drawable.ic_diplay_notification).setContentTitle(getString(R.string.settings_streaming_mirror_notification_title)).setContentText(getString(R.string.settings_streaming_mirror_notification_text)).setContentIntent(PendingIntent.getActivity(streamingMirrorService, NOTIFICATION_ID, new Intent(streamingMirrorService, (Class<?>) DiPlayActivity.class).addFlags(536870912), 201326592)).setOngoing(true).addAction(new Notification.Action.Builder((Icon) null, getString(R.string.settings_streaming_mirror_stop_action), PendingIntent.getService(streamingMirrorService, 80, new Intent(streamingMirrorService, (Class<?>) StreamingMirrorService.class).setAction(ACTION_STOP), 201326592)).build()).build();
-        Intrinsics.checkNotNullExpressionValue(notificationBuild, "build(...)");
-        boolean z = checkSelfPermission("android.permission.CAMERA") == 0;
-        try {
-            if (Build.VERSION.SDK_INT >= 30 && z) {
-                startForeground(NOTIFICATION_ID, notificationBuild, 64);
-            } else {
-                startForeground(NOTIFICATION_ID, notificationBuild);
+            try {
+                stopForeground(true);
+            } catch (Throwable ignored) {
             }
-            return 1;
-        } catch (Throwable th) {
-            DiagnosticLog.w(TAG, "startForeground failed: " + th.getMessage());
             stopSelf();
             return 2;
         }
+        if (!fgOk) {
+            stopSelf();
+        }
+        return 2;
     }
 
     @Override // android.app.Service

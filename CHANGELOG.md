@@ -1,5 +1,14 @@
 # Changelog
 
+## v1.0.7 (`versionCode = 10007`)
+
+### 基于 v1.0.6 极氪 007GT 实车线上日志的流媒体后视镜前台服务崩溃修复
+- **彻底修复 `StreamingMirrorService` 前台服务超时崩溃（`ForegroundServiceDidNotStartInTimeException`）**：
+  - `AndroidManifest.xml` 为 `StreamingMirrorService` 补齐 `foregroundServiceType="dataSync|camera"`，与 `PluginHostService` 保持一致；
+  - `ext-streaming-mirror`（`vCode 20109 → 20110`）中的 `StreamingMirrorService` 新增 `onCreate()` 立即调用 `fpEnsureForeground()`，消除 `startForegroundService()` 后紧跟 `stopService()` 或收到 `ACTION_STOP` 时的 Android 12+ 前台服务契约竞态；
+  - `fpEnsureForeground()` 实现三级平滑回退（`camera (0x40)` → `dataSync (0x1)` → 2 参传统 `startForeground`），避免系统在后台/浮窗切换期拒绝 `camera` 前台类型时直接 `stopSelf()` 触发 5 秒主线程崩溃；
+  - `onStartCommand()` 统一返回 `START_NOT_STICKY`，杜绝进程重启或热关闭流媒体后视镜扩展后系统幽灵拉起服务引发的次生异常。
+
 ## v1.0.6 (`versionCode = 10006`)
 
 ### 跨模块与四路深度审计修复（含扩展字节码与车况链路全面加固）
