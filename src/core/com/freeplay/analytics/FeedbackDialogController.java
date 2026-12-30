@@ -6,11 +6,13 @@ import android.content.ClipData;
 import android.content.ClipboardManager;
 import android.content.Context;
 import android.content.Intent;
+import android.content.pm.PackageManager;
 import android.content.res.Configuration;
 import android.graphics.Color;
 import android.graphics.Typeface;
 import android.graphics.drawable.GradientDrawable;
 import android.net.Uri;
+import android.os.Build;
 import android.text.Editable;
 import android.text.InputFilter;
 import android.text.TextUtils;
@@ -486,6 +488,27 @@ public final class FeedbackDialogController {
             subLp.bottomMargin = fpDp(activity, 10);
             root.addView(sub, subLp);
 
+            // 若检测到蓝牙/麦克风/定位等连接核心权限缺失，在反馈窗顶部温和提醒，帮助首次装机车主即时自查
+            String permHint = fpBuildMissingCorePermissionsHint(activity);
+            if (!permHint.isEmpty()) {
+                TextView permBanner = new TextView(activity);
+                permBanner.setTag("fp_feedback_perm_hint");
+                permBanner.setText(permHint);
+                permBanner.setTextSize(TypedValue.COMPLEX_UNIT_SP, 12.5f);
+                permBanner.setTextColor(dark ? 0xFFFDE68A : 0xFF92400E);
+                permBanner.setLineSpacing(fpDp(activity, 2), 1.0f);
+                permBanner.setPadding(fpDp(activity, 12), fpDp(activity, 7), fpDp(activity, 12), fpDp(activity, 7));
+                permBanner.setBackground(fpRoundedBox(
+                        activity,
+                        dark ? 0x22F59E0B : 0x18D97706,
+                        dark ? 0x55F59E0B : 0x44D97706,
+                        10));
+                LinearLayout.LayoutParams pLp = new LinearLayout.LayoutParams(
+                        ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT);
+                pLp.bottomMargin = fpDp(activity, 10);
+                root.addView(permBanner, pLp);
+            }
+
             // 左栏：分类多选标签 + 诊断日志开关
             LinearLayout leftCol = new LinearLayout(activity);
             leftCol.setOrientation(LinearLayout.VERTICAL);
@@ -789,6 +812,40 @@ public final class FeedbackDialogController {
 
     private static int fpDp(Context ctx, int dp) {
         return Math.round(dp * ctx.getResources().getDisplayMetrics().density);
+    }
+
+    /** 检查 CarPlay 连接必需的蓝牙/麦克风/定位权限是否缺失，返回简短温和提醒文案（全部已授时返回空串）。 */
+    private static String fpBuildMissingCorePermissionsHint(Context ctx) {
+        if (ctx == null) {
+            return "";
+        }
+        try {
+            List<String> missing = new ArrayList<String>(3);
+            if (Build.VERSION.SDK_INT >= 31
+                    && ctx.checkSelfPermission("android.permission.BLUETOOTH_CONNECT") != PackageManager.PERMISSION_GRANTED) {
+                missing.add("附近设备(蓝牙)");
+            }
+            if (ctx.checkSelfPermission("android.permission.RECORD_AUDIO") != PackageManager.PERMISSION_GRANTED) {
+                missing.add("麦克风");
+            }
+            if (ctx.checkSelfPermission("android.permission.ACCESS_FINE_LOCATION") != PackageManager.PERMISSION_GRANTED) {
+                missing.add("位置信息");
+            }
+            if (missing.isEmpty()) {
+                return "";
+            }
+            StringBuilder sb = new StringBuilder("提示：尚未授予「");
+            for (int i = 0; i < missing.size(); i++) {
+                if (i > 0) {
+                    sb.append("、");
+                }
+                sb.append(missing.get(i));
+            }
+            sb.append("」权限，可能导致 CarPlay 无法连接或无声，建议先在系统设置中开启。");
+            return sb.toString();
+        } catch (Throwable ignored) {
+            return "";
+        }
     }
 
     private static final class OpenDialogClickListener implements View.OnClickListener {

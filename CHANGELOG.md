@@ -1,5 +1,20 @@
 # Changelog
 
+## v1.0.14 (`versionCode = 10014`)
+
+### 线上反馈与诊断日志降噪、会话统计修复与缺权限自查提醒
+- **修复用户反馈与异常诊断日志被 UI/HAL 刷屏噪音淹没的问题（`zcplay-core 1330`）**：
+  - `FreePlayAnalytics` 将自有进程 `logcat` 抓取窗口由 `120` 行扩至 `500` 行，并在白名单前置过滤 `ViewRootImpl`（`playSoundEffect`、`processKeyEvent`、`use blastSync`）、`SurfaceControl`（`setPosition`、`transaction mNativeObject`）、`OpenGLRenderer` 无帧回读、`PhoneWindow`、`AudioManager`（精准限定 `granted request` / `notifyResult=1` / `wait time`，保留拒绝与异常日志）、`ColorUtils`、`CCodec` 常规提示、`requestLayout() improperly called` 与 `SLF4J` 噪音；
+  - 白名单补齐宿主核心 `xcertplay` 标签，并在 `AnalyticsPolicy.fpScrubSensitive()` 中新增 `BARE_PEER_NAME_BOUNDED_PATTERN` 与 `BARE_PEER_NAME_FALLBACK_PATTERN`，确保蓝牙目标与 AirPlay 设备信息中的裸 `name=` 个人设备昵称在截断前完整脱敏为 `<REDACTED_NAME>`；
+  - 新增上限 24 条的轻量内存会话时间线面包屑（`SESSION_BREADCRUMBS`），随意见反馈与传输异常自动附在日志前端，解决未开 `diplay.log` 且仅选分类提交反馈时的排障盲区。
+- **修复 CarPlay 首帧耗时虚高与 0 秒幽灵会话结束上报（`zcplay-core 1330`）**：
+  - 新增 `currentSessionFirstFrameReported` 状态守卫，每个活跃会话仅在首次 `video_ready` 上报一次 `carplay_connected`，消除切回 CarPlay 重建 Surface 触发二次 `video_ready` 导致的 3～4 分钟虚假首帧耗时与重复连接事件；
+  - `ended` 分支过滤 `durSec <= 0` 的 0 秒幽灵 `carplay_session_end` 上报（仍保留在内存面包屑供排障）。
+- **意见反馈弹窗新增缺权限自查提醒（`zcplay-core 1330`）**：
+  - `FeedbackDialogController.fpShowFeedbackDialog()` 自动检查蓝牙（API 31+）/麦克风/定位核心权限，仅在缺失时于弹窗顶部展示单条温和自查提示条，帮助首次装机车主即时定位连接或无声原因。
+- **全量校验门禁**：
+  - 17 个 DEX 全量 158,898 个方法静态寄存器流校验 0 错误、15 项 ECDSA 签名与内部 SHA-256、APK v3 签名、`AnalyticsConfig` 零改动与 `sget-object` 引用核验，以及 `AnalyticsPolicyTests`（144 项断言）与 `SplitScreenLayoutTests`（135 项检查）全部通过。
+
 ## v1.0.13 (`versionCode = 10013`)
 
 ### 全套图标与静态资源完全重绘 + 基于线上实车日志的 5 项稳定性修复

@@ -263,6 +263,69 @@ public final class AnalyticsPolicyTests {
         check(safeProps.contains("persist.sys.vehiclecode") && safeProps.contains("persist.sys.platform.name"),
                 "必须保留极氪 8295 公开可读的车型与平台属性");
 
+        // 16. FreePlayAnalytics 日志降噪过滤校验（彻底过滤 UI 按键/音效/HAL 噪音，保留 xcertplay 核心诊断日志）
+        java.lang.reflect.Method logFilter = Class.forName("com.freeplay.analytics.FreePlayAnalytics")
+                .getDeclaredMethod("fpIsRelevantLogcatLine", String.class);
+        logFilter.setAccessible(true);
+        check(!((Boolean) logFilter.invoke(null, "12-30 23:33:11.193 I/ViewRootImpl[DiPlayActivity]( 9248): processKeyEvent()  event= KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_DEL }")),
+                "必须过滤反馈弹窗打字/删除按键噪音");
+        check(!((Boolean) logFilter.invoke(null, "12-30 23:18:51.867 I/ViewRootImpl[DiPlayActivity](20031): playSoundEffect, effectId = 0")),
+                "必须过滤 ViewRootImpl 点击音效噪音");
+        check(!((Boolean) logFilter.invoke(null, "12-30 23:18:51.929 D/ViewRootImpl[DiPlayActivity](20031): use blastSync packageName = com.freeplay.app")),
+                "必须过滤 ViewRootImpl blastSync 噪音");
+        check(!((Boolean) logFilter.invoke(null, "12-30 22:54:01.473 I/SurfaceControl(20031): setPosition sc=Surface(name=SurfaceView[com.freeplay.app/com.shilapi.xcertplay.SameTaskCarPlayHostActivity])")),
+                "必须过滤 SurfaceControl setPosition 噪音");
+        check(!((Boolean) logFilter.invoke(null, "12-30 21:34:29.918 D/SurfaceControl( 6913): transaction mNativeObject: 0xb40000 call setRelativeLayer sc: Surface(SameTaskCarPlayHostActivity)")),
+                "必须过滤 SurfaceControl transaction 噪音");
+        check(!((Boolean) logFilter.invoke(null, "12-30 21:34:29.176 W/OpenGLRenderer( 6913): Surface doesn't have any previously queued frames, nothing to readback from")),
+                "必须过滤 OpenGLRenderer 无帧回读噪音");
+        check(!((Boolean) logFilter.invoke(null, "12-30 23:18:44.162 D/PhoneWindow(20031): Activity name : com.shilapi.xcertplay.DiPlayActivity")),
+                "必须过滤 PhoneWindow Activity name 噪音");
+        check(!((Boolean) logFilter.invoke(null, "12-30 22:59:37.606 E/AudioManager(20031): requestAudio response from ext policy granted request")),
+                "必须过滤 AudioManager 常规焦点授权噪音");
+        check(!((Boolean) logFilter.invoke(null, "12-30 22:59:37.606 E/AudioManager(20031): notifyResult=1")),
+                "必须过滤 AudioManager notifyResult=1 噪音");
+        check(!((Boolean) logFilter.invoke(null, "12-30 22:59:37.604 E/AudioManager(20031): requestAudioFocus wait time:250")),
+                "必须过滤 AudioManager wait time 噪音");
+        check(!((Boolean) logFilter.invoke(null, "12-30 22:40:10.611 W/ColorUtils(20031): expected specified color aspects (0:0:255:255)")),
+                "必须过滤 ColorUtils 噪音");
+        check(!((Boolean) logFilter.invoke(null, "12-30 22:40:10.616 E/CCodec  (20031): block-align2:0")),
+                "必须过滤 CCodec block-align2 噪音");
+        check(!((Boolean) logFilter.invoke(null, "12-30 22:39:15.372 W/View    (20031): requestLayout() improperly called by com.shilapi.xcertplay.DiPlayButton during layout")),
+                "必须过滤 View requestLayout 噪音");
+        check(!((Boolean) logFilter.invoke(null, "12-30 21:17:57.578 W/System.err( 6913): SLF4J: Defaulting to no-operation (NOP) logger implementation")),
+                "必须过滤 SLF4J NOP 噪音");
+        check(!((Boolean) logFilter.invoke(null, "12-30 23:06:55.333 E/BufferQueueProducer(20031): detachBuffer: BufferQueue has no connected producer")),
+                "必须过滤 detachBuffer 噪音");
+        check((Boolean) logFilter.invoke(null, "12-30 23:00:01.100 I/xcertplay-usb(20031): ncm bulk-out became ready"),
+                "必须保留 xcertplay 核心诊断日志");
+        check((Boolean) logFilter.invoke(null, "12-30 22:53:00.890 I/ZCarPlay-Mirror( 6913): Mirror camera #2 streaming 1280x720"),
+                "必须保留 ZCarPlay 扩展运行日志");
+        check((Boolean) logFilter.invoke(null, "12-30 23:00:02.001 E/AndroidRuntime(20031): FATAL EXCEPTION: main"),
+                "必须保留致命崩溃日志");
+        check((Boolean) logFilter.invoke(null, "12-30 22:59:37.606 E/AudioManager(20031): requestAudio response from ext policy denied request"),
+                "必须保留 AudioManager 非成功授权的拒绝日志");
+
+        // 17. xcertplay 原始日志过滤与裸 name= 设备昵称脱敏联合回归校验
+        String btTargetLine = "12-30 23:00:01.111 I/xcertplay-usb(20031): wireless selected Bluetooth target name=张三的 iPhone \"Pro\" address=AA:BB:CC:DD:EE:FF localBt=11:22:33:44:55:66";
+        check((Boolean) logFilter.invoke(null, btTargetLine), "xcertplay 蓝牙连接日志应保留");
+        String scrubbedBtTarget = AnalyticsPolicy.fpScrubSensitive(btTargetLine, "secret_key_123456");
+        check(!scrubbedBtTarget.contains("张三") && !scrubbedBtTarget.contains("Pro"), "蓝牙目标日志中的个人设备昵称必须完整脱敏");
+        check(scrubbedBtTarget.contains("name=<REDACTED_NAME>") && scrubbedBtTarget.contains("address=<REDACTED_MAC>"),
+                "蓝牙目标日志脱敏后应保留结构化占位");
+
+        String airplayInfoLine = "12-30 23:00:01.222 I/xcertplay-usb(20031): AirPlay device info name=Demo Phone 17 Pro deviceId=AA:BB:CC:DD:EE:FF wifiMac=11:22:33:44:55:66 model=iPhone18,4";
+        check((Boolean) logFilter.invoke(null, airplayInfoLine), "xcertplay AirPlay 设备信息日志应保留");
+        String scrubbedAirplayInfo = AnalyticsPolicy.fpScrubSensitive(airplayInfoLine, "secret_key_123456");
+        check(!scrubbedAirplayInfo.contains("Demo Phone"), "AirPlay 设备信息日志中的个人设备昵称必须完整脱敏");
+        check(scrubbedAirplayInfo.contains("name=<REDACTED_NAME>") && scrubbedAirplayInfo.contains("model=iPhone18,4"),
+                "AirPlay 设备信息日志脱敏后应保留机型标识");
+
+        String truncatedBtLine = "12-30 23:00:01.333 I/xcertplay-usb(20031): wireless selected Bluetooth target name=未截断的中文昵称";
+        String scrubbedTruncated = AnalyticsPolicy.fpScrubSensitive(truncatedBtLine, "secret_key_123456");
+        check(!scrubbedTruncated.contains("未截断的中文昵称") && scrubbedTruncated.contains("name=<REDACTED_NAME>"),
+                "缺少后续键的蓝牙目标昵称兜底脱敏必须生效");
+
         System.out.println("全部埋点策略 JVM 单元测试通过：共 " + passed + " 项断言");
     }
 }

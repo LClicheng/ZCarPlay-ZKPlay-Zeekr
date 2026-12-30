@@ -46,6 +46,10 @@ public final class AnalyticsPolicy {
             "(?i)(\"?(?:password|passwd|pwd|psk|passphrase|wifi_password|token|access_token|refresh_token|secret|client_secret|api_key|apikey|x-api-key|auth_code|private_key|session_id)\"?\\s*[:=]\\s*)(?:\"[^\"\\r\\n]+\"|'[^'\\r\\n]+'|[^\\s\"',;&}\\]]{2,})");
     private static final Pattern NAME_KV_PATTERN = Pattern.compile(
             "(?i)(\"?(?:phone|device|peer|host)name\"?\\s*[:=]\\s*)(?:\"[^\"\\r\\n]{1,64}\"|'[^'\\r\\n]{1,64}'|[^\\s\"',;&}\\]]{1,64})");
+    private static final Pattern BARE_PEER_NAME_BOUNDED_PATTERN = Pattern.compile(
+            "(?i)(\\bname\\s*=\\s*)(.*?)(?=\\s+(?:address|deviceId|wifiMac|model|localBt|btMac|mac)\\s*=)");
+    private static final Pattern BARE_PEER_NAME_FALLBACK_PATTERN = Pattern.compile(
+            "(?i)((?:Bluetooth\\s+target|device\\s+info)\\s+name\\s*=\\s*)(?!<REDACTED_NAME>)[^\\r\\n]+");
     private static final Pattern MAC_PATTERN = Pattern.compile(
             "(?i)(?<![0-9a-f])(?:[0-9a-f]{2}:){5}[0-9a-f]{2}(?![0-9a-f])");
     private static final Pattern IPV4_INLINE_PATTERN = Pattern.compile(
@@ -502,6 +506,8 @@ public final class AnalyticsPolicy {
         out = HEADER_COOKIE_PATTERN.matcher(out).replaceAll("$1<REDACTED_SECRET>");
         out = KV_SECRET_PATTERN.matcher(out).replaceAll("$1<REDACTED_SECRET>");
         out = NAME_KV_PATTERN.matcher(out).replaceAll("$1<REDACTED_NAME>");
+        out = BARE_PEER_NAME_BOUNDED_PATTERN.matcher(out).replaceAll("$1<REDACTED_NAME>");
+        out = BARE_PEER_NAME_FALLBACK_PATTERN.matcher(out).replaceAll("$1<REDACTED_NAME>");
         out = MAC_PATTERN.matcher(out).replaceAll("<REDACTED_MAC>");
         out = IPV6_INLINE_PATTERN.matcher(out).replaceAll("<REDACTED_IP>");
         out = IPV4_INLINE_PATTERN.matcher(out).replaceAll("<REDACTED_IP>");
