@@ -1,5 +1,27 @@
 # Changelog
 
+## v1.0.15 (`versionCode = 10015`)
+
+### 五路并行深度核查修复：组件崩溃隔离、离屏缓冲释放、P2P 清理防崩、权限提示与脱敏加固
+- **修复 `ZCarPlayComponentFactory` 扩展组件反射实例化缺异常隔离（主壳 `classes2.dex`）**：
+  - 对 `instantiateActivity`（两处）与 `instantiateService`（一处）调用 `getDeclaredConstructor().newInstance()` 的扩展插件实例化路径统一补齐 `try/catch (Throwable)` 并记录日志，单扩展故障安全降级至 `MissingExtensionStubActivity` / `CoreBootstrapActivity` / `NoOpShellService`，不再拖垮宿主进程。
+- **修复后台释放停靠解码器时的 `ParkingOutput` 资源泄漏与队列溢出跨屏障丢帧（`zcplay-video 1322`）**：
+  - `VideoDecoder.fpCloseParkingIfUnused()` 支持在 `outputSurface == null` 时关闭并置空 `parking`，并在 `fpOpChangeSurface(null)` 与 `detach()` 的 `RELEASED`/失败分支补齐调用，及时释放 6 帧全分辨率图形缓冲与 `carplay-video-parking` 线程；
+  - `VideoDecodeQueue.offer()` 溢出丢帧后，若队列仍留有控制屏障（`Config`/`SurfaceChanged`）且队首非 `DetachSurface`，将 `Resync` 插入队首而非队尾，避免误拆新建解码器并丢弃新 IDR。
+- **修复 Wi-Fi P2P 异步清理崩溃（`zcplay-core 1331`）**：
+  - `WifiP2pGroupManager.removeGroup$lambda$67` 包裹 `p2pManager.removeGroup()` 的 `RuntimeException`，记录告警日志并保证调用 `countDownLatch.countDown()`，消除后台线程未捕获异常崩溃与 2 秒阻塞等待。
+- **加固音频上行可见性与硬件 Opus 编码器异常释放（`zcplay-audio 1320`）**：
+  - `MicrophoneUplink.thread` 字段增加 `volatile`，修复启动瞬间调用 `close()` 可能跳过 `join()` 的竞态；
+  - `OpusEncoder.<init>` 在 `configure()`/`start()` 异常分支释放已创建的 `MediaCodec`，避免重复失败泄漏 native 编码器。
+- **修复 `AdaptApiSignalChannel` 主线程持锁阻塞 IPC（`ext-vehicle-telemetry 20104`）**：
+  - 对齐同模块 `CarPropertySignalChannel` / `CarSensorSignalChannel`，增加主线程早退保护并将 `Car.create`/`connect`/`getSensorManager` 反射建连移出锁外，提交前复核 `started` 并在未提交时释放句柄。
+- **修复 v1.0.14 反馈缺权限提醒口径偏差、日志脱敏缺口与过度降噪（`zcplay-core 1331`）**：
+  - `FeedbackDialogController.fpBuildMissingCorePermissionsHint()` 在 Android 13+（API 33+，含极氪 8295）改为检查 `NEARBY_WIFI_DEVICES` 而非无条件要求 `ACCESS_FINE_LOCATION`，与 `WirelessPermissions` 口径对齐；
+  - `AnalyticsPolicy.fpScrubSensitive()` 新增 `ssid=` 有界与键值对脱敏、移除引号设备名 64 字符上限、兼容 JSON 转义引号 `\"` 含空格密钥/SSID、补齐昵称内含 `model=` 时的严格边界脱敏；
+  - `FreePlayAnalytics.fpBuildMinimalFeedbackPayload()` 对取消附带诊断日志路径的 `reason` 补齐脱敏；`fpHandleSessionEvent()` 在 `ended`/`transport_error` 清空 `lastPeerModel` 并在锁内维护 `currentSessionStartMs`；`SESSION_BREADCRUMBS` 移至 `logs` 数组尾部以免 400KB 超限从头裁剪时先丢失时间线；`Codec2Client`/`Adreno-GSL_RPC` 改为保留含错误/失败/崩溃/超时的关键线索。
+- **全量校验门禁**：
+  - 17 个 DEX 全量 158,900 个方法静态寄存器流校验 0 错误、15/15 项 ECDSA 签名与内部 SHA-256、APK v3 签名、`classes.dex`/`classes3.dex` 与 `AnalyticsConfig` 零改动核验，以及 `AnalyticsPolicyTests`（153 项断言）、`SplitScreenLayoutTests`（135 项检查）、`TelemetryBridgeTests`（243 项断言）全部通过。
+
 ## v1.0.14 (`versionCode = 10014`)
 
 ### 线上反馈与诊断日志降噪、会话统计修复与缺权限自查提醒

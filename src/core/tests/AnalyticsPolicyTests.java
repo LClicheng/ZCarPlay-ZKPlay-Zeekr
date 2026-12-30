@@ -326,6 +326,42 @@ public final class AnalyticsPolicyTests {
         check(!scrubbedTruncated.contains("未截断的中文昵称") && scrubbedTruncated.contains("name=<REDACTED_NAME>"),
                 "缺少后续键的蓝牙目标昵称兜底脱敏必须生效");
 
+        // 18. v1.0.15 回归：ssid= 脱敏、超 64 字符设备名、JSON 转义引号含空格密钥、昵称内含 model=、Codec2Client/Adreno 错误保留
+        String ssidAutoFill = "I/DiPlay-Hotspot: hotspot auto-fill received via LAN (QR): ssid=张三的 iPhone security=WPA2";
+        String scrubbedSsid1 = AnalyticsPolicy.fpScrubSensitive(ssidAutoFill, "");
+        check(!scrubbedSsid1.contains("张三") && !scrubbedSsid1.contains("iPhone")
+                && scrubbedSsid1.contains("ssid=<REDACTED_SSID>") && scrubbedSsid1.contains("security=WPA2"),
+                "热点自动填充 ssid= 含空格必须完整脱敏且保留后续字段");
+        String ssidStep = "STEP wifi/ap-ready: backend=local ssid=My Car WiFi band=5GHz channel=36 bssid=AA:BB:CC:DD:EE:FF";
+        String scrubbedSsid2 = AnalyticsPolicy.fpScrubSensitive(ssidStep, "");
+        check(!scrubbedSsid2.contains("My Car WiFi") && scrubbedSsid2.contains("ssid=<REDACTED_SSID>")
+                && scrubbedSsid2.contains("band=5GHz") && scrubbedSsid2.contains("bssid=<REDACTED_MAC>"),
+                "热点就绪日志 ssid= 含空格必须脱敏且保留 band/channel");
+        String escapedJson = "{\\\"password\\\":\\\"my secret pwd\\\",\\\"ssid\\\":\\\"Home 5G\\\"}";
+        String scrubbedEscaped = AnalyticsPolicy.fpScrubSensitive(escapedJson, "");
+        check(!scrubbedEscaped.contains("my secret") && !scrubbedEscaped.contains("pwd")
+                && !scrubbedEscaped.contains("Home 5G")
+                && scrubbedEscaped.contains("\\\"password\\\":<REDACTED_SECRET>")
+                && scrubbedEscaped.contains("\\\"ssid\\\":<REDACTED_SSID>"),
+                "JSON 转义引号含空格密钥与 ssid 必须完整脱敏");
+        String longName = "N".repeat(80);
+        String scrubbedLongName = AnalyticsPolicy.fpScrubSensitive("{\"deviceName\":\"" + longName + "\"}", "");
+        check(!scrubbedLongName.contains("N".repeat(16)) && scrubbedLongName.contains("\"deviceName\":<REDACTED_NAME>"),
+                "超过 64 字符的引号设备名必须完整脱敏");
+        String nameWithModel = "AirPlay device info name=张三 model=Fake deviceId=AA:BB:CC:DD:EE:FF wifiMac=11:22:33:44:55:66 model=iPhone18,4";
+        String scrubbedNameModel = AnalyticsPolicy.fpScrubSensitive(nameWithModel, "");
+        check(!scrubbedNameModel.contains("张三") && !scrubbedNameModel.contains("Fake")
+                && scrubbedNameModel.contains("name=<REDACTED_NAME>") && scrubbedNameModel.contains("model=iPhone18,4"),
+                "昵称内部包含 model= 时仍须完整脱敏且保留真实机型");
+        check(!((Boolean) logFilter.invoke(null, "12-30 23:01:00.001 D/Codec2Client(20031): query -- param skipped")),
+                "Codec2Client 常规调试日志应继续过滤");
+        check((Boolean) logFilter.invoke(null, "12-30 23:01:00.002 E/Codec2Client(20031): queue failed: -12"),
+                "Codec2Client 含 fail 的错误日志必须保留");
+        check((Boolean) logFilter.invoke(null, "12-30 23:01:00.003 E/Adreno-GSL_RPC(20031): rpc died unexpectedly"),
+                "Adreno-GSL_RPC 含 died 的崩溃线索必须保留");
+        check(!((Boolean) logFilter.invoke(null, "12-30 23:01:00.004 W/Adreno-GSL_RPC(20031): cache warmup")),
+                "Adreno-GSL_RPC 常规非故障日志应继续过滤");
+
         System.out.println("全部埋点策略 JVM 单元测试通过：共 " + passed + " 项断言");
     }
 }

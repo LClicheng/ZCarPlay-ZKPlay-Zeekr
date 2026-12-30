@@ -814,7 +814,7 @@ public final class FeedbackDialogController {
         return Math.round(dp * ctx.getResources().getDisplayMetrics().density);
     }
 
-    /** 检查 CarPlay 连接必需的蓝牙/麦克风/定位权限是否缺失，返回简短温和提醒文案（全部已授时返回空串）。 */
+    /** 检查 CarPlay 连接必需的无线/麦克风核心权限是否缺失（对齐 WirelessPermissions 口径），返回简短温和提醒文案。 */
     private static String fpBuildMissingCorePermissionsHint(Context ctx) {
         if (ctx == null) {
             return "";
@@ -828,7 +828,11 @@ public final class FeedbackDialogController {
             if (ctx.checkSelfPermission("android.permission.RECORD_AUDIO") != PackageManager.PERMISSION_GRANTED) {
                 missing.add("麦克风");
             }
-            if (ctx.checkSelfPermission("android.permission.ACCESS_FINE_LOCATION") != PackageManager.PERMISSION_GRANTED) {
+            if (Build.VERSION.SDK_INT >= 33) {
+                if (ctx.checkSelfPermission("android.permission.NEARBY_WIFI_DEVICES") != PackageManager.PERMISSION_GRANTED) {
+                    missing.add("附近设备(Wi-Fi)");
+                }
+            } else if (ctx.checkSelfPermission("android.permission.ACCESS_FINE_LOCATION") != PackageManager.PERMISSION_GRANTED) {
                 missing.add("位置信息");
             }
             if (missing.isEmpty()) {
@@ -841,7 +845,7 @@ public final class FeedbackDialogController {
                 }
                 sb.append(missing.get(i));
             }
-            sb.append("」权限，可能导致 CarPlay 无法连接或无声，建议先在系统设置中开启。");
+            sb.append("」权限，可能导致 CarPlay 连接或语音异常，建议先在系统设置中开启。");
             return sb.toString();
         } catch (Throwable ignored) {
             return "";

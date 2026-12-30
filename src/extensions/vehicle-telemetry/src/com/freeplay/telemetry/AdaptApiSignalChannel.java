@@ -1,6 +1,7 @@
 package com.freeplay.telemetry;
 
 import android.content.Context;
+import android.os.Looper;
 import android.os.SystemClock;
 import com.shilapi.xcertplay.transport.VehicleGear;
 import java.lang.reflect.InvocationTargetException;
@@ -142,9 +143,10 @@ public final class AdaptApiSignalChannel implements SignalChannel {
         if (current != null) {
             return current;
         }
-        if (permanentlyUnavailable) {
+        if (permanentlyUnavailable || fpIsMainThread()) {
             return null;
         }
+        Context ctx;
         synchronized (lock) {
             if (sensorManager != null) {
                 return sensorManager;
@@ -157,27 +159,33 @@ public final class AdaptApiSignalChannel implements SignalChannel {
                 return null;
             }
             nextAttemptAtMs = now + RETRY_COOLDOWN_MS;
-            Object localCar = null;
-            boolean committed = false;
-            try {
-                Class<?> carCls = Class.forName(CAR_CLASS);
-                Method createMethod = carCls.getMethod("create", Context.class);
-                localCar = createMethod.invoke(null, appContext);
-                if (localCar == null) {
-                    lastError = "Car.create为空";
-                    return null;
+            ctx = appContext;
+        }
+        Object localCar = null;
+        boolean committed = false;
+        try {
+            Class<?> carCls = Class.forName(CAR_CLASS);
+            Method createMethod = carCls.getMethod("create", Context.class);
+            localCar = createMethod.invoke(null, ctx);
+            if (localCar == null) {
+                lastError = "Car.create为空";
+                return null;
+            }
+            fpConnectCarIfPresent(localCar);
+            Class<?> iCarCls = Class.forName(ICAR_CLASS);
+            Method getSensorManagerMethod = iCarCls.getMethod("getSensorManager");
+            Object manager = getSensorManagerMethod.invoke(localCar);
+            if (manager == null) {
+                lastError = "SensorManager为空";
+                return null;
+            }
+            Class<?> iSensorCls = Class.forName(ISENSOR_CLASS);
+            Method latestMethod = iSensorCls.getMethod("getSensorLatestValue", int.class);
+            Method eventMethod = iSensorCls.getMethod("getSensorEvent", int.class);
+            synchronized (lock) {
+                if (!started || sensorManager != null) {
+                    return sensorManager;
                 }
-                fpConnectCarIfPresent(localCar);
-                Class<?> iCarCls = Class.forName(ICAR_CLASS);
-                Method getSensorManagerMethod = iCarCls.getMethod("getSensorManager");
-                Object manager = getSensorManagerMethod.invoke(localCar);
-                if (manager == null) {
-                    lastError = "SensorManager为空";
-                    return null;
-                }
-                Class<?> iSensorCls = Class.forName(ISENSOR_CLASS);
-                Method latestMethod = iSensorCls.getMethod("getSensorLatestValue", int.class);
-                Method eventMethod = iSensorCls.getMethod("getSensorEvent", int.class);
                 carInstance = localCar;
                 sensorManager = manager;
                 getSensorLatestValueMethod = latestMethod;
@@ -185,21 +193,30 @@ public final class AdaptApiSignalChannel implements SignalChannel {
                 lastError = null;
                 committed = true;
                 return manager;
-            } catch (Throwable t) {
-                Throwable cause = (t instanceof InvocationTargetException && t.getCause() != null) ? t.getCause() : t;
-                lastError = cause.getClass().getSimpleName();
-                if (cause instanceof NoSuchMethodException
-                        || cause instanceof ClassNotFoundException
-                        || cause instanceof SecurityException) {
-                    // Android 12+ 隐藏 API 拦截或接口不存在属于进程级持久不可用，永久锁定避免周期性重试刷日志
-                    permanentlyUnavailable = true;
-                }
-                return null;
-            } finally {
-                if (!committed && localCar != null) {
-                    fpCloseCarHandle(localCar);
-                }
             }
+        } catch (Throwable t) {
+            Throwable cause = (t instanceof InvocationTargetException && t.getCause() != null) ? t.getCause() : t;
+            lastError = cause.getClass().getSimpleName();
+            if (cause instanceof NoSuchMethodException
+                    || cause instanceof ClassNotFoundException
+                    || cause instanceof SecurityException) {
+                // Android 12+ 隐藏 API 拦截或接口不存在属于进程级持久不可用，永久锁定避免周期性重试刷日志
+                permanentlyUnavailable = true;
+            }
+            return null;
+        } finally {
+            if (!committed && localCar != null) {
+                fpCloseCarHandle(localCar);
+            }
+        }
+    }
+
+    private static boolean fpIsMainThread() {
+        try {
+            Looper main = Looper.getMainLooper();
+            return main != null && Looper.myLooper() == main;
+        } catch (Throwable ignored) {
+            return false;
         }
     }
 

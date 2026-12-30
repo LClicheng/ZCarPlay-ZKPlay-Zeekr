@@ -197,7 +197,9 @@ public final class FreePlayAnalytics {
             root.put("version_name", verName);
             root.put("version_code", verCode);
             root.put("event_type", "feedback");
-            root.put("reason", AnalyticsPolicy.fpTrimUtf8Bytes(reason == null ? "用户意见反馈" : reason, 240));
+            root.put("reason", AnalyticsPolicy.fpScrubSensitive(
+                    AnalyticsPolicy.fpTrimUtf8Bytes(reason == null ? "用户意见反馈" : reason, 240),
+                    AnalyticsConfig.API_KEY));
             root.put("has_error", false);
             root.put("client_time", new SimpleDateFormat("yyyy-MM-dd HH:mm:ss", Locale.US).format(new Date()));
 
@@ -375,8 +377,10 @@ public final class FreePlayAnalytics {
                 if (!detail.isEmpty()) {
                     lastPeerModel = AnalyticsPolicy.fpTrimUtf8Bytes(detail, 64);
                 }
-                if (currentSessionStartMs == 0L) {
-                    currentSessionStartMs = now;
+                synchronized (SESSION_STATS_LOCK) {
+                    if (currentSessionStartMs == 0L) {
+                        currentSessionStartMs = now;
+                    }
                 }
                 fpRecordBreadcrumb("device_info" + (lastPeerModel.isEmpty() ? "" : (" model=" + lastPeerModel)));
             } else if ("active".equals(state)) {
@@ -434,13 +438,15 @@ public final class FreePlayAnalytics {
                     currentSessionStartMs = 0L;
                     currentSessionFirstFrameReported = false;
                 }
+                String endedPeerModel = lastPeerModel;
+                lastPeerModel = "";
                 fpRecordBreadcrumb("ended dur=" + durSec + "s frame=" + hadFirstFrame
-                        + (lastPeerModel.isEmpty() ? "" : (" " + lastPeerModel)));
+                        + (endedPeerModel.isEmpty() ? "" : (" " + endedPeerModel)));
                 if (!wasActive || durSec <= 0L) {
                     return;
                 }
                 String reason = "CarPlay 会话结束（持续 " + durSec + "s"
-                        + (lastPeerModel.isEmpty() ? "" : (", " + lastPeerModel)) + "）";
+                        + (endedPeerModel.isEmpty() ? "" : (", " + endedPeerModel)) + "）";
                 TelemetryQueueClient.fpInstance().fpEnqueueAsync(
                         "carplay_session_end",
                         reason,
@@ -453,6 +459,7 @@ public final class FreePlayAnalytics {
                 String safeErr = AnalyticsPolicy.fpScrubSensitive(
                         AnalyticsPolicy.fpTrimUtf8Bytes(detail, 512), AnalyticsConfig.API_KEY);
                 lastTransportError = safeErr;
+                lastPeerModel = "";
                 synchronized (SESSION_STATS_LOCK) {
                     if (currentSessionActiveMs > 0L) {
                         totalConnectedDurationSec += Math.max(0L, (now - currentSessionActiveMs) / 1000L);
@@ -924,14 +931,6 @@ public final class FreePlayAnalytics {
     private static JSONArray fpCollectRecentDiagnosticLogs(Context app) {
         JSONArray arr = new JSONArray();
         try {
-            synchronized (SESSION_BREADCRUMBS) {
-                for (String crumb : SESSION_BREADCRUMBS) {
-                    arr.put(crumb);
-                }
-            }
-        } catch (Throwable ignored) {
-        }
-        try {
             File logFile = new File(app.getFilesDir(), "logs/diplay.log");
             if (logFile.isFile() && logFile.length() > 0L) {
                 ArrayDeque<String> tail = new ArrayDeque<String>(MAX_LOG_TAIL_LINES + 4);
@@ -961,6 +960,15 @@ public final class FreePlayAnalytics {
         }
         // 补充采集自有进程近期关键 logcat（含扩展加载、音频/DSP、车况通道、崩溃/异常栈），解决 diplay.log 为空时的排障盲区
         fpAppendOwnProcessLogcat(arr);
+        // 会话时间线面包屑追加在尾部，避免 400KB 超限从头部裁剪时优先丢失关键时间线
+        try {
+            synchronized (SESSION_BREADCRUMBS) {
+                for (String crumb : SESSION_BREADCRUMBS) {
+                    arr.put(crumb);
+                }
+            }
+        } catch (Throwable ignored) {
+        }
         return arr;
     }
 
@@ -1035,11 +1043,16 @@ public final class FreePlayAnalytics {
         if (line == null || line.isEmpty()) {
             return false;
         }
+        // Codec2Client / Adreno-GSL_RPC 仅过滤常规信息行，保留明确错误/崩溃/超时线索
+        String lower = line.toLowerCase(Locale.US);
+        boolean isCriticalCodecOrGpu = lower.contains("fatal") || lower.contains("crash")
+                || lower.contains("died") || lower.contains("abort")
+                || lower.contains("timed_out") || lower.contains("error")
+                || lower.contains("fail") || line.contains(" F/");
         // 先过滤高频车机 UI / HAL 噪音（避免被 DiPlayActivity / SameTaskCarPlayHostActivity 关键字短路绕过）
         if ((line.contains("Choreographer") && line.contains("Frame time is"))
                 || line.contains("detachBuffer: ")
-                || line.contains("Codec2Client")
-                || line.contains("Adreno-GSL_RPC")
+                || ((line.contains("Codec2Client") || line.contains("Adreno-GSL_RPC")) && !isCriticalCodecOrGpu)
                 || (line.contains("ViewRootImpl") && (line.contains("playSoundEffect")
                         || line.contains("processKeyEvent")
                         || line.contains("use blastSync")))

@@ -43,9 +43,15 @@ public final class AnalyticsPolicy {
     private static final Pattern BEARER_PATTERN = Pattern.compile("(?i)(Bearer\\s+)[A-Za-z0-9._~+/=-]{4,}");
     private static final Pattern HEADER_COOKIE_PATTERN = Pattern.compile("(?i)((?:Cookie|Set-Cookie|Authorization)\\s*[:=]\\s*)([^\\r\\n;,]{4,})");
     private static final Pattern KV_SECRET_PATTERN = Pattern.compile(
-            "(?i)(\"?(?:password|passwd|pwd|psk|passphrase|wifi_password|token|access_token|refresh_token|secret|client_secret|api_key|apikey|x-api-key|auth_code|private_key|session_id)\"?\\s*[:=]\\s*)(?:\"[^\"\\r\\n]+\"|'[^'\\r\\n]+'|[^\\s\"',;&}\\]]{2,})");
+            "(?i)((?:\\\\\"|\")?(?:password|passwd|pwd|psk|passphrase|wifi_password|token|access_token|refresh_token|secret|client_secret|api_key|apikey|x-api-key|auth_code|private_key|session_id)(?:\\\\\"|\")?\\s*[:=]\\s*)(?:\\\\\"(?:(?!\\\\\")[^\\r\\n])+\\\\\"|\"[^\"\\r\\n]+\"|'[^'\\r\\n]+'|[^\\s\"',;&}\\]]{2,})");
     private static final Pattern NAME_KV_PATTERN = Pattern.compile(
-            "(?i)(\"?(?:phone|device|peer|host)name\"?\\s*[:=]\\s*)(?:\"[^\"\\r\\n]{1,64}\"|'[^'\\r\\n]{1,64}'|[^\\s\"',;&}\\]]{1,64})");
+            "(?i)((?:\\\\\"|\")?(?:phone|device|peer|host)name(?:\\\\\"|\")?\\s*[:=]\\s*)(?:\\\\\"(?:(?!\\\\\")[^\\r\\n])+\\\\\"|\"[^\"\\r\\n]+\"|'[^'\\r\\n]+'|[^\\s\"',;&}\\]]+)");
+    private static final Pattern SSID_BOUNDED_PATTERN = Pattern.compile(
+            "(?i)(\\bssid\\s*=\\s*)(?!<REDACTED_SSID>)([^\\r\\n]*?)(?=\\s+(?:security|band|channel|bssid|address|psk|passphrase|password)\\s*=)");
+    private static final Pattern SSID_KV_PATTERN = Pattern.compile(
+            "(?i)((?:\\\\\"|\")?\\bssid(?:\\\\\"|\")?\\s*[:=]\\s*)(?!<REDACTED_SSID>)(?:\\\\\"(?:(?!\\\\\")[^\\r\\n])+\\\\\"|\"[^\"\\r\\n]+\"|'[^'\\r\\n]+'|[^\\s\"',;&}\\]]+)");
+    private static final Pattern BARE_PEER_NAME_STRICT_PATTERN = Pattern.compile(
+            "(?i)(\\bname\\s*=\\s*)([^\\r\\n]*)(?=\\s+(?:deviceId|address)\\s*=)");
     private static final Pattern BARE_PEER_NAME_BOUNDED_PATTERN = Pattern.compile(
             "(?i)(\\bname\\s*=\\s*)(.*?)(?=\\s+(?:address|deviceId|wifiMac|model|localBt|btMac|mac)\\s*=)");
     private static final Pattern BARE_PEER_NAME_FALLBACK_PATTERN = Pattern.compile(
@@ -506,6 +512,9 @@ public final class AnalyticsPolicy {
         out = HEADER_COOKIE_PATTERN.matcher(out).replaceAll("$1<REDACTED_SECRET>");
         out = KV_SECRET_PATTERN.matcher(out).replaceAll("$1<REDACTED_SECRET>");
         out = NAME_KV_PATTERN.matcher(out).replaceAll("$1<REDACTED_NAME>");
+        out = SSID_BOUNDED_PATTERN.matcher(out).replaceAll("$1<REDACTED_SSID>");
+        out = SSID_KV_PATTERN.matcher(out).replaceAll("$1<REDACTED_SSID>");
+        out = BARE_PEER_NAME_STRICT_PATTERN.matcher(out).replaceAll("$1<REDACTED_NAME>");
         out = BARE_PEER_NAME_BOUNDED_PATTERN.matcher(out).replaceAll("$1<REDACTED_NAME>");
         out = BARE_PEER_NAME_FALLBACK_PATTERN.matcher(out).replaceAll("$1<REDACTED_NAME>");
         out = MAC_PATTERN.matcher(out).replaceAll("<REDACTED_MAC>");
