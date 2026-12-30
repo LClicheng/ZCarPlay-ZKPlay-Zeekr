@@ -9,7 +9,7 @@
 
   <p>
     <img src="https://img.shields.io/badge/Platform-Android%2010%2B%20Head%20Unit-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Platform" />
-    <img src="https://img.shields.io/badge/App-ZCarPlay%20v1.0.13-0D9488?style=flat-square" alt="App Version" />
+    <img src="https://img.shields.io/badge/App-ZCarPlay%20v1.0.15-0D9488?style=flat-square" alt="App Version" />
     <img src="https://img.shields.io/badge/Extensions-10%20Built--in-2563EB?style=flat-square" alt="Extensions" />
     <img src="https://img.shields.io/badge/License-GPL--3.0-16A34A?style=flat-square" alt="License GPL-3.0" />
   </p>
@@ -39,7 +39,7 @@
     </a>
     &nbsp;
     <a href="./CHANGELOG.md">
-      <img src="https://img.shields.io/badge/%E6%9B%B4%E6%96%B0%E6%97%A5%E5%BF%97-v1.0.13-2563EB?style=for-the-badge" alt="查看更新日志" />
+      <img src="https://img.shields.io/badge/%E6%9B%B4%E6%96%B0%E6%97%A5%E5%BF%97-v1.0.15-2563EB?style=for-the-badge" alt="查看更新日志" />
     </a>
   </p>
 
