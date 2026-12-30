@@ -1,5 +1,16 @@
 # Changelog
 
+## v1.0.12 (`versionCode = 10012`)
+
+### 修复极氪 8295 返回车机桌面崩溃与更新弹窗防静默失效加固
+- **修复点击顶栏「返回车机桌面」触发 `IllegalStateException` 闪退（`zcplay-core 1327`）**：
+  - `DiPlayActivity.openCarHome()` 启动 `ACTION_MAIN` + `CATEGORY_HOME` 时补齐 `Intent.FLAG_ACTIVITY_NEW_TASK`（`0x10000000`），与 `CarPlayController` 会话侧保持一致，消除极氪 8295 定制窗口管理校验 `Can't change activity type once set`（`mActivityType=home` 与 `standard` 任务栈冲突）导致的直接闪退；
+  - 外层增加 `try/catch (Throwable)`，捕获异常时记录警告日志并平滑降级调用 `moveTaskToBack(true)` 回到车机桌面。
+- **加固应用内更新弹窗降级兜底（`zcplay-core 1327`）**：
+  - `AppUpdateController.fpShowUpdateDialog()` 对 `AuroraDialogBuilder.fpCreateModalDialog()` 调用增加独立异常捕获；若主题弹窗类因任何运行环境或类加载异常失败，自动降级为原生 `android.app.Dialog` 展示更新卡片，杜绝未来再次静默吞掉新版本更新提示。
+- **全量校验门禁**：
+  - 安装包内全部 17 个 DEX（3 个主壳 DEX + 4 个底包模块 DEX + 10 个内置扩展 DEX）寄存器类型流静态校验全部 0 错误通过；全部 15 项 ECDSA 模块/底包签名与内部文件 SHA-256 校验、APK v3 签名校验及既有 JVM 单测全部通过。
+
 ## v1.0.11 (`versionCode = 10011`)
 
 ### 基于 v1.0.10 极氪 8295 实车线上日志的稳定性、视频缓冲与补盲诊断修复

@@ -3041,7 +3041,17 @@ public final class DiPlayActivity extends androidx.activity.ComponentActivity im
     }
 
     public final void openCarHome() {
-        startActivity(new android.content.Intent("android.intent.action.MAIN").addCategory("android.intent.category.HOME"));
+        try {
+            startActivity(new android.content.Intent("android.intent.action.MAIN")
+                    .addCategory("android.intent.category.HOME")
+                    .addFlags(android.content.Intent.FLAG_ACTIVITY_NEW_TASK));
+        } catch (java.lang.Throwable th) {
+            com.shilapi.xcertplay.DiagnosticLog.w("xcertplay-ui", "openCarHome failed, falling back to moveTaskToBack", th);
+            try {
+                moveTaskToBack(true);
+            } catch (java.lang.Throwable ignored) {
+            }
+        }
     }
 
     public final void navigateBack() throws kotlin.NoWhenBranchMatchedException, java.io.IOException {

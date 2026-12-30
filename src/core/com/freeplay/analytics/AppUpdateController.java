@@ -324,7 +324,14 @@ public final class AppUpdateController {
             btnRow.addView(openBtn, openLp);
             card.addView(btnRow);
 
-            Dialog dialog = AuroraDialogBuilder.fpCreateModalDialog(activity, card, dark, 680, 0.84f);
+            Dialog dialog;
+            try {
+                dialog = AuroraDialogBuilder.fpCreateModalDialog(activity, card, dark, 680, 0.84f);
+            } catch (Throwable ignored) {
+                dialog = new Dialog(activity);
+                dialog.requestWindowFeature(android.view.Window.FEATURE_NO_TITLE);
+                dialog.setContentView(card);
+            }
             dialog.setCancelable(!force);
             dialog.setCanceledOnTouchOutside(!force);
             activeUpdateDialogRef = new WeakReference<Dialog>(dialog);
