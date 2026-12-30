@@ -117,6 +117,11 @@ public final class HomeScreenMonitor {
     public final void poll() {
         java.lang.Object obj;
         long jCurrentTimeMillis = java.lang.System.currentTimeMillis();
+        if (jCurrentTimeMillis + 5000L < this.since) {
+            this.since = jCurrentTimeMillis - 600000L;
+            this.newestTime = 0L;
+            this.newestPackage = null;
+        }
         try {
             kotlin.Result.Companion companion = kotlin.Result.Companion;
             com.shilapi.xcertplay.HomeScreenMonitor homeScreenMonitor = this;

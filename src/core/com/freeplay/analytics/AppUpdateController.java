@@ -45,7 +45,7 @@ import javax.net.ssl.HttpsURLConnection;
  * FreePlay 专属站点版本更新提示控制器（仅提示并引导前往官网下载，不执行应用内 APK 下载或拉起系统安装器）：
  * - 走专属域名 RELEASE_URL + 四级动态优选路由（EdgeRouteManager）+ X-Api-Key 鉴权；
  * - 冷启动 6 小时静默检查，发现新版本时弹出全自制分辨率自适应极光更新弹框；
- * - 支持在「关于」页手动一键检查更新，提供“打开官网下载”与“复制官网地址”引导，适配车机通过 ZEELoad / ADB 覆盖安装。
+ * - 支持在「关于」页手动一键检查更新，提供“打开官网下载”与“复制官网地址”引导，适配车机通过 ADB / 车机安装工具覆盖安装。
  */
 public final class AppUpdateController {
     private static final String PREF_UPDATE = "fp_app_update";
@@ -268,7 +268,7 @@ public final class AppUpdateController {
             String sizePart = sizeBytes > 0L
                     ? String.format(Locale.US, "（约 %.1f MB）", sizeBytes / (1024.0 * 1024.0))
                     : "";
-            siteBox.setText("请前往官网下载最新安装包" + sizePart + "，并通过 ZEELoad / ADB 覆盖安装：\n" + siteUrl);
+            siteBox.setText("请前往官网下载最新安装包" + sizePart + "，并通过 ADB / 车机安装工具覆盖安装：\n" + siteUrl);
             siteBox.setTextSize(TypedValue.COMPLEX_UNIT_SP, 13.5f);
             siteBox.setTextColor(accent);
             siteBox.setLineSpacing(fpDp(activity, 3), 1.0f);

@@ -80,6 +80,22 @@ public final class CarPlayVideo implements com.shilapi.xcertplay.orchestration.C
         next.fpAssignVisualSink(this);
     }
 
+    public final void detach(com.shilapi.xcertplay.orchestration.CarPlayController expected) {
+        if (expected == null || controller != expected) {
+            return;
+        }
+        controller = null;
+        streamId = null;
+        url = null;
+        itemUuid = null;
+        pendingSeekMillis = null;
+        playing = false;
+        streaming = false;
+        pendingUrls.clear();
+        main.removeCallbacksAndMessages(null);
+        expected.fpAssignVisualSink(null);
+    }
+
     public static final void onVideoAllowedChanged$lambda$2() {
         INSTANCE.fpShutPlayer("the car left P");
     }

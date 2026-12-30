@@ -37,6 +37,12 @@ public final class ParkingOutput {
             Intrinsics.checkNotNullExpressionValue(surface, "getSurface(...)");
             this.surface = surface;
         } catch (Throwable th) {
+            if (this.reader != null) {
+                try {
+                    this.reader.close();
+                } catch (Throwable ignored) {
+                }
+            }
             this.thread.quitSafely();
             throw th;
         }

@@ -241,11 +241,24 @@ public final class AirPlayAudioReceiver {
         }
         this.activeSampleRate = this.sampleRate;
         this.pcmQueue.clear();
-        final DatagramSocket datagramSocket = new DatagramSocket(0);
-        datagramSocket.setSoTimeout(200);
-        datagramSocket.setReceiveBufferSize(CinemaVideoWorker.MAX_POOL_BUFFER_BYTES);
-        DatagramSocket datagramSocket2 = new DatagramSocket(0);
-        datagramSocket2.setSoTimeout(200);
+        final DatagramSocket datagramSocket;
+        DatagramSocket datagramSocket2 = null;
+        DatagramSocket tmpData = null;
+        try {
+            tmpData = new DatagramSocket(0);
+            tmpData.setSoTimeout(200);
+            tmpData.setReceiveBufferSize(CinemaVideoWorker.MAX_POOL_BUFFER_BYTES);
+            datagramSocket2 = new DatagramSocket(0);
+            datagramSocket2.setSoTimeout(200);
+            datagramSocket = tmpData;
+        } catch (Throwable sockErr) {
+            if (tmpData != null) { try { tmpData.close(); } catch (Throwable ignored) {} }
+            if (datagramSocket2 != null) { try { datagramSocket2.close(); } catch (Throwable ignored) {} }
+            this.dataLocalPort = 0;
+            this.controlLocalPort = 0;
+            this.running.set(false);
+            throw sockErr;
+        }
         this.dataSocket = datagramSocket;
         this.controlSocket = datagramSocket2;
         this.dataLocalPort = datagramSocket.getLocalPort();
@@ -388,9 +401,14 @@ public final class AirPlayAudioReceiver {
                 Intrinsics.checkNotNullExpressionValue(mediaFormatCreateAudioFormat, "apply(...)");
                 MediaCodec mediaCodecCreateDecoderByType = MediaCodec.createDecoderByType(str);
                 Intrinsics.checkNotNullExpressionValue(mediaCodecCreateDecoderByType, "createDecoderByType(...)");
-                mediaCodecCreateDecoderByType.configure(mediaFormatCreateAudioFormat, (Surface) null, (MediaCrypto) null, 0);
-                mediaCodecCreateDecoderByType.start();
-                this.codec = mediaCodecCreateDecoderByType;
+                try {
+                    mediaCodecCreateDecoderByType.configure(mediaFormatCreateAudioFormat, (Surface) null, (MediaCrypto) null, 0);
+                    mediaCodecCreateDecoderByType.start();
+                    this.codec = mediaCodecCreateDecoderByType;
+                } catch (Throwable initErr) {
+                    try { mediaCodecCreateDecoderByType.release(); } catch (Throwable ignored) {}
+                    throw initErr;
+                }
                 this.onLog.invoke("RAOP audio decoder started mime=" + str + " ct=" + this.codecType + " sr=" + this.sampleRate);
                 obj = Result.constructor-impl(Unit.INSTANCE);
             } catch (Throwable th) {

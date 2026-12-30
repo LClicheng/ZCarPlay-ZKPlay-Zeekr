@@ -167,7 +167,7 @@ public final class AirPlayCrypto {
         }
 
         public java.lang.String toString() {
-            return "X25519KeyPair(privateKey=" + java.util.Arrays.toString(this.privateKey) + ", publicKey=" + java.util.Arrays.toString(this.publicKey) + ")";
+            return "X25519KeyPair(privateKey=<redacted>, publicKey=" + java.util.Arrays.toString(this.publicKey) + ")";
         }
 
         public X25519KeyPair(byte[] bArr, byte[] bArr2) {
@@ -231,7 +231,7 @@ public final class AirPlayCrypto {
         }
 
         public java.lang.String toString() {
-            return "Ed25519KeyPair(privateKey=" + java.util.Arrays.toString(this.privateKey) + ", publicKey=" + java.util.Arrays.toString(this.publicKey) + ")";
+            return "Ed25519KeyPair(privateKey=<redacted>, publicKey=" + java.util.Arrays.toString(this.publicKey) + ")";
         }
 
         public Ed25519KeyPair(byte[] bArr, byte[] bArr2) {

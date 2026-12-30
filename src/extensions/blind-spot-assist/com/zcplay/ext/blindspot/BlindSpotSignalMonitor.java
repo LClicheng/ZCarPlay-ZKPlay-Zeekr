@@ -62,6 +62,7 @@ public final class BlindSpotSignalMonitor {
     private final AtomicBoolean activeSpeedSyncPending;
     private final Runnable activeSpeedSyncRunnable;
     private final Context appContext;
+    private final BlindSpotBindBackoff bindBackoff = new BlindSpotBindBackoff();
     private volatile boolean bound;
     private volatile long boundAtMs;
     private volatile IBinder currentRemoteBinder;
@@ -553,7 +554,9 @@ public final class BlindSpotSignalMonitor {
         if (!blindSpotSignalMonitor.started || blindSpotSignalMonitor.bound) {
             return;
         }
-        blindSpotSignalMonitor.fpQueueWireAsync();
+        if (blindSpotSignalMonitor.bindBackoff.shouldAttempt(SystemClock.elapsedRealtime())) {
+            blindSpotSignalMonitor.fpQueueWireAsync();
+        }
     }
 
     public final BlindSpotLiveState getLastEmitted() {
@@ -992,8 +995,9 @@ public final class BlindSpotSignalMonitor {
             blindSpotSignalMonitor.bound = zBindService;
             if (zBindService) {
                 blindSpotSignalMonitor.boundAtMs = SystemClock.elapsedRealtime();
+                blindSpotSignalMonitor.bindBackoff.recordSuccess();
                 blindSpotSignalMonitor.log("Bound to passive vehicle turn-signal channel");
-            } else {
+            } else if (blindSpotSignalMonitor.bindBackoff.recordFailure(SystemClock.elapsedRealtime())) {
                 blindSpotSignalMonitor.log("Passive turn-signal channel unavailable on this head unit");
             }
         } catch (Throwable th) {

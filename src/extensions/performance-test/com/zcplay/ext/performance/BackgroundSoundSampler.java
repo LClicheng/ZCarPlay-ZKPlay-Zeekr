@@ -39,6 +39,7 @@ public final class BackgroundSoundSampler implements AutoCloseable, ServiceConne
     private Double prevSpeed;
     private double prevSpeedAt;
     private volatile IBinder service;
+    private final PerfSamplerThrottle throttle = new PerfSamplerThrottle();
     private boolean thValid;
     private int tick;
     private final VehicleTelemetryController vehicle;
@@ -211,6 +212,9 @@ public final class BackgroundSoundSampler implements AutoCloseable, ServiceConne
         }
         double dFpOpNowSeconds = SamplingKt.fpOpNowSeconds();
         long jElapsedRealtime = SystemClock.elapsedRealtime();
+        if (this.throttle.shouldSkipPoll(jElapsedRealtime, this.lastGear == GearState.PARK, this.prevSpeed)) {
+            return;
+        }
         int i = this.tick;
         this.tick = i + 1;
         boolean zBooleanValue = ((Boolean) this.fractionalPedalsProvider.invoke()).booleanValue();

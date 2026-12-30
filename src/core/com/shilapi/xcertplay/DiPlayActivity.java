@@ -20903,7 +20903,7 @@ public final class DiPlayActivity extends androidx.activity.ComponentActivity im
                 com.shilapi.xcertplay.DiPlayActivity.showRestoreSubscriptionsDialog$lambda$1104$lambda$1103$lambda$1102$lambda$1093(this.f$0, alertDialog, objectRef2, listFpFetchTickets, countDownLatch);
             }
         });
-        countDownLatch.await();
+        countDownLatch.await(5L, java.util.concurrent.TimeUnit.SECONDS);
         kotlin.jvm.internal.Ref.IntRef intRef2 = new kotlin.jvm.internal.Ref.IntRef();
         kotlin.jvm.internal.Ref.BooleanRef booleanRef2 = new kotlin.jvm.internal.Ref.BooleanRef();
         final int size = listFpFetchTickets.size();
@@ -21008,13 +21008,16 @@ public final class DiPlayActivity extends androidx.activity.ComponentActivity im
     }
 
     public static final void showRestoreSubscriptionsDialog$lambda$1104$lambda$1103$lambda$1102$lambda$1093(com.shilapi.xcertplay.DiPlayActivity diPlayActivity, android.app.AlertDialog alertDialog, kotlin.jvm.internal.Ref.ObjectRef objectRef, java.util.List list, java.util.concurrent.CountDownLatch countDownLatch) {
-        if (!diPlayActivity.isDestroyed()) {
-            alertDialog.dismiss();
-            java.lang.String string = diPlayActivity.getString(com.shilapi.xcertplay.host.R.string.settings_extensions_progress_restoring, new java.lang.Object[]{1, java.lang.Integer.valueOf(list.size())});
-            kotlin.jvm.internal.Intrinsics.checkNotNullExpressionValue(string, "getString(...)");
-            objectRef.element = diPlayActivity.fpPresentAddonIngestProgressModal(string);
+        try {
+            if (!diPlayActivity.isDestroyed() && !diPlayActivity.isFinishing()) {
+                alertDialog.dismiss();
+                java.lang.String string = diPlayActivity.getString(com.shilapi.xcertplay.host.R.string.settings_extensions_progress_restoring, new java.lang.Object[]{1, java.lang.Integer.valueOf(list.size())});
+                kotlin.jvm.internal.Intrinsics.checkNotNullExpressionValue(string, "getString(...)");
+                objectRef.element = diPlayActivity.fpPresentAddonIngestProgressModal(string);
+            }
+        } finally {
+            countDownLatch.countDown();
         }
-        countDownLatch.countDown();
     }
 
     public static final kotlin.Unit showRestoreSubscriptionsDialog$lambda$1104$lambda$1103$lambda$1102$lambda$1097$lambda$1094(int i, int i2, kotlin.jvm.internal.Ref.ObjectRef objectRef, com.shilapi.xcertplay.media.HotUpdateExtensions.ImportProgress importProgress) {
@@ -24409,8 +24412,8 @@ public final class DiPlayActivity extends androidx.activity.ComponentActivity im
             return;
         }
         final android.content.SharedPreferences sharedPreferences = getSharedPreferences(com.shilapi.xcertplay.network.ManualHotspotManagerKt.ZCPLAY_PREFS, 0);
-        java.lang.String str = "192.168.0.184:8899";
-        java.lang.String string = sharedPreferences.getString("diag_pc", "192.168.0.184:8899");
+        java.lang.String str = "";
+        java.lang.String string = sharedPreferences.getString("diag_pc", "");
         if (string != null) {
             if (kotlin.text.StringsKt.isBlank(string)) {
                 string = null;
@@ -24423,7 +24426,7 @@ public final class DiPlayActivity extends androidx.activity.ComponentActivity im
         final android.widget.EditText editText = new android.widget.EditText(context);
         editText.setText(str);
         editText.setSingleLine();
-        editText.setHint(fpFetchGermanUi() ? "IP-Adresse und Port des PCs, z. B. 192.168.0.184:8899" : "电脑 IP:端口,如 192.168.0.184:8899");
+        editText.setHint(fpFetchGermanUi() ? "IP-Adresse und Port des PCs, z. B. 192.168.x.x:8899" : "电脑 IP:端口,如 192.168.x.x:8899");
         android.widget.LinearLayout linearLayout = new android.widget.LinearLayout(context);
         linearLayout.setOrientation(1);
         linearLayout.setPadding(dp(24), dp(8), dp(24), 0);
@@ -24468,10 +24471,11 @@ public final class DiPlayActivity extends androidx.activity.ComponentActivity im
         try {
             kotlin.Result.Companion companion = kotlin.Result.Companion;
             kotlin.jvm.internal.Intrinsics.checkNotNull(context);
-            java.lang.String strFpDiagDigestCopy = diPlayActivity.fpDiagDigestCopy(context);
-            if (!kotlin.text.StringsKt.contains$default(str, ":", false, 2, (java.lang.Object) null)) {
-                str = str + ":8899";
+            str = com.shilapi.xcertplay.DiagEndpointValidator.normalizeAndValidate(str);
+            if (str == null) {
+                throw new java.lang.IllegalArgumentException("仅支持局域网 IPv4:端口");
             }
+            java.lang.String strFpDiagDigestCopy = diPlayActivity.fpDiagDigestCopy(context);
             java.net.URLConnection uRLConnectionOpenConnection = new java.net.URL("http://" + str + "/diag").openConnection();
             kotlin.jvm.internal.Intrinsics.checkNotNull(uRLConnectionOpenConnection, "null cannot be cast to non-null type java.net.HttpURLConnection");
             java.net.HttpURLConnection httpURLConnection = (java.net.HttpURLConnection) uRLConnectionOpenConnection;
@@ -24489,7 +24493,7 @@ public final class DiPlayActivity extends androidx.activity.ComponentActivity im
                 kotlin.Unit unit = kotlin.Unit.INSTANCE;
                 kotlin.io.CloseableKt.closeFinally(outputStream, (java.lang.Throwable) null);
                 int responseCode = httpURLConnection.getResponseCode();
-                httpURLConnection.disconnect();
+                com.shilapi.xcertplay.DiagEndpointValidator.disconnectQuietly(httpURLConnection);
                 if (200 <= responseCode && responseCode < 300) {
                     obj = kotlin.Result.constructor-impl(java.lang.Integer.valueOf(strFpDiagDigestCopy.length()));
                     diPlayActivity.runOnUiThread(new java.lang.Runnable() { // from class: com.shilapi.xcertplay.DiPlayActivity$$ExternalSyntheticLambda255

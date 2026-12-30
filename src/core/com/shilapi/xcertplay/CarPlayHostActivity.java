@@ -3651,6 +3651,8 @@ public class CarPlayHostActivity extends androidx.activity.ComponentActivity {
             sessionLogFile3.close();
         }
         this.sessionLog = null;
+        this.airPlayCommandExecutor.shutdown();
+        this.teardownExecutor.shutdown();
         super.onDestroy();
     }
 
@@ -11317,6 +11319,7 @@ public class CarPlayHostActivity extends androidx.activity.ComponentActivity {
         final com.shilapi.xcertplay.orchestration.CarPlayController carPlayController = this.controller;
         final com.shilapi.xcertplay.media.AndroidMediaSink androidMediaSink = this.sink;
         com.shilapi.xcertplay.CarPlayMediaKeys.INSTANCE.detach(carPlayController);
+        com.shilapi.xcertplay.CarPlayVideo.INSTANCE.detach(carPlayController);
         com.shilapi.xcertplay.CarPlayBackgroundSession.INSTANCE.clear(carPlayController, true);
         this.controller = null;
         if (androidMediaSink != null) {
@@ -11641,6 +11644,7 @@ public class CarPlayHostActivity extends androidx.activity.ComponentActivity {
         final com.shilapi.xcertplay.orchestration.CarPlayController carPlayController = this.controller;
         final com.shilapi.xcertplay.media.AndroidMediaSink androidMediaSink = this.sink;
         com.shilapi.xcertplay.CarPlayMediaKeys.INSTANCE.detach(carPlayController);
+        com.shilapi.xcertplay.CarPlayVideo.INSTANCE.detach(carPlayController);
         com.shilapi.xcertplay.CarPlayBackgroundSession.clear$default(com.shilapi.xcertplay.CarPlayBackgroundSession.INSTANCE, carPlayController, false, 2, null);
         this.controller = null;
         if (androidMediaSink != null) {

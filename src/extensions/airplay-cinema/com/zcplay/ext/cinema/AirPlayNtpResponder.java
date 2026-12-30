@@ -67,8 +67,17 @@ public final class AirPlayNtpResponder {
         if (!this.running.compareAndSet(false, true)) {
             return this.localPort;
         }
-        final DatagramSocket datagramSocket = new DatagramSocket(0);
-        datagramSocket.setSoTimeout(300);
+        final DatagramSocket datagramSocket;
+        DatagramSocket tmpSock = null;
+        try {
+            tmpSock = new DatagramSocket(0);
+            tmpSock.setSoTimeout(300);
+            datagramSocket = tmpSock;
+        } catch (Throwable err) {
+            if (tmpSock != null) { try { tmpSock.close(); } catch (Throwable ignored) {} }
+            this.running.set(false);
+            throw err;
+        }
         this.socket = datagramSocket;
         this.localPort = datagramSocket.getLocalPort();
         Thread thread = new Thread(new Runnable() { // from class: com.zcplay.ext.cinema.AirPlayNtpResponder$$ExternalSyntheticLambda0

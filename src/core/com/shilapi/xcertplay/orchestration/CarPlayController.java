@@ -6071,6 +6071,7 @@ public final class CarPlayController implements java.io.Closeable {
             } catch (java.lang.Exception unused) {
             }
             this.vpnService = null;
+            this.vpnLatch.countDown();
         }
     }
 

@@ -30,7 +30,7 @@ public final class CastCloser {
             return false;
         }
         String str3 = "am force-stop " + string;
-        return fpRunHost(new String[]{"su", "-c", str3}) || fpRunHost(new String[]{"sh", "-c", str3});
+        return fpRunHost(new String[]{"su", "-c", str3}) || fpRunHost(new String[]{"am", "force-stop", string});
     }
 
     public final boolean fpKillBg(Context context, String str) {
@@ -62,79 +62,6 @@ public final class CastCloser {
     }
 
     private final boolean fpRunHost(String[] strArr) {
-        Process processExec;
-        boolean z = false;
-        Unit unit = null;
-        try {
-            try {
-                processExec = Runtime.getRuntime().exec(strArr);
-                try {
-                    if (processExec.waitFor() == 0) {
-                        StringBuilder sb = new StringBuilder();
-                        BufferedReader bufferedReader = new BufferedReader(new InputStreamReader(processExec.getInputStream()));
-                        try {
-                            BufferedReader bufferedReader2 = bufferedReader;
-                            for (String line = bufferedReader2.readLine(); line != null; line = bufferedReader2.readLine()) {
-                                sb.append(line);
-                            }
-                            Unit unit2 = Unit.INSTANCE;
-                            CloseableKt.closeFinally(bufferedReader, (Throwable) null);
-                            String string = sb.toString();
-                            Intrinsics.checkNotNullExpressionValue(string, "toString(...)");
-                            Locale locale = Locale.ROOT;
-                            Intrinsics.checkNotNullExpressionValue(locale, "ROOT");
-                            String lowerCase = string.toLowerCase(locale);
-                            Intrinsics.checkNotNullExpressionValue(lowerCase, "toLowerCase(...)");
-                            if (!StringsKt.contains$default(lowerCase, "denied", false, 2, (Object) null) && !StringsKt.contains$default(lowerCase, "securityexception", false, 2, (Object) null) && !StringsKt.contains$default(lowerCase, "error", false, 2, (Object) null)) {
-                                z = true;
-                            }
-                            Result.Companion companion = Result.Companion;
-                            CastCloser castCloser = this;
-                            if (processExec != null) {
-                                processExec.destroy();
-                                unit = Unit.INSTANCE;
-                            }
-                            Result.constructor-impl(unit);
-                        } catch (Throwable th) {
-                            try {
-                                throw th;
-                            } catch (Throwable th2) {
-                                CloseableKt.closeFinally(bufferedReader, th);
-                                throw th2;
-                            }
-                        }
-                    } else {
-                        try {
-                            Result.Companion companion2 = Result.Companion;
-                            CastCloser castCloser2 = this;
-                            if (processExec != null) {
-                                processExec.destroy();
-                                unit = Unit.INSTANCE;
-                            }
-                            Result.constructor-impl(unit);
-                            return false;
-                        } catch (Throwable th3) {
-                            Result.Companion companion3 = Result.Companion;
-                            Result.constructor-impl(ResultKt.createFailure(th3));
-                            return false;
-                        }
-                    }
-                } catch (Throwable unused) {
-                    Result.Companion companion4 = Result.Companion;
-                    Process process = processExec;
-                    if (processExec != null) {
-                        processExec.destroy();
-                        unit = Unit.INSTANCE;
-                    }
-                    Result.constructor-impl(unit);
-                }
-            } catch (Throwable th4) {
-                Result.Companion companion5 = Result.Companion;
-                Result.constructor-impl(ResultKt.createFailure(th4));
-            }
-        } catch (Throwable unused2) {
-            processExec = null;
-        }
-        return z;
+        return CastExecHelper.runHost(strArr);
     }
 }

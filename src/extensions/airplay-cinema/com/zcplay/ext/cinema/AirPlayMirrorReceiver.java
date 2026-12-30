@@ -363,9 +363,18 @@ public final class AirPlayMirrorReceiver {
         if (!this.running.compareAndSet(false, true)) {
             return this.localPort;
         }
-        final ServerSocket serverSocket = new ServerSocket(0);
-        serverSocket.setReuseAddress(true);
-        serverSocket.setSoTimeout(1000);
+        final ServerSocket serverSocket;
+        ServerSocket tmpServer = null;
+        try {
+            tmpServer = new ServerSocket(0);
+            tmpServer.setReuseAddress(true);
+            tmpServer.setSoTimeout(1000);
+            serverSocket = tmpServer;
+        } catch (Throwable err) {
+            if (tmpServer != null) { try { tmpServer.close(); } catch (Throwable ignored) {} }
+            this.running.set(false);
+            throw err;
+        }
         this.serverSocket = serverSocket;
         this.localPort = serverSocket.getLocalPort();
         Thread thread = new Thread(new Runnable() { // from class: com.zcplay.ext.cinema.AirPlayMirrorReceiver$$ExternalSyntheticLambda0

@@ -786,7 +786,12 @@ public final class ZkModPackageParser {
         try {
             Result.Companion companion = Result.INSTANCE;
             ZkModPackageParser zkModPackageParser = this;
-            objM511constructorimpl = Result.m511constructorimpl(readSafeZipEntries$shell_runtime(new FileInputStream(file)));
+            FileInputStream fis = new FileInputStream(file);
+            try {
+                objM511constructorimpl = Result.m511constructorimpl(readSafeZipEntries$shell_runtime(fis));
+            } finally {
+                try { fis.close(); } catch (Throwable ignored) {}
+            }
         } catch (Throwable th) {
             Result.Companion companion2 = Result.INSTANCE;
             objM511constructorimpl = Result.m511constructorimpl(ResultKt.createFailure(th));

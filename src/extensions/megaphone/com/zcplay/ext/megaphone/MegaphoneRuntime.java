@@ -226,7 +226,7 @@ public final class MegaphoneRuntime {
             }
         }, new Function1() { // from class: com.zcplay.ext.megaphone.MegaphoneRuntime$$ExternalSyntheticLambda6
             public final Object invoke(Object obj) {
-                return MegaphoneRuntime.startSpeaking$lambda$10(megaphoneEngine, context2, context, (MegaphoneStopReason) obj);
+                return MegaphoneRuntime.startSpeaking$lambda$10(megaphoneEngine, context2, context2, (MegaphoneStopReason) obj);
             }
         });
         if (!zStart) {

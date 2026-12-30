@@ -56,7 +56,7 @@ public final /* data */ class AirPlayIdentity {
     }
 
     public java.lang.String toString() {
-        return "AirPlayIdentity(privateKey=" + java.util.Arrays.toString(this.privateKey) + ", publicKey=" + java.util.Arrays.toString(this.publicKey) + ", pairingId=" + this.pairingId + ")";
+        return "AirPlayIdentity(privateKey=<redacted>, publicKey=" + java.util.Arrays.toString(this.publicKey) + ", pairingId=" + this.pairingId + ")";
     }
 
     public AirPlayIdentity(byte[] bArr, byte[] bArr2, java.lang.String str) {

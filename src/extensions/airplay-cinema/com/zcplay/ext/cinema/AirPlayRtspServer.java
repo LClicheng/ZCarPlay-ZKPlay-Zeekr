@@ -243,13 +243,16 @@ public final class AirPlayRtspServer {
                 break;
             }
             int i2 = iArrFpOpCandidatePorts[i];
+            ServerSocket created = null;
             try {
-                serverSocket = new ServerSocket();
-                serverSocket.setReuseAddress(true);
-                serverSocket.bind(new InetSocketAddress(i2));
-                serverSocket.setSoTimeout(1000);
+                created = new ServerSocket();
+                created.setReuseAddress(true);
+                created.bind(new InetSocketAddress(i2));
+                created.setSoTimeout(1000);
+                serverSocket = created;
                 break;
             } catch (Throwable th2) {
+                if (created != null) { try { created.close(); } catch (Throwable ignored) {} }
                 th = th2;
                 this.onLog.invoke("AirPlay RTSP bind failed on port " + i2 + ": " + th.getClass().getSimpleName() + ": " + th.getMessage());
                 i++;
