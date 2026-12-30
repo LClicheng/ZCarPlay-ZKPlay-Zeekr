@@ -367,7 +367,21 @@ public final class CarPlayBluetoothMediaHandoff implements java.lang.AutoCloseab
             if (bluetoothManager == null || (defaultAdapter = bluetoothManager.getAdapter()) == null) {
                 defaultAdapter = android.bluetooth.BluetoothAdapter.getDefaultAdapter();
             }
-            if (defaultAdapter == null || !defaultAdapter.getProfileProxy(context, new android.bluetooth.BluetoothProfile.ServiceListener() { // from class: com.shilapi.xcertplay.orchestration.CarPlayBluetoothMediaHandoff$Companion$create$1$accepted$1
+            if (defaultAdapter == null) {
+                return null;
+            }
+            if (i == 1 || i == 2) {
+                int btState;
+                try {
+                    btState = defaultAdapter.getProfileConnectionState(i);
+                } catch (java.lang.Throwable ignored) {
+                    return null;
+                }
+                if (btState != 2 && btState != 1) {
+                    return null;
+                }
+            }
+            if (!defaultAdapter.getProfileProxy(context, new android.bluetooth.BluetoothProfile.ServiceListener() { // from class: com.shilapi.xcertplay.orchestration.CarPlayBluetoothMediaHandoff$Companion$create$1$accepted$1
                 @Override // android.bluetooth.BluetoothProfile.ServiceListener
                 public void onServiceDisconnected(int profile) {
                 }

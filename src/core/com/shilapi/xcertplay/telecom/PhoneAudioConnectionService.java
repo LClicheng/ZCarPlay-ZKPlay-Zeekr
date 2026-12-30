@@ -21,4 +21,45 @@ public final class PhoneAudioConnectionService extends android.telecom.Connectio
     public void onCreateIncomingConnectionFailed(android.telecom.PhoneAccountHandle connectionManagerPhoneAccount, android.telecom.ConnectionRequest request) {
         com.shilapi.xcertplay.telecom.PhoneAudioCall.INSTANCE.failed();
     }
+
+    @Override // android.app.Service
+    public int onStartCommand(android.content.Intent intent, int flags, int startId) {
+        try {
+            android.app.Notification.Builder builder;
+            if (android.os.Build.VERSION.SDK_INT >= 26) {
+                android.app.NotificationManager nm = (android.app.NotificationManager) getSystemService(android.app.NotificationManager.class);
+                if (nm != null) {
+                    nm.createNotificationChannel(new android.app.NotificationChannel("diplay_connection", "ZCarPlay", 2));
+                }
+                builder = new android.app.Notification.Builder(this, "diplay_connection");
+            } else {
+                builder = new android.app.Notification.Builder(this);
+            }
+            android.app.Notification notification = builder
+                    .setSmallIcon(com.shilapi.xcertplay.host.R.drawable.ic_diplay_notification)
+                    .setContentTitle("ZCarPlay")
+                    .build();
+            if (android.os.Build.VERSION.SDK_INT >= 29) {
+                try {
+                    startForeground(0x5a43, notification, 1);
+                } catch (java.lang.Throwable th) {
+                    com.shilapi.xcertplay.DiagnosticLog.w("DiPlay-PhoneAudio", "onStartCommand startForeground(dataSync) failed, falling back", th);
+                    startForeground(0x5a43, notification);
+                }
+            } else {
+                startForeground(0x5a43, notification);
+            }
+        } catch (java.lang.Throwable th) {
+            com.shilapi.xcertplay.DiagnosticLog.w("DiPlay-PhoneAudio", "onStartCommand startForeground failed", th);
+        }
+        try {
+            stopForeground(true);
+        } catch (java.lang.Throwable ignored) {
+        }
+        try {
+            stopSelf(startId);
+        } catch (java.lang.Throwable ignored) {
+        }
+        return 2;
+    }
 }

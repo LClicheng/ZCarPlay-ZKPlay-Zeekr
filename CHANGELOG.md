@@ -1,5 +1,26 @@
 # Changelog
 
+## v1.0.13 (`versionCode = 10013`)
+
+### 全套图标与静态资源完全重绘 + 基于线上实车日志的 5 项稳定性修复
+- **全套 69 项静态资源与图标从零原创重绘（零遗留旧图、零 `W/PathParser` 警告）**：
+  - 全新设计「极光曜黑 × 冰川青金」ZCarPlay 2.0 雕塑感徽标，重绘全套 14 项桌面与自适应启动图标（`mdpi`～`xxxhdpi`、`adaptive_bg/fg`、`circle`、`rounded` 及仓库 `assets/icon.png`、`assets/banner.svg`）；
+  - 彻底替换原版遗留的双卡片与粗锯齿位图：重绘 `ic_carplay.png`、`ic_zeekr_media_source.png`（圆形声学均衡徽标）、`zcplay_media_icon.png`、CarPlay 内返回极氪原车图标 `ic_car_home.png` 以及 1024×1024 座舱占位封面 `placeholder_icon.png`；
+  - 统一几何汽车座舱视觉语言，从零重绘全部 48 项矢量图标与形状（22 项 `ic_dp_*` 设置与导航图标、11 项 `ic_maneuver_*` HUD 转向图标、12 项 `ic_turn_card_*` 仪表卡片转向图标、单色通知栏图标 `ic_diplay_notification`、音乐占位矢量 `art_now_playing_placeholder` 与小组件背景 `widget_navigation_background`），全部采用精确三次贝塞尔路径消除线上 `W/PathParser: Points are too far apart` 警告；
+  - 同步刷新本地配置备份与验证码网页（`assets/settings-code.html`、`assets/settings-backup.html`）为一致的深空曜黑极光主题与内联矢量品牌头标。
+- **修复 `PhoneAudioConnectionService` 前台服务超时崩溃（`zcplay-core 1328`）**：
+  - `AndroidManifest.xml` 为 `PhoneAudioConnectionService` 声明 `android:foregroundServiceType="dataSync"`，并覆写 `onStartCommand()`：在 API 29+ 优先携带 `FOREGROUND_SERVICE_TYPE_DATA_SYNC` 调用 `startForeground()`（兼容 2 参降级并记录告警日志），随即 `stopForeground(true)` 并 `stopSelf(startId)` 返回 `START_NOT_STICKY`，彻底消除线上实车 `ForegroundServiceDidNotStartInTimeException` 闪退及 Android 14+ 前台类型缺失问题。
+- **彻底消除极氪 8295 车机蓝牙 `Bluetooth binder is null` / `A2DP & HEADSET isn't supported` 刷屏报错（`zcplay-core 1328`）**：
+  - 为 `CarPlayHostActivity.logCarBluetoothAudio$probe()` 与 `CarPlayBluetoothMediaHandoff$Companion.create$lambda$1()` 补齐手机角色 Profile（`A2DP=2`、`HEADSET=1`）的 `getProfileConnectionState()` 前置检查，避免在仅支持 Car 角色（A2DP Sink / HFP Client）的 8295 车机上反复实例化不受支持的代理类。
+- **修复有线 CarPlay lwIP 监听层 `Socket closed` 传输异常误报（`zcplay-core 1328`）**：
+  - 为 `WiredLwipAirPlayServer.acceptLoop()` 补齐与 `CarPlayVpnService` 一致的单条入站 `LwipSocket` 选项配置异常隔离，并在外层 `catch (IOException)` 加锁使用入口只读副本寄存器核验 `active`、`attachGeneration`、`!server.isClosed()` 与 `serverSocket` 归属。
+- **缓解 SA8295P 有线 USB NCM 偶发 `Android returned no NCM read request` 断流（`zcplay-core 1328`）**：
+  - `NcmUsbBridge.readChunk()` 在 `requestWait()` 偶发返回 `null` 时加锁复位 `readQueued = false`、摘除旧 `readRequest = null` 并校验 `checkOpenLocked()`，锁外安全 `cancel()`/`close()` 回收旧 `UsbRequest`（避免 Android 12 对未出队对象重复 `queue()` 抛出 `IllegalStateException`），允许最多 2 次瞬态重建自恢复后再判定设备断连（成功读回后清零计数）。
+- **扩展诊断日志 `detachBuffer` 降噪过滤（`zcplay-core 1328`）**：
+  - `FreePlayAnalytics.fpIsRelevantLogcatLine()` 将过滤规则由 `detachBuffer: slot ` 扩展为 `detachBuffer: `，一并过滤 `BufferQueueProducer detachBuffer: BufferQueue has no connected producer` 高频噪音。
+- **全量校验门禁**：
+  - 17 个 DEX 全量 158,891 个方法静态寄存器流校验（含每类末尾方法与本次 6 处改动方法）、异常表与锁释放配对核查、15 项 ECDSA 签名与内部 SHA-256、APK v3 签名、69 项静态资源完整性及既有 JVM 单测全部通过。
+
 ## v1.0.12 (`versionCode = 10012`)
 
 ### 修复极氪 8295 返回车机桌面崩溃与更新弹窗防静默失效加固

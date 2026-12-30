@@ -9597,6 +9597,9 @@ public class CarPlayHostActivity extends androidx.activity.ComponentActivity {
             final java.lang.String str2 = (java.lang.String) pair.component1();
             int iIntValue = ((java.lang.Number) pair.component2()).intValue();
             try {
+                if (bluetoothAdapter.getProfileConnectionState(iIntValue) != 2) {
+                    continue;
+                }
                 kotlin.Result.Companion companion = kotlin.Result.Companion;
                 obj = kotlin.Result.constructor-impl(java.lang.Boolean.valueOf(bluetoothAdapter.getProfileProxy(carPlayHostActivity.getApplicationContext(), new android.bluetooth.BluetoothProfile.ServiceListener() { // from class: com.shilapi.xcertplay.CarPlayHostActivity$logCarBluetoothAudio$probe$1$1
                     @Override // android.bluetooth.BluetoothProfile.ServiceListener

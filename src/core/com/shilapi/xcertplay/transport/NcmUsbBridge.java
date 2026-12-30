@@ -62,6 +62,7 @@ public final class NcmUsbBridge implements java.io.Closeable {
     private final java.lang.Object readLock;
     private final com.shilapi.xcertplay.transport.UsbReadQueuePolicy readQueuePolicy;
     private boolean readQueued;
+    private int transientNullReads;
     private android.hardware.usb.UsbRequest readRequest;
     private final com.shilapi.xcertplay.transport.UsbRequestQueue readRequests;
     private int resyncCount;
@@ -716,13 +717,50 @@ public final class NcmUsbBridge implements java.io.Closeable {
                 try {
                     android.hardware.usb.UsbRequest usbRequestAwait = this.readRequests.await(kotlin.ranges.RangesKt.coerceAtLeast(timeoutMillis, 1L));
                     if (usbRequestAwait == null) {
-                        checkOpen();
+                        android.hardware.usb.UsbRequest staleReq = null;
+                        int nullCount;
+                        try {
+                            synchronized (this.stateLock) {
+                                this.readQueued = false;
+                                staleReq = this.readRequest;
+                                this.readRequest = null;
+                                checkOpenLocked();
+                                this.transientNullReads++;
+                                nullCount = this.transientNullReads;
+                            }
+                        } catch (java.lang.Throwable th) {
+                            if (staleReq != null) {
+                                try {
+                                    staleReq.cancel();
+                                } catch (java.lang.Throwable ignored) {
+                                }
+                                try {
+                                    staleReq.close();
+                                } catch (java.lang.Throwable ignored) {
+                                }
+                            }
+                            throw th;
+                        }
+                        if (staleReq != null) {
+                            try {
+                                staleReq.cancel();
+                            } catch (java.lang.Throwable ignored) {
+                            }
+                            try {
+                                staleReq.close();
+                            } catch (java.lang.Throwable ignored) {
+                            }
+                        }
+                        if (nullCount <= 2) {
+                            return null;
+                        }
                         throw failSession$default(this, "Android returned no NCM read request", null, 2, null);
                     }
                     if (usbRequestAwait != usbRequest) {
                         throw failSession$default(this, "Android completed an unexpected NCM request", null, 2, null);
                     }
                     this.readQueued = false;
+                    this.transientNullReads = 0;
                     int iPosition = this.directReadBuffer.position();
                     if (iPosition <= 0) {
                         return null;

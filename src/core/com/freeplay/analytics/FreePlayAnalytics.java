@@ -977,7 +977,7 @@ public final class FreePlayAnalytics {
     private static boolean fpIsRelevantLogcatLine(String line) {
         // 先过滤高频车机 HAL 噪音（避免被 SameTaskCarPlayHostActivity 中的 "CarPlay" 关键字短路绕过）
         if ((line.contains("Choreographer") && line.contains("Frame time is"))
-                || line.contains("detachBuffer: slot ")
+                || line.contains("detachBuffer: ")
                 || line.contains("Codec2Client")
                 || line.contains("Adreno-GSL_RPC")) {
             return false;

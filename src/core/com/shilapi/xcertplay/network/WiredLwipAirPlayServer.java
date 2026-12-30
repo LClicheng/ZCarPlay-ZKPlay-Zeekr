@@ -443,9 +443,17 @@ public final class WiredLwipAirPlayServer implements java.io.Closeable {
                 java.net.Socket socketAccept = server.accept();
                 kotlin.jvm.internal.Intrinsics.checkNotNullExpressionValue(socketAccept, "accept(...)");
                 com.shilapi.xcertplay.DiagnosticLog.i("xcertplay-usb", "wired lwIP airplay connection accepted from " + socketAccept.getRemoteSocketAddress());
-                socketAccept.setTcpNoDelay(true);
-                socketAccept.setKeepAlive(true);
-                socketAccept.setSoLinger(true, 0);
+                try {
+                    socketAccept.setTcpNoDelay(true);
+                    socketAccept.setKeepAlive(true);
+                    socketAccept.setSoLinger(true, 0);
+                } catch (java.io.IOException unused) {
+                    try {
+                        socketAccept.close();
+                    } catch (java.lang.Throwable unused2) {
+                    }
+                    continue;
+                }
                 synchronized (this) {
                     if (!this.active.get() || generation != this.attachGeneration || this.serverSocket != server) {
                         try {
@@ -578,7 +586,14 @@ public final class WiredLwipAirPlayServer implements java.io.Closeable {
                 }
                 airPlaySession.start();
             } catch (java.io.IOException e) {
-                if (!this.active.get() || generation != this.attachGeneration || (attachment = this.attachment) == null || (listener = attachment.getListener()) == null) {
+                synchronized (this) {
+                    if (!this.active.get() || generation != this.attachGeneration || server.isClosed() || this.serverSocket != server) {
+                        return;
+                    }
+                    attachment = this.attachment;
+                    listener = attachment != null ? attachment.getListener() : null;
+                }
+                if (listener == null) {
                     return;
                 }
                 fpOnLinkFault(generation, listener, e);

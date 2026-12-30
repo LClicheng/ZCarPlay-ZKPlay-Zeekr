@@ -1,41 +1,47 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 300" width="1100" height="300" role="img" aria-label="ZCarPlay — Zeekr CarPlay Suite Banner">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#070B12"/>
-      <stop offset="55%" stop-color="#0E1726"/>
-      <stop offset="100%" stop-color="#09101B"/>
+      <stop offset="0%" stop-color="#060D18"/>
+      <stop offset="55%" stop-color="#0B192B"/>
+      <stop offset="100%" stop-color="#061220"/>
     </linearGradient>
-    <radialGradient id="glowCyan" cx="80%" cy="42%" r="45%">
-      <stop offset="0%" stop-color="#38E8C6" stop-opacity="0.30"/>
-      <stop offset="100%" stop-color="#38E8C6" stop-opacity="0"/>
+    <radialGradient id="glowCyan" cx="80%" cy="38%" r="46%">
+      <stop offset="0%" stop-color="#2EF2CE" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#2EF2CE" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="glowBlue" cx="18%" cy="18%" r="42%">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    <radialGradient id="glowBlue" cx="18%" cy="22%" r="44%">
+      <stop offset="0%" stop-color="#2B9CFF" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#2B9CFF" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="accentText" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#FFFFFF"/>
-      <stop offset="60%" stop-color="#D7FFF5"/>
-      <stop offset="100%" stop-color="#5EF4D7"/>
+      <stop offset="60%" stop-color="#D7FFF6"/>
+      <stop offset="100%" stop-color="#6AF7DD"/>
     </linearGradient>
-    <linearGradient id="zTop" x1="0%" y1="0%" x2="100%" y2="0%">
+    <linearGradient id="zTop" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#FFFFFF"/>
-      <stop offset="65%" stop-color="#D7FFF5"/>
-      <stop offset="100%" stop-color="#5EF4D7"/>
+      <stop offset="58%" stop-color="#D7FFF6"/>
+      <stop offset="100%" stop-color="#6AF7DD"/>
     </linearGradient>
     <linearGradient id="zDiag" x1="100%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#67F9DC"/>
-      <stop offset="52%" stop-color="#2DD4BF"/>
-      <stop offset="100%" stop-color="#38BDF8"/>
+      <stop offset="0%" stop-color="#7AFBE3"/>
+      <stop offset="48%" stop-color="#2CE0C8"/>
+      <stop offset="100%" stop-color="#269DF7"/>
     </linearGradient>
     <linearGradient id="zBottom" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#38BDF8"/>
-      <stop offset="100%" stop-color="#5EF4D7"/>
+      <stop offset="0%" stop-color="#2B9CFF"/>
+      <stop offset="55%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#5CF5D8"/>
+    </linearGradient>
+    <linearGradient id="playGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#CFFCF3"/>
+      <stop offset="100%" stop-color="#5EF2D6"/>
     </linearGradient>
     <linearGradient id="plateBorder" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#5EF4D7" stop-opacity="0.78"/>
-      <stop offset="50%" stop-color="#38E8C6" stop-opacity="0.20"/>
-      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.60"/>
+      <stop offset="0%" stop-color="#67F9DC" stop-opacity="0.82"/>
+      <stop offset="45%" stop-color="#1E5F74" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.68"/>
     </linearGradient>
   </defs>
 
@@ -54,43 +60,44 @@
   </g>
 
   <g font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, 'PingFang SC', 'Hiragino Sans GB', sans-serif">
-    <rect x="56" y="40" width="276" height="30" rx="15" fill="#0F172A" fill-opacity="0.88" stroke="#38E8C6" stroke-opacity="0.48" stroke-width="1"/>
-    <circle cx="76" cy="55" r="4.5" fill="#38E8C6"/>
-    <text x="90" y="60" fill="#5EF4D7" font-size="13" font-weight="700" letter-spacing="0.6">ZCARPLAY v1.0.12 · AURORA UI</text>
+    <rect x="56" y="40" width="286" height="30" rx="15" fill="#0B1626" fill-opacity="0.90" stroke="#38E8C6" stroke-opacity="0.48" stroke-width="1"/>
+    <circle cx="76" cy="55" r="4.5" fill="#2EF2CE"/>
+    <text x="90" y="60" fill="#6AF7DD" font-size="13" font-weight="700" letter-spacing="0.6">ZCARPLAY v1.0.13 · AURORA 2.0</text>
 
     <text x="56" y="138" fill="url(#accentText)" font-size="60" font-weight="800" letter-spacing="-0.8">ZCarPlay</text>
 
-    <text x="56" y="180" fill="#94A3B8" font-size="19" font-weight="500">极氪车机无线 / 有线 CarPlay · 10 大内置扩展 · 免盒子单包直装</text>
+    <text x="56" y="180" fill="#9BB3C9" font-size="19" font-weight="500">极氪车机无线 / 有线 CarPlay · 全新重绘图标 · 10 大内置扩展单包直装</text>
 
-    <g font-size="13" font-weight="600" fill="#E2E8F0">
-      <rect x="56" y="212" width="112" height="34" rx="10" fill="#121A27" stroke="#38E8C6" stroke-opacity="0.32" stroke-width="1"/>
+    <g font-size="13" font-weight="600" fill="#E6F4F8">
+      <rect x="56" y="212" width="112" height="34" rx="10" fill="#0F1C2D" stroke="#38E8C6" stroke-opacity="0.34" stroke-width="1"/>
       <text x="112" y="234" text-anchor="middle">杜比全景声</text>
 
-      <rect x="180" y="212" width="122" height="34" rx="10" fill="#121A27" stroke="#38E8C6" stroke-opacity="0.32" stroke-width="1"/>
+      <rect x="180" y="212" width="122" height="34" rx="10" fill="#0F1C2D" stroke="#38E8C6" stroke-opacity="0.34" stroke-width="1"/>
       <text x="241" y="234" text-anchor="middle">7.1.4 环绕上混</text>
 
-      <rect x="314" y="212" width="116" height="34" rx="10" fill="#121A27" stroke="#38E8C6" stroke-opacity="0.32" stroke-width="1"/>
+      <rect x="314" y="212" width="116" height="34" rx="10" fill="#0F1C2D" stroke="#38E8C6" stroke-opacity="0.34" stroke-width="1"/>
       <text x="372" y="234" text-anchor="middle">10 段声学 EQ</text>
 
-      <rect x="442" y="212" width="102" height="34" rx="10" fill="#121A27" stroke="#38E8C6" stroke-opacity="0.32" stroke-width="1"/>
+      <rect x="442" y="212" width="102" height="34" rx="10" fill="#0F1C2D" stroke="#38E8C6" stroke-opacity="0.34" stroke-width="1"/>
       <text x="493" y="234" text-anchor="middle">转向补盲</text>
 
-      <rect x="556" y="212" width="130" height="34" rx="10" fill="#121A27" stroke="#38E8C6" stroke-opacity="0.32" stroke-width="1"/>
+      <rect x="556" y="212" width="130" height="34" rx="10" fill="#0F1C2D" stroke="#38E8C6" stroke-opacity="0.34" stroke-width="1"/>
       <text x="621" y="234" text-anchor="middle">车况 / 轮速融合</text>
     </g>
   </g>
 
-  <!-- Right Original ZCarPlay Aurora Emblem -->
+  <!-- Right Original ZCarPlay 2.0 Emblem -->
   <g transform="translate(838, 46)">
-    <rect x="0" y="0" width="208" height="208" rx="48" fill="#0B1320" stroke="url(#plateBorder)" stroke-width="3"/>
-    <circle cx="104" cy="104" r="82" fill="none" stroke="#8CEAD8" stroke-opacity="0.08" stroke-width="1.2"/>
+    <rect x="0" y="0" width="208" height="208" rx="48" fill="#091524" stroke="url(#plateBorder)" stroke-width="3"/>
+    <circle cx="104" cy="104" r="80" fill="none" stroke="#94F7E6" stroke-opacity="0.14" stroke-width="1.2"/>
+    <circle cx="104" cy="104" r="62" fill="none" stroke="#38BDF8" stroke-opacity="0.12" stroke-dasharray="3 7" stroke-width="1"/>
     <g transform="scale(0.40625)">
-      <polygon points="116,124 358,124 328,176 104,176" fill="url(#zTop)"/>
-      <polygon points="358,124 328,176 176,336 106,388 136,336 286,176" fill="url(#zDiag)"/>
-      <polygon points="106,388 342,388 366,336 154,336" fill="url(#zBottom)"/>
-      <path d="M 332 216 L 404 256 L 332 296 C 325 300 318 295 318 287 L 318 225 C 318 217 325 212 332 216 Z" fill="url(#zTop)"/>
-      <path d="M 374 166 A 64 64 0 0 1 408 206" fill="none" stroke="#5EF4D7" stroke-width="14" stroke-linecap="round"/>
-      <path d="M 398 134 A 104 104 0 0 1 444 198" fill="none" stroke="#38BDF8" stroke-opacity="0.78" stroke-width="12" stroke-linecap="round"/>
+      <path d="M126 146 L314 146 C322 146 326 155 321 162 L296 192 L124 192 C116 192 112 183 116 175 L122 152 C123 148 125 146 126 146 Z" fill="url(#zTop)"/>
+      <path d="M138 320 L306 320 C314 320 318 329 314 337 L304 359 C301 364 296 368 290 368 L112 368 C104 368 100 359 105 352 L138 320 Z" fill="url(#zBottom)"/>
+      <path d="M256 146 L315 146 C323 146 327 155 321 162 L176 362 C173 366 168 368 163 368 L112 368 C104 368 100 359 106 352 L248 152 C250 148 253 146 256 146 Z" fill="url(#zDiag)"/>
+      <path d="M312 222 C312 211 324 205 333 210 L394 246 C403 251 403 263 394 268 L333 304 C324 309 312 303 312 292 Z" fill="url(#playGrad)"/>
+      <path d="M342 158 A52 52 0 0 1 394 210" fill="none" stroke="#6AF7DD" stroke-width="14" stroke-linecap="round"/>
+      <path d="M352 124 A86 86 0 0 1 428 200" fill="none" stroke="#38BDF8" stroke-width="12" stroke-linecap="round" opacity="0.9"/>
     </g>
   </g>
 </svg>
