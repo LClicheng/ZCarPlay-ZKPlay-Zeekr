@@ -24,7 +24,7 @@ public final class ParkingOutput {
         handlerThread.start();
         this.thread = handlerThread;
         try {
-            ImageReader imageReaderNewInstance = ImageReader.newInstance(RangesKt.coerceAtLeast(i, 1), RangesKt.coerceAtLeast(i2, 1), 34, 3);
+            ImageReader imageReaderNewInstance = ImageReader.newInstance(RangesKt.coerceAtLeast(i, 1), RangesKt.coerceAtLeast(i2, 1), 34, 6);
             Intrinsics.checkNotNullExpressionValue(imageReaderNewInstance, "newInstance(...)");
             this.reader = imageReaderNewInstance;
             imageReaderNewInstance.setOnImageAvailableListener(new ImageReader.OnImageAvailableListener() { // from class: com.shilapi.xcertplay.media.ParkingOutput$$ExternalSyntheticLambda0

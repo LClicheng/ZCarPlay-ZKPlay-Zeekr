@@ -9,7 +9,7 @@
 
   <p>
     <img src="https://img.shields.io/badge/Platform-Android%2010%2B%20Head%20Unit-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Platform" />
-    <img src="https://img.shields.io/badge/App-ZCarPlay%20v1.0.10-0D9488?style=flat-square" alt="App Version" />
+    <img src="https://img.shields.io/badge/App-ZCarPlay%20v1.0.11-0D9488?style=flat-square" alt="App Version" />
     <img src="https://img.shields.io/badge/Extensions-10%20Built--in-2563EB?style=flat-square" alt="Extensions" />
     <img src="https://img.shields.io/badge/License-GPL--3.0-16A34A?style=flat-square" alt="License GPL-3.0" />
   </p>
@@ -39,7 +39,7 @@
     </a>
     &nbsp;
     <a href="./CHANGELOG.md">
-      <img src="https://img.shields.io/badge/%E6%9B%B4%E6%96%B0%E6%97%A5%E5%BF%97-v1.0.10-2563EB?style=for-the-badge" alt="查看更新日志" />
+      <img src="https://img.shields.io/badge/%E6%9B%B4%E6%96%B0%E6%97%A5%E5%BF%97-v1.0.11-2563EB?style=for-the-badge" alt="查看更新日志" />
     </a>
   </p>
 
@@ -143,7 +143,7 @@
 - **已开启 ADB 的车机**：下载安装包并完成哈希校验后，直接执行：
 
 ```bash
-adb install -r ZCarPlay-v1.0.10.apk
+adb install -r ZCarPlay-v1.0.11.apk
 ```
 
 ---
@@ -179,9 +179,9 @@ ZCarPlay/
 ## ❓ 常见问题
 
 <details>
-<summary><b>Q1：从旧版本升级到 ZCarPlay v1.0.10 需要卸载吗？</b></summary>
+<summary><b>Q1：从旧版本升级到 ZCarPlay v1.0.11 需要卸载吗？</b></summary>
 
-不需要。`ZCarPlay v1.0.10` 延续原正式版签名，旧版本直接覆盖安装即可升级为全新 `ZCarPlay` 图标与界面；少量个性化偏好（如手动热点 IP、仪表导航、通话路由、转向补盲等）首次升级后按需重新确认一次即可。若此前装过其他签名版本导致安装冲突，请先卸载后再安装。
+不需要。`ZCarPlay v1.0.11` 延续原正式版签名，旧版本直接覆盖安装即可升级为全新 `ZCarPlay` 图标与界面；少量个性化偏好（如手动热点 IP、仪表导航、通话路由、转向补盲等）首次升级后按需重新确认一次即可。若此前装过其他签名版本导致安装冲突，请先卸载后再安装。
 </details>
 
 <details>

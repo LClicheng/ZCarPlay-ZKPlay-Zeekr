@@ -9,7 +9,7 @@ public final class BlindSpotRecoveryKt {
             return true;
         }
         if (j > 18000) {
-            return z2 || z3 || j > 120000;
+            return z2 || z3;
         }
         return false;
     }

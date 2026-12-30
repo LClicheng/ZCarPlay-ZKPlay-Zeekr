@@ -1,5 +1,23 @@
 # Changelog
 
+## v1.0.11 (`versionCode = 10011`)
+
+### 基于 v1.0.10 极氪 8295 实车线上日志的稳定性、视频缓冲与补盲诊断修复
+- **修复无线 CarPlay 断连重连期间 `Socket closed` 传输异常误报（`zcplay-core 1326`）**：
+  - `CarPlayController.fpShutRadioStack()` 调整无线协议栈关闭顺序，改为在关闭 Wi-Fi 热点（`WirelessHotspotManager.close()`）之前先卸载 `CarPlayVpnService` 监听，消除先拆热点网卡触发监听 `ServerSocket` 抛出 `Socket closed` 的竞态；
+  - `CarPlayVpnService.acceptLoop()` 将单条入站客户端 Socket 的 `setTcpNoDelay`/`setKeepAlive`/`setSoLinger` 参数配置与外层监听异常解耦，单个对端瞬断复位不再误杀整个 `ServerSocket` 监听线程；外层异常捕获改为加锁二次校验 `active`、`attachGeneration`、`!server.isClosed()` 与 `server` 归属后再回调传输错误；`fpDropLocked()` 为每个 `ServerSocket.close()` 补齐独立异常隔离防止会话清理中断。
+- **修复诊断日志过滤绕过、0 秒幽灵会话与车机蓝牙空指针刷屏（`zcplay-core 1326`）**：
+  - `FreePlayAnalytics.fpIsRelevantLogcatLine()` 将高频 HAL 噪音黑名单（`detachBuffer: slot `、`Choreographer Frame time is`、`Codec2Client`、`Adreno-GSL_RPC`）前置至关键词白名单之前，修复 `SameTaskCarPlayHostActivity` 中的 `CarPlay` 子串短路绕过过滤导致 1100+ 条 `detachBuffer` 挤爆近期诊断窗口的问题；
+  - `FreePlayAnalytics.fpHandleSessionEvent()` 在 `ended` 分支跳过从未进入 `active` 的 `0s` 幽灵 `carplay_session_end` 事件上报；
+  - `CarPlayController.fpConnectedBtDevices()` 对 `BluetoothHeadset(1)` 与 `BluetoothA2dp(2)` 补齐与 `11`/`16` 一致的 `getProfileConnectionState(profile) == 2` 前置判断，消除极氪 8295 车机（Car 角色无 HFP AG / A2DP Source）每次连接刷出的 `Bluetooth binder is null` / `profile isn't supported` 报错日志。
+- **缓解视频解码器后台停放 `ImageReader dequeueBuffer,TIMED_OUT`（`zcplay-video 1321`）**：
+  - `ParkingOutput` 将离屏 `ImageReader` 缓冲槽 `maxImages` 从 `3` 提升至 `6`，缓解高通 SA8295P CCodec 在切后台停放至 `ParkingOutput` 期间缓冲池不足导致的 `dequeueBuffer,TIMED_OUT` 刷屏与输出管线阻塞。
+- **修复转向补盲 GL 帧率统计寄存器污染与停车每 2 分钟误判断连重绑（`ext-blind-spot 10026`）**：
+  - `BlindSpotDewarpGlEngine.fpLaunchGlSess()` 在重置 `perfWindowStartMs` / `perfLastFrameMs` / `perfMaxIntervalMs` / `perfMaxDrawMs` 前显式清零 `v0 = 0L`，修复 v1.0.8 调整 `fpHaltGlSess(180L)` 复用寄存器导致线上输出 `GL perf(2s): 0.0fps frames=2 maxGap=390552199ms maxDraw=180ms` 的字节码回归；
+  - `BlindSpotRecoveryKt.fpNeedsSideZoneRebind()` 移除 Binder 存活且车辆静止未打转向灯时的 120 秒静默强制重绑分支（仅在 Binder 失活或行驶/打灯状态下超时静默时触发重绑），消除停车期间每 2 分钟无故解绑重绑 `PilotService` 及其 2.5 秒重绑空窗漏触发补盲风险。
+- **全量校验门禁**：
+  - 安装包内全部 17 个 DEX（3 个主壳 DEX + 4 个底包模块 DEX + 10 个内置扩展 DEX）寄存器类型流静态校验全部 0 错误通过；全部 15 项 ECDSA 模块/底包签名与内部文件 SHA-256 校验、APK v3 签名校验及 JVM 单测全部通过。
+
 ## v1.0.10 (`versionCode = 10010`)
 
 ### 紧急热修复与架构精简：修复 v1.0.9 对话框 `VerifyError`、全面移除 ADB 探测及主程序悬浮窗

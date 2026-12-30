@@ -449,9 +449,17 @@ public final class CarPlayVpnService extends android.app.Service {
                 kotlin.jvm.internal.Intrinsics.checkNotNullExpressionValue(socketAccept, "accept(...)");
                 long jNanoTime = java.lang.System.nanoTime();
                 com.shilapi.xcertplay.DiagnosticLog.i("xcertplay-usb", "airplay connection accepted from " + socketAccept.getRemoteSocketAddress());
-                socketAccept.setTcpNoDelay(true);
-                socketAccept.setKeepAlive(true);
-                socketAccept.setSoLinger(true, 0);
+                try {
+                    socketAccept.setTcpNoDelay(true);
+                    socketAccept.setKeepAlive(true);
+                    socketAccept.setSoLinger(true, 0);
+                } catch (java.io.IOException unused) {
+                    try {
+                        socketAccept.close();
+                    } catch (java.lang.Throwable unused2) {
+                    }
+                    continue;
+                }
                 synchronized (this) {
                     if (this.active.get() && generation == this.attachGeneration) {
                         if (this.serverSocket != server) {
@@ -594,7 +602,17 @@ public final class CarPlayVpnService extends android.app.Service {
                 }
                 airPlaySession.start();
             } catch (java.io.IOException e) {
-                if (!this.active.get() || generation != this.attachGeneration || (airPlayAttachment = this.attachment) == null || (listener = airPlayAttachment.getListener()) == null) {
+                synchronized (this) {
+                    if (!this.active.get() || generation != this.attachGeneration || server.isClosed()) {
+                        return;
+                    }
+                    if (this.serverSocket != server && !this.additionalServers.contains(server)) {
+                        return;
+                    }
+                    airPlayAttachment = this.attachment;
+                    listener = airPlayAttachment != null ? airPlayAttachment.getListener() : null;
+                }
+                if (listener == null) {
                     return;
                 }
                 fpOnLinkFault(generation, listener, e);
@@ -667,20 +685,27 @@ public final class CarPlayVpnService extends android.app.Service {
         }
     }
 
-    private final void fpDropLocked() throws java.io.IOException {
+    private final void fpDropLocked() {
         this.attachGeneration++;
         this.active.set(false);
         this.attachment = null;
         java.net.ServerSocket serverSocket = this.serverSocket;
-        if (serverSocket != null) {
-            serverSocket.close();
-        }
         this.serverSocket = null;
-        java.util.Iterator<T> it = this.additionalServers.iterator();
-        while (it.hasNext()) {
-            ((java.net.ServerSocket) it.next()).close();
+        if (serverSocket != null) {
+            try {
+                serverSocket.close();
+            } catch (java.lang.Throwable unused) {
+            }
         }
+        java.util.List<? extends java.net.ServerSocket> list = this.additionalServers;
         this.additionalServers = kotlin.collections.CollectionsKt.emptyList();
+        java.util.Iterator<T> it = list.iterator();
+        while (it.hasNext()) {
+            try {
+                ((java.net.ServerSocket) it.next()).close();
+            } catch (java.lang.Throwable unused2) {
+            }
+        }
         fpShutSessionsLocked();
     }
 

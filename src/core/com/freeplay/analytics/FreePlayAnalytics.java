@@ -41,8 +41,8 @@ import java.util.concurrent.atomic.AtomicBoolean;
 import java.util.concurrent.atomic.AtomicInteger;
 
 /**
- * FreePlay 埋点与诊断日志总控入口（纯非 AOSP 兼容）：
- * 1. 冷启动初始化：后台预热非 AOSP 设备/车型画像、注册全局崩溃捕获、网络恢复补传、延迟 4 秒上报 startup_baseline；
+ * FreePlay 埋点与诊断日志总控入口（标准用户态兼容）：
+ * 1. 冷启动初始化：后台预热标准用户态设备/车型画像、注册全局崩溃捕获、网络恢复补传、延迟 4 秒上报 startup_baseline；
  * 2. CarPlay 会话全生命周期埋点：通过宿主公共 SDK ProtocolHook 无感监听 device_info / active / video_ready / ended / transport_error，
  *    自动记录连接耗时、首帧耗时、投屏时长与传输异常（严格不上传用户设备人名）；
  * 3. 诊断日志自动随行上报：自动采集已加载扩展清单、宿主 logs/diplay.log 脱敏尾部、上次崩溃记录 logs/last-crash.txt、
@@ -402,13 +402,18 @@ public final class FreePlayAnalytics {
                         60_000L);
             } else if ("ended".equals(state)) {
                 long durSec = 0L;
+                boolean wasActive;
                 synchronized (SESSION_STATS_LOCK) {
-                    if (currentSessionActiveMs > 0L) {
+                    wasActive = currentSessionActiveMs > 0L;
+                    if (wasActive) {
                         durSec = Math.max(0L, (now - currentSessionActiveMs) / 1000L);
                         totalConnectedDurationSec += durSec;
                     }
                     currentSessionActiveMs = 0L;
                     currentSessionStartMs = 0L;
+                }
+                if (!wasActive) {
+                    return;
                 }
                 String reason = "CarPlay 会话结束（持续 " + durSec + "s"
                         + (lastPeerModel.isEmpty() ? "" : (", " + lastPeerModel)) + "）";
@@ -970,19 +975,19 @@ public final class FreePlayAnalytics {
     }
 
     private static boolean fpIsRelevantLogcatLine(String line) {
+        // 先过滤高频车机 HAL 噪音（避免被 SameTaskCarPlayHostActivity 中的 "CarPlay" 关键字短路绕过）
+        if ((line.contains("Choreographer") && line.contains("Frame time is"))
+                || line.contains("detachBuffer: slot ")
+                || line.contains("Codec2Client")
+                || line.contains("Adreno-GSL_RPC")) {
+            return false;
+        }
         if (line.contains("FreePlay") || line.contains("ZCarPlay") || line.contains("CarDsp")
                 || line.contains("Telemetry") || line.contains("Megaphone") || line.contains("BlindSpot")
                 || line.contains("SpatialDolby") || line.contains("AirPlay") || line.contains("CarPlay")
                 || line.contains("DiPlay") || line.contains("AndroidRuntime") || line.contains("System.err")
                 || line.contains("FATAL") || line.contains("Exception") || line.contains("TIMED_OUT")) {
             return true;
-        }
-        // 过滤高频车机 HAL 噪音（兼容 logcat -v time 带 PID 的标签格式），避免挤出近期诊断窗口
-        if ((line.contains("Choreographer") && line.contains("Frame time is"))
-                || line.contains("detachBuffer: slot ")
-                || line.contains("Codec2Client")
-                || line.contains("Adreno-GSL_RPC")) {
-            return false;
         }
         // 同时保留自有进程的 E/W 级别日志（time 格式形如 "12-28 14:06:49.514 E/Tag( 123): ..."）
         return line.contains(" E/") || line.contains(" W/") || line.contains(" F/");

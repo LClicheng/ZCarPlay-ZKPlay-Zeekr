@@ -5650,6 +5650,13 @@ public final class CarPlayController implements java.io.Closeable {
                             }
                         });
                     }
+                    if (carPlayVpnService != null && listener != null) {
+                        fpShutBestEffort("AirPlay service", new kotlin.jvm.functions.Function0() { // from class: com.shilapi.xcertplay.orchestration.CarPlayController$$ExternalSyntheticLambda61
+                            public final java.lang.Object invoke() {
+                                return com.shilapi.xcertplay.orchestration.CarPlayController.closeWirelessStack$lambda$265$lambda$264(carPlayVpnService, listener);
+                            }
+                        });
+                    }
                     wirelessHotspotManager = this.hotspot;
                     this.hotspot = null;
                     if (wirelessHotspotManager != null) {
@@ -5668,13 +5675,6 @@ public final class CarPlayController implements java.io.Closeable {
                     this.wirelessTunnelReady.set(false);
                     this.wirelessActiveReported.set(false);
                     this.wirelessHandoffFellBack.set(false);
-                    if (carPlayVpnService != null && listener != null) {
-                        fpShutBestEffort("AirPlay service", new kotlin.jvm.functions.Function0() { // from class: com.shilapi.xcertplay.orchestration.CarPlayController$$ExternalSyntheticLambda61
-                            public final java.lang.Object invoke() {
-                                return com.shilapi.xcertplay.orchestration.CarPlayController.closeWirelessStack$lambda$265$lambda$264(carPlayVpnService, listener);
-                            }
-                        });
-                    }
                 }
                 kotlin.Unit unit = kotlin.Unit.INSTANCE;
             } else {
@@ -5720,6 +5720,13 @@ public final class CarPlayController implements java.io.Closeable {
                         }
                     });
                 }
+                if (carPlayVpnService != null && listener != null) {
+                    fpShutBestEffort("AirPlay service", new kotlin.jvm.functions.Function0() { // from class: com.shilapi.xcertplay.orchestration.CarPlayController$$ExternalSyntheticLambda61
+                        public final java.lang.Object invoke() {
+                            return com.shilapi.xcertplay.orchestration.CarPlayController.closeWirelessStack$lambda$265$lambda$264(carPlayVpnService, listener);
+                        }
+                    });
+                }
                 wirelessHotspotManager = this.hotspot;
                 this.hotspot = null;
                 if (wirelessHotspotManager != null) {
@@ -5738,13 +5745,6 @@ public final class CarPlayController implements java.io.Closeable {
                 this.wirelessTunnelReady.set(false);
                 this.wirelessActiveReported.set(false);
                 this.wirelessHandoffFellBack.set(false);
-                if (carPlayVpnService != null) {
-                    fpShutBestEffort("AirPlay service", new kotlin.jvm.functions.Function0() { // from class: com.shilapi.xcertplay.orchestration.CarPlayController$$ExternalSyntheticLambda61
-                        public final java.lang.Object invoke() {
-                            return com.shilapi.xcertplay.orchestration.CarPlayController.closeWirelessStack$lambda$265$lambda$264(carPlayVpnService, listener);
-                        }
-                    });
-                }
                 kotlin.Unit unit2 = kotlin.Unit.INSTANCE;
             }
             throw th;
@@ -5785,8 +5785,18 @@ public final class CarPlayController implements java.io.Closeable {
 
     private final java.util.Set<android.bluetooth.BluetoothDevice> fpConnectedBtDevices(android.bluetooth.BluetoothAdapter bluetoothAdapter) {
         java.util.Set setCreateSetBuilder = kotlin.collections.SetsKt.createSetBuilder();
-        setCreateSetBuilder.addAll(fpConnectedBtDevicesCore(bluetoothAdapter, 1, android.bluetooth.BluetoothHeadset.class));
-        setCreateSetBuilder.addAll(fpConnectedBtDevicesCore(bluetoothAdapter, 2, android.bluetooth.BluetoothA2dp.class));
+        try {
+            if (bluetoothAdapter.getProfileConnectionState(1) == 2) {
+                setCreateSetBuilder.addAll(fpConnectedBtDevicesCore(bluetoothAdapter, 1, android.bluetooth.BluetoothHeadset.class));
+            }
+        } catch (java.lang.SecurityException unused) {
+        }
+        try {
+            if (bluetoothAdapter.getProfileConnectionState(2) == 2) {
+                setCreateSetBuilder.addAll(fpConnectedBtDevicesCore(bluetoothAdapter, 2, android.bluetooth.BluetoothA2dp.class));
+            }
+        } catch (java.lang.SecurityException unused2) {
+        }
         int[] iArr = {11, 16};
         for (int i = 0; i < 2; i++) {
             int i2 = iArr[i];
