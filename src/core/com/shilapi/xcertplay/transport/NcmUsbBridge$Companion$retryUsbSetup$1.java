@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.transport;
 
-/* JADX INFO: compiled from: NcmUsbBridge.kt */
 @kotlin.Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
 final /* synthetic */ class NcmUsbBridge$Companion$retryUsbSetup$1 extends kotlin.jvm.internal.FunctionReferenceImpl implements kotlin.jvm.functions.Function1<java.lang.Long, kotlin.Unit> {
     public static final com.shilapi.xcertplay.transport.NcmUsbBridge$Companion$retryUsbSetup$1 INSTANCE = new com.shilapi.xcertplay.transport.NcmUsbBridge$Companion$retryUsbSetup$1();

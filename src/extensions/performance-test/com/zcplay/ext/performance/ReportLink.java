@@ -33,7 +33,6 @@ import kotlin.jvm.internal.Intrinsics;
 import kotlin.text.Charsets;
 import kotlin.text.StringsKt;
 
-/* JADX INFO: compiled from: Results.kt */
 @Metadata(d1 = {"\u0000N\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0012\n\u0002\b\u0002\n\u0002\u0010\t\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0002\b\u000b\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\u0011\n\u0002\b\u0002\n\u0002\u0010\u0002\n\u0000\b\u0000\u0018\u00002\u00060\u0001j\u0002`\u0002B%\u0012\u0006\u0010\u0003\u001a\u00020\u0004\u0012\n\b\u0002\u0010\u0005\u001a\u0004\u0018\u00010\u0004\u0012\b\b\u0002\u0010\u0006\u001a\u00020\u0007¢\u0006\u0004\b\b\u0010\tJ\u0006\u0010\u001c\u001a\u00020\u0012J%\u0010\u001d\u001a\u00020\u001e*\u00020\u00122\u0012\u0010\u001f\u001a\n\u0012\u0006\b\u0001\u0012\u00020\u00120 \"\u00020\u0012H\u0002¢\u0006\u0002\u0010!J\b\u0010\"\u001a\u00020#H\u0016R\u000e\u0010\u0003\u001a\u00020\u0004X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\u0005\u001a\u0004\u0018\u00010\u0004X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0007X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\n\u001a\u00020\u000bX\u0082\u0004¢\u0006\u0002\n\u0000R\u0016\u0010\f\u001a\n \u000e*\u0004\u0018\u00010\r0\rX\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\u000f\u001a\u0004\u0018\u00010\u0010X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0011\u001a\u00020\u0012X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0013\u001a\u00020\u0012X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0014\u001a\u00020\u0012X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0015\u001a\u00020\u0012X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0016\u001a\u00020\u0012X\u0082\u0004¢\u0006\u0002\n\u0000R\u001b\u0010\u0017\u001a\u00020\u00048BX\u0082\u0084\u0002¢\u0006\f\n\u0004\b\u001a\u0010\u001b\u001a\u0004\b\u0018\u0010\u0019¨\u0006$"}, d2 = {"Lcom/zcplay/ext/performance/ReportLink;", "Ljava/lang/AutoCloseable;", "Lkotlin/AutoCloseable;", "detailHtmlBytes", "", "posterPngBytes", "runId", "", "<init>", "([B[BJ)V", "server", "Ljava/net/ServerSocket;", "pool", "Ljava/util/concurrent/ScheduledExecutorService;", "kotlin.jvm.PlatformType", "transferring", "Ljava/net/Socket;", "token", "", "basePath", "indexPath", "posterPath", "detailPath", "landingBytes", "getLandingBytes", "()[B", "landingBytes$delegate", "Lkotlin/Lazy;", "start", "startsWithAny", "", "names", "", "(Ljava/lang/String;[Ljava/lang/String;)Z", "close", "", "ext-performance"}, k = SoundProfile.ELECTRIC, mv = {SoundProfile.V8, SoundProfile.V8, SoundProfile.FLAT6}, xi = 48)
 public final class ReportLink implements AutoCloseable {
     private final String basePath;
@@ -41,7 +40,6 @@ public final class ReportLink implements AutoCloseable {
     private final String detailPath;
     private final String indexPath;
 
-    /* JADX INFO: renamed from: landingBytes$delegate, reason: from kotlin metadata */
     private final Lazy landingBytes;
     private final ScheduledExecutorService pool;
     private final String posterPath;
@@ -81,7 +79,6 @@ public final class ReportLink implements AutoCloseable {
         return (byte[]) this.landingBytes.getValue();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final byte[] landingBytes_delegate$lambda$0(ReportLink reportLink) {
         if (reportLink.posterPngBytes == null) {
             return reportLink.detailHtmlBytes;
@@ -156,11 +153,6 @@ public final class ReportLink implements AutoCloseable {
         return "http://" + inet4Address.getHostAddress() + ":" + this.server.getLocalPort() + this.indexPath;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX WARN: Code duplicated, block: B:47:0x0127  */
-    /* JADX WARN: Code duplicated, block: B:53:0x0175 A[DONT_INVERT] */
-    /* JADX WARN: Code duplicated, block: B:54:0x0177 A[Catch: all -> 0x01d4, TryCatch #0 {all -> 0x01d4, blocks: (B:15:0x0033, B:17:0x0040, B:19:0x004f, B:21:0x005c, B:23:0x0067, B:24:0x006c, B:26:0x0074, B:33:0x0083, B:34:0x0088, B:37:0x00ae, B:40:0x00c1, B:42:0x00c9, B:44:0x00d1, B:46:0x00ea, B:58:0x01c5, B:48:0x0129, B:50:0x0131, B:52:0x0135, B:54:0x0177, B:56:0x017f, B:57:0x01b7, B:22:0x005f, B:59:0x01c8), top: B:71:0x0033, outer: #3 }] */
-    /* JADX WARN: Code duplicated, block: B:57:0x01b7 A[Catch: all -> 0x01d4, TryCatch #0 {all -> 0x01d4, blocks: (B:15:0x0033, B:17:0x0040, B:19:0x004f, B:21:0x005c, B:23:0x0067, B:24:0x006c, B:26:0x0074, B:33:0x0083, B:34:0x0088, B:37:0x00ae, B:40:0x00c1, B:42:0x00c9, B:44:0x00d1, B:46:0x00ea, B:58:0x01c5, B:48:0x0129, B:50:0x0131, B:52:0x0135, B:54:0x0177, B:56:0x017f, B:57:0x01b7, B:22:0x005f, B:59:0x01c8), top: B:71:0x0033, outer: #3 }] */
     public static final void start$lambda$8(ReportLink reportLink) {
         Object obj;
         byte[] bArr;

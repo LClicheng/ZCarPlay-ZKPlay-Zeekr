@@ -23,7 +23,6 @@ import kotlin.jvm.internal.StringCompanionObject;
 import kotlin.math.MathKt;
 import kotlin.ranges.RangesKt;
 
-/* JADX INFO: compiled from: CarDspCabinStageView.kt */
 @Metadata(d1 = {"\u0000z\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\b\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u0007\n\u0002\b\u000b\n\u0002\u0018\u0002\n\u0002\b\n\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0010\u0014\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\b\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\b\u0000\u0018\u00002\u00020\u0001By\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\u0006\u0010\u0006\u001a\u00020\u0005\u0012\u0012\u0010\u0007\u001a\u000e\u0012\u0004\u0012\u00020\t\u0012\u0004\u0012\u00020\n0\b\u00126\u0010\u000b\u001a2\u0012\u0013\u0012\u00110\r¢\u0006\f\b\u000e\u0012\b\b\u000f\u0012\u0004\b\b(\u0010\u0012\u0013\u0012\u00110\r¢\u0006\f\b\u000e\u0012\b\b\u000f\u0012\u0004\b\b(\u0011\u0012\u0004\u0012\u00020\n0\f\u0012\f\u0010\u0012\u001a\b\u0012\u0004\u0012\u00020\n0\u0013¢\u0006\u0004\b\u0014\u0010\u0015J\u0010\u0010\u0018\u001a\u00020\u00172\u0006\u0010\u0019\u001a\u00020\u0017H\u0002J\u000e\u0010>\u001a\u00020\n2\u0006\u0010?\u001a\u000209J\u0010\u0010@\u001a\u00020\n2\u0006\u0010A\u001a\u00020BH\u0014J\u0010\u0010C\u001a\u00020\u00052\u0006\u0010D\u001a\u00020EH\u0017R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010\u0007\u001a\u000e\u0012\u0004\u0012\u00020\t\u0012\u0004\u0012\u00020\n0\bX\u0082\u0004¢\u0006\u0002\n\u0000R>\u0010\u000b\u001a2\u0012\u0013\u0012\u00110\r¢\u0006\f\b\u000e\u0012\b\b\u000f\u0012\u0004\b\b(\u0010\u0012\u0013\u0012\u00110\r¢\u0006\f\b\u000e\u0012\b\b\u000f\u0012\u0004\b\b(\u0011\u0012\u0004\u0012\u00020\n0\fX\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\u0012\u001a\b\u0012\u0004\u0012\u00020\n0\u0013X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0016\u001a\u00020\u0017X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u001a\u001a\u00020\rX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u001b\u001a\u00020\rX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u001c\u001a\u00020\rX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u001d\u001a\u00020\rX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u001e\u001a\u00020\rX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u001f\u001a\u00020\rX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010 \u001a\u00020\rX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010!\u001a\u00020\rX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\"\u001a\u00020#X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010$\u001a\u00020#X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010%\u001a\u00020#X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010&\u001a\u00020#X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010'\u001a\u00020#X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010(\u001a\u00020#X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010)\u001a\u00020#X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010*\u001a\u00020#X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010+\u001a\u00020#X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010,\u001a\u00020#X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010-\u001a\u00020.X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010/\u001a\u00020.X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u00100\u001a\u00020.X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u00101\u001a\u00020.X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u00102\u001a\u000203X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u00104\u001a\u0004\u0018\u000105X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00106\u001a\u00020\u0017X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00107\u001a\u00020\u0017X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00108\u001a\u000209X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010:\u001a\u00020\u0005X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010;\u001a\u00020\u0017X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010<\u001a\u00020\u0017X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010=\u001a\u00020\u0005X\u0082\u000e¢\u0006\u0002\n\u0000¨\u0006F"}, d2 = {"Lcom/zcplay/ext/cardsp/CarDspCabinStageView;", "Landroid/view/View;", "context", "Landroid/content/Context;", "night", "", "isZh", "onSeatSelected", "Lkotlin/Function1;", "Lcom/zcplay/ext/cardsp/ListeningSeatMode;", "", "onBalanceFaderChanged", "Lkotlin/Function2;", "", "Lkotlin/ParameterName;", "name", "balance", "fader", "onDragCommit", "Lkotlin/Function0;", "<init>", "(Landroid/content/Context;ZZLkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function0;)V", "density", "", "dp", "v", "cardBg", "borderCol", "shellCol", "shellStroke", "seatFill", "accentGold", "accentCyan", "textMuted", "bgPaint", "Landroid/graphics/Paint;", "borderPaint", "shellFillPaint", "shellStrokePaint", "seatPaint", "wavePaint", "focusGlowPaint", "focusDotPaint", "focusRingPaint", "labelPaint", "cardRect", "Landroid/graphics/RectF;", "cabinRect", "seatRect", "arcRect", "spkCoords", "", "cachedGlowShader", "Landroid/graphics/RadialGradient;", "cachedGlowX", "cachedGlowY", "config", "Lcom/zcplay/ext/cardsp/CarDspConfig;", "dragging", "downX", "downY", "moved", "updateConfig", "next", "onDraw", "canvas", "Landroid/graphics/Canvas;", "onTouchEvent", "event", "Landroid/view/MotionEvent;", CarDspExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class CarDspCabinStageView extends View {
     private final int accentCyan;
@@ -64,7 +63,6 @@ public final class CarDspCabinStageView extends View {
     private final int textMuted;
     private final Paint wavePaint;
 
-    /* JADX INFO: compiled from: CarDspCabinStageView.kt */
     @Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
     public static final /* synthetic */ class WhenMappings {
         public static final /* synthetic */ int[] $EnumSwitchMapping$0;
@@ -91,8 +89,6 @@ public final class CarDspCabinStageView extends View {
         }
     }
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    /* JADX WARN: Multi-variable type inference failed */
     public CarDspCabinStageView(Context context, boolean z, boolean z2, Function1<? super ListeningSeatMode, Unit> function1, Function2<? super Integer, ? super Integer, Unit> function2, Function0<Unit> function0) {
         super(context);
         Intrinsics.checkNotNullParameter(context, "context");
@@ -185,7 +181,6 @@ public final class CarDspCabinStageView extends View {
         invalidate();
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     @Override // android.view.View
     protected void onDraw(Canvas canvas) throws NoWhenBranchMatchedException {
         String string;
@@ -358,16 +353,6 @@ public final class CarDspCabinStageView extends View {
         canvas.drawRoundRect(carDspCabinStageView.seatRect, carDspCabinStageView.dp(7.0f), carDspCabinStageView.dp(7.0f), carDspCabinStageView.seatPaint);
     }
 
-    /* JADX WARN: Code duplicated, block: B:22:0x00ab  */
-    /* JADX WARN: Code duplicated, block: B:24:0x00af  */
-    /* JADX WARN: Code duplicated, block: B:26:0x00b7  */
-    /* JADX WARN: Code duplicated, block: B:29:0x00be  */
-    /* JADX WARN: Code duplicated, block: B:31:0x00ec  */
-    /* JADX WARN: Code duplicated, block: B:32:0x00ef  */
-    /* JADX WARN: Code duplicated, block: B:37:0x0100  */
-    /* JADX WARN: Code duplicated, block: B:39:0x0107  */
-    /* JADX WARN: Code duplicated, block: B:42:0x010e  */
-    /* JADX WARN: Code duplicated, block: B:44:0x0116  */
     @Override // android.view.View
     public boolean onTouchEvent(MotionEvent event) {
         ViewParent parent;

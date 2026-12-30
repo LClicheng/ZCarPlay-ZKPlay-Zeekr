@@ -1,11 +1,9 @@
 package com.shilapi.xcertplay;
 
-/* JADX INFO: compiled from: ConnectionFailureGuidance.kt */
 @kotlin.Metadata(d1 = {"\u0000.\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\b\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\bÀ\u0002\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\"\u0010\u0004\u001a\u00020\u00052\u0006\u0010\u0006\u001a\u00020\u00072\u0006\u0010\b\u001a\u00020\t2\b\b\u0002\u0010\n\u001a\u00020\u000bH\u0007J\u0010\u0010\f\u001a\u00020\u00052\u0006\u0010\r\u001a\u00020\u000eH\u0007J\u0010\u0010\u000f\u001a\u00020\u00052\u0006\u0010\n\u001a\u00020\u000bH\u0003J\u0010\u0010\u0010\u001a\u00020\u00052\u0006\u0010\n\u001a\u00020\u000bH\u0003¨\u0006\u0011"}, d2 = {"Lcom/shilapi/xcertplay/ConnectionFailureGuidance;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "message", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "failure", "Lcom/shilapi/xcertplay/orchestration/CarPlayStatus$Failed;", "wireless", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "mode", "Lcom/shilapi/xcertplay/orchestration/WirelessHotspotMode;", "stage", "cause", "Lcom/shilapi/xcertplay/orchestration/ConnectionFailureCause;", "network", "iphoneWifi", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class ConnectionFailureGuidance {
     public static final com.shilapi.xcertplay.ConnectionFailureGuidance INSTANCE = new com.shilapi.xcertplay.ConnectionFailureGuidance();
 
-    /* JADX INFO: compiled from: ConnectionFailureGuidance.kt */
     @kotlin.Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
     public static final /* synthetic */ class WhenMappings {
         public static final /* synthetic */ int[] $EnumSwitchMapping$0;
@@ -104,7 +102,6 @@ public final class ConnectionFailureGuidance {
         return connectionFailureGuidance.message(failed, z, wirelessHotspotMode);
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     public final int message(com.shilapi.xcertplay.orchestration.CarPlayStatus.Failed failure, boolean wireless, com.shilapi.xcertplay.orchestration.WirelessHotspotMode mode) throws kotlin.NoWhenBranchMatchedException {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(failure, "failure");
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(mode, "mode");
@@ -188,7 +185,6 @@ public final class ConnectionFailureGuidance {
         }
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     public final int stage(com.shilapi.xcertplay.orchestration.ConnectionFailureCause cause) throws kotlin.NoWhenBranchMatchedException {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(cause, "cause");
         switch (com.shilapi.xcertplay.ConnectionFailureGuidance.WhenMappings.$EnumSwitchMapping$0[cause.ordinal()]) {
@@ -215,7 +211,6 @@ public final class ConnectionFailureGuidance {
         }
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     private final int network(com.shilapi.xcertplay.orchestration.WirelessHotspotMode mode) throws kotlin.NoWhenBranchMatchedException {
         int i = com.shilapi.xcertplay.ConnectionFailureGuidance.WhenMappings.$EnumSwitchMapping$2[mode.ordinal()];
         if (i == 1) {

@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay;
 
-/* JADX INFO: compiled from: ClusterCardPlacementPreview.kt */
 @kotlin.Metadata(d1 = {"\u0000.\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\b\u0000\u0018\u00002\u00020\u0001:\u0001\u0012B\u0019\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\b\b\u0002\u0010\u0004\u001a\u00020\u0005¢\u0006\u0004\b\u0006\u0010\u0007J\u0010\u0010\u000e\u001a\u00020\u000f2\u0006\u0010\u0010\u001a\u00020\u0011H\u0014R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\tX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\n\u001a\u00020\tX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u000b\u001a\u00020\tX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\f\u001a\u00020\tX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\r\u001a\u00020\tX\u0082\u0004¢\u0006\u0002\n\u0000¨\u0006\u0013"}, d2 = {"Lcom/shilapi/xcertplay/ClusterCardPlacementPreview;", "Landroid/view/View;", "context", "Landroid/content/Context;", "mode", "Lcom/shilapi/xcertplay/ClusterCardPlacementPreview$Mode;", "<init>", "(Landroid/content/Context;Lcom/shilapi/xcertplay/ClusterCardPlacementPreview$Mode;)V", "stroke", "Landroid/graphics/Paint;", "full", "small", "smallWindow", "label", "onDraw", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "canvas", "Landroid/graphics/Canvas;", "Mode", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class ClusterCardPlacementPreview extends android.view.View {
     private final android.graphics.Paint full;
@@ -10,7 +9,6 @@ public final class ClusterCardPlacementPreview extends android.view.View {
     private final android.graphics.Paint smallWindow;
     private final android.graphics.Paint stroke;
 
-    /* JADX INFO: compiled from: ClusterCardPlacementPreview.kt */
     @kotlin.Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0010\u0010\n\u0002\b\u0005\b\u0086\u0081\u0002\u0018\u00002\b\u0012\u0004\u0012\u00020\u00000\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003j\u0002\b\u0004j\u0002\b\u0005¨\u0006\u0006"}, d2 = {"Lcom/shilapi/xcertplay/ClusterCardPlacementPreview$Mode;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Ljava/lang/String;I)V", "FULL", "SMALL", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public enum Mode {
         FULL,
@@ -23,7 +21,6 @@ public final class ClusterCardPlacementPreview extends android.view.View {
         }
     }
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
     public ClusterCardPlacementPreview(android.content.Context context, com.shilapi.xcertplay.ClusterCardPlacementPreview.Mode mode) {
         super(context);
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(context, "context");

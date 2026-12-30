@@ -1,11 +1,9 @@
 package com.shilapi.xcertplay;
 
-/* JADX INFO: compiled from: CarPlayFloatingFolderStore.kt */
 @kotlin.Metadata(d1 = {"\u0000R\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010!\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010#\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010 \n\u0002\b\u0005\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\"\n\u0002\b\u0007\n\u0002\u0018\u0002\n\u0002\b\u000b\n\u0002\u0010\u0002\n\u0002\b\u0007\b\u0000\u0018\u0000 12\u00020\u0001:\u00011B\u000f\u0012\u0006\u0010\u0002\u001a\u00020\u0003¢\u0006\u0004\b\u0004\u0010\u0005J\f\u0010\u000e\u001a\b\u0012\u0004\u0012\u00020\b0\u000fJ\u0010\u0010\u0010\u001a\u0004\u0018\u00010\b2\u0006\u0010\u0011\u001a\u00020\u000bJ\u0010\u0010\u0012\u001a\u0004\u0018\u00010\b2\u0006\u0010\u0013\u001a\u00020\u000bJ\u000e\u0010\u0014\u001a\u00020\u00152\u0006\u0010\u0013\u001a\u00020\u000bJ\u000e\u0010\u0016\u001a\u00020\u00152\u0006\u0010\u0013\u001a\u00020\u000bJ\f\u0010\t\u001a\b\u0012\u0004\u0012\u00020\u000b0\u0017J\u001e\u0010\u0018\u001a\u00020\u00152\f\u0010\u0019\u001a\b\u0012\u0004\u0012\u00020\u000b0\u000f2\b\b\u0002\u0010\u001a\u001a\u00020\rJ$\u0010\u001b\u001a\u0004\u0018\u00010\b2\u0006\u0010\u001c\u001a\u00020\u000b2\u0006\u0010\u001d\u001a\u00020\u000b2\n\b\u0002\u0010\u001e\u001a\u0004\u0018\u00010\u001fJ\u0018\u0010 \u001a\u0004\u0018\u00010\b2\u0006\u0010\u0011\u001a\u00020\u000b2\u0006\u0010\u0013\u001a\u00020\u000bJ\u0018\u0010!\u001a\u0004\u0018\u00010\b2\u0006\u0010\"\u001a\u00020\u000b2\u0006\u0010#\u001a\u00020\u000bJ\u0018\u0010$\u001a\u00020\u00152\u0006\u0010\u0013\u001a\u00020\u000b2\b\b\u0002\u0010%\u001a\u00020\u0015J\u0018\u0010&\u001a\u0004\u0018\u00010\b2\u0006\u0010\u0011\u001a\u00020\u000b2\u0006\u0010'\u001a\u00020\u000bJ\u001a\u0010(\u001a\u0004\u0018\u00010\b2\u0006\u0010\u0011\u001a\u00020\u000b2\b\u0010)\u001a\u0004\u0018\u00010\u001fJ\u0006\u0010*\u001a\u00020+J\u0010\u0010,\u001a\u00020\u00152\u0006\u0010\u0013\u001a\u00020\u000bH\u0002J\b\u0010-\u001a\u00020\u000bH\u0002J\b\u0010.\u001a\u00020+H\u0002J\u000e\u0010/\u001a\b\u0012\u0004\u0012\u00020\u000b0\u0017H\u0002J\u000e\u00100\u001a\b\u0012\u0004\u0012\u00020\b0\u000fH\u0002R\u000e\u0010\u0002\u001a\u00020\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\u0006\u001a\b\u0012\u0004\u0012\u00020\b0\u0007X\u0082\u000e¢\u0006\u0002\n\u0000R\u0014\u0010\t\u001a\b\u0012\u0004\u0012\u00020\u000b0\nX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\f\u001a\u00020\rX\u0082\u000e¢\u0006\u0002\n\u0000¨\u00062"}, d2 = {"Lcom/shilapi/xcertplay/CarPlayFloatingFolderStore;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "sp", "Landroid/content/SharedPreferences;", "<init>", "(Landroid/content/SharedPreferences;)V", "folders", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Lcom/shilapi/xcertplay/FloatingFolderRecord;", "manuallyRemovedItems", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "nextSeq", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "allFolders", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "folderById", "folderId", "folderContaining", "itemId", "isItemFoldered", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "isManuallyRemoved", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "autoGroupEligibleItems", "eligibleItemIds", "minCount", "createFolder", "targetItemId", "draggedItemId", "initialPosition", "Lcom/shilapi/xcertplay/RememberedFolderPosition;", "addItemToFolder", "mergeFolders", "targetFolderId", "draggedFolderId", "removeItemFromFolder", "manual", "renameFolder", "rawName", "updateFolderPosition", "position", "clearAll", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "detachItemInternal", "allocateFolderId", "persist", "loadManuallyRemovedFromPrefs", "loadFromPrefs", "Companion", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class CarPlayFloatingFolderStore {
     public static final int AUTO_FOLDER_MIN_ITEMS = 3;
 
-    /* JADX INFO: renamed from: Companion, reason: from kotlin metadata */
     public static final com.shilapi.xcertplay.CarPlayFloatingFolderStore.Companion INSTANCE = new com.shilapi.xcertplay.CarPlayFloatingFolderStore.Companion(null);
     private static final java.lang.String KEY_FOLDERS_JSON = "folders_v1";
     private static final java.lang.String KEY_MANUALLY_REMOVED_JSON = "manually_removed_v1";
@@ -25,7 +23,6 @@ public final class CarPlayFloatingFolderStore {
         this.nextSeq = kotlin.ranges.RangesKt.coerceAtLeast(sharedPreferences.getInt(KEY_NEXT_SEQ, 1), 1);
     }
 
-    /* JADX INFO: compiled from: CarPlayFloatingFolderStore.kt */
     @kotlin.Metadata(d1 = {"\u0000(\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0002\b\u0004\n\u0002\u0010\b\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\b\u0086\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u000e\u0010\f\u001a\u00020\r2\u0006\u0010\u000e\u001a\u00020\u000fR\u000e\u0010\u0004\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0007\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\t\u001a\u00020\nX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u000b\u001a\u00020\nX\u0080T¢\u0006\u0002\n\u0000¨\u0006\u0010"}, d2 = {"Lcom/shilapi/xcertplay/CarPlayFloatingFolderStore$Companion;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "PREFS_NAME", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "KEY_FOLDERS_JSON", "KEY_MANUALLY_REMOVED_JSON", "KEY_NEXT_SEQ", "MAX_NAME_LEN", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "AUTO_FOLDER_MIN_ITEMS", "open", "Lcom/shilapi/xcertplay/CarPlayFloatingFolderStore;", "context", "Landroid/content/Context;", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final class Companion {
         public /* synthetic */ Companion(kotlin.jvm.internal.DefaultConstructorMarker defaultConstructorMarker) {
@@ -186,13 +183,11 @@ public final class CarPlayFloatingFolderStore {
         return true;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final java.lang.String autoGroupEligibleItems$lambda$3(java.lang.String str) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, com.shilapi.xcertplay.AppLocale.ITALIAN);
         return kotlin.text.StringsKt.trim(str).toString();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean autoGroupEligibleItems$lambda$4(java.lang.String str) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, com.shilapi.xcertplay.AppLocale.ITALIAN);
         return str.length() > 0;
@@ -297,7 +292,6 @@ public final class CarPlayFloatingFolderStore {
         return floatingFolderRecordCopy$default;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean mergeFolders$lambda$11(java.lang.String str, com.shilapi.xcertplay.FloatingFolderRecord floatingFolderRecord) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(floatingFolderRecord, com.shilapi.xcertplay.AppLocale.ITALIAN);
         return kotlin.jvm.internal.Intrinsics.areEqual(floatingFolderRecord.getId(), str);

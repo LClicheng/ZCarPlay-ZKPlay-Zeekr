@@ -27,7 +27,6 @@ import kotlin.jvm.internal.Intrinsics;
 import kotlin.math.MathKt;
 import kotlin.ranges.RangesKt;
 
-/* JADX INFO: compiled from: MegaphoneFloatingOverlayView.kt */
 @Metadata(d1 = {"\u0000j\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0007\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\b\n\u0002\b\u0019\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\u0010\u0002\n\u0002\b\u001e\n\u0002\u0018\u0002\n\u0002\b\u001b\b\u0000\u0018\u0000 s2\u00020\u0001:\u0001sB\u001f\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\u0006\u0010\u0006\u001a\u00020\u0007¢\u0006\u0004\b\b\u0010\tJ\b\u0010\u000e\u001a\u00020\u000fH\u0002J(\u0010;\u001a\u00020:2\u0006\u0010<\u001a\u00020\u00142\u0006\u0010=\u001a\u00020\u00142\u0006\u0010>\u001a\u00020\u00142\u0006\u0010?\u001a\u00020\u0014H\u0014J\u001e\u0010@\u001a\u00020:2\u0006\u0010\u0017\u001a\u00020\u00142\u0006\u0010A\u001a\u00020\u00072\u0006\u0010B\u001a\u00020\u0014J&\u0010@\u001a\u00020:2\u0006\u0010\u0017\u001a\u00020\u00142\u0006\u0010A\u001a\u00020\u00072\u0006\u0010B\u001a\u00020\u00142\u0006\u0010C\u001a\u00020\u0014J.\u0010@\u001a\u00020:2\u0006\u0010\u0017\u001a\u00020\u00142\u0006\u0010A\u001a\u00020\u00072\u0006\u0010B\u001a\u00020\u00142\u0006\u0010C\u001a\u00020\u00142\u0006\u0010D\u001a\u00020\u0014J.\u0010E\u001a\u00020:2\u0006\u0010\u0013\u001a\u00020\u00142\u0006\u0010\u0015\u001a\u00020\u00142\u0006\u0010\u0016\u001a\u00020\u00142\u0006\u0010F\u001a\u00020\u00072\u0006\u0010\u001e\u001a\u00020\u0007J\u0006\u0010G\u001a\u00020\u0014J\u0006\u0010H\u001a\u00020\u0014J\u0006\u0010I\u001a\u00020:J\u0006\u0010J\u001a\u00020:J\u0006\u0010K\u001a\u00020\u0007J\u0006\u0010L\u001a\u00020:J\b\u0010M\u001a\u00020:H\u0014J\r\u0010N\u001a\u00020:H\u0000¢\u0006\u0002\bOJ\u0015\u0010P\u001a\u00020:2\u0006\u0010Q\u001a\u00020\u0007H\u0000¢\u0006\u0002\bRJ \u0010S\u001a\u00020:2\u0006\u0010T\u001a\u00020\u00142\u0006\u0010U\u001a\u00020\u00142\u0006\u0010V\u001a\u00020\u0007H\u0002J\b\u0010W\u001a\u00020:H\u0002J4\u0010X\u001a\u000e\u0012\u0004\u0012\u00020\u0014\u0012\u0004\u0012\u00020\u00140Y2\u0006\u0010Z\u001a\u00020\u00142\u0006\u0010[\u001a\u00020\u00142\u0006\u0010\\\u001a\u00020\u00142\u0006\u0010]\u001a\u00020\u0014H\u0002J\b\u0010^\u001a\u00020\u0007H\u0002J\u001c\u0010_\u001a\u000e\u0012\u0004\u0012\u00020\u0014\u0012\u0004\u0012\u00020\u00140Y2\u0006\u0010`\u001a\u00020\u0014H\u0002J\u0014\u0010a\u001a\u000e\u0012\u0004\u0012\u00020\u0014\u0012\u0004\u0012\u00020\u00140YH\u0002JD\u0010b\u001a\u000e\u0012\u0004\u0012\u00020\u0014\u0012\u0004\u0012\u00020\u00140Y2\u0006\u0010`\u001a\u00020\u00142\u0006\u0010c\u001a\u00020\u00072\u0006\u0010Z\u001a\u00020\u00142\u0006\u0010[\u001a\u00020\u00142\u0006\u0010d\u001a\u00020\u00142\u0006\u0010e\u001a\u00020\u0014H\u0002J\u0014\u0010f\u001a\u000e\u0012\u0004\u0012\u00020\u0014\u0012\u0004\u0012\u00020\u00070YH\u0002J\u0014\u0010g\u001a\u000e\u0012\u0004\u0012\u00020\u0014\u0012\u0004\u0012\u00020\u00070YH\u0002J\b\u0010h\u001a\u00020\u0007H\u0002J\r\u0010i\u001a\u00020:H\u0000¢\u0006\u0002\bjJ\b\u0010k\u001a\u00020:H\u0002J\b\u0010l\u001a\u00020:H\u0002J\u0010\u0010m\u001a\u00020:2\u0006\u0010n\u001a\u00020\u0007H\u0002J(\u0010o\u001a\u00020:2\u0006\u0010d\u001a\u00020\u00142\u0006\u0010e\u001a\u00020\u00142\u0006\u0010p\u001a\u00020\u00142\u0006\u0010q\u001a\u00020\u0014H\u0002J\u0010\u0010r\u001a\u00020\u00142\u0006\u00103\u001a\u00020\u0014H\u0002R\u000e\u0010\u0002\u001a\u00020\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\n\u001a\u00020\u000bX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\f\u001a\u00020\rX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0010\u001a\u00020\u0011X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0012\u001a\u00020\u0007X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0013\u001a\u00020\u0014X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0015\u001a\u00020\u0014X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0016\u001a\u00020\u0014X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0017\u001a\u00020\u0014X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0018\u001a\u00020\u0007X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0019\u001a\u00020\u0014X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u001a\u001a\u00020\u0014X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u001b\u001a\u00020\u0014X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u001c\u001a\u00020\u0007X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u001d\u001a\u00020\u0007X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u001e\u001a\u00020\u0007X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u001f\u001a\u00020\u0007X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010 \u001a\u00020\u0007X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010!\u001a\u00020\u0007X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\"\u001a\u00020\u000fX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010#\u001a\u00020\u000fX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010$\u001a\u00020\u000fX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010%\u001a\u00020\u000fX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010&\u001a\u00020\u000fX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010'\u001a\u00020\u000fX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010(\u001a\u00020\u0014X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010)\u001a\u00020\u0014X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010*\u001a\u00020\u0014X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010+\u001a\u00020\u0014X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010,\u001a\u00020\u0007X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010-\u001a\u00020.X\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010/\u001a\u000200X\u0080\u0004¢\u0006\b\n\u0000\u001a\u0004\b1\u00102R\"\u00105\u001a\u0004\u0018\u0001042\b\u00103\u001a\u0004\u0018\u000104@BX\u0080\u000e¢\u0006\b\n\u0000\u001a\u0004\b6\u00107R\u0016\u00108\u001a\n\u0012\u0004\u0012\u00020:\u0018\u000109X\u0082\u000e¢\u0006\u0002\n\u0000¨\u0006t"}, d2 = {"Lcom/zcplay/ext/megaphone/MegaphoneFloatingOverlayView;", "Landroid/widget/FrameLayout;", "activity", "Landroid/app/Activity;", "host", "Lcom/zcplay/plugin/sdk/PluginRuntimeHost;", "initialDarkMode", "", "<init>", "(Landroid/app/Activity;Lcom/zcplay/plugin/sdk/PluginRuntimeHost;Z)V", "sp", "Landroid/content/SharedPreferences;", "uiHandler", "Landroid/os/Handler;", "currentDensity", "", "prefListener", "Landroid/content/SharedPreferences$OnSharedPreferenceChangeListener;", "hostNight", "viewportWidth", "", "viewportHeight", "reservedTopPx", "dockEdgeGravity", "dockRightHandDrive", "dockStackOffsetPx", "dockEdgeInsetPx", "dockButtonSizePx", "hostAnchorProvided", "hostDockSlotProvided", "sessionVisible", "expanded", "destroyed", "isDraggingButton", "downRawX", "downRawY", "lastRawX", "lastRawY", "dragStartRawX", "dragStartRawY", "dragStartLeftPx", "dragStartTopPx", "currentDragLeftPx", "currentDragTopPx", "movedBeforeLongPress", "longPressDragRunnable", "Ljava/lang/Runnable;", "button", "Lcom/zcplay/ext/megaphone/MegaphoneFloatingButtonView;", "getButton$ext_megaphone", "()Lcom/zcplay/ext/megaphone/MegaphoneFloatingButtonView;", "value", "Lcom/zcplay/ext/megaphone/MegaphonePopupCardView;", "popupCard", "getPopupCard$ext_megaphone", "()Lcom/zcplay/ext/megaphone/MegaphonePopupCardView;", "detachRuntimeListener", "Lkotlin/Function0;", "", "onSizeChanged", "w", "h", "oldw", "oldh", "onHostDockAnchorChanged", "rightHandDrive", "stackOffsetPx", "edgeInsetPx", "buttonSizePx", "onHostLayoutChanged", "darkMode", "floatingButtonWidthPx", "floatingButtonHeightPx", "onHostResume", "onHostPause", "onBackPressed", "onHostDestroy", "onDetachedFromWindow", "expandPopupPanel", "expandPopupPanel$ext_megaphone", "collapsePopupPanel", "stopSpeaking", "collapsePopupPanel$ext_megaphone", "movePopupCard", "rawLeft", "rawTop", "save", "repositionPopupIfExpanded", "computeInitialPopupTopLeft", "Lkotlin/Pair;", "liveW", "liveH", "panelW", "panelH", "isButtonAllowedNow", "resolvedButtonSizePx", "edge", "liveOverlaySizePx", "computeDefaultButtonTopLeft", "rhd", "btnW", "btnH", "resolveActiveDockAnchor", "resolveFallbackDockAnchor", "occupiesDefaultDockSlot", "applyVisibilityAndPosition", "applyVisibilityAndPosition$ext_megaphone", "installButtonDragHandler", "enterButtonDragMode", "finishButtonDrag", "savePosition", "applyAbsoluteButtonPosition", "leftPx", "topPx", "dp", "Companion", "ext-megaphone"}, k = MegaphonePrefs.BOOST_NORMAL, mv = {MegaphonePrefs.BOOST_HIGH, MegaphonePrefs.BOOST_HIGH, 0}, xi = 48)
 public final class MegaphoneFloatingOverlayView extends FrameLayout {
     private static final Companion Companion = new Companion(null);
@@ -73,7 +72,6 @@ public final class MegaphoneFloatingOverlayView extends FrameLayout {
     public final void onHostPause() {
     }
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
     public MegaphoneFloatingOverlayView(Activity activity, PluginRuntimeHost pluginRuntimeHost, boolean z) {
         super(activity);
         Intrinsics.checkNotNullParameter(activity, "activity");
@@ -140,7 +138,6 @@ public final class MegaphoneFloatingOverlayView extends FrameLayout {
         return RangesKt.coerceAtLeast(getResources().getDisplayMetrics().density, 0.75f);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void prefListener$lambda$1(final MegaphoneFloatingOverlayView megaphoneFloatingOverlayView, SharedPreferences sharedPreferences, String str) {
         megaphoneFloatingOverlayView.uiHandler.post(new Runnable() { // from class: com.zcplay.ext.megaphone.MegaphoneFloatingOverlayView$$ExternalSyntheticLambda1
             @Override // java.lang.Runnable
@@ -150,7 +147,6 @@ public final class MegaphoneFloatingOverlayView extends FrameLayout {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void prefListener$lambda$1$lambda$0(MegaphoneFloatingOverlayView megaphoneFloatingOverlayView) {
         if (megaphoneFloatingOverlayView.destroyed) {
             return;
@@ -158,17 +154,14 @@ public final class MegaphoneFloatingOverlayView extends FrameLayout {
         megaphoneFloatingOverlayView.applyVisibilityAndPosition$ext_megaphone();
     }
 
-    /* JADX INFO: renamed from: getButton$ext_megaphone, reason: from getter */
     public final MegaphoneFloatingButtonView getButton() {
         return this.button;
     }
 
-    /* JADX INFO: renamed from: getPopupCard$ext_megaphone, reason: from getter */
     public final MegaphonePopupCardView getPopupCard() {
         return this.popupCard;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void _init_$lambda$4(MegaphoneFloatingOverlayView megaphoneFloatingOverlayView, View view) {
         if (megaphoneFloatingOverlayView.destroyed) {
             return;
@@ -187,8 +180,6 @@ public final class MegaphoneFloatingOverlayView extends FrameLayout {
         megaphoneFloatingOverlayView.expandPopupPanel$ext_megaphone();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     public static final Unit _init_$lambda$7(MegaphoneFloatingOverlayView megaphoneFloatingOverlayView, MegaphoneSnapshot megaphoneSnapshot) throws NoWhenBranchMatchedException {
         Intrinsics.checkNotNullParameter(megaphoneSnapshot, "snap");
         if (!megaphoneFloatingOverlayView.destroyed) {
@@ -216,7 +207,6 @@ public final class MegaphoneFloatingOverlayView extends FrameLayout {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void onSizeChanged$lambda$8(MegaphoneFloatingOverlayView megaphoneFloatingOverlayView) {
         if (megaphoneFloatingOverlayView.destroyed) {
             return;
@@ -251,7 +241,6 @@ public final class MegaphoneFloatingOverlayView extends FrameLayout {
         applyVisibilityAndPosition$ext_megaphone();
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     public final void onHostLayoutChanged(int viewportWidth, int viewportHeight, int reservedTopPx, boolean darkMode, boolean sessionVisible) throws NoWhenBranchMatchedException {
         if (this.destroyed) {
             return;
@@ -287,7 +276,6 @@ public final class MegaphoneFloatingOverlayView extends FrameLayout {
         return 0;
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     public final void onHostResume() throws NoWhenBranchMatchedException {
         if (this.destroyed) {
             return;
@@ -397,19 +385,16 @@ public final class MegaphoneFloatingOverlayView extends FrameLayout {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit expandPopupPanel$lambda$11(MegaphoneFloatingOverlayView megaphoneFloatingOverlayView) {
         megaphoneFloatingOverlayView.collapsePopupPanel$ext_megaphone(true);
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit expandPopupPanel$lambda$12(MegaphoneFloatingOverlayView megaphoneFloatingOverlayView, int i, int i2, boolean z) {
         megaphoneFloatingOverlayView.fpMovePopupTile(i, i2, z);
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void expandPopupPanel$lambda$14(MegaphoneFloatingOverlayView megaphoneFloatingOverlayView, MegaphonePopupCardView megaphonePopupCardView) {
         if (!megaphoneFloatingOverlayView.destroyed && megaphoneFloatingOverlayView.expanded && megaphoneFloatingOverlayView.popupCard == megaphonePopupCardView) {
             megaphoneFloatingOverlayView.fpRepositionPopupIfWide();
@@ -573,8 +558,6 @@ public final class MegaphoneFloatingOverlayView extends FrameLayout {
         return this.button.preferredSizePx();
     }
 
-    /* JADX WARN: Code duplicated, block: B:7:0x001e A[PHI: r1
-      0x001e: PHI (r1v10 java.lang.Integer) = (r1v2 java.lang.Integer), (r1v5 java.lang.Integer) binds: [B:6:0x001c, B:12:0x0034] A[DONT_GENERATE, DONT_INLINE]] */
     private final Pair<Integer, Integer> liveOverlaySizePx() {
         int iIntValue;
         int iIntValue2;
@@ -699,8 +682,6 @@ public final class MegaphoneFloatingOverlayView extends FrameLayout {
         return resolveFallbackDockAnchor();
     }
 
-    /* JADX WARN: Code duplicated, block: B:24:0x007d  */
-    /* JADX WARN: Code duplicated, block: B:25:0x007f  */
     private final Pair<Integer, Boolean> resolveFallbackDockAnchor() {
         Object obj;
         Object obj2;
@@ -945,7 +926,6 @@ public final class MegaphoneFloatingOverlayView extends FrameLayout {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean installButtonDragHandler$lambda$45(MegaphoneFloatingOverlayView megaphoneFloatingOverlayView, View view, MotionEvent motionEvent) {
         int iDp;
         Integer num;
@@ -1033,7 +1013,6 @@ public final class MegaphoneFloatingOverlayView extends FrameLayout {
         return true;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void enterButtonDragMode() {
         int iDp;
         int iDp2;
@@ -1150,7 +1129,6 @@ public final class MegaphoneFloatingOverlayView extends FrameLayout {
         return MathKt.roundToInt(value * currentDensity());
     }
 
-    /* JADX INFO: compiled from: MegaphoneFloatingOverlayView.kt */
     @Metadata(d1 = {"\u0000\u0012\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\t\n\u0000\b\u0082\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003R\u000e\u0010\u0004\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000¨\u0006\u0006"}, d2 = {"Lcom/zcplay/ext/megaphone/MegaphoneFloatingOverlayView$Companion;", "", "<init>", "()V", "LONG_PRESS_DRAG_MS", "", "ext-megaphone"}, k = MegaphonePrefs.BOOST_NORMAL, mv = {MegaphonePrefs.BOOST_HIGH, MegaphonePrefs.BOOST_HIGH, 0}, xi = 48)
     private static final class Companion {
         public /* synthetic */ Companion(DefaultConstructorMarker defaultConstructorMarker) {

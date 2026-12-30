@@ -17,7 +17,6 @@ import kotlin.sequences.SequencesKt;
 import kotlin.text.Regex;
 import kotlin.text.StringsKt;
 
-/* JADX INFO: compiled from: CinemaChannelHealth.kt */
 @Metadata(d1 = {"\u0000(\n\u0000\n\u0002\u0010 \n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0006\n\u0002\u0010\u000b\n\u0000\u001a2\u0010\u0000\u001a\b\u0012\u0004\u0012\u00020\u00020\u0001*\b\u0012\u0004\u0012\u00020\u00020\u00012\b\u0010\u0003\u001a\u0004\u0018\u00010\u00042\u0006\u0010\u0005\u001a\u00020\u00042\u0006\u0010\u0006\u001a\u00020\u0007H\u0000\u001a\f\u0010\n\u001a\u00020\u0004*\u00020\u0002H\u0000\u001a:\u0010\u000b\u001a\b\u0012\u0004\u0012\u00020\u00020\u00012\u0006\u0010\f\u001a\u00020\u00022\f\u0010\r\u001a\b\u0012\u0004\u0012\u00020\u00020\u00012\f\u0010\u000e\u001a\b\u0012\u0004\u0012\u00020\u00020\u00012\u0006\u0010\u000f\u001a\u00020\u0010H\u0000\"\u000e\u0010\b\u001a\u00020\tX\u0082\u0004¢\u0006\u0002\n\u0000¨\u0006\u0011"}, d2 = {"matchingChannels", "", "Lcom/zcplay/ext/cinema/CinemaChannel;", "group", "", "query", "availability", "Lcom/zcplay/ext/cinema/CinemaAvailability;", "stationSeparator", "Lkotlin/text/Regex;", "stationKey", "cinemaFallbackChannels", "selected", "allChannels", "visibleChannels", "skipUnavailable", "", AirPlayCinemaExtensionPlugin.MODULE_ID}, k = 2, mv = {2, 2, 0}, xi = 48)
 public final class CinemaChannelHealthKt {
     private static final Regex stationSeparator = new Regex("[\\s_-]+");
@@ -84,7 +83,6 @@ public final class CinemaChannelHealthKt {
                 }
             }
             listEmptyList = CollectionsKt.sortedWith(arrayList3, new Comparator() { // from class: com.zcplay.ext.cinema.CinemaChannelHealthKt$cinemaFallbackChannels$$inlined$sortedByDescending$1
-                /* JADX WARN: Multi-variable type inference failed */
                 @Override // java.util.Comparator
                 public final int compare(T t, T t2) {
                     CinemaChannelCheck cinemaChannelCheck2 = CinemaChannelHealth.INSTANCE.get((CinemaChannel) t2);
@@ -125,19 +123,16 @@ public final class CinemaChannelHealthKt {
         }), 4));
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean cinemaFallbackChannels$lambda$6(CinemaChannel cinemaChannel, CinemaChannel cinemaChannel2) {
         Intrinsics.checkNotNullParameter(cinemaChannel2, "it");
         return !Intrinsics.areEqual(cinemaChannel2.fpFetchBookmarkTok(), cinemaChannel.fpFetchBookmarkTok());
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Pair cinemaFallbackChannels$lambda$7(CinemaChannel cinemaChannel) {
         Intrinsics.checkNotNullParameter(cinemaChannel, "it");
         return cinemaChannel.fpFetchBookmarkTok();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean cinemaFallbackChannels$lambda$8(CinemaChannel cinemaChannel) {
         Intrinsics.checkNotNullParameter(cinemaChannel, "it");
         CinemaChannelCheck cinemaChannelCheck = CinemaChannelHealth.INSTANCE.get(cinemaChannel);

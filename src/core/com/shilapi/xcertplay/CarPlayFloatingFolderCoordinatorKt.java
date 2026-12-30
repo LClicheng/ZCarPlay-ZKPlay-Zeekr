@@ -1,9 +1,7 @@
 package com.shilapi.xcertplay;
 
-/* JADX INFO: compiled from: CarPlayFloatingFolderCoordinator.kt */
 @kotlin.Metadata(d1 = {"\u00004\n\u0000\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0007\n\u0002\b\u0002\n\u0002\u0010\u000b\n\u0000\u001a(\u0010\u0000\u001a\u00020\u00012\u0006\u0010\u0002\u001a\u00020\u00032\u0006\u0010\u0004\u001a\u00020\u00052\u0006\u0010\u0006\u001a\u00020\u00072\u0006\u0010\b\u001a\u00020\tH\u0002\u001a \u0010\n\u001a\u00020\u000b2\u0006\u0010\f\u001a\u00020\r2\u0006\u0010\u000e\u001a\u00020\r2\u0006\u0010\u000f\u001a\u00020\u0010H\u0002¨\u0006\u0011"}, d2 = {"drawLiveSourceButton", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "canvas", "Landroid/graphics/Canvas;", "source", "Landroid/view/View;", "targetRect", "Landroid/graphics/RectF;", "fallbackSizePx", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "folderGlassCardDrawable", "Landroid/graphics/drawable/Drawable;", "radius", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "strokeWidth", "night", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "common"}, k = 2, mv = {2, 2, 0}, xi = 48)
 public final class CarPlayFloatingFolderCoordinatorKt {
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void fpSketchLiveOriginCtrl(android.graphics.Canvas canvas, android.view.View view, android.graphics.RectF rectF, int i) {
         int width = view.getWidth();
         int height = view.getHeight();
@@ -49,7 +47,6 @@ public final class CarPlayFloatingFolderCoordinatorKt {
         canvas.restoreToCount(iSave);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final android.graphics.drawable.Drawable fpFolderGlassTileDrawable(final float f, final float f2, final boolean z) {
         return new android.graphics.drawable.Drawable() { // from class: com.shilapi.xcertplay.CarPlayFloatingFolderCoordinatorKt$folderGlassCardDrawable$1
             private android.graphics.Shader fill;

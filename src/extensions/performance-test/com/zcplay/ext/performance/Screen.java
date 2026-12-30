@@ -44,7 +44,6 @@ import kotlin.text.StringsKt;
 import org.json.JSONException;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: PerformancePlugin.kt */
 @Metadata(d1 = {"\u0000½\u0001\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\t\n\u0002\b\u0004\n\u0002\b\u0013\n\u0002\u0018\u0002\n\u0002\b\u0007\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0006\n\u0002\u0010 \n\u0002\b\u0005\n\u0002\u0010\u0011\n\u0000\n\u0002\u0010\u0015\n\u0002\b\b\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\n*\u00011\b\u0000\u0018\u00002\u00020\u0001B-\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\b\u0010\u0004\u001a\u0004\u0018\u00010\u0005\u0012\u0012\u0010\u0006\u001a\u000e\u0012\u0004\u0012\u00020\u0000\u0012\u0004\u0012\u00020\b0\u0007¢\u0006\u0004\b\t\u0010\nJ\u0010\u00103\u001a\u00020\b2\u0006\u00104\u001a\u00020\u0015H\u0002J\u0010\u00105\u001a\u00020\b2\u0006\u00106\u001a\u00020\u0015H\u0002J\u0006\u00107\u001a\u00020\bJ\u000e\u00108\u001a\u00020\b2\u0006\u00109\u001a\u00020\u0015J\u000e\u0010:\u001a\u00020\b2\u0006\u0010;\u001a\u00020\u0015J\u001e\u0010<\u001a\u00020\b2\u0006\u0010=\u001a\u00020\u00152\u0006\u0010>\u001a\u00020\u00152\u0006\u0010?\u001a\u00020\u001cJ\u000e\u0010@\u001a\u00020\b2\u0006\u00109\u001a\u00020\u0015J\u0010\u0010A\u001a\u00020\b2\u0006\u00109\u001a\u00020\u0015H\u0002J\u0012\u0010B\u001a\u00020\b2\b\u0010C\u001a\u0004\u0018\u00010DH\u0016J\b\u0010E\u001a\u00020\bH\u0002J\b\u0010F\u001a\u00020\bH\u0016J\u0010\u0010G\u001a\u00020\b2\u0006\u0010H\u001a\u00020\u001cH\u0016J\u001a\u0010I\u001a\u00020\b2\u0006\u0010J\u001a\u00020\u001c2\b\u0010K\u001a\u0004\u0018\u00010LH\u0016J\u0018\u0010M\u001a\u00020\u00172\u0006\u0010N\u001a\u00020O2\u0006\u0010P\u001a\u00020\u001cH\u0003J\b\u0010Q\u001a\u00020\bH\u0002J\u0010\u0010R\u001a\u00020\b2\u0006\u0010S\u001a\u00020\u0015H\u0002J\u0016\u0010T\u001a\u00020\b2\f\u0010U\u001a\b\u0012\u0004\u0012\u00020\u00150VH\u0002J\u0010\u0010W\u001a\u00020\b2\u0006\u0010X\u001a\u00020\"H\u0002J-\u0010Y\u001a\u00020\b2\u0006\u0010Z\u001a\u00020*2\u000e\u0010[\u001a\n\u0012\u0006\b\u0001\u0012\u00020\u00150\\2\u0006\u0010]\u001a\u00020^H\u0016¢\u0006\u0002\u0010_J\u0010\u0010`\u001a\u00020\b2\u0006\u00109\u001a\u00020\u0015H\u0002J\u0010\u0010a\u001a\u00020\b2\u0006\u0010b\u001a\u00020,H\u0002J\b\u0010c\u001a\u00020\bH\u0002J\"\u0010d\u001a\u00020\b2\u0006\u0010Z\u001a\u00020*2\u0006\u0010e\u001a\u00020*2\b\u0010f\u001a\u0004\u0018\u00010gH\u0016J\u0010\u0010h\u001a\u00020i2\u0006\u0010N\u001a\u00020OH\u0002J\b\u0010j\u001a\u00020\bH\u0002J\u0010\u0010k\u001a\u00020\b2\u0006\u0010M\u001a\u00020\u0017H\u0002J\b\u0010l\u001a\u00020\bH\u0016J\b\u0010m\u001a\u00020\bH\u0016J\b\u0010n\u001a\u00020\bH\u0002J\b\u0010o\u001a\u00020\u001cH\u0016J\u0006\u0010p\u001a\u00020\bJ\u0006\u0010q\u001a\u00020\bJ\b\u0010r\u001a\u00020\bH\u0016R\u000e\u0010\u0002\u001a\u00020\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010\u0006\u001a\u000e\u0012\u0004\u0012\u00020\u0000\u0012\u0004\u0012\u00020\b0\u0007X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u000b\u001a\u00020\fX\u0082\u0004¢\u0006\u0002\n\u0000R\u0016\u0010\r\u001a\n \u000f*\u0004\u0018\u00010\u000e0\u000eX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0010\u001a\u00020\u0011X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0012\u001a\u00020\u0013X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0014\u001a\u00020\u0015X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u0016\u001a\u0004\u0018\u00010\u0017X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u0018\u001a\u0004\u0018\u00010\u0017X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u0019\u001a\u0004\u0018\u00010\u001aX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u001b\u001a\u00020\u001cX\u0082\u000e¢\u0006\u0002\n\u0000R\u0011\u0010\u001d\u001a\u00020\u001e¢\u0006\b\n\u0000\u001a\u0004\b\u001f\u0010 R\u0010\u0010!\u001a\u0004\u0018\u00010\"X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010#\u001a\u00020\u001cX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010$\u001a\u00020\u001cX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010%\u001a\u00020\u001cX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010&\u001a\u00020\u001cX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010'\u001a\u0004\u0018\u00010(X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010)\u001a\u00020*X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010+\u001a\u00020,X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010-\u001a\u00020\u001cX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010.\u001a\u00020\u001cX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010/\u001a\u00020*X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u00100\u001a\u000201X\u0082\u0004¢\u0006\u0004\n\u0002\u00102¨\u0006s"}, d2 = {"Lcom/zcplay/ext/performance/Screen;", "Lcom/zcplay/shell/api/ActivityDelegate;", "activity", "Landroid/app/Activity;", "host", "Lcom/zcplay/plugin/sdk/PluginRuntimeHost;", "release", "Lkotlin/Function1;", "", "<init>", "(Landroid/app/Activity;Lcom/zcplay/plugin/sdk/PluginRuntimeHost;Lkotlin/jvm/functions/Function1;)V", "ui", "Landroid/os/Handler;", "worker", "Ljava/util/concurrent/ExecutorService;", "kotlin.jvm.PlatformType", "results", "Lcom/zcplay/ext/performance/Results;", "stages", "Lcom/zcplay/ext/performance/CustomStageStore;", "page", "", "main", "Landroid/webkit/WebView;", "dash", "readout", "Lcom/zcplay/ext/performance/InstrumentReadout;", "confirming", "", "instrument", "Lcom/zcplay/ext/performance/Instrument;", "getInstrument", "()Lcom/zcplay/ext/performance/Instrument;", "pending", "Lcom/zcplay/ext/performance/Target;", "visible", "closed", "replaced", "explicitExit", "link", "Lcom/zcplay/ext/performance/ReportLink;", "shareGeneration", "", "exportId", "", "exportAsPng", "busy", "attempt", "watch", "com/zcplay/ext/performance/Screen$watch$1", "Lcom/zcplay/ext/performance/Screen$watch$1;", "toast", "s", "emit", "js", "refreshClusterFitLayout", "onRuntimeToast", "message", "onSoundStateChanged", "stateJson", "onRuntimeFrame", "fullFrame", "compactFrame", "terminal", "onRuntimeAborted", "problem", "onCreate", "savedInstanceState", "Landroid/os/Bundle;", "immersive", "onResume", "onWindowFocusChanged", "hasFocus", "onMultiWindowModeChanged", "isInMultiWindowMode", "newConfig", "Landroid/content/res/Configuration;", "web", "context", "Landroid/content/Context;", "cluster", "pushStageList", "command", "input", "handleSoundCommand", "parts", "", "start", "target", "onRequestPermissionsResult", "requestCode", "permissions", "", "grantResults", "", "(I[Ljava/lang/String;[I)V", "abort", "share", "id", "closeLink", "onActivityResult", "resultCode", "data", "Landroid/content/Intent;", "makeDashboard", "Landroid/view/View;", "removeDashboard", "dispose", "onStart", "onStop", "dismissExit", "onBackPressed", "detachForReplacement", "finish", "onDestroy", "ext-performance"}, k = SoundProfile.ELECTRIC, mv = {SoundProfile.V8, SoundProfile.V8, SoundProfile.FLAT6}, xi = 48)
 public final class Screen implements ActivityDelegate {
     private final Activity activity;
@@ -72,8 +71,6 @@ public final class Screen implements ActivityDelegate {
     private final Screen$watch$1 watch;
     private final ExecutorService worker;
 
-    /* JADX WARN: Multi-variable type inference failed */
-    /* JADX WARN: Type inference failed for: r7v2, types: [com.zcplay.ext.performance.Screen$watch$1] */
     public Screen(Activity activity, PluginRuntimeHost pluginRuntimeHost, Function1<? super Screen, Unit> function1) {
         Intrinsics.checkNotNullParameter(activity, "activity");
         Intrinsics.checkNotNullParameter(function1, "release");
@@ -135,12 +132,10 @@ public final class Screen implements ActivityDelegate {
         super.onPictureInPictureModeChanged(z, configuration);
     }
 
-    /* JADX INFO: renamed from: fpFetchInstrument, reason: from getter */
     public final Instrument getInstrument() {
         return this.instrument;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit instrument$lambda$0(Screen screen, boolean z) {
         if (!screen.closed && screen.visible) {
             screen.emit("panelState(" + z + ")");
@@ -148,7 +143,6 @@ public final class Screen implements ActivityDelegate {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void toast(String s) {
         Toast.makeText(this.activity, s, 1).show();
     }
@@ -169,7 +163,6 @@ public final class Screen implements ActivityDelegate {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void refreshClusterFitLayout$lambda$1(Screen screen) {
         screen.instrument.fpSyncFitGrid();
         WebView webView = screen.dash;
@@ -331,7 +324,6 @@ public final class Screen implements ActivityDelegate {
         return webView;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void fpOfferStageCatalog() {
         this.worker.execute(new Runnable() { // from class: com.zcplay.ext.performance.Screen$$ExternalSyntheticLambda18
             @Override // java.lang.Runnable
@@ -341,7 +333,6 @@ public final class Screen implements ActivityDelegate {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void pushStageList$lambda$7(final Screen screen) {
         Object obj;
         try {
@@ -364,7 +355,6 @@ public final class Screen implements ActivityDelegate {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void pushStageList$lambda$7$lambda$6(Screen screen, String str) {
         if (screen.closed || !screen.visible) {
             return;
@@ -372,8 +362,6 @@ public final class Screen implements ActivityDelegate {
         screen.emit("listStages(" + str + ")");
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX WARN: Failed to restore switch over string. Please report as a decompilation issue */
     public final void command(String input) throws JSONException {
         Target targetFpFetchFinalDest;
         Object obj;
@@ -685,7 +673,6 @@ public final class Screen implements ActivityDelegate {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void command$lambda$14(final Screen screen, String str) {
         Object obj;
         Object obj2;
@@ -720,7 +707,6 @@ public final class Screen implements ActivityDelegate {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void command$lambda$14$lambda$13(Screen screen, String str, CustomStage customStage) {
         if (screen.closed) {
             return;
@@ -734,7 +720,6 @@ public final class Screen implements ActivityDelegate {
         screen.toast("当前成绩缺少起终点 GPS，无法保存赛段");
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void command$lambda$18(final Screen screen, String str) throws JSONException {
         Object obj;
         screen.stages.delete(str);
@@ -758,7 +743,6 @@ public final class Screen implements ActivityDelegate {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void command$lambda$18$lambda$17(Screen screen, String str) {
         if (screen.closed) {
             return;
@@ -766,7 +750,6 @@ public final class Screen implements ActivityDelegate {
         screen.emit("listStages(" + str + ")");
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void command$lambda$20(final Screen screen) {
         final String string = screen.results.index().toString();
         Intrinsics.checkNotNullExpressionValue(string, "toString(...)");
@@ -778,7 +761,6 @@ public final class Screen implements ActivityDelegate {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void command$lambda$20$lambda$19(Screen screen, String str) {
         if (screen.closed) {
             return;
@@ -786,7 +768,6 @@ public final class Screen implements ActivityDelegate {
         screen.emit("listRuns(" + str + ")");
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void command$lambda$22(final Screen screen, long j) {
         screen.results.delete(j);
         final String string = screen.results.index().toString();
@@ -799,7 +780,6 @@ public final class Screen implements ActivityDelegate {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void command$lambda$22$lambda$21(Screen screen, String str) {
         if (screen.closed) {
             return;
@@ -807,7 +787,6 @@ public final class Screen implements ActivityDelegate {
         screen.emit("listRuns(" + str + ")");
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void command$lambda$24(final Screen screen) {
         screen.results.clearAll();
         screen.ui.post(new Runnable() { // from class: com.zcplay.ext.performance.Screen$$ExternalSyntheticLambda4
@@ -818,7 +797,6 @@ public final class Screen implements ActivityDelegate {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void command$lambda$24$lambda$23(Screen screen) {
         if (screen.closed) {
             return;
@@ -827,7 +805,6 @@ public final class Screen implements ActivityDelegate {
         screen.toast("已清空所有历史记录");
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void command$lambda$26(final Screen screen, long j) {
         final JSONObject jSONObject = screen.results.get(j);
         screen.ui.post(new Runnable() { // from class: com.zcplay.ext.performance.Screen$$ExternalSyntheticLambda9
@@ -838,7 +815,6 @@ public final class Screen implements ActivityDelegate {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void command$lambda$26$lambda$25(Screen screen, JSONObject jSONObject) {
         if (screen.closed) {
             return;
@@ -846,7 +822,6 @@ public final class Screen implements ActivityDelegate {
         screen.emit("showReport(" + jSONObject + ")");
     }
 
-    /* JADX WARN: Failed to restore switch over string. Please report as a decompilation issue */
     private final void fpProcessSoundCommand(List<String> list) throws JSONException {
         String str;
         Integer intOrNull;
@@ -922,7 +897,6 @@ public final class Screen implements ActivityDelegate {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void start$lambda$37(final Screen screen, final Target target, final int i) {
         Object obj;
         String string;
@@ -946,7 +920,6 @@ public final class Screen implements ActivityDelegate {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void start$lambda$37$lambda$36(final Screen screen, int i, String str, Target target) {
         if (screen.busy && i == screen.attempt && !screen.closed && screen.visible) {
             screen.busy = false;
@@ -967,7 +940,6 @@ public final class Screen implements ActivityDelegate {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit start$lambda$37$lambda$36$lambda$35(Screen screen, String str) {
         Intrinsics.checkNotNullParameter(str, "errMsg");
         screen.abort(str);
@@ -1016,8 +988,6 @@ public final class Screen implements ActivityDelegate {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX WARN: Code duplicated, block: B:12:0x0025  */
     public static final void share$lambda$46(final Screen screen, final long j, final int i) throws JSONException {
         JSONObject jSONObjectFpOpBest;
         Object obj;
@@ -1070,7 +1040,6 @@ public final class Screen implements ActivityDelegate {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void share$lambda$46$lambda$45(final int i, final Screen screen, String str, ReportLink reportLink, long j) {
         if (i != screen.shareGeneration || screen.closed || !screen.visible || str == null) {
             if (reportLink != null) {
@@ -1092,7 +1061,6 @@ public final class Screen implements ActivityDelegate {
         }, 300000L);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void share$lambda$46$lambda$45$lambda$44(Screen screen, int i) {
         if (screen.closed || screen.shareGeneration != i) {
             return;
@@ -1132,7 +1100,6 @@ public final class Screen implements ActivityDelegate {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void onActivityResult$lambda$53(final Screen screen, long j, final boolean z, Uri uri) {
         Object obj;
         byte[] bArrFpDumpView;
@@ -1183,7 +1150,6 @@ public final class Screen implements ActivityDelegate {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void onActivityResult$lambda$53$lambda$52(Screen screen, boolean z, boolean z2) {
         String str;
         if (screen.closed) {
@@ -1197,7 +1163,6 @@ public final class Screen implements ActivityDelegate {
         screen.toast(str);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final View makeDashboard(Context context) {
         FrameLayout frameLayout = new FrameLayout(context);
         frameLayout.setBackgroundColor(-16777216);
@@ -1219,7 +1184,6 @@ public final class Screen implements ActivityDelegate {
         return InstrumentReadoutKt.fpOpDashboardArea(context, frameLayout);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void removeDashboard() {
         this.readout = null;
         WebView webView = this.dash;
@@ -1229,7 +1193,6 @@ public final class Screen implements ActivityDelegate {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void dispose(WebView web) {
         ViewParent parent = web.getParent();
         ViewGroup viewGroup = parent instanceof ViewGroup ? (ViewGroup) parent : null;

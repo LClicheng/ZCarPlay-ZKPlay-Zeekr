@@ -8,7 +8,6 @@ import kotlin.jvm.internal.DefaultConstructorMarker;
 import kotlin.jvm.internal.Intrinsics;
 import kotlin.ranges.RangesKt;
 
-/* JADX INFO: compiled from: EngineSynthCore.kt */
 @Metadata(d1 = {"\u0000n\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\b\n\u0002\u0018\u0002\n\u0002\b\u000b\n\u0002\u0010\u0006\n\u0002\b\u0004\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0007\n\u0002\u0010\u0013\n\u0002\b#\n\u0002\u0010\u0002\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u0012\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0002\b\r\b\u0000\u0018\u00002\u00020\u0001B\u0011\u0012\b\b\u0002\u0010\u0002\u001a\u00020\u0003¢\u0006\u0004\b\u0004\u0010\u0005J\u0006\u0010S\u001a\u00020TJ\b\u0010U\u001a\u00020 H\u0002J \u0010V\u001a\u00020T2\u0006\u0010W\u001a\u00020%2\u0006\u0010X\u001a\u00020Y2\u0006\u0010Z\u001a\u00020 H\u0002JF\u0010[\u001a\u00020\u00032\u0006\u0010\\\u001a\u00020]2\u0006\u0010^\u001a\u00020\u00032\u0006\u0010_\u001a\u00020 2\u0006\u0010`\u001a\u00020 2\u0006\u0010a\u001a\u00020 2\u0006\u0010b\u001a\u00020c2\u0006\u0010d\u001a\u00020 2\u0006\u0010e\u001a\u00020%JX\u0010f\u001a\u00020\u00032\u0006\u0010\\\u001a\u00020]2\u0006\u0010^\u001a\u00020\u00032\u0006\u0010g\u001a\u00020\u00032\u0006\u0010_\u001a\u00020 2\u0006\u0010`\u001a\u00020 2\u0006\u0010a\u001a\u00020 2\u0006\u0010b\u001a\u00020c2\u0006\u0010d\u001a\u00020 2\u0006\u0010e\u001a\u00020%2\b\b\u0002\u0010h\u001a\u00020%JH\u0010i\u001a\u00020\u00032\u0006\u0010\\\u001a\u00020]2\u0006\u0010^\u001a\u00020\u00032\u0006\u0010j\u001a\u00020 2\u0006\u0010k\u001a\u00020 2\u0006\u0010l\u001a\u00020 2\u0006\u0010m\u001a\u00020 2\u0006\u0010n\u001a\u00020 2\u0006\u0010o\u001a\u00020 H\u0002R\u000e\u0010\u0002\u001a\u00020\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0007X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\tX\u0082\u0004¢\u0006\u0002\n\u0000R\u001c\u0010\n\u001a\u0004\u0018\u00010\u000bX\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b\f\u0010\r\"\u0004\b\u000e\u0010\u000fR\u001c\u0010\u0010\u001a\u0004\u0018\u00010\u000bX\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b\u0011\u0010\r\"\u0004\b\u0012\u0010\u000fR\u001a\u0010\u0013\u001a\u00020\u0014X\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b\u0015\u0010\u0016\"\u0004\b\u0017\u0010\u0018R$\u0010\u001a\u001a\u00020\u00032\u0006\u0010\u0019\u001a\u00020\u0003@FX\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b\u001b\u0010\u001c\"\u0004\b\u001d\u0010\u0005R\u001e\u0010\u001e\u001a\u00020\u00032\u0006\u0010\u0019\u001a\u00020\u0003@BX\u0086\u000e¢\u0006\b\n\u0000\u001a\u0004\b\u001f\u0010\u001cR\u001e\u0010!\u001a\u00020 2\u0006\u0010\u0019\u001a\u00020 @BX\u0086\u000e¢\u0006\b\n\u0000\u001a\u0004\b\"\u0010#R\u0011\u0010$\u001a\u00020%8F¢\u0006\u0006\u001a\u0004\b$\u0010&R\u000e\u0010'\u001a\u00020(X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010)\u001a\u00020(X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010*\u001a\u00020(X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010+\u001a\u00020(X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010,\u001a\u00020(X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010-\u001a\u00020(X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010.\u001a\u00020 X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010/\u001a\u000200X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u00101\u001a\u00020\u0003X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00102\u001a\u00020 X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00103\u001a\u00020\u0003X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00104\u001a\u00020 X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00105\u001a\u00020 X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00106\u001a\u00020 X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00107\u001a\u00020 X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00108\u001a\u00020 X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00109\u001a\u00020 X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010:\u001a\u00020 X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010;\u001a\u00020 X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010<\u001a\u00020 X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010=\u001a\u00020 X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010>\u001a\u00020 X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010?\u001a\u00020%X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010@\u001a\u00020 X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010A\u001a\u00020 X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010B\u001a\u00020 X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010C\u001a\u00020 X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010D\u001a\u00020 X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010E\u001a\u00020 X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010F\u001a\u00020 X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010G\u001a\u00020 X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010H\u001a\u00020 X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010I\u001a\u00020 X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010J\u001a\u00020\u0003X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010K\u001a\u00020 X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010L\u001a\u00020 X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010M\u001a\u00020 X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010N\u001a\u00020 X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010O\u001a\u00020 X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010P\u001a\u00020 X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010Q\u001a\u00020 X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010R\u001a\u00020%X\u0082\u000e¢\u0006\u0002\n\u0000¨\u0006p"}, d2 = {"Lcom/zcplay/ext/performance/EngineSynthCore;", "", "sampleRate", "", "<init>", "(I)V", "box", "Lcom/zcplay/ext/performance/SoundDrivetrain;", "field", "Lcom/zcplay/ext/performance/EngineSoundField;", "flatSamples", "Lcom/zcplay/ext/performance/EngineClips;", "getFlatSamples", "()Lcom/zcplay/ext/performance/EngineClips;", "setFlatSamples", "(Lcom/zcplay/ext/performance/EngineClips;)V", "v8Samples", "getV8Samples", "setV8Samples", "mode", "Lcom/zcplay/ext/performance/DriveMode;", "getMode", "()Lcom/zcplay/ext/performance/DriveMode;", "setMode", "(Lcom/zcplay/ext/performance/DriveMode;)V", "value", "profile", "getProfile", "()I", "setProfile", "virtualGear", "getVirtualGear", "", "currentRpm", "getCurrentRpm", "()D", "isSilent", "", "()Z", "bodyL", "Lcom/zcplay/ext/performance/SmoothBiquad;", "bodyR", "throatF", "lpfL", "lpfR", "evLpf", "dt", "pipeDelay", "", "delayPtr", "halfPhase", "seed", "pitchDrift", "ampDrift", "load", "presence", "volume", "flap", "resonance", "combustionSmooth", "airLp1", "airLp2", "turboPhase", "bfActive", "bfTime", "bfDur", "bfPhase", "bfFreqStart", "bfFreqEnd", "bfDecayRate", "bfLevel", "bfPan", "bfRumbleLp", "bfBarkLp", "secondaryDelay", "secondaryLevel", "evPhaseL", "evPhaseR", "regenPhase", "prevSpeed", "evShift", "evBrake", "wasActive", "reset", "", "noise", "triggerBackfire", "v8", "event", "Lcom/zcplay/ext/performance/ExhaustEvent;", "level", "renderStereoPcm16", "out", "", "frames", "speedMps", "throttle", "brake", "gear", "Lcom/zcplay/ext/performance/GearState;", "masterGain", "signalActive", "render", "mask", "measuredPedal", "electric", "speed", "th", "br", "gain", "awake", "seconds", "ext-performance"}, k = SoundProfile.ELECTRIC, mv = {SoundProfile.V8, SoundProfile.V8, SoundProfile.FLAT6}, xi = 48)
 public final class EngineSynthCore {
     private double airLp1;
@@ -63,7 +62,6 @@ public final class EngineSynthCore {
     private double volume;
     private boolean wasActive;
 
-    /* JADX INFO: compiled from: EngineSynthCore.kt */
     @Metadata(k = 3, mv = {SoundProfile.V8, SoundProfile.V8, SoundProfile.FLAT6}, xi = 48)
     public static final /* synthetic */ class WhenMappings {
         public static final /* synthetic */ int[] $EnumSwitchMapping$0;
@@ -140,7 +138,6 @@ public final class EngineSynthCore {
         this.flatSamples = engineClips;
     }
 
-    /* JADX INFO: renamed from: fpFetchFlatSamples, reason: from getter */
     public final EngineClips getFlatSamples() {
         return this.flatSamples;
     }
@@ -149,7 +146,6 @@ public final class EngineSynthCore {
         this.v8Samples = engineClips;
     }
 
-    /* JADX INFO: renamed from: fpFetchV8Samples, reason: from getter */
     public final EngineClips getV8Samples() {
         return this.v8Samples;
     }
@@ -175,12 +171,10 @@ public final class EngineSynthCore {
         }
     }
 
-    /* JADX INFO: renamed from: fpFetchVirtualShift, reason: from getter */
     public final int getVirtualGear() {
         return this.virtualGear;
     }
 
-    /* JADX INFO: renamed from: fpFetchActiveRpm, reason: from getter */
     public final double getCurrentRpm() {
         return this.currentRpm;
     }
@@ -249,7 +243,6 @@ public final class EngineSynthCore {
         return ((double) i4) * 4.656612873077393E-10d;
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     private final void fpFireBackfire(boolean z, ExhaustEvent exhaustEvent, double d) throws NoWhenBranchMatchedException {
         double dFpOpNoise = (fpOpNoise() * 0.09d) + 1.0d;
         this.bfActive = true;
@@ -303,8 +296,6 @@ public final class EngineSynthCore {
         return engineSynthCore.render(bArr, i, i2, d, d2, d3, gearState, d4, z, (i3 & 512) != 0 ? true : z2);
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
-    /* JADX WARN: Code duplicated, block: B:153:0x092b  */
     public final int render(byte[] out, int frames, int mask, double speedMps, double throttle, double brake, GearState gear, double masterGain, boolean signalActive, boolean measuredPedal) throws NoWhenBranchMatchedException {
         double d;
         double d2;

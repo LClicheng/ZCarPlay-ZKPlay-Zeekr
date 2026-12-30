@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.network;
 
-/* JADX INFO: compiled from: WifiP2pGroupManager.kt */
 @kotlin.Metadata(d1 = {"\u0000à\u0001\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u000e\n\u0002\u0010\u0002\n\u0000\n\u0002\u0010\b\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0006\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\t\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0006\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0018\u0018\u0000 |2\u00020\u0001:\u0005xyz{|B/\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0014\b\u0002\u0010\u0004\u001a\u000e\u0012\u0004\u0012\u00020\u0006\u0012\u0004\u0012\u00020\u00070\u0005\u0012\b\b\u0002\u0010\b\u001a\u00020\t¢\u0006\u0004\b\n\u0010\u000bJ\b\u00100\u001a\u00020\u0006H\u0016J\u0010\u00101\u001a\u0002022\u0006\u00103\u001a\u000204H\u0016J\b\u00105\u001a\u00020\u0007H\u0016J\b\u00106\u001a\u00020\u0007H\u0016J\u0010\u00107\u001a\u0002082\u0006\u00109\u001a\u00020-H\u0002J\u0018\u0010:\u001a\u00020;2\u0006\u00109\u001a\u00020-2\u0006\u0010<\u001a\u00020=H\u0002J\u0018\u0010>\u001a\u00020\u00072\u0006\u00109\u001a\u00020-2\u0006\u0010?\u001a\u00020@H\u0002J \u0010A\u001a\u00020\u00072\u0006\u00109\u001a\u00020-2\u0006\u0010&\u001a\u00020'2\u0006\u0010B\u001a\u00020CH\u0002J\u0010\u0010D\u001a\u00020\u00072\u0006\u0010&\u001a\u00020'H\u0002J\u0010\u0010E\u001a\u00020\u00152\u0006\u0010&\u001a\u00020'H\u0002J(\u0010F\u001a\u00020\u00072\u0006\u00109\u001a\u00020-2\u0006\u0010<\u001a\u00020=2\u0006\u0010G\u001a\u0002042\u0006\u00103\u001a\u000204H\u0002J2\u0010H\u001a\u0002022\u0006\u00109\u001a\u00020-2\u0006\u0010&\u001a\u00020'2\b\u0010I\u001a\u0004\u0018\u00010J2\u0006\u0010G\u001a\u0002042\u0006\u00103\u001a\u000204H\u0003J0\u0010K\u001a\u0002022\u0006\u00109\u001a\u00020-2\u0006\u0010&\u001a\u00020'2\u0006\u0010L\u001a\u00020C2\u0006\u0010G\u001a\u0002042\u0006\u00103\u001a\u000204H\u0002J\u0012\u0010M\u001a\u0004\u0018\u00010\u00062\u0006\u0010N\u001a\u00020OH\u0002J,\u0010P\u001a\u0004\u0018\u00010O2\u0006\u00109\u001a\u00020-2\u0006\u0010&\u001a\u00020'2\u0006\u0010Q\u001a\u0002042\b\b\u0002\u0010R\u001a\u00020\u0015H\u0002J\"\u0010S\u001a\u0004\u0018\u00010T2\u0006\u00109\u001a\u00020-2\u0006\u0010&\u001a\u00020'2\u0006\u0010Q\u001a\u000204H\u0002J\u0018\u0010U\u001a\u00020\u00152\u0006\u0010V\u001a\u00020W2\u0006\u0010Q\u001a\u000204H\u0002J\u0012\u0010X\u001a\u0004\u0018\u00010T2\u0006\u0010Y\u001a\u00020\u0006H\u0002J\"\u0010Z\u001a\u0004\u0018\u00010T2\u0006\u00109\u001a\u00020-2\u0006\u0010Y\u001a\u00020\u00062\u0006\u0010[\u001a\u000204H\u0002J\b\u0010\\\u001a\u00020]H\u0002J\u0010\u0010^\u001a\u00020\u00152\u0006\u0010_\u001a\u00020]H\u0002J\u0018\u0010`\u001a\u00020\u00072\u0006\u00109\u001a\u00020-2\u0006\u0010&\u001a\u00020'H\u0003J\u0012\u0010a\u001a\u0004\u0018\u00010\u00062\u0006\u0010Y\u001a\u00020\u0006H\u0002J\u0012\u0010b\u001a\u0004\u0018\u00010c2\u0006\u0010Y\u001a\u00020\u0006H\u0002J\u0010\u0010d\u001a\u00020e2\u0006\u0010N\u001a\u00020OH\u0002J\b\u0010f\u001a\u00020JH\u0002J\u0010\u0010g\u001a\u00020\u00062\u0006\u0010h\u001a\u00020\tH\u0002J\u0010\u0010i\u001a\u00020\u00072\u0006\u00109\u001a\u00020-H\u0002J\u0010\u0010j\u001a\u00020\u00072\u0006\u00109\u001a\u00020-H\u0002J\u0010\u0010k\u001a\u00020\u00072\u0006\u00109\u001a\u00020-H\u0002J\u001c\u0010l\u001a\u00020\u00072\u0006\u0010&\u001a\u00020'2\n\b\u0002\u0010m\u001a\u0004\u0018\u00010\u0006H\u0002J$\u0010n\u001a\u00020\u00072\u0006\u0010&\u001a\u00020'2\u0006\u0010o\u001a\u00020\u00152\n\b\u0002\u0010m\u001a\u0004\u0018\u00010\u0006H\u0002J\u0010\u0010p\u001a\u00020\u00072\u0006\u0010q\u001a\u000204H\u0002J\u0010\u0010r\u001a\u0002042\u0006\u00103\u001a\u000204H\u0002J\u0010\u0010s\u001a\u0002042\u0006\u0010G\u001a\u000204H\u0002J\u0010\u0010t\u001a\u00020\u00062\u0006\u0010u\u001a\u00020\tH\u0002J\u0010\u0010v\u001a\u00020\u00152\u0006\u0010w\u001a\u00020\tH\u0002R\u001a\u0010\u0004\u001a\u000e\u0012\u0004\u0012\u00020\u0006\u0012\u0004\u0012\u00020\u00070\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\tX\u0082\u0004¢\u0006\u0002\n\u0000R\u0016\u0010\f\u001a\n \r*\u0004\u0018\u00010\u00030\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u000e\u001a\u00020\u000fX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0010\u001a\u00020\u0011X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0012\u001a\u00020\u0013X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0014\u001a\u00020\u0015X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0016\u001a\u00020\u0017X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0018\u001a\u00020\u0019X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\u001a\u001a\u0004\u0018\u00010\u001bX\u0082\u000e¢\u0006\u0002\n\u0000R\u0016\u0010\u001c\u001a\n\u0012\u0004\u0012\u00020\u0015\u0018\u00010\u001dX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u001e\u001a\u00020\u0015X\u0082\u000e¢\u0006\u0002\n\u0000R\u0016\u0010\u001f\u001a\n \r*\u0004\u0018\u00010 0 X\u0082\u0004¢\u0006\u0002\n\u0000R\u001b\u0010!\u001a\u00020\u00068BX\u0082\u0084\u0002¢\u0006\f\n\u0004\b$\u0010%\u001a\u0004\b\"\u0010#R\u0010\u0010&\u001a\u0004\u0018\u00010'X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010(\u001a\u0004\u0018\u00010)X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010*\u001a\u00020\u0015X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010+\u001a\u00020\u0015X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010,\u001a\u0004\u0018\u00010-X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010.\u001a\u0004\u0018\u00010\u0006X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010/\u001a\u0004\u0018\u00010\u0006X\u0082\u000e¢\u0006\u0002\n\u0000¨\u0006}"}, d2 = {"Lcom/shilapi/xcertplay/network/WifiP2pGroupManager;", "Lcom/shilapi/xcertplay/network/WirelessHotspotManager;", "context", "Landroid/content/Context;", "diagnostic", "Lkotlin/Function1;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "preferredChannel", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Landroid/content/Context;Lkotlin/jvm/functions/Function1;I)V", "appContext", "kotlin.jvm.PlatformType", "p2pManager", "Landroid/net/wifi/p2p/WifiP2pManager;", "stateLock", "Ljava/lang/Object;", "legacyChannelLock", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "legacyRestrictionOwned", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "random", "Ljava/security/SecureRandom;", "configurationMemory", "Lcom/shilapi/xcertplay/network/P2pConfigurationMemory;", "rememberedAttempt", "Lcom/shilapi/xcertplay/network/P2pConfigurationMemory$Record;", "pendingSuccess", "Lkotlin/Function0;", "carPlayConfirmed", "ownership", "Landroid/content/SharedPreferences;", "ssidPrefix", "getSsidPrefix", "()Ljava/lang/String;", "ssidPrefix$delegate", "Lkotlin/Lazy;", "channel", "Landroid/net/wifi/p2p/WifiP2pManager$Channel;", "callbackThread", "Landroid/os/HandlerThread;", "created", "closed", "startAttempt", "Lcom/shilapi/xcertplay/network/WifiP2pGroupManager$StartAttempt;", "observedCreatedName", "requestedName", "connectionDiagnosticSnapshot", "start", "Lcom/shilapi/xcertplay/network/WirelessHotspotInfo;", "timeoutMillis", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "onCarPlayConfirmed", "close", "createChannelListener", "Landroid/net/wifi/p2p/WifiP2pManager$ChannelListener;", "attempt", "createActionListener", "Landroid/net/wifi/p2p/WifiP2pManager$ActionListener;", "request", "Lcom/shilapi/xcertplay/network/WifiP2pGroupManager$CreateRequest;", "failAttempt", "failure", "Ljava/io/IOException;", "requestLegacyOperatingChannel", "selection", "Lcom/shilapi/xcertplay/network/P2pCreationRequest;", "releaseLegacyChannelRestriction", "clearLegacyChannelRestriction", "awaitGroupCreated", "deadlineNanos", "awaitUsableGroup", "credentials", "Lcom/shilapi/xcertplay/network/WifiP2pGroupManager$Credentials;", "awaitUsableGroupLegacy", "creation", "legacyGroupInterface", "group", "Landroid/net/wifi/p2p/WifiP2pGroup;", "requestGroupInfo", "timeoutNanos", "requireResponse", "requestConnectionAddress", "Ljava/net/InetAddress;", "await", "latch", "Ljava/util/concurrent/CountDownLatch;", "interfaceAddress", "interfaceName", "awaitInterfaceAddress", "startupDeadlineNanos", "readStation", "Lcom/shilapi/xcertplay/network/WifiP2pGroupManager$Station;", "checkPrerequisites", "station", "logP2pState", "interfaceHardwareAddress", "networkInterface", "Ljava/net/NetworkInterface;", "groupSecurity", "Lcom/shilapi/xcertplay/transport/Iap2WirelessSecurity;", "randomCredentials", "randomToken", "length", "ensureStartActive", "ensureStartActiveLocked", "cleanupFailedStart", "removeGroupBlocking", "expectedName", "removeGroup", "waitForCallback", "waitNanos", "nanos", "deadlineAfter", "remainingNanos", "failureReason", "reason", "is5Ghz", "frequencyMHz", "Station", "StartAttempt", "CreateRequest", "Credentials", "Companion", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class WifiP2pGroupManager implements com.shilapi.xcertplay.network.WirelessHotspotManager {
 
@@ -37,14 +36,12 @@ public final class WifiP2pGroupManager implements com.shilapi.xcertplay.network.
     private com.shilapi.xcertplay.network.P2pConfigurationMemory.Record rememberedAttempt;
     private volatile java.lang.String requestedName;
 
-    /* JADX INFO: renamed from: ssidPrefix$delegate, reason: from kotlin metadata */
     private final kotlin.Lazy ssidPrefix;
     private com.shilapi.xcertplay.network.WifiP2pGroupManager.StartAttempt startAttempt;
     private final java.lang.Object stateLock;
     private static final com.shilapi.xcertplay.network.WifiP2pGroupManager.Companion Companion = new com.shilapi.xcertplay.network.WifiP2pGroupManager.Companion(null);
     private static final long REQUEST_POLL_NANOS = java.util.concurrent.TimeUnit.MILLISECONDS.toNanos(500);
 
-    /* JADX INFO: compiled from: WifiP2pGroupManager.kt */
     @kotlin.Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
     public static final /* synthetic */ class WhenMappings {
         public static final /* synthetic */ int[] $EnumSwitchMapping$0;
@@ -67,7 +64,6 @@ public final class WifiP2pGroupManager implements com.shilapi.xcertplay.network.
         return 5150 <= i && i < 5896;
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
     public WifiP2pGroupManager(android.content.Context context, kotlin.jvm.functions.Function1<? super java.lang.String, kotlin.Unit> function1, int i) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(context, "context");
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(function1, "diagnostic");
@@ -109,7 +105,6 @@ public final class WifiP2pGroupManager implements com.shilapi.xcertplay.network.
         } : function1, (i2 & 4) != 0 ? 0 : i);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit _init_$lambda$0(java.lang.String str) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, com.shilapi.xcertplay.AppLocale.ITALIAN);
         return kotlin.Unit.INSTANCE;
@@ -119,11 +114,6 @@ public final class WifiP2pGroupManager implements com.shilapi.xcertplay.network.
         return (java.lang.String) this.ssidPrefix.getValue();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX WARN: Code duplicated, block: B:17:0x0038  */
-    /* JADX WARN: Code duplicated, block: B:19:0x0042  */
-    /* JADX WARN: Code duplicated, block: B:21:0x005a  */
-    /* JADX WARN: Code duplicated, block: B:22:0x0060  */
     public static final java.lang.String ssidPrefix_delegate$lambda$5(com.shilapi.xcertplay.network.WifiP2pGroupManager wifiP2pGroupManager) {
         java.lang.Object obj;
         try {
@@ -203,58 +193,11 @@ public final class WifiP2pGroupManager implements com.shilapi.xcertplay.network.
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void connectionDiagnosticSnapshot$lambda$7(java.util.concurrent.atomic.AtomicReference atomicReference, java.util.concurrent.CountDownLatch countDownLatch, android.net.wifi.p2p.WifiP2pGroup wifiP2pGroup) {
         atomicReference.set(wifiP2pGroup);
         countDownLatch.countDown();
     }
 
-    /* JADX WARN: Code duplicated, block: B:103:0x027c A[Catch: Exception -> 0x042c, TryCatch #5 {Exception -> 0x042c, blocks: (B:101:0x0274, B:103:0x027c, B:104:0x0289), top: B:196:0x0274 }] */
-    /* JADX WARN: Code duplicated, block: B:104:0x0289 A[Catch: Exception -> 0x042c, TRY_LEAVE, TryCatch #5 {Exception -> 0x042c, blocks: (B:101:0x0274, B:103:0x027c, B:104:0x0289), top: B:196:0x0274 }] */
-    /* JADX WARN: Code duplicated, block: B:106:0x0292  */
-    /* JADX WARN: Code duplicated, block: B:107:0x0294  */
-    /* JADX WARN: Code duplicated, block: B:113:0x02b4 A[Catch: Exception -> 0x0437, TryCatch #7 {Exception -> 0x0437, blocks: (B:111:0x029e, B:113:0x02b4, B:115:0x02fe, B:118:0x0308, B:147:0x0402, B:148:0x0404, B:156:0x041f, B:159:0x0422, B:160:0x0423, B:119:0x0323, B:122:0x032d, B:124:0x0337, B:131:0x034f, B:133:0x0356, B:135:0x0384, B:138:0x038f, B:139:0x03c4, B:140:0x03c5, B:142:0x03c9, B:145:0x03d8, B:146:0x0401, B:127:0x0344, B:161:0x0424, B:162:0x042b, B:169:0x0435, B:170:0x0436, B:149:0x0405, B:151:0x0410, B:153:0x0414, B:155:0x041b, B:62:0x016c), top: B:194:0x016c, inners: #1, #4 }] */
-    /* JADX WARN: Code duplicated, block: B:115:0x02fe A[Catch: Exception -> 0x0437, TryCatch #7 {Exception -> 0x0437, blocks: (B:111:0x029e, B:113:0x02b4, B:115:0x02fe, B:118:0x0308, B:147:0x0402, B:148:0x0404, B:156:0x041f, B:159:0x0422, B:160:0x0423, B:119:0x0323, B:122:0x032d, B:124:0x0337, B:131:0x034f, B:133:0x0356, B:135:0x0384, B:138:0x038f, B:139:0x03c4, B:140:0x03c5, B:142:0x03c9, B:145:0x03d8, B:146:0x0401, B:127:0x0344, B:161:0x0424, B:162:0x042b, B:169:0x0435, B:170:0x0436, B:149:0x0405, B:151:0x0410, B:153:0x0414, B:155:0x041b, B:62:0x016c), top: B:194:0x016c, inners: #1, #4 }] */
-    /* JADX WARN: Code duplicated, block: B:117:0x0306  */
-    /* JADX WARN: Code duplicated, block: B:119:0x0323 A[Catch: Exception -> 0x0437, TryCatch #7 {Exception -> 0x0437, blocks: (B:111:0x029e, B:113:0x02b4, B:115:0x02fe, B:118:0x0308, B:147:0x0402, B:148:0x0404, B:156:0x041f, B:159:0x0422, B:160:0x0423, B:119:0x0323, B:122:0x032d, B:124:0x0337, B:131:0x034f, B:133:0x0356, B:135:0x0384, B:138:0x038f, B:139:0x03c4, B:140:0x03c5, B:142:0x03c9, B:145:0x03d8, B:146:0x0401, B:127:0x0344, B:161:0x0424, B:162:0x042b, B:169:0x0435, B:170:0x0436, B:149:0x0405, B:151:0x0410, B:153:0x0414, B:155:0x041b, B:62:0x016c), top: B:194:0x016c, inners: #1, #4 }] */
-    /* JADX WARN: Code duplicated, block: B:121:0x032b  */
-    /* JADX WARN: Code duplicated, block: B:124:0x0337 A[Catch: Exception -> 0x0437, TryCatch #7 {Exception -> 0x0437, blocks: (B:111:0x029e, B:113:0x02b4, B:115:0x02fe, B:118:0x0308, B:147:0x0402, B:148:0x0404, B:156:0x041f, B:159:0x0422, B:160:0x0423, B:119:0x0323, B:122:0x032d, B:124:0x0337, B:131:0x034f, B:133:0x0356, B:135:0x0384, B:138:0x038f, B:139:0x03c4, B:140:0x03c5, B:142:0x03c9, B:145:0x03d8, B:146:0x0401, B:127:0x0344, B:161:0x0424, B:162:0x042b, B:169:0x0435, B:170:0x0436, B:149:0x0405, B:151:0x0410, B:153:0x0414, B:155:0x041b, B:62:0x016c), top: B:194:0x016c, inners: #1, #4 }] */
-    /* JADX WARN: Code duplicated, block: B:132:0x0354  */
-    /* JADX WARN: Code duplicated, block: B:135:0x0384 A[Catch: Exception -> 0x0437, TryCatch #7 {Exception -> 0x0437, blocks: (B:111:0x029e, B:113:0x02b4, B:115:0x02fe, B:118:0x0308, B:147:0x0402, B:148:0x0404, B:156:0x041f, B:159:0x0422, B:160:0x0423, B:119:0x0323, B:122:0x032d, B:124:0x0337, B:131:0x034f, B:133:0x0356, B:135:0x0384, B:138:0x038f, B:139:0x03c4, B:140:0x03c5, B:142:0x03c9, B:145:0x03d8, B:146:0x0401, B:127:0x0344, B:161:0x0424, B:162:0x042b, B:169:0x0435, B:170:0x0436, B:149:0x0405, B:151:0x0410, B:153:0x0414, B:155:0x041b, B:62:0x016c), top: B:194:0x016c, inners: #1, #4 }] */
-    /* JADX WARN: Code duplicated, block: B:137:0x038e  */
-    /* JADX WARN: Code duplicated, block: B:138:0x038f A[Catch: Exception -> 0x0437, TryCatch #7 {Exception -> 0x0437, blocks: (B:111:0x029e, B:113:0x02b4, B:115:0x02fe, B:118:0x0308, B:147:0x0402, B:148:0x0404, B:156:0x041f, B:159:0x0422, B:160:0x0423, B:119:0x0323, B:122:0x032d, B:124:0x0337, B:131:0x034f, B:133:0x0356, B:135:0x0384, B:138:0x038f, B:139:0x03c4, B:140:0x03c5, B:142:0x03c9, B:145:0x03d8, B:146:0x0401, B:127:0x0344, B:161:0x0424, B:162:0x042b, B:169:0x0435, B:170:0x0436, B:149:0x0405, B:151:0x0410, B:153:0x0414, B:155:0x041b, B:62:0x016c), top: B:194:0x016c, inners: #1, #4 }] */
-    /* JADX WARN: Code duplicated, block: B:140:0x03c5 A[Catch: Exception -> 0x0437, TryCatch #7 {Exception -> 0x0437, blocks: (B:111:0x029e, B:113:0x02b4, B:115:0x02fe, B:118:0x0308, B:147:0x0402, B:148:0x0404, B:156:0x041f, B:159:0x0422, B:160:0x0423, B:119:0x0323, B:122:0x032d, B:124:0x0337, B:131:0x034f, B:133:0x0356, B:135:0x0384, B:138:0x038f, B:139:0x03c4, B:140:0x03c5, B:142:0x03c9, B:145:0x03d8, B:146:0x0401, B:127:0x0344, B:161:0x0424, B:162:0x042b, B:169:0x0435, B:170:0x0436, B:149:0x0405, B:151:0x0410, B:153:0x0414, B:155:0x041b, B:62:0x016c), top: B:194:0x016c, inners: #1, #4 }] */
-    /* JADX WARN: Code duplicated, block: B:154:0x041a  */
-    /* JADX WARN: Code duplicated, block: B:161:0x0424 A[Catch: Exception -> 0x0437, TryCatch #7 {Exception -> 0x0437, blocks: (B:111:0x029e, B:113:0x02b4, B:115:0x02fe, B:118:0x0308, B:147:0x0402, B:148:0x0404, B:156:0x041f, B:159:0x0422, B:160:0x0423, B:119:0x0323, B:122:0x032d, B:124:0x0337, B:131:0x034f, B:133:0x0356, B:135:0x0384, B:138:0x038f, B:139:0x03c4, B:140:0x03c5, B:142:0x03c9, B:145:0x03d8, B:146:0x0401, B:127:0x0344, B:161:0x0424, B:162:0x042b, B:169:0x0435, B:170:0x0436, B:149:0x0405, B:151:0x0410, B:153:0x0414, B:155:0x041b, B:62:0x016c), top: B:194:0x016c, inners: #1, #4 }] */
-    /* JADX WARN: Code duplicated, block: B:189:0x0405 A[EXC_TOP_SPLITTER, SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:192:0x01f4 A[EXC_TOP_SPLITTER, SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:194:0x016c A[EXC_TOP_SPLITTER, SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:199:0x0206 A[SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:65:0x0178 A[Catch: Exception -> 0x0439, TryCatch #6 {Exception -> 0x0439, blocks: (B:23:0x006b, B:25:0x0079, B:27:0x007d, B:29:0x0089, B:31:0x0091, B:33:0x0095, B:37:0x00a2, B:40:0x00bc, B:60:0x0153, B:61:0x016b, B:63:0x0175, B:65:0x0178, B:66:0x017e, B:44:0x00e5, B:48:0x00ee, B:52:0x0117, B:55:0x012b), top: B:197:0x006b }] */
-    /* JADX WARN: Code duplicated, block: B:70:0x018d  */
-    /* JADX WARN: Code duplicated, block: B:71:0x0190  */
-    /* JADX WARN: Code duplicated, block: B:74:0x01a2 A[Catch: Exception -> 0x0430, TryCatch #0 {Exception -> 0x0430, blocks: (B:68:0x0182, B:72:0x0191, B:74:0x01a2, B:76:0x01bf, B:77:0x01de, B:79:0x01e9, B:81:0x01f1, B:82:0x01f3, B:84:0x0201, B:87:0x0204, B:88:0x0205, B:89:0x0206, B:90:0x020d, B:91:0x020e, B:95:0x0237, B:97:0x023b, B:99:0x0244, B:109:0x0299, B:92:0x022f, B:93:0x0234, B:83:0x01f4), top: B:188:0x0182, inners: #3 }] */
-    /* JADX WARN: Code duplicated, block: B:76:0x01bf A[Catch: Exception -> 0x0430, TryCatch #0 {Exception -> 0x0430, blocks: (B:68:0x0182, B:72:0x0191, B:74:0x01a2, B:76:0x01bf, B:77:0x01de, B:79:0x01e9, B:81:0x01f1, B:82:0x01f3, B:84:0x0201, B:87:0x0204, B:88:0x0205, B:89:0x0206, B:90:0x020d, B:91:0x020e, B:95:0x0237, B:97:0x023b, B:99:0x0244, B:109:0x0299, B:92:0x022f, B:93:0x0234, B:83:0x01f4), top: B:188:0x0182, inners: #3 }] */
-    /* JADX WARN: Code duplicated, block: B:79:0x01e9 A[Catch: Exception -> 0x0430, TryCatch #0 {Exception -> 0x0430, blocks: (B:68:0x0182, B:72:0x0191, B:74:0x01a2, B:76:0x01bf, B:77:0x01de, B:79:0x01e9, B:81:0x01f1, B:82:0x01f3, B:84:0x0201, B:87:0x0204, B:88:0x0205, B:89:0x0206, B:90:0x020d, B:91:0x020e, B:95:0x0237, B:97:0x023b, B:99:0x0244, B:109:0x0299, B:92:0x022f, B:93:0x0234, B:83:0x01f4), top: B:188:0x0182, inners: #3 }] */
-    /* JADX WARN: Code duplicated, block: B:81:0x01f1 A[Catch: Exception -> 0x0430, TryCatch #0 {Exception -> 0x0430, blocks: (B:68:0x0182, B:72:0x0191, B:74:0x01a2, B:76:0x01bf, B:77:0x01de, B:79:0x01e9, B:81:0x01f1, B:82:0x01f3, B:84:0x0201, B:87:0x0204, B:88:0x0205, B:89:0x0206, B:90:0x020d, B:91:0x020e, B:95:0x0237, B:97:0x023b, B:99:0x0244, B:109:0x0299, B:92:0x022f, B:93:0x0234, B:83:0x01f4), top: B:188:0x0182, inners: #3 }] */
-    /* JADX WARN: Code duplicated, block: B:92:0x022f A[Catch: Exception -> 0x0430, TryCatch #0 {Exception -> 0x0430, blocks: (B:68:0x0182, B:72:0x0191, B:74:0x01a2, B:76:0x01bf, B:77:0x01de, B:79:0x01e9, B:81:0x01f1, B:82:0x01f3, B:84:0x0201, B:87:0x0204, B:88:0x0205, B:89:0x0206, B:90:0x020d, B:91:0x020e, B:95:0x0237, B:97:0x023b, B:99:0x0244, B:109:0x0299, B:92:0x022f, B:93:0x0234, B:83:0x01f4), top: B:188:0x0182, inners: #3 }] */
-    /* JADX WARN: Code duplicated, block: B:94:0x0235  */
-    /* JADX WARN: Code duplicated, block: B:97:0x023b A[Catch: Exception -> 0x0430, TryCatch #0 {Exception -> 0x0430, blocks: (B:68:0x0182, B:72:0x0191, B:74:0x01a2, B:76:0x01bf, B:77:0x01de, B:79:0x01e9, B:81:0x01f1, B:82:0x01f3, B:84:0x0201, B:87:0x0204, B:88:0x0205, B:89:0x0206, B:90:0x020d, B:91:0x020e, B:95:0x0237, B:97:0x023b, B:99:0x0244, B:109:0x0299, B:92:0x022f, B:93:0x0234, B:83:0x01f4), top: B:188:0x0182, inners: #3 }] */
-    /* JADX WARN: Code duplicated, block: B:98:0x0242  */
-    /* JADX WARN: Instruction removed from duplicated block: B:138:0x038f, please report this as an issue */
-    /* JADX WARN: Multi-variable type inference failed. Error: jadx.core.utils.exceptions.JadxOverflowException: Type inference error: updates count limit reached with updateSeq = 11651. Try increasing type updates limit count.
-    	at jadx.core.dex.visitors.typeinference.TypeUpdateInfo.requestUpdate(TypeUpdateInfo.java:61)
-    	at jadx.core.dex.visitors.typeinference.TypeUpdate.requestUpdate(TypeUpdate.java:298)
-    	at jadx.core.dex.visitors.typeinference.TypeUpdate.runUpdate(TypeUpdate.java:124)
-    	at jadx.core.dex.visitors.typeinference.TypeUpdate.apply(TypeUpdate.java:91)
-    	at jadx.core.dex.visitors.typeinference.TypeUpdate.applyWithWiderIgnSame(TypeUpdate.java:73)
-    	at jadx.core.dex.visitors.typeinference.TypeSearch.applyResolvedVars(TypeSearch.java:100)
-    	at jadx.core.dex.visitors.typeinference.TypeSearch.run(TypeSearch.java:76)
-    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.runMultiVariableSearch(FixTypesVisitor.java:119)
-    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.visit(FixTypesVisitor.java:94)
-     */
-    /* JADX WARN: Type inference failed for: r2v15, types: [com.shilapi.xcertplay.network.WifiP2pGroupManager$StartAttempt] */
-    /* JADX WARN: Type inference failed for: r3v7, types: [android.net.wifi.p2p.WifiP2pManager$Channel, java.lang.Object] */
     @Override // com.shilapi.xcertplay.network.WirelessHotspotManager
     public com.shilapi.xcertplay.network.WirelessHotspotInfo start(final long timeoutMillis) throws java.lang.Exception {
         final com.shilapi.xcertplay.network.WifiP2pGroupManager.StartAttempt startAttemptInitialize;
@@ -659,7 +602,6 @@ public final class WifiP2pGroupManager implements com.shilapi.xcertplay.network.
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit start$lambda$18(com.shilapi.xcertplay.network.WifiP2pGroupManager wifiP2pGroupManager, com.shilapi.xcertplay.network.WifiP2pGroupManager.StartAttempt startAttempt, android.net.wifi.p2p.WifiP2pManager.Channel channel) throws java.io.IOException {
         wifiP2pGroupManager.fpGuardLaunchLive(startAttempt);
         synchronized (wifiP2pGroupManager.stateLock) {
@@ -675,7 +617,6 @@ public final class WifiP2pGroupManager implements com.shilapi.xcertplay.network.
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final java.io.IOException start$lambda$20(com.shilapi.xcertplay.network.WifiP2pGroupManager wifiP2pGroupManager, com.shilapi.xcertplay.network.P2pCreateRejected p2pCreateRejected) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(p2pCreateRejected, "rejection");
         com.shilapi.xcertplay.network.P2pHotspotConflict p2pHotspotConflict = com.shilapi.xcertplay.network.P2pHotspotConflict.INSTANCE;
@@ -692,7 +633,6 @@ public final class WifiP2pGroupManager implements com.shilapi.xcertplay.network.
         return wirelessStartupExceptionFailure;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit start$lambda$24(com.shilapi.xcertplay.network.WifiP2pGroupManager wifiP2pGroupManager, com.shilapi.xcertplay.network.WifiP2pGroupManager.StartAttempt startAttempt, long j, boolean z, android.net.wifi.p2p.WifiP2pManager.Channel channel, com.shilapi.xcertplay.network.WifiP2pGroupManager.Credentials credentials, com.shilapi.xcertplay.network.P2pConfigurationMemory.Record record, long j2, final com.shilapi.xcertplay.network.P2pCreationRequest p2pCreationRequest) throws java.io.IOException {
         final com.shilapi.xcertplay.network.WifiP2pGroupManager.Credentials credentials2;
         android.net.wifi.p2p.WifiP2pConfig wifiP2pConfig;
@@ -760,7 +700,6 @@ public final class WifiP2pGroupManager implements com.shilapi.xcertplay.network.
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final android.net.wifi.p2p.WifiP2pConfig start$lambda$24$lambda$21(com.shilapi.xcertplay.network.WifiP2pGroupManager.Credentials credentials, com.shilapi.xcertplay.network.P2pCreationRequest p2pCreationRequest) {
         android.net.wifi.p2p.WifiP2pConfig.Builder passphrase = new android.net.wifi.p2p.WifiP2pConfig.Builder().setNetworkName(credentials.getSsid()).setPassphrase(credentials.getPassphrase());
         kotlin.jvm.internal.Intrinsics.checkNotNullExpressionValue(passphrase, "setPassphrase(...)");
@@ -779,7 +718,6 @@ public final class WifiP2pGroupManager implements com.shilapi.xcertplay.network.
         return passphrase.build();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean start$lambda$27$lambda$26(com.shilapi.xcertplay.network.WifiP2pGroupManager wifiP2pGroupManager, com.shilapi.xcertplay.network.P2pCreationRequest p2pCreationRequest, com.shilapi.xcertplay.network.WirelessHotspotInfo wirelessHotspotInfo, java.lang.Integer num) {
         com.shilapi.xcertplay.network.P2pConfigurationMemory p2pConfigurationMemory = wifiP2pGroupManager.configurationMemory;
         java.lang.Integer frequencyMHz = wirelessHotspotInfo.getFrequencyMHz();
@@ -928,7 +866,6 @@ public final class WifiP2pGroupManager implements com.shilapi.xcertplay.network.
         };
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void fpOpFailAttempt(com.shilapi.xcertplay.network.WifiP2pGroupManager.StartAttempt startAttempt, java.io.IOException iOException) {
         synchronized (this.stateLock) {
             if (this.startAttempt == startAttempt && !startAttempt.getStopped() && !this.closed) {
@@ -1024,7 +961,6 @@ public final class WifiP2pGroupManager implements com.shilapi.xcertplay.network.
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void releaseLegacyChannelRestriction$lambda$35(java.util.concurrent.atomic.AtomicReference atomicReference, java.util.concurrent.CountDownLatch countDownLatch, android.net.wifi.p2p.WifiP2pGroup wifiP2pGroup) {
         atomicReference.set(wifiP2pGroup);
         countDownLatch.countDown();
@@ -1062,9 +998,6 @@ public final class WifiP2pGroupManager implements com.shilapi.xcertplay.network.
         }
     }
 
-    /* JADX WARN: Code duplicated, block: B:29:0x006a A[DONT_INVERT] */
-    /* JADX WARN: Code duplicated, block: B:30:0x006c  */
-    /* JADX WARN: Code duplicated, block: B:32:0x0072  */
     private final com.shilapi.xcertplay.network.WirelessHotspotInfo fpOpAwaitUsableGroup(com.shilapi.xcertplay.network.WifiP2pGroupManager.StartAttempt startAttempt, android.net.wifi.p2p.WifiP2pManager.Channel channel, com.shilapi.xcertplay.network.WifiP2pGroupManager.Credentials credentials, long j, long j2) throws java.lang.InterruptedException, java.io.IOException {
         java.lang.String str;
         java.lang.String str2;
@@ -1142,16 +1075,6 @@ public final class WifiP2pGroupManager implements com.shilapi.xcertplay.network.
         }
     }
 
-    /* JADX WARN: Type inference fix 'apply assigned field type' failed
-    java.lang.UnsupportedOperationException: ArgType.getObject(), call class: class jadx.core.dex.instructions.args.ArgType$UnknownArg
-    	at jadx.core.dex.instructions.args.ArgType.getObject(ArgType.java:596)
-    	at jadx.core.dex.attributes.nodes.ClassTypeVarsAttr.getTypeVarsMapFor(ClassTypeVarsAttr.java:35)
-    	at jadx.core.dex.nodes.utils.TypeUtils.replaceClassGenerics(TypeUtils.java:177)
-    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.insertExplicitUseCast(FixTypesVisitor.java:397)
-    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.tryFieldTypeWithNewCasts(FixTypesVisitor.java:359)
-    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.applyFieldType(FixTypesVisitor.java:309)
-    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.visit(FixTypesVisitor.java:94)
-     */
     private final com.shilapi.xcertplay.network.WirelessHotspotInfo fpOpAwaitUsableGroupLegacy(com.shilapi.xcertplay.network.WifiP2pGroupManager.StartAttempt startAttempt, android.net.wifi.p2p.WifiP2pManager.Channel channel, com.shilapi.xcertplay.network.P2pCreationRequest p2pCreationRequest, long j, long j2) throws java.lang.InterruptedException, java.io.IOException {
         java.lang.String strFpFreqCaptionFor;
         android.net.wifi.p2p.WifiP2pDevice owner;
@@ -1250,7 +1173,6 @@ public final class WifiP2pGroupManager implements com.shilapi.xcertplay.network.
         return null;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void requestGroupInfo$lambda$48(com.shilapi.xcertplay.network.WifiP2pGroupManager.StartAttempt startAttempt, com.shilapi.xcertplay.network.WifiP2pGroupManager wifiP2pGroupManager, java.util.concurrent.atomic.AtomicReference atomicReference, java.util.concurrent.CountDownLatch countDownLatch, android.net.wifi.p2p.WifiP2pGroup wifiP2pGroup) {
         if (startAttempt.getCreateSucceeded() && wifiP2pGroupManager.observedCreatedName == null && wifiP2pGroup != null && wifiP2pGroup.isGroupOwner() && (wifiP2pGroupManager.requestedName == null || kotlin.jvm.internal.Intrinsics.areEqual(wifiP2pGroup.getNetworkName(), wifiP2pGroupManager.requestedName))) {
             wifiP2pGroupManager.observedCreatedName = wifiP2pGroup.getNetworkName();
@@ -1280,7 +1202,6 @@ public final class WifiP2pGroupManager implements com.shilapi.xcertplay.network.
         return inetAddress;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void requestConnectionAddress$lambda$49(java.util.concurrent.atomic.AtomicReference atomicReference, java.util.concurrent.CountDownLatch countDownLatch, android.net.wifi.p2p.WifiP2pInfo wifiP2pInfo) {
         atomicReference.set(wifiP2pInfo);
         countDownLatch.countDown();
@@ -1340,7 +1261,6 @@ public final class WifiP2pGroupManager implements com.shilapi.xcertplay.network.
         return inetAddressFpInterfaceAddr;
     }
 
-    /* JADX INFO: compiled from: WifiP2pGroupManager.kt */
     @kotlin.Metadata(d1 = {"\u0000&\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\b\n\u0002\b\u000e\n\u0002\u0010\u000b\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0000\b\u0082\b\u0018\u00002\u00020\u0001B\u001b\u0012\b\u0010\u0002\u001a\u0004\u0018\u00010\u0003\u0012\b\u0010\u0004\u001a\u0004\u0018\u00010\u0005¢\u0006\u0004\b\u0006\u0010\u0007J\u000b\u0010\u000f\u001a\u0004\u0018\u00010\u0003HÆ\u0003J\u0010\u0010\u0010\u001a\u0004\u0018\u00010\u0005HÆ\u0003¢\u0006\u0002\u0010\u000bJ&\u0010\u0011\u001a\u00020\u00002\n\b\u0002\u0010\u0002\u001a\u0004\u0018\u00010\u00032\n\b\u0002\u0010\u0004\u001a\u0004\u0018\u00010\u0005HÆ\u0001¢\u0006\u0002\u0010\u0012J\u0013\u0010\u0013\u001a\u00020\u00142\b\u0010\u0015\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010\u0016\u001a\u00020\u0005HÖ\u0001J\t\u0010\u0017\u001a\u00020\u0018HÖ\u0001R\u0013\u0010\u0002\u001a\u0004\u0018\u00010\u0003¢\u0006\b\n\u0000\u001a\u0004\b\b\u0010\tR\u0015\u0010\u0004\u001a\u0004\u0018\u00010\u0005¢\u0006\n\n\u0002\u0010\f\u001a\u0004\b\n\u0010\u000bR\u0013\u0010\r\u001a\u0004\u0018\u00010\u00058F¢\u0006\u0006\u001a\u0004\b\u000e\u0010\u000b¨\u0006\u0019"}, d2 = {"Lcom/shilapi/xcertplay/network/WifiP2pGroupManager$Station;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "state", "Landroid/net/wifi/SupplicantState;", "reportedFrequency", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Landroid/net/wifi/SupplicantState;Ljava/lang/Integer;)V", "getState", "()Landroid/net/wifi/SupplicantState;", "getReportedFrequency", "()Ljava/lang/Integer;", "Ljava/lang/Integer;", "alignmentFrequency", "getAlignmentFrequency", "component1", "component2", "copy", "(Landroid/net/wifi/SupplicantState;Ljava/lang/Integer;)Lcom/shilapi/xcertplay/network/WifiP2pGroupManager$Station;", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", "hashCode", "toString", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static final /* data */ class Station {
         private final java.lang.Integer reportedFrequency;
@@ -1356,12 +1276,10 @@ public final class WifiP2pGroupManager implements com.shilapi.xcertplay.network.
             return station.copy(supplicantState, num);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final android.net.wifi.SupplicantState getState() {
             return this.state;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final java.lang.Integer getReportedFrequency() {
             return this.reportedFrequency;
         }
@@ -1417,7 +1335,6 @@ public final class WifiP2pGroupManager implements com.shilapi.xcertplay.network.
         }
     }
 
-    /* JADX WARN: Code duplicated, block: B:14:0x0034  */
     private final com.shilapi.xcertplay.network.WifiP2pGroupManager.Station fpScanStation() {
         java.lang.Object obj;
         java.lang.Integer numValueOf;
@@ -1556,7 +1473,6 @@ public final class WifiP2pGroupManager implements com.shilapi.xcertplay.network.
         function1.invoke("Wi-Fi P2P frameworkState=" + obj);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void logP2pState$lambda$58(java.util.concurrent.atomic.AtomicReference atomicReference, java.util.concurrent.CountDownLatch countDownLatch, int i) {
         atomicReference.set(java.lang.Integer.valueOf(i));
         countDownLatch.countDown();
@@ -1578,7 +1494,6 @@ public final class WifiP2pGroupManager implements com.shilapi.xcertplay.network.
         return null;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final java.lang.CharSequence interfaceHardwareAddress$lambda$60(byte b) {
         java.lang.String str = java.lang.String.format("%02x", java.util.Arrays.copyOf(new java.lang.Object[]{java.lang.Integer.valueOf(b & 255)}, 1));
         kotlin.jvm.internal.Intrinsics.checkNotNullExpressionValue(str, "format(...)");
@@ -1732,7 +1647,6 @@ public final class WifiP2pGroupManager implements com.shilapi.xcertplay.network.
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void removeGroup$lambda$67(final java.util.concurrent.CountDownLatch countDownLatch, java.lang.String str, final com.shilapi.xcertplay.network.WifiP2pGroupManager wifiP2pGroupManager, android.net.wifi.p2p.WifiP2pManager.Channel channel, android.net.wifi.p2p.WifiP2pGroup wifiP2pGroup) {
         java.lang.String str2;
         if (wifiP2pGroup == null) {
@@ -1780,7 +1694,6 @@ public final class WifiP2pGroupManager implements com.shilapi.xcertplay.network.
         return kotlin.ranges.RangesKt.coerceAtLeast(deadlineNanos - java.lang.System.nanoTime(), 0L);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final java.lang.String fpOpFailureReason(int i) {
         if (i == 0) {
             return "generic error";
@@ -1797,8 +1710,6 @@ public final class WifiP2pGroupManager implements com.shilapi.xcertplay.network.
         return "reason " + i;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX INFO: compiled from: WifiP2pGroupManager.kt */
     @kotlin.Metadata(d1 = {"\u00004\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0010\u000b\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0002\b\b\b\u0002\u0018\u00002\u00020\u0001B\u0007¢\u0006\u0004\b\u0002\u0010\u0003R\u001c\u0010\u0004\u001a\u0004\u0018\u00010\u0005X\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b\u0006\u0010\u0007\"\u0004\b\b\u0010\tR\u001c\u0010\n\u001a\u0004\u0018\u00010\u000bX\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b\f\u0010\r\"\u0004\b\u000e\u0010\u000fR\u001a\u0010\u0010\u001a\u00020\u0011X\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b\u0012\u0010\u0013\"\u0004\b\u0014\u0010\u0015R\u001c\u0010\u0016\u001a\u0004\u0018\u00010\u0017X\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b\u0018\u0010\u0019\"\u0004\b\u001a\u0010\u001bR\u001c\u0010\u001c\u001a\u0004\u0018\u00010\u001dX\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b\u001e\u0010\u001f\"\u0004\b \u0010!R\u001a\u0010\"\u001a\u00020\u0011X\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b#\u0010\u0013\"\u0004\b$\u0010\u0015¨\u0006%"}, d2 = {"Lcom/shilapi/xcertplay/network/WifiP2pGroupManager$StartAttempt;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "channel", "Landroid/net/wifi/p2p/WifiP2pManager$Channel;", "getChannel", "()Landroid/net/wifi/p2p/WifiP2pManager$Channel;", "setChannel", "(Landroid/net/wifi/p2p/WifiP2pManager$Channel;)V", "thread", "Landroid/os/HandlerThread;", "getThread", "()Landroid/os/HandlerThread;", "setThread", "(Landroid/os/HandlerThread;)V", "createSucceeded", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "getCreateSucceeded", "()Z", "setCreateSucceeded", "(Z)V", "request", "Lcom/shilapi/xcertplay/network/WifiP2pGroupManager$CreateRequest;", "getRequest", "()Lcom/shilapi/xcertplay/network/WifiP2pGroupManager$CreateRequest;", "setRequest", "(Lcom/shilapi/xcertplay/network/WifiP2pGroupManager$CreateRequest;)V", "failure", "Ljava/io/IOException;", "getFailure", "()Ljava/io/IOException;", "setFailure", "(Ljava/io/IOException;)V", "stopped", "getStopped", "setStopped", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     static final class StartAttempt {
         private android.net.wifi.p2p.WifiP2pManager.Channel channel;
@@ -1828,7 +1739,6 @@ public final class WifiP2pGroupManager implements com.shilapi.xcertplay.network.
             this.createSucceeded = z;
         }
 
-        /* JADX INFO: renamed from: fpFetchSpawnSucceeded, reason: from getter */
         public final boolean getCreateSucceeded() {
             return this.createSucceeded;
         }
@@ -1841,7 +1751,6 @@ public final class WifiP2pGroupManager implements com.shilapi.xcertplay.network.
             return this.request;
         }
 
-        /* JADX INFO: renamed from: fpFetchFailure, reason: from getter */
         public final java.io.IOException getFailure() {
             return this.failure;
         }
@@ -1854,21 +1763,17 @@ public final class WifiP2pGroupManager implements com.shilapi.xcertplay.network.
             this.stopped = z;
         }
 
-        /* JADX INFO: renamed from: fpFetchStopped, reason: from getter */
         public final boolean getStopped() {
             return this.stopped;
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX INFO: compiled from: WifiP2pGroupManager.kt */
     @kotlin.Metadata(d1 = {"\u0000$\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\t\n\u0002\b\u0003\n\u0002\u0010\u000b\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0002\b\u0005\b\u0002\u0018\u00002\u00020\u0001B\u0007¢\u0006\u0004\b\u0002\u0010\u0003R\u0011\u0010\u0004\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\u0006\u0010\u0007R\u001a\u0010\b\u001a\u00020\tX\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b\n\u0010\u000b\"\u0004\b\f\u0010\rR\u001c\u0010\u000e\u001a\u0004\u0018\u00010\u000fX\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b\u0010\u0010\u0011\"\u0004\b\u0012\u0010\u0013¨\u0006\u0014"}, d2 = {"Lcom/shilapi/xcertplay/network/WifiP2pGroupManager$CreateRequest;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "createdNanos", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "getCreatedNanos", "()J", "completed", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "getCompleted", "()Z", "setCompleted", "(Z)V", "failure", "Lcom/shilapi/xcertplay/network/P2pCreateRejected;", "getFailure", "()Lcom/shilapi/xcertplay/network/P2pCreateRejected;", "setFailure", "(Lcom/shilapi/xcertplay/network/P2pCreateRejected;)V", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     static final class CreateRequest {
         private boolean completed;
         private final long createdNanos = java.lang.System.nanoTime();
         private com.shilapi.xcertplay.network.P2pCreateRejected failure;
 
-        /* JADX INFO: renamed from: fpFetchCreatedNanos, reason: from getter */
         public final long getCreatedNanos() {
             return this.createdNanos;
         }
@@ -1881,7 +1786,6 @@ public final class WifiP2pGroupManager implements com.shilapi.xcertplay.network.
             this.completed = z;
         }
 
-        /* JADX INFO: renamed from: fpFetchFailure, reason: from getter */
         public final com.shilapi.xcertplay.network.P2pCreateRejected getFailure() {
             return this.failure;
         }
@@ -1891,8 +1795,6 @@ public final class WifiP2pGroupManager implements com.shilapi.xcertplay.network.
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX INFO: compiled from: WifiP2pGroupManager.kt */
     @kotlin.Metadata(d1 = {"\u0000\u0012\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\u000e\n\u0002\b\u0007\b\u0002\u0018\u00002\u00020\u0001B\u0017\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0003¢\u0006\u0004\b\u0005\u0010\u0006R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0007\u0010\bR\u0011\u0010\u0004\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\t\u0010\b¨\u0006\n"}, d2 = {"Lcom/shilapi/xcertplay/network/WifiP2pGroupManager$Credentials;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "ssid", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "passphrase", "<init>", "(Ljava/lang/String;Ljava/lang/String;)V", "getSsid", "()Ljava/lang/String;", "getPassphrase", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     static final class Credentials {
         private final java.lang.String passphrase;
@@ -1914,7 +1816,6 @@ public final class WifiP2pGroupManager implements com.shilapi.xcertplay.network.
         }
     }
 
-    /* JADX INFO: compiled from: WifiP2pGroupManager.kt */
     @kotlin.Metadata(d1 = {"\u0000\"\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\t\n\u0002\b\u0002\n\u0002\u0010\b\n\u0002\b\u0005\b\u0082\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003R\u000e\u0010\u0004\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0007X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\u0007X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\t\u001a\u00020\nX\u0086T¢\u0006\u0002\n\u0000R\u0011\u0010\u000b\u001a\u00020\u0007¢\u0006\b\n\u0000\u001a\u0004\b\f\u0010\rR\u000e\u0010\u000e\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000¨\u0006\u000f"}, d2 = {"Lcom/shilapi/xcertplay/network/WifiP2pGroupManager$Companion;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "TAG", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "NANOS_PER_MILLISECOND", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "REMOVE_GROUP_TIMEOUT_MILLIS", "UNKNOWN_CHANNEL", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "REQUEST_POLL_NANOS", "getREQUEST_POLL_NANOS", "()J", "TOKEN_ALPHABET", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static final class Companion {
         public /* synthetic */ Companion(kotlin.jvm.internal.DefaultConstructorMarker defaultConstructorMarker) {

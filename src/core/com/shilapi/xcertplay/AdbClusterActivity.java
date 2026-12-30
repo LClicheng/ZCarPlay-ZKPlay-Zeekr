@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay;
 
-/* JADX INFO: compiled from: AdbClusterActivity.kt */
 @kotlin.Metadata(d1 = {"\u0000P\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u0002\n\u0000\n\u0002\u0010\u000e\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0002\b\u000e\u0018\u00002\u00020\u0001B\u0007¢\u0006\u0004\b\u0002\u0010\u0003J\u0012\u0010\u001a\u001a\u00020\u00142\b\u0010\u001b\u001a\u0004\u0018\u00010\u001cH\u0014J\r\u0010\u001d\u001a\u00020\u0014H\u0000¢\u0006\u0002\b\u001eJ\r\u0010\u001f\u001a\u00020\u0014H\u0000¢\u0006\u0002\b J\r\u0010!\u001a\u00020\u0014H\u0000¢\u0006\u0002\b\"J\u001a\u0010#\u001a\u00020\u00142\b\u0010$\u001a\u0004\u0018\u00010\u00162\u0006\u0010%\u001a\u00020\u0011H\u0002J\b\u0010&\u001a\u00020\u0014H\u0002J\r\u0010'\u001a\u00020\u0014H\u0000¢\u0006\u0002\b(J\b\u0010)\u001a\u00020\u0014H\u0014R\u0010\u0010\u0004\u001a\u0004\u0018\u00010\u0005X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u0006\u001a\u0004\u0018\u00010\u0007X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\b\u001a\u0004\u0018\u00010\tX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\n\u001a\u0004\u0018\u00010\u000bX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\f\u001a\u0004\u0018\u00010\rX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u000e\u001a\u0004\u0018\u00010\u000fX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0010\u001a\u00020\u0011X\u0082\u000e¢\u0006\u0002\n\u0000R\u0014\u0010\u0012\u001a\b\u0012\u0004\u0012\u00020\u00140\u0013X\u0082\u0004¢\u0006\u0002\n\u0000R\u001e\u0010\u0017\u001a\u00020\u00162\u0006\u0010\u0015\u001a\u00020\u0016@BX\u0080\u000e¢\u0006\b\n\u0000\u001a\u0004\b\u0018\u0010\u0019¨\u0006*"}, d2 = {"Lcom/shilapi/xcertplay/AdbClusterActivity;", "Landroid/app/Activity;", "<init>", "()V", "waiting", "Landroid/widget/TextView;", "surface", "Landroid/view/Surface;", "videoTexture", "Lcom/shilapi/xcertplay/ClusterVideoTexture;", "turnCard", "Lcom/shilapi/xcertplay/ClusterTurnCardView;", "safeAreaPreview", "Lcom/shilapi/xcertplay/SafeAreaEditorView;", "pluginOverlayContainer", "Landroid/widget/FrameLayout;", "overlayDisplayId", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "pluginRegistryListener", "Lkotlin/Function0;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "value", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "routeStatus", "getRouteStatus$common", "()Ljava/lang/String;", "onCreate", "savedInstanceState", "Landroid/os/Bundle;", "updateStream", "updateStream$common", "updateTurnCard", "updateTurnCard$common", "updateSafeAreaPreview", "updateSafeAreaPreview$common", "confirmDisplay", "token", "display", "refreshPluginOverlays", "route", "route$common", "onDestroy", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class AdbClusterActivity extends android.app.Activity {
     private android.widget.FrameLayout pluginOverlayContainer;
@@ -17,7 +16,6 @@ public final class AdbClusterActivity extends android.app.Activity {
     };
     private java.lang.String routeStatus = com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO;
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit pluginRegistryListener$lambda$1(final com.shilapi.xcertplay.AdbClusterActivity adbClusterActivity) {
         adbClusterActivity.runOnUiThread(new java.lang.Runnable() { // from class: com.shilapi.xcertplay.AdbClusterActivity$$ExternalSyntheticLambda1
             @Override // java.lang.Runnable
@@ -28,7 +26,6 @@ public final class AdbClusterActivity extends android.app.Activity {
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void pluginRegistryListener$lambda$1$lambda$0(com.shilapi.xcertplay.AdbClusterActivity adbClusterActivity) {
         if (adbClusterActivity.isFinishing() || adbClusterActivity.isDestroyed()) {
             return;
@@ -36,7 +33,6 @@ public final class AdbClusterActivity extends android.app.Activity {
         adbClusterActivity.refreshPluginOverlays();
     }
 
-    /* JADX INFO: renamed from: getRouteStatus$common, reason: from getter */
     public final java.lang.String getRouteStatus() {
         return this.routeStatus;
     }
@@ -118,13 +114,11 @@ public final class AdbClusterActivity extends android.app.Activity {
         updateStream$common();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit onCreate$lambda$3(com.shilapi.xcertplay.AdbClusterActivity adbClusterActivity) {
         com.shilapi.xcertplay.ClusterActivityOutput.INSTANCE.fpOpPresented(adbClusterActivity);
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit onCreate$lambda$5(com.shilapi.xcertplay.AdbClusterActivity adbClusterActivity, android.view.Surface surface) {
         android.view.Surface surface2 = adbClusterActivity.surface;
         if (surface2 != null) {
@@ -137,7 +131,6 @@ public final class AdbClusterActivity extends android.app.Activity {
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void onCreate$lambda$9(android.widget.FrameLayout frameLayout, android.widget.FrameLayout frameLayout2, android.view.View view, int i, int i2, int i3, int i4, int i5, int i6, int i7, int i8) {
         com.shilapi.xcertplay.LegacyClusterLayout.Plan planPlan$default = com.shilapi.xcertplay.LegacyClusterLayout.plan$default(com.shilapi.xcertplay.LegacyClusterLayout.INSTANCE, frameLayout.getWidth(), frameLayout.getHeight(), null, 4, null);
         if (planPlan$default != null) {
@@ -154,7 +147,6 @@ public final class AdbClusterActivity extends android.app.Activity {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void onCreate$lambda$16(android.widget.FrameLayout frameLayout, boolean z, final com.shilapi.xcertplay.AdbClusterActivity adbClusterActivity, final java.lang.String str) {
         android.view.Display display = frameLayout.getDisplay();
         int displayId = display != null ? display.getDisplayId() : -1;
@@ -170,7 +162,6 @@ public final class AdbClusterActivity extends android.app.Activity {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void onCreate$lambda$16$lambda$15(final com.shilapi.xcertplay.AdbClusterActivity adbClusterActivity, final java.lang.String str) {
         com.shilapi.xcertplay.AdbClusterRouter adbClusterRouter = com.shilapi.xcertplay.AdbClusterRouter.INSTANCE;
         android.content.Context applicationContext = adbClusterActivity.getApplicationContext();
@@ -184,7 +175,6 @@ public final class AdbClusterActivity extends android.app.Activity {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void onCreate$lambda$16$lambda$15$lambda$14(com.shilapi.xcertplay.AdbClusterActivity adbClusterActivity, java.lang.String str, java.lang.Integer num) {
         adbClusterActivity.fpConfirmPanel(str, num != null ? num.intValue() : -1);
     }

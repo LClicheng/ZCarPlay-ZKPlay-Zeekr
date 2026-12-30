@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.transport;
 
-/* JADX INFO: compiled from: TlsDuplexChannel.kt */
 @kotlin.Metadata(d1 = {"\u0000x\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u0000\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0002\n\u0000\n\u0002\u0010\u0012\n\u0002\b\u0002\n\u0002\u0010\b\n\u0000\n\u0002\u0010\t\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\n\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0007\u0018\u0000 ;2\u00020\u0001:\u000489:;B\u0019\b\u0002\u0012\u0006\u0010\u0002\u001a\u00020\u0001\u0012\u0006\u0010\u0003\u001a\u00020\u0004¢\u0006\u0004\b\u0005\u0010\u0006J\u0010\u0010\u0014\u001a\u00020\u00152\u0006\u0010\u0016\u001a\u00020\u0017H\u0016J\u001a\u0010\u0018\u001a\u0004\u0018\u00010\u00172\u0006\u0010\u0019\u001a\u00020\u001a2\u0006\u0010\u001b\u001a\u00020\u001cH\u0016J\b\u0010\u001d\u001a\u00020\u0015H\u0016J\u0010\u0010\u001e\u001a\u00020\u00152\u0006\u0010\u001b\u001a\u00020\u001cH\u0002J\u001a\u0010\u001f\u001a\u0004\u0018\u00010\u00172\u0006\u0010\u0019\u001a\u00020\u001a2\u0006\u0010 \u001a\u00020!H\u0002J\u0010\u0010\"\u001a\u00020\u00102\u0006\u0010#\u001a\u00020$H\u0002J\b\u0010%\u001a\u00020$H\u0002J\u0010\u0010&\u001a\u00020'2\u0006\u0010(\u001a\u00020)H\u0002J\b\u0010*\u001a\u00020'H\u0002J\u0010\u0010+\u001a\u00020\u00152\u0006\u0010,\u001a\u00020\u0017H\u0002J\b\u0010-\u001a\u00020\u0015H\u0002J\b\u0010.\u001a\u00020\u0015H\u0002J\u0018\u0010/\u001a\u00020\u001a2\u0006\u00100\u001a\u00020'2\u0006\u00101\u001a\u00020\u001aH\u0002J\u0014\u00102\u001a\u00020\u00132\n\u00103\u001a\u000604j\u0002`5H\u0002J\u0010\u00106\u001a\u00020\u001a2\u0006\u00107\u001a\u00020\u001aH\u0002R\u000e\u0010\u0002\u001a\u00020\u0001X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0003\u001a\u00020\u0004X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0007\u001a\u00020\bX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\t\u001a\u00020\bX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\n\u001a\u00020\bX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u000b\u001a\u00020\bX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\f\u001a\u00020\rX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u000e\u001a\u00020\rX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u000f\u001a\u00020\u0010X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0011\u001a\u00020\u0010X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u0012\u001a\u0004\u0018\u00010\u0013X\u0082\u000e¢\u0006\u0002\n\u0000¨\u0006<"}, d2 = {"Lcom/shilapi/xcertplay/transport/TlsDuplexChannel;", "Lcom/shilapi/xcertplay/transport/BlockingDuplexByteStream;", "underlying", "engine", "Ljavax/net/ssl/SSLEngine;", "<init>", "(Lcom/shilapi/xcertplay/transport/BlockingDuplexByteStream;Ljavax/net/ssl/SSLEngine;)V", "stateLock", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "engineLock", "readLock", "writeLock", "encryptedInput", "Lcom/shilapi/xcertplay/transport/TlsDuplexChannel$ByteQueue;", "plaintextInput", "closed", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "inboundEnded", "failure", "Lcom/shilapi/xcertplay/transport/IphoneUsbException;", "send", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "data", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "recv", "maxBytes", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "timeoutMillis", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "close", "performHandshake", "receiveLocked", "deadline", "Lcom/shilapi/xcertplay/transport/TlsDuplexChannel$Deadline;", "progressPostHandshake", "initialStatus", "Ljavax/net/ssl/SSLEngineResult$HandshakeStatus;", "runDelegatedTasks", "wrap", "Lcom/shilapi/xcertplay/transport/TlsDuplexChannel$EngineOutcome;", "source", "Ljava/nio/ByteBuffer;", "unwrap", "sendEncrypted", "bytes", "finishInbound", "checkWritable", "checkProgress", "outcome", "previous", "fail", com.shilapi.xcertplay.MapEmbedService.KEY_ERROR, "Ljava/lang/Exception;", "Lkotlin/Exception;", "grow", "capacity", "EngineOutcome", "Deadline", "ByteQueue", "Companion", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class TlsDuplexChannel implements com.shilapi.xcertplay.transport.BlockingDuplexByteStream {
     private static final int MAXIMUM_CLOSE_WRAP_STEPS = 4;
@@ -21,11 +20,9 @@ public final class TlsDuplexChannel implements com.shilapi.xcertplay.transport.B
     private final com.shilapi.xcertplay.transport.BlockingDuplexByteStream underlying;
     private final java.lang.Object writeLock;
 
-    /* JADX INFO: renamed from: Companion, reason: from kotlin metadata */
     public static final com.shilapi.xcertplay.transport.TlsDuplexChannel.Companion INSTANCE = new com.shilapi.xcertplay.transport.TlsDuplexChannel.Companion(null);
     private static final java.lang.String[] ALLOWED_PROTOCOLS = {"TLSv1.3", "TLSv1.2"};
 
-    /* JADX INFO: compiled from: TlsDuplexChannel.kt */
     @kotlin.Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
     public static final /* synthetic */ class WhenMappings {
         public static final /* synthetic */ int[] $EnumSwitchMapping$0;
@@ -188,8 +185,6 @@ public final class TlsDuplexChannel implements com.shilapi.xcertplay.transport.B
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     public final void fpRunHandshake(long j) throws kotlin.NoWhenBranchMatchedException, com.shilapi.xcertplay.transport.IphoneUsbException.TimedOut, com.shilapi.xcertplay.transport.IphoneUsbException.Protocol {
         javax.net.ssl.SSLEngineResult.HandshakeStatus handshakeStatus;
         com.shilapi.xcertplay.transport.TlsDuplexChannel.EngineOutcome engineOutcomeWrap;
@@ -262,7 +257,6 @@ public final class TlsDuplexChannel implements com.shilapi.xcertplay.transport.B
         }
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     private final byte[] fpOpReceiveLocked(int i, com.shilapi.xcertplay.transport.TlsDuplexChannel.Deadline deadline) throws kotlin.NoWhenBranchMatchedException, com.shilapi.xcertplay.transport.IphoneUsbException.Protocol {
         byte[] bArrTake = this.plaintextInput.take(i);
         if (bArrTake != null) {
@@ -535,7 +529,6 @@ public final class TlsDuplexChannel implements com.shilapi.xcertplay.transport.B
         return java.lang.Math.min(1048576, capacity * 2);
     }
 
-    /* JADX INFO: compiled from: TlsDuplexChannel.kt */
     @kotlin.Metadata(d1 = {"\u0000,\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0012\n\u0002\b\n\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0000\b\u0082\b\u0018\u00002\u00020\u0001B\u0017\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005¢\u0006\u0004\b\u0006\u0010\u0007J\t\u0010\f\u001a\u00020\u0003HÆ\u0003J\t\u0010\r\u001a\u00020\u0005HÆ\u0003J\u001d\u0010\u000e\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u0005HÆ\u0001J\u0013\u0010\u000f\u001a\u00020\u00102\b\u0010\u0011\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010\u0012\u001a\u00020\u0013HÖ\u0001J\t\u0010\u0014\u001a\u00020\u0015HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\b\u0010\tR\u0011\u0010\u0004\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\n\u0010\u000b¨\u0006\u0016"}, d2 = {"Lcom/shilapi/xcertplay/transport/TlsDuplexChannel$EngineOutcome;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "result", "Ljavax/net/ssl/SSLEngineResult;", "bytes", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Ljavax/net/ssl/SSLEngineResult;[B)V", "getResult", "()Ljavax/net/ssl/SSLEngineResult;", "getBytes", "()[B", "component1", "component2", "copy", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", "hashCode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "toString", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static final /* data */ class EngineOutcome {
         private final byte[] bytes;
@@ -551,12 +544,10 @@ public final class TlsDuplexChannel implements com.shilapi.xcertplay.transport.B
             return engineOutcome.copy(sSLEngineResult, bArr);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final javax.net.ssl.SSLEngineResult getResult() {
             return this.result;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final byte[] getBytes() {
             return this.bytes;
         }
@@ -602,7 +593,6 @@ public final class TlsDuplexChannel implements com.shilapi.xcertplay.transport.B
         }
     }
 
-    /* JADX INFO: compiled from: TlsDuplexChannel.kt */
     @kotlin.Metadata(d1 = {"\u0000\u0012\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\t\n\u0002\b\b\b\u0002\u0018\u00002\u00020\u0001B\u000f\u0012\u0006\u0010\u0002\u001a\u00020\u0003¢\u0006\u0004\b\u0004\u0010\u0005J\r\u0010\b\u001a\u0004\u0018\u00010\u0003¢\u0006\u0002\u0010\tJ\u0006\u0010\n\u001a\u00020\u0003R\u000e\u0010\u0006\u001a\u00020\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0007\u001a\u00020\u0003X\u0082\u0004¢\u0006\u0002\n\u0000¨\u0006\u000b"}, d2 = {"Lcom/shilapi/xcertplay/transport/TlsDuplexChannel$Deadline;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "timeoutMillis", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(J)V", "startNanos", "timeoutNanos", "remainingMillis", "()Ljava/lang/Long;", "requireRemainingMillis", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static final class Deadline {
         private final long startNanos = java.lang.System.nanoTime();
@@ -629,7 +619,6 @@ public final class TlsDuplexChannel implements com.shilapi.xcertplay.transport.B
         }
     }
 
-    /* JADX INFO: compiled from: TlsDuplexChannel.kt */
     @kotlin.Metadata(d1 = {"\u0000*\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\u0012\n\u0000\n\u0002\u0010\b\n\u0002\b\u0004\n\u0002\u0010\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0005\b\u0002\u0018\u00002\u00020\u0001B\u0007¢\u0006\u0004\b\u0002\u0010\u0003J\u000e\u0010\u000b\u001a\u00020\f2\u0006\u0010\r\u001a\u00020\u0005J\u0006\u0010\u000e\u001a\u00020\u000fJ\u000e\u0010\u0010\u001a\u00020\f2\u0006\u0010\u0011\u001a\u00020\u0007J\u0010\u0010\u0012\u001a\u0004\u0018\u00010\u00052\u0006\u0010\u0013\u001a\u00020\u0007R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0007X\u0082\u000e¢\u0006\u0002\n\u0000R\u0011\u0010\b\u001a\u00020\u00078F¢\u0006\u0006\u001a\u0004\b\t\u0010\n¨\u0006\u0014"}, d2 = {"Lcom/shilapi/xcertplay/transport/TlsDuplexChannel$ByteQueue;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "bytes", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "offset", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "size", "getSize", "()I", "append", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "value", "asByteBuffer", "Ljava/nio/ByteBuffer;", "discard", "count", "take", "maxBytes", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static final class ByteQueue {
         private byte[] bytes = new byte[0];
@@ -685,7 +674,6 @@ public final class TlsDuplexChannel implements com.shilapi.xcertplay.transport.B
         }
     }
 
-    /* JADX INFO: compiled from: TlsDuplexChannel.kt */
     @kotlin.Metadata(d1 = {"\u0000H\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\u0011\n\u0002\u0010\u000e\n\u0002\b\u0002\n\u0002\u0010\b\n\u0002\b\u0005\n\u0002\u0010\t\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\b\u0086\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\"\u0010\u0010\u001a\u00020\u00112\u0006\u0010\u0012\u001a\u00020\u00132\u0006\u0010\u0014\u001a\u00020\u00152\b\b\u0002\u0010\u0016\u001a\u00020\u000fH\u0007J\u0010\u0010\u0017\u001a\u00020\u00182\u0006\u0010\u0019\u001a\u00020\u001aH\u0002J\u0010\u0010\u001b\u001a\u00020\u00182\u0006\u0010\u0019\u001a\u00020\u001aH\u0002R\u0016\u0010\u0004\u001a\b\u0012\u0004\u0012\u00020\u00060\u0005X\u0082\u0004¢\u0006\u0004\n\u0002\u0010\u0007R\u000e\u0010\b\u001a\u00020\tX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\n\u001a\u00020\tX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u000b\u001a\u00020\tX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\f\u001a\u00020\tX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\r\u001a\u00020\tX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u000e\u001a\u00020\u000fX\u0082T¢\u0006\u0002\n\u0000¨\u0006\u001c"}, d2 = {"Lcom/shilapi/xcertplay/transport/TlsDuplexChannel$Companion;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "ALLOWED_PROTOCOLS", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "[Ljava/lang/String;", "RECEIVE_CHUNK_BYTES", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "MAXIMUM_TLS_BUFFER_BYTES", "MAXIMUM_CONTROL_STEPS", "MAXIMUM_NO_PROGRESS_STEPS", "MAXIMUM_CLOSE_WRAP_STEPS", "NANOS_PER_MILLISECOND", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "open", "Lcom/shilapi/xcertplay/transport/TlsDuplexChannel;", "underlying", "Lcom/shilapi/xcertplay/transport/BlockingDuplexByteStream;", "pairRecord", "Lcom/shilapi/xcertplay/transport/LockdownPairRecord;", "handshakeTimeoutMillis", "isHandshakeComplete", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "status", "Ljavax/net/ssl/SSLEngineResult$HandshakeStatus;", "isNeedUnwrap", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final class Companion {
         public /* synthetic */ Companion(kotlin.jvm.internal.DefaultConstructorMarker defaultConstructorMarker) {
@@ -702,7 +690,6 @@ public final class TlsDuplexChannel implements com.shilapi.xcertplay.transport.B
             return companion.open(blockingDuplexByteStream, lockdownPairRecord, j);
         }
 
-        /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
         @kotlin.jvm.JvmStatic
         public final com.shilapi.xcertplay.transport.TlsDuplexChannel open(com.shilapi.xcertplay.transport.BlockingDuplexByteStream underlying, com.shilapi.xcertplay.transport.LockdownPairRecord pairRecord, long handshakeTimeoutMillis) throws java.lang.Exception {
             kotlin.jvm.internal.Intrinsics.checkNotNullParameter(underlying, "underlying");
@@ -739,12 +726,10 @@ public final class TlsDuplexChannel implements com.shilapi.xcertplay.transport.B
             }
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public final boolean fpVerifyHandshakeComplete(javax.net.ssl.SSLEngineResult.HandshakeStatus handshakeStatus) {
             return handshakeStatus == javax.net.ssl.SSLEngineResult.HandshakeStatus.FINISHED || handshakeStatus == javax.net.ssl.SSLEngineResult.HandshakeStatus.NOT_HANDSHAKING;
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public final boolean fpVerifyNeedUnwrap(javax.net.ssl.SSLEngineResult.HandshakeStatus handshakeStatus) {
             return handshakeStatus == javax.net.ssl.SSLEngineResult.HandshakeStatus.NEED_UNWRAP || kotlin.jvm.internal.Intrinsics.areEqual(handshakeStatus.name(), "NEED_UNWRAP_AGAIN");
         }

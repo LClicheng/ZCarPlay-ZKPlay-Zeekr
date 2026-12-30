@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.update;
 
-/* JADX INFO: compiled from: BackgroundUpdateWorker.kt */
 @kotlin.Metadata(d1 = {"\u0000(\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\u000e\n\u0002\b\u0002\b\u0000\u0018\u0000 \r2\u00020\u0001:\u0001\rB\u0017\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005¢\u0006\u0004\b\u0006\u0010\u0007J\b\u0010\b\u001a\u00020\tH\u0016J\u0010\u0010\n\u001a\u00020\t2\u0006\u0010\u000b\u001a\u00020\fH\u0002¨\u0006\u000e"}, d2 = {"Lcom/shilapi/xcertplay/update/BackgroundUpdateWorker;", "Landroidx/work/Worker;", "context", "Landroid/content/Context;", "parameters", "Landroidx/work/WorkerParameters;", "<init>", "(Landroid/content/Context;Landroidx/work/WorkerParameters;)V", "doWork", "Landroidx/work/ListenableWorker$Result;", "retryOrGiveUp", "reason", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Companion", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class BackgroundUpdateWorker extends androidx.work.Worker {
     private static final com.shilapi.xcertplay.update.BackgroundUpdateWorker.Companion Companion = new com.shilapi.xcertplay.update.BackgroundUpdateWorker.Companion(null);
@@ -11,7 +10,6 @@ public final class BackgroundUpdateWorker extends androidx.work.Worker {
     @java.lang.Deprecated
     public static final java.lang.String TAG = "DiPlay-Update";
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
     public BackgroundUpdateWorker(android.content.Context context, androidx.work.WorkerParameters workerParameters) {
         super(context, workerParameters);
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(context, "context");
@@ -103,7 +101,6 @@ public final class BackgroundUpdateWorker extends androidx.work.Worker {
         return resultSuccess;
     }
 
-    /* JADX INFO: compiled from: BackgroundUpdateWorker.kt */
     @kotlin.Metadata(d1 = {"\u0000\u0018\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\b\n\u0000\b\u0082\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003R\u000e\u0010\u0004\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0007X\u0086T¢\u0006\u0002\n\u0000¨\u0006\b"}, d2 = {"Lcom/shilapi/xcertplay/update/BackgroundUpdateWorker$Companion;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "TAG", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "MAX_ATTEMPTS", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static final class Companion {
         public /* synthetic */ Companion(kotlin.jvm.internal.DefaultConstructorMarker defaultConstructorMarker) {

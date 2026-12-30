@@ -7,7 +7,6 @@ import kotlin.jvm.functions.Function1;
 import kotlin.jvm.internal.FunctionReferenceImpl;
 import kotlin.jvm.internal.Intrinsics;
 
-/* JADX INFO: compiled from: CinemaSourcesDialog.kt */
 @Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
 final /* synthetic */ class CinemaSourcesDialog$showSourceActions$2$refresh$1$parsed$1 extends FunctionReferenceImpl implements Function1<URL, Unit> {
     public static final CinemaSourcesDialog$showSourceActions$2$refresh$1$parsed$1 INSTANCE = new CinemaSourcesDialog$showSourceActions$2$refresh$1$parsed$1();

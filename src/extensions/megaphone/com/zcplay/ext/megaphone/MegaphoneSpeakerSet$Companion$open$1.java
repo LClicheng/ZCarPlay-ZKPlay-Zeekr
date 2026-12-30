@@ -5,7 +5,6 @@ import kotlin.Metadata;
 import kotlin.jvm.functions.Function2;
 import kotlin.jvm.internal.FunctionReferenceImpl;
 
-/* JADX INFO: compiled from: MegaphoneSpeakerSet.kt */
 @Metadata(k = MegaphonePrefs.BOOST_MAX, mv = {MegaphonePrefs.BOOST_HIGH, MegaphonePrefs.BOOST_HIGH, 0}, xi = 48)
 final /* synthetic */ class MegaphoneSpeakerSet$Companion$open$1 extends FunctionReferenceImpl implements Function2<Integer, Integer, AudioTrack> {
     MegaphoneSpeakerSet$Companion$open$1(Object obj) {

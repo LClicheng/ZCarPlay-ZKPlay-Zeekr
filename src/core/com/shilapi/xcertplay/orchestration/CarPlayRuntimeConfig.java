@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.orchestration;
 
-/* JADX INFO: compiled from: CarPlayRuntimeConfig.kt */
 @kotlin.Metadata(d1 = {"\u0000`\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010 \n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0002\b\u0003\n\u0002\u0010\u0012\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u000b\n\u0002\b0\u0018\u0000 S2\u00020\u0001:\u0001SB±\u0002\u0012\u000e\b\u0002\u0010\u0002\u001a\b\u0012\u0004\u0012\u00020\u00040\u0003\u0012\b\b\u0002\u0010\u0005\u001a\u00020\u0006\u0012\u000e\b\u0002\u0010\u0007\u001a\b\u0012\u0004\u0012\u00020\u00040\u0003\u0012\n\b\u0002\u0010\b\u001a\u0004\u0018\u00010\t\u0012\n\b\u0002\u0010\n\u001a\u0004\u0018\u00010\u000b\u0012\n\b\u0002\u0010\f\u001a\u0004\u0018\u00010\u000b\u0012\n\b\u0002\u0010\r\u001a\u0004\u0018\u00010\u000b\u0012\b\b\u0002\u0010\u000e\u001a\u00020\u000f\u0012\b\b\u0002\u0010\u0010\u001a\u00020\u000b\u0012\u0006\u0010\u0011\u001a\u00020\u0012\u0012\b\b\u0002\u0010\u0013\u001a\u00020\t\u0012\b\b\u0002\u0010\u0014\u001a\u00020\u000b\u0012\b\b\u0002\u0010\u0015\u001a\u00020\u000b\u0012\b\b\u0002\u0010\u0016\u001a\u00020\u0017\u0012\b\b\u0002\u0010\u0018\u001a\u00020\u0019\u0012\n\b\u0002\u0010\u001a\u001a\u0004\u0018\u00010\u000b\u0012\n\b\u0002\u0010\u001b\u001a\u0004\u0018\u00010\u000b\u0012\b\b\u0002\u0010\u001c\u001a\u00020\u001d\u0012\b\b\u0002\u0010\u001e\u001a\u00020\t\u0012\b\b\u0002\u0010\u001f\u001a\u00020 \u0012\n\b\u0002\u0010!\u001a\u0004\u0018\u00010\u000b\u0012\n\b\u0002\u0010\"\u001a\u0004\u0018\u00010\u000b\u0012\b\b\u0002\u0010#\u001a\u00020$\u0012\b\b\u0002\u0010%\u001a\u00020\t\u0012\b\b\u0002\u0010&\u001a\u00020\u000b\u0012\b\b\u0002\u0010'\u001a\u00020\u000b\u0012\n\b\u0002\u0010(\u001a\u0004\u0018\u00010\u000b¢\u0006\u0004\b)\u0010*R\u0017\u0010\u0002\u001a\b\u0012\u0004\u0012\u00020\u00040\u0003¢\u0006\b\n\u0000\u001a\u0004\b+\u0010,R\u0011\u0010\u0005\u001a\u00020\u0006¢\u0006\b\n\u0000\u001a\u0004\b-\u0010.R\u0017\u0010\u0007\u001a\b\u0012\u0004\u0012\u00020\u00040\u0003¢\u0006\b\n\u0000\u001a\u0004\b/\u0010,R\u0015\u0010\b\u001a\u0004\u0018\u00010\t¢\u0006\n\n\u0002\u00102\u001a\u0004\b0\u00101R\u0013\u0010\n\u001a\u0004\u0018\u00010\u000b¢\u0006\b\n\u0000\u001a\u0004\b3\u00104R\u0013\u0010\f\u001a\u0004\u0018\u00010\u000b¢\u0006\b\n\u0000\u001a\u0004\b5\u00104R\u0013\u0010\r\u001a\u0004\u0018\u00010\u000b¢\u0006\b\n\u0000\u001a\u0004\b6\u00104R\u0011\u0010\u000e\u001a\u00020\u000f¢\u0006\b\n\u0000\u001a\u0004\b7\u00108R\u0011\u0010\u0010\u001a\u00020\u000b¢\u0006\b\n\u0000\u001a\u0004\b9\u00104R\u0011\u0010\u0011\u001a\u00020\u0012¢\u0006\b\n\u0000\u001a\u0004\b:\u0010;R\u0011\u0010\u0013\u001a\u00020\t¢\u0006\b\n\u0000\u001a\u0004\b<\u0010=R\u0011\u0010\u0014\u001a\u00020\u000b¢\u0006\b\n\u0000\u001a\u0004\b>\u00104R\u0011\u0010\u0015\u001a\u00020\u000b¢\u0006\b\n\u0000\u001a\u0004\b?\u00104R\u0011\u0010\u0016\u001a\u00020\u0017¢\u0006\b\n\u0000\u001a\u0004\b@\u0010AR\u0011\u0010\u0018\u001a\u00020\u0019¢\u0006\b\n\u0000\u001a\u0004\bB\u0010CR\u0013\u0010\u001a\u001a\u0004\u0018\u00010\u000b¢\u0006\b\n\u0000\u001a\u0004\bD\u00104R\u0013\u0010\u001b\u001a\u0004\u0018\u00010\u000b¢\u0006\b\n\u0000\u001a\u0004\bE\u00104R\u0011\u0010\u001c\u001a\u00020\u001d¢\u0006\b\n\u0000\u001a\u0004\bF\u0010GR\u0011\u0010\u001e\u001a\u00020\t¢\u0006\b\n\u0000\u001a\u0004\bH\u0010=R\u0011\u0010\u001f\u001a\u00020 ¢\u0006\b\n\u0000\u001a\u0004\bI\u0010JR\u0013\u0010!\u001a\u0004\u0018\u00010\u000b¢\u0006\b\n\u0000\u001a\u0004\bK\u00104R\u0013\u0010\"\u001a\u0004\u0018\u00010\u000b¢\u0006\b\n\u0000\u001a\u0004\bL\u00104R\u0011\u0010#\u001a\u00020$¢\u0006\b\n\u0000\u001a\u0004\bM\u0010NR\u0011\u0010%\u001a\u00020\t¢\u0006\b\n\u0000\u001a\u0004\bO\u0010=R\u0011\u0010&\u001a\u00020\u000b¢\u0006\b\n\u0000\u001a\u0004\bP\u00104R\u0011\u0010'\u001a\u00020\u000b¢\u0006\b\n\u0000\u001a\u0004\bQ\u00104R\u0013\u0010(\u001a\u0004\u0018\u00010\u000b¢\u0006\b\n\u0000\u001a\u0004\bR\u00104¨\u0006T"}, d2 = {"Lcom/shilapi/xcertplay/orchestration/CarPlayRuntimeConfig;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "iphoneDevices", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Lcom/shilapi/xcertplay/transport/UsbDeviceId;", "mfiTarget", "Lcom/shilapi/xcertplay/orchestration/MfiTarget;", "ch341Devices", "ch341MfiResetGpio", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "linuxI2cPath", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "remoteMfiServer", "remoteMfiToken", "hostMac", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "linkLocal", "identification", "Lcom/shilapi/xcertplay/transport/Iap2IdentificationConfig;", "availableCurrentMilliAmps", "label", "hostName", "transport", "Lcom/shilapi/xcertplay/orchestration/CarPlayTransport;", "wirelessHotspotMode", "Lcom/shilapi/xcertplay/orchestration/WirelessHotspotMode;", "manualHotspotSsid", "manualHotspotPassphrase", "manualHotspotBand", "Lcom/shilapi/xcertplay/orchestration/ManualHotspotBand;", "manualHotspotChannel", "manualHotspotSecurity", "Lcom/shilapi/xcertplay/orchestration/ManualHotspotSecurity;", "manualHotspotInterface", "wirelessBluetoothDeviceAddress", "locationReportingEnabled", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "wifiP2pPreferredChannel", "existingWifiSsid", "existingWifiPassphrase", "existingWifiInterface", "<init>", "(Ljava/util/List;Lcom/shilapi/xcertplay/orchestration/MfiTarget;Ljava/util/List;Ljava/lang/Integer;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;[BLjava/lang/String;Lcom/shilapi/xcertplay/transport/Iap2IdentificationConfig;ILjava/lang/String;Ljava/lang/String;Lcom/shilapi/xcertplay/orchestration/CarPlayTransport;Lcom/shilapi/xcertplay/orchestration/WirelessHotspotMode;Ljava/lang/String;Ljava/lang/String;Lcom/shilapi/xcertplay/orchestration/ManualHotspotBand;ILcom/shilapi/xcertplay/orchestration/ManualHotspotSecurity;Ljava/lang/String;Ljava/lang/String;ZILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)V", "getIphoneDevices", "()Ljava/util/List;", "getMfiTarget", "()Lcom/shilapi/xcertplay/orchestration/MfiTarget;", "getCh341Devices", "getCh341MfiResetGpio", "()Ljava/lang/Integer;", "Ljava/lang/Integer;", "getLinuxI2cPath", "()Ljava/lang/String;", "getRemoteMfiServer", "getRemoteMfiToken", "getHostMac", "()[B", "getLinkLocal", "getIdentification", "()Lcom/shilapi/xcertplay/transport/Iap2IdentificationConfig;", "getAvailableCurrentMilliAmps", "()I", "getLabel", "getHostName", "getTransport", "()Lcom/shilapi/xcertplay/orchestration/CarPlayTransport;", "getWirelessHotspotMode", "()Lcom/shilapi/xcertplay/orchestration/WirelessHotspotMode;", "getManualHotspotSsid", "getManualHotspotPassphrase", "getManualHotspotBand", "()Lcom/shilapi/xcertplay/orchestration/ManualHotspotBand;", "getManualHotspotChannel", "getManualHotspotSecurity", "()Lcom/shilapi/xcertplay/orchestration/ManualHotspotSecurity;", "getManualHotspotInterface", "getWirelessBluetoothDeviceAddress", "getLocationReportingEnabled", "()Z", "getWifiP2pPreferredChannel", "getExistingWifiSsid", "getExistingWifiPassphrase", "getExistingWifiInterface", "Companion", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class CarPlayRuntimeConfig {
     public static final int APPLE_VENDOR_ID = 1452;
@@ -33,7 +32,6 @@ public final class CarPlayRuntimeConfig {
     private final java.lang.String wirelessBluetoothDeviceAddress;
     private final com.shilapi.xcertplay.orchestration.WirelessHotspotMode wirelessHotspotMode;
 
-    /* JADX INFO: renamed from: Companion, reason: from kotlin metadata */
     public static final com.shilapi.xcertplay.orchestration.CarPlayRuntimeConfig.Companion INSTANCE = new com.shilapi.xcertplay.orchestration.CarPlayRuntimeConfig.Companion(null);
     private static final byte[] DEFAULT_HOST_MAC = {2, 0, 0, 0, 0, 2};
 
@@ -182,7 +180,6 @@ public final class CarPlayRuntimeConfig {
         return this.iphoneDevices;
     }
 
-    /* JADX INFO: renamed from: fpFetchMfiDest, reason: from getter */
     public final com.shilapi.xcertplay.orchestration.MfiTarget getMfiTarget() {
         return this.mfiTarget;
     }
@@ -191,42 +188,34 @@ public final class CarPlayRuntimeConfig {
         return this.ch341Devices;
     }
 
-    /* JADX INFO: renamed from: fpFetchCh341MfiRewindGpio, reason: from getter */
     public final java.lang.Integer getCh341MfiResetGpio() {
         return this.ch341MfiResetGpio;
     }
 
-    /* JADX INFO: renamed from: fpFetchLinuxI2CLoc, reason: from getter */
     public final java.lang.String getLinuxI2cPath() {
         return this.linuxI2cPath;
     }
 
-    /* JADX INFO: renamed from: fpFetchPeerMfiSrv, reason: from getter */
     public final java.lang.String getRemoteMfiServer() {
         return this.remoteMfiServer;
     }
 
-    /* JADX INFO: renamed from: fpFetchPeerMfiToken, reason: from getter */
     public final java.lang.String getRemoteMfiToken() {
         return this.remoteMfiToken;
     }
 
-    /* JADX INFO: renamed from: fpFetchPeerMac, reason: from getter */
     public final byte[] getHostMac() {
         return this.hostMac;
     }
 
-    /* JADX INFO: renamed from: fpFetchLinkNative, reason: from getter */
     public final java.lang.String getLinkLocal() {
         return this.linkLocal;
     }
 
-    /* JADX INFO: renamed from: fpFetchIdentification, reason: from getter */
     public final com.shilapi.xcertplay.transport.Iap2IdentificationConfig getIdentification() {
         return this.identification;
     }
 
-    /* JADX INFO: renamed from: fpFetchAvailableActiveMilliAmps, reason: from getter */
     public final int getAvailableCurrentMilliAmps() {
         return this.availableCurrentMilliAmps;
     }
@@ -239,77 +228,62 @@ public final class CarPlayRuntimeConfig {
         return this.hostName;
     }
 
-    /* JADX INFO: renamed from: fpFetchLink, reason: from getter */
     public final com.shilapi.xcertplay.orchestration.CarPlayTransport getTransport() {
         return this.transport;
     }
 
-    /* JADX INFO: renamed from: fpFetchRadioApProfile, reason: from getter */
     public final com.shilapi.xcertplay.orchestration.WirelessHotspotMode getWirelessHotspotMode() {
         return this.wirelessHotspotMode;
     }
 
-    /* JADX INFO: renamed from: fpFetchCustomApSsid, reason: from getter */
     public final java.lang.String getManualHotspotSsid() {
         return this.manualHotspotSsid;
     }
 
-    /* JADX INFO: renamed from: fpFetchCustomApPassphrase, reason: from getter */
     public final java.lang.String getManualHotspotPassphrase() {
         return this.manualHotspotPassphrase;
     }
 
-    /* JADX INFO: renamed from: fpFetchCustomApFreq, reason: from getter */
     public final com.shilapi.xcertplay.orchestration.ManualHotspotBand getManualHotspotBand() {
         return this.manualHotspotBand;
     }
 
-    /* JADX INFO: renamed from: fpFetchCustomApCh, reason: from getter */
     public final int getManualHotspotChannel() {
         return this.manualHotspotChannel;
     }
 
-    /* JADX INFO: renamed from: fpFetchCustomApSecurity, reason: from getter */
     public final com.shilapi.xcertplay.orchestration.ManualHotspotSecurity getManualHotspotSecurity() {
         return this.manualHotspotSecurity;
     }
 
-    /* JADX INFO: renamed from: fpFetchCustomApInterface, reason: from getter */
     public final java.lang.String getManualHotspotInterface() {
         return this.manualHotspotInterface;
     }
 
-    /* JADX INFO: renamed from: fpFetchRadioBtNodeAddr, reason: from getter */
     public final java.lang.String getWirelessBluetoothDeviceAddress() {
         return this.wirelessBluetoothDeviceAddress;
     }
 
-    /* JADX INFO: renamed from: fpFetchGeoReportingEnabled, reason: from getter */
     public final boolean getLocationReportingEnabled() {
         return this.locationReportingEnabled;
     }
 
-    /* JADX INFO: renamed from: fpFetchWlanP2PPreferredCh, reason: from getter */
     public final int getWifiP2pPreferredChannel() {
         return this.wifiP2pPreferredChannel;
     }
 
-    /* JADX INFO: renamed from: fpFetchExistingWlanSsid, reason: from getter */
     public final java.lang.String getExistingWifiSsid() {
         return this.existingWifiSsid;
     }
 
-    /* JADX INFO: renamed from: fpFetchExistingWlanPassphrase, reason: from getter */
     public final java.lang.String getExistingWifiPassphrase() {
         return this.existingWifiPassphrase;
     }
 
-    /* JADX INFO: renamed from: fpFetchExistingWlanInterface, reason: from getter */
     public final java.lang.String getExistingWifiInterface() {
         return this.existingWifiInterface;
     }
 
-    /* JADX INFO: compiled from: CarPlayRuntimeConfig.kt */
     @kotlin.Metadata(d1 = {"\u0000(\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\b\n\u0002\b\u0002\n\u0002\u0010\u0012\n\u0002\b\u0003\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\u000e\n\u0000\b\u0086\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0010\u0010\u000b\u001a\u00020\f2\u0006\u0010\r\u001a\u00020\u000eH\u0002R\u000e\u0010\u0004\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u0011\u0010\u0007\u001a\u00020\b¢\u0006\b\n\u0000\u001a\u0004\b\t\u0010\n¨\u0006\u000f"}, d2 = {"Lcom/shilapi/xcertplay/orchestration/CarPlayRuntimeConfig$Companion;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "APPLE_VENDOR_ID", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "DEFAULT_AVAILABLE_CURRENT_MILLI_AMPS", "DEFAULT_HOST_MAC", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "getDEFAULT_HOST_MAC", "()[B", "isLinkLocalIpv6", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "value", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final class Companion {
         public /* synthetic */ Companion(kotlin.jvm.internal.DefaultConstructorMarker defaultConstructorMarker) {
@@ -323,7 +297,6 @@ public final class CarPlayRuntimeConfig {
             return com.shilapi.xcertplay.orchestration.CarPlayRuntimeConfig.DEFAULT_HOST_MAC;
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public final boolean fpVerifyLinkNativeIpv6(java.lang.String str) {
             java.lang.String str2 = str;
             if (!kotlin.text.StringsKt.contains$default(str2, '%', false, 2, (java.lang.Object) null) && !kotlin.text.StringsKt.contains$default(str2, (char) 0, false, 2, (java.lang.Object) null) && kotlin.text.StringsKt.contains$default(str2, ':', false, 2, (java.lang.Object) null)) {

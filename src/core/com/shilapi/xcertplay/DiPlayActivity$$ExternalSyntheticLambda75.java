@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay;
 
-/* JADX INFO: compiled from: D8$$SyntheticClass */
 public final /* synthetic */ class DiPlayActivity$$ExternalSyntheticLambda75 implements kotlin.jvm.functions.Function1 {
     public final /* synthetic */ com.shilapi.xcertplay.DiPlayActivity f$0;
 

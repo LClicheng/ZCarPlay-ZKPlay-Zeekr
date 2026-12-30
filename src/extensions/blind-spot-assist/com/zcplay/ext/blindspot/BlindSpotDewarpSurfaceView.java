@@ -18,7 +18,6 @@ import kotlin.jvm.internal.DefaultConstructorMarker;
 import kotlin.jvm.internal.Intrinsics;
 import kotlin.ranges.RangesKt;
 
-/* JADX INFO: compiled from: BlindSpotDewarpGlView.kt */
 @Metadata(d1 = {"\u0000l\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\b\n\u0002\b\u0003\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0007\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0002\b\u0000\u0018\u0000 -2\u00020\u00012\u00020\u0002:\u0001-B%\u0012\u0006\u0010\u0003\u001a\u00020\u0004\u0012\n\b\u0002\u0010\u0005\u001a\u0004\u0018\u00010\u0006\u0012\b\b\u0002\u0010\u0007\u001a\u00020\b¢\u0006\u0004\b\t\u0010\nJr\u0010\u0016\u001a\u00020\u00172\u001e\u0010\u0018\u001a\u001a\u0012\u0004\u0012\u00020\u001a\u0012\u0004\u0012\u00020\u0013\u0012\u0004\u0012\u00020\u0013\u0012\u0004\u0012\u00020\u00170\u00192\u0018\u0010\u001b\u001a\u0014\u0012\u0004\u0012\u00020\u0013\u0012\u0004\u0012\u00020\u0013\u0012\u0004\u0012\u00020\u00170\u001c2\f\u0010\u001d\u001a\b\u0012\u0004\u0012\u00020\u00170\u001e2\u0012\u0010\u001f\u001a\u000e\u0012\u0004\u0012\u00020\u001a\u0012\u0004\u0012\u00020\u00170 2\f\u0010!\u001a\b\u0012\u0004\u0012\u00020\u00170\u001eH\u0016J\n\u0010\"\u001a\u0004\u0018\u00010\u001aH\u0016J\u0018\u0010#\u001a\u00020\u00172\u0006\u0010$\u001a\u00020\u00132\u0006\u0010%\u001a\u00020\u0013H\u0016J\u0010\u0010&\u001a\u00020\u00172\u0006\u0010'\u001a\u00020(H\u0016J\u0010\u0010)\u001a\u00020\u00172\u0006\u0010*\u001a\u00020\u001aH\u0016J\b\u0010+\u001a\u00020,H\u0016R\u0014\u0010\u000b\u001a\u00020\fX\u0096\u0004¢\u0006\b\n\u0000\u001a\u0004\b\r\u0010\u000eR\u000e\u0010\u000f\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u0010\u001a\u0004\u0018\u00010\u0011X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0012\u001a\u00020\u0013X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0014\u001a\u00020\u0013X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0015\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000¨\u0006."}, d2 = {"Lcom/zcplay/ext/blindspot/BlindSpotDewarpSurfaceView;", "Landroid/view/SurfaceView;", "Lcom/zcplay/ext/blindspot/BlindSpotGlSurfaceHost;", "context", "Landroid/content/Context;", "host", "Lcom/zcplay/plugin/sdk/PluginRuntimeHost;", "hudProjection", "", "<init>", "(Landroid/content/Context;Lcom/zcplay/plugin/sdk/PluginRuntimeHost;Z)V", "engine", "Lcom/zcplay/ext/blindspot/BlindSpotDewarpGlEngine;", "getEngine", "()Lcom/zcplay/ext/blindspot/BlindSpotDewarpGlEngine;", "surfaceValid", "activeHolderSurface", "Landroid/view/Surface;", "surfaceW", "", "surfaceH", "startedForCurrentSurface", "setCallbacks", "", "onAvailable", "Lkotlin/Function3;", "Landroid/graphics/SurfaceTexture;", "onSizeChanged", "Lkotlin/Function2;", "onDestroyed", "Lkotlin/Function0;", "onFrameUpdated", "Lkotlin/Function1;", "onUnavailable", "currentCameraSurfaceTexture", "setCameraFrameSize", "w", "h", "updateBlindSpotSpec", "spec", "Lcom/zcplay/ext/blindspot/BlindSpotRenderSpec;", "renewCameraInput", "previous", "asView", "Landroid/view/View;", "Companion", BlindSpotExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class BlindSpotDewarpSurfaceView extends SurfaceView implements BlindSpotGlSurfaceHost {
     private static final long SURFACE_DESTROY_DETACH_TIMEOUT_MS = 180;
@@ -33,7 +32,6 @@ public final class BlindSpotDewarpSurfaceView extends SurfaceView implements Bli
         this(context, (i & 2) != 0 ? null : pluginRuntimeHost, (i & 4) != 0 ? false : z);
     }
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
     public BlindSpotDewarpSurfaceView(Context context, PluginRuntimeHost pluginRuntimeHost, boolean z) {
         super(context);
         Intrinsics.checkNotNullParameter(context, "context");
@@ -41,8 +39,6 @@ public final class BlindSpotDewarpSurfaceView extends SurfaceView implements Bli
         setZOrderMediaOverlay(true);
         getHolder().setFormat(z ? -3 : -1);
         getHolder().addCallback(new SurfaceHolder.Callback() { // from class: com.zcplay.ext.blindspot.BlindSpotDewarpSurfaceView.1
-            /* JADX WARN: Code duplicated, block: B:10:0x003d  */
-            /* JADX WARN: Code duplicated, block: B:18:0x0063  */
             @Override // android.view.SurfaceHolder.Callback
             public void surfaceCreated(SurfaceHolder holder) {
                 int width;

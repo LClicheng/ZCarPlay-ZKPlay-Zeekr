@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.media;
 
-/* JADX INFO: compiled from: D8$$SyntheticClass */
 public final /* synthetic */ class VehicleLink$$ExternalSyntheticLambda0 implements kotlin.jvm.functions.Function2 {
     public final /* synthetic */ java.lang.String f$0;
     public final /* synthetic */ java.lang.String f$1;

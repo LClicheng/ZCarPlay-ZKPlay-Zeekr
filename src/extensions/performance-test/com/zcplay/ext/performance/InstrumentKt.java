@@ -23,12 +23,10 @@ import kotlin.jvm.internal.DefaultConstructorMarker;
 import kotlin.jvm.internal.Intrinsics;
 import kotlin.text.StringsKt;
 
-/* JADX INFO: compiled from: Instrument.kt */
 @Metadata(d1 = {"\u0000<\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\b\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010 \n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u0002\n\u0002\b\u0002\u001a\f\u0010\u0002\u001a\u00020\u0003*\u00020\u0004H\u0002\u001a\u0016\u0010\u0005\u001a\b\u0012\u0004\u0012\u00020\u00070\u00062\u0006\u0010\b\u001a\u00020\tH\u0002\u001a\f\u0010\n\u001a\u00020\u0001*\u00020\u0007H\u0002\u001a.\u0010\u000b\u001a\u00020\f2\u0006\u0010\b\u001a\u00020\t2\u0006\u0010\r\u001a\u00020\u000e2\u0014\b\u0002\u0010\u000f\u001a\u000e\u0012\u0004\u0012\u00020\u0003\u0012\u0004\u0012\u00020\u00110\u0010H\u0000\u001a.\u0010\u0012\u001a\u00020\f2\u0006\u0010\b\u001a\u00020\t2\u0006\u0010\r\u001a\u00020\u000e2\u0014\b\u0002\u0010\u000f\u001a\u000e\u0012\u0004\u0012\u00020\u0001\u0012\u0004\u0012\u00020\u00110\u0010H\u0000\"\u000e\u0010\u0000\u001a\u00020\u0001X\u0080T¢\u0006\u0002\n\u0000¨\u0006\u0013"}, d2 = {"DASH_ROUTE", "", "screenId", "", "Landroid/app/Activity;", "displays", "", "Landroid/view/Display;", "context", "Landroid/content/Context;", "label", "displaySetting", "Lcom/zcplay/plugin/sdk/PluginSettingsItem$SingleChoiceItem;", "en", "", "changed", "Lkotlin/Function1;", "", "clusterFitSetting", "ext-performance"}, k = SoundProfile.V8, mv = {SoundProfile.V8, SoundProfile.V8, SoundProfile.FLAT6}, xi = 48)
 public final class InstrumentKt {
     public static final String DASH_ROUTE = "performance-display/";
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final int fpSurfaceUid(Activity activity) {
         Object obj;
         if (Build.VERSION.SDK_INT >= 30) {
@@ -49,7 +47,6 @@ public final class InstrumentKt {
         return display2 != null ? display2.getDisplayId() : activity.getWindowManager().getDefaultDisplay().getDisplayId();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final List<Display> displays(Context context) {
         Object obj;
         try {
@@ -71,7 +68,6 @@ public final class InstrumentKt {
                 }
             }
             obj = Result.constructor-impl(CollectionsKt.sortedWith(arrayList, new Comparator() { // from class: com.zcplay.ext.performance.InstrumentKt$displays$lambda$4$$inlined$sortedBy$1
-                /* JADX WARN: Multi-variable type inference failed */
                 @Override // java.util.Comparator
                 public final int compare(T t, T t2) {
                     return ComparisonsKt.compareValues(Integer.valueOf(((Display) t).getDisplayId()), Integer.valueOf(((Display) t2).getDisplayId()));
@@ -88,8 +84,6 @@ public final class InstrumentKt {
         return (List) obj;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX WARN: Code duplicated, block: B:17:0x0055  */
     public static final String label(Display display) {
         Object obj;
         try {
@@ -128,13 +122,10 @@ public final class InstrumentKt {
         return fpPanelPref(context, z, function1);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit displaySetting$lambda$7(int i) {
         return Unit.INSTANCE;
     }
 
-    /* JADX WARN: Code duplicated, block: B:27:0x00a1  */
-    /* JADX WARN: Code duplicated, block: B:28:0x00ac  */
     public static final PluginSettingsItem.SingleChoiceItem fpPanelPref(Context context, boolean z, final Function1<? super Integer, Unit> function1) {
         String str;
         StringBuilder sb;
@@ -203,7 +194,6 @@ public final class InstrumentKt {
         }, 64, (DefaultConstructorMarker) null);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit displaySetting$lambda$11(List list, Context context, Function1 function1, String str) {
         Intrinsics.checkNotNullParameter(str, "value");
         Integer intOrNull = StringsKt.toIntOrNull(str);
@@ -234,7 +224,6 @@ public final class InstrumentKt {
         return fpDashFitPref(context, z, function1);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit clusterFitSetting$lambda$12(String str) {
         Intrinsics.checkNotNullParameter(str, "it");
         return Unit.INSTANCE;
@@ -267,7 +256,6 @@ public final class InstrumentKt {
         }, 64, (DefaultConstructorMarker) null);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit clusterFitSetting$lambda$13(Context context, Function1 function1, String str) {
         Intrinsics.checkNotNullParameter(str, "value");
         String strNormalize = ClusterFitMode.INSTANCE.normalize(str);

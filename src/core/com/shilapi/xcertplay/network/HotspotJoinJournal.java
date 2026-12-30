@@ -1,10 +1,8 @@
 package com.shilapi.xcertplay.network;
 
-/* JADX INFO: compiled from: HotspotJoinJournal.kt */
 @kotlin.Metadata(d1 = {"\u0000T\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u0012\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\b\n\u0002\b\u0004\b\u0000\u0018\u0000 \u001e*\u0004\b\u0000\u0010\u00012\b\u0012\u0004\u0012\u0002H\u00010\u0002:\u0003\u001c\u001d\u001eBK\u0012\u0006\u0010\u0003\u001a\u00020\u0004\u0012\u0006\u0010\u0005\u001a\u00020\u0006\u0012\f\u0010\u0007\u001a\b\u0012\u0004\u0012\u00028\u00000\b\u0012\u0014\b\u0002\u0010\t\u001a\u000e\u0012\u0004\u0012\u00020\u000b\u0012\u0004\u0012\u00020\f0\n\u0012\u000e\b\u0002\u0010\r\u001a\b\u0012\u0004\u0012\u00020\f0\u000e¢\u0006\u0004\b\u000f\u0010\u0010J\u0010\u0010\u0013\u001a\n\u0012\u0004\u0012\u00028\u0000\u0018\u00010\u0014H\u0016J\u0016\u0010\u0015\u001a\u00020\f2\f\u0010\u0016\u001a\b\u0012\u0004\u0012\u00028\u00000\u0014H\u0016J\u0014\u0010\u0017\u001a\u00020\u0018*\u00020\u00192\u0006\u0010\u001a\u001a\u00020\u001bH\u0002R\u000e\u0010\u0005\u001a\u00020\u0006X\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\u0007\u001a\b\u0012\u0004\u0012\u00028\u00000\bX\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010\t\u001a\u000e\u0012\u0004\u0012\u00020\u000b\u0012\u0004\u0012\u00020\f0\nX\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\r\u001a\b\u0012\u0004\u0012\u00020\f0\u000eX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0011\u001a\u00020\u0012X\u0082\u0004¢\u0006\u0002\n\u0000¨\u0006\u001f"}, d2 = {"Lcom/shilapi/xcertplay/network/HotspotJoinJournal;", "C", "Lcom/shilapi/xcertplay/network/HotspotJoinTransaction$Store;", "directory", "Ljava/io/File;", "firmware", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "codec", "Lcom/shilapi/xcertplay/network/HotspotJoinJournal$Codec;", "syncFile", "Lkotlin/Function1;", "Ljava/io/FileOutputStream;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "syncDirectory", "Lkotlin/Function0;", "<init>", "(Ljava/io/File;Ljava/lang/String;Lcom/shilapi/xcertplay/network/HotspotJoinJournal$Codec;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function0;)V", "file", "Landroid/util/AtomicFile;", "load", "Lcom/shilapi/xcertplay/network/HotspotJoinTransaction$Record;", "save", "record", "readBytesBounded", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Ljava/io/InputStream;", "limit", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Codec", "FirmwareChanged", "Companion", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class HotspotJoinJournal<C> implements com.shilapi.xcertplay.network.HotspotJoinTransaction.Store<C> {
 
-    /* JADX INFO: renamed from: Companion, reason: from kotlin metadata */
     public static final com.shilapi.xcertplay.network.HotspotJoinJournal.Companion INSTANCE = new com.shilapi.xcertplay.network.HotspotJoinJournal.Companion(null);
     private static final int MAGIC = 1145589809;
     private static final int MAX_BYTES = 532480;
@@ -16,7 +14,6 @@ public final class HotspotJoinJournal<C> implements com.shilapi.xcertplay.networ
     private final kotlin.jvm.functions.Function0<kotlin.Unit> syncDirectory;
     private final kotlin.jvm.functions.Function1<java.io.FileOutputStream, kotlin.Unit> syncFile;
 
-    /* JADX INFO: compiled from: HotspotJoinJournal.kt */
     @kotlin.Metadata(d1 = {"\u0000\u0014\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\u0012\n\u0002\b\u0006\bf\u0018\u0000*\u0004\b\u0001\u0010\u00012\u00020\u0002J\u0015\u0010\u0003\u001a\u00020\u00042\u0006\u0010\u0005\u001a\u00028\u0001H&¢\u0006\u0002\u0010\u0006J\u0015\u0010\u0007\u001a\u00028\u00012\u0006\u0010\b\u001a\u00020\u0004H&¢\u0006\u0002\u0010\t¨\u0006\nÀ\u0006\u0003"}, d2 = {"Lcom/shilapi/xcertplay/network/HotspotJoinJournal$Codec;", "C", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "encode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "config", "(Ljava/lang/Object;)[B", "decode", "bytes", "([B)Ljava/lang/Object;", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public interface Codec<C> {
         C decode(byte[] bytes);
@@ -24,12 +21,10 @@ public final class HotspotJoinJournal<C> implements com.shilapi.xcertplay.networ
         byte[] encode(C config);
     }
 
-    /* JADX INFO: compiled from: HotspotJoinJournal.kt */
     @kotlin.Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\u0018\u00002\u00020\u0001B\u0007¢\u0006\u0004\b\u0002\u0010\u0003¨\u0006\u0004"}, d2 = {"Lcom/shilapi/xcertplay/network/HotspotJoinJournal$FirmwareChanged;", "Ljava/io/IOException;", "<init>", "()V", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final class FirmwareChanged extends java.io.IOException {
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
     public HotspotJoinJournal(java.io.File file, java.lang.String str, com.shilapi.xcertplay.network.HotspotJoinJournal.Codec<C> codec, kotlin.jvm.functions.Function1<? super java.io.FileOutputStream, kotlin.Unit> function1, kotlin.jvm.functions.Function0<kotlin.Unit> function0) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(file, "directory");
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, "firmware");
@@ -55,7 +50,6 @@ public final class HotspotJoinJournal<C> implements com.shilapi.xcertplay.networ
         } : function0);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit _init_$lambda$0(java.io.FileOutputStream fileOutputStream) throws java.io.SyncFailedException {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(fileOutputStream, com.shilapi.xcertplay.AppLocale.ITALIAN);
         fileOutputStream.getFD().sync();
@@ -213,7 +207,6 @@ public final class HotspotJoinJournal<C> implements com.shilapi.xcertplay.networ
         }
     }
 
-    /* JADX INFO: compiled from: HotspotJoinJournal.kt */
     @kotlin.Metadata(d1 = {"\u0000\u001c\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\b\n\u0002\b\u0004\n\u0002\u0010\u0012\n\u0002\b\u0002\b\u0086\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u000e\u0010\t\u001a\u00020\n2\u0006\u0010\u000b\u001a\u00020\nR\u000e\u0010\u0004\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0007\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000¨\u0006\f"}, d2 = {"Lcom/shilapi/xcertplay/network/HotspotJoinJournal$Companion;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "MAGIC", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "VERSION", "MAX_SNAPSHOT", "MAX_BYTES", "digest", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "bytes", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final class Companion {
         public /* synthetic */ Companion(kotlin.jvm.internal.DefaultConstructorMarker defaultConstructorMarker) {

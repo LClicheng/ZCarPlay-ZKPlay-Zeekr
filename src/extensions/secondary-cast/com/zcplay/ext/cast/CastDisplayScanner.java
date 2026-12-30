@@ -21,7 +21,6 @@ import kotlin.collections.CollectionsKt;
 import kotlin.comparisons.ComparisonsKt;
 import kotlin.jvm.internal.Intrinsics;
 
-/* JADX INFO: compiled from: CastDisplayInfo.kt */
 @Metadata(d1 = {"\u0000@\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010 \n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\b\n\u0002\b\u0006\n\u0002\u0010\u0002\n\u0000\n\u0002\u0010%\n\u0002\u0010!\n\u0002\u0010\u000e\n\u0002\b\u0002\bÆ\u0002\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0014\u0010\u0004\u001a\b\u0012\u0004\u0012\u00020\u00060\u00052\u0006\u0010\u0007\u001a\u00020\bJ\u0018\u0010\t\u001a\u0004\u0018\u00010\n2\u0006\u0010\u0007\u001a\u00020\b2\u0006\u0010\u000b\u001a\u00020\fJ\u001c\u0010\r\u001a\u00020\f2\f\u0010\u000e\u001a\b\u0012\u0004\u0012\u00020\u00060\u00052\u0006\u0010\u000f\u001a\u00020\fJ\u0010\u0010\u0010\u001a\u00020\f2\u0006\u0010\u0011\u001a\u00020\nH\u0002J8\u0010\u0012\u001a\u00020\u00132\u0006\u0010\u0007\u001a\u00020\b2\u0018\u0010\u0014\u001a\u0014\u0012\u0004\u0012\u00020\f\u0012\n\u0012\b\u0012\u0004\u0012\u00020\u00170\u00160\u00152\f\u0010\u0018\u001a\b\u0012\u0004\u0012\u00020\u00170\u0016H\u0002¨\u0006\u0019"}, d2 = {"Lcom/zcplay/ext/cast/CastDisplayScanner;", "", "<init>", "()V", "scan", "", "Lcom/zcplay/ext/cast/CastDisplayInfo;", "context", "Landroid/content/Context;", "displayById", "Landroid/view/Display;", "displayId", "", "resolveSelectedDisplayId", "displays", "savedId", "densityOf", "display", "readTouchDevices", "", "assigned", "", "", "", "unassigned", SecondaryCastExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class CastDisplayScanner {
     public static final CastDisplayScanner INSTANCE = new CastDisplayScanner();
@@ -29,8 +28,6 @@ public final class CastDisplayScanner {
     private CastDisplayScanner() {
     }
 
-    /* JADX WARN: Code duplicated, block: B:66:0x0153  */
-    /* JADX WARN: Code duplicated, block: B:83:0x0155 A[SYNTHETIC] */
     public final List<CastDisplayInfo> scan(Context context) {
         Object obj;
         Object obj2;
@@ -126,7 +123,6 @@ public final class CastDisplayScanner {
         ArrayList arrayList7 = arrayList4;
         if (arrayList7.size() > 1) {
             CollectionsKt.sortWith(arrayList7, new Comparator() { // from class: com.zcplay.ext.cast.CastDisplayScanner$scan$$inlined$sortBy$1
-                /* JADX WARN: Multi-variable type inference failed */
                 @Override // java.util.Comparator
                 public final int compare(T t, T t2) {
                     return ComparisonsKt.compareValues(Integer.valueOf(((CastDisplayInfo) t).getId()), Integer.valueOf(((CastDisplayInfo) t2).getId()));

@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay;
 
-/* JADX INFO: compiled from: LyricTrackIdentity.kt */
 @kotlin.Metadata(d1 = {"\u0000P\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\t\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\u000e\n\u0002\b\u0003\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000b\n\u0002\b\b\n\u0002\u0010\u0002\n\u0002\b\u0006\n\u0002\u0018\u0002\n\u0002\b\t\n\u0002\u0018\u0002\n\u0002\u0010 \n\u0002\b\u0004\b\u0000\u0018\u0000 /2\u00020\u0001:\u0001/B\u0017\u0012\u000e\b\u0002\u0010\u0002\u001a\b\u0012\u0004\u0012\u00020\u00040\u0003¢\u0006\u0004\b\u0005\u0010\u0006J\u001e\u0010\u0019\u001a\u00020\u001a2\u0006\u0010\u001b\u001a\u00020\u00042\u0006\u0010\u001c\u001a\u00020\u000b2\u0006\u0010\u001d\u001a\u00020\u000bJ$\u0010\u001e\u001a\u00020\b2\u0006\u0010\u001f\u001a\u00020\b2\u0014\b\u0002\u0010 \u001a\u000e\u0012\u0004\u0012\u00020\u000b\u0012\u0004\u0012\u00020\u00110!J\u0012\u0010\"\u001a\u0004\u0018\u00010\b2\u0006\u0010\u001f\u001a\u00020\bH\u0002J4\u0010#\u001a\u00020\b2\u0006\u0010\u001f\u001a\u00020\b2\u0012\u0010 \u001a\u000e\u0012\u0004\u0012\u00020\u000b\u0012\u0004\u0012\u00020\u00110!2\u0006\u0010$\u001a\u00020\u00112\u0006\u0010%\u001a\u00020\u0004H\u0002J\u001a\u0010&\u001a\u0004\u0018\u00010\b2\u0006\u0010\u001f\u001a\u00020\b2\u0006\u0010$\u001a\u00020\u0011H\u0002J\u0018\u0010'\u001a\u00020\u00112\u0006\u0010(\u001a\u00020\u000b2\u0006\u0010)\u001a\u00020\u000bH\u0002J \u0010*\u001a\u0016\u0012\n\u0012\b\u0012\u0004\u0012\u00020\u000b0,\u0012\u0004\u0012\u00020\u000b\u0018\u00010+*\u00020\u000bH\u0002J\u0016\u0010-\u001a\u0004\u0018\u00010\u000b*\u00020\u000b2\u0006\u0010.\u001a\u00020\u000bH\u0002R\u0014\u0010\u0002\u001a\b\u0012\u0004\u0012\u00020\u00040\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0007\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\t\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\n\u001a\u0004\u0018\u00010\u000bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\f\u001a\u00020\u0004X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\r\u001a\u00020\u0004X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u000e\u001a\u00020\u000fX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0010\u001a\u00020\u0011X\u0082\u000e¢\u0006\u0002\n\u0000R\u001e\u0010\u0013\u001a\u00020\u00042\u0006\u0010\u0012\u001a\u00020\u0004@BX\u0086\u000e¢\u0006\b\n\u0000\u001a\u0004\b\u0014\u0010\u0015R\"\u0010\u0016\u001a\u0004\u0018\u00010\u000b2\b\u0010\u0012\u001a\u0004\u0018\u00010\u000b@BX\u0086\u000e¢\u0006\b\n\u0000\u001a\u0004\b\u0017\u0010\u0018¨\u00060"}, d2 = {"Lcom/shilapi/xcertplay/LyricTrackIdentity;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "now", "Lkotlin/Function0;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Lkotlin/jvm/functions/Function0;)V", "previous", "Lcom/shilapi/xcertplay/media/CarPlayNowPlaying;", "previousWire", "title", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "changedAt", "recentPositionRestartAt", "rollingTitleChanges", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "titleOnlyRolling", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "value", "revision", "getRevision", "()J", "liveLyricLine", "getLiveLyricLine", "()Ljava/lang/String;", "resolveCanonicalSong", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "expectedRevision", "canonicalSong", "canonicalArtist", "update", "incoming", "isKnownLyric", "Lkotlin/Function1;", "extractImmediateCreditSong", "normalizeRollingTitle", "samePersistentId", "time", "recoverRollingSong", "sameSongName", "first", "second", "splitCredits", "Lkotlin/Pair;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "withoutSongCredit", "song", "Companion", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class LyricTrackIdentity {
     private long changedAt;
@@ -16,13 +15,11 @@ public final class LyricTrackIdentity {
     private static final com.shilapi.xcertplay.LyricTrackIdentity.Companion Companion = new com.shilapi.xcertplay.LyricTrackIdentity.Companion(null);
     private static final java.util.List<java.lang.String> CREDIT_SEPARATORS = kotlin.collections.CollectionsKt.listOf(new java.lang.String[]{" · ", " - ", " — ", " – "});
 
-    /* JADX WARN: Illegal instructions before constructor call */
     public LyricTrackIdentity() {
         kotlin.jvm.functions.Function0 function0 = null;
         this(function0, 1, function0);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean update$lambda$2(java.lang.String str) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, com.shilapi.xcertplay.AppLocale.ITALIAN);
         return false;
@@ -45,7 +42,6 @@ public final class LyricTrackIdentity {
         } : function0);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final long _init_$lambda$0() {
         return java.lang.System.nanoTime() / 1000000;
     }
@@ -54,7 +50,6 @@ public final class LyricTrackIdentity {
         return this.revision;
     }
 
-    /* JADX INFO: renamed from: fpFetchLiveLyricLine, reason: from getter */
     public final java.lang.String getLiveLyricLine() {
         return this.liveLyricLine;
     }
@@ -80,7 +75,6 @@ public final class LyricTrackIdentity {
         this.previous = com.shilapi.xcertplay.media.CarPlayNowPlaying.copy$default(carPlayNowPlaying, string, null, string2, null, null, null, null, false, null, 506, null);
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
     public static /* synthetic */ com.shilapi.xcertplay.media.CarPlayNowPlaying update$default(com.shilapi.xcertplay.LyricTrackIdentity lyricTrackIdentity, com.shilapi.xcertplay.media.CarPlayNowPlaying carPlayNowPlaying, kotlin.jvm.functions.Function1 function1, int i, java.lang.Object obj) {
         if ((i & 2) != 0) {
             function1 = new kotlin.jvm.functions.Function1() { // from class: com.shilapi.xcertplay.LyricTrackIdentity$$ExternalSyntheticLambda0
@@ -96,39 +90,6 @@ public final class LyricTrackIdentity {
         return (obj == null || obj2 == null || kotlin.jvm.internal.Intrinsics.areEqual(obj, obj2)) ? false : true;
     }
 
-    /* JADX WARN: Code duplicated, block: B:100:0x01a3  */
-    /* JADX WARN: Code duplicated, block: B:105:0x01ba  */
-    /* JADX WARN: Code duplicated, block: B:108:0x01c1  */
-    /* JADX WARN: Code duplicated, block: B:113:0x01d8  */
-    /* JADX WARN: Code duplicated, block: B:122:0x01fa  */
-    /* JADX WARN: Code duplicated, block: B:135:0x021f  */
-    /* JADX WARN: Code duplicated, block: B:152:0x0250  */
-    /* JADX WARN: Code duplicated, block: B:184:0x02c7  */
-    /* JADX WARN: Code duplicated, block: B:196:0x02e3  */
-    /* JADX WARN: Code duplicated, block: B:199:0x02e8  */
-    /* JADX WARN: Code duplicated, block: B:200:0x02f3  */
-    /* JADX WARN: Code duplicated, block: B:202:0x02f6  */
-    /* JADX WARN: Code duplicated, block: B:208:0x0313  */
-    /* JADX WARN: Code duplicated, block: B:210:0x0317  */
-    /* JADX WARN: Code duplicated, block: B:216:0x0323  */
-    /* JADX WARN: Code duplicated, block: B:220:0x032b  */
-    /* JADX WARN: Code duplicated, block: B:222:0x0331  */
-    /* JADX WARN: Code duplicated, block: B:225:0x033b  */
-    /* JADX WARN: Code duplicated, block: B:227:0x033e  */
-    /* JADX WARN: Code duplicated, block: B:230:0x034c  */
-    /* JADX WARN: Code duplicated, block: B:233:0x0356  */
-    /* JADX WARN: Code duplicated, block: B:235:0x0359  */
-    /* JADX WARN: Code duplicated, block: B:238:0x0365  */
-    /* JADX WARN: Code duplicated, block: B:240:0x0370  */
-    /* JADX WARN: Code duplicated, block: B:241:0x0372  */
-    /* JADX WARN: Code duplicated, block: B:243:0x0375  */
-    /* JADX WARN: Code duplicated, block: B:246:0x0383  */
-    /* JADX WARN: Code duplicated, block: B:249:0x0391  */
-    /* JADX WARN: Code duplicated, block: B:83:0x015f  */
-    /* JADX WARN: Code duplicated, block: B:89:0x0179  */
-    /* JADX WARN: Code duplicated, block: B:95:0x018d  */
-    /* JADX WARN: Code duplicated, block: B:98:0x019f  */
-    /* JADX WARN: Code duplicated, block: B:99:0x01a1 A[DONT_INVERT] */
     public final com.shilapi.xcertplay.media.CarPlayNowPlaying update(com.shilapi.xcertplay.media.CarPlayNowPlaying incoming, kotlin.jvm.functions.Function1<? super java.lang.String, java.lang.Boolean> isKnownLyric) {
         com.shilapi.xcertplay.media.CarPlayNowPlaying carPlayNowPlayingCopy$default;
         com.shilapi.xcertplay.media.CarPlayNowPlaying carPlayNowPlayingFpCanonRollingHeading;
@@ -509,10 +470,6 @@ public final class LyricTrackIdentity {
         return com.shilapi.xcertplay.media.CarPlayNowPlaying.copy$default(carPlayNowPlaying3, this.title, null, null, null, null, null, null, false, null, com.shilapi.xcertplay.hotspot.HotspotAutoFillPanel.SHORT, null);
     }
 
-    /* JADX WARN: Code duplicated, block: B:48:0x0094  */
-    /* JADX WARN: Code duplicated, block: B:51:0x009e  */
-    /* JADX WARN: Code duplicated, block: B:58:0x00df A[SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:59:? A[LOOP:0: B:49:0x0098->B:59:?, LOOP_END, SYNTHETIC] */
     private final com.shilapi.xcertplay.media.CarPlayNowPlaying fpPeelImmediateCreditSong(com.shilapi.xcertplay.media.CarPlayNowPlaying carPlayNowPlaying) {
         java.lang.String string;
         java.lang.String artist;
@@ -570,57 +527,6 @@ public final class LyricTrackIdentity {
         return null;
     }
 
-    /* JADX WARN: Code duplicated, block: B:114:0x01ad  */
-    /* JADX WARN: Code duplicated, block: B:121:0x01c9  */
-    /* JADX WARN: Code duplicated, block: B:12:0x001d A[PHI: r2
-      0x001d: PHI (r2v1 java.lang.String) = (r2v0 java.lang.String), (r2v7 java.lang.String) binds: [B:3:0x0006, B:10:0x0019] A[DONT_GENERATE, DONT_INLINE]] */
-    /* JADX WARN: Code duplicated, block: B:133:0x01ed  */
-    /* JADX WARN: Code duplicated, block: B:146:0x0219  */
-    /* JADX WARN: Code duplicated, block: B:14:0x0024  */
-    /* JADX WARN: Code duplicated, block: B:15:0x002a  */
-    /* JADX WARN: Code duplicated, block: B:166:0x0266  */
-    /* JADX WARN: Code duplicated, block: B:188:0x02c4  */
-    /* JADX WARN: Code duplicated, block: B:18:0x0039  */
-    /* JADX WARN: Code duplicated, block: B:205:0x02f2 A[ADDED_TO_REGION] */
-    /* JADX WARN: Code duplicated, block: B:209:0x0304  */
-    /* JADX WARN: Code duplicated, block: B:20:0x0043  */
-    /* JADX WARN: Code duplicated, block: B:212:0x030d  */
-    /* JADX WARN: Code duplicated, block: B:218:0x0328  */
-    /* JADX WARN: Code duplicated, block: B:221:0x032d A[ADDED_TO_REGION] */
-    /* JADX WARN: Code duplicated, block: B:22:0x0057 A[DONT_INVERT] */
-    /* JADX WARN: Code duplicated, block: B:237:0x037d  */
-    /* JADX WARN: Code duplicated, block: B:23:0x0059  */
-    /* JADX WARN: Code duplicated, block: B:251:0x03b2  */
-    /* JADX WARN: Code duplicated, block: B:254:0x03b9  */
-    /* JADX WARN: Code duplicated, block: B:257:0x03c5  */
-    /* JADX WARN: Code duplicated, block: B:25:0x006a  */
-    /* JADX WARN: Code duplicated, block: B:260:0x03c9  */
-    /* JADX WARN: Code duplicated, block: B:261:0x03cb A[DONT_INVERT] */
-    /* JADX WARN: Code duplicated, block: B:262:0x03cd  */
-    /* JADX WARN: Code duplicated, block: B:265:0x03da  */
-    /* JADX WARN: Code duplicated, block: B:268:0x03e4  */
-    /* JADX WARN: Code duplicated, block: B:271:0x03ed  */
-    /* JADX WARN: Code duplicated, block: B:274:0x03fb  */
-    /* JADX WARN: Code duplicated, block: B:27:0x0072  */
-    /* JADX WARN: Code duplicated, block: B:282:0x041c  */
-    /* JADX WARN: Code duplicated, block: B:283:0x041e  */
-    /* JADX WARN: Code duplicated, block: B:301:0x0484  */
-    /* JADX WARN: Code duplicated, block: B:30:0x007f  */
-    /* JADX WARN: Code duplicated, block: B:312:0x04a0  */
-    /* JADX WARN: Code duplicated, block: B:32:0x0082  */
-    /* JADX WARN: Code duplicated, block: B:336:0x04e9  */
-    /* JADX WARN: Code duplicated, block: B:345:0x0503  */
-    /* JADX WARN: Code duplicated, block: B:34:0x008c  */
-    /* JADX WARN: Code duplicated, block: B:37:0x0099  */
-    /* JADX WARN: Code duplicated, block: B:39:0x009c  */
-    /* JADX WARN: Code duplicated, block: B:40:0x00a1  */
-    /* JADX WARN: Code duplicated, block: B:43:0x00ab  */
-    /* JADX WARN: Code duplicated, block: B:50:0x00c9  */
-    /* JADX WARN: Code duplicated, block: B:62:0x00ee  */
-    /* JADX WARN: Code duplicated, block: B:68:0x010d  */
-    /* JADX WARN: Code duplicated, block: B:90:0x015a  */
-    /* JADX WARN: Code duplicated, block: B:92:0x0160  */
-    /* JADX WARN: Code duplicated, block: B:93:0x0162  */
     private final com.shilapi.xcertplay.media.CarPlayNowPlaying fpCanonRollingHeading(com.shilapi.xcertplay.media.CarPlayNowPlaying carPlayNowPlaying, kotlin.jvm.functions.Function1<? super java.lang.String, java.lang.Boolean> function1, boolean z, long j) {
         java.lang.String str;
         java.lang.String artist;
@@ -1165,28 +1071,6 @@ public final class LyricTrackIdentity {
         return carPlayNowPlaying;
     }
 
-    /* JADX WARN: Code duplicated, block: B:104:0x0169  */
-    /* JADX WARN: Code duplicated, block: B:115:0x01ab  */
-    /* JADX WARN: Code duplicated, block: B:118:0x01b4 A[RETURN] */
-    /* JADX WARN: Code duplicated, block: B:119:0x01b5  */
-    /* JADX WARN: Code duplicated, block: B:122:0x01c0  */
-    /* JADX WARN: Code duplicated, block: B:125:0x01cd A[LOOP:0: B:120:0x01ba->B:125:0x01cd, LOOP_END] */
-    /* JADX WARN: Code duplicated, block: B:128:0x01d3  */
-    /* JADX WARN: Code duplicated, block: B:130:0x01f8  */
-    /* JADX WARN: Code duplicated, block: B:132:0x0204 A[ADDED_TO_REGION] */
-    /* JADX WARN: Code duplicated, block: B:139:0x021f  */
-    /* JADX WARN: Code duplicated, block: B:142:0x0224 A[ADDED_TO_REGION] */
-    /* JADX WARN: Code duplicated, block: B:149:0x01d0 A[SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:150:0x01d1 A[EDGE_INSN: B:150:0x01d1->B:127:0x01d1 BREAK  A[LOOP:0: B:120:0x01ba->B:125:0x01cd], SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:152:0x025d A[SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:153:? A[LOOP:1: B:97:0x0149->B:153:?, LOOP_END, SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:17:0x0046  */
-    /* JADX WARN: Code duplicated, block: B:22:0x005a  */
-    /* JADX WARN: Code duplicated, block: B:32:0x0074  */
-    /* JADX WARN: Code duplicated, block: B:50:0x00b1  */
-    /* JADX WARN: Code duplicated, block: B:51:0x00b3  */
-    /* JADX WARN: Code duplicated, block: B:96:0x0145  */
-    /* JADX WARN: Code duplicated, block: B:99:0x014f  */
     private final com.shilapi.xcertplay.media.CarPlayNowPlaying fpRestoreRollingSong(com.shilapi.xcertplay.media.CarPlayNowPlaying carPlayNowPlaying, boolean z) {
         java.lang.Long l;
         boolean z2;
@@ -1448,12 +1332,6 @@ public final class LyricTrackIdentity {
         return null;
     }
 
-    /* JADX WARN: Code duplicated, block: B:45:0x00cd  */
-    /* JADX WARN: Code duplicated, block: B:48:0x00da A[LOOP:2: B:43:0x00c7->B:48:0x00da, LOOP_END] */
-    /* JADX WARN: Code duplicated, block: B:51:0x00e0  */
-    /* JADX WARN: Code duplicated, block: B:53:0x00fa A[RETURN] */
-    /* JADX WARN: Code duplicated, block: B:60:0x00dd A[SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:61:0x00de A[EDGE_INSN: B:61:0x00de->B:50:0x00de BREAK  A[LOOP:2: B:43:0x00c7->B:48:0x00da], SYNTHETIC] */
     private final java.lang.String fpOpWithoutSongCredit(java.lang.String str, java.lang.String str2) {
         java.util.Iterator it;
         java.lang.String string;
@@ -1546,7 +1424,6 @@ public final class LyricTrackIdentity {
         return null;
     }
 
-    /* JADX INFO: compiled from: LyricTrackIdentity.kt */
     @kotlin.Metadata(d1 = {"\u0000\u0018\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010 \n\u0002\u0010\u000e\n\u0002\b\u0003\b\u0082\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003R\u0017\u0010\u0004\u001a\b\u0012\u0004\u0012\u00020\u00060\u0005¢\u0006\b\n\u0000\u001a\u0004\b\u0007\u0010\b¨\u0006\t"}, d2 = {"Lcom/shilapi/xcertplay/LyricTrackIdentity$Companion;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "CREDIT_SEPARATORS", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "getCREDIT_SEPARATORS", "()Ljava/util/List;", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static final class Companion {
         public /* synthetic */ Companion(kotlin.jvm.internal.DefaultConstructorMarker defaultConstructorMarker) {

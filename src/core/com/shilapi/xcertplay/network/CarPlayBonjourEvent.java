@@ -1,17 +1,14 @@
 package com.shilapi.xcertplay.network;
 
-/* JADX INFO: compiled from: CarPlayBonjour.kt */
 @kotlin.Metadata(d1 = {"\u0000\"\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\bv\u0018\u00002\u00020\u0001:\u0005\u0002\u0003\u0004\u0005\u0006\u0082\u0001\u0005\u0007\b\t\n\u000b¨\u0006\fÀ\u0006\u0003"}, d2 = {"Lcom/shilapi/xcertplay/network/CarPlayBonjourEvent;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Discovery", "Resolved", "Probed", "ProbeProgress", "ProbeFailed", "Lcom/shilapi/xcertplay/network/CarPlayBonjourEvent$Discovery;", "Lcom/shilapi/xcertplay/network/CarPlayBonjourEvent$ProbeFailed;", "Lcom/shilapi/xcertplay/network/CarPlayBonjourEvent$ProbeProgress;", "Lcom/shilapi/xcertplay/network/CarPlayBonjourEvent$Probed;", "Lcom/shilapi/xcertplay/network/CarPlayBonjourEvent$Resolved;", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public interface CarPlayBonjourEvent {
 
-    /* JADX INFO: compiled from: CarPlayBonjour.kt */
     @kotlin.Metadata(d1 = {"\u0000.\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\b\n\u0002\b\r\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\u0000\n\u0002\b\u0002\n\u0002\u0010\u000e\n\u0002\b\u0002\b\u0086\b\u0018\u00002\u00020\u0001:\u0001\u0019B#\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\b\b\u0002\u0010\u0004\u001a\u00020\u0005\u0012\b\b\u0002\u0010\u0006\u001a\u00020\u0005¢\u0006\u0004\b\u0007\u0010\bJ\t\u0010\u000e\u001a\u00020\u0003HÆ\u0003J\t\u0010\u000f\u001a\u00020\u0005HÆ\u0003J\t\u0010\u0010\u001a\u00020\u0005HÆ\u0003J'\u0010\u0011\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u00052\b\b\u0002\u0010\u0006\u001a\u00020\u0005HÆ\u0001J\u0013\u0010\u0012\u001a\u00020\u00132\b\u0010\u0014\u001a\u0004\u0018\u00010\u0015HÖ\u0003J\t\u0010\u0016\u001a\u00020\u0005HÖ\u0001J\t\u0010\u0017\u001a\u00020\u0018HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\t\u0010\nR\u0011\u0010\u0004\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\u000b\u0010\fR\u0011\u0010\u0006\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\r\u0010\f¨\u0006\u001a"}, d2 = {"Lcom/shilapi/xcertplay/network/CarPlayBonjourEvent$Discovery;", "Lcom/shilapi/xcertplay/network/CarPlayBonjourEvent;", "stage", "Lcom/shilapi/xcertplay/network/CarPlayBonjourEvent$Discovery$Stage;", "ipv4Count", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "ipv6Count", "<init>", "(Lcom/shilapi/xcertplay/network/CarPlayBonjourEvent$Discovery$Stage;II)V", "getStage", "()Lcom/shilapi/xcertplay/network/CarPlayBonjourEvent$Discovery$Stage;", "getIpv4Count", "()I", "getIpv6Count", "component1", "component2", "component3", "copy", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "hashCode", "toString", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Stage", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final /* data */ class Discovery implements com.shilapi.xcertplay.network.CarPlayBonjourEvent {
         private final int ipv4Count;
         private final int ipv6Count;
         private final com.shilapi.xcertplay.network.CarPlayBonjourEvent.Discovery.Stage stage;
 
-        /* JADX INFO: compiled from: CarPlayBonjour.kt */
         @kotlin.Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0010\u0010\n\u0002\b\u0006\b\u0086\u0081\u0002\u0018\u00002\b\u0012\u0004\u0012\u00020\u00000\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003j\u0002\b\u0004j\u0002\b\u0005j\u0002\b\u0006¨\u0006\u0007"}, d2 = {"Lcom/shilapi/xcertplay/network/CarPlayBonjourEvent$Discovery$Stage;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Ljava/lang/String;I)V", "ADDED", "NO_MATCHING_ADDRESS", "INVALID_PORT", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
         public enum Stage {
             ADDED,
@@ -38,17 +35,14 @@ public interface CarPlayBonjourEvent {
             return discovery.copy(stage, i, i2);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final com.shilapi.xcertplay.network.CarPlayBonjourEvent.Discovery.Stage getStage() {
             return this.stage;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final int getIpv4Count() {
             return this.ipv4Count;
         }
 
-        /* JADX INFO: renamed from: component3, reason: from getter */
         public final int getIpv6Count() {
             return this.ipv6Count;
         }
@@ -101,7 +95,6 @@ public interface CarPlayBonjourEvent {
         }
     }
 
-    /* JADX INFO: compiled from: CarPlayBonjour.kt */
     @kotlin.Metadata(d1 = {"\u0000*\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0007\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0000\b\u0086\b\u0018\u00002\u00020\u0001B\u000f\u0012\u0006\u0010\u0002\u001a\u00020\u0003¢\u0006\u0004\b\u0004\u0010\u0005J\t\u0010\b\u001a\u00020\u0003HÆ\u0003J\u0013\u0010\t\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u0003HÆ\u0001J\u0013\u0010\n\u001a\u00020\u000b2\b\u0010\f\u001a\u0004\u0018\u00010\rHÖ\u0003J\t\u0010\u000e\u001a\u00020\u000fHÖ\u0001J\t\u0010\u0010\u001a\u00020\u0011HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0006\u0010\u0007¨\u0006\u0012"}, d2 = {"Lcom/shilapi/xcertplay/network/CarPlayBonjourEvent$Resolved;", "Lcom/shilapi/xcertplay/network/CarPlayBonjourEvent;", "endpoint", "Lcom/shilapi/xcertplay/network/CarPlayBonjourEndpoint;", "<init>", "(Lcom/shilapi/xcertplay/network/CarPlayBonjourEndpoint;)V", "getEndpoint", "()Lcom/shilapi/xcertplay/network/CarPlayBonjourEndpoint;", "component1", "copy", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "hashCode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "toString", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final /* data */ class Resolved implements com.shilapi.xcertplay.network.CarPlayBonjourEvent {
         private final com.shilapi.xcertplay.network.CarPlayBonjourEndpoint endpoint;
@@ -113,7 +106,6 @@ public interface CarPlayBonjourEvent {
             return resolved.copy(carPlayBonjourEndpoint);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final com.shilapi.xcertplay.network.CarPlayBonjourEndpoint getEndpoint() {
             return this.endpoint;
         }
@@ -148,7 +140,6 @@ public interface CarPlayBonjourEvent {
         }
     }
 
-    /* JADX INFO: compiled from: CarPlayBonjour.kt */
     @kotlin.Metadata(d1 = {"\u00002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0010\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\u0000\n\u0002\b\u0003\b\u0086\b\u0018\u00002\u00020\u0001B+\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\b\u0010\u0006\u001a\u0004\u0018\u00010\u0007\u0012\b\u0010\b\u001a\u0004\u0018\u00010\t¢\u0006\u0004\b\n\u0010\u000bJ\t\u0010\u0014\u001a\u00020\u0003HÆ\u0003J\t\u0010\u0015\u001a\u00020\u0005HÆ\u0003J\u000b\u0010\u0016\u001a\u0004\u0018\u00010\u0007HÆ\u0003J\u000b\u0010\u0017\u001a\u0004\u0018\u00010\tHÆ\u0003J5\u0010\u0018\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u00052\n\b\u0002\u0010\u0006\u001a\u0004\u0018\u00010\u00072\n\b\u0002\u0010\b\u001a\u0004\u0018\u00010\tHÆ\u0001J\u0013\u0010\u0019\u001a\u00020\u001a2\b\u0010\u001b\u001a\u0004\u0018\u00010\u001cHÖ\u0003J\t\u0010\u001d\u001a\u00020\u0005HÖ\u0001J\t\u0010\u001e\u001a\u00020\u0007HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\f\u0010\rR\u0011\u0010\u0004\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\u000e\u0010\u000fR\u0013\u0010\u0006\u001a\u0004\u0018\u00010\u0007¢\u0006\b\n\u0000\u001a\u0004\b\u0010\u0010\u0011R\u0013\u0010\b\u001a\u0004\u0018\u00010\t¢\u0006\b\n\u0000\u001a\u0004\b\u0012\u0010\u0013¨\u0006\u001f"}, d2 = {"Lcom/shilapi/xcertplay/network/CarPlayBonjourEvent$Probed;", "Lcom/shilapi/xcertplay/network/CarPlayBonjourEvent;", "endpoint", "Lcom/shilapi/xcertplay/network/CarPlayBonjourEndpoint;", "attempts", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "statusLine", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.MapEmbedService.KEY_ERROR, "Ljava/io/IOException;", "<init>", "(Lcom/shilapi/xcertplay/network/CarPlayBonjourEndpoint;ILjava/lang/String;Ljava/io/IOException;)V", "getEndpoint", "()Lcom/shilapi/xcertplay/network/CarPlayBonjourEndpoint;", "getAttempts", "()I", "getStatusLine", "()Ljava/lang/String;", "getError", "()Ljava/io/IOException;", "component1", "component2", "component3", "component4", "copy", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "hashCode", "toString", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final /* data */ class Probed implements com.shilapi.xcertplay.network.CarPlayBonjourEvent {
         private final int attempts;
@@ -172,22 +163,18 @@ public interface CarPlayBonjourEvent {
             return probed.copy(carPlayBonjourEndpoint, i, str, iOException);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final com.shilapi.xcertplay.network.CarPlayBonjourEndpoint getEndpoint() {
             return this.endpoint;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final int getAttempts() {
             return this.attempts;
         }
 
-        /* JADX INFO: renamed from: component3, reason: from getter */
         public final java.lang.String getStatusLine() {
             return this.statusLine;
         }
 
-        /* JADX INFO: renamed from: component4, reason: from getter */
         public final java.io.IOException getError() {
             return this.error;
         }
@@ -245,14 +232,12 @@ public interface CarPlayBonjourEvent {
         }
     }
 
-    /* JADX INFO: compiled from: CarPlayBonjour.kt */
     @kotlin.Metadata(d1 = {"\u0000.\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000b\n\u0002\b\u000e\n\u0002\u0010\u0000\n\u0002\b\u0002\n\u0002\u0010\u000e\n\u0002\b\u0002\b\u0086\b\u0018\u00002\u00020\u0001:\u0001\u001aB\u001f\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\u0006\u0010\u0006\u001a\u00020\u0007¢\u0006\u0004\b\b\u0010\tJ\t\u0010\u0010\u001a\u00020\u0003HÆ\u0003J\t\u0010\u0011\u001a\u00020\u0005HÆ\u0003J\t\u0010\u0012\u001a\u00020\u0007HÆ\u0003J'\u0010\u0013\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u00052\b\b\u0002\u0010\u0006\u001a\u00020\u0007HÆ\u0001J\u0013\u0010\u0014\u001a\u00020\u00072\b\u0010\u0015\u001a\u0004\u0018\u00010\u0016HÖ\u0003J\t\u0010\u0017\u001a\u00020\u0005HÖ\u0001J\t\u0010\u0018\u001a\u00020\u0019HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\n\u0010\u000bR\u0011\u0010\u0004\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\f\u0010\rR\u0011\u0010\u0006\u001a\u00020\u0007¢\u0006\b\n\u0000\u001a\u0004\b\u000e\u0010\u000f¨\u0006\u001b"}, d2 = {"Lcom/shilapi/xcertplay/network/CarPlayBonjourEvent$ProbeProgress;", "Lcom/shilapi/xcertplay/network/CarPlayBonjourEvent;", "stage", "Lcom/shilapi/xcertplay/network/CarPlayBonjourEvent$ProbeProgress$Stage;", "attempt", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "ipv6", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Lcom/shilapi/xcertplay/network/CarPlayBonjourEvent$ProbeProgress$Stage;IZ)V", "getStage", "()Lcom/shilapi/xcertplay/network/CarPlayBonjourEvent$ProbeProgress$Stage;", "getAttempt", "()I", "getIpv6", "()Z", "component1", "component2", "component3", "copy", "equals", "other", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "hashCode", "toString", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Stage", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final /* data */ class ProbeProgress implements com.shilapi.xcertplay.network.CarPlayBonjourEvent {
         private final int attempt;
         private final boolean ipv6;
         private final com.shilapi.xcertplay.network.CarPlayBonjourEvent.ProbeProgress.Stage stage;
 
-        /* JADX INFO: compiled from: CarPlayBonjour.kt */
         @kotlin.Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0010\u0010\n\u0002\b\u0006\b\u0086\u0081\u0002\u0018\u00002\b\u0012\u0004\u0012\u00020\u00000\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003j\u0002\b\u0004j\u0002\b\u0005j\u0002\b\u0006¨\u0006\u0007"}, d2 = {"Lcom/shilapi/xcertplay/network/CarPlayBonjourEvent$ProbeProgress$Stage;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Ljava/lang/String;I)V", "CONNECTING", "TCP_CONNECTED", "REQUEST_SENT", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
         public enum Stage {
             CONNECTING,
@@ -279,17 +264,14 @@ public interface CarPlayBonjourEvent {
             return probeProgress.copy(stage, i, z);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final com.shilapi.xcertplay.network.CarPlayBonjourEvent.ProbeProgress.Stage getStage() {
             return this.stage;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final int getAttempt() {
             return this.attempt;
         }
 
-        /* JADX INFO: renamed from: component3, reason: from getter */
         public final boolean getIpv6() {
             return this.ipv6;
         }
@@ -338,7 +320,6 @@ public interface CarPlayBonjourEvent {
         }
     }
 
-    /* JADX INFO: compiled from: CarPlayBonjour.kt */
     @kotlin.Metadata(d1 = {"\u00002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0018\u0002\n\u0002\b\r\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\u0000\n\u0002\b\u0002\n\u0002\u0010\u000e\n\u0000\b\u0086\b\u0018\u00002\u00020\u0001B\u001f\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\u0006\u0010\u0006\u001a\u00020\u0007¢\u0006\u0004\b\b\u0010\tJ\t\u0010\u0010\u001a\u00020\u0003HÆ\u0003J\t\u0010\u0011\u001a\u00020\u0005HÆ\u0003J\t\u0010\u0012\u001a\u00020\u0007HÆ\u0003J'\u0010\u0013\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u00052\b\b\u0002\u0010\u0006\u001a\u00020\u0007HÆ\u0001J\u0013\u0010\u0014\u001a\u00020\u00152\b\u0010\u0016\u001a\u0004\u0018\u00010\u0017HÖ\u0003J\t\u0010\u0018\u001a\u00020\u0005HÖ\u0001J\t\u0010\u0019\u001a\u00020\u001aHÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\n\u0010\u000bR\u0011\u0010\u0004\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\f\u0010\rR\u0011\u0010\u0006\u001a\u00020\u0007¢\u0006\b\n\u0000\u001a\u0004\b\u000e\u0010\u000f¨\u0006\u001b"}, d2 = {"Lcom/shilapi/xcertplay/network/CarPlayBonjourEvent$ProbeFailed;", "Lcom/shilapi/xcertplay/network/CarPlayBonjourEvent;", "stage", "Lcom/shilapi/xcertplay/network/CarPlayBonjourEvent$ProbeProgress$Stage;", "attempt", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.MapEmbedService.KEY_ERROR, "Ljava/io/IOException;", "<init>", "(Lcom/shilapi/xcertplay/network/CarPlayBonjourEvent$ProbeProgress$Stage;ILjava/io/IOException;)V", "getStage", "()Lcom/shilapi/xcertplay/network/CarPlayBonjourEvent$ProbeProgress$Stage;", "getAttempt", "()I", "getError", "()Ljava/io/IOException;", "component1", "component2", "component3", "copy", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "hashCode", "toString", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final /* data */ class ProbeFailed implements com.shilapi.xcertplay.network.CarPlayBonjourEvent {
         private final int attempt;
@@ -358,17 +339,14 @@ public interface CarPlayBonjourEvent {
             return probeFailed.copy(stage, i, iOException);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final com.shilapi.xcertplay.network.CarPlayBonjourEvent.ProbeProgress.Stage getStage() {
             return this.stage;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final int getAttempt() {
             return this.attempt;
         }
 
-        /* JADX INFO: renamed from: component3, reason: from getter */
         public final java.io.IOException getError() {
             return this.error;
         }

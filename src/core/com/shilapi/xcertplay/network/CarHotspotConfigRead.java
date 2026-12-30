@@ -1,11 +1,9 @@
 package com.shilapi.xcertplay.network;
 
-/* JADX INFO: compiled from: CarHotspotConfigRead.kt */
 @kotlin.Metadata(d1 = {"\u0000`\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u000e\n\u0002\u0010\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0006\bÆ\u0002\u0018\u00002\u00020\u0001:\u0002()B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J6\u0010\u0004\u001a\u00020\u00052\u0006\u0010\u0006\u001a\u00020\u00072\b\b\u0002\u0010\b\u001a\u00020\t2\b\b\u0002\u0010\n\u001a\u00020\u000b2\u0012\u0010\f\u001a\u000e\u0012\u0004\u0012\u00020\u000e\u0012\u0004\u0012\u00020\u000f0\rJ$\u0010\u0010\u001a\u00020\u00052\u0006\u0010\u0006\u001a\u00020\u00072\u0012\u0010\f\u001a\u000e\u0012\u0004\u0012\u00020\u000e\u0012\u0004\u0012\u00020\u000f0\rH\u0002J1\u0010\u0011\u001a\u00020\u00052\u000e\u0010\u0004\u001a\n\u0012\u0006\u0012\u0004\u0018\u00010\u00130\u00122\u0012\u0010\f\u001a\u000e\u0012\u0004\u0012\u00020\u000e\u0012\u0004\u0012\u00020\u000f0\rH\u0000¢\u0006\u0002\b\u0014J9\u0010\u0015\u001a\u00020\u00052\u0006\u0010\u0016\u001a\u00020\u00172\u0006\u0010\u0018\u001a\u00020\u000e2\u0006\u0010\n\u001a\u00020\u000b2\u0012\u0010\f\u001a\u000e\u0012\u0004\u0012\u00020\u000e\u0012\u0004\u0012\u00020\u000f0\rH\u0000¢\u0006\u0002\b\u0019JM\u0010\u001a\u001a\u00020\u00052\u001a\u0010\u001b\u001a\u0016\u0012\u0004\u0012\u00020\u000e\u0012\u0004\u0012\u00020\t\u0012\u0006\u0012\u0004\u0018\u00010\u000e0\u001c2\u0006\u0010\u0018\u001a\u00020\u000e2\u0006\u0010\u001d\u001a\u00020\t2\u0012\u0010\f\u001a\u000e\u0012\u0004\u0012\u00020\u000e\u0012\u0004\u0012\u00020\u000f0\rH\u0000¢\u0006\u0002\b\u001eJ\u0017\u0010\u001f\u001a\u0004\u0018\u00010 2\u0006\u0010!\u001a\u00020\tH\u0000¢\u0006\u0002\b\"J:\u0010#\u001a\u0004\u0018\u00010$2\b\u0010%\u001a\u0004\u0018\u00010\u000e2\u0006\u0010&\u001a\u00020\u000e2\b\u0010'\u001a\u0004\u0018\u00010 2\u0012\u0010\f\u001a\u000e\u0012\u0004\u0012\u00020\u000e\u0012\u0004\u0012\u00020\u000f0\rH\u0002¨\u0006*"}, d2 = {"Lcom/shilapi/xcertplay/network/CarHotspotConfigRead;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "read", "Lcom/shilapi/xcertplay/network/CarHotspotConfigRead$Outcome;", "context", "Landroid/content/Context;", "sdk", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "mayAsk", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "log", "Lkotlin/Function1;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "readWithApp", "readApp", "Lkotlin/Function0;", "Landroid/net/wifi/WifiConfiguration;", "readApp$shared", "readWithAdb", "adb", "Lcom/shilapi/xcertplay/adb/LocalAdb;", "apk", "readWithAdb$shared", "readAdb", "shell", "Lkotlin/Function2;", "timeoutMillis", "readAdb$shared", "securityOf", "Lcom/shilapi/xcertplay/orchestration/ManualHotspotSecurity;", "securityType", "securityOf$shared", "savedCredentials", "Lcom/shilapi/xcertplay/network/CarHotspotSavedCredentials;", "ssid", "passphrase", "security", "Reason", "Outcome", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class CarHotspotConfigRead {
     public static final com.shilapi.xcertplay.network.CarHotspotConfigRead INSTANCE = new com.shilapi.xcertplay.network.CarHotspotConfigRead();
 
-    /* JADX INFO: compiled from: CarHotspotConfigRead.kt */
     @kotlin.Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0010\u0010\n\u0002\b\u0006\b\u0086\u0081\u0002\u0018\u00002\b\u0012\u0004\u0012\u00020\u00000\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003j\u0002\b\u0004j\u0002\b\u0005j\u0002\b\u0006¨\u0006\u0007"}, d2 = {"Lcom/shilapi/xcertplay/network/CarHotspotConfigRead$Reason;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Ljava/lang/String;I)V", "UNSUPPORTED_SDK", "ADB_UNAVAILABLE", "UNAVAILABLE", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public enum Reason {
         UNSUPPORTED_SDK,
@@ -19,7 +17,6 @@ public final class CarHotspotConfigRead {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean readWithAdb$lambda$2() {
         return false;
     }
@@ -27,7 +24,6 @@ public final class CarHotspotConfigRead {
     private CarHotspotConfigRead() {
     }
 
-    /* JADX INFO: compiled from: CarHotspotConfigRead.kt */
     @kotlin.Metadata(d1 = {"\u00002\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\r\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0000\b\u0086\b\u0018\u00002\u00020\u0001B+\u0012\n\b\u0002\u0010\u0002\u001a\u0004\u0018\u00010\u0003\u0012\n\b\u0002\u0010\u0004\u001a\u0004\u0018\u00010\u0005\u0012\n\b\u0002\u0010\u0006\u001a\u0004\u0018\u00010\u0007¢\u0006\u0004\b\b\u0010\tJ\u000b\u0010\u0010\u001a\u0004\u0018\u00010\u0003HÆ\u0003J\u000b\u0010\u0011\u001a\u0004\u0018\u00010\u0005HÆ\u0003J\u000b\u0010\u0012\u001a\u0004\u0018\u00010\u0007HÆ\u0003J-\u0010\u0013\u001a\u00020\u00002\n\b\u0002\u0010\u0002\u001a\u0004\u0018\u00010\u00032\n\b\u0002\u0010\u0004\u001a\u0004\u0018\u00010\u00052\n\b\u0002\u0010\u0006\u001a\u0004\u0018\u00010\u0007HÆ\u0001J\u0013\u0010\u0014\u001a\u00020\u00152\b\u0010\u0016\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010\u0017\u001a\u00020\u0018HÖ\u0001J\t\u0010\u0019\u001a\u00020\u001aHÖ\u0001R\u0013\u0010\u0002\u001a\u0004\u0018\u00010\u0003¢\u0006\b\n\u0000\u001a\u0004\b\n\u0010\u000bR\u0013\u0010\u0004\u001a\u0004\u0018\u00010\u0005¢\u0006\b\n\u0000\u001a\u0004\b\f\u0010\rR\u0013\u0010\u0006\u001a\u0004\u0018\u00010\u0007¢\u0006\b\n\u0000\u001a\u0004\b\u000e\u0010\u000f¨\u0006\u001b"}, d2 = {"Lcom/shilapi/xcertplay/network/CarHotspotConfigRead$Outcome;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "credentials", "Lcom/shilapi/xcertplay/network/CarHotspotSavedCredentials;", "reason", "Lcom/shilapi/xcertplay/network/CarHotspotConfigRead$Reason;", "access", "Lcom/shilapi/xcertplay/adb/LocalAdb$Access;", "<init>", "(Lcom/shilapi/xcertplay/network/CarHotspotSavedCredentials;Lcom/shilapi/xcertplay/network/CarHotspotConfigRead$Reason;Lcom/shilapi/xcertplay/adb/LocalAdb$Access;)V", "getCredentials", "()Lcom/shilapi/xcertplay/network/CarHotspotSavedCredentials;", "getReason", "()Lcom/shilapi/xcertplay/network/CarHotspotConfigRead$Reason;", "getAccess", "()Lcom/shilapi/xcertplay/adb/LocalAdb$Access;", "component1", "component2", "component3", "copy", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", "hashCode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "toString", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final /* data */ class Outcome {
         private final com.shilapi.xcertplay.adb.LocalAdb.Access access;
@@ -51,17 +47,14 @@ public final class CarHotspotConfigRead {
             return outcome.copy(carHotspotSavedCredentials, reason, access);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final com.shilapi.xcertplay.network.CarHotspotSavedCredentials getCredentials() {
             return this.credentials;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final com.shilapi.xcertplay.network.CarHotspotConfigRead.Reason getReason() {
             return this.reason;
         }
 
-        /* JADX INFO: renamed from: component3, reason: from getter */
         public final com.shilapi.xcertplay.adb.LocalAdb.Access getAccess() {
             return this.access;
         }
@@ -155,7 +148,6 @@ public final class CarHotspotConfigRead {
         }, function1);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final android.net.wifi.WifiConfiguration readWithApp$lambda$1(java.lang.Class cls, android.net.wifi.WifiManager wifiManager) throws java.lang.IllegalAccessException, java.lang.reflect.InvocationTargetException {
         java.lang.Object objInvoke = cls.getMethod("getWifiApConfiguration", null).invoke(wifiManager, null);
         if (objInvoke instanceof android.net.wifi.WifiConfiguration) {
@@ -219,13 +211,11 @@ public final class CarHotspotConfigRead {
         return outcome2;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit readWithAdb$lambda$3(com.shilapi.xcertplay.adb.LocalAdb localAdb) {
         localAdb.fpAbortQueuedOperations();
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean readWithAdb$lambda$5(com.shilapi.xcertplay.adb.LocalAdb localAdb, long j, boolean z, java.util.concurrent.atomic.AtomicReference atomicReference, java.lang.String str, kotlin.jvm.functions.Function1 function1) {
         com.shilapi.xcertplay.adb.LocalAdb localAdb2 = localAdb;
         try {

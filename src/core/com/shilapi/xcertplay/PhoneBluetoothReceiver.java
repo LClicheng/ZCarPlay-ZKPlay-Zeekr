@@ -1,10 +1,8 @@
 package com.shilapi.xcertplay;
 
-/* JADX INFO: compiled from: PhoneBluetoothReceiver.kt */
 @kotlin.Metadata(d1 = {"\u0000 \n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\u0018\u0000 \n2\u00020\u0001:\u0001\nB\u0007¢\u0006\u0004\b\u0002\u0010\u0003J\u0018\u0010\u0004\u001a\u00020\u00052\u0006\u0010\u0006\u001a\u00020\u00072\u0006\u0010\b\u001a\u00020\tH\u0016¨\u0006\u000b"}, d2 = {"Lcom/shilapi/xcertplay/PhoneBluetoothReceiver;", "Landroid/content/BroadcastReceiver;", "<init>", "()V", "onReceive", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "context", "Landroid/content/Context;", "intent", "Landroid/content/Intent;", "Companion", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class PhoneBluetoothReceiver extends android.content.BroadcastReceiver {
 
-    /* JADX INFO: renamed from: Companion, reason: from kotlin metadata */
     public static final com.shilapi.xcertplay.PhoneBluetoothReceiver.Companion INSTANCE = new com.shilapi.xcertplay.PhoneBluetoothReceiver.Companion(null);
     public static final java.lang.String EXTRA_AUTO_CONNECT = "com.shihab.diplay.AUTO_CONNECT_SELECTED_PHONE";
     private static final java.lang.String launchToken;
@@ -72,7 +70,6 @@ public final class PhoneBluetoothReceiver extends android.content.BroadcastRecei
         }
     }
 
-    /* JADX INFO: compiled from: PhoneBluetoothReceiver.kt */
     @kotlin.Metadata(d1 = {"\u0000\u0014\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0002\b\u0004\b\u0086\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003R\u000e\u0010\u0004\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u0014\u0010\u0006\u001a\u00020\u0005X\u0080\u0004¢\u0006\b\n\u0000\u001a\u0004\b\u0007\u0010\b¨\u0006\t"}, d2 = {"Lcom/shilapi/xcertplay/PhoneBluetoothReceiver$Companion;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "EXTRA_AUTO_CONNECT", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "launchToken", "getLaunchToken$common", "()Ljava/lang/String;", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final class Companion {
         public /* synthetic */ Companion(kotlin.jvm.internal.DefaultConstructorMarker defaultConstructorMarker) {

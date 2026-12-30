@@ -79,7 +79,6 @@ import kotlin.jvm.internal.Ref;
 import kotlin.ranges.RangesKt;
 import kotlin.text.StringsKt;
 
-/* JADX INFO: compiled from: CinemaSessionController.kt */
 @Metadata(d1 = {"\u0000õ\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0002\b\u0004\n\u0002\u0010\t\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\b\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0006\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0010\u0007\n\u0002\b\u0004\n\u0002\u0010\u0000\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\t\n\u0002\u0010#\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\t\n\u0002\u0018\u0002\n\u0000\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\r\n\u0002\u0018\u0002\n\u0002\b7\n\u0002\u0018\u0002\n\u0002\b\u0017\n\u0002\u0010 \n\u0002\u0018\u0002\n\u0002\b(\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\u0012\n\u0002\b\u001c\n\u0002\u0018\u0002\n\u0002\b\u001d\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0010$\n\u0002\b\u0007*\u0001\u007f\bÀ\u0002\u0018\u00002\u00020\u00012\u00020\u0002B\t\b\u0002¢\u0006\u0004\b\u0003\u0010\u0004J\u0016\u0010\u0012\u001a\u00020\u00132\f\u0010\u0014\u001a\b\u0012\u0004\u0012\u00020\u00130\u0015H\u0002J\u0016\u0010\u0016\u001a\u00020\u00132\f\u0010\u0014\u001a\b\u0012\u0004\u0012\u00020\u00130\u0015H\u0002J\u0018\u0010\u0017\u001a\u00020\u00132\u0006\u0010\u0018\u001a\u00020\u00192\u0006\u0010\u001a\u001a\u00020\u000bH\u0002J\u0010\u0010\u001b\u001a\u00020\u00132\u0006\u0010\u0018\u001a\u00020\u0019H\u0002J\u0010\u0010,\u001a\u00020\u00132\u0006\u0010-\u001a\u00020\u0006H\u0002J\b\u0010V\u001a\u0004\u0018\u00010QJ\b\u0010|\u001a\u00020}H\u0002J\t\u0010\u0083\u0001\u001a\u00020\u0013H\u0002J\u001c\u0010\u0084\u0001\u001a\u00020\u00132\u0007\u0010\u0085\u0001\u001a\u0002002\n\u0010\u0086\u0001\u001a\u0005\u0018\u00010\u0082\u0001J\u0007\u0010\u0087\u0001\u001a\u00020\u0013J\u0010\u0010\u0088\u0001\u001a\u00020\u00132\u0007\u0010\u0089\u0001\u001a\u00020eJ\u0010\u0010\u008a\u0001\u001a\u00020\u00132\u0007\u0010\u0089\u0001\u001a\u00020eJ\t\u0010\u008b\u0001\u001a\u00020\u0013H\u0002J\u0018\u0010\u008c\u0001\u001a\u0004\u0018\u00010e2\u000b\b\u0002\u0010\u008d\u0001\u001a\u0004\u0018\u00010eH\u0002J\u0013\u0010\u008e\u0001\u001a\u00020\u00132\b\u0010\u008f\u0001\u001a\u00030\u0090\u0001H\u0002J\t\u0010\u0091\u0001\u001a\u00020\u0013H\u0002J\"\u0010\u0092\u0001\u001a\b\u0012\u0004\u0012\u00020\u00130\u00152\u0013\u0010\u0093\u0001\u001a\u000e\u0012\u0004\u0012\u00020\u001f\u0012\u0004\u0012\u00020\u00130\u001eJ\u0007\u0010\u0094\u0001\u001a\u000202J\u0007\u0010\u0095\u0001\u001a\u000202J\u0014\u0010\u0096\u0001\u001a\u0002022\u000b\b\u0002\u0010\u0097\u0001\u001a\u0004\u0018\u00010eJ'\u0010\u0098\u0001\u001a\u0002022\u000b\b\u0002\u0010\u0099\u0001\u001a\u0004\u0018\u00010+2\u000b\b\u0002\u0010\u0097\u0001\u001a\u0004\u0018\u00010e¢\u0006\u0003\u0010\u009a\u0001J\u0010\u0010\u009b\u0001\u001a\u0002022\u0007\u0010\u009c\u0001\u001a\u00020+J\u0019\u0010\u009d\u0001\u001a\u00020\u00132\u0007\u0010\u0089\u0001\u001a\u00020e2\u0007\u0010\u009e\u0001\u001a\u00020+J\u0010\u0010\u009f\u0001\u001a\u00020\u00132\u0007\u0010\u009c\u0001\u001a\u00020+J\u0012\u0010 \u0001\u001a\u00020\u00132\t\b\u0002\u0010¡\u0001\u001a\u000202J\t\u0010¢\u0001\u001a\u00020\u0013H\u0002J\u001d\u0010£\u0001\u001a\u00020\u00132\u0007\u0010¤\u0001\u001a\u00020+2\t\u0010\u0097\u0001\u001a\u0004\u0018\u00010eH\u0002J\u001a\u0010¥\u0001\u001a\u0002022\u000f\u0010¦\u0001\u001a\n\u0012\u0004\u0012\u00020e\u0018\u00010dH\u0002J\u001d\u0010§\u0001\u001a\u0002022\u0007\u0010¤\u0001\u001a\u00020+2\t\u0010¨\u0001\u001a\u0004\u0018\u00010eH\u0002J\u001f\u0010©\u0001\u001a\u00020\u00132\u0007\u0010ª\u0001\u001a\u00020_2\r\u0010«\u0001\u001a\b\u0012\u0004\u0012\u0002020\u0015J\u0010\u0010¬\u0001\u001a\u00020\u00132\u0007\u0010ª\u0001\u001a\u00020_J\u0010\u0010\u00ad\u0001\u001a\u0002022\u0007\u0010®\u0001\u001a\u00020\u000bJ\u0010\u0010¯\u0001\u001a\u00020\u00132\u0007\u0010\u0089\u0001\u001a\u00020eJ\u0010\u0010°\u0001\u001a\u00020\u00132\u0007\u0010\u0089\u0001\u001a\u00020eJ\u001b\u0010±\u0001\u001a\u00020\u00132\u0007\u0010®\u0001\u001a\u00020\u000b2\u0007\u0010²\u0001\u001a\u000202H\u0002J\u0012\u0010³\u0001\u001a\u00020\u00132\u0007\u0010´\u0001\u001a\u00020\u000bH\u0002J\u0010\u0010µ\u0001\u001a\u00020\u00132\u0007\u0010ª\u0001\u001a\u00020_J\u0010\u0010¶\u0001\u001a\u00020\u00132\u0007\u0010¤\u0001\u001a\u00020+J\u0010\u0010·\u0001\u001a\u00020\u00132\u0007\u0010\u0089\u0001\u001a\u00020eJ\u0007\u0010¸\u0001\u001a\u00020\u0013J\u0010\u0010¹\u0001\u001a\u00020\u00132\u0007\u0010º\u0001\u001a\u000202J\u0010\u0010»\u0001\u001a\u0002022\u0007\u0010¤\u0001\u001a\u00020+J\u0012\u0010¼\u0001\u001a\u00020\u00132\t\u0010½\u0001\u001a\u0004\u0018\u00010LJ\u001d\u0010¾\u0001\u001a\u00020\u00132\t\u0010¿\u0001\u001a\u0004\u0018\u00010N2\t\b\u0002\u0010À\u0001\u001a\u000202J\u001d\u0010Á\u0001\u001a\u00020\u00132\t\u0010Â\u0001\u001a\u0004\u0018\u00010J2\t\b\u0002\u0010À\u0001\u001a\u000202J\u001d\u0010Ã\u0001\u001a\u00020\u00132\t\u0010¿\u0001\u001a\u0004\u0018\u00010N2\t\u0010Â\u0001\u001a\u0004\u0018\u00010JJ\u0007\u0010Ä\u0001\u001a\u00020+J\u0010\u0010Å\u0001\u001a\u00020\u00132\u0007\u0010Æ\u0001\u001a\u00020+J\b\u0010Ç\u0001\u001a\u00030È\u0001J\u0010\u0010É\u0001\u001a\u00020\u00132\u0007\u0010Ê\u0001\u001a\u00020+J\u0007\u0010Ë\u0001\u001a\u00020\u0013J\u0007\u0010Ì\u0001\u001a\u000202J\u0007\u0010Í\u0001\u001a\u00020\u0013J\t\u0010Î\u0001\u001a\u00020\u0013H\u0002J\u0012\u0010Ï\u0001\u001a\u00020\u00132\u0007\u0010Ð\u0001\u001a\u000202H\u0002J\u0013\u0010Ñ\u0001\u001a\u00020\u00132\b\u0010\u008f\u0001\u001a\u00030\u0090\u0001H\u0002J\t\u0010Ò\u0001\u001a\u00020\u0013H\u0002J\t\u0010Ó\u0001\u001a\u00020\u0013H\u0002J\u0007\u0010Ô\u0001\u001a\u00020\u0013J\t\u0010Õ\u0001\u001a\u00020\u0013H\u0002J\u0007\u0010Ö\u0001\u001a\u00020\u0013J\u0010\u0010×\u0001\u001a\u00020\u00062\u0007\u0010Ø\u0001\u001a\u00020\u0006J\u0010\u0010Ù\u0001\u001a\u00020\u00132\u0007\u0010Ú\u0001\u001a\u000202J\u0010\u0010Û\u0001\u001a\u00020\u00132\u0007\u0010Ú\u0001\u001a\u000202J\t\u0010Ü\u0001\u001a\u00020\u0013H\u0002J\u0010\u0010Ý\u0001\u001a\u00020\u00132\u0007\u0010Ú\u0001\u001a\u000202J\u0007\u0010Þ\u0001\u001a\u00020\u0013J\u0019\u0010ß\u0001\u001a\n\u0012\u0005\u0012\u00030á\u00010à\u00012\b\u0010â\u0001\u001a\u00030\u0090\u0001J\u001a\u0010ã\u0001\u001a\u00020+2\b\u0010â\u0001\u001a\u00030\u0090\u00012\u0007\u0010ä\u0001\u001a\u00020+J)\u0010å\u0001\u001a\u0004\u0018\u00010+2\u000f\u0010æ\u0001\u001a\n\u0012\u0005\u0012\u00030á\u00010à\u00012\u0007\u0010ç\u0001\u001a\u00020+¢\u0006\u0003\u0010è\u0001J\u0019\u0010é\u0001\u001a\u0004\u0018\u00010+2\b\u0010â\u0001\u001a\u00030\u0090\u0001¢\u0006\u0003\u0010ê\u0001J(\u0010ë\u0001\u001a\u0002022\u0007\u0010¤\u0001\u001a\u00020+2\u000b\b\u0002\u0010\u0097\u0001\u001a\u0004\u0018\u00010e2\t\b\u0002\u0010ì\u0001\u001a\u000202J\u0014\u0010í\u0001\u001a\u0002022\u000b\b\u0002\u0010\u0097\u0001\u001a\u0004\u0018\u00010eJ\"\u0010î\u0001\u001a\u0002022\u0007\u0010ï\u0001\u001a\u00020Q2\u0010\b\u0002\u0010ð\u0001\u001a\t\u0012\u0004\u0012\u00020Q0à\u0001J \u0010ñ\u0001\u001a\u00020\u00132\u0007\u0010ò\u0001\u001a\u00020Q2\u000e\u0010ð\u0001\u001a\t\u0012\u0004\u0012\u00020Q0à\u0001J\u0012\u0010ó\u0001\u001a\u0002022\u0007\u0010ô\u0001\u001a\u00020FH\u0002J\u0007\u0010õ\u0001\u001a\u00020\u0013J\u0010\u0010ö\u0001\u001a\u00020\u00132\u0007\u0010¤\u0001\u001a\u00020+J\u000f\u0010÷\u0001\u001a\u000202H\u0000¢\u0006\u0003\bø\u0001J\u0007\u0010ù\u0001\u001a\u00020\u0013J\u0007\u0010ú\u0001\u001a\u00020\u0013J\u0010\u0010û\u0001\u001a\u00020\u00132\u0007\u0010ü\u0001\u001a\u00020\u000bJ\u0010\u0010ý\u0001\u001a\u00020\u00132\u0007\u0010þ\u0001\u001a\u00020\u000bJ\u001b\u0010ÿ\u0001\u001a\u0002022\u0007\u0010\u0080\u0002\u001a\u00020Z2\t\b\u0002\u0010\u0081\u0002\u001a\u000202J\u0007\u0010\u0082\u0002\u001a\u00020ZJ\u0007\u0010\u0083\u0002\u001a\u00020\u0013J\t\u0010\u0084\u0002\u001a\u00020\u0013H\u0002J\u0012\u0010\u0085\u0002\u001a\u00020\u00132\u0007\u0010\u0086\u0002\u001a\u00020\u0006H\u0016J\u001c\u0010\u0088\u0002\u001a\u00020\u00132\u0007\u0010®\u0001\u001a\u00020\u000b2\b\u0010\u0089\u0002\u001a\u00030\u008a\u0002H\u0016J7\u0010\u008b\u0002\u001a\u00020\u00132\u0007\u0010®\u0001\u001a\u00020\u000b2\b\u0010\u008c\u0002\u001a\u00030\u008d\u00022\u0007\u0010\u008e\u0002\u001a\u00020+2\u0007\u0010\u008f\u0002\u001a\u00020\u000b2\u0007\u0010\u0090\u0002\u001a\u000202H\u0016J7\u0010\u0091\u0002\u001a\u00020\u00132\u0007\u0010®\u0001\u001a\u00020\u000b2\b\u0010\u008c\u0002\u001a\u00030\u008d\u00022\u0007\u0010\u0092\u0002\u001a\u00020+2\u0007\u0010\u008e\u0002\u001a\u00020+2\u0007\u0010\u0093\u0002\u001a\u00020+H\u0016J\u001b\u0010\u0094\u0002\u001a\u00020\u00132\u0007\u0010\u0095\u0002\u001a\u00020\u00062\u0007\u0010´\u0001\u001a\u00020\u000bH\u0016J\u0013\u0010\u0096\u0002\u001a\u00020\u00132\b\u0010\u0089\u0002\u001a\u00030\u008a\u0002H\u0016J.\u0010\u0097\u0002\u001a\u00020\u00132\b\u0010\u0098\u0002\u001a\u00030\u008d\u00022\u0007\u0010\u0099\u0002\u001a\u00020+2\u0007\u0010\u009a\u0002\u001a\u00020\u000b2\u0007\u0010\u009b\u0002\u001a\u000202H\u0016J.\u0010\u009c\u0002\u001a\u00020\u00132\b\u0010\u009d\u0002\u001a\u00030\u008d\u00022\u0007\u0010\u009e\u0002\u001a\u00020+2\u0007\u0010\u0099\u0002\u001a\u00020+2\u0007\u0010\u009f\u0002\u001a\u00020+H\u0016J7\u0010 \u0002\u001a\u00020\u00132\u0007\u0010®\u0001\u001a\u00020\u000b2\b\u0010\u009d\u0002\u001a\u00030\u008d\u00022\u0007\u0010\u009e\u0002\u001a\u00020+2\u0007\u0010\u0099\u0002\u001a\u00020+2\u0007\u0010\u009f\u0002\u001a\u00020+H\u0002J\u0012\u0010¡\u0002\u001a\u00020\u00132\u0007\u0010´\u0001\u001a\u00020\u000bH\u0016J\u001a\u0010¢\u0002\u001a\u00020\u00132\u0006\u0010-\u001a\u00020\u00062\u0007\u0010£\u0002\u001a\u00020HH\u0016J\u0012\u0010¤\u0002\u001a\u00020\u00132\u0007\u0010¥\u0002\u001a\u00020HH\u0016J\u0012\u0010¦\u0002\u001a\u00020\u00132\u0007\u0010§\u0002\u001a\u00020HH\u0016J\t\u0010¨\u0002\u001a\u00020\u0013H\u0016J\u001c\u0010©\u0002\u001a\u0015\u0012\u0004\u0012\u00020H\u0012\u0004\u0012\u00020H\u0012\u0004\u0012\u00020H0ª\u0002H\u0016J\u0013\u0010«\u0002\u001a\u00020\u00132\b\u0010¬\u0002\u001a\u00030\u008d\u0002H\u0016J$\u0010\u00ad\u0002\u001a\u00020\u00132\u0007\u0010®\u0002\u001a\u00020\u00062\u0007\u0010¯\u0002\u001a\u00020\u00062\u0007\u0010°\u0002\u001a\u000202H\u0016J\t\u0010±\u0002\u001a\u00020\u0013H\u0016J\u001a\u0010²\u0002\u001a\u00020\u00132\t\u0010\u0080\u0002\u001a\u0004\u0018\u00010ZH\u0016¢\u0006\u0003\u0010³\u0002J\t\u0010´\u0002\u001a\u00020\u0013H\u0016J\t\u0010µ\u0002\u001a\u00020\u0013H\u0016J\u0012\u0010¶\u0002\u001a\u00020\u00132\u0007\u0010·\u0002\u001a\u00020\u000bH\u0016J\u0012\u0010¸\u0002\u001a\u00020\u00132\u0007\u0010¹\u0002\u001a\u00020+H\u0016J\u0012\u0010º\u0002\u001a\u00020\u00132\u0007\u0010»\u0002\u001a\u000202H\u0016J\u001c\u0010¼\u0002\u001a\u00020\u00132\b\u0010¬\u0002\u001a\u00030\u008d\u00022\u0007\u0010¯\u0002\u001a\u00020\u0006H\u0016J\t\u0010½\u0002\u001a\u00020\u0013H\u0016J\u0012\u0010¾\u0002\u001a\u0002022\u0007\u0010\u0080\u0002\u001a\u00020ZH\u0016J\t\u0010¿\u0002\u001a\u00020\u0013H\u0016J\u0011\u0010À\u0002\u001a\n\u0012\u0005\u0012\u00030á\u00010à\u0001H\u0016J\t\u0010Á\u0002\u001a\u00020+H\u0016J\u0012\u0010Â\u0002\u001a\u0002022\u0007\u0010¤\u0001\u001a\u00020+H\u0016J-\u0010Ã\u0002\u001a\u00020\u00132\u0007\u0010Ä\u0002\u001a\u00020\u00062\t\u0010Å\u0002\u001a\u0004\u0018\u00010\u00062\u000e\u0010Æ\u0002\u001a\t\u0012\u0004\u0012\u00020Q0à\u0001H\u0016J\n\u0010Ç\u0002\u001a\u00030È\u0002H\u0016Jo\u0010É\u0002\u001a\u00020\u00132\u0006\u0010-\u001a\u00020\u00062\u0007\u0010¯\u0002\u001a\u00020\u00062\b\u0010Ê\u0001\u001a\u00030Ê\u00022\u0007\u0010Ë\u0002\u001a\u00020\u000b2\u0007\u0010°\u0002\u001a\u0002022\t\b\u0002\u0010Ì\u0002\u001a\u0002022\t\b\u0002\u0010Í\u0002\u001a\u0002022\u0016\b\u0002\u0010Î\u0002\u001a\u000f\u0012\u0004\u0012\u00020\u0006\u0012\u0004\u0012\u00020\u00060Ï\u00022\t\b\u0002\u0010Ð\u0002\u001a\u000202H\u0002J\t\u0010Ñ\u0002\u001a\u00020\u0013H\u0002J\t\u0010Ò\u0002\u001a\u00020\u0013H\u0002J\u001e\u0010Ô\u0002\u001a\u00020\u00132\u0013\u0010Õ\u0002\u001a\u000e\u0012\u0004\u0012\u00020\u001f\u0012\u0004\u0012\u00020\u001f0\u001eH\u0002R\u000e\u0010\u0005\u001a\u00020\u0006X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0007\u001a\u00020\u0006X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\u0006X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\t\u001a\u00020\u0006X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\n\u001a\u00020\u000bX\u0082T¢\u0006\u0002\n\u0000R\u001d\u0010\f\u001a\u0004\u0018\u00010\r8BX\u0082\u0084\u0002¢\u0006\f\n\u0004\b\u0010\u0010\u0011\u001a\u0004\b\u000e\u0010\u000fR \u0010\u001c\u001a\u0014\u0012\u0010\u0012\u000e\u0012\u0004\u0012\u00020\u001f\u0012\u0004\u0012\u00020\u00130\u001e0\u001dX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010 \u001a\u00020!X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\"\u001a\u00020#X\u0082\u0004¢\u0006\u0002\n\u0000R\u0016\u0010$\u001a\n &*\u0004\u0018\u00010%0%X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010'\u001a\u0004\u0018\u00010(X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010)\u001a\u00020\u0019X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010*\u001a\u00020+X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010.\u001a\u00020\u0019X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010/\u001a\u0004\u0018\u000100X\u0082\u000e¢\u0006\u0002\n\u0000R\u0014\u00101\u001a\u0002028BX\u0082\u0004¢\u0006\u0006\u001a\u0004\b3\u00104R\u0010\u00105\u001a\u0004\u0018\u000106X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u00107\u001a\u0004\u0018\u000108X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u00109\u001a\u0004\u0018\u00010:X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010;\u001a\u0004\u0018\u00010<X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010=\u001a\u0004\u0018\u00010>X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010?\u001a\u0004\u0018\u00010@X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010A\u001a\u0004\u0018\u00010BX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010C\u001a\u0004\u0018\u00010DX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010E\u001a\u0004\u0018\u00010FX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010G\u001a\u00020HX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010I\u001a\u0004\u0018\u00010JX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010K\u001a\u0004\u0018\u00010LX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010M\u001a\u0004\u0018\u00010NX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010O\u001a\u00020\u0006X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010P\u001a\u0004\u0018\u00010QX\u0082\u000e¢\u0006\u0002\n\u0000R\u0014\u0010R\u001a\b\u0012\u0004\u0012\u00020Q0SX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010T\u001a\u00020UX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010W\u001a\u00020+X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010X\u001a\u000202X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010Y\u001a\u00020ZX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010[\u001a\u000202X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\\\u001a\u000202X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010]\u001a\u00020\u000bX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010^\u001a\u0004\u0018\u00010_X\u0082\u000e¢\u0006\u0002\n\u0000R\u0016\u0010`\u001a\n\u0012\u0004\u0012\u000202\u0018\u00010\u0015X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010a\u001a\u00020bX\u0082\u0004¢\u0006\u0002\n\u0000R\u0016\u0010c\u001a\n\u0012\u0004\u0012\u00020e\u0018\u00010dX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010f\u001a\u00020\u000bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010g\u001a\u00020\u0006X\u0080T¢\u0006\u0002\n\u0000R\u000e\u0010h\u001a\u000202X\u0082\u000e¢\u0006\u0002\n\u0000R\u0016\u0010i\u001a\n\u0012\u0004\u0012\u00020e\u0018\u00010dX\u0082\u000e¢\u0006\u0002\n\u0000R\u0016\u0010j\u001a\n\u0012\u0004\u0012\u00020e\u0018\u00010dX\u0082\u000e¢\u0006\u0002\n\u0000R\u0012\u0010k\u001a\u0004\u0018\u00010+X\u0082\u000e¢\u0006\u0004\n\u0002\u0010lR\u001a\u0010m\u001a\u000e\u0012\n\u0012\b\u0012\u0004\u0012\u00020e0d0\u001dX\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010n\u001a\b\u0012\u0004\u0012\u00020+0oX\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010p\u001a\u0004\u0018\u00010qX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010r\u001a\u0004\u0018\u00010sX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010t\u001a\u00020+X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010u\u001a\u00020+X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010v\u001a\u0004\u0018\u00010\u0019X\u0082\u000e¢\u0006\u0002\n\u0000R\u0014\u0010w\u001a\b\u0012\u0004\u0012\u00020\u00130\u0015X\u0082\u0004¢\u0006\u0002\n\u0000R\u001e\u0010y\u001a\u00020\u001f2\u0006\u0010x\u001a\u00020\u001f@BX\u0086\u000e¢\u0006\b\n\u0000\u001a\u0004\bz\u0010{R\u0011\u0010~\u001a\u00020\u007fX\u0082\u0004¢\u0006\u0005\n\u0003\u0010\u0080\u0001R\u0012\u0010\u0081\u0001\u001a\u0005\u0018\u00010\u0082\u0001X\u0082\u000e¢\u0006\u0002\n\u0000R\u000f\u0010\u0087\u0002\u001a\u00020_X\u0082\u0004¢\u0006\u0002\n\u0000R\u000f\u0010Ó\u0002\u001a\u00020_X\u0082\u0004¢\u0006\u0002\n\u0000¨\u0006Ö\u0002"}, d2 = {"Lcom/zcplay/ext/cinema/CinemaSessionController;", "Lcom/zcplay/ext/cinema/AirPlayServerListener;", "Lcom/zcplay/ext/cinema/DlnaRendererListener;", "<init>", "()V", "ROUTE_STAGE", "", "ACTION_KEEP_ALIVE", "EXTRA_EXPECTED_DISPLAY_ID", "HOST_PAYLOAD_EXTRA", "SECONDARY_ACTIVITY_FALLBACK_TIMEOUT_MS", "", "mainHandler", "Landroid/os/Handler;", "getMainHandler", "()Landroid/os/Handler;", "mainHandler$delegate", "Lkotlin/Lazy;", "postMain", "", "action", "Lkotlin/Function0;", "runOnMain", "postMainDelayed", "runnable", "Ljava/lang/Runnable;", "delayMs", "removeMainCallbacks", "listeners", "Ljava/util/concurrent/CopyOnWriteArrayList;", "Lkotlin/Function1;", "Lcom/zcplay/ext/cinema/CinemaUiState;", "stageAttachedCount", "Ljava/util/concurrent/atomic/AtomicInteger;", "receiverStarted", "Ljava/util/concurrent/atomic/AtomicBoolean;", "netExecutor", "Ljava/util/concurrent/ExecutorService;", "kotlin.jvm.PlatformType", "networkCallback", "Landroid/net/ConnectivityManager$NetworkCallback;", "refreshNetworkTask", "webRetryCount", "", "checkWebReadiness", "url", "retryWebTask", "host", "Lcom/zcplay/plugin/sdk/PluginRuntimeHost;", "useChinese", "", "getUseChinese", "()Z", "prefs", "Lcom/zcplay/ext/cinema/CinemaPrefs;", "identity", "Lcom/zcplay/ext/cinema/AirPlayIdentity;", "mdns", "Lcom/zcplay/ext/cinema/CinemaMdnsAdvertiser;", "airplayServer", "Lcom/zcplay/ext/cinema/AirPlayRtspServer;", "dlnaRenderer", "Lcom/zcplay/ext/cinema/DlnaMediaRenderer;", "mirrorDecoder", "Lcom/zcplay/ext/cinema/CinemaVideoWorker;", "mirrorAudio", "Lcom/zcplay/ext/cinema/CinemaAudioPipeline;", "exoFocus", "Lcom/zcplay/ext/cinema/CinemaExoFocusController;", "exoPlayer", "Landroidx/media3/exoplayer/ExoPlayer;", "pendingStartPositionRatio", "", "attachedSurface", "Landroid/view/Surface;", "attachedSurfaceView", "Landroid/view/SurfaceView;", "attachedTextureView", "Landroid/view/TextureView;", "currentMediaUri", "currentNetworkChannel", "Lcom/zcplay/ext/cinema/CinemaChannel;", "pendingNetworkChannels", "Lkotlin/collections/ArrayDeque;", "bufferTimeout", "Lcom/zcplay/ext/cinema/CinemaBufferTimeout;", "activeNetworkChannel", "currentVolumePercent", "currentMuted", "requestedPlaybackSpeed", "", "remoteSpeedControlled", "mirrorAudioSuspendedForBackground", "activeMirrorSessionId", "floatingAutoExpandOwner", "", "floatingAutoExpandHandler", "mirrorWindow", "Lcom/zcplay/ext/cinema/CinemaMirrorWindowRequest;", "resumedStage", "Ljava/lang/ref/WeakReference;", "Landroid/app/Activity;", "windowSession", "MIRROR_WINDOW_TICKET", "floatingStageAttached", "mainStageActivity", "secondaryStageActivity", "sessionDisplayOverride", "Ljava/lang/Integer;", "liveHostActivities", "activityRejectedDisplays", "", "displayListener", "Landroid/hardware/display/DisplayManager$DisplayListener;", "activePresentation", "Lcom/zcplay/ext/cinema/CinemaSecondaryPresentation;", "activePresentationDisplayId", "pendingSecondaryActivityDisplayId", "pendingSecondaryFallbackRunnable", "pluginRegistryListener", "value", "uiState", "getUiState", "()Lcom/zcplay/ext/cinema/CinemaUiState;", "cinemaMediaAudioAttributes", "Landroidx/media3/common/AudioAttributes;", "progressTicker", "com/zcplay/ext/cinema/CinemaSessionController$progressTicker$1", "Lcom/zcplay/ext/cinema/CinemaSessionController$progressTicker$1;", "mirrorLibraryDir", "Ljava/io/File;", "loadMirrorOnBg", "attachHost", "runtimeHost", "nativeDir", "detachHost", "registerHostActivity", "activity", "onHostActivityDestroyed", "pruneDeadHostActivities", "findBestLiveHostActivity", "preferred", "registerDisplayWatcher", "ctx", "Landroid/content/Context;", "unregisterDisplayWatcher", "addStateListener", "listener", "isSecondaryPresentationActive", "openPlaylistDocumentPicker", "openControlStage", "callerActivity", "openStage", "targetDisplayOverride", "(Ljava/lang/Integer;Landroid/app/Activity;)Z", "acceptSecondaryStage", "expectedDisplayId", "registerStageDisplay", "actualDisplayId", "onSecondaryActivityRejected", "dismissSecondaryPresentation", "stopIfNoOtherStage", "cancelPendingSecondaryFallback", "showSecondaryOrRecover", "displayId", "hasLiveStage", "reference", "showSecondaryPresentationOnMain", "preferredActivity", "registerFloatingAutoExpandHandler", "owner", "handler", "onFloatingHostReady", "acceptMirrorWindow", "id", "onStageForeground", "onStageBackground", "tryMirrorWindow", "launch", "showIncomingMirror", "sessionId", "unregisterFloatingAutoExpandHandler", "onStageCreated", "onStageDestroyed", "onFloatingOverlayOpened", "onFloatingOverlayClosed", "stopPlayback", "canAttachStageSurface", "attachSurfaceView", "surfaceView", "attachTextureView", "textureView", "fromSecondaryPresentation", "attachSurface", "surface", "detachSurfaceIfMatches", "cycleVideoRotation", "setVideoRotation", "degrees", "toggleVideoScaleMode", "Lcom/zcplay/ext/cinema/CinemaVideoScaleMode;", "setAudioFocusMode", "mode", "reclaimAudioFocus", "startReceiver", "refreshNetwork", "startReceiverOnBg", "refreshAdvertisingOnBg", "force", "registerNetworkWatcher", "unregisterNetworkWatcher", "scheduleAutoRefresh", "stopReceiver", "stopReceiverOnBg", "restartAdvertisingIfRunning", "updateDeviceName", "rawName", "setHevcMirrorEnabled", "enabled", "setBackgroundReceiverEnabled", "syncSurroundPluginAvailability", "setSurroundEnabled", "toggleSurround", "listDisplays", "", "Lcom/zcplay/ext/cinema/CinemaDisplayChoice;", "context", "resolveEffectiveDisplayId", "configuredId", "resolvePreferredSecondaryDisplayFromList", "displays", "configuredTargetId", "(Ljava/util/List;I)Ljava/lang/Integer;", "resolvePreferredSecondaryDisplayId", "(Landroid/content/Context;)Ljava/lang/Integer;", "selectPlaybackDisplay", "returnToFloatingWindow", "switchDisplayTarget", "playNetworkChannel", "channel", "alternatives", "updateNetworkAlternatives", "active", "tryNextNetworkChannel", "player", "stopAllPlayback", "onStageResumed", "isMirrorAudioSuspendedForBackground", "isMirrorAudioSuspendedForBackground$ext_airplay_cinema", "onMainDisplayBackgrounded", "togglePlayPause", "seekByDeltaMs", "deltaMs", "seekToMs", "posMs", "setPlaybackSpeed", "speed", "fromRemote", "cyclePlaybackSpeed", "resetPlaybackSpeed", "ensureStageVisibleForIncomingCast", "onHandshakeTrace", "message", "mirrorSessionLock", "onMirrorConfigFor", "config", "Lcom/zcplay/ext/cinema/MirrorVideoConfig;", "onMirrorFrameFor", "data", "", "len", "pts", "key", "onMirrorAudioFor", "off", "sr", "onMirrorStarted", "clientIp", "onMirrorVideoConfig", "onMirrorVideoFrame", "annexB", "length", "ptsUs", "isKeyFrame", "onMirrorAudioPcm", "pcm16", "offset", "sampleRate", "writeMirrorAudio", "onMirrorStopped", "onAirPlayVideoPlay", "startPositionRatio", "onAirPlayVideoScrub", "positionSec", "onAirPlayVideoRate", "rate", "onAirPlayVideoStop", "queryAirPlayPlaybackState", "Lkotlin/Triple;", "onAirPlayPhoto", "imageBytes", "onDlnaSetUri", "uri", "title", "autoPlay", "onDlnaPlay", "onDlnaPlayWithSpeed", "(Ljava/lang/Float;)V", "onDlnaPause", "onDlnaStop", "onDlnaSeek", "positionMs", "onDlnaSetVolume", "percent", "onDlnaSetMute", "muted", "onWebCastImage", "onWebToggleSurround", "onWebSetSpeed", "onWebSwitchDisplay", "queryWebDisplays", "queryWebActiveDisplay", "onWebSelectDisplay", "onWebImportSource", "name", "address", "channels", "queryDlnaSnapshot", "Lcom/zcplay/ext/cinema/DlnaPlaybackSnapshot;", "playUrlInExo", "Lcom/zcplay/ext/cinema/CinemaMode;", "startPosMs", "bypassAudioProcessor", "forceHlsMime", "headers", "", "preserveSpeed", "applyExoVolume", "releaseExoPlayer", "stateLock", "updateState", "transform", AirPlayCinemaExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class CinemaSessionController implements AirPlayServerListener, DlnaRendererListener {
     public static final String ACTION_KEEP_ALIVE = "airplay_cinema_receiver";
@@ -131,7 +130,6 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
     private static long windowSession;
     public static final CinemaSessionController INSTANCE = new CinemaSessionController();
 
-    /* JADX INFO: renamed from: mainHandler$delegate, reason: from kotlin metadata */
     private static final Lazy mainHandler = LazyKt.lazy(new Function0() { // from class: com.zcplay.ext.cinema.CinemaSessionController$$ExternalSyntheticLambda123
         public final Object invoke() {
             return CinemaSessionController.mainHandler_delegate$lambda$1();
@@ -166,7 +164,6 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
     private static final CinemaMirrorWindowRequest mirrorWindow = new CinemaMirrorWindowRequest();
     private static final CopyOnWriteArrayList<WeakReference<Activity>> liveHostActivities = new CopyOnWriteArrayList<>();
 
-    /* JADX INFO: compiled from: CinemaSessionController.kt */
     @Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
     public static final /* synthetic */ class WhenMappings {
         public static final /* synthetic */ int[] $EnumSwitchMapping$0;
@@ -209,7 +206,6 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         return (Handler) mainHandler.getValue();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Handler mainHandler_delegate$lambda$1() {
         Object obj;
         try {
@@ -245,7 +241,6 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void fpEnqueueMainDelayed(Runnable runnable, long j) {
         Handler handlerFpFetchMainProc = fpFetchMainProc();
         if (handlerFpFetchMainProc != null) {
@@ -260,14 +255,12 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Thread netExecutor$lambda$4(Runnable runnable) {
         Thread thread = new Thread(runnable, "ZCarPlay-CinemaNet");
         thread.setDaemon(true);
         return thread;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void refreshNetworkTask$lambda$6() {
         if (receiverStarted.get()) {
             netExecutor.execute(new Runnable() { // from class: com.zcplay.ext.cinema.CinemaSessionController$$ExternalSyntheticLambda80
@@ -279,7 +272,6 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void refreshNetworkTask$lambda$6$lambda$5() {
         if (receiverStarted.get()) {
             INSTANCE.fpSyncAdvertisingOnBg(false);
@@ -300,14 +292,12 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void retryWebTask$lambda$7() {
         if (receiverStarted.get() && StringsKt.isBlank(uiState.fpFetchWebMirrorUri())) {
             refreshNetworkTask.run();
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final boolean fpFetchUseChinese() {
         Object obj;
         try {
@@ -330,7 +320,6 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         return null;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit pluginRegistryListener$lambda$10() {
         INSTANCE.fpReconcileSpatialModAvailability();
         return Unit.INSTANCE;
@@ -369,14 +358,12 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit loadMirrorOnBg$lambda$11(PluginRuntimeHost pluginRuntimeHost, String str) {
         Intrinsics.checkNotNullParameter(str, "msg");
         pluginRuntimeHost.log("ZCarPlay-AirPlayCinema", str);
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final CinemaUiState loadMirrorOnBg$lambda$12(CinemaUiState cinemaUiState) {
         Intrinsics.checkNotNullParameter(cinemaUiState, "state");
         return CinemaUiState.copy$default(cinemaUiState, false, null, null, null, null, null, null, 0L, 0, 0, 0, 0, 0, null, false, false, 0L, 0L, 0.0f, false, false, false, null, 0, 0, null, FairPlayNative.INSTANCE.getMirrorState$ext_airplay_cinema(), false, null, false, null, null, cinemaUiState.fpFetchFlipLibrary() != MirrorLibraryState.READY ? "" : cinemaUiState.fpFetchHandshakeHint(), null, null, null, -67108865, 14, null);
@@ -411,7 +398,6 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final CinemaUiState attachHost$lambda$13(CinemaPrefs cinemaPrefs, boolean z, CinemaUiState cinemaUiState) {
         Intrinsics.checkNotNullParameter(cinemaUiState, "it");
         return CinemaUiState.copy$default(cinemaUiState, false, null, cinemaPrefs.getDeviceName(), null, null, null, null, 0L, 0, 0, 0, 0, 0, null, false, false, 0L, 0L, 0.0f, false, cinemaPrefs.fpFetchSpatialEnabled() && z, z, null, 0, 0, null, FairPlayNative.INSTANCE.getMirrorState$ext_airplay_cinema(), false, null, false, null, null, null, null, null, null, -70254597, 15, null);
@@ -474,7 +460,6 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean onHostActivityDestroyed$lambda$16(Activity activity, WeakReference weakReference) {
         Activity activity2 = (Activity) weakReference.get();
         return activity2 == null || activity2 == activity || activity2.isFinishing() || activity2.isDestroyed();
@@ -488,7 +473,6 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean pruneDeadHostActivities$lambda$17(WeakReference weakReference) {
         Activity activity = (Activity) weakReference.get();
         return activity == null || activity.isFinishing() || activity.isDestroyed();
@@ -593,7 +577,6 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         };
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit addStateListener$lambda$21(Function1 function1) {
         listeners.remove(function1);
         return Unit.INSTANCE;
@@ -759,19 +742,16 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         return true;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final CinemaUiState openStage$lambda$25(CinemaUiState cinemaUiState) {
         Intrinsics.checkNotNullParameter(cinemaUiState, "it");
         return CinemaUiState.copy$default(cinemaUiState, false, null, null, null, null, null, null, 0L, 0, 0, 0, 0, 0, null, false, false, 0L, 0L, 0.0f, false, false, false, null, 0, 0, null, null, false, null, false, null, null, null, null, null, null, -8388609, 15, null);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit openStage$lambda$28(int i, Activity activity) {
         INSTANCE.fpPresentSubOrRestore(i, activity);
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void openStage$lambda$29(int i, PluginRuntimeHost pluginRuntimeHost, Activity activity) {
         if (pendingSecondaryActivityDisplayId == i) {
             CinemaSessionController cinemaSessionController = INSTANCE;
@@ -783,7 +763,6 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit openStage$lambda$32(int i, Activity activity) {
         INSTANCE.fpPresentSubOrRestore(i, activity);
         return Unit.INSTANCE;
@@ -828,7 +807,6 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final CinemaUiState registerStageDisplay$lambda$33(int i, CinemaUiState cinemaUiState) {
         Intrinsics.checkNotNullParameter(cinemaUiState, "it");
         return CinemaUiState.copy$default(cinemaUiState, false, null, null, null, null, null, null, 0L, 0, 0, 0, 0, 0, null, false, false, 0L, 0L, 0.0f, false, false, false, null, i, 0, null, null, false, null, false, null, null, null, null, "", null, -8388609, 11, null);
@@ -851,7 +829,6 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit onSecondaryActivityRejected$lambda$34(int i) {
         INSTANCE.fpPresentSubOrRestore(i, null);
         return Unit.INSTANCE;
@@ -873,7 +850,6 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit dismissSecondaryPresentation$lambda$38(boolean z) {
         CinemaSecondaryPresentation cinemaSecondaryPresentation = activePresentation;
         if (cinemaSecondaryPresentation != null) {
@@ -914,13 +890,11 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final CinemaUiState dismissSecondaryPresentation$lambda$38$lambda$36(CinemaUiState cinemaUiState) {
         Intrinsics.checkNotNullParameter(cinemaUiState, "it");
         return CinemaUiState.copy$default(cinemaUiState, false, null, null, null, null, null, null, 0L, 0, 0, 0, 0, 0, null, false, false, 0L, 0L, 0.0f, false, false, false, null, 0, -1, "", null, false, null, false, null, null, null, null, null, null, -58720257, 15, null);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final CinemaUiState dismissSecondaryPresentation$lambda$38$lambda$37(CinemaUiState cinemaUiState) {
         Intrinsics.checkNotNullParameter(cinemaUiState, "it");
         return CinemaUiState.copy$default(cinemaUiState, false, null, null, null, null, null, null, 0L, 0, 0, 0, 0, 0, null, false, false, 0L, 0L, 0.0f, false, false, false, null, 0, -1, "", null, false, null, false, null, null, null, null, null, null, -58720257, 15, null);
@@ -947,20 +921,6 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         return (weakReference == null || (activity = weakReference.get()) == null || activity.isFinishing() || activity.isDestroyed()) ? false : true;
     }
 
-    /* JADX WARN: Code duplicated, block: B:63:0x0125  */
-    /* JADX WARN: Code duplicated, block: B:79:0x0152  */
-    /* JADX WARN: Code duplicated, block: B:81:0x0158  */
-    /* JADX WARN: Code duplicated, block: B:82:0x0160  */
-    /* JADX WARN: Type inference fix 'apply assigned field type' failed
-    java.lang.UnsupportedOperationException: ArgType.getObject(), call class: class jadx.core.dex.instructions.args.ArgType$UnknownArg
-    	at jadx.core.dex.instructions.args.ArgType.getObject(ArgType.java:596)
-    	at jadx.core.dex.attributes.nodes.ClassTypeVarsAttr.getTypeVarsMapFor(ClassTypeVarsAttr.java:35)
-    	at jadx.core.dex.nodes.utils.TypeUtils.replaceClassGenerics(TypeUtils.java:177)
-    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.insertExplicitUseCast(FixTypesVisitor.java:397)
-    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.tryFieldTypeWithNewCasts(FixTypesVisitor.java:359)
-    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.applyFieldType(FixTypesVisitor.java:309)
-    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.visit(FixTypesVisitor.java:94)
-     */
     private final boolean fpPresentSubPresentationOnMain(final int i, Activity activity) {
         Object obj;
         Object obj2;
@@ -1060,7 +1020,7 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         final CinemaSecondaryPresentation cinemaSecondaryPresentation2 = (CinemaSecondaryPresentation) objectRef.element;
         if (!z || cinemaSecondaryPresentation2 == null) {
             if (!zHasOverlayPermission) {
-                string = fpFetchUseChinese() ? "仪表/副屏投屏失败，请授予应用悬浮窗权限后重试" : "Allow ZCarPlay to display over other apps, then try again.";
+                string = fpFetchUseChinese() ? "仪表/副屏投屏失败，请前往车友群或小红书查找悬浮窗授权方式后重试" : "Overlay permission required. Check the user group or Xiaohongshu for how to grant overlay permission, then try again.";
             } else {
                 if (fpFetchUseChinese()) {
                     Throwable th4 = (Throwable) objectRef2.element;
@@ -1159,14 +1119,12 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         return true;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit showSecondaryPresentationOnMain$lambda$41(PluginRuntimeHost pluginRuntimeHost, String str) {
         Intrinsics.checkNotNullParameter(str, "msg");
         pluginRuntimeHost.log("ZCarPlay-AirPlayCinema", str);
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final CinemaUiState showSecondaryPresentationOnMain$lambda$44(int i, CinemaUiState cinemaUiState) {
         StringBuilder sb;
         String str;
@@ -1184,7 +1142,6 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         return CinemaUiState.copy$default(cinemaUiState, false, null, null, null, null, null, null, 0L, 0, 0, 0, 0, 0, null, false, false, 0L, 0L, 0.0f, false, false, false, null, 0, 0, null, null, false, null, false, null, null, null, null, sb.toString(), null, -1, 11, null);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean showSecondaryPresentationOnMain$lambda$49(Display display, Function1 function1, Ref.ObjectRef objectRef, int i, Ref.ObjectRef objectRef2, Context context, boolean z, String str) {
         Object obj;
         Object obj2;
@@ -1237,20 +1194,17 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final CinemaUiState showSecondaryPresentationOnMain$lambda$51(String str, CinemaUiState cinemaUiState) {
         Intrinsics.checkNotNullParameter(cinemaUiState, "it");
         return CinemaUiState.copy$default(cinemaUiState, false, null, null, null, null, null, null, 0L, 0, 0, 0, 0, 0, null, false, false, 0L, 0L, 0.0f, false, false, false, null, 0, 0, null, null, false, null, false, null, null, null, null, str, null, -1, 11, null);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void showSecondaryPresentationOnMain$lambda$53(CinemaSecondaryPresentation cinemaSecondaryPresentation, DialogInterface dialogInterface) {
         if (activePresentation == cinemaSecondaryPresentation) {
             INSTANCE.fpDismissSubPresentation(true);
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final CinemaUiState showSecondaryPresentationOnMain$lambda$55(int i, String str, CinemaUiState cinemaUiState) {
         Intrinsics.checkNotNullParameter(cinemaUiState, "it");
         return CinemaUiState.copy$default(cinemaUiState, false, null, null, null, null, null, null, 0L, 0, 0, 0, 0, 0, null, false, false, 0L, 0L, 0.0f, false, false, false, null, i, i, str, null, false, null, false, null, null, null, null, "", null, -58720257, 11, null);
@@ -1276,7 +1230,6 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit onFloatingHostReady$lambda$56(Object obj, long j) {
         if (floatingAutoExpandOwner == obj) {
             INSTANCE.fpAttemptFlipViewport(j, false);
@@ -1304,7 +1257,6 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         }
     }
 
-    /* JADX WARN: Code duplicated, block: B:47:0x00a1  */
     private final void fpAttemptFlipViewport(final long j, boolean z) {
         Object obj;
         CinemaMirrorWindowRequest cinemaMirrorWindowRequest = mirrorWindow;
@@ -1353,7 +1305,6 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void tryMirrorWindow$lambda$59(long j) {
         CinemaMirrorWindowRequest cinemaMirrorWindowRequest = mirrorWindow;
         if (cinemaMirrorWindowRequest.getTicket() == j) {
@@ -1370,7 +1321,6 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit showIncomingMirror$lambda$61(long j) {
         Context applicationContext;
         if (activeMirrorSessionId == j) {
@@ -1407,7 +1357,6 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void showIncomingMirror$lambda$61$lambda$60(long j) {
         INSTANCE.fpAttemptFlipViewport(j, true);
     }
@@ -1433,7 +1382,6 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         fpLaunchReceiver();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final CinemaUiState onStageCreated$lambda$62(int i, CinemaUiState cinemaUiState) {
         Intrinsics.checkNotNullParameter(cinemaUiState, "it");
         return CinemaUiState.copy$default(cinemaUiState, false, null, null, null, null, null, null, 0L, 0, 0, 0, 0, 0, null, false, false, 0L, 0L, 0.0f, false, false, false, null, i, 0, null, null, false, null, false, null, null, null, null, null, null, -8388609, 15, null);
@@ -1467,7 +1415,6 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final CinemaUiState onStageDestroyed$lambda$63(CinemaUiState cinemaUiState) {
         Intrinsics.checkNotNullParameter(cinemaUiState, "it");
         return CinemaUiState.copy$default(cinemaUiState, false, null, null, null, null, null, null, 0L, 0, 0, 0, 0, 0, null, false, false, 0L, 0L, 0.0f, false, false, false, null, 0, 0, null, null, false, null, false, null, null, null, null, null, null, -8388609, 15, null);
@@ -1513,7 +1460,6 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit attachSurfaceView$lambda$64(SurfaceView surfaceView) {
         ExoPlayer exoPlayer2 = exoPlayer;
         if (exoPlayer2 == null) {
@@ -1548,7 +1494,6 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit attachTextureView$lambda$65(TextureView textureView) {
         ExoPlayer exoPlayer2 = exoPlayer;
         if (exoPlayer2 == null) {
@@ -1586,7 +1531,6 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit attachSurface$lambda$66(Surface surface) {
         ExoPlayer exoPlayer2 = exoPlayer;
         if (exoPlayer2 != null) {
@@ -1622,7 +1566,6 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit detachSurfaceIfMatches$lambda$67() {
         ExoPlayer exoPlayer2 = exoPlayer;
         if (exoPlayer2 == null) {
@@ -1634,7 +1577,6 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit detachSurfaceIfMatches$lambda$68() {
         ExoPlayer exoPlayer2 = exoPlayer;
         if (exoPlayer2 != null) {
@@ -1661,7 +1603,6 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final CinemaUiState setVideoRotation$lambda$69(int i, CinemaUiState cinemaUiState) {
         Intrinsics.checkNotNullParameter(cinemaUiState, "it");
         return CinemaUiState.copy$default(cinemaUiState, false, null, null, null, null, null, null, 0L, 0, 0, 0, 0, i, null, false, false, 0L, 0L, 0.0f, false, false, false, null, 0, 0, null, null, false, null, false, null, null, null, null, null, null, -4097, 15, null);
@@ -1682,7 +1623,6 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         return cinemaVideoScaleMode;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final CinemaUiState toggleVideoScaleMode$lambda$70(CinemaVideoScaleMode cinemaVideoScaleMode, CinemaUiState cinemaUiState) {
         Intrinsics.checkNotNullParameter(cinemaUiState, "it");
         return CinemaUiState.copy$default(cinemaUiState, false, null, null, null, null, null, null, 0L, 0, 0, 0, 0, 0, cinemaVideoScaleMode, false, false, 0L, 0L, 0.0f, false, false, false, null, 0, 0, null, null, false, null, false, null, null, null, null, null, null, -8193, 15, null);
@@ -1716,7 +1656,6 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final CinemaUiState setAudioFocusMode$lambda$71(CinemaUiState cinemaUiState) {
         Intrinsics.checkNotNullParameter(cinemaUiState, "it");
         return CinemaUiState.copy$default(cinemaUiState, false, null, null, null, null, null, null, 0L, 0, 0, 0, 0, 0, null, false, false, 0L, 0L, 0.0f, false, false, false, null, 0, 0, null, null, false, null, false, null, null, null, null, null, null, -16385, 15, null);
@@ -1743,7 +1682,6 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final CinemaUiState reclaimAudioFocus$lambda$72(CinemaUiState cinemaUiState) {
         Intrinsics.checkNotNullParameter(cinemaUiState, "it");
         return CinemaUiState.copy$default(cinemaUiState, false, null, null, null, null, null, null, 0L, 0, 0, 0, 0, 0, null, false, false, 0L, 0L, 0.0f, false, false, false, null, 0, 0, null, null, false, null, false, null, null, null, null, null, null, -16385, 15, null);
@@ -1767,7 +1705,6 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         return true;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final CinemaUiState startReceiver$lambda$73(CinemaUiState cinemaUiState) {
         Intrinsics.checkNotNullParameter(cinemaUiState, "it");
         if (cinemaUiState.fpFetchReceiverRunning()) {
@@ -1776,12 +1713,10 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         return CinemaUiState.copy$default(cinemaUiState, false, null, null, null, null, null, null, 0L, 0, 0, 0, 0, 0, null, false, false, 0L, 0L, 0.0f, false, false, false, null, 0, 0, null, null, false, null, false, INSTANCE.fpFetchUseChinese() ? "正在启动 AirPlay / DLNA 无线广播..." : "Starting AirPlay and DLNA discovery…", null, null, null, null, null, -1073741825, 15, null);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void startReceiver$lambda$74() {
         INSTANCE.fpLaunchReceiverOnBg();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final CinemaUiState refreshNetwork$lambda$75(CinemaUiState cinemaUiState) {
         Intrinsics.checkNotNullParameter(cinemaUiState, "it");
         return CinemaUiState.copy$default(cinemaUiState, false, null, null, null, null, null, null, 0L, 0, 0, 0, 0, 0, null, false, false, 0L, 0L, 0.0f, false, false, false, null, 0, 0, null, null, false, null, false, INSTANCE.fpFetchUseChinese() ? "正在刷新 Wi-Fi / 热点广播..." : "Refreshing Wi-Fi discovery…", null, null, null, null, null, -1073741825, 15, null);
@@ -1801,7 +1736,6 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void refreshNetwork$lambda$76() {
         CinemaSessionController cinemaSessionController = INSTANCE;
         webRetryCount = 0;
@@ -1962,14 +1896,12 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         fpAuditWebReadiness(strFpWebAddr);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit startReceiverOnBg$lambda$77(PluginRuntimeHost pluginRuntimeHost, String str) {
         Intrinsics.checkNotNullParameter(str, "msg");
         pluginRuntimeHost.log("ZCarPlay-AirPlayCinema", str);
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit startReceiverOnBg$lambda$79(final int i, final int i2) {
         CinemaSessionController cinemaSessionController = INSTANCE;
         if (uiState.getMode() == CinemaMode.MIRRORING && (uiState.getVideoWidth() != i || uiState.getVideoHeight() != i2)) {
@@ -1982,7 +1914,6 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final CinemaUiState startReceiverOnBg$lambda$79$lambda$78(int i, int i2, CinemaUiState cinemaUiState) {
         String str;
         Intrinsics.checkNotNullParameter(cinemaUiState, "it");
@@ -1996,7 +1927,6 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         return CinemaUiState.copy$default(cinemaUiState, false, null, null, null, i + "×" + i2 + " · " + str + " · " + strSubstringAfterLast, null, null, 0L, 0, 0, i, i2, 0, null, false, false, 0L, 0L, 0.0f, false, false, false, null, 0, 0, null, null, false, null, false, null, null, null, null, null, null, -3089, 15, null);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean startReceiverOnBg$lambda$82() {
         CinemaPrefs cinemaPrefs = prefs;
         if (cinemaPrefs != null) {
@@ -2005,7 +1935,6 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         return false;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final int startReceiverOnBg$lambda$83() {
         CinemaPrefs cinemaPrefs = prefs;
         if (cinemaPrefs != null) {
@@ -2014,7 +1943,6 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         return 1;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit startReceiverOnBg$lambda$85(final boolean z) {
         INSTANCE.updateState(new Function1() { // from class: com.zcplay.ext.cinema.CinemaSessionController$$ExternalSyntheticLambda94
             public final Object invoke(Object obj) {
@@ -2024,13 +1952,11 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final CinemaUiState startReceiverOnBg$lambda$85$lambda$84(boolean z, CinemaUiState cinemaUiState) {
         Intrinsics.checkNotNullParameter(cinemaUiState, "it");
         return CinemaUiState.copy$default(cinemaUiState, false, null, null, null, null, null, null, 0L, 0, 0, 0, 0, 0, null, z, false, 0L, 0L, 0.0f, false, false, false, null, 0, 0, null, null, false, null, false, null, null, null, null, null, null, -16385, 15, null);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final int startReceiverOnBg$lambda$86() {
         CinemaPrefs cinemaPrefs = prefs;
         if (cinemaPrefs != null) {
@@ -2039,13 +1965,11 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         return 1;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit startReceiverOnBg$lambda$87(float f) {
         INSTANCE.fpCommitExoGain();
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit startReceiverOnBg$lambda$89() {
         INSTANCE.fpEnqueueMain(new Function0() { // from class: com.zcplay.ext.cinema.CinemaSessionController$$ExternalSyntheticLambda34
             public final Object invoke() {
@@ -2055,7 +1979,6 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit startReceiverOnBg$lambda$89$lambda$88() {
         ExoPlayer exoPlayer2 = exoPlayer;
         if (exoPlayer2 != null) {
@@ -2064,7 +1987,6 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit startReceiverOnBg$lambda$91() {
         INSTANCE.fpEnqueueMain(new Function0() { // from class: com.zcplay.ext.cinema.CinemaSessionController$$ExternalSyntheticLambda65
             public final Object invoke() {
@@ -2074,7 +1996,6 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit startReceiverOnBg$lambda$91$lambda$90() {
         ExoPlayer exoPlayer2 = exoPlayer;
         if (exoPlayer2 == null) {
@@ -2087,7 +2008,6 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit startReceiverOnBg$lambda$93(final boolean z) {
         if (exoPlayer != null) {
             INSTANCE.updateState(new Function1() { // from class: com.zcplay.ext.cinema.CinemaSessionController$$ExternalSyntheticLambda111
@@ -2099,20 +2019,17 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final CinemaUiState startReceiverOnBg$lambda$93$lambda$92(boolean z, CinemaUiState cinemaUiState) {
         Intrinsics.checkNotNullParameter(cinemaUiState, "it");
         return CinemaUiState.copy$default(cinemaUiState, false, null, null, null, null, null, null, 0L, 0, 0, 0, 0, 0, null, z, false, 0L, 0L, 0.0f, false, false, false, null, 0, 0, null, null, false, null, false, null, null, null, null, null, null, -16385, 15, null);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final String startReceiverOnBg$lambda$94() {
         String deviceName;
         CinemaPrefs cinemaPrefs = prefs;
         return (cinemaPrefs == null || (deviceName = cinemaPrefs.getDeviceName()) == null) ? "AirPlay" : deviceName;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean startReceiverOnBg$lambda$95() {
         CinemaPrefs cinemaPrefs = prefs;
         if (cinemaPrefs != null) {
@@ -2121,14 +2038,12 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         return true;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final String startReceiverOnBg$lambda$96() {
         String deviceName;
         CinemaPrefs cinemaPrefs = prefs;
         return (cinemaPrefs == null || (deviceName = cinemaPrefs.getDeviceName()) == null) ? "AirPlay" : deviceName;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final CinemaUiState startReceiverOnBg$lambda$101(CinemaPrefs cinemaPrefs, String str, String str2, int i, int i2, boolean z, AirPlayRtspServer airPlayRtspServer, MdnsAdvertiseResult mdnsAdvertiseResult, CinemaUiState cinemaUiState) {
         Intrinsics.checkNotNullParameter(cinemaUiState, "it");
         String deviceName = cinemaPrefs.getDeviceName();
@@ -2284,16 +2199,12 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         fpAuditWebReadiness(str8);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit refreshAdvertisingOnBg$lambda$102(PluginRuntimeHost pluginRuntimeHost, String str) {
         Intrinsics.checkNotNullParameter(str, "msg");
         pluginRuntimeHost.log("ZCarPlay-AirPlayCinema", str);
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX WARN: Code duplicated, block: B:11:0x001e  */
-    /* JADX WARN: Code duplicated, block: B:8:0x0017  */
     public static final CinemaUiState refreshAdvertisingOnBg$lambda$110(CinemaPrefs cinemaPrefs, String str, String str2, int i, int i2, boolean z, AirPlayRtspServer airPlayRtspServer, MdnsAdvertiseResult mdnsAdvertiseResult, CinemaUiState cinemaUiState) {
         boolean z2;
         String str3;
@@ -2385,7 +2296,6 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void fpQueueSmartSync() {
         if (receiverStarted.get()) {
             Runnable runnable = refreshNetworkTask;
@@ -2394,7 +2304,6 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void stopReceiver$lambda$113() {
         INSTANCE.fpHaltReceiverOnBg();
     }
@@ -2460,7 +2369,6 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit stopReceiverOnBg$lambda$114() {
         if (activeMirrorSessionId == 0) {
             mirrorWindow.cancel();
@@ -2469,7 +2377,6 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final CinemaUiState stopReceiverOnBg$lambda$115(CinemaUiState cinemaUiState) {
         Intrinsics.checkNotNullParameter(cinemaUiState, "it");
         return CinemaUiState.copy$default(cinemaUiState, false, CinemaMode.IDLE, null, "", "", "", "", 0L, 0, 0, 0, 0, 0, null, false, false, 0L, 0L, 1.0f, false, false, false, "待机", 0, 0, null, null, false, "", false, INSTANCE.fpFetchUseChinese() ? "已停止" : "Stopped", "", "", null, null, null, 129203588, 6, null);
@@ -2486,7 +2393,6 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void restartAdvertisingIfRunning$lambda$116() {
         INSTANCE.fpSyncAdvertisingOnBg(true);
     }
@@ -2511,7 +2417,6 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         return strFpSanitizeNodeTag;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final CinemaUiState updateDeviceName$lambda$117(String str, CinemaUiState cinemaUiState) {
         Intrinsics.checkNotNullParameter(cinemaUiState, "it");
         return CinemaUiState.copy$default(cinemaUiState, false, null, str, null, null, null, null, 0L, 0, 0, 0, 0, 0, null, false, false, 0L, 0L, 0.0f, false, false, false, null, 0, 0, null, null, false, null, false, null, null, null, null, null, null, -5, 15, null);
@@ -2565,7 +2470,6 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final CinemaUiState syncSurroundPluginAvailability$lambda$118(boolean z, boolean z2, CinemaUiState cinemaUiState) {
         Intrinsics.checkNotNullParameter(cinemaUiState, "it");
         return CinemaUiState.copy$default(cinemaUiState, false, null, null, null, null, null, null, 0L, 0, 0, 0, 0, 0, null, false, false, 0L, 0L, 0.0f, false, z, z2, null, 0, 0, null, null, false, null, false, null, null, null, null, null, null, -3145729, 15, null);
@@ -2630,19 +2534,16 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final CinemaUiState setSurroundEnabled$lambda$119(CinemaUiState cinemaUiState) {
         Intrinsics.checkNotNullParameter(cinemaUiState, "it");
         return CinemaUiState.copy$default(cinemaUiState, false, null, null, null, null, null, null, 0L, 0, 0, 0, 0, 0, null, false, false, 0L, 0L, 0.0f, false, false, false, null, 0, 0, null, null, false, null, false, null, null, null, INSTANCE.fpFetchUseChinese() ? "需先安装「多声道音乐环绕混音」插件后方可开启 7.1.4 环绕" : "Install Multichannel Surround Upmix to enable 7.1.4 surround", null, null, -3145729, 13, null);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final CinemaUiState setSurroundEnabled$lambda$121(boolean z, boolean z2, CinemaUiState cinemaUiState) {
         Intrinsics.checkNotNullParameter(cinemaUiState, "it");
         return CinemaUiState.copy$default(cinemaUiState, false, null, null, null, null, null, null, 0L, 0, 0, 0, 0, 0, null, false, false, 0L, 0L, 0.0f, false, z, z2, null, 0, 0, null, null, false, null, false, null, null, null, null, null, null, -3145729, 15, null);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit setSurroundEnabled$lambda$123(String str, CinemaMode cinemaMode, boolean z, CinemaChannel cinemaChannel) {
         ExoPlayer exoPlayer2 = exoPlayer;
         long currentPosition = exoPlayer2 != null ? exoPlayer2.getCurrentPosition() : 0L;
@@ -2668,9 +2569,6 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         }
     }
 
-    /* JADX WARN: Code duplicated, block: B:42:0x00ab  */
-    /* JADX WARN: Code duplicated, block: B:44:0x00b1  */
-    /* JADX WARN: Code duplicated, block: B:45:0x00bd  */
     public final List<CinemaDisplayChoice> fpCatalogDisplays(Context context) {
         Object obj;
         int displayId;
@@ -2874,13 +2772,11 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         return fpEnterStage(Integer.valueOf(i), activity);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final CinemaUiState selectPlaybackDisplay$lambda$131(CinemaUiState cinemaUiState) {
         Intrinsics.checkNotNullParameter(cinemaUiState, "it");
         return CinemaUiState.copy$default(cinemaUiState, false, null, null, null, null, null, null, 0L, 0, 0, 0, 0, 0, null, false, false, 0L, 0L, 0.0f, false, false, false, null, 0, 0, null, null, false, null, false, null, null, null, null, INSTANCE.fpFetchUseChinese() ? "该屏幕已断开，请重新选择" : "Display disconnected. Select another display.", null, -1, 11, null);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final CinemaUiState selectPlaybackDisplay$lambda$132(CinemaUiState cinemaUiState) {
         Intrinsics.checkNotNullParameter(cinemaUiState, "it");
         return CinemaUiState.copy$default(cinemaUiState, false, null, null, null, null, null, null, 0L, 0, 0, 0, 0, 0, null, false, false, 0L, 0L, 0.0f, false, false, false, null, 0, 0, null, null, false, null, false, null, null, null, null, "", null, -8388609, 11, null);
@@ -2909,7 +2805,6 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         return selectPlaybackDisplay$default(this, iIntValue, activity, false, 4, null);
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
     public static /* synthetic */ boolean playNetworkChannel$default(CinemaSessionController cinemaSessionController, CinemaChannel cinemaChannel, List list, int i, Object obj) {
         if ((i & 2) != 0) {
             list = CollectionsKt.emptyList();
@@ -2931,7 +2826,6 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         return true;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit playNetworkChannel$lambda$136(List list, final CinemaChannel cinemaChannel) {
         Object obj;
         CinemaVideoWorker cinemaVideoWorker = mirrorDecoder;
@@ -2977,7 +2871,6 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final CinemaUiState playNetworkChannel$lambda$136$lambda$135$lambda$134(CinemaChannel cinemaChannel, CinemaUiState cinemaUiState) {
         Intrinsics.checkNotNullParameter(cinemaUiState, "it");
         return CinemaUiState.copy$default(cinemaUiState, false, CinemaMode.NETWORK_VIDEO, null, cinemaChannel.getTitle(), cinemaChannel.getGroup(), null, null, 0L, 0, 0, 0, 0, 0, null, false, false, 0L, 0L, 0.0f, false, false, false, null, 0, 0, null, null, false, null, false, null, null, null, INSTANCE.fpFetchUseChinese() ? "播放器初始化失败，请重试或返回频道列表" : "Could not start the player. Try again or return to Channels.", null, null, -229403, 5, null);
@@ -2993,7 +2886,6 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit updateNetworkAlternatives$lambda$137(CinemaChannel cinemaChannel, List list) {
         CinemaChannel cinemaChannelFpLiveNetCh = INSTANCE.fpLiveNetCh();
         if (!Intrinsics.areEqual(cinemaChannelFpLiveNetCh != null ? cinemaChannelFpLiveNetCh.fpFetchBookmarkTok() : null, cinemaChannel.fpFetchBookmarkTok())) {
@@ -3005,7 +2897,6 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final boolean fpAttemptUpcomingNetCh(ExoPlayer exoPlayer2) {
         final CinemaChannel cinemaChannel;
         CinemaSessionController cinemaSessionController;
@@ -3073,13 +2964,11 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final CinemaUiState tryNextNetworkChannel$lambda$140(CinemaChannel cinemaChannel, CinemaUiState cinemaUiState) {
         Intrinsics.checkNotNullParameter(cinemaUiState, "it");
         return CinemaUiState.copy$default(cinemaUiState, false, null, null, null, null, null, null, 0L, 0, 0, 0, 0, 0, null, false, false, 0L, 0L, 0.0f, false, false, false, null, 0, 0, null, null, false, null, false, null, null, null, (INSTANCE.fpFetchUseChinese() ? "当前源不可播，正在尝试 " : "Stream unavailable. Trying ") + cinemaChannel.getTitle(), null, null, -1, 13, null);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final CinemaUiState tryNextNetworkChannel$lambda$141(CinemaUiState cinemaUiState) {
         Intrinsics.checkNotNullParameter(cinemaUiState, "it");
         return CinemaUiState.copy$default(cinemaUiState, false, null, null, null, null, null, null, 0L, 0, 0, 0, 0, 0, null, false, false, 0L, 0L, 0.0f, false, false, false, null, 0, 0, null, null, false, null, false, null, null, null, INSTANCE.fpFetchUseChinese() ? "备用线路无法播放，请选择其他频道" : "No alternate streams available. Choose another channel.", null, null, -32769, 13, null);
@@ -3113,13 +3002,11 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit stopAllPlayback$lambda$142() {
         pendingNetworkChannels.clear();
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final CinemaUiState stopAllPlayback$lambda$143(CinemaUiState cinemaUiState) {
         Intrinsics.checkNotNullParameter(cinemaUiState, "it");
         return CinemaUiState.copy$default(cinemaUiState, false, CinemaMode.IDLE, null, "", "", null, null, 0L, 0, 0, 0, 0, 0, null, false, false, 0L, 0L, 1.0f, false, false, false, "待机", 0, 0, null, null, false, null, false, null, null, null, "", null, null, -5230619, 5, null);
@@ -3155,7 +3042,6 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit onMainDisplayBackgrounded$lambda$144() {
         ExoPlayer exoPlayer2 = exoPlayer;
         if (exoPlayer2 == null) {
@@ -3173,7 +3059,6 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit togglePlayPause$lambda$145() {
         ExoPlayer exoPlayer2 = exoPlayer;
         if (exoPlayer2 == null) {
@@ -3209,7 +3094,6 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit seekByDeltaMs$lambda$146(long j) {
         ExoPlayer exoPlayer2 = exoPlayer;
         if (exoPlayer2 == null) {
@@ -3227,7 +3111,6 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit seekToMs$lambda$147(long j) {
         ExoPlayer exoPlayer2 = exoPlayer;
         if (exoPlayer2 != null) {
@@ -3282,7 +3165,6 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         return true;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit setPlaybackSpeed$lambda$148() {
         ExoPlayer exoPlayer2 = exoPlayer;
         if (exoPlayer2 != null) {
@@ -3291,13 +3173,11 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final CinemaUiState setPlaybackSpeed$lambda$149(CinemaUiState cinemaUiState) {
         Intrinsics.checkNotNullParameter(cinemaUiState, "it");
         return CinemaUiState.copy$default(cinemaUiState, false, null, null, null, null, null, null, 0L, 0, 0, 0, 0, 0, null, false, false, 0L, 0L, 1.0f, false, false, false, null, 0, 0, null, null, false, null, false, null, null, null, null, null, null, -262145, 15, null);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit setPlaybackSpeed$lambda$150(float f) {
         ExoPlayer exoPlayer2 = exoPlayer;
         if (exoPlayer2 != null) {
@@ -3306,7 +3186,6 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final CinemaUiState setPlaybackSpeed$lambda$151(float f, CinemaUiState cinemaUiState) {
         Intrinsics.checkNotNullParameter(cinemaUiState, "it");
         return CinemaUiState.copy$default(cinemaUiState, false, null, null, null, null, null, null, 0L, 0, 0, 0, 0, 0, null, false, false, 0L, 0L, f, false, false, false, null, 0, 0, null, null, false, null, false, null, null, null, null, null, null, -262145, 15, null);
@@ -3333,7 +3212,6 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit ensureStageVisibleForIncomingCast$lambda$153() {
         CinemaPrefs cinemaPrefs;
         Object obj;
@@ -3373,7 +3251,6 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final CinemaUiState onHandshakeTrace$lambda$154(String str, CinemaUiState cinemaUiState) {
         Intrinsics.checkNotNullParameter(cinemaUiState, "it");
         return cinemaUiState.getMode() == CinemaMode.MIRRORING ? cinemaUiState : CinemaUiState.copy$default(cinemaUiState, false, null, null, null, null, null, null, 0L, 0, 0, 0, 0, 0, null, false, false, 0L, 0L, 0.0f, false, false, false, null, 0, 0, null, null, false, null, false, null, null, str, null, null, null, -1, 14, null);
@@ -3425,7 +3302,6 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         }
     }
 
-    /* JADX WARN: Code duplicated, block: B:14:0x002c A[Catch: all -> 0x0050, TryCatch #0 {, blocks: (B:6:0x000e, B:8:0x0014, B:10:0x0018, B:11:0x001b, B:12:0x001d, B:14:0x002c, B:15:0x002f), top: B:21:0x000e }] */
     @Override // com.zcplay.ext.cinema.AirPlayServerListener
     public void onMirrorStarted(final String clientIp, long sessionId) {
         CinemaVideoWorker cinemaVideoWorker;
@@ -3489,13 +3365,11 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit onMirrorStarted$lambda$159$lambda$157() {
         pendingNetworkChannels.clear();
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final CinemaUiState onMirrorStarted$lambda$159$lambda$158(String str, CinemaUiState cinemaUiState) {
         Intrinsics.checkNotNullParameter(cinemaUiState, "it");
         CinemaMode cinemaMode = CinemaMode.MIRRORING;
@@ -3530,7 +3404,6 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final CinemaUiState onMirrorVideoConfig$lambda$160(MirrorVideoConfig mirrorVideoConfig, String str, CinemaUiState cinemaUiState) {
         String str2;
         Intrinsics.checkNotNullParameter(cinemaUiState, "it");
@@ -3583,12 +3456,10 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean writeMirrorAudio$lambda$161(long j) {
         return j == activeMirrorSessionId && !mirrorAudioSuspendedForBackground && uiState.getMode() == CinemaMode.MIRRORING;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final CinemaUiState writeMirrorAudio$lambda$162(String str, CinemaUiState cinemaUiState) {
         Intrinsics.checkNotNullParameter(cinemaUiState, "it");
         return CinemaUiState.copy$default(cinemaUiState, false, null, null, null, null, null, null, 0L, 0, 0, 0, 0, 0, null, false, false, 0L, 0L, 0.0f, false, false, false, str, 0, 0, null, null, false, null, false, null, null, null, null, null, null, -4194305, 15, null);
@@ -3627,7 +3498,6 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final CinemaUiState onMirrorStopped$lambda$164$lambda$163(CinemaUiState cinemaUiState) {
         Intrinsics.checkNotNullParameter(cinemaUiState, "it");
         return CinemaUiState.copy$default(cinemaUiState, false, CinemaMode.IDLE, null, "", "", null, null, 0L, 0, 0, 0, 0, 0, null, false, false, 0L, 0L, 0.0f, false, false, false, "待机", 0, 0, null, null, false, null, false, null, null, "", null, null, null, -4247579, 14, null);
@@ -3654,7 +3524,6 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit onAirPlayVideoPlay$lambda$165(String str) {
         CinemaSessionController cinemaSessionController = INSTANCE;
         playUrlInExo$default(cinemaSessionController, str, cinemaSessionController.fpFetchUseChinese() ? "AirPlay 在线视频" : "AirPlay video", CinemaMode.AIRPLAY_VIDEO, 0L, true, false, false, null, false, 480, null);
@@ -3675,7 +3544,6 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit onAirPlayVideoRate$lambda$168(double d) {
         ExoPlayer exoPlayer2 = exoPlayer;
         if (exoPlayer2 == null) {
@@ -3726,13 +3594,11 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final CinemaUiState onAirPlayVideoRate$lambda$168$lambda$166(float f, CinemaUiState cinemaUiState) {
         Intrinsics.checkNotNullParameter(cinemaUiState, "it");
         return CinemaUiState.copy$default(cinemaUiState, false, null, null, null, null, null, null, 0L, 0, 0, 0, 0, 0, null, false, false, 0L, 0L, f, false, false, false, null, 0, 0, null, null, false, null, false, null, null, null, null, null, null, -262145, 15, null);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final CinemaUiState onAirPlayVideoRate$lambda$168$lambda$167(CinemaUiState cinemaUiState) {
         Intrinsics.checkNotNullParameter(cinemaUiState, "it");
         return CinemaUiState.copy$default(cinemaUiState, false, null, null, null, null, null, null, 0L, 0, 0, 0, 0, 0, null, false, false, 0L, 0L, 1.0f, false, false, false, null, 0, 0, null, null, false, null, false, null, null, null, null, null, null, -262145, 15, null);
@@ -3780,13 +3646,11 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         fpGuardStageVisibleForIncomingMirror();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit onAirPlayPhoto$lambda$169() {
         pendingNetworkChannels.clear();
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final CinemaUiState onAirPlayPhoto$lambda$170(byte[] bArr, CinemaUiState cinemaUiState) {
         Intrinsics.checkNotNullParameter(cinemaUiState, "it");
         return CinemaUiState.copy$default(cinemaUiState, false, CinemaMode.PHOTO, null, INSTANCE.fpFetchUseChinese() ? "AirPlay 相册投屏" : "AirPlay photos", (bArr.length / 1024) + " KB", null, null, 0L, 0, 0, 0, 0, 0, null, false, false, 0L, 0L, 1.0f, false, false, false, null, 0, 0, null, null, false, null, false, null, null, null, null, null, bArr, -819227, 7, null);
@@ -3814,7 +3678,6 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit onDlnaSetUri$lambda$171(String str, String str2, boolean z) {
         playUrlInExo$default(INSTANCE, str, str2, CinemaMode.DLNA_VIDEO, 0L, z, false, false, null, false, 480, null);
         return Unit.INSTANCE;
@@ -3834,7 +3697,6 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit onDlnaPlayWithSpeed$lambda$175(Float f) {
         ExoPlayer exoPlayer2 = exoPlayer;
         if (exoPlayer2 != null) {
@@ -3885,13 +3747,11 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final CinemaUiState onDlnaPlayWithSpeed$lambda$175$lambda$172(float f, CinemaUiState cinemaUiState) {
         Intrinsics.checkNotNullParameter(cinemaUiState, "it");
         return CinemaUiState.copy$default(cinemaUiState, false, null, null, null, null, null, null, 0L, 0, 0, 0, 0, 0, null, false, false, 0L, 0L, f, false, false, false, null, 0, 0, null, null, false, null, false, null, null, null, null, null, null, -262145, 15, null);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final CinemaUiState onDlnaPlayWithSpeed$lambda$175$lambda$173(CinemaUiState cinemaUiState) {
         Intrinsics.checkNotNullParameter(cinemaUiState, "it");
         return CinemaUiState.copy$default(cinemaUiState, false, null, null, null, null, null, null, 0L, 0, 0, 0, 0, 0, null, false, false, 0L, 0L, 1.0f, false, false, false, null, 0, 0, null, null, false, null, false, null, null, null, null, null, null, -262145, 15, null);
@@ -3906,7 +3766,6 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit onDlnaPause$lambda$176() {
         ExoPlayer exoPlayer2 = exoPlayer;
         if (exoPlayer2 != null) {
@@ -3971,19 +3830,16 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         fpGuardStageVisibleForIncomingMirror();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit onWebCastImage$lambda$177() {
         pendingNetworkChannels.clear();
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final CinemaUiState onWebCastImage$lambda$178(String str, byte[] bArr, CinemaUiState cinemaUiState) {
         Intrinsics.checkNotNullParameter(cinemaUiState, "it");
         return CinemaUiState.copy$default(cinemaUiState, false, CinemaMode.PHOTO, null, str, INSTANCE.fpFetchUseChinese() ? "扫码照片直投" : "QR photo casting", null, null, 0L, 0, 0, 0, 0, 0, null, false, false, 0L, 0L, 1.0f, false, false, false, null, 0, 0, null, null, false, null, false, null, null, null, null, null, bArr, -819227, 7, null);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit onWebToggleSurround$lambda$179() {
         INSTANCE.fpFlipSpatial();
         return Unit.INSTANCE;
@@ -4003,7 +3859,6 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         return setPlaybackSpeed(speed, false);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit onWebSwitchDisplay$lambda$180() {
         switchDisplayTarget$default(INSTANCE, null, 1, null);
         return Unit.INSTANCE;
@@ -4027,7 +3882,6 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
             listFpCatalogDisplays = CollectionsKt.emptyList();
         }
         return CollectionsKt.sortedWith(listFpCatalogDisplays, new Comparator() { // from class: com.zcplay.ext.cinema.CinemaSessionController$queryWebDisplays$$inlined$sortedBy$1
-            /* JADX WARN: Multi-variable type inference failed */
             @Override // java.util.Comparator
             public final int compare(T t, T t2) {
                 return ComparisonsKt.compareValues(Integer.valueOf(((CinemaDisplayChoice) t).getDisplayId()), Integer.valueOf(((CinemaDisplayChoice) t2).getDisplayId()));
@@ -4060,7 +3914,6 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         return false;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit onWebSelectDisplay$lambda$184(int i) {
         CinemaSessionController cinemaSessionController = INSTANCE;
         selectPlaybackDisplay$default(cinemaSessionController, i, null, floatingStageAttached && !cinemaSessionController.fpHoldsLiveStage(mainStageActivity), 2, null);
@@ -4084,7 +3937,6 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final CinemaUiState onWebImportSource$lambda$185(CinemaUiState cinemaUiState) {
         Intrinsics.checkNotNullParameter(cinemaUiState, "it");
         return CinemaUiState.copy$default(cinemaUiState, false, null, null, null, null, null, null, cinemaUiState.fpFetchOriginRevision() + 1, 0, 0, 0, 0, 0, null, false, false, 0L, 0L, 0.0f, false, false, false, null, 0, 0, null, null, false, null, false, null, null, null, null, null, null, -129, 15, null);
@@ -4120,7 +3972,6 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         return new DlnaPlaybackSnapshot(str2, str3, title, durationMs, positionMs, i, z, zFpFetchSpatialEnabled, iFpFetchAirplayEp, zFpFetchAirplayListening, zFpFetchMdnsLive, strFpFetchMdnsState, strFpFetchHandshakeHint, airPlayRtspServer != null ? airPlayRtspServer.fpFetchTotalAcceptedConnections() : 0, playbackSpeed, zFpFetchCanAdjustPlaybackVel);
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
     static /* synthetic */ void playUrlInExo$default(CinemaSessionController cinemaSessionController, String str, String str2, CinemaMode cinemaMode, long j, boolean z, boolean z2, boolean z3, Map map, boolean z4, int i, Object obj) {
         if ((i & 32) != 0) {
             z2 = false;
@@ -4137,9 +3988,6 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         cinemaSessionController.fpStreamUriInExo(str, str2, cinemaMode, j, z, z2, z3, map, z4);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX WARN: Code duplicated, block: B:67:0x01b5  */
-    /* JADX WARN: Type inference failed for: r5v8, types: [com.zcplay.ext.cinema.CinemaSessionController$playUrlInExo$playerBuilder$renderersFactory$1] */
     public final void fpStreamUriInExo(String str, final String str2, final CinemaMode cinemaMode, final long j, final boolean z, boolean z2, boolean z3, Map<String, String> map, boolean z4) {
         String str3;
         ExoPlayer.Builder mediaSourceFactory;
@@ -4305,20 +4153,17 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         fpEnqueueMainDelayed(cinemaSessionController$progressTicker$1, 500L);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit playUrlInExo$lambda$186(PluginRuntimeHost pluginRuntimeHost, String str) {
         Intrinsics.checkNotNullParameter(str, "msg");
         pluginRuntimeHost.log("ZCarPlay-AirPlayCinema", str);
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final CinemaUiState playUrlInExo$lambda$187(CinemaUiState cinemaUiState) {
         Intrinsics.checkNotNullParameter(cinemaUiState, "it");
         return CinemaUiState.copy$default(cinemaUiState, false, null, null, null, null, null, null, 0L, 0, 0, 0, 0, 0, null, false, false, 0L, 0L, 0.0f, false, false, false, "2.0", 0, 0, null, null, false, null, false, null, null, null, null, null, null, -4194305, 15, null);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean playUrlInExo$lambda$188() {
         CinemaPrefs cinemaPrefs = prefs;
         if (cinemaPrefs != null) {
@@ -4327,7 +4172,6 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         return false;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit playUrlInExo$lambda$190(final String str) {
         Intrinsics.checkNotNullParameter(str, "label");
         INSTANCE.updateState(new Function1() { // from class: com.zcplay.ext.cinema.CinemaSessionController$$ExternalSyntheticLambda41
@@ -4338,13 +4182,11 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final CinemaUiState playUrlInExo$lambda$190$lambda$189(String str, CinemaUiState cinemaUiState) {
         Intrinsics.checkNotNullParameter(cinemaUiState, "it");
         return CinemaUiState.copy$default(cinemaUiState, false, null, null, null, null, null, null, 0L, 0, 0, 0, 0, 0, null, false, false, 0L, 0L, 0.0f, false, false, false, str, 0, 0, null, null, false, null, false, null, null, null, null, null, null, -4194305, 15, null);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final CinemaUiState playUrlInExo$lambda$194(CinemaMode cinemaMode, boolean z, boolean z2, String str, long j, CinemaUiState cinemaUiState) {
         String str2;
         String str3;
@@ -4384,7 +4226,6 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit applyExoVolume$lambda$195() {
         float fCoerceIn = currentMuted ? 0.0f : RangesKt.coerceIn(currentVolumePercent / 100.0f, 0.0f, 1.0f);
         CinemaExoFocusController cinemaExoFocusController = exoFocus;
@@ -4416,7 +4257,6 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit releaseExoPlayer$lambda$199(ExoPlayer exoPlayer2) {
         try {
             Result.Companion companion = Result.Companion;
@@ -4445,7 +4285,6 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void updateState(Function1<? super CinemaUiState, CinemaUiState> transform) {
         synchronized (stateLock) {
             CinemaSessionController cinemaSessionController = INSTANCE;
@@ -4463,7 +4302,6 @@ public final class CinemaSessionController implements AirPlayServerListener, Dln
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit updateState$lambda$202$lambda$201(CinemaUiState cinemaUiState) {
         Iterator<Function1<CinemaUiState, Unit>> it = listeners.iterator();
         Intrinsics.checkNotNullExpressionValue(it, "iterator(...)");

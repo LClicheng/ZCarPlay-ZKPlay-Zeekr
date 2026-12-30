@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.setup;
 
-/* JADX INFO: compiled from: SetupGuide.kt */
 @kotlin.Metadata(d1 = {"\u0000<\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\b\n\u0002\b\u0005\n\u0002\u0010 \n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u0002\n\u0002\b\u0005\bÆ\u0002\u0018\u00002\u00020\u0001:\u0003\u001a\u001b\u001cB\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\f\u0010\n\u001a\b\u0012\u0004\u0012\u00020\f0\u000bJ\u000e\u0010\r\u001a\u00020\u000e2\u0006\u0010\u000f\u001a\u00020\u0010J\u0016\u0010\u0011\u001a\u00020\u000e2\u0006\u0010\u000f\u001a\u00020\u00102\u0006\u0010\u0012\u001a\u00020\u000eJ\u0018\u0010\u0013\u001a\n \u0015*\u0004\u0018\u00010\u00140\u00142\u0006\u0010\u000f\u001a\u00020\u0010H\u0002J\u000e\u0010\u0016\u001a\u00020\u000e2\u0006\u0010\u000f\u001a\u00020\u0010J\u000e\u0010\u0017\u001a\u00020\u00182\u0006\u0010\u000f\u001a\u00020\u0010J\u0016\u0010\u0019\u001a\u00020\u000e2\u0006\u0010\u0016\u001a\u00020\u000e2\u0006\u0010\u0012\u001a\u00020\u000eR\u000e\u0010\u0004\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0007\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\t\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000¨\u0006\u001d"}, d2 = {"Lcom/shilapi/xcertplay/setup/SetupGuide;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "STEP_CONNECTION", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "STEP_IPHONE", "STEP_FEATURES", "STEP_DONE", "STEP_COUNT", "features", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Lcom/shilapi/xcertplay/setup/SetupGuide$Entry;", "applyGenerationDefaults", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "context", "Landroid/content/Context;", "applyFirstSetupDefaults", "phoneChosen", "prefs", "Landroid/content/SharedPreferences;", "kotlin.jvm.PlatformType", "seen", "markSeen", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "shouldOpenOnLaunch", "Feature", "Status", "Entry", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class SetupGuide {
     public static final com.shilapi.xcertplay.setup.SetupGuide INSTANCE = new com.shilapi.xcertplay.setup.SetupGuide();
@@ -10,7 +9,6 @@ public final class SetupGuide {
     public static final int STEP_FEATURES = 2;
     public static final int STEP_IPHONE = 1;
 
-    /* JADX INFO: compiled from: SetupGuide.kt */
     @kotlin.Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0010\u0010\n\u0002\b\u0006\b\u0086\u0081\u0002\u0018\u00002\b\u0012\u0004\u0012\u00020\u00000\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003j\u0002\b\u0004j\u0002\b\u0005j\u0002\b\u0006¨\u0006\u0007"}, d2 = {"Lcom/shilapi/xcertplay/setup/SetupGuide$Feature;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Ljava/lang/String;I)V", "AUTO_CONNECT", "LOCATION", "CLUSTER_MAP", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public enum Feature {
         AUTO_CONNECT,
@@ -24,7 +22,6 @@ public final class SetupGuide {
         }
     }
 
-    /* JADX INFO: compiled from: SetupGuide.kt */
     @kotlin.Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0010\u0010\n\u0002\b\u0006\b\u0086\u0081\u0002\u0018\u00002\b\u0012\u0004\u0012\u00020\u00000\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003j\u0002\b\u0004j\u0002\b\u0005j\u0002\b\u0006¨\u0006\u0007"}, d2 = {"Lcom/shilapi/xcertplay/setup/SetupGuide$Status;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Ljava/lang/String;I)V", "TESTED", "EXPERIMENTAL", "HIDDEN", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public enum Status {
         TESTED,
@@ -45,7 +42,6 @@ public final class SetupGuide {
     private SetupGuide() {
     }
 
-    /* JADX INFO: compiled from: SetupGuide.kt */
     @kotlin.Metadata(d1 = {"\u0000*\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0002\b\u000f\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0000\b\u0086\b\u0018\u00002\u00020\u0001B\u001f\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\u0006\u0010\u0006\u001a\u00020\u0007¢\u0006\u0004\b\b\u0010\tJ\t\u0010\u0010\u001a\u00020\u0003HÆ\u0003J\t\u0010\u0011\u001a\u00020\u0005HÆ\u0003J\t\u0010\u0012\u001a\u00020\u0007HÆ\u0003J'\u0010\u0013\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u00052\b\b\u0002\u0010\u0006\u001a\u00020\u0007HÆ\u0001J\u0013\u0010\u0014\u001a\u00020\u00072\b\u0010\u0015\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010\u0016\u001a\u00020\u0017HÖ\u0001J\t\u0010\u0018\u001a\u00020\u0019HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\n\u0010\u000bR\u0011\u0010\u0004\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\f\u0010\rR\u0011\u0010\u0006\u001a\u00020\u0007¢\u0006\b\n\u0000\u001a\u0004\b\u000e\u0010\u000f¨\u0006\u001a"}, d2 = {"Lcom/shilapi/xcertplay/setup/SetupGuide$Entry;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "feature", "Lcom/shilapi/xcertplay/setup/SetupGuide$Feature;", "status", "Lcom/shilapi/xcertplay/setup/SetupGuide$Status;", "needsAdb", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Lcom/shilapi/xcertplay/setup/SetupGuide$Feature;Lcom/shilapi/xcertplay/setup/SetupGuide$Status;Z)V", "getFeature", "()Lcom/shilapi/xcertplay/setup/SetupGuide$Feature;", "getStatus", "()Lcom/shilapi/xcertplay/setup/SetupGuide$Status;", "getNeedsAdb", "()Z", "component1", "component2", "component3", "copy", "equals", "other", "hashCode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "toString", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final /* data */ class Entry {
         private final com.shilapi.xcertplay.setup.SetupGuide.Feature feature;
@@ -65,17 +61,14 @@ public final class SetupGuide {
             return entry.copy(feature, status, z);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final com.shilapi.xcertplay.setup.SetupGuide.Feature getFeature() {
             return this.feature;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final com.shilapi.xcertplay.setup.SetupGuide.Status getStatus() {
             return this.status;
         }
 
-        /* JADX INFO: renamed from: component3, reason: from getter */
         public final boolean getNeedsAdb() {
             return this.needsAdb;
         }

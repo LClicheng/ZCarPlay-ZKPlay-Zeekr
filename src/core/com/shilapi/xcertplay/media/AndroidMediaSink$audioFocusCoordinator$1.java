@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.media;
 
-/* JADX INFO: compiled from: AndroidMediaSink.kt */
 @kotlin.Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
 final /* synthetic */ class AndroidMediaSink$audioFocusCoordinator$1 extends kotlin.jvm.internal.FunctionReferenceImpl implements kotlin.jvm.functions.Function3<java.lang.Boolean, java.lang.Boolean, java.lang.Boolean, kotlin.Unit> {
     AndroidMediaSink$audioFocusCoordinator$1(java.lang.Object obj) {

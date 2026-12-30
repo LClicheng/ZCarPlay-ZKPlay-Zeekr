@@ -7,7 +7,6 @@ import kotlin.jvm.functions.Function1;
 import kotlin.jvm.internal.FunctionReferenceImpl;
 import kotlin.jvm.internal.Intrinsics;
 
-/* JADX INFO: compiled from: DlnaMediaRenderer.kt */
 @Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
 final /* synthetic */ class DlnaMediaRenderer$importSource$3 extends FunctionReferenceImpl implements Function1<URL, Unit> {
     public static final DlnaMediaRenderer$importSource$3 INSTANCE = new DlnaMediaRenderer$importSource$3();

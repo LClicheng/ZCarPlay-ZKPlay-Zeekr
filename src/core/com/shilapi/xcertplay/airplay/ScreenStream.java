@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.airplay;
 
-/* JADX INFO: compiled from: ScreenStream.kt */
 @kotlin.Metadata(d1 = {"\u0000t\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0012\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u000e\n\u0002\u0010\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u000b\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\t\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0005\u0018\u0000 22\u00020\u0001:\u000212B-\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\u0014\b\u0002\u0010\u0006\u001a\u000e\u0012\u0004\u0012\u00020\b\u0012\u0004\u0012\u00020\t0\u0007¢\u0006\u0004\b\n\u0010\u000bJ\u0018\u0010\u0019\u001a\u00020\u001a2\u0006\u0010\u0017\u001a\u00020\u00182\b\b\u0002\u0010\u001b\u001a\u00020\u001cJ\b\u0010\u001d\u001a\u00020\tH\u0016J\u0010\u0010\u001e\u001a\u00020\t2\u0006\u0010\u001f\u001a\u00020\u0012H\u0002J\u0010\u0010 \u001a\u00020\t2\u0006\u0010!\u001a\u00020\u0014H\u0002J8\u0010\"\u001a\u00020\t2\u0006\u0010#\u001a\u00020\u00032\u0006\u0010$\u001a\u00020\u00032\u0006\u0010%\u001a\u00020\u001a2\u0006\u0010&\u001a\u00020\u00032\u0006\u0010'\u001a\u00020(2\u0006\u0010)\u001a\u00020*H\u0002J \u0010+\u001a\u00020,2\u0006\u0010-\u001a\u00020.2\u0006\u0010/\u001a\u00020\u00032\u0006\u00100\u001a\u00020\u001aH\u0002R\u000e\u0010\u0002\u001a\u00020\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010\u0006\u001a\u000e\u0012\u0004\u0012\u00020\b\u0012\u0004\u0012\u00020\t0\u0007X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\f\u001a\u00020\rX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u000e\u001a\u00020\u000fX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0010\u001a\u00020\rX\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\u0011\u001a\u0004\u0018\u00010\u0012X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u0013\u001a\u0004\u0018\u00010\u0014X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u0015\u001a\u0004\u0018\u00010\u0016X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0017\u001a\u00020\u0018X\u0082\u000e¢\u0006\u0002\n\u0000¨\u00063"}, d2 = {"Lcom/shilapi/xcertplay/airplay/ScreenStream;", "Ljava/io/Closeable;", "key", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "expectedPeer", "Ljava/net/InetAddress;", "onDiagnostic", "Lkotlin/Function1;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "([BLjava/net/InetAddress;Lkotlin/jvm/functions/Function1;)V", "closed", "Ljava/util/concurrent/atomic/AtomicBoolean;", "frameCounter", "Ljava/util/concurrent/atomic/AtomicLong;", "firstFrameLogged", "server", "Ljava/net/ServerSocket;", "socket", "Ljava/net/Socket;", "thread", "Ljava/lang/Thread;", "listener", "Lcom/shilapi/xcertplay/airplay/ScreenStream$Listener;", "listen", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "networkStack", "Lcom/shilapi/xcertplay/airplay/AirPlayNetworkStack;", "close", "accept", "bound", "run", "sock", "onMessage", "header", "body", "bodySize", "nonceScratch", "stats", "Lcom/shilapi/xcertplay/airplay/StreamReceiveStats;", "arrivalNanos", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "readFullyInto", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "input", "Ljava/io/InputStream;", "output", "length", "Listener", "Companion", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class ScreenStream implements java.io.Closeable {
     private static final com.shilapi.xcertplay.airplay.ScreenStream.Companion Companion = new com.shilapi.xcertplay.airplay.ScreenStream.Companion(null);
@@ -45,7 +44,6 @@ public final class ScreenStream implements java.io.Closeable {
     private java.net.Socket socket;
     private java.lang.Thread thread;
 
-    /* JADX WARN: Multi-variable type inference failed */
     public ScreenStream(byte[] bArr, java.net.InetAddress inetAddress, kotlin.jvm.functions.Function1<? super java.lang.String, kotlin.Unit> function1) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(bArr, "key");
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(inetAddress, "expectedPeer");
@@ -92,13 +90,11 @@ public final class ScreenStream implements java.io.Closeable {
         } : function1);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit _init_$lambda$0(java.lang.String str) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, com.shilapi.xcertplay.AppLocale.ITALIAN);
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: compiled from: ScreenStream.kt */
     @kotlin.Metadata(d1 = {"\u0000.\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\u0012\n\u0002\b\u0003\n\u0002\u0010\t\n\u0002\b\u0003\n\u0002\u0010\u0003\n\u0000\bf\u0018\u00002\u00020\u0001J\u0010\u0010\u0002\u001a\u00020\u00032\u0006\u0010\u0004\u001a\u00020\u0005H\u0016J\u0010\u0010\u0006\u001a\u00020\u00032\u0006\u0010\u0007\u001a\u00020\bH\u0016J\u0010\u0010\t\u001a\u00020\u00032\u0006\u0010\n\u001a\u00020\bH\u0016J \u0010\t\u001a\u00020\u00032\u0006\u0010\n\u001a\u00020\b2\u0006\u0010\u000b\u001a\u00020\f2\u0006\u0010\r\u001a\u00020\fH\u0016J\u0012\u0010\u000e\u001a\u00020\u00032\b\u0010\u000f\u001a\u0004\u0018\u00010\u0010H\u0016¨\u0006\u0011À\u0006\u0003"}, d2 = {"Lcom/shilapi/xcertplay/airplay/ScreenStream$Listener;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "onCodec", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "codec", "Lcom/shilapi/xcertplay/airplay/VideoCodec;", "onConfig", "codecData", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "onFrame", "naluBytes", "senderNanos", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "arrivalNanos", "onClosed", "cause", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public interface Listener {
         default void onClosed(java.lang.Throwable cause) {
@@ -116,7 +112,6 @@ public final class ScreenStream implements java.io.Closeable {
             kotlin.jvm.internal.Intrinsics.checkNotNullParameter(naluBytes, "naluBytes");
         }
 
-        /* JADX INFO: compiled from: ScreenStream.kt */
         @kotlin.Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
         public static final class DefaultImpls {
             @java.lang.Deprecated
@@ -192,7 +187,6 @@ public final class ScreenStream implements java.io.Closeable {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void accept(java.net.ServerSocket bound) throws java.lang.Throwable {
         try {
             java.net.Socket socketFpOpAcceptFrom = com.shilapi.xcertplay.airplay.AirPlayTcpAcceptedKt.fpOpAcceptFrom(bound, this.expectedPeer, new kotlin.jvm.functions.Function1() { // from class: com.shilapi.xcertplay.airplay.ScreenStream$$ExternalSyntheticLambda0
@@ -210,7 +204,6 @@ public final class ScreenStream implements java.io.Closeable {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit accept$lambda$3(com.shilapi.xcertplay.airplay.ScreenStream screenStream, java.net.InetAddress inetAddress) {
         screenStream.onDiagnostic.invoke("Video: rejected sender outside the control session");
         return kotlin.Unit.INSTANCE;
@@ -379,7 +372,6 @@ public final class ScreenStream implements java.io.Closeable {
         return true;
     }
 
-    /* JADX INFO: compiled from: ScreenStream.kt */
     @kotlin.Metadata(d1 = {"\u0000\u001a\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\b\n\u0002\b\t\b\u0082\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003R\u000e\u0010\u0004\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0007X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\u0007X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\t\u001a\u00020\u0007X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\n\u001a\u00020\u0007X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u000b\u001a\u00020\u0007X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\f\u001a\u00020\u0007X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\r\u001a\u00020\u0007X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u000e\u001a\u00020\u0007X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u000f\u001a\u00020\u0007X\u0086T¢\u0006\u0002\n\u0000¨\u0006\u0010"}, d2 = {"Lcom/shilapi/xcertplay/airplay/ScreenStream$Companion;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "TAG", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "HEADER_LEN", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "OPCODE_OFFSET", "OP_VIDEO_FRAME", "OP_VIDEO_CONFIG", "MAX_BODY", "INITIAL_BODY_SCRATCH_BYTES", "MAX_RETAINED_BODY_SCRATCH_BYTES", "VIDEO_SOCKET_RECEIVE_BUFFER_BYTES", "VIDEO_STREAM_BUFFER_BYTES", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static final class Companion {
         public /* synthetic */ Companion(kotlin.jvm.internal.DefaultConstructorMarker defaultConstructorMarker) {

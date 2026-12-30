@@ -22,13 +22,11 @@ import kotlin.jvm.internal.Intrinsics;
 import kotlin.math.MathKt;
 import kotlin.text.StringsKt;
 
-/* JADX INFO: compiled from: CastCloser.kt */
 @Metadata(d1 = {"\u00006\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\u0010\b\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0010\u000e\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0005\bÀ\u0002\u0018\u00002\u00020\u0001:\u0001\u0014B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u000e\u0010\t\u001a\u00020\n2\u0006\u0010\u000b\u001a\u00020\u0006J\u0010\u0010\f\u001a\u0004\u0018\u00010\r2\u0006\u0010\u000b\u001a\u00020\u0006J\u001e\u0010\u000e\u001a\u00020\n2\u0006\u0010\u000f\u001a\u00020\u00102\u0006\u0010\u000b\u001a\u00020\u00062\u0006\u0010\u0011\u001a\u00020\rJ\u000e\u0010\u0012\u001a\u00020\n2\u0006\u0010\u000b\u001a\u00020\u0006J\u0006\u0010\u0013\u001a\u00020\u0006R*\u0010\u0004\u001a\u001e\u0012\u0004\u0012\u00020\u0006\u0012\u0004\u0012\u00020\u00070\u0005j\u000e\u0012\u0004\u0012\u00020\u0006\u0012\u0004\u0012\u00020\u0007`\bX\u0082\u0004¢\u0006\u0002\n\u0000¨\u0006\u0015"}, d2 = {"Lcom/zcplay/ext/cast/CastCoverPresenter;", "", "<init>", "()V", "shown", "Ljava/util/LinkedHashMap;", "", "Lcom/zcplay/ext/cast/CastCoverPresenter$CoverEntry;", "Lkotlin/collections/LinkedHashMap;", "isCovering", "", "displayId", "coveredLabel", "", "show", "hostActivity", "Landroid/app/Activity;", "label", "dismissOn", "dismissAll", "CoverEntry", SecondaryCastExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class CastCoverPresenter {
     public static final CastCoverPresenter INSTANCE = new CastCoverPresenter();
     private static final LinkedHashMap<Integer, CoverEntry> shown = new LinkedHashMap<>();
 
-    /* JADX INFO: compiled from: CastCloser.kt */
     @Metadata(d1 = {"\u0000&\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0018\u0002\n\u0002\b\r\n\u0002\u0010\u000b\n\u0002\b\u0004\b\u0082\b\u0018\u00002\u00020\u0001B\u001f\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\u0006\u0010\u0006\u001a\u00020\u0007¢\u0006\u0004\b\b\u0010\tJ\t\u0010\u0010\u001a\u00020\u0003HÆ\u0003J\t\u0010\u0011\u001a\u00020\u0005HÆ\u0003J\t\u0010\u0012\u001a\u00020\u0007HÆ\u0003J'\u0010\u0013\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u00052\b\b\u0002\u0010\u0006\u001a\u00020\u0007HÆ\u0001J\u0013\u0010\u0014\u001a\u00020\u00152\b\u0010\u0016\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010\u0017\u001a\u00020\u0003HÖ\u0001J\t\u0010\u0018\u001a\u00020\u0005HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\n\u0010\u000bR\u0011\u0010\u0004\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\f\u0010\rR\u0011\u0010\u0006\u001a\u00020\u0007¢\u0006\b\n\u0000\u001a\u0004\b\u000e\u0010\u000f¨\u0006\u0019"}, d2 = {"Lcom/zcplay/ext/cast/CastCoverPresenter$CoverEntry;", "", "displayId", "", "label", "", "presentation", "Landroid/app/Presentation;", "<init>", "(ILjava/lang/String;Landroid/app/Presentation;)V", "getDisplayId", "()I", "getLabel", "()Ljava/lang/String;", "getPresentation", "()Landroid/app/Presentation;", "component1", "component2", "component3", "copy", "equals", "", "other", "hashCode", "toString", SecondaryCastExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static final /* data */ class CoverEntry {
         private final int displayId;
@@ -48,17 +46,14 @@ public final class CastCoverPresenter {
             return coverEntry.copy(i, str, presentation);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final int getDisplayId() {
             return this.displayId;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final String getLabel() {
             return this.label;
         }
 
-        /* JADX INFO: renamed from: component3, reason: from getter */
         public final Presentation getPresentation() {
             return this.presentation;
         }
@@ -200,7 +195,6 @@ public final class CastCoverPresenter {
         return MathKt.roundToInt(i * f);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit show$lambda$6$lambda$4(CastCoverPresenter castCoverPresenter, int i) {
         castCoverPresenter.fpOpDismissOn(i);
         SecondaryBoardManager.INSTANCE.notifyStateExternally$ext_secondary_cast();

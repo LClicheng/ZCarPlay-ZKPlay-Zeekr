@@ -8,7 +8,6 @@ import java.util.Collections;
 import java.util.List;
 
 public final class ZCarPlayWorkManagerInitializer implements Initializer<WorkManager> {
-    /* JADX WARN: Can't rename method to resolve collision */
     @Override // androidx.startup.Initializer
     public WorkManager create(Context context) {
         if (!WorkManager.isInitialized()) {

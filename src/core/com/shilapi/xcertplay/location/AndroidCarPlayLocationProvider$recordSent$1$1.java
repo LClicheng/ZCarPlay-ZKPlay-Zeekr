@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.location;
 
-/* JADX INFO: compiled from: AndroidCarPlayLocationProvider.kt */
 @kotlin.Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
 final /* synthetic */ class AndroidCarPlayLocationProvider$recordSent$1$1 extends kotlin.jvm.internal.FunctionReferenceImpl implements kotlin.jvm.functions.Function2<java.lang.Integer, java.lang.Integer, java.lang.Integer> {
     public static final com.shilapi.xcertplay.location.AndroidCarPlayLocationProvider$recordSent$1$1 INSTANCE = new com.shilapi.xcertplay.location.AndroidCarPlayLocationProvider$recordSent$1$1();

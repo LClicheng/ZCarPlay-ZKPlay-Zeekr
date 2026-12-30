@@ -1,15 +1,7 @@
 package com.shilapi.xcertplay.network;
 
-/* JADX INFO: compiled from: ManualHotspotReadiness.kt */
 @kotlin.Metadata(d1 = {"\u0000\u001c\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u000e\n\u0002\u0010\u0002\n\u0000\u001a&\u0010\u0000\u001a\u0004\u0018\u00010\u00012\u0006\u0010\u0002\u001a\u00020\u00032\u0012\u0010\u0004\u001a\u000e\u0012\u0004\u0012\u00020\u0006\u0012\u0004\u0012\u00020\u00070\u0005H\u0000¨\u0006\b"}, d2 = {"selectHotspotInterface", "Lcom/shilapi/xcertplay/network/HotspotSelection;", "snapshot", "Lcom/shilapi/xcertplay/network/HotspotNetworkSnapshot;", "log", "Lkotlin/Function1;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "shared"}, k = 2, mv = {2, 2, 0}, xi = 48)
 public final class ManualHotspotReadinessKt {
-    /* JADX WARN: Code duplicated, block: B:101:0x01b7 A[DONT_INVERT] */
-    /* JADX WARN: Code duplicated, block: B:102:0x01b9  */
-    /* JADX WARN: Code duplicated, block: B:103:0x01bc  */
-    /* JADX WARN: Code duplicated, block: B:106:0x01d7  */
-    /* JADX WARN: Code duplicated, block: B:117:0x01da A[SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:98:0x01ae  */
-    /* JADX WARN: Multi-variable type inference failed */
     public static final com.shilapi.xcertplay.network.HotspotSelection fpSelectApInterface(com.shilapi.xcertplay.network.HotspotNetworkSnapshot hotspotNetworkSnapshot, kotlin.jvm.functions.Function1<? super java.lang.String, kotlin.Unit> function1) {
         java.lang.String str;
         java.util.Iterator it;

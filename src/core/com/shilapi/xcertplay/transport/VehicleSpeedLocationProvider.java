@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.transport;
 
-/* JADX INFO: compiled from: VehicleSpeedNmea.kt */
 @kotlin.Metadata(d1 = {"\u0000\\\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u000e\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\t\n\u0002\b\u0003\n\u0002\u0010\u000b\n\u0002\b\u0004\n\u0002\u0010\b\n\u0002\b\u0004\n\u0002\u0010\u0006\n\u0002\b\b\n\u0002\u0010\"\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\f\n\u0002\u0018\u0002\n\u0002\b\u0002\u0018\u0000 42\u00020\u0001:\u00014B=\u0012\u0006\u0010\u0002\u001a\u00020\u0001\u0012\u0006\u0010\u0003\u001a\u00020\u0004\u0012\u0014\b\u0002\u0010\u0005\u001a\u000e\u0012\u0004\u0012\u00020\u0007\u0012\u0004\u0012\u00020\b0\u0006\u0012\u000e\b\u0002\u0010\t\u001a\b\u0012\u0004\u0012\u00020\u000b0\n¢\u0006\u0004\b\f\u0010\rJ\u0016\u0010 \u001a\u00020\b2\f\u0010!\u001a\b\u0012\u0004\u0012\u00020\u00140\"H\u0016J\b\u0010$\u001a\u00020\u000fH\u0016J\b\u0010%\u001a\u00020&H\u0016J\u0010\u0010'\u001a\u00020\b2\u0006\u0010(\u001a\u00020\u0007H\u0016J\b\u0010)\u001a\u00020\bH\u0016J\n\u0010*\u001a\u0004\u0018\u00010\u0007H\u0016J\b\u0010+\u001a\u00020\u000fH\u0016J\b\u0010,\u001a\u00020\u000fH\u0002J\u001a\u00100\u001a\u00020\b2\u0006\u00101\u001a\u00020\u000f2\b\u00102\u001a\u0004\u0018\u000103H\u0002R\u000e\u0010\u0002\u001a\u00020\u0001X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0003\u001a\u00020\u0004X\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010\u0005\u001a\u000e\u0012\u0004\u0012\u00020\u0007\u0012\u0004\u0012\u00020\b0\u0006X\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\t\u001a\b\u0012\u0004\u0012\u00020\u000b0\nX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u000e\u001a\u00020\u000fX\u0082\u000e¢\u0006\u0002\n\u0000R\u0012\u0010\u0010\u001a\u0004\u0018\u00010\u000bX\u0082\u000e¢\u0006\u0004\n\u0002\u0010\u0011R\u000e\u0010\u0012\u001a\u00020\u000bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0013\u001a\u00020\u0014X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0015\u001a\u00020\u0014X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0016\u001a\u00020\u0014X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0017\u001a\u00020\u0014X\u0082\u000e¢\u0006\u0002\n\u0000R\u0012\u0010\u0018\u001a\u0004\u0018\u00010\u0019X\u0082\u000e¢\u0006\u0004\n\u0002\u0010\u001aR\u000e\u0010\u001b\u001a\u00020\u0019X\u0082\u000e¢\u0006\u0002\n\u0000R\u0012\u0010\u001c\u001a\u0004\u0018\u00010\u0019X\u0082\u000e¢\u0006\u0004\n\u0002\u0010\u001aR\u000e\u0010\u001d\u001a\u00020\u000fX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u001e\u001a\u00020\u000bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u001f\u001a\u00020\u000bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010#\u001a\u00020\u000fX\u0082\u000e¢\u0006\u0002\n\u0000R\u0016\u0010-\u001a\u0004\u0018\u00010\u000b8VX\u0096\u0004¢\u0006\u0006\u001a\u0004\b.\u0010/¨\u00065"}, d2 = {"Lcom/shilapi/xcertplay/transport/VehicleSpeedLocationProvider;", "Lcom/shilapi/xcertplay/transport/Iap2LocationProvider;", "position", "speed", "Lcom/shilapi/xcertplay/transport/VehicleSpeedSource;", "log", "Lkotlin/Function1;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "nowMillis", "Lkotlin/Function0;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Lcom/shilapi/xcertplay/transport/Iap2LocationProvider;Lcom/shilapi/xcertplay/transport/VehicleSpeedSource;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function0;)V", "speedRequested", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "wheelSpeedSentAtMillis", "Ljava/lang/Long;", "windowStart", "updates", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "withFix", "withSpeed", "speedSamples", "lastKmh", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Ljava/lang/Double;", "maxKmh", "sentSpeed", "positionSentOnce", "lastPositionSentAtMillis", "lastSpeedSentAtMillis", "onRequested", "components", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "speedStarted", "start", "reportingSnapshot", "Lcom/shilapi/xcertplay/transport/LocationReportingSnapshot;", "onReportSent", "sentence", "stop", "latestNmea", "hasNewFix", "speedReadyToFlush", "newFixPollMillis", "getNewFixPollMillis", "()Ljava/lang/Long;", "record", "hasFix", "reading", "Lcom/shilapi/xcertplay/transport/VehicleSpeedReading;", "Companion", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class VehicleSpeedLocationProvider implements com.shilapi.xcertplay.transport.Iap2LocationProvider {
     public static final long POSITION_HEARTBEAT_MILLIS = 1500;
@@ -28,7 +27,6 @@ public final class VehicleSpeedLocationProvider implements com.shilapi.xcertplay
     private int withFix;
     private int withSpeed;
 
-    /* JADX WARN: Multi-variable type inference failed */
     public VehicleSpeedLocationProvider(com.shilapi.xcertplay.transport.Iap2LocationProvider iap2LocationProvider, com.shilapi.xcertplay.transport.VehicleSpeedSource vehicleSpeedSource, kotlin.jvm.functions.Function1<? super java.lang.String, kotlin.Unit> function1, kotlin.jvm.functions.Function0<java.lang.Long> function0) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(iap2LocationProvider, "position");
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(vehicleSpeedSource, "speed");
@@ -70,13 +68,11 @@ public final class VehicleSpeedLocationProvider implements com.shilapi.xcertplay
         } : function0);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit _init_$lambda$0(java.lang.String str) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, com.shilapi.xcertplay.AppLocale.ITALIAN);
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final long _init_$lambda$1() {
         return java.lang.System.nanoTime() / 1000000;
     }
@@ -179,10 +175,6 @@ public final class VehicleSpeedLocationProvider implements com.shilapi.xcertplay
         return this.position.hasNewFix() || fpVelPrimedToDrain();
     }
 
-    /* JADX WARN: Code restructure failed: missing block: B:10:0x0027, code lost:
-    
-        if (java.lang.Math.abs(r0.doubleValue() - r3.doubleValue()) >= 0.15d) goto L11;
-     */
     /*
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
@@ -253,12 +245,6 @@ public final class VehicleSpeedLocationProvider implements com.shilapi.xcertplay
         return this.position.getNewFixPollMillis();
     }
 
-    /* JADX WARN: Code duplicated, block: B:37:0x00db  */
-    /* JADX WARN: Code duplicated, block: B:47:0x0157  */
-    /* JADX WARN: Code duplicated, block: B:48:0x0169  */
-    /* JADX WARN: Code duplicated, block: B:50:0x016c  */
-    /* JADX WARN: Code duplicated, block: B:51:0x016f  */
-    /* JADX WARN: Instruction removed from duplicated block: B:47:0x0157, please report this as an issue */
     private final void record(boolean hasFix, com.shilapi.xcertplay.transport.VehicleSpeedReading reading) {
         java.lang.String str;
         long j;

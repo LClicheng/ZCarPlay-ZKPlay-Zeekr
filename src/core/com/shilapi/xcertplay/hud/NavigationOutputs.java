@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.hud;
 
-/* JADX INFO: compiled from: NavigationOutputs.kt */
 @kotlin.Metadata(d1 = {"\u0000`\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0010\u0002\n\u0000\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u000f\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0002\b\u0005\bÆ\u0002\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u000e\u0010\u001a\u001a\u00020\u00142\u0006\u0010\u001b\u001a\u00020\u0010J\u000e\u0010\u001c\u001a\u00020\u00142\u0006\u0010\u001b\u001a\u00020\u0010J\u000e\u0010\u001d\u001a\u00020\u00142\u0006\u0010\u001e\u001a\u00020\rJ\u000e\u0010\u001f\u001a\u00020\u00142\u0006\u0010\u001e\u001a\u00020\rJ\u000e\u0010 \u001a\u00020\u00142\u0006\u0010!\u001a\u00020\u0016J\u001a\u0010\"\u001a\u00020\u00142\u0012\u0010#\u001a\u000e\u0012\u0004\u0012\u00020\u0016\u0012\u0004\u0012\u00020\u00140\u0012J\u001a\u0010$\u001a\u00020\u00142\u0012\u0010#\u001a\u000e\u0012\u0004\u0012\u00020\u0016\u0012\u0004\u0012\u00020\u00140\u0012J\u000e\u0010%\u001a\u00020\u00142\u0006\u0010&\u001a\u00020\u0016J\u000e\u0010'\u001a\u00020\u00142\u0006\u0010(\u001a\u00020)J\u001e\u0010*\u001a\u00020\u00142\u0016\u0010+\u001a\u0012\u0012\u0006\u0012\u0004\u0018\u00010\u0013\u0012\u0004\u0012\u00020\u0014\u0018\u00010\u0012J\u0006\u0010,\u001a\u00020\u0014J\u0006\u0010-\u001a\u00020\u0014J\b\u0010.\u001a\u0004\u0018\u00010/J\b\u00100\u001a\u00020\u0019H\u0002J\b\u00101\u001a\u00020\u0014H\u0002J\u0010\u00102\u001a\u00020\u00142\b\b\u0002\u00103\u001a\u00020\u0016R\u000e\u0010\u0004\u001a\u00020\u0001X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0005\u001a\u00020\u0006X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0007\u001a\u00020\bX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\t\u001a\u00020\nX\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010\u000b\u001a\u000e\u0012\u0004\u0012\u00020\r\u0012\u0004\u0012\u00020\u000e0\fX\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\u000f\u001a\u0004\u0018\u00010\u0010X\u0082\u000e¢\u0006\u0002\n\u0000R\u001e\u0010\u0011\u001a\u0012\u0012\u0006\u0012\u0004\u0018\u00010\u0013\u0012\u0004\u0012\u00020\u0014\u0018\u00010\u0012X\u0082\u000e¢\u0006\u0002\n\u0000R\u001c\u0010\u0015\u001a\u0010\u0012\u0004\u0012\u00020\u0016\u0012\u0004\u0012\u00020\u0014\u0018\u00010\u0012X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0017\u001a\u00020\u0016X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u0018\u001a\u0004\u0018\u00010\u0019X\u0082\u000e¢\u0006\u0002\n\u0000¨\u00064"}, d2 = {"Lcom/shilapi/xcertplay/hud/NavigationOutputs;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "lock", "route", "Lcom/shilapi/xcertplay/hud/RouteGuidanceState;", "song", "Lcom/shilapi/xcertplay/hud/ClusterSongState;", "call", "Lcom/shilapi/xcertplay/hud/CarPlayCallState;", "outputs", "Ljava/util/concurrent/ConcurrentHashMap;", "Lcom/shilapi/xcertplay/hud/VehicleNavigationOutput;", "Lcom/shilapi/xcertplay/hud/NavigationOutputWorker;", "app", "Landroid/content/Context;", "overlayListener", "Lkotlin/Function1;", "Lcom/shilapi/xcertplay/hud/ClusterTurnGuidance;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "streamControl", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "mapVisible", "published", "Lcom/shilapi/xcertplay/hud/NavigationOutputState;", "onAppOpened", "context", "start", "register", "output", "unregister", "setClusterMapShown", "shown", "setClusterStreamControl", "control", "clearClusterStreamControl", "requestClusterStreamVisible", "visible", "onFrame", "frame", "Lcom/shilapi/xcertplay/iap2/wire/Iap2Frame;", "setTurnOverlayListener", "listener", "refreshTurnOverlay", "carPlaySessionStarted", "carPlayCall", "Lcom/shilapi/xcertplay/hud/CarPlayCallCard;", "snapshot", "publish", "endNow", "preserveTurnOverlay", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class NavigationOutputs {
     private static volatile android.content.Context app;
@@ -41,7 +40,6 @@ public final class NavigationOutputs {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit start$lambda$1$lambda$0(com.shilapi.xcertplay.hud.VehicleNavigationOutput vehicleNavigationOutput, android.content.Context context) {
         android.content.Context applicationContext = context.getApplicationContext();
         kotlin.jvm.internal.Intrinsics.checkNotNullExpressionValue(applicationContext, "getApplicationContext(...)");
@@ -71,13 +69,11 @@ public final class NavigationOutputs {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit register$lambda$2(com.shilapi.xcertplay.hud.VehicleNavigationOutput vehicleNavigationOutput, android.content.Context context) {
         vehicleNavigationOutput.initialize(context);
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit register$lambda$3(com.shilapi.xcertplay.hud.VehicleNavigationOutput vehicleNavigationOutput) {
         vehicleNavigationOutput.update(INSTANCE.snapshot());
         return kotlin.Unit.INSTANCE;
@@ -221,7 +217,6 @@ public final class NavigationOutputs {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit publish$lambda$14$lambda$13(com.shilapi.xcertplay.hud.VehicleNavigationOutput vehicleNavigationOutput, com.shilapi.xcertplay.hud.NavigationOutputState navigationOutputState) {
         vehicleNavigationOutput.update(navigationOutputState);
         return kotlin.Unit.INSTANCE;

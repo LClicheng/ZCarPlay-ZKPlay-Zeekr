@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.airplay;
 
-/* JADX INFO: compiled from: AirPlaySession.kt */
 @kotlin.Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
 final /* synthetic */ class AirPlaySession$activateMediaProbe$1$1 extends kotlin.jvm.internal.AdaptedFunctionReference implements kotlin.jvm.functions.Function1<java.lang.String, kotlin.Unit> {
     AirPlaySession$activateMediaProbe$1$1(java.lang.Object obj) {

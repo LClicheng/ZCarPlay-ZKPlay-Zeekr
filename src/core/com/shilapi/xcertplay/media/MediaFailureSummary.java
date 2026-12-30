@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.media;
 
-/* JADX INFO: compiled from: MediaFailureSummary.kt */
 @kotlin.Metadata(d1 = {"\u0000 \n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\u0003\n\u0002\b\u0003\n\u0002\u0010\b\n\u0000\bÀ\u0002\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u000e\u0010\u0004\u001a\u00020\u00052\u0006\u0010\u0006\u001a\u00020\u0007J\u0018\u0010\b\u001a\u00020\u00052\u0006\u0010\t\u001a\u00020\u00052\u0006\u0010\n\u001a\u00020\u000bH\u0002¨\u0006\f"}, d2 = {"Lcom/shilapi/xcertplay/media/MediaFailureSummary;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "describe", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.MapEmbedService.KEY_ERROR, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "identifier", "value", "limit", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class MediaFailureSummary {
     public static final com.shilapi.xcertplay.media.MediaFailureSummary INSTANCE = new com.shilapi.xcertplay.media.MediaFailureSummary();
@@ -8,7 +7,6 @@ public final class MediaFailureSummary {
     private MediaFailureSummary() {
     }
 
-    /* JADX WARN: Code duplicated, block: B:31:0x00e4  */
     public final java.lang.String describe(java.lang.Throwable error) throws java.io.IOException {
         java.lang.Object obj;
         java.lang.String str;
@@ -75,7 +73,6 @@ public final class MediaFailureSummary {
         return "error=" + identifier(simpleName, 64) + " causes=" + strJoinToString$default + " at=" + str;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final java.lang.CharSequence describe$lambda$1(java.lang.Throwable th) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(th, com.shilapi.xcertplay.AppLocale.ITALIAN);
         com.shilapi.xcertplay.media.MediaFailureSummary mediaFailureSummary = INSTANCE;
@@ -84,7 +81,6 @@ public final class MediaFailureSummary {
         return mediaFailureSummary.identifier(simpleName, 64);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.sequences.Sequence describe$lambda$2(java.lang.Throwable th) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(th, com.shilapi.xcertplay.AppLocale.ITALIAN);
         java.lang.StackTraceElement[] stackTrace = th.getStackTrace();

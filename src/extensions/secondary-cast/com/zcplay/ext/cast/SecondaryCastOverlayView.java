@@ -42,7 +42,6 @@ import kotlin.jvm.internal.Intrinsics;
 import kotlin.math.MathKt;
 import kotlin.ranges.RangesKt;
 
-/* JADX INFO: compiled from: SecondaryCastOverlayHandle.kt */
 @Metadata(d1 = {"\u0000\u0099\u0001\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0007\n\u0002\b\u0002\n\u0002\u0010\b\n\u0002\b\u001e\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010 \n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u000f\n\u0002\u0018\u0002\n\u0002\u0010\u0002\n\u0002\b\f\n\u0002\u0018\u0002\n\u0002\b\u001d\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0019*\u0001>\b\u0000\u0018\u0000 \u009c\u00012\u00020\u0001:\u0004\u009b\u0001\u009c\u0001B\u001f\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\u0006\u0010\u0006\u001a\u00020\u0007¢\u0006\u0004\b\b\u0010\tJ\b\u0010\u000e\u001a\u00020\u000fH\u0002J(\u0010W\u001a\u00020V2\u0006\u0010X\u001a\u00020\u00122\u0006\u0010Y\u001a\u00020\u00122\u0006\u0010Z\u001a\u00020\u00122\u0006\u0010[\u001a\u00020\u0012H\u0014J.\u0010\\\u001a\u00020V2\u0006\u0010\u0011\u001a\u00020\u00122\u0006\u0010\u0013\u001a\u00020\u00122\u0006\u0010\u0014\u001a\u00020\u00122\u0006\u0010\u0010\u001a\u00020\u00072\u0006\u0010\u001c\u001a\u00020\u0007J\u001e\u0010]\u001a\u00020V2\u0006\u0010\u0015\u001a\u00020\u00122\u0006\u0010^\u001a\u00020\u00072\u0006\u0010_\u001a\u00020\u0012J&\u0010]\u001a\u00020V2\u0006\u0010\u0015\u001a\u00020\u00122\u0006\u0010^\u001a\u00020\u00072\u0006\u0010_\u001a\u00020\u00122\u0006\u0010`\u001a\u00020\u0012J.\u0010]\u001a\u00020V2\u0006\u0010\u0015\u001a\u00020\u00122\u0006\u0010^\u001a\u00020\u00072\u0006\u0010_\u001a\u00020\u00122\u0006\u0010`\u001a\u00020\u00122\u0006\u0010a\u001a\u00020\u0012J\u001c\u0010b\u001a\u000e\u0012\u0004\u0012\u00020\u0012\u0012\u0004\u0012\u00020\u00120c2\u0006\u0010d\u001a\u00020\u0012H\u0002J\u0006\u0010e\u001a\u00020\u0012J\u0006\u0010f\u001a\u00020\u0012J\u0014\u0010g\u001a\u000e\u0012\u0004\u0012\u00020\u0012\u0012\u0004\u0012\u00020\u00120cH\u0002J\u0014\u0010h\u001a\u000e\u0012\u0004\u0012\u00020\u0012\u0012\u0004\u0012\u00020\u00070cH\u0002JD\u0010i\u001a\u000e\u0012\u0004\u0012\u00020\u0012\u0012\u0004\u0012\u00020\u00120c2\u0006\u0010d\u001a\u00020\u00122\u0006\u0010j\u001a\u00020\u00072\u0006\u0010k\u001a\u00020\u00122\u0006\u0010l\u001a\u00020\u00122\u0006\u0010m\u001a\u00020\u00122\u0006\u0010n\u001a\u00020\u0012H\u0002J\b\u0010o\u001a\u00020\u0007H\u0002J\u0006\u0010p\u001a\u00020VJ\u0006\u0010q\u001a\u00020VJ\u0006\u0010r\u001a\u00020\u0007J\u0006\u0010s\u001a\u00020VJ\b\u0010t\u001a\u00020VH\u0014J\b\u0010u\u001a\u00020VH\u0002J\b\u0010v\u001a\u00020VH\u0002J\u0010\u0010w\u001a\u00020V2\u0006\u0010x\u001a\u00020\u0007H\u0002J(\u0010y\u001a\u00020V2\u0006\u0010m\u001a\u00020\u00122\u0006\u0010n\u001a\u00020\u00122\u0006\u0010z\u001a\u00020\u00122\u0006\u0010{\u001a\u00020\u0012H\u0002J\b\u0010|\u001a\u00020VH\u0002J\b\u0010}\u001a\u00020VH\u0002J\u001a\u0010~\u001a\u00020V2\u0006\u0010\u007f\u001a\u00020A2\b\u0010\u0080\u0001\u001a\u00030\u0081\u0001H\u0002J\u0015\u0010\u0082\u0001\u001a\u000e\u0012\u0004\u0012\u00020\u0012\u0012\u0004\u0012\u00020\u00120cH\u0002J\n\u0010\u0083\u0001\u001a\u00030\u0084\u0001H\u0002J\t\u0010\u0085\u0001\u001a\u00020VH\u0002J\t\u0010\u0086\u0001\u001a\u00020\u0012H\u0002J\u0014\u0010\u0087\u0001\u001a\u00020V2\t\b\u0002\u0010\u0088\u0001\u001a\u00020\u0007H\u0002J\u0012\u0010\u0089\u0001\u001a\u00020V2\u0007\u0010\u008a\u0001\u001a\u00020\u0007H\u0002J\u0015\u0010\u008b\u0001\u001a\u000e\u0012\u0004\u0012\u00020\u0012\u0012\u0004\u0012\u00020\u00070cH\u0002J\t\u0010\u008c\u0001\u001a\u00020VH\u0002J\t\u0010\u008d\u0001\u001a\u00020VH\u0002J\t\u0010\u008e\u0001\u001a\u00020VH\u0002J\u0014\u0010\u008f\u0001\u001a\u00020V2\t\b\u0002\u0010\u0090\u0001\u001a\u00020\u0007H\u0002J\u000b\u0010\u0091\u0001\u001a\u0004\u0018\u000104H\u0002J\t\u0010\u0092\u0001\u001a\u00020VH\u0002J\t\u0010\u0093\u0001\u001a\u00020VH\u0002J\t\u0010\u0094\u0001\u001a\u00020VH\u0002J\u0012\u0010\u0095\u0001\u001a\u00020V2\u0007\u0010\u0096\u0001\u001a\u000206H\u0002J\t\u0010\u0097\u0001\u001a\u00020VH\u0002J\t\u0010\u0098\u0001\u001a\u00020VH\u0002J\u0012\u0010\u0099\u0001\u001a\u00020\u00122\u0007\u0010\u009a\u0001\u001a\u00020\u0012H\u0002R\u000e\u0010\u0002\u001a\u00020\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\n\u001a\u00020\u000bX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\f\u001a\u00020\rX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0010\u001a\u00020\u0007X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0011\u001a\u00020\u0012X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0013\u001a\u00020\u0012X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0014\u001a\u00020\u0012X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0015\u001a\u00020\u0012X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0016\u001a\u00020\u0007X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0017\u001a\u00020\u0012X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0018\u001a\u00020\u0012X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0019\u001a\u00020\u0012X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u001a\u001a\u00020\u0007X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u001b\u001a\u00020\u0007X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u001c\u001a\u00020\u0007X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u001d\u001a\u00020\u0007X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u001e\u001a\u00020\u0007X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u001f\u001a\u00020\u0007X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010 \u001a\u00020\u0012X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010!\u001a\u00020\u0012X\u0082\u000e¢\u0006\u0002\n\u0000R\u0012\u0010\"\u001a\u0004\u0018\u00010\u0007X\u0082\u000e¢\u0006\u0004\n\u0002\u0010#R\u000e\u0010$\u001a\u00020\u0007X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010%\u001a\u00020\u000fX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010&\u001a\u00020\u000fX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010'\u001a\u00020\u000fX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010(\u001a\u00020\u000fX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010)\u001a\u00020\u000fX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010*\u001a\u00020\u000fX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010+\u001a\u00020\u0012X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010,\u001a\u00020\u0012X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010-\u001a\u00020\u0012X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010.\u001a\u00020\u0012X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010/\u001a\u00020\u0007X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00100\u001a\u000201X\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u00102\u001a\b\u0012\u0004\u0012\u00020403X\u0082\u000e¢\u0006\u0002\n\u0000R\u0014\u00105\u001a\b\u0012\u0004\u0012\u00020603X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00107\u001a\u00020\u0012X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00108\u001a\u00020\u0007X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00109\u001a\u00020:X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010;\u001a\u00020<X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010=\u001a\u00020>X\u0082\u0004¢\u0006\u0004\n\u0002\u0010?R\u0010\u0010@\u001a\u0004\u0018\u00010AX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010B\u001a\u0004\u0018\u00010AX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010C\u001a\u0004\u0018\u00010<X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010D\u001a\u0004\u0018\u00010EX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010F\u001a\u0004\u0018\u00010<X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010G\u001a\u0004\u0018\u00010AX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010H\u001a\u0004\u0018\u00010AX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010I\u001a\u0004\u0018\u00010AX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010J\u001a\u0004\u0018\u00010AX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010K\u001a\u0004\u0018\u00010AX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010L\u001a\u0004\u0018\u00010AX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010M\u001a\u0004\u0018\u00010<X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010N\u001a\u0004\u0018\u00010<X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010O\u001a\u0004\u0018\u00010AX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010P\u001a\u0004\u0018\u00010AX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010Q\u001a\u0004\u0018\u00010\u0001X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010R\u001a\u0004\u0018\u00010<X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010S\u001a\u0004\u0018\u00010AX\u0082\u000e¢\u0006\u0002\n\u0000R\u0014\u0010T\u001a\b\u0012\u0004\u0012\u00020V0UX\u0082\u0004¢\u0006\u0002\n\u0000¨\u0006\u009d\u0001"}, d2 = {"Lcom/zcplay/ext/cast/SecondaryCastOverlayView;", "Landroid/widget/FrameLayout;", "activity", "Landroid/app/Activity;", "host", "Lcom/zcplay/plugin/sdk/PluginRuntimeHost;", "initialDarkMode", "", "<init>", "(Landroid/app/Activity;Lcom/zcplay/plugin/sdk/PluginRuntimeHost;Z)V", "prefs", "Lcom/zcplay/ext/cast/CastPrefs;", "uiHandler", "Landroid/os/Handler;", "currentDensity", "", "darkMode", "viewportWidth", "", "viewportHeight", "reservedTopPx", "dockEdgeGravity", "dockRightHandDrive", "dockStackOffsetPx", "dockEdgeInsetPx", "dockButtonSizePx", "hostAnchorProvided", "hostDockSlotProvided", "sessionVisible", "expanded", "destroyed", "recalling", "measuredPanelWidthPx", "lastSyncedPanelWidthPx", "compactHeaderApplied", "Ljava/lang/Boolean;", "isDraggingButton", "downRawX", "downRawY", "lastRawX", "lastRawY", "dragStartRawX", "dragStartRawY", "dragStartLeftPx", "dragStartTopPx", "currentDragLeftPx", "currentDragTopPx", "movedBeforeLongPress", "longPressDragRunnable", "Ljava/lang/Runnable;", "displays", "", "Lcom/zcplay/ext/cast/CastDisplayInfo;", "apps", "Lcom/zcplay/ext/cast/CastAppEntry;", "selectedDisplayId", "scanning", "floatingButton", "Lcom/zcplay/ext/cast/CastFloatingButtonView;", "panelCard", "Landroid/widget/LinearLayout;", "scrim", "com/zcplay/ext/cast/SecondaryCastOverlayView$scrim$1", "Lcom/zcplay/ext/cast/SecondaryCastOverlayView$scrim$1;", "headerTitleView", "Landroid/widget/TextView;", "headerScreenBadge", "headerWideActions", "headerCompactActionsScroll", "Landroid/widget/HorizontalScrollView;", "headerCompactActions", "boardButton", "recallButton", "refreshButton", "minimizeButton", "screenSectionLabel", "appSectionLabel", "screenRow", "activeCastBanner", "activeCastText", "activeCastAction", "appTray", "appGridBox", "emptyAppsLabel", "boardStateListener", "Lkotlin/Function0;", "", "onSizeChanged", "w", "h", "oldw", "oldh", "onHostLayoutChanged", "onHostDockAnchorChanged", "rightHandDrive", "stackOffsetPx", "edgeInsetPx", "buttonSizePx", "resolvedButtonSizePx", "Lkotlin/Pair;", "edge", "floatingButtonWidthPx", "floatingButtonHeightPx", "liveOverlaySizePx", "resolveActiveDockAnchor", "computeDefaultButtonTopLeft", "rhd", "liveW", "liveH", "btnW", "btnH", "occupiesDefaultDockSlot", "onHostResume", "onHostPause", "onBackPressed", "onHostDestroy", "onDetachedFromWindow", "installFloatingButtonDragHandler", "enterButtonDragMode", "finishButtonDrag", "savePosition", "applyAbsoluteButtonPosition", "leftPx", "topPx", "buildOverlayViews", "applyPanelTheme", "stylePill", "button", "style", "Lcom/zcplay/ext/cast/SecondaryCastOverlayView$PillStyle;", "effectiveViewportSizePx", "buildPanelLayoutParams", "Landroid/widget/FrameLayout$LayoutParams;", "updatePanelLayoutParams", "resolveActivePanelWidthPx", "syncResponsivePanelContent", "forceGrid", "applyResponsiveHeaderMode", "compact", "resolveFallbackDockAnchor", "applyVisibilityAndPosition", "expandOverlay", "collapseToFloatingButton", "refreshDevicesAndApps", "showToast", "selectedDisplay", "updateHeaderActions", "renderScreenCards", "renderAppGrid", "onAppSelected", "entry", "recallSelectedDisplay", "toggleSecondaryBoard", "dp", "value", "PillStyle", "Companion", SecondaryCastExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class SecondaryCastOverlayView extends FrameLayout {
     private static final Companion Companion = new Companion(null);
@@ -111,7 +110,6 @@ public final class SecondaryCastOverlayView extends FrameLayout {
     private int viewportHeight;
     private int viewportWidth;
 
-    /* JADX INFO: compiled from: SecondaryCastOverlayHandle.kt */
     @Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0010\u0010\n\u0002\b\u0006\b\u0082\u0081\u0002\u0018\u00002\b\u0012\u0004\u0012\u00020\u00000\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003j\u0002\b\u0004j\u0002\b\u0005j\u0002\b\u0006¨\u0006\u0007"}, d2 = {"Lcom/zcplay/ext/cast/SecondaryCastOverlayView$PillStyle;", "", "<init>", "(Ljava/lang/String;I)V", "NEUTRAL", "ACCENT", "DANGER", SecondaryCastExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = 48)
     private enum PillStyle {
         NEUTRAL,
@@ -125,7 +123,6 @@ public final class SecondaryCastOverlayView extends FrameLayout {
         }
     }
 
-    /* JADX INFO: compiled from: SecondaryCastOverlayHandle.kt */
     @Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
     public static final /* synthetic */ class WhenMappings {
         public static final /* synthetic */ int[] $EnumSwitchMapping$0;
@@ -151,8 +148,6 @@ public final class SecondaryCastOverlayView extends FrameLayout {
     public final void onHostPause() {
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
     public SecondaryCastOverlayView(Activity activity, PluginRuntimeHost pluginRuntimeHost, boolean z) throws NoWhenBranchMatchedException {
         super(activity);
         Intrinsics.checkNotNullParameter(activity, "activity");
@@ -194,15 +189,12 @@ public final class SecondaryCastOverlayView extends FrameLayout {
         applyVisibilityAndPosition();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final float currentDensity() {
         return RangesKt.coerceAtLeast(getResources().getDisplayMetrics().density, 0.75f);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit boardStateListener$lambda$2(final SecondaryCastOverlayView secondaryCastOverlayView) {
         secondaryCastOverlayView.uiHandler.post(new Runnable() { // from class: com.zcplay.ext.cast.SecondaryCastOverlayView$$ExternalSyntheticLambda7
-            /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
             @Override // java.lang.Runnable
             public final void run() throws NoWhenBranchMatchedException {
                 SecondaryCastOverlayView.boardStateListener$lambda$2$lambda$1(this.f$0);
@@ -211,8 +203,6 @@ public final class SecondaryCastOverlayView extends FrameLayout {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     public static final void boardStateListener$lambda$2$lambda$1(SecondaryCastOverlayView secondaryCastOverlayView) throws NoWhenBranchMatchedException {
         if (secondaryCastOverlayView.destroyed || !secondaryCastOverlayView.expanded) {
             return;
@@ -236,7 +226,6 @@ public final class SecondaryCastOverlayView extends FrameLayout {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void onSizeChanged$lambda$3(SecondaryCastOverlayView secondaryCastOverlayView) {
         if (secondaryCastOverlayView.destroyed) {
             return;
@@ -248,7 +237,6 @@ public final class SecondaryCastOverlayView extends FrameLayout {
         }
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     public final void onHostLayoutChanged(int viewportWidth, int viewportHeight, int reservedTopPx, boolean darkMode, boolean sessionVisible) throws NoWhenBranchMatchedException {
         if (this.destroyed) {
             return;
@@ -285,7 +273,6 @@ public final class SecondaryCastOverlayView extends FrameLayout {
         applyVisibilityAndPosition();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void onHostLayoutChanged$lambda$4(SecondaryCastOverlayView secondaryCastOverlayView) {
         if (secondaryCastOverlayView.destroyed || !secondaryCastOverlayView.expanded) {
             return;
@@ -346,8 +333,6 @@ public final class SecondaryCastOverlayView extends FrameLayout {
         return 0;
     }
 
-    /* JADX WARN: Code duplicated, block: B:7:0x001e A[PHI: r1
-      0x001e: PHI (r1v10 java.lang.Integer) = (r1v2 java.lang.Integer), (r1v5 java.lang.Integer) binds: [B:6:0x001c, B:12:0x0034] A[DONT_GENERATE, DONT_INLINE]] */
     private final Pair<Integer, Integer> liveOverlaySizePx() {
         int iIntValue;
         int iIntValue2;
@@ -556,7 +541,6 @@ public final class SecondaryCastOverlayView extends FrameLayout {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean installFloatingButtonDragHandler$lambda$20(SecondaryCastOverlayView secondaryCastOverlayView, View view, MotionEvent motionEvent) {
         int iDp;
         Integer num;
@@ -644,7 +628,6 @@ public final class SecondaryCastOverlayView extends FrameLayout {
         return true;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void enterButtonDragMode() {
         int iDp;
         int iDp2;
@@ -757,10 +740,8 @@ public final class SecondaryCastOverlayView extends FrameLayout {
         castFloatingButtonView.setLayoutParams(layoutParams3);
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     private final void fpComposeLayerViews() throws NoWhenBranchMatchedException {
         this.floatingButton.setOnClickListener(new View.OnClickListener() { // from class: com.zcplay.ext.cast.SecondaryCastOverlayView$$ExternalSyntheticLambda10
-            /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
             @Override // android.view.View.OnClickListener
             public final void onClick(View view) throws NoWhenBranchMatchedException {
                 this.f$0.fpExpandLayer();
@@ -957,7 +938,6 @@ public final class SecondaryCastOverlayView extends FrameLayout {
         fpCommitPanelPalette();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final WindowInsets buildOverlayViews$lambda$31$lambda$30(View view, WindowInsets windowInsets) {
         int systemWindowInsetLeft;
         int systemWindowInsetTop;
@@ -985,40 +965,31 @@ public final class SecondaryCastOverlayView extends FrameLayout {
         return windowInsets;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit buildOverlayViews$lambda$43(SecondaryCastOverlayView secondaryCastOverlayView) {
         secondaryCastOverlayView.fpSyncDevicesAndApps(true);
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     public static final Unit buildOverlayViews$lambda$44(SecondaryCastOverlayView secondaryCastOverlayView) throws NoWhenBranchMatchedException {
         secondaryCastOverlayView.fpFlipSubBoard();
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     public static final Unit buildOverlayViews$lambda$45(SecondaryCastOverlayView secondaryCastOverlayView) throws NoWhenBranchMatchedException {
         secondaryCastOverlayView.fpRecallSelectedPanel();
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit buildOverlayViews$lambda$46(SecondaryCastOverlayView secondaryCastOverlayView) {
         secondaryCastOverlayView.fpCollapseToFloatCtrl();
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     public static final Unit buildOverlayViews$lambda$56(SecondaryCastOverlayView secondaryCastOverlayView) throws NoWhenBranchMatchedException {
         secondaryCastOverlayView.fpRecallSelectedPanel();
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     private final void fpCommitPanelPalette() throws NoWhenBranchMatchedException {
         boolean z = this.darkMode;
         int i = z ? -871164388 : -655165958;
@@ -1084,7 +1055,6 @@ public final class SecondaryCastOverlayView extends FrameLayout {
         fpPatchTopActions();
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     private final void fpOpStylePill(TextView textView, PillStyle pillStyle) throws NoWhenBranchMatchedException {
         int color;
         int color2;
@@ -1124,8 +1094,6 @@ public final class SecondaryCastOverlayView extends FrameLayout {
         textView.setBackground(gradientDrawable);
     }
 
-    /* JADX WARN: Code duplicated, block: B:19:0x0077 A[PHI: r1
-      0x0077: PHI (r1v14 java.lang.Integer) = (r1v5 java.lang.Integer), (r1v8 java.lang.Integer) binds: [B:18:0x0075, B:26:0x0094] A[DONT_GENERATE, DONT_INLINE]] */
     private final Pair<Integer, Integer> fpEffectiveViewportDimPx() {
         int iIntValue;
         int iIntValue2;
@@ -1210,7 +1178,6 @@ public final class SecondaryCastOverlayView extends FrameLayout {
         secondaryCastOverlayView.fpReconcileResponsivePanelContent(z);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void fpReconcileResponsivePanelContent(boolean z) {
         int iFpLocateLivePanelSpanPx = fpLocateLivePanelSpanPx();
         fpCommitResponsiveTopProfile(SecondaryCastOverlayHandleKt.fpDeriveMirrorGridMetrics(iFpLocateLivePanelSpanPx, currentDensity()).fpFetchMiniGrid());
@@ -1265,8 +1232,6 @@ public final class SecondaryCastOverlayView extends FrameLayout {
         }
     }
 
-    /* JADX WARN: Code duplicated, block: B:24:0x007d  */
-    /* JADX WARN: Code duplicated, block: B:25:0x007f  */
     private final Pair<Integer, Boolean> resolveFallbackDockAnchor() {
         Object obj;
         Object obj2;
@@ -1480,8 +1445,6 @@ public final class SecondaryCastOverlayView extends FrameLayout {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     public final void fpExpandLayer() throws NoWhenBranchMatchedException {
         if (!this.prefs.getOverlayEnabled() || this.destroyed) {
             return;
@@ -1495,7 +1458,6 @@ public final class SecondaryCastOverlayView extends FrameLayout {
         refreshDevicesAndApps$default(this, false, 1, null);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void fpCollapseToFloatCtrl() {
         this.expanded = false;
         applyVisibilityAndPosition();
@@ -1531,12 +1493,10 @@ public final class SecondaryCastOverlayView extends FrameLayout {
         }, "zcarplay-cast-scan").start();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void refreshDevicesAndApps$lambda$91(final SecondaryCastOverlayView secondaryCastOverlayView, final boolean z) {
         final List<CastDisplayInfo> listScan = CastDisplayScanner.INSTANCE.scan(secondaryCastOverlayView.activity);
         final List<CastAppEntry> listScan2 = CastAppCatalog.INSTANCE.scan(secondaryCastOverlayView.activity);
         secondaryCastOverlayView.uiHandler.post(new Runnable() { // from class: com.zcplay.ext.cast.SecondaryCastOverlayView$$ExternalSyntheticLambda19
-            /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
             @Override // java.lang.Runnable
             public final void run() throws NoWhenBranchMatchedException {
                 SecondaryCastOverlayView.refreshDevicesAndApps$lambda$91$lambda$90(this.f$0, listScan, listScan2, z);
@@ -1544,8 +1504,6 @@ public final class SecondaryCastOverlayView extends FrameLayout {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     public static final void refreshDevicesAndApps$lambda$91$lambda$90(SecondaryCastOverlayView secondaryCastOverlayView, List list, List list2, boolean z) throws NoWhenBranchMatchedException {
         secondaryCastOverlayView.scanning = false;
         if (secondaryCastOverlayView.destroyed) {
@@ -1579,7 +1537,6 @@ public final class SecondaryCastOverlayView extends FrameLayout {
         return (CastDisplayInfo) next;
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     private final void fpPatchTopActions() throws NoWhenBranchMatchedException {
         String str;
         String str2;
@@ -1663,7 +1620,6 @@ public final class SecondaryCastOverlayView extends FrameLayout {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final CharSequence updateHeaderActions$lambda$95(CastRecord castRecord) {
         Intrinsics.checkNotNullParameter(castRecord, "it");
         return castRecord.getLabel();
@@ -1738,7 +1694,6 @@ public final class SecondaryCastOverlayView extends FrameLayout {
             gradientDrawable2.setCornerRadius(dp(14));
             linearLayout3.setBackground(gradientDrawable2);
             linearLayout3.setOnClickListener(new View.OnClickListener() { // from class: com.zcplay.ext.cast.SecondaryCastOverlayView$$ExternalSyntheticLambda0
-                /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
                 @Override // android.view.View.OnClickListener
                 public final void onClick(View view) throws NoWhenBranchMatchedException {
                     SecondaryCastOverlayView.renderScreenCards$lambda$103$lambda$102(this.f$0, next, view);
@@ -1805,8 +1760,6 @@ public final class SecondaryCastOverlayView extends FrameLayout {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     public static final void renderScreenCards$lambda$103$lambda$102(SecondaryCastOverlayView secondaryCastOverlayView, CastDisplayInfo castDisplayInfo, View view) throws NoWhenBranchMatchedException {
         secondaryCastOverlayView.selectedDisplayId = castDisplayInfo.getId();
         secondaryCastOverlayView.prefs.fpAssignSelectedPanelUid(castDisplayInfo.getId());
@@ -1835,15 +1788,12 @@ public final class SecondaryCastOverlayView extends FrameLayout {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     public static final Unit renderAppGrid$lambda$110(SecondaryCastOverlayView secondaryCastOverlayView, CastAppEntry castAppEntry) throws NoWhenBranchMatchedException {
         Intrinsics.checkNotNullParameter(castAppEntry, "entry");
         secondaryCastOverlayView.fpOnClientSelected(castAppEntry);
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     private final void fpOnClientSelected(CastAppEntry castAppEntry) throws NoWhenBranchMatchedException {
         CastDisplayInfo castDisplayInfoFpSelectedPanel = fpSelectedPanel();
         if (castDisplayInfoFpSelectedPanel == null) {
@@ -1867,7 +1817,6 @@ public final class SecondaryCastOverlayView extends FrameLayout {
         Toast.makeText(activity, errorMessage, 0).show();
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     private final void fpRecallSelectedPanel() throws NoWhenBranchMatchedException {
         if (this.recalling || this.destroyed) {
             return;
@@ -1886,8 +1835,6 @@ public final class SecondaryCastOverlayView extends FrameLayout {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     public static final Unit recallSelectedDisplay$lambda$111(SecondaryCastOverlayView secondaryCastOverlayView, String str) throws NoWhenBranchMatchedException {
         Intrinsics.checkNotNullParameter(str, "feedback");
         secondaryCastOverlayView.recalling = false;
@@ -1899,7 +1846,6 @@ public final class SecondaryCastOverlayView extends FrameLayout {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     private final void fpFlipSubBoard() throws NoWhenBranchMatchedException {
         String str;
         CastDisplayInfo castDisplayInfoFpSelectedPanel = fpSelectedPanel();
@@ -1929,7 +1875,6 @@ public final class SecondaryCastOverlayView extends FrameLayout {
         return MathKt.roundToInt(value * currentDensity());
     }
 
-    /* JADX INFO: compiled from: SecondaryCastOverlayHandle.kt */
     @Metadata(d1 = {"\u0000\u0012\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\t\n\u0000\b\u0082\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003R\u000e\u0010\u0004\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000¨\u0006\u0006"}, d2 = {"Lcom/zcplay/ext/cast/SecondaryCastOverlayView$Companion;", "", "<init>", "()V", "LONG_PRESS_DRAG_MS", "", SecondaryCastExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static final class Companion {
         public /* synthetic */ Companion(DefaultConstructorMarker defaultConstructorMarker) {

@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay;
 
-/* JADX INFO: compiled from: ClusterNavigation.kt */
 @kotlin.Metadata(d1 = {"\u0000\u0019\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002*\u0001\u0000\b\n\u0018\u00002\u00020\u0001J\u0010\u0010\u0002\u001a\u00020\u00032\u0006\u0010\u0004\u001a\u00020\u0005H\u0016J\u0010\u0010\u0006\u001a\u00020\u00032\u0006\u0010\u0004\u001a\u00020\u0005H\u0016¨\u0006\u0007"}, d2 = {"com/shilapi/xcertplay/ClusterNavigationOutput$MapWindow$applyTuning$next$3$1", "Landroid/view/View$OnAttachStateChangeListener;", "onViewAttachedToWindow", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "v", "Landroid/view/View;", "onViewDetachedFromWindow", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class ClusterNavigationOutput$MapWindow$applyTuning$next$3$1 implements android.view.View.OnAttachStateChangeListener {
     final /* synthetic */ com.shilapi.xcertplay.MapTuning $value;
@@ -35,7 +34,6 @@ public final class ClusterNavigationOutput$MapWindow$applyTuning$next$3$1 implem
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void onViewAttachedToWindow$lambda$0(com.shilapi.xcertplay.ClusterNavigationOutput clusterNavigationOutput, com.shilapi.xcertplay.ClusterNavigationOutput.MapWindow mapWindow, android.view.View view, com.shilapi.xcertplay.MapTuning mapTuning) {
         if (clusterNavigationOutput.current == mapWindow && mapWindow.video == view) {
             com.shilapi.xcertplay.MapTuning mapTuning2 = mapWindow.last;

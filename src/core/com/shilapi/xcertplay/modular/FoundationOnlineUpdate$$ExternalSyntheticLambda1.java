@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.modular;
 
-/* JADX INFO: compiled from: D8$$SyntheticClass */
 public final /* synthetic */ class FoundationOnlineUpdate$$ExternalSyntheticLambda1 implements java.lang.Runnable {
     @Override // java.lang.Runnable
     public final void run() {

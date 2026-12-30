@@ -7,7 +7,6 @@ import kotlin.jvm.internal.DefaultConstructorMarker;
 import kotlin.jvm.internal.Intrinsics;
 import kotlin.math.MathKt;
 
-/* JADX INFO: compiled from: CastDisplayInfo.kt */
 @Metadata(d1 = {"\u00000\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0002\b\u0004\n\u0002\u0010\u0007\n\u0002\b\u0002\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0010 \n\u0002\b'\b\u0086\b\u0018\u0000 62\u00020\u0001:\u00016B_\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\u0006\u0010\u0006\u001a\u00020\u0003\u0012\u0006\u0010\u0007\u001a\u00020\u0003\u0012\u0006\u0010\b\u001a\u00020\u0003\u0012\u0006\u0010\t\u001a\u00020\n\u0012\u0006\u0010\u000b\u001a\u00020\u0003\u0012\u0006\u0010\f\u001a\u00020\r\u0012\u0006\u0010\u000e\u001a\u00020\r\u0012\u000e\b\u0002\u0010\u000f\u001a\b\u0012\u0004\u0012\u00020\u00050\u0010¢\u0006\u0004\b\u0011\u0010\u0012J\u0006\u0010%\u001a\u00020\u0005J\u0006\u0010&\u001a\u00020\u0005J\t\u0010'\u001a\u00020\u0003HÆ\u0003J\t\u0010(\u001a\u00020\u0005HÆ\u0003J\t\u0010)\u001a\u00020\u0003HÆ\u0003J\t\u0010*\u001a\u00020\u0003HÆ\u0003J\t\u0010+\u001a\u00020\u0003HÆ\u0003J\t\u0010,\u001a\u00020\nHÆ\u0003J\t\u0010-\u001a\u00020\u0003HÆ\u0003J\t\u0010.\u001a\u00020\rHÆ\u0003J\t\u0010/\u001a\u00020\rHÆ\u0003J\u000f\u00100\u001a\b\u0012\u0004\u0012\u00020\u00050\u0010HÆ\u0003Js\u00101\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u00052\b\b\u0002\u0010\u0006\u001a\u00020\u00032\b\b\u0002\u0010\u0007\u001a\u00020\u00032\b\b\u0002\u0010\b\u001a\u00020\u00032\b\b\u0002\u0010\t\u001a\u00020\n2\b\b\u0002\u0010\u000b\u001a\u00020\u00032\b\b\u0002\u0010\f\u001a\u00020\r2\b\b\u0002\u0010\u000e\u001a\u00020\r2\u000e\b\u0002\u0010\u000f\u001a\b\u0012\u0004\u0012\u00020\u00050\u0010HÆ\u0001J\u0013\u00102\u001a\u00020\r2\b\u00103\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u00104\u001a\u00020\u0003HÖ\u0001J\t\u00105\u001a\u00020\u0005HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0013\u0010\u0014R\u0011\u0010\u0004\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\u0015\u0010\u0016R\u0011\u0010\u0006\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0017\u0010\u0014R\u0011\u0010\u0007\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0018\u0010\u0014R\u0011\u0010\b\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0019\u0010\u0014R\u0011\u0010\t\u001a\u00020\n¢\u0006\b\n\u0000\u001a\u0004\b\u001a\u0010\u001bR\u0011\u0010\u000b\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u001c\u0010\u0014R\u0011\u0010\f\u001a\u00020\r¢\u0006\b\n\u0000\u001a\u0004\b\u001d\u0010\u001eR\u0011\u0010\u000e\u001a\u00020\r¢\u0006\b\n\u0000\u001a\u0004\b\u001f\u0010\u001eR\u0017\u0010\u000f\u001a\b\u0012\u0004\u0012\u00020\u00050\u0010¢\u0006\b\n\u0000\u001a\u0004\b \u0010!R\u0011\u0010\"\u001a\u00020\r8F¢\u0006\u0006\u001a\u0004\b\"\u0010\u001eR\u0011\u0010#\u001a\u00020\r8F¢\u0006\u0006\u001a\u0004\b#\u0010\u001eR\u0011\u0010$\u001a\u00020\r8F¢\u0006\u0006\u001a\u0004\b$\u0010\u001e¨\u00067"}, d2 = {"Lcom/zcplay/ext/cast/CastDisplayInfo;", "", "id", "", "systemName", "", "width", "height", "densityDpi", "refreshRate", "", "flags", "hasTouch", "", "touchKnown", "touchDevices", "", "<init>", "(ILjava/lang/String;IIIFIZZLjava/util/List;)V", "getId", "()I", "getSystemName", "()Ljava/lang/String;", "getWidth", "getHeight", "getDensityDpi", "getRefreshRate", "()F", "getFlags", "getHasTouch", "()Z", "getTouchKnown", "getTouchDevices", "()Ljava/util/List;", "isPresentation", "isPrivate", "isTrusted", "sizeText", "defaultLabel", "component1", "component2", "component3", "component4", "component5", "component6", "component7", "component8", "component9", "component10", "copy", "equals", "other", "hashCode", "toString", "Companion", SecondaryCastExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final /* data */ class CastDisplayInfo {
     public static final int FLAG_CAN_SHOW_WITH_INSECURE_KEYGUARD = 32;
@@ -24,7 +23,6 @@ public final /* data */ class CastDisplayInfo {
     private final boolean touchKnown;
     private final int width;
 
-    /* JADX WARN: Multi-variable type inference failed */
     public static /* synthetic */ CastDisplayInfo copy$default(CastDisplayInfo castDisplayInfo, int i, String str, int i2, int i3, int i4, float f, int i5, boolean z, boolean z2, List list, int i6, Object obj) {
         if ((i6 & 1) != 0) {
             i = castDisplayInfo.id;
@@ -65,7 +63,6 @@ public final /* data */ class CastDisplayInfo {
         return castDisplayInfo.copy(i, str, i2, i3, i8, f2, i7, z4, z3, list2);
     }
 
-    /* JADX INFO: renamed from: component1, reason: from getter */
     public final int getId() {
         return this.id;
     }
@@ -74,42 +71,34 @@ public final /* data */ class CastDisplayInfo {
         return this.touchDevices;
     }
 
-    /* JADX INFO: renamed from: component2, reason: from getter */
     public final String getSystemName() {
         return this.systemName;
     }
 
-    /* JADX INFO: renamed from: component3, reason: from getter */
     public final int getWidth() {
         return this.width;
     }
 
-    /* JADX INFO: renamed from: component4, reason: from getter */
     public final int getHeight() {
         return this.height;
     }
 
-    /* JADX INFO: renamed from: component5, reason: from getter */
     public final int getDensityDpi() {
         return this.densityDpi;
     }
 
-    /* JADX INFO: renamed from: component6, reason: from getter */
     public final float getRefreshRate() {
         return this.refreshRate;
     }
 
-    /* JADX INFO: renamed from: component7, reason: from getter */
     public final int getFlags() {
         return this.flags;
     }
 
-    /* JADX INFO: renamed from: component8, reason: from getter */
     public final boolean getHasTouch() {
         return this.hasTouch;
     }
 
-    /* JADX INFO: renamed from: component9, reason: from getter */
     public final boolean getTouchKnown() {
         return this.touchKnown;
     }

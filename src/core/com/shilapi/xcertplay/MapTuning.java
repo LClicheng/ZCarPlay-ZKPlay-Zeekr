@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay;
 
-/* JADX INFO: compiled from: MapTuning.kt */
 @kotlin.Metadata(d1 = {"\u0000*\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0002\b\u000e\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u000b\n\u0002\b\f\n\u0002\u0010\u000e\n\u0002\b\u0002\b\u0080\b\u0018\u0000 $2\u00020\u0001:\u0001$B9\u0012\b\b\u0002\u0010\u0002\u001a\u00020\u0003\u0012\b\b\u0002\u0010\u0004\u001a\u00020\u0003\u0012\b\b\u0002\u0010\u0005\u001a\u00020\u0003\u0012\b\b\u0002\u0010\u0006\u001a\u00020\u0003\u0012\b\b\u0002\u0010\u0007\u001a\u00020\u0003¢\u0006\u0004\b\b\u0010\tJ\u0006\u0010\u0010\u001a\u00020\u0000J\u0016\u0010\u0011\u001a\u00020\u00122\u0006\u0010\u0013\u001a\u00020\u00032\u0006\u0010\u0014\u001a\u00020\u0003J\t\u0010\u0019\u001a\u00020\u0003HÆ\u0003J\t\u0010\u001a\u001a\u00020\u0003HÆ\u0003J\t\u0010\u001b\u001a\u00020\u0003HÆ\u0003J\t\u0010\u001c\u001a\u00020\u0003HÆ\u0003J\t\u0010\u001d\u001a\u00020\u0003HÆ\u0003J;\u0010\u001e\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u00032\b\b\u0002\u0010\u0005\u001a\u00020\u00032\b\b\u0002\u0010\u0006\u001a\u00020\u00032\b\b\u0002\u0010\u0007\u001a\u00020\u0003HÆ\u0001J\u0013\u0010\u001f\u001a\u00020\u00162\b\u0010 \u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010!\u001a\u00020\u0003HÖ\u0001J\t\u0010\"\u001a\u00020#HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\n\u0010\u000bR\u0011\u0010\u0004\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\f\u0010\u000bR\u0011\u0010\u0005\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\r\u0010\u000bR\u0011\u0010\u0006\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u000e\u0010\u000bR\u0011\u0010\u0007\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u000f\u0010\u000bR\u0011\u0010\u0015\u001a\u00020\u00168F¢\u0006\u0006\u001a\u0004\b\u0017\u0010\u0018¨\u0006%"}, d2 = {"Lcom/shilapi/xcertplay/MapTuning;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "fade", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "zoom", "horizontal", "vertical", "widthExpand", "<init>", "(IIIII)V", "getFade", "()I", "getZoom", "getHorizontal", "getVertical", "getWidthExpand", "bounded", "transform", "Landroid/graphics/Matrix;", "w", "h", "needsTexture", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "getNeedsTexture", "()Z", "component1", "component2", "component3", "component4", "component5", "copy", "equals", "other", "hashCode", "toString", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Companion", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final /* data */ class MapTuning {
     public static final int DEFAULT_FADE = 15;
@@ -13,7 +12,6 @@ public final /* data */ class MapTuning {
     private final int widthExpand;
     private final int zoom;
 
-    /* JADX INFO: renamed from: Companion, reason: from kotlin metadata */
     public static final com.shilapi.xcertplay.MapTuning.Companion INSTANCE = new com.shilapi.xcertplay.MapTuning.Companion(null);
     private static final kotlin.ranges.IntRange FADE_RANGE = new kotlin.ranges.IntRange(0, 150);
     private static final kotlin.ranges.IntRange ZOOM_RANGE = new kotlin.ranges.IntRange(100, 150);
@@ -49,27 +47,22 @@ public final /* data */ class MapTuning {
         return (f2 - (f * f2)) * ((100 - i2) / 200.0f);
     }
 
-    /* JADX INFO: renamed from: component1, reason: from getter */
     public final int getFade() {
         return this.fade;
     }
 
-    /* JADX INFO: renamed from: component2, reason: from getter */
     public final int getZoom() {
         return this.zoom;
     }
 
-    /* JADX INFO: renamed from: component3, reason: from getter */
     public final int getHorizontal() {
         return this.horizontal;
     }
 
-    /* JADX INFO: renamed from: component4, reason: from getter */
     public final int getVertical() {
         return this.vertical;
     }
 
-    /* JADX INFO: renamed from: component5, reason: from getter */
     public final int getWidthExpand() {
         return this.widthExpand;
     }
@@ -146,7 +139,6 @@ public final /* data */ class MapTuning {
         return this.fade > 0 || this.zoom > 100;
     }
 
-    /* JADX INFO: compiled from: MapTuning.kt */
     @kotlin.Metadata(d1 = {"\u0000\u001c\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\b\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\b\u0007\b\u0086\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003R\u000e\u0010\u0004\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0007\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u0011\u0010\t\u001a\u00020\n¢\u0006\b\n\u0000\u001a\u0004\b\u000b\u0010\fR\u0011\u0010\r\u001a\u00020\n¢\u0006\b\n\u0000\u001a\u0004\b\u000e\u0010\fR\u0011\u0010\u000f\u001a\u00020\n¢\u0006\b\n\u0000\u001a\u0004\b\u0010\u0010\f¨\u0006\u0011"}, d2 = {"Lcom/shilapi/xcertplay/MapTuning$Companion;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "DEFAULT_FADE", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "DEFAULT_ZOOM", "DEFAULT_WIDTH_EXPAND", "NIGHT_MASK", "FADE_RANGE", "Lkotlin/ranges/IntRange;", "getFADE_RANGE", "()Lkotlin/ranges/IntRange;", "ZOOM_RANGE", "getZOOM_RANGE", "WIDTH_EXPAND_RANGE", "getWIDTH_EXPAND_RANGE", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final class Companion {
         public /* synthetic */ Companion(kotlin.jvm.internal.DefaultConstructorMarker defaultConstructorMarker) {

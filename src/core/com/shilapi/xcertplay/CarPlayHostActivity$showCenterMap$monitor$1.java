@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay;
 
-/* JADX INFO: compiled from: CarPlayHostActivity.kt */
 @kotlin.Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
 final /* synthetic */ class CarPlayHostActivity$showCenterMap$monitor$1 extends kotlin.jvm.internal.FunctionReferenceImpl implements kotlin.jvm.functions.Function1<java.lang.Boolean, kotlin.Unit> {
     CarPlayHostActivity$showCenterMap$monitor$1(java.lang.Object obj) {

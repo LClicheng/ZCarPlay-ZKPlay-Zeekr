@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.update;
 
-/* JADX INFO: compiled from: D8$$SyntheticClass */
 public final /* synthetic */ class UpdateNotices$$ExternalSyntheticLambda5 implements kotlin.jvm.functions.Function0 {
     public final /* synthetic */ android.content.Context f$0;
 

@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.media;
 
-/* JADX INFO: compiled from: RecoveryVault.kt */
 @kotlin.Metadata(d1 = {"\u0000n\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\t\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0010$\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0016\n\u0002\b\u0002\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0010\bÀ\u0002\u0018\u00002\u00020\u0001:\u00018B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0010\u0010\u000f\u001a\u00020\u00052\u0006\u0010\u0010\u001a\u00020\u0005H\u0002J\u0012\u0010\u0011\u001a\u0004\u0018\u00010\u00122\u0006\u0010\u0013\u001a\u00020\u0012H\u0002J\u000e\u0010 \u001a\u00020!2\u0006\u0010\"\u001a\u00020#J\u0010\u0010$\u001a\u00020\u00052\u0006\u0010%\u001a\u00020#H\u0002J+\u0010&\u001a\u00020'2\u0006\u0010%\u001a\u00020#2\u0014\b\u0002\u0010(\u001a\u000e\u0012\u0004\u0012\u00020#\u0012\u0004\u0012\u00020'0)H\u0000¢\u0006\u0002\b*J)\u0010+\u001a\u00020!2\u0006\u0010%\u001a\u00020#2\u0012\u0010,\u001a\u000e\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u00050\u001aH\u0000¢\u0006\u0002\b-J*\u0010.\u001a\u00020!2\u0006\u0010\"\u001a\u00020#2\u0012\u0010/\u001a\u000e\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u00050\u001a2\u0006\u00100\u001a\u00020'JA\u00101\u001a\u00020!2\u0006\u0010%\u001a\u00020#2\u0012\u0010/\u001a\u000e\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u00050\u001a2\u0016\b\u0002\u00102\u001a\u0010\u0012\u0004\u0012\u00020\u0012\u0012\u0006\u0012\u0004\u0018\u00010\u00120)H\u0000¢\u0006\u0002\b3JK\u00104\u001a\u000e\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u00050\u001a2\u0006\u0010%\u001a\u00020#2\u0006\u00105\u001a\u00020\u00122\b\b\u0002\u00106\u001a\u00020'2\u0016\b\u0002\u00102\u001a\u0010\u0012\u0004\u0012\u00020\u0012\u0012\u0006\u0012\u0004\u0018\u00010\u00120)H\u0000¢\u0006\u0002\b7R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0007X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\tX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\n\u001a\u00020\u000bX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\f\u001a\u00020\u000bX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\r\u001a\u00020\u000eX\u0082\u0004¢\u0006\u0002\n\u0000R:\u0010\u0016\u001a\u0010\u0012\u0004\u0012\u00020\u0007\u0012\u0004\u0012\u00020\u0007\u0018\u00010\u00152\u0014\u0010\u0014\u001a\u0010\u0012\u0004\u0012\u00020\u0007\u0012\u0004\u0012\u00020\u0007\u0018\u00010\u0015@BX\u0086\u000e¢\u0006\b\n\u0000\u001a\u0004\b\u0017\u0010\u0018R\u001a\u0010\u0019\u001a\u000e\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u00050\u001aX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u001b\u001a\u00020\u001cX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u001d\u001a\u00020\u001eX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u001f\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000¨\u00069"}, d2 = {"Lcom/shilapi/xcertplay/media/RecoveryVault;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "purpose", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "flags", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "refreshMs", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "token", "Lkotlin/text/Regex;", "extension", "worker", "Ljava/util/concurrent/ThreadPoolExecutor;", "hash", "text", "post", "Lorg/json/JSONObject;", "body", "value", "Lkotlin/Pair;", "status", "getStatus", "()Lkotlin/Pair;", "observed", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "startup", "Ljava/util/concurrent/atomic/AtomicBoolean;", "delays", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "synced", "onAppOpened", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "context", "Landroid/content/Context;", "syncTag", "app", "syncOnStart", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "fetch", "Lkotlin/Function1;", "syncOnStart$shared", "confirmCatalog", "tickets", "confirmCatalog$shared", "enqueue", "received", "catalog", "register", "send", "register$shared", "recover", "payload", "allowLegacy", "recover$shared", "Session", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class RecoveryVault {
     private static final int flags = 11;
@@ -21,7 +20,6 @@ public final class RecoveryVault {
     private static final java.util.concurrent.atomic.AtomicBoolean startup = new java.util.concurrent.atomic.AtomicBoolean();
     private static final long[] delays = {3, 15, 60, 300, 900, 3600};
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final org.json.JSONObject post(org.json.JSONObject body) {
         return null;
     }
@@ -42,14 +40,12 @@ public final class RecoveryVault {
     private RecoveryVault() {
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final java.lang.Thread worker$lambda$1(java.lang.Runnable runnable) {
         java.lang.Thread thread = new java.lang.Thread(runnable, "zcplay-recovery-register");
         thread.setDaemon(true);
         return thread;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final java.lang.String hash(java.lang.String text) throws java.security.NoSuchAlgorithmException {
         com.shilapi.xcertplay.media.ExtensionDeviceBinding extensionDeviceBinding = com.shilapi.xcertplay.media.ExtensionDeviceBinding.INSTANCE;
         java.security.MessageDigest messageDigest = java.security.MessageDigest.getInstance("SHA-256");
@@ -60,7 +56,6 @@ public final class RecoveryVault {
         return extensionDeviceBinding.bytesToHex$shared(bArrDigest);
     }
 
-    /* JADX INFO: compiled from: RecoveryVault.kt */
     @kotlin.Metadata(d1 = {"\u00006\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\u000e\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u0012\n\u0002\b\u0006\b\u0002\u0018\u00002\u00020\u0001B\u0017\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0003¢\u0006\u0004\b\u0005\u0010\u0006J&\u0010\u000b\u001a\n \r*\u0004\u0018\u00010\f0\f2\u0006\u0010\u000e\u001a\u00020\u00032\u0006\u0010\u000f\u001a\u00020\u00032\u0006\u0010\u0010\u001a\u00020\u0003J(\u0010\u0011\u001a\n \r*\u0004\u0018\u00010\u00120\u00122\u0006\u0010\u0013\u001a\u00020\u00142\u0006\u0010\u0015\u001a\u00020\u00162\u0006\u0010\u0017\u001a\u00020\u0003H\u0002J\u0016\u0010\u0018\u001a\u00020\f2\u0006\u0010\u0017\u001a\u00020\u00032\u0006\u0010\u0019\u001a\u00020\u0003J\u0018\u0010\u001a\u001a\u0004\u0018\u00010\u00032\u0006\u0010\u0017\u001a\u00020\u00032\u0006\u0010\u001b\u001a\u00020\u0003R\u000e\u0010\u0002\u001a\u00020\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0007\u001a\u00020\bX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\t\u001a\u00020\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\n\u001a\u00020\u0003X\u0082\u0004¢\u0006\u0002\n\u0000¨\u0006\u001c"}, d2 = {"Lcom/shilapi/xcertplay/media/RecoveryVault$Session;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "device", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "identity", "<init>", "(Ljava/lang/String;Ljava/lang/String;)V", "key", "Ljavax/crypto/spec/SecretKeySpec;", "locator", "hint", "request", "Lorg/json/JSONObject;", "kotlin.jvm.PlatformType", "action", "version", "install", "cipher", "Ljavax/crypto/Cipher;", "mode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "iv", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "ext", "seal", "proof", "open", "encoded", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static final class Session {
         private final java.lang.String device;
@@ -182,7 +177,6 @@ public final class RecoveryVault {
         }, delays[i] * 1000);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void onAppOpened$schedule$lambda$5(final int i, final android.content.Context context, final android.os.Handler handler) {
         worker.execute(new java.lang.Runnable() { // from class: com.shilapi.xcertplay.media.RecoveryVault$$ExternalSyntheticLambda3
             @Override // java.lang.Runnable
@@ -192,7 +186,6 @@ public final class RecoveryVault {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void onAppOpened$schedule$lambda$5$lambda$4(int i, android.content.Context context, android.os.Handler handler) {
         java.lang.Object obj;
         com.shilapi.xcertplay.media.RecoveryVault recoveryVault = INSTANCE;
@@ -217,7 +210,6 @@ public final class RecoveryVault {
         return com.shilapi.xcertplay.media.ExtensionDeviceBinding.INSTANCE.fpActiveClientRev(context) + "|" + com.shilapi.xcertplay.media.ExtensionDeviceBinding.INSTANCE.fpDeployUid(context);
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
     public static /* synthetic */ boolean syncOnStart$shared$default(com.shilapi.xcertplay.media.RecoveryVault recoveryVault, android.content.Context context, kotlin.jvm.functions.Function1 function1, int i, java.lang.Object obj) {
         if ((i & 2) != 0) {
             function1 = new kotlin.jvm.functions.Function1() { // from class: com.shilapi.xcertplay.media.RecoveryVault$$ExternalSyntheticLambda2
@@ -229,7 +221,6 @@ public final class RecoveryVault {
         return recoveryVault.syncOnStart$shared(context, function1);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean syncOnStart$lambda$7(android.content.Context context) {
         java.lang.Object obj;
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(context, com.shilapi.xcertplay.AppLocale.ITALIAN);
@@ -280,7 +271,6 @@ public final class RecoveryVault {
         sharedPreferences.edit().putString(synced, z ? fpReconcileTag(app) : null).apply();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void enqueue$lambda$14(boolean z, java.util.Map map, android.content.Context context) {
         kotlin.Pair<java.lang.Integer, java.lang.Integer> pair;
         if (z) {
@@ -345,7 +335,6 @@ public final class RecoveryVault {
         status = kotlin.TuplesKt.to(java.lang.Integer.valueOf(i), java.lang.Integer.valueOf(observed.size()));
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
     public static /* synthetic */ void register$shared$default(com.shilapi.xcertplay.media.RecoveryVault recoveryVault, android.content.Context context, java.util.Map map, kotlin.jvm.functions.Function1 function1, int i, java.lang.Object obj) {
         if ((i & 4) != 0) {
             function1 = new com.shilapi.xcertplay.media.RecoveryVault$register$1(recoveryVault);
@@ -353,7 +342,6 @@ public final class RecoveryVault {
         recoveryVault.register$shared(context, map, function1);
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
     public static /* synthetic */ java.util.Map recover$shared$default(com.shilapi.xcertplay.media.RecoveryVault recoveryVault, android.content.Context context, org.json.JSONObject jSONObject, boolean z, kotlin.jvm.functions.Function1 function1, int i, java.lang.Object obj) {
         if ((i & 4) != 0) {
             z = false;

@@ -22,11 +22,9 @@ import org.json.JSONArray;
 import org.json.JSONException;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: Results.kt */
 @Metadata(d1 = {"\u00000\n\u0000\n\u0002\u0010\u0000\n\u0002\u0010\u0006\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u0012\n\u0000\n\u0002\u0018\u0002\n\u0000\u001a\u0013\u0010\u0000\u001a\u00020\u0001*\u0004\u0018\u00010\u0002H\u0002¢\u0006\u0002\u0010\u0003\u001a\f\u0010\u0004\u001a\u00020\u0005*\u00020\u0006H\u0002\u001a\f\u0010\u0007\u001a\u00020\b*\u00020\tH\u0000\u001a\u0010\u0010\n\u001a\u00020\b2\u0006\u0010\u000b\u001a\u00020\bH\u0000\u001a\u0010\u0010\f\u001a\u00020\r2\u0006\u0010\u000e\u001a\u00020\u000fH\u0000¨\u0006\u0010"}, d2 = {"rounded", "", "", "(Ljava/lang/Double;)Ljava/lang/Object;", "toRow", "Lorg/json/JSONArray;", "Lcom/zcplay/ext/performance/Point;", "toFrame", "", "Lcom/zcplay/ext/performance/RaceEngine;", "toCompactDashFrame", "fullFrameJson", "exportPage", "", "run", "Lorg/json/JSONObject;", "ext-performance"}, k = SoundProfile.V8, mv = {SoundProfile.V8, SoundProfile.V8, SoundProfile.FLAT6}, xi = 48)
 public final class ResultsKt {
 
-    /* JADX INFO: compiled from: Results.kt */
     @Metadata(k = 3, mv = {SoundProfile.V8, SoundProfile.V8, SoundProfile.FLAT6}, xi = 48)
     public static final /* synthetic */ class WhenMappings {
         public static final /* synthetic */ int[] $EnumSwitchMapping$0;
@@ -78,7 +76,6 @@ public final class ResultsKt {
         return jSONArray;
     }
 
-    /* JADX WARN: Code duplicated, block: B:40:0x010c  */
     public static final String fpToSlice(RaceEngine raceEngine) throws JSONException {
         JSONArray jSONArray;
         boolean z;

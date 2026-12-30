@@ -19,19 +19,16 @@ import kotlin.jvm.functions.Function0;
 import kotlin.jvm.functions.Function1;
 import kotlin.jvm.internal.Intrinsics;
 
-/* JADX INFO: compiled from: AudioOutputCapabilities.kt */
 @Metadata(d1 = {"\u0000L\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\b\n\u0002\b\u0003\n\u0002\u0010 \n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\b\u0000\u0018\u00002\u00020\u0001:\u0001\u001dB\u0007¢\u0006\u0004\b\u0002\u0010\u0003J\u001a\u0010\u000e\u001a\u0004\u0018\u00010\u000f2\u0006\u0010\u0010\u001a\u00020\u00112\b\b\u0002\u0010\u0012\u001a\u00020\u0013J \u0010\u0012\u001a\u0004\u0018\u00010\u000f2\u0006\u0010\u0014\u001a\u00020\u00072\u0006\u0010\u0015\u001a\u00020\u00072\u0006\u0010\u0016\u001a\u00020\u0017J\"\u0010\u0018\u001a\b\u0012\u0004\u0012\u00020\u00190\u000b2\f\u0010\u001a\u001a\b\u0012\u0004\u0012\u00020\u00190\u000b2\u0006\u0010\u001b\u001a\u00020\u001cR\u0010\u0010\u0004\u001a\u0004\u0018\u00010\u0005X\u0082\u000e¢\u0006\u0002\n\u0000R\u0013\u0010\u0006\u001a\u0004\u0018\u00010\u00078F¢\u0006\u0006\u001a\u0004\b\b\u0010\tR\u0017\u0010\n\u001a\b\u0012\u0004\u0012\u00020\u00070\u000b8F¢\u0006\u0006\u001a\u0004\b\f\u0010\r¨\u0006\u001e"}, d2 = {"Lcom/shilapi/xcertplay/media/MediaBusLayouts;", "", "<init>", "()V", "route", "Lcom/shilapi/xcertplay/media/MediaBusLayouts$Route;", "channelLimit", "", "getChannelLimit", "()Ljava/lang/Integer;", "positionalMasks", "", "getPositionalMasks", "()Ljava/util/List;", "observe", "", "track", "Landroid/media/AudioTrack;", "prime", "", "sampleRate", "streamOverride", "attributes", "Landroid/media/AudioAttributes;", "candidates", "Lcom/shilapi/xcertplay/media/MusicSurroundLayout;", "probed", "selection", "Lcom/shilapi/xcertplay/media/MusicOutputSelection;", "Route", "shared"}, k = 1, mv = {2, 2, 0}, xi = AudioRenderer.NAVIGATION_AUDIBLE_PEAK_MIN)
 public final class MediaBusLayouts {
     private volatile Route route;
 
-    /* JADX INFO: compiled from: AudioOutputCapabilities.kt */
     @Metadata(d1 = {"\u0000&\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010 \n\u0002\b\r\n\u0002\u0010\u000b\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0000\b\u0082\b\u0018\u00002\u00020\u0001B%\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\f\u0010\u0004\u001a\b\u0012\u0004\u0012\u00020\u00030\u0005\u0012\u0006\u0010\u0006\u001a\u00020\u0003¢\u0006\u0004\b\u0007\u0010\bJ\t\u0010\u000e\u001a\u00020\u0003HÆ\u0003J\u000f\u0010\u000f\u001a\b\u0012\u0004\u0012\u00020\u00030\u0005HÆ\u0003J\t\u0010\u0010\u001a\u00020\u0003HÆ\u0003J-\u0010\u0011\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\u000e\b\u0002\u0010\u0004\u001a\b\u0012\u0004\u0012\u00020\u00030\u00052\b\b\u0002\u0010\u0006\u001a\u00020\u0003HÆ\u0001J\u0013\u0010\u0012\u001a\u00020\u00132\b\u0010\u0014\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010\u0015\u001a\u00020\u0003HÖ\u0001J\t\u0010\u0016\u001a\u00020\u0017HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\t\u0010\nR\u0017\u0010\u0004\u001a\b\u0012\u0004\u0012\u00020\u00030\u0005¢\u0006\b\n\u0000\u001a\u0004\b\u000b\u0010\fR\u0011\u0010\u0006\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\r\u0010\n¨\u0006\u0018"}, d2 = {"Lcom/shilapi/xcertplay/media/MediaBusLayouts$Route;", "", "id", "", "masks", "", "maxChannels", "<init>", "(ILjava/util/List;I)V", "getId", "()I", "getMasks", "()Ljava/util/List;", "getMaxChannels", "component1", "component2", "component3", "copy", "equals", "", "other", "hashCode", "toString", "", "shared"}, k = 1, mv = {2, 2, 0}, xi = AudioRenderer.NAVIGATION_AUDIBLE_PEAK_MIN)
     private static final /* data */ class Route {
         private final int id;
         private final List<Integer> masks;
         private final int maxChannels;
 
-        /* JADX WARN: Multi-variable type inference failed */
         public static /* synthetic */ Route copy$default(Route route, int i, List list, int i2, int i3, Object obj) {
             if ((i3 & 1) != 0) {
                 i = route.id;
@@ -45,7 +42,6 @@ public final class MediaBusLayouts {
             return route.copy(i, list, i2);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final int getId() {
             return this.id;
         }
@@ -54,7 +50,6 @@ public final class MediaBusLayouts {
             return this.masks;
         }
 
-        /* JADX INFO: renamed from: component3, reason: from getter */
         public final int getMaxChannels() {
             return this.maxChannels;
         }
@@ -140,7 +135,6 @@ public final class MediaBusLayouts {
             }
         }
         List listSortedWith = CollectionsKt.sortedWith(CollectionsKt.distinct(arrayList), new Comparator() { // from class: com.shilapi.xcertplay.media.MediaBusLayouts$observe$$inlined$sortedByDescending$1
-            /* JADX WARN: Multi-variable type inference failed */
             @Override // java.util.Comparator
             public final int compare(T t, T t2) {
                 return ComparisonsKt.compareValues(Integer.valueOf(Integer.bitCount(((Number) t2).intValue())), Integer.valueOf(Integer.bitCount(((Number) t).intValue())));
@@ -304,48 +298,27 @@ public final class MediaBusLayouts {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final AudioTrack prime$build(AudioAttributes audioAttributes, int i, int i2, int i3, int i4) {
         AudioTrack audioTrackBuild = new AudioTrack.Builder().setAudioAttributes(audioAttributes).setAudioFormat(new AudioFormat.Builder().setEncoding(i).setSampleRate(i2).setChannelMask(i3).build()).setTransferMode(1).setBufferSizeInBytes(i4).build();
         Intrinsics.checkNotNullExpressionValue(audioTrackBuild, "build(...)");
         return audioTrackBuild;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final AudioTrack prime$lambda$5(int i, int i2, int i3, int i4, int i5) {
         return new AudioTrack(i, i2, i3, i4, i5, 1);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean prime$lambda$6(AudioTrack audioTrack) {
         Intrinsics.checkNotNullParameter(audioTrack, "it");
         return audioTrack.getState() == 1;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit prime$lambda$7(AudioTrack audioTrack) {
         Intrinsics.checkNotNullParameter(audioTrack, "it");
         audioTrack.release();
         return Unit.INSTANCE;
     }
 
-    /* JADX WARN: Code duplicated, block: B:100:0x01c9 A[SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:30:0x0073  */
-    /* JADX WARN: Code duplicated, block: B:31:0x0078  */
-    /* JADX WARN: Code duplicated, block: B:34:0x0091  */
-    /* JADX WARN: Code duplicated, block: B:44:0x00cc A[LOOP:5: B:42:0x00c6->B:44:0x00cc, LOOP_END] */
-    /* JADX WARN: Code duplicated, block: B:48:0x00ec  */
-    /* JADX WARN: Code duplicated, block: B:50:0x00ef  */
-    /* JADX WARN: Code duplicated, block: B:52:0x00f5  */
-    /* JADX WARN: Code duplicated, block: B:56:0x0110 A[LOOP:0: B:54:0x010a->B:56:0x0110, LOOP_END] */
-    /* JADX WARN: Code duplicated, block: B:60:0x0149  */
-    /* JADX WARN: Code duplicated, block: B:69:0x017f  */
-    /* JADX WARN: Code duplicated, block: B:74:0x01b5 A[RETURN] */
-    /* JADX WARN: Code duplicated, block: B:75:0x01b6  */
-    /* JADX WARN: Code duplicated, block: B:78:0x01cf  */
-    /* JADX WARN: Code duplicated, block: B:93:0x0194 A[SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:95:0x0179 A[SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:98:0x01e0 A[SYNTHETIC] */
     public final List<MusicSurroundLayout> candidates(List<MusicSurroundLayout> probed, MusicOutputSelection selection) {
         Integer numValueOf;
         int iFpFetchMaxChannels;
@@ -429,7 +402,6 @@ public final class MediaBusLayouts {
                 }
             }
             listPlus = CollectionsKt.plus(CollectionsKt.sortedWith(arrayList3, new Comparator() { // from class: com.shilapi.xcertplay.media.MediaBusLayouts$candidates$$inlined$sortedByDescending$1
-                /* JADX WARN: Multi-variable type inference failed */
                 @Override // java.util.Comparator
                 public final int compare(T t, T t2) {
                     return ComparisonsKt.compareValues(Integer.valueOf(((MusicSurroundLayout) t2).getChannels()), Integer.valueOf(((MusicSurroundLayout) t).getChannels()));
@@ -498,7 +470,6 @@ public final class MediaBusLayouts {
             }
         }
         listPlus = CollectionsKt.plus(CollectionsKt.sortedWith(arrayList3, new Comparator() { // from class: com.shilapi.xcertplay.media.MediaBusLayouts$candidates$$inlined$sortedByDescending$1
-            /* JADX WARN: Multi-variable type inference failed */
             @Override // java.util.Comparator
             public final int compare(T t, T t2) {
                 return ComparisonsKt.compareValues(Integer.valueOf(((MusicSurroundLayout) t2).getChannels()), Integer.valueOf(((MusicSurroundLayout) t).getChannels()));

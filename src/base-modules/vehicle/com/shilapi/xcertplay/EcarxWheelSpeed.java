@@ -28,7 +28,6 @@ import kotlin.jvm.internal.Intrinsics;
 import kotlin.ranges.IntRange;
 import kotlin.text.StringsKt;
 
-/* JADX INFO: compiled from: EcarxWheelSpeed.kt */
 @Metadata(d1 = {"\u0000\u0080\u0001\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0002\b\u0004\n\u0002\u0010\b\n\u0002\b\u0006\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0006\n\u0000\n\u0002\u0010\t\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\u000b\n\u0002\b\b\n\u0002\u0010\u0007\n\u0002\b\u0007\n\u0002\u0010\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\r\n\u0002\u0010\u0003\n\u0002\b\u0005\bÀ\u0002\u0018\u00002\u00020\u0001:\u0001NB\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0006\u00105\u001a\u00020(J\u000e\u00106\u001a\u00020\u00002\u0006\u00107\u001a\u00020\u001bJ\b\u00108\u001a\u000209H\u0016J\b\u0010:\u001a\u000209H\u0016J\n\u0010;\u001a\u0004\u0018\u00010<H\u0016J\u000f\u0010=\u001a\u0004\u0018\u00010\u0013H\u0016¢\u0006\u0002\u0010>J\b\u0010?\u001a\u00020\nH\u0016J\b\u0010@\u001a\u00020\u0005H\u0016J\u0017\u0010$\u001a\u0004\u0018\u00010%2\u0006\u0010A\u001a\u00020\nH\u0000¢\u0006\u0002\bBJ\u0019\u0010C\u001a\u0004\u0018\u00010\u00132\u0006\u0010D\u001a\u000201H\u0000¢\u0006\u0004\bE\u0010FJ\b\u0010G\u001a\u000209H\u0002J\n\u0010\u001c\u001a\u0004\u0018\u00010\u001dH\u0002J\u0010\u0010H\u001a\u00020\u00052\u0006\u0010I\u001a\u00020JH\u0002J\"\u0010K\u001a\u0004\u0018\u00010\u001d2\u0006\u0010\u001c\u001a\u00020\u001d2\u0006\u0010L\u001a\u00020\u00052\u0006\u0010M\u001a\u00020\nH\u0002R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0007\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\t\u001a\u00020\nX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u000b\u001a\u00020\nX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\f\u001a\u00020\nX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\r\u001a\u00020\nX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u000e\u001a\u00020\nX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u000f\u001a\u00020\nX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0010\u001a\u00020\u0011X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0012\u001a\u00020\u0013X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0014\u001a\u00020\u0015X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0016\u001a\u00020\nX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0017\u001a\u00020\nX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0018\u001a\u00020\nX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0019\u001a\u00020\nX\u0082T¢\u0006\u0002\n\u0000R\u0010\u0010\u001a\u001a\u0004\u0018\u00010\u001bX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u001c\u001a\u0004\u0018\u00010\u001dX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u001e\u001a\u0004\u0018\u00010\u001fX\u0082\u000e¢\u0006\u0002\n\u0000R\u001e\u0010 \u001a\u0012\u0012\u0004\u0012\u00020\"0!j\b\u0012\u0004\u0012\u00020\"`#X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010$\u001a\u0004\u0018\u00010%X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010&\u001a\u00020\nX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010'\u001a\u00020(X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010)\u001a\u00020(X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010*\u001a\u0004\u0018\u00010\u0005X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010+\u001a\u00020\u0005X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010,\u001a\u00020(X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010-\u001a\u00020(X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010.\u001a\u00020(X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010/\u001a\u00020\nX\u0082\u000e¢\u0006\u0002\n\u0000R\u0012\u00100\u001a\u0004\u0018\u000101X\u0082\u000e¢\u0006\u0004\n\u0002\u00102R\u0012\u00103\u001a\u0004\u0018\u00010\nX\u0082\u000e¢\u0006\u0004\n\u0002\u00104¨\u0006O"}, d2 = {"Lcom/shilapi/xcertplay/EcarxWheelSpeed;", "Lcom/shilapi/xcertplay/transport/VehicleSpeedSource;", "<init>", "()V", "TAG", "", "CAR", "ICAR", "SENSOR", "SENSOR_TYPE_CAR_SPEED", "", "SENSOR_TYPE_GEAR", "GEAR_PARK", "GEAR_REVERSE", "GEAR_NEUTRAL", "GEAR_DRIVE", "GEAR_FORWARD", "Lkotlin/ranges/IntRange;", "MAX_METERS_PER_SECOND", "", "READ_MILLIS", "", "GEAR_EVERY_READS", "MAX_SAMPLES", "MAX_FAILURE_CHARS", "MAX_REPORT_CHARS", "context", "Landroid/content/Context;", "sensor", "", "executor", "Ljava/util/concurrent/ScheduledExecutorService;", "samples", "Ljava/util/ArrayList;", "Lcom/shilapi/xcertplay/transport/VehicleSpeedSample;", "Lkotlin/collections/ArrayList;", "gear", "Lcom/shilapi/xcertplay/transport/VehicleGear;", "reads", "firstSampleLogged", "", "failureLogged", "failure", "step", "supportUnverified", "hidden", "movementSeen", "speedReads", "lastRaw", "", "Ljava/lang/Float;", "lastGearEvent", "Ljava/lang/Integer;", "present", "attach", "appContext", "start", "", "stop", "drain", "Lcom/shilapi/xcertplay/transport/VehicleSpeedReading;", "latest", "()Ljava/lang/Double;", "pendingSampleCount", "status", "event", "gear$common", "metersPerSecond", "raw", "metersPerSecond$common", "(F)Ljava/lang/Double;", "poll", "describe", "error", "", "call", "method", "type", "NoPosition", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class EcarxWheelSpeed implements VehicleSpeedSource {
     private static final String CAR = "com.ecarx.xui.adaptapi.car.Car";
@@ -69,7 +68,6 @@ public final class EcarxWheelSpeed implements VehicleSpeedSource {
     private EcarxWheelSpeed() {
     }
 
-    /* JADX INFO: compiled from: EcarxWheelSpeed.kt */
     @Metadata(d1 = {"\u0000\u001e\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\u0002\n\u0000\n\u0002\u0010\u000e\n\u0000\bÆ\u0002\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\b\u0010\u0004\u001a\u00020\u0005H\u0016J\b\u0010\u0006\u001a\u00020\u0007H\u0016J\n\u0010\b\u001a\u0004\u0018\u00010\tH\u0016¨\u0006\n"}, d2 = {"Lcom/shilapi/xcertplay/EcarxWheelSpeed$NoPosition;", "Lcom/shilapi/xcertplay/transport/Iap2LocationProvider;", "<init>", "()V", "start", "", "stop", "", "latestNmea", "", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final class NoPosition implements Iap2LocationProvider {
         public static final NoPosition INSTANCE = new NoPosition();
@@ -171,7 +169,6 @@ public final class EcarxWheelSpeed implements VehicleSpeedSource {
         DiagnosticLog.i(TAG, "wheel speed started");
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Thread start$lambda$3(Runnable runnable) {
         Thread thread = new Thread(runnable, "diplay-ecarx-speed");
         thread.setDaemon(true);
@@ -262,7 +259,6 @@ public final class EcarxWheelSpeed implements VehicleSpeedSource {
         return dValueOf;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void poll() {
         Object obj;
         boolean z;
@@ -433,7 +429,6 @@ public final class EcarxWheelSpeed implements VehicleSpeedSource {
         return StringsKt.take(str2 + ":" + simpleName + ":" + StringsKt.take(message != null ? message : "", MAX_FAILURE_CHARS) + str, MAX_REPORT_CHARS);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final CharSequence describe$lambda$24(String str) {
         Object obj;
         Intrinsics.checkNotNullParameter(str, "name");

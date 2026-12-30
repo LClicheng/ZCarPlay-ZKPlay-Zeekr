@@ -15,7 +15,6 @@ import kotlin.ResultKt;
 import kotlin.Unit;
 import kotlin.jvm.internal.Intrinsics;
 
-/* JADX INFO: compiled from: GeelyWheelKeys.kt */
 @Metadata(d1 = {"\u0000V\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0002\b\u0003\n\u0002\u0010\t\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\b\n\u0002\b\u0002\n\u0002\b\u0003\n\u0002\u0010\u0002\n\u0002\b\u0004\n\u0002\b\t*\u0002\u0019!\bÀ\u0002\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u000e\u0010\u001b\u001a\u00020\u001c2\u0006\u0010\u001d\u001a\u00020\u000eJ\u0006\u0010\u001e\u001a\u00020\u001cJ\b\u0010\u001f\u001a\u00020\u001cH\u0002J\u0010\u0010#\u001a\u00020\u001c2\u0006\u0010$\u001a\u00020\u0016H\u0002J\u0010\u0010%\u001a\u00020\u001c2\u0006\u0010&\u001a\u00020\u0016H\u0002J\u0010\u0010'\u001a\u00020\u001c2\u0006\u0010(\u001a\u00020\u0010H\u0002R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0007\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\tX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\n\u001a\u00020\tX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u000b\u001a\u00020\fX\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\r\u001a\u0004\u0018\u00010\u000eX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u000f\u001a\u00020\u0010X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u0011\u001a\u0004\u0018\u00010\u0012X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u0013\u001a\u0004\u0018\u00010\u0014X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0015\u001a\u00020\u0016X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0017\u001a\u00020\tX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u0018\u001a\u00020\u0019X\u0082\u0004¢\u0006\u0004\n\u0002\u0010\u001aR\u0010\u0010 \u001a\u00020!X\u0082\u0004¢\u0006\u0004\n\u0002\u0010\"¨\u0006)"}, d2 = {"Lcom/shilapi/xcertplay/GeelyWheelKeys;", "", "<init>", "()V", "TAG", "", "INPUT_PACKAGE", "INPUT_CLASS", "RETRY_MILLIS", "", "HOLD_REPEAT_MILLIS", "handler", "Landroid/os/Handler;", "appContext", "Landroid/content/Context;", "bound", "", "manager", "Lcom/geely/lib/oneosapi/input/IInputManager;", "listener", "Lcom/geely/lib/oneosapi/input/IInputListener;", "heldSeekButton", "", "holdStartedMs", "holdRefresh", "com/shilapi/xcertplay/GeelyWheelKeys$holdRefresh$1", "Lcom/shilapi/xcertplay/GeelyWheelKeys$holdRefresh$1;", "start", "", "context", "stop", "bindLocked", "connection", "com/shilapi/xcertplay/GeelyWheelKeys$connection$1", "Lcom/shilapi/xcertplay/GeelyWheelKeys$connection$1;", "forward", "keyCode", "startHold", "seekButton", "stopHoldLocked", "notifyRelease", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class GeelyWheelKeys {
     private static final long HOLD_REPEAT_MILLIS = 800;
@@ -117,7 +116,6 @@ public final class GeelyWheelKeys {
         throw th;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void fpWireLocked() {
         Object obj;
         Context context = appContext;
@@ -142,7 +140,6 @@ public final class GeelyWheelKeys {
         DiagnosticLog.i(TAG, "bind geely input service requested=" + zBooleanValue);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void forward(int keyCode) {
         int i;
         switch (keyCode) {
@@ -162,7 +159,6 @@ public final class GeelyWheelKeys {
         CarPlayMediaKeys.INSTANCE.onExternalMediaKey$common(i);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void fpLaunchHold(int i) {
         synchronized (this) {
             if (manager != null && heldSeekButton != i) {
@@ -177,7 +173,6 @@ public final class GeelyWheelKeys {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void fpHaltHoldLocked(boolean z) {
         handler.removeCallbacks(holdRefresh);
         boolean z2 = heldSeekButton != 0;

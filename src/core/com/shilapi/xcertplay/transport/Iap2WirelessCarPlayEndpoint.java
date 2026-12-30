@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.transport;
 
-/* JADX INFO: compiled from: Iap2WirelessControlClient.kt */
 @kotlin.Metadata(d1 = {"\u0000.\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\u000e\n\u0002\b\u0002\n\u0002\u0010\b\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010 \n\u0002\b\u0005\n\u0002\u0010\u0012\n\u0002\b\u0012\u0018\u00002\u00020\u0001Ba\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0003\u0012\u0006\u0010\u0005\u001a\u00020\u0006\u0012\u0006\u0010\u0007\u001a\u00020\b\u0012\f\u0010\t\u001a\b\u0012\u0004\u0012\u00020\u00030\n\u0012\u0006\u0010\u000b\u001a\u00020\u0006\u0012\u0006\u0010\f\u001a\u00020\u0003\u0012\u0006\u0010\r\u001a\u00020\u0003\u0012\u0006\u0010\u000e\u001a\u00020\u0003\u0012\n\b\u0002\u0010\u000f\u001a\u0004\u0018\u00010\u0010¢\u0006\u0004\b\u0011\u0010\u0012R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0013\u0010\u0014R\u0011\u0010\u0004\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0015\u0010\u0014R\u0011\u0010\u0005\u001a\u00020\u0006¢\u0006\b\n\u0000\u001a\u0004\b\u0016\u0010\u0017R\u0011\u0010\u0007\u001a\u00020\b¢\u0006\b\n\u0000\u001a\u0004\b\u0018\u0010\u0019R\u0011\u0010\u000b\u001a\u00020\u0006¢\u0006\b\n\u0000\u001a\u0004\b\u001a\u0010\u0017R\u0011\u0010\f\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u001b\u0010\u0014R\u0011\u0010\r\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u001c\u0010\u0014R\u0011\u0010\u000e\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u001d\u0010\u0014R\u0017\u0010\t\u001a\b\u0012\u0004\u0012\u00020\u00030\n¢\u0006\b\n\u0000\u001a\u0004\b\u001e\u0010\u001fR\u0013\u0010\u000f\u001a\u0004\u0018\u00010\u0010¢\u0006\b\n\u0000\u001a\u0004\b \u0010!¨\u0006\""}, d2 = {"Lcom/shilapi/xcertplay/transport/Iap2WirelessCarPlayEndpoint;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "ssid", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "passphrase", "channel", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "security", "Lcom/shilapi/xcertplay/transport/Iap2WirelessSecurity;", "ipAddresses", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "airPlayPort", "deviceIdentifier", "publicKey", "sourceVersion", "accessPointBssid", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Ljava/lang/String;Ljava/lang/String;ILcom/shilapi/xcertplay/transport/Iap2WirelessSecurity;Ljava/util/List;ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;[B)V", "getSsid", "()Ljava/lang/String;", "getPassphrase", "getChannel", "()I", "getSecurity", "()Lcom/shilapi/xcertplay/transport/Iap2WirelessSecurity;", "getAirPlayPort", "getDeviceIdentifier", "getPublicKey", "getSourceVersion", "getIpAddresses", "()Ljava/util/List;", "getAccessPointBssid", "()[B", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class Iap2WirelessCarPlayEndpoint {
     private final byte[] accessPointBssid;
@@ -108,17 +107,14 @@ public final class Iap2WirelessCarPlayEndpoint {
         return this.channel;
     }
 
-    /* JADX INFO: renamed from: fpFetchSecurity, reason: from getter */
     public final com.shilapi.xcertplay.transport.Iap2WirelessSecurity getSecurity() {
         return this.security;
     }
 
-    /* JADX INFO: renamed from: fpFetchAirStreamEp, reason: from getter */
     public final int getAirPlayPort() {
         return this.airPlayPort;
     }
 
-    /* JADX INFO: renamed from: fpFetchNodeIdentifier, reason: from getter */
     public final java.lang.String getDeviceIdentifier() {
         return this.deviceIdentifier;
     }
@@ -127,7 +123,6 @@ public final class Iap2WirelessCarPlayEndpoint {
         return this.publicKey;
     }
 
-    /* JADX INFO: renamed from: fpFetchOriginRev, reason: from getter */
     public final java.lang.String getSourceVersion() {
         return this.sourceVersion;
     }
@@ -136,7 +131,6 @@ public final class Iap2WirelessCarPlayEndpoint {
         return this.ipAddresses;
     }
 
-    /* JADX INFO: renamed from: fpFetchAccessPointBssid, reason: from getter */
     public final byte[] getAccessPointBssid() {
         return this.accessPointBssid;
     }

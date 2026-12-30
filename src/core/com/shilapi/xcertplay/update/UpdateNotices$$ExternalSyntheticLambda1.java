@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.update;
 
-/* JADX INFO: compiled from: D8$$SyntheticClass */
 public final /* synthetic */ class UpdateNotices$$ExternalSyntheticLambda1 implements java.lang.Runnable {
     public final /* synthetic */ android.content.Context f$0;
 

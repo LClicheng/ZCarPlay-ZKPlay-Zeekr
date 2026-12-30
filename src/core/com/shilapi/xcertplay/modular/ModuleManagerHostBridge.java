@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.modular;
 
-/* JADX INFO: compiled from: ModuleManagerHostBridge.kt */
 @kotlin.Metadata(d1 = {"\u0000\u008a\u0001\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0007\n\u0002\u0010\"\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0010 \n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\b\u0006\n\u0002\u0018\u0002\n\u0002\b\u0007\bÆ\u0002\u0018\u00002\u00020\u0001:\u0001GB\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u000e\u0010\u0010\u001a\u00020\u00112\u0006\u0010\u0012\u001a\u00020\u0013J\u0018\u0010\u0014\u001a\u00020\u000f2\u0006\u0010\u0015\u001a\u00020\u00132\u0006\u0010\u0016\u001a\u00020\u0005H\u0002J\u0018\u0010\u0017\u001a\u00020\u00112\u0006\u0010\u0012\u001a\u00020\u00132\b\b\u0002\u0010\u0018\u001a\u00020\u0005J\u000e\u0010\u0019\u001a\u00020\u00112\u0006\u0010\u0012\u001a\u00020\u0013J\u001b\u0010\u001a\u001a\b\u0012\u0004\u0012\u00020\u00050\u001b2\u0006\u0010\u0015\u001a\u00020\u0013H\u0000¢\u0006\u0002\b\u001cJ\u0010\u0010\u001d\u001a\u00020\u00112\u0006\u0010\u0015\u001a\u00020\u0013H\u0002J\b\u0010\u001e\u001a\u0004\u0018\u00010\u001fJ\u0010\u0010 \u001a\u00020\u00052\b\b\u0002\u0010!\u001a\u00020\u0005J\u0006\u0010\"\u001a\u00020\u0005J\f\u0010#\u001a\b\u0012\u0004\u0012\u00020%0$J\u0016\u0010&\u001a\u00020'2\u0006\u0010\u0012\u001a\u00020\u00132\u0006\u0010(\u001a\u00020)J\u000e\u0010*\u001a\u00020'2\u0006\u0010+\u001a\u00020,J\u0016\u0010-\u001a\u00020.2\u0006\u0010\u0012\u001a\u00020\u00132\u0006\u0010/\u001a\u000200J\u0010\u00101\u001a\u00020\u000f2\u0006\u0010+\u001a\u00020,H\u0002J\b\u00102\u001a\u0004\u0018\u00010\rJ,\u00103\u001a\u00020\r2\n\b\u0002\u0010\u0012\u001a\u0004\u0018\u00010\u00132\u0018\u00104\u001a\u0014\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020'\u0012\u0004\u0012\u00020\u001105J \u00106\u001a\u00020'2\u0006\u0010\u0012\u001a\u00020\u00132\u0006\u0010/\u001a\u0002002\u0006\u00107\u001a\u00020\u0005H\u0002J\u0006\u00108\u001a\u00020\u0011J\u0018\u00109\u001a\u00020:2\u0006\u0010\u0012\u001a\u00020\u00132\b\b\u0002\u0010;\u001a\u00020\u0005J\u0006\u0010<\u001a\u00020\u0005J\u0006\u0010=\u001a\u00020\u000fJ\u0006\u0010>\u001a\u00020\u000fJ\u001a\u0010?\u001a\u00020'2\u0006\u0010@\u001a\u00020A2\n\b\u0002\u0010\u0012\u001a\u0004\u0018\u00010\u0013J\u0010\u0010B\u001a\u0004\u0018\u00010\u00052\u0006\u0010@\u001a\u00020AJ\u0006\u0010C\u001a\u00020\u000fJ\u0016\u0010D\u001a\u00020\u00112\u0006\u0010\u0012\u001a\u00020\u00132\u0006\u0010E\u001a\u00020\u0005J\u000e\u0010F\u001a\u00020\u00112\u0006\u0010\u0012\u001a\u00020\u0013R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0007\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\tX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\n\u001a\u00020\tX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u000b\u001a\u00020\tX\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\f\u001a\u0004\u0018\u00010\rX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u000e\u001a\u00020\u000fX\u0082\u000e¢\u0006\u0002\n\u0000¨\u0006H"}, d2 = {"Lcom/shilapi/xcertplay/modular/ModuleManagerHostBridge;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "TAG", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "EXT_STORE_PREFS", "KEY_V3_LEGACY_SYNC_DONE", "initialized", "Ljava/util/concurrent/atomic/AtomicBoolean;", "legacySyncAttempted", "bundledRecoveryAttempted", "activeLanTransfer", "Lcom/zcplay/shell/api/LanTransferHandle;", "localReady", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "ensureLocalExtensionsLoaded", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "context", "Landroid/content/Context;", "isLocalExtensionPolicyValid", "app", "extId", "ensureInitialized", "shellVersionName", "ensureBundledExtensionsRecovered", "legacyV2ExtensionIdsPendingMigration", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "legacyV2ExtensionIdsPendingMigration$common", "triggerSilentLegacyLicenseSync", "coreStatus", "Lcom/zcplay/shell/api/ModuleSlotStatus;", "activeCoreVersionLabel", "fallbackVersion", "activeCoreSummary", "loadedPlugins", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Lcom/zcplay/plugin/sdk/PluginMeta;", "importLocalCoreUri", "Lcom/zcplay/shell/api/ModuleInstallResult;", "uri", "Landroid/net/Uri;", "importLocalCoreFile", "file", "Ljava/io/File;", "importLocalPackage", "Lcom/shilapi/xcertplay/modular/ModuleManagerHostBridge$LocalInstallFeedback;", "input", "Ljava/io/InputStream;", "isExtensionPackage", "activeHotspotTransfer", "startHotspotTransfer", "onCompleted", "Lkotlin/Function2;", "installUploadedPackage", "source", "stopHotspotTransfer", "checkRemoteCoreUpdate", "Lcom/zcplay/shell/runtime/CoreRemoteUpdater$CheckResult;", "channel", "activeCoreSha256Short", "hasBundledCore", "resetCorePackage", "downloadAndInstallRemoteCore", "release", "Lcom/zcplay/shell/runtime/CoreRemoteUpdater$CoreReleaseInfo;", "onlineUpdateLabel", "rollbackCore", "openSafeMode", "reason", "requestProcessRestart", "LocalInstallFeedback", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class ModuleManagerHostBridge {
     private static final java.lang.String EXT_STORE_PREFS = "zcplay_ext_store";
@@ -73,13 +72,11 @@ public final class ModuleManagerHostBridge {
         com.shilapi.xcertplay.modular.FoundationOnlineUpdate.INSTANCE.fpQueueReceipts();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean ensureLocalExtensionsLoaded$lambda$0(android.content.Context context, java.lang.String str) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, com.shilapi.xcertplay.AppLocale.ITALIAN);
         return INSTANCE.fpVerifyNativeAddonPolicyOk(context, str);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean ensureLocalExtensionsLoaded$lambda$1(android.content.Context context, java.lang.String str, java.io.File file) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, "id");
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(file, "<unused var>");
@@ -163,7 +160,6 @@ public final class ModuleManagerHostBridge {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void ensureBundledExtensionsRecovered$lambda$8(java.util.List list, android.content.Context context) {
         java.lang.Object obj;
         try {
@@ -257,7 +253,6 @@ public final class ModuleManagerHostBridge {
         return linkedHashSet;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean legacyV2ExtensionIdsPendingMigration$lambda$9(android.content.Context context, java.lang.String str) {
         com.shilapi.xcertplay.media.HotUpdateExtensions hotUpdateExtensions = com.shilapi.xcertplay.media.HotUpdateExtensions.INSTANCE;
         kotlin.jvm.internal.Intrinsics.checkNotNull(str);
@@ -279,11 +274,6 @@ public final class ModuleManagerHostBridge {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX WARN: Code duplicated, block: B:67:0x0183  */
-    /* JADX WARN: Code duplicated, block: B:68:0x0185  */
-    /* JADX WARN: Code duplicated, block: B:70:0x0188  */
-    /* JADX WARN: Code duplicated, block: B:90:? A[RETURN, SYNTHETIC] */
     public static final void triggerSilentLegacyLicenseSync$lambda$15(android.content.Context context, java.util.Set set) {
         boolean z;
         java.lang.Object obj;
@@ -404,7 +394,6 @@ public final class ModuleManagerHostBridge {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit triggerSilentLegacyLicenseSync$lambda$15$lambda$13$lambda$12(java.lang.String str) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, com.shilapi.xcertplay.AppLocale.ITALIAN);
         com.shilapi.xcertplay.DiagnosticLog.i(TAG, str);
@@ -422,8 +411,6 @@ public final class ModuleManagerHostBridge {
         return moduleManagerHostBridge.fpLiveEngineRevCaption(str);
     }
 
-    /* JADX WARN: Code duplicated, block: B:11:0x0022  */
-    /* JADX WARN: Code duplicated, block: B:13:0x002a  */
     public final java.lang.String fpLiveEngineRevCaption(java.lang.String str) {
         java.lang.String str2;
         java.lang.String version;
@@ -461,7 +448,6 @@ public final class ModuleManagerHostBridge {
         return com.zcplay.plugin.sdk.PluginRegistry.INSTANCE.loadedPlugins();
     }
 
-    /* JADX WARN: Code duplicated, block: B:17:0x0044 A[Catch: all -> 0x0057, TryCatch #0 {all -> 0x0057, blocks: (B:3:0x000c, B:5:0x001b, B:8:0x0036, B:18:0x0052, B:15:0x0040, B:16:0x0043, B:17:0x0044, B:6:0x001d, B:13:0x003e), top: B:28:0x000c, inners: #1, #2 }] */
     public final com.zcplay.shell.api.ModuleInstallResult fpIngestNativeEngineUrl(android.content.Context context, android.net.Uri uri) {
         java.lang.Object obj;
         com.zcplay.shell.api.ModuleInstallResult failed;
@@ -535,7 +521,6 @@ public final class ModuleManagerHostBridge {
         }
     }
 
-    /* JADX INFO: compiled from: ModuleManagerHostBridge.kt */
     @kotlin.Metadata(d1 = {"\u0000 \n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\u000b\n\u0002\b\f\n\u0002\u0010\b\n\u0002\b\u0002\b\u0086\b\u0018\u00002\u00020\u0001B\u0019\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\b\b\u0002\u0010\u0004\u001a\u00020\u0005¢\u0006\u0004\b\u0006\u0010\u0007J\t\u0010\f\u001a\u00020\u0003HÆ\u0003J\t\u0010\r\u001a\u00020\u0005HÆ\u0003J\u001d\u0010\u000e\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u0005HÆ\u0001J\u0013\u0010\u000f\u001a\u00020\u00052\b\u0010\u0010\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010\u0011\u001a\u00020\u0012HÖ\u0001J\t\u0010\u0013\u001a\u00020\u0003HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\b\u0010\tR\u0011\u0010\u0004\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\n\u0010\u000b¨\u0006\u0014"}, d2 = {"Lcom/shilapi/xcertplay/modular/ModuleManagerHostBridge$LocalInstallFeedback;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "message", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "restart", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Ljava/lang/String;Z)V", "getMessage", "()Ljava/lang/String;", "getRestart", "()Z", "component1", "component2", "copy", "equals", "other", "hashCode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "toString", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final /* data */ class LocalInstallFeedback {
         private final java.lang.String message;
@@ -551,12 +536,10 @@ public final class ModuleManagerHostBridge {
             return localInstallFeedback.copy(str, z);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final java.lang.String getMessage() {
             return this.message;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final boolean getRestart() {
             return this.restart;
         }
@@ -604,10 +587,6 @@ public final class ModuleManagerHostBridge {
         }
     }
 
-    /* JADX WARN: Code duplicated, block: B:103:0x028b A[Catch: all -> 0x02ce, TryCatch #8 {all -> 0x02ce, blocks: (B:18:0x0061, B:21:0x0069, B:23:0x0085, B:25:0x008c, B:27:0x0090, B:28:0x00a3, B:30:0x00bc, B:29:0x00a8, B:31:0x00c1, B:33:0x00c5, B:37:0x00d8, B:38:0x00fa, B:44:0x0174, B:39:0x00ff, B:41:0x0126, B:42:0x014a, B:43:0x014f, B:45:0x017f, B:46:0x0184, B:51:0x0189, B:52:0x018c, B:53:0x018d, B:55:0x01a6, B:57:0x01ad, B:59:0x01b1, B:60:0x01cb, B:62:0x01ed, B:61:0x01d0, B:63:0x01f3, B:65:0x01f7, B:67:0x01fb, B:68:0x020e, B:70:0x0227, B:69:0x0213, B:71:0x022b, B:73:0x022f, B:75:0x0233, B:76:0x0246, B:78:0x025f, B:77:0x024b, B:81:0x0266, B:82:0x026b, B:87:0x0270, B:88:0x0273, B:101:0x0287, B:103:0x028b, B:105:0x0291, B:106:0x0299, B:107:0x02a6, B:112:0x02c7, B:108:0x02ab, B:110:0x02b1, B:111:0x02b9, B:93:0x027a, B:94:0x027d), top: B:128:0x0023 }] */
-    /* JADX WARN: Code duplicated, block: B:105:0x0291 A[Catch: all -> 0x02ce, TryCatch #8 {all -> 0x02ce, blocks: (B:18:0x0061, B:21:0x0069, B:23:0x0085, B:25:0x008c, B:27:0x0090, B:28:0x00a3, B:30:0x00bc, B:29:0x00a8, B:31:0x00c1, B:33:0x00c5, B:37:0x00d8, B:38:0x00fa, B:44:0x0174, B:39:0x00ff, B:41:0x0126, B:42:0x014a, B:43:0x014f, B:45:0x017f, B:46:0x0184, B:51:0x0189, B:52:0x018c, B:53:0x018d, B:55:0x01a6, B:57:0x01ad, B:59:0x01b1, B:60:0x01cb, B:62:0x01ed, B:61:0x01d0, B:63:0x01f3, B:65:0x01f7, B:67:0x01fb, B:68:0x020e, B:70:0x0227, B:69:0x0213, B:71:0x022b, B:73:0x022f, B:75:0x0233, B:76:0x0246, B:78:0x025f, B:77:0x024b, B:81:0x0266, B:82:0x026b, B:87:0x0270, B:88:0x0273, B:101:0x0287, B:103:0x028b, B:105:0x0291, B:106:0x0299, B:107:0x02a6, B:112:0x02c7, B:108:0x02ab, B:110:0x02b1, B:111:0x02b9, B:93:0x027a, B:94:0x027d), top: B:128:0x0023 }] */
-    /* JADX WARN: Code duplicated, block: B:108:0x02ab A[Catch: all -> 0x02ce, TryCatch #8 {all -> 0x02ce, blocks: (B:18:0x0061, B:21:0x0069, B:23:0x0085, B:25:0x008c, B:27:0x0090, B:28:0x00a3, B:30:0x00bc, B:29:0x00a8, B:31:0x00c1, B:33:0x00c5, B:37:0x00d8, B:38:0x00fa, B:44:0x0174, B:39:0x00ff, B:41:0x0126, B:42:0x014a, B:43:0x014f, B:45:0x017f, B:46:0x0184, B:51:0x0189, B:52:0x018c, B:53:0x018d, B:55:0x01a6, B:57:0x01ad, B:59:0x01b1, B:60:0x01cb, B:62:0x01ed, B:61:0x01d0, B:63:0x01f3, B:65:0x01f7, B:67:0x01fb, B:68:0x020e, B:70:0x0227, B:69:0x0213, B:71:0x022b, B:73:0x022f, B:75:0x0233, B:76:0x0246, B:78:0x025f, B:77:0x024b, B:81:0x0266, B:82:0x026b, B:87:0x0270, B:88:0x0273, B:101:0x0287, B:103:0x028b, B:105:0x0291, B:106:0x0299, B:107:0x02a6, B:112:0x02c7, B:108:0x02ab, B:110:0x02b1, B:111:0x02b9, B:93:0x027a, B:94:0x027d), top: B:128:0x0023 }] */
-    /* JADX WARN: Code duplicated, block: B:110:0x02b1 A[Catch: all -> 0x02ce, TryCatch #8 {all -> 0x02ce, blocks: (B:18:0x0061, B:21:0x0069, B:23:0x0085, B:25:0x008c, B:27:0x0090, B:28:0x00a3, B:30:0x00bc, B:29:0x00a8, B:31:0x00c1, B:33:0x00c5, B:37:0x00d8, B:38:0x00fa, B:44:0x0174, B:39:0x00ff, B:41:0x0126, B:42:0x014a, B:43:0x014f, B:45:0x017f, B:46:0x0184, B:51:0x0189, B:52:0x018c, B:53:0x018d, B:55:0x01a6, B:57:0x01ad, B:59:0x01b1, B:60:0x01cb, B:62:0x01ed, B:61:0x01d0, B:63:0x01f3, B:65:0x01f7, B:67:0x01fb, B:68:0x020e, B:70:0x0227, B:69:0x0213, B:71:0x022b, B:73:0x022f, B:75:0x0233, B:76:0x0246, B:78:0x025f, B:77:0x024b, B:81:0x0266, B:82:0x026b, B:87:0x0270, B:88:0x0273, B:101:0x0287, B:103:0x028b, B:105:0x0291, B:106:0x0299, B:107:0x02a6, B:112:0x02c7, B:108:0x02ab, B:110:0x02b1, B:111:0x02b9, B:93:0x027a, B:94:0x027d), top: B:128:0x0023 }] */
     public final com.shilapi.xcertplay.modular.ModuleManagerHostBridge.LocalInstallFeedback fpIngestNativePackage(android.content.Context context, java.io.InputStream inputStream) throws java.lang.Throwable {
         java.lang.String message;
         java.lang.StringBuilder sb;
@@ -847,7 +826,6 @@ public final class ModuleManagerHostBridge {
         }
     }
 
-    /* JADX WARN: Code duplicated, block: B:34:0x0095  */
     private final boolean fpVerifyAddonPackage(java.io.File file) {
         java.lang.Object obj;
         try {
@@ -969,7 +947,6 @@ public final class ModuleManagerHostBridge {
         return lanTransferHandle2;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final java.util.List startHotspotTransfer$lambda$31(android.content.Context context, kotlin.jvm.functions.Function2 function2, java.io.InputStream inputStream, java.lang.String str, java.lang.String str2) throws java.io.IOException {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(inputStream, "stream");
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, "fileName");
@@ -979,12 +956,10 @@ public final class ModuleManagerHostBridge {
         return kotlin.collections.CollectionsKt.listOf(moduleInstallResultFpDeployUploadedPackage);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final java.util.List startHotspotTransfer$lambda$32() {
         return kotlin.collections.CollectionsKt.listOfNotNull(com.zcplay.shell.runtime.CoreBootLoader.INSTANCE.coreStatus());
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean startHotspotTransfer$lambda$33(java.lang.String str) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, "modId");
         if (kotlin.jvm.internal.Intrinsics.areEqual(str, "zcplay-core")) {
@@ -1119,7 +1094,6 @@ public final class ModuleManagerHostBridge {
         return moduleManagerHostBridge.fpAuditPeerEnginePatch(context, str);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final java.lang.String checkRemoteCoreUpdate$lambda$50$lambda$42(java.lang.String str) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, "v");
         return java.net.URLEncoder.encode(str, "UTF-8");
@@ -1144,7 +1118,6 @@ public final class ModuleManagerHostBridge {
         return moduleManagerHostBridge.fpPullAndDeployPeerEngine(coreReleaseInfo, context);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final java.lang.String downloadAndInstallRemoteCore$lambda$55(java.lang.String str) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, "v");
         return java.net.URLEncoder.encode(str, "UTF-8");

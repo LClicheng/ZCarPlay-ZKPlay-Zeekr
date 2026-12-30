@@ -43,7 +43,6 @@ import kotlin.jvm.internal.Intrinsics;
 import kotlin.ranges.RangesKt;
 import kotlin.text.StringsKt;
 
-/* JADX INFO: compiled from: CarDspExtensionPlugin.kt */
 @Metadata(d1 = {"\u0000¤\u0001\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\b\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010 \n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0006\u0018\u0000 >2\u00020\u00012\u00020\u00022\u00020\u00032\u00020\u00042\u00020\u0005:\u0001>B\u0007¢\u0006\u0004\b\u0006\u0010\u0007J\u0018\u0010\u001f\u001a\u00020\u001a2\u0006\u0010 \u001a\u00020\u00112\u0006\u0010!\u001a\u00020\"H\u0016J\b\u0010#\u001a\u00020\u001aH\u0016J \u0010$\u001a\u00020%2\u0006\u0010&\u001a\u00020'2\u0006\u0010(\u001a\u00020)2\u0006\u0010*\u001a\u00020)H\u0016J\"\u0010+\u001a\u0004\u0018\u00010,2\u0006\u0010&\u001a\u00020'2\u0006\u0010-\u001a\u00020)2\u0006\u0010.\u001a\u00020/H\u0016J\u001a\u00100\u001a\u0004\u0018\u0001012\u0006\u00102\u001a\u00020\r2\u0006\u00103\u001a\u000204H\u0016J \u00105\u001a\b\u0012\u0004\u0012\u000207062\u0006\u00108\u001a\u0002092\b\u0010&\u001a\u0004\u0018\u00010'H\u0016J\u0010\u0010:\u001a\u00020\u001a2\u0006\u0010!\u001a\u00020\"H\u0002J\b\u0010;\u001a\u00020\u001aH\u0002J\b\u0010<\u001a\u00020\u001aH\u0002J\u0012\u0010=\u001a\u00020/2\b\u0010&\u001a\u0004\u0018\u00010'H\u0002R\u0014\u0010\b\u001a\u00020\tX\u0096\u0004¢\u0006\b\n\u0000\u001a\u0004\b\n\u0010\u000bR\u0014\u0010\f\u001a\u00020\rX\u0096D¢\u0006\b\n\u0000\u001a\u0004\b\u000e\u0010\u000fR\u0010\u0010\u0010\u001a\u0004\u0018\u00010\u0011X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u0012\u001a\u0004\u0018\u00010\u0013X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0014\u001a\u00020\u0015X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\u0016\u001a\u0004\u0018\u00010\u0017X\u0082\u000e¢\u0006\u0002\n\u0000R\u0016\u0010\u0018\u001a\n\u0012\u0004\u0012\u00020\u001a\u0018\u00010\u0019X\u0082\u000e¢\u0006\u0002\n\u0000R\u0016\u0010\u001b\u001a\n\u0018\u00010\u001cj\u0004\u0018\u0001`\u001dX\u0082\u000e¢\u0006\u0002\n\u0000R\u0016\u0010\u001e\u001a\n\u0012\u0004\u0012\u00020\u001a\u0018\u00010\u0019X\u0082\u000e¢\u0006\u0002\n\u0000¨\u0006?"}, d2 = {"Lcom/zcplay/ext/cardsp/CarDspExtensionPlugin;", "Lcom/zcplay/plugin/sdk/ZkExtensionPlugin;", "Lcom/zcplay/plugin/sdk/AudioPipelineHook;", "Lcom/zcplay/plugin/sdk/PluginSettingsContributor;", "Lcom/zcplay/plugin/sdk/VideoDisplayHook;", "Lcom/zcplay/plugin/sdk/UiContainerHook;", "<init>", "()V", "meta", "Lcom/zcplay/plugin/sdk/PluginMeta;", "getMeta", "()Lcom/zcplay/plugin/sdk/PluginMeta;", "extensionId", "", "getExtensionId", "()Ljava/lang/String;", "runtimeHost", "Lcom/zcplay/plugin/sdk/PluginRuntimeHost;", "prefs", "Lcom/zcplay/ext/cardsp/CarDspPrefs;", "telemetryLock", "", "boundTelemetry", "Lcom/zcplay/plugin/sdk/VehicleTelemetryController;", "speedUnsubscribe", "Lkotlin/Function0;", "", "speedAcquireHandle", "Ljava/lang/AutoCloseable;", "Lkotlin/AutoCloseable;", "registryListener", "onPluginAttach", "host", "registry", "Lcom/zcplay/plugin/sdk/PluginRegistry;", "onPluginDetach", "createGenericPcmProcessor", "Lcom/zcplay/plugin/sdk/GenericPcmProcessor;", "context", "Landroid/content/Context;", "sampleRate", "", "channels", "createSecondaryOverlayView", "Landroid/view/View;", "displayId", "darkMode", "", "createActivityDelegate", "Lcom/zcplay/shell/api/ActivityDelegate;", "route", "activity", "Landroid/app/Activity;", "contributeSettings", "", "Lcom/zcplay/plugin/sdk/PluginSettingsItem;", "anchor", "Lcom/zcplay/plugin/sdk/PluginSettingsAnchor;", "syncVehicleSpeedBridge", "releaseVehicleSpeedBridge", "releaseVehicleSpeedBridgeLocked", "isChineseLocale", "Companion", CarDspExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class CarDspExtensionPlugin implements ZkExtensionPlugin, AudioPipelineHook, PluginSettingsContributor, VideoDisplayHook, UiContainerHook {
     public static final int CARPLAY_HOST_OVERLAY_DISPLAY_ID = -1001;
@@ -129,7 +128,6 @@ public final class CarDspExtensionPlugin implements ZkExtensionPlugin, AudioPipe
         host.log("CarDsp", "attached preset=" + carDspConfigFpPullSpec.getPreset().getKey() + " seat=" + carDspConfigFpPullSpec.fpFetchSeatProfile().getKey() + " svc=" + carDspConfigFpPullSpec.fpFetchSvcProfile().getKey() + " guard=" + carDspConfigFpPullSpec.fpFetchLfeStackGuardEnabled());
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit onPluginAttach$lambda$0(CarDspExtensionPlugin carDspExtensionPlugin, PluginRegistry pluginRegistry) {
         carDspExtensionPlugin.fpReconcileCarVelRelay(pluginRegistry);
         return Unit.INSTANCE;
@@ -306,7 +304,6 @@ public final class CarDspExtensionPlugin implements ZkExtensionPlugin, AudioPipe
         return CollectionsKt.emptyList();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit contributeSettings$lambda$2(CarDspPrefs carDspPrefs, CarDspExtensionPlugin carDspExtensionPlugin, PluginRuntimeHost pluginRuntimeHost, boolean z) {
         carDspPrefs.fpStoreSpec(CarDspConfig.copy$default(carDspPrefs.fpPullSpec(), z, null, null, 0.0f, 0, 0, 0, 0, 0, 0, 0, 0, null, 0.0f, 0, 0, null, false, false, false, 0, null, 4194302, null));
         carDspExtensionPlugin.fpReconcileCarVelRelay(PluginRegistry.INSTANCE);
@@ -314,14 +311,12 @@ public final class CarDspExtensionPlugin implements ZkExtensionPlugin, AudioPipe
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit contributeSettings$lambda$3(CarDspPrefs carDspPrefs, PluginRuntimeHost pluginRuntimeHost, boolean z) {
         carDspPrefs.fpStoreSpec(CarDspConfig.copy$default(carDspPrefs.fpPullSpec(), false, null, null, 0.0f, 0, 0, 0, 0, 0, 0, 0, 0, null, 0.0f, 0, 0, null, false, false, z, 0, null, 3670015, null));
         pluginRuntimeHost.notifySettingsChanged();
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit contributeSettings$lambda$5(PluginRuntimeHost pluginRuntimeHost, Context context) {
         Intrinsics.checkNotNullParameter(context, "clickContext");
         Activity activity = context instanceof Activity ? (Activity) context : null;
@@ -331,21 +326,18 @@ public final class CarDspExtensionPlugin implements ZkExtensionPlugin, AudioPipe
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit contributeSettings$lambda$7(CarDspPrefs carDspPrefs, String str) {
         Intrinsics.checkNotNullParameter(str, "selectedKey");
         carDspPrefs.fpCommitTune(CarDspPreset.INSTANCE.fromKey(str));
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit contributeSettings$lambda$9(CarDspPrefs carDspPrefs, String str) {
         Intrinsics.checkNotNullParameter(str, "selectedKey");
         carDspPrefs.fpStoreSpec(CarDspConfig.copy$default(carDspPrefs.fpPullSpec(), false, null, null, 0.0f, 0, 0, 0, 0, 0, 0, 0, 0, ListeningSeatMode.INSTANCE.fromKey(str), 0.0f, 0, 0, null, false, false, false, 0, null, 4141055, null));
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit contributeSettings$lambda$11(CarDspPrefs carDspPrefs, CarDspExtensionPlugin carDspExtensionPlugin, String str) {
         Intrinsics.checkNotNullParameter(str, "selectedKey");
         carDspPrefs.fpStoreSpec(CarDspConfig.copy$default(carDspPrefs.fpPullSpec(), false, null, null, 0.0f, 0, 0, 0, 0, 0, 0, 0, 0, null, 0.0f, 0, 0, SvcMode.INSTANCE.fromKey(str), false, false, false, 0, null, 4128767, null));
@@ -353,23 +345,16 @@ public final class CarDspExtensionPlugin implements ZkExtensionPlugin, AudioPipe
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit contributeSettings$lambda$12(CarDspPrefs carDspPrefs, boolean z) {
         carDspPrefs.fpStoreSpec(CarDspConfig.copy$default(carDspPrefs.fpPullSpec(), false, null, null, 0.0f, 0, 0, 0, 0, 0, 0, 0, 0, null, 0.0f, 0, 0, null, z, false, false, 0, null, 4063231, null));
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit contributeSettings$lambda$13(CarDspPrefs carDspPrefs, boolean z) {
         carDspPrefs.fpStoreSpec(CarDspConfig.copy$default(carDspPrefs.fpPullSpec(), false, null, null, 0.0f, 0, 0, 0, 0, 0, 0, 0, 0, null, 0.0f, 0, 0, null, false, z, false, 0, null, 3932159, null));
         return Unit.INSTANCE;
     }
 
-    /* JADX WARN: Code duplicated, block: B:29:0x0063 A[Catch: all -> 0x00d0, TRY_LEAVE, TryCatch #0 {, blocks: (B:16:0x002c, B:18:0x0031, B:23:0x0054, B:26:0x005b, B:22:0x004a, B:27:0x005f, B:29:0x0063, B:34:0x0084, B:37:0x008f, B:43:0x00b0, B:47:0x00b8, B:42:0x00a6, B:33:0x007a, B:48:0x00bc, B:51:0x00c0, B:39:0x0097, B:30:0x0067, B:19:0x0036), top: B:57:0x0026, inners: #1, #2, #3 }] */
-    /* JADX WARN: Code duplicated, block: B:36:0x008e  */
-    /* JADX WARN: Code duplicated, block: B:45:0x00b6  */
-    /* JADX WARN: Code duplicated, block: B:46:0x00b7  */
-    /* JADX WARN: Code duplicated, block: B:58:0x0097 A[EXC_TOP_SPLITTER, SYNTHETIC] */
     private final void fpReconcileCarVelRelay(PluginRegistry pluginRegistry) {
         Context applicationContext;
         Object obj;
@@ -464,7 +449,6 @@ public final class CarDspExtensionPlugin implements ZkExtensionPlugin, AudioPipe
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit syncVehicleSpeedBridge$lambda$19$lambda$16$lambda$15(float f) {
         Float fValueOf = Float.valueOf(f * 3.6f);
         if (Math.abs(fValueOf.floatValue()) > Float.MAX_VALUE) {

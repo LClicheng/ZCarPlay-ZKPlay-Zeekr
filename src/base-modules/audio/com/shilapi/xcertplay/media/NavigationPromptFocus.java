@@ -23,7 +23,6 @@ import kotlin.jvm.internal.DefaultConstructorMarker;
 import kotlin.jvm.internal.Intrinsics;
 import kotlin.ranges.RangesKt;
 
-/* JADX INFO: compiled from: NavigationPromptFocus.kt */
 @Metadata(d1 = {"\u0000t\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u000e\n\u0002\u0010\u0002\n\u0000\n\u0002\u0010\t\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\b\u001b\b\u0000\u0018\u0000 F2\u00020\u0001:\u0002EFBm\u0012\b\u0010\u0002\u001a\u0004\u0018\u00010\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\u0006\u0010\u0006\u001a\u00020\u0005\u0012\f\u0010\u0007\u001a\b\u0012\u0004\u0012\u00020\t0\b\u0012\u0014\b\u0002\u0010\n\u001a\u000e\u0012\u0004\u0012\u00020\f\u0012\u0004\u0012\u00020\r0\u000b\u0012\b\b\u0002\u0010\u000e\u001a\u00020\u000f\u0012\b\b\u0002\u0010\u0010\u001a\u00020\u000f\u0012\u0012\b\u0002\u0010\u0011\u001a\f\u0012\u0006\u0012\u0004\u0018\u00010\u0012\u0018\u00010\b¢\u0006\u0004\b\u0013\u0010\u0014J\u0006\u00101\u001a\u00020\rJ\b\u00102\u001a\u00020\u0005H\u0002J\u0006\u00103\u001a\u00020\rJ\u0006\u00104\u001a\u00020\rJ\u000e\u00105\u001a\u00020\r2\u0006\u00106\u001a\u00020\u0001J\u000e\u00107\u001a\u00020\r2\u0006\u00106\u001a\u00020\u0001J \u00108\u001a\u00020\r2\u0006\u00106\u001a\u00020\u00012\u0006\u00109\u001a\u00020\u000f2\b\b\u0002\u0010:\u001a\u00020\u0005J\u000e\u0010;\u001a\u00020\r2\u0006\u00106\u001a\u00020\u0001J\u0006\u0010<\u001a\u00020\rJ\u0010\u0010=\u001a\u00020\u00052\u0006\u0010\u0015\u001a\u00020\u0016H\u0002J\u0018\u0010>\u001a\u00020\r2\u0006\u0010?\u001a\u00020\f2\u0006\u0010@\u001a\u00020\u000fH\u0002J\b\u0010A\u001a\u00020\rH\u0002J\u0010\u0010B\u001a\u00020\r2\u0006\u0010@\u001a\u00020\u000fH\u0002J\b\u0010C\u001a\u00020\rH\u0002J\u0010\u0010D\u001a\u00020\r2\u0006\u0010?\u001a\u00020\fH\u0002R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\u0007\u001a\b\u0012\u0004\u0012\u00020\t0\bX\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010\n\u001a\u000e\u0012\u0004\u0012\u00020\f\u0012\u0004\u0012\u00020\r0\u000bX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u000e\u001a\u00020\u000fX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0010\u001a\u00020\u000fX\u0082\u0004¢\u0006\u0002\n\u0000R\u0018\u0010\u0011\u001a\f\u0012\u0006\u0012\u0004\u0018\u00010\u0012\u0018\u00010\bX\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\u0015\u001a\u0004\u0018\u00010\u0016X\u0082\u0004¢\u0006\u0002\n\u0000R\u001b\u0010\u0017\u001a\u00020\u00188BX\u0082\u0084\u0002¢\u0006\f\n\u0004\b\u001b\u0010\u001c\u001a\u0004\b\u0019\u0010\u001aR\u000e\u0010\u001d\u001a\u00020\u001eX\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\u001f\u001a\u0004\u0018\u00010 X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010!\u001a\u00020\u0005X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\"\u001a\u00020\u0005X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010#\u001a\u0004\u0018\u00010\u0012X\u0082\u000e¢\u0006\u0002\n\u0000R*\u0010$\u001a\u001e\u0012\u0004\u0012\u00020\u0001\u0012\u0004\u0012\u00020&0%j\u000e\u0012\u0004\u0012\u00020\u0001\u0012\u0004\u0012\u00020&`'X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010(\u001a\u00020\u000fX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010)\u001a\u00020\u000fX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010*\u001a\u00020\u0005X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010+\u001a\u0004\u0018\u00010,X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010-\u001a\u0004\u0018\u00010\fX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010.\u001a\u0004\u0018\u00010,X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010/\u001a\u00020\u0005X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00100\u001a\u00020\u0005X\u0082\u000e¢\u0006\u0002\n\u0000¨\u0006G"}, d2 = {"Lcom/shilapi/xcertplay/media/NavigationPromptFocus;", "", "context", "Landroid/content/Context;", "promptFocusEnabled", "", "audioFocusEnabled", "attributes", "Lkotlin/Function0;", "Landroid/media/AudioAttributes;", "report", "Lkotlin/Function1;", "", "", "releaseDelayMillis", "", "timeoutMillis", "owner", "Lcom/shilapi/xcertplay/media/NavigationFocusOwner;", "<init>", "(Landroid/content/Context;ZZLkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function1;JJLkotlin/jvm/functions/Function0;)V", "manager", "Landroid/media/AudioManager;", "handler", "Landroid/os/Handler;", "getHandler", "()Landroid/os/Handler;", "handler$delegate", "Lkotlin/Lazy;", "listener", "Landroid/media/AudioManager$OnAudioFocusChangeListener;", "request", "Lcom/shilapi/xcertplay/compat/AudioFocusRequestCompat;", "requestHeld", "blockedByExternalLoss", "delegated", "playback", "Ljava/util/LinkedHashMap;", "Lcom/shilapi/xcertplay/media/NavigationPromptFocus$Playback;", "Lkotlin/collections/LinkedHashMap;", "generation", "lastDuck", "unducked", "pendingRelease", "Ljava/lang/Runnable;", "pendingReleaseReason", "pendingWatchdog", "skipReported", "closed", "onDuck", "ensureFocus", "onUnduck", "preemptForPriorityVoice", "onAudioData", "token", "onPlaybackStarted", "onPlaybackProgress", "bufferedMillis", "audible", "onPlaybackEnded", "close", "requestFocus", "scheduleRelease", "reason", "delayMillis", "cancelRelease", "scheduleWatchdog", "cancelWatchdog", "release", "Playback", "Companion", "shared"}, k = 1, mv = {2, 2, 0}, xi = AudioRenderer.NAVIGATION_AUDIBLE_PEAK_MIN)
 public final class NavigationPromptFocus {
     public static final long RELEASE_DELAY_MILLIS = 1000;
@@ -38,7 +37,6 @@ public final class NavigationPromptFocus {
     private NavigationFocusOwner delegated;
     private long generation;
 
-    /* JADX INFO: renamed from: handler$delegate, reason: from kotlin metadata */
     private final Lazy handler;
     private long lastDuck;
     private final AudioManager.OnAudioFocusChangeListener listener;
@@ -57,7 +55,6 @@ public final class NavigationPromptFocus {
     private final long timeoutMillis;
     private boolean unducked;
 
-    /* JADX WARN: Multi-variable type inference failed */
     public NavigationPromptFocus(Context context, boolean z, boolean z2, Function0<AudioAttributes> function0, Function1<? super String, Unit> function1, long j, long j2, Function0<? extends NavigationFocusOwner> function2) {
         Intrinsics.checkNotNullParameter(function0, "attributes");
         Intrinsics.checkNotNullParameter(function1, "report");
@@ -92,7 +89,6 @@ public final class NavigationPromptFocus {
         } : function1, (i & 32) != 0 ? 1000L : j, (i & 64) != 0 ? 500L : j2, (i & 128) != 0 ? null : function2);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit _init_$lambda$0(String str) {
         Intrinsics.checkNotNullParameter(str, "it");
         return Unit.INSTANCE;
@@ -102,12 +98,10 @@ public final class NavigationPromptFocus {
         return (Handler) this.handler.getValue();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Handler handler_delegate$lambda$1() {
         return new Handler(Looper.getMainLooper());
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void listener$lambda$4(NavigationPromptFocus navigationPromptFocus, int i) {
         try {
             Result.Companion companion = Result.Companion;
@@ -128,8 +122,6 @@ public final class NavigationPromptFocus {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX INFO: compiled from: NavigationPromptFocus.kt */
     @Metadata(d1 = {"\u0000&\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\t\n\u0002\b\u0004\n\u0002\u0010\u000b\n\u0002\b\u0019\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0000\b\u0082\b\u0018\u00002\u00020\u0001B/\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0003\u0012\u0006\u0010\u0005\u001a\u00020\u0003\u0012\u0006\u0010\u0006\u001a\u00020\u0003\u0012\u0006\u0010\u0007\u001a\u00020\b¢\u0006\u0004\b\t\u0010\nJ\t\u0010\u0019\u001a\u00020\u0003HÆ\u0003J\t\u0010\u001a\u001a\u00020\u0003HÆ\u0003J\t\u0010\u001b\u001a\u00020\u0003HÆ\u0003J\t\u0010\u001c\u001a\u00020\u0003HÆ\u0003J\t\u0010\u001d\u001a\u00020\bHÆ\u0003J;\u0010\u001e\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u00032\b\b\u0002\u0010\u0005\u001a\u00020\u00032\b\b\u0002\u0010\u0006\u001a\u00020\u00032\b\b\u0002\u0010\u0007\u001a\u00020\bHÆ\u0001J\u0013\u0010\u001f\u001a\u00020\b2\b\u0010 \u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010!\u001a\u00020\"HÖ\u0001J\t\u0010#\u001a\u00020$HÖ\u0001R\u001a\u0010\u0002\u001a\u00020\u0003X\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b\u000b\u0010\f\"\u0004\b\r\u0010\u000eR\u001a\u0010\u0004\u001a\u00020\u0003X\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b\u000f\u0010\f\"\u0004\b\u0010\u0010\u000eR\u001a\u0010\u0005\u001a\u00020\u0003X\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b\u0011\u0010\f\"\u0004\b\u0012\u0010\u000eR\u001a\u0010\u0006\u001a\u00020\u0003X\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b\u0013\u0010\f\"\u0004\b\u0014\u0010\u000eR\u001a\u0010\u0007\u001a\u00020\bX\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b\u0015\u0010\u0016\"\u0004\b\u0017\u0010\u0018¨\u0006%"}, d2 = {"Lcom/shilapi/xcertplay/media/NavigationPromptFocus$Playback;", "", "generation", "", "lastActivity", "lastAudibleActivity", "bufferedUntil", "started", "", "<init>", "(JJJJZ)V", "getGeneration", "()J", "setGeneration", "(J)V", "getLastActivity", "setLastActivity", "getLastAudibleActivity", "setLastAudibleActivity", "getBufferedUntil", "setBufferedUntil", "getStarted", "()Z", "setStarted", "(Z)V", "component1", "component2", "component3", "component4", "component5", "copy", "equals", "other", "hashCode", "", "toString", "", "shared"}, k = 1, mv = {2, 2, 0}, xi = AudioRenderer.NAVIGATION_AUDIBLE_PEAK_MIN)
     static final /* data */ class Playback {
         private long bufferedUntil;
@@ -149,27 +141,22 @@ public final class NavigationPromptFocus {
             return playback.copy(j5, j2, (i & 4) != 0 ? playback.lastAudibleActivity : j3, (i & 8) != 0 ? playback.bufferedUntil : j4, (i & 16) != 0 ? playback.started : z);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final long getGeneration() {
             return this.generation;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final long getLastActivity() {
             return this.lastActivity;
         }
 
-        /* JADX INFO: renamed from: component3, reason: from getter */
         public final long getLastAudibleActivity() {
             return this.lastAudibleActivity;
         }
 
-        /* JADX INFO: renamed from: component4, reason: from getter */
         public final long getBufferedUntil() {
             return this.bufferedUntil;
         }
 
-        /* JADX INFO: renamed from: component5, reason: from getter */
         public final boolean getStarted() {
             return this.started;
         }
@@ -495,21 +482,9 @@ public final class NavigationPromptFocus {
         return z;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void fpQueueDrop(final String str, long j) {
         fpAbortDrop();
         Runnable runnable = new Runnable() { // from class: com.shilapi.xcertplay.media.NavigationPromptFocus$scheduleRelease$task$1
-            /* JADX WARN: Code duplicated, block: B:23:0x0064 A[Catch: all -> 0x00d3, TryCatch #0 {, blocks: (B:4:0x0005, B:6:0x000b, B:8:0x0014, B:10:0x0027, B:13:0x0031, B:14:0x0035, B:16:0x003b, B:18:0x0047, B:20:0x0053, B:21:0x005c, B:23:0x0064, B:32:0x00b0, B:34:0x00b4, B:38:0x00bf, B:39:0x00c6, B:26:0x0082, B:27:0x0092, B:29:0x0098, B:40:0x00cc, B:41:0x00cf), top: B:47:0x0005 }] */
-            /* JADX WARN: Code duplicated, block: B:25:0x0081  */
-            /* JADX WARN: Code duplicated, block: B:26:0x0082 A[Catch: all -> 0x00d3, TryCatch #0 {, blocks: (B:4:0x0005, B:6:0x000b, B:8:0x0014, B:10:0x0027, B:13:0x0031, B:14:0x0035, B:16:0x003b, B:18:0x0047, B:20:0x0053, B:21:0x005c, B:23:0x0064, B:32:0x00b0, B:34:0x00b4, B:38:0x00bf, B:39:0x00c6, B:26:0x0082, B:27:0x0092, B:29:0x0098, B:40:0x00cc, B:41:0x00cf), top: B:47:0x0005 }] */
-            /* JADX WARN: Code duplicated, block: B:29:0x0098 A[Catch: all -> 0x00d3, TryCatch #0 {, blocks: (B:4:0x0005, B:6:0x000b, B:8:0x0014, B:10:0x0027, B:13:0x0031, B:14:0x0035, B:16:0x003b, B:18:0x0047, B:20:0x0053, B:21:0x005c, B:23:0x0064, B:32:0x00b0, B:34:0x00b4, B:38:0x00bf, B:39:0x00c6, B:26:0x0082, B:27:0x0092, B:29:0x0098, B:40:0x00cc, B:41:0x00cf), top: B:47:0x0005 }] */
-            /* JADX WARN: Code duplicated, block: B:34:0x00b4 A[Catch: all -> 0x00d3, TryCatch #0 {, blocks: (B:4:0x0005, B:6:0x000b, B:8:0x0014, B:10:0x0027, B:13:0x0031, B:14:0x0035, B:16:0x003b, B:18:0x0047, B:20:0x0053, B:21:0x005c, B:23:0x0064, B:32:0x00b0, B:34:0x00b4, B:38:0x00bf, B:39:0x00c6, B:26:0x0082, B:27:0x0092, B:29:0x0098, B:40:0x00cc, B:41:0x00cf), top: B:47:0x0005 }] */
-            /* JADX WARN: Code duplicated, block: B:35:0x00b9  */
-            /* JADX WARN: Code duplicated, block: B:38:0x00bf A[Catch: all -> 0x00d3, TryCatch #0 {, blocks: (B:4:0x0005, B:6:0x000b, B:8:0x0014, B:10:0x0027, B:13:0x0031, B:14:0x0035, B:16:0x003b, B:18:0x0047, B:20:0x0053, B:21:0x005c, B:23:0x0064, B:32:0x00b0, B:34:0x00b4, B:38:0x00bf, B:39:0x00c6, B:26:0x0082, B:27:0x0092, B:29:0x0098, B:40:0x00cc, B:41:0x00cf), top: B:47:0x0005 }] */
-            /* JADX WARN: Code duplicated, block: B:39:0x00c6 A[Catch: all -> 0x00d3, TryCatch #0 {, blocks: (B:4:0x0005, B:6:0x000b, B:8:0x0014, B:10:0x0027, B:13:0x0031, B:14:0x0035, B:16:0x003b, B:18:0x0047, B:20:0x0053, B:21:0x005c, B:23:0x0064, B:32:0x00b0, B:34:0x00b4, B:38:0x00bf, B:39:0x00c6, B:26:0x0082, B:27:0x0092, B:29:0x0098, B:40:0x00cc, B:41:0x00cf), top: B:47:0x0005 }] */
-            /* JADX WARN: Code duplicated, block: B:40:0x00cc A[Catch: all -> 0x00d3, TryCatch #0 {, blocks: (B:4:0x0005, B:6:0x000b, B:8:0x0014, B:10:0x0027, B:13:0x0031, B:14:0x0035, B:16:0x003b, B:18:0x0047, B:20:0x0053, B:21:0x005c, B:23:0x0064, B:32:0x00b0, B:34:0x00b4, B:38:0x00bf, B:39:0x00c6, B:26:0x0082, B:27:0x0092, B:29:0x0098, B:40:0x00cc, B:41:0x00cf), top: B:47:0x0005 }] */
-            /* JADX WARN: Code duplicated, block: B:53:0x00ae A[SYNTHETIC] */
-            /* JADX WARN: Code duplicated, block: B:55:0x0092 A[SYNTHETIC] */
             @Override // java.lang.Runnable
             public void run() {
                 long jUptimeMillis;
@@ -615,19 +590,9 @@ public final class NavigationPromptFocus {
         this.pendingReleaseReason = null;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void fpQueueWatchdog(long j) {
         fpAbortWatchdog();
         Runnable runnable = new Runnable() { // from class: com.shilapi.xcertplay.media.NavigationPromptFocus$scheduleWatchdog$task$1
-            /* JADX WARN: Code duplicated, block: B:31:0x009c  */
-            /* JADX WARN: Code duplicated, block: B:32:0x009d A[Catch: all -> 0x0106, TryCatch #0 {, blocks: (B:4:0x0003, B:6:0x0009, B:9:0x0011, B:11:0x001f, B:13:0x002b, B:15:0x003e, B:28:0x0073, B:18:0x0048, B:19:0x004c, B:21:0x0052, B:23:0x005e, B:25:0x006a, B:29:0x007a, B:38:0x00e5, B:40:0x00e9, B:42:0x00f0, B:44:0x00f8, B:45:0x00fd, B:32:0x009d, B:33:0x00ba, B:35:0x00c0, B:46:0x0102), top: B:52:0x0003 }] */
-            /* JADX WARN: Code duplicated, block: B:35:0x00c0 A[Catch: all -> 0x0106, TryCatch #0 {, blocks: (B:4:0x0003, B:6:0x0009, B:9:0x0011, B:11:0x001f, B:13:0x002b, B:15:0x003e, B:28:0x0073, B:18:0x0048, B:19:0x004c, B:21:0x0052, B:23:0x005e, B:25:0x006a, B:29:0x007a, B:38:0x00e5, B:40:0x00e9, B:42:0x00f0, B:44:0x00f8, B:45:0x00fd, B:32:0x009d, B:33:0x00ba, B:35:0x00c0, B:46:0x0102), top: B:52:0x0003 }] */
-            /* JADX WARN: Code duplicated, block: B:40:0x00e9 A[Catch: all -> 0x0106, TryCatch #0 {, blocks: (B:4:0x0003, B:6:0x0009, B:9:0x0011, B:11:0x001f, B:13:0x002b, B:15:0x003e, B:28:0x0073, B:18:0x0048, B:19:0x004c, B:21:0x0052, B:23:0x005e, B:25:0x006a, B:29:0x007a, B:38:0x00e5, B:40:0x00e9, B:42:0x00f0, B:44:0x00f8, B:45:0x00fd, B:32:0x009d, B:33:0x00ba, B:35:0x00c0, B:46:0x0102), top: B:52:0x0003 }] */
-            /* JADX WARN: Code duplicated, block: B:41:0x00ee  */
-            /* JADX WARN: Code duplicated, block: B:44:0x00f8 A[Catch: all -> 0x0106, TryCatch #0 {, blocks: (B:4:0x0003, B:6:0x0009, B:9:0x0011, B:11:0x001f, B:13:0x002b, B:15:0x003e, B:28:0x0073, B:18:0x0048, B:19:0x004c, B:21:0x0052, B:23:0x005e, B:25:0x006a, B:29:0x007a, B:38:0x00e5, B:40:0x00e9, B:42:0x00f0, B:44:0x00f8, B:45:0x00fd, B:32:0x009d, B:33:0x00ba, B:35:0x00c0, B:46:0x0102), top: B:52:0x0003 }] */
-            /* JADX WARN: Code duplicated, block: B:45:0x00fd A[Catch: all -> 0x0106, TryCatch #0 {, blocks: (B:4:0x0003, B:6:0x0009, B:9:0x0011, B:11:0x001f, B:13:0x002b, B:15:0x003e, B:28:0x0073, B:18:0x0048, B:19:0x004c, B:21:0x0052, B:23:0x005e, B:25:0x006a, B:29:0x007a, B:38:0x00e5, B:40:0x00e9, B:42:0x00f0, B:44:0x00f8, B:45:0x00fd, B:32:0x009d, B:33:0x00ba, B:35:0x00c0, B:46:0x0102), top: B:52:0x0003 }] */
-            /* JADX WARN: Code duplicated, block: B:59:0x00e3 A[SYNTHETIC] */
-            /* JADX WARN: Code duplicated, block: B:61:0x00ba A[SYNTHETIC] */
             @Override // java.lang.Runnable
             public void run() {
                 Iterator it;
@@ -729,7 +694,6 @@ public final class NavigationPromptFocus {
         this.pendingWatchdog = null;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void release(String reason) {
         Object obj;
         fpAbortDrop();

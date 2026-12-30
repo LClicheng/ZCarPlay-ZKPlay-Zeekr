@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.iap2.message;
 
-/* JADX INFO: compiled from: Iap2Messages.kt */
 @kotlin.Metadata(d1 = {"\u0000R\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0002\b\u0002\n\u0002\u0010 \n\u0000\n\u0002\u0010\t\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\u0012\n\u0002\b\u0005\bÆ\u0002\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J{\u0010\u0004\u001a\u00020\u00052\u0006\u0010\u0006\u001a\u00020\u00072\u0006\u0010\b\u001a\u00020\t2\u0006\u0010\n\u001a\u00020\t2\u000e\b\u0002\u0010\u000b\u001a\b\u0012\u0004\u0012\u00020\t0\f2\n\b\u0002\u0010\r\u001a\u0004\u0018\u00010\u000e2\n\b\u0002\u0010\u000f\u001a\u0004\u0018\u00010\u00102\n\b\u0002\u0010\u0011\u001a\u0004\u0018\u00010\t2\n\b\u0002\u0010\u0012\u001a\u0004\u0018\u00010\t2\n\b\u0002\u0010\u0013\u001a\u0004\u0018\u00010\u00142\n\b\u0002\u0010\u0015\u001a\u0004\u0018\u00010\u0016¢\u0006\u0002\u0010\u0017J\u000e\u0010\u0018\u001a\u00020\u00192\u0006\u0010\u001a\u001a\u00020\u0005J\u000e\u0010\u0018\u001a\u00020\u00192\u0006\u0010\u001b\u001a\u00020\u001cJ!\u0010\u001d\u001a\u0004\u0018\u00010\u00162\b\u0010\u001e\u001a\u0004\u0018\u00010\u00072\u0006\u0010\u001f\u001a\u00020\tH\u0002¢\u0006\u0002\u0010 ¨\u0006!"}, d2 = {"Lcom/shilapi/xcertplay/iap2/message/Iap2CarPlayMessages;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "startSession", "Lcom/shilapi/xcertplay/iap2/wire/Iap2Frame;", "airPlayPort", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "publicKey", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "sourceVersion", "wiredIpv6Addresses", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "wiredReserved", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "wireless", "Lcom/shilapi/xcertplay/iap2/message/Iap2WirelessSessionParameters;", "deviceIdentifier", "sdkVersion", "clusterAsset", "Lcom/shilapi/xcertplay/iap2/message/Iap2ClusterAsset;", "mutualAuth", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "(ILjava/lang/String;Ljava/lang/String;Ljava/util/List;Ljava/lang/Long;Lcom/shilapi/xcertplay/iap2/message/Iap2WirelessSessionParameters;Ljava/lang/String;Ljava/lang/String;Lcom/shilapi/xcertplay/iap2/message/Iap2ClusterAsset;Ljava/lang/Boolean;)Lcom/shilapi/xcertplay/iap2/wire/Iap2Frame;", "availability", "Lcom/shilapi/xcertplay/iap2/message/Iap2CarPlayAvailability;", "frame", "payload", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "decodeAvailability", "value", "label", "(Ljava/lang/Integer;Ljava/lang/String;)Ljava/lang/Boolean;", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class Iap2CarPlayMessages {
     public static final com.shilapi.xcertplay.iap2.message.Iap2CarPlayMessages INSTANCE = new com.shilapi.xcertplay.iap2.message.Iap2CarPlayMessages();
@@ -53,7 +52,6 @@ public final class Iap2CarPlayMessages {
         return iap2BodyBuilderOf.build();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit startSession$lambda$11$lambda$4(java.util.List list, java.lang.Long l, com.shilapi.xcertplay.iap2.body.Iap2BodyBuilder iap2BodyBuilder) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(iap2BodyBuilder, "$this$group");
         java.util.Iterator it = list.iterator();
@@ -64,7 +62,6 @@ public final class Iap2CarPlayMessages {
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit startSession$lambda$11$lambda$7$lambda$6(com.shilapi.xcertplay.iap2.message.Iap2WirelessSessionParameters iap2WirelessSessionParameters, com.shilapi.xcertplay.iap2.body.Iap2BodyBuilder iap2BodyBuilder) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(iap2BodyBuilder, "$this$group");
         iap2BodyBuilder.string(0, iap2WirelessSessionParameters.getSsid());
@@ -78,7 +75,6 @@ public final class Iap2CarPlayMessages {
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit startSession$lambda$11$lambda$9$lambda$8(com.shilapi.xcertplay.iap2.message.Iap2ClusterAsset iap2ClusterAsset, com.shilapi.xcertplay.iap2.body.Iap2BodyBuilder iap2BodyBuilder) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(iap2BodyBuilder, "$this$group");
         iap2BodyBuilder.string(0, iap2ClusterAsset.fpFetchAssetUid());

@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay;
 
-/* JADX INFO: compiled from: LauncherBubble.kt */
 @kotlin.Metadata(d1 = {"\u0000r\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\t\n\u0002\b\u0002\n\u0002\u0010\u0007\n\u0000\n\u0002\u0010\b\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0002\n\u0000\n\u0002\u0010\u000b\n\u0002\b\b\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0005\bÀ\u0002\u0018\u00002\u00020\u0001:\u000234B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0012\u0010\u0011\u001a\u0004\u0018\u00010\u00122\u0006\u0010\u0013\u001a\u00020\u0014H\u0002J\u000e\u0010\u001c\u001a\u00020\u001d2\u0006\u0010\u0013\u001a\u00020\u0014J\u000e\u0010\u001e\u001a\u00020\u001f2\u0006\u0010\u0013\u001a\u00020\u0014J\u0006\u0010 \u001a\u00020\u001dJ\u0006\u0010!\u001a\u00020\u001dJ\u0006\u0010%\u001a\u00020\u001fJ\u0006\u0010&\u001a\u00020\u001dJ\u0018\u0010'\u001a\u00020(2\u0006\u0010)\u001a\u00020\f2\u0006\u0010*\u001a\u00020\fH\u0002J$\u0010+\u001a\u000e\u0012\u0004\u0012\u00020\f\u0012\u0004\u0012\u00020\f0,2\u0006\u0010-\u001a\u00020.2\u0006\u0010/\u001a\u000200H\u0002J\b\u00101\u001a\u00020\u001fH\u0002J\u0010\u00102\u001a\u00020\u001d2\u0006\u0010\u0013\u001a\u00020\u0014H\u0002R\u000e\u0010\u0004\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0007X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\u0007X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\t\u001a\u00020\nX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u000b\u001a\u00020\fX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\r\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u000e\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u000f\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0010\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0015\u001a\u00020\u0016X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\u0017\u001a\u0004\u0018\u00010\u0014X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u0018\u001a\u0004\u0018\u00010\u0019X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u001a\u001a\u00020\u001bX\u0082\u0004¢\u0006\u0002\n\u0000R\u0011\u0010\"\u001a\u00020\u001f8F¢\u0006\u0006\u001a\u0004\b#\u0010$¨\u00065"}, d2 = {"Lcom/shilapi/xcertplay/LauncherBubble;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "TAG", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "SHOW_DELAY_MILLIS", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "LONG_PRESS_MILLIS", "CORNER_SHARE", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "LABEL_GAP_DP", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "PREFS", "KEY_X", "KEY_Y", "KEY_LOCKED", "appIcon", "Landroid/graphics/drawable/Drawable;", "context", "Landroid/content/Context;", "main", "Landroid/os/Handler;", "appContext", "root", "Landroid/view/View;", "showIfBackground", "Ljava/lang/Runnable;", "attach", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "permitted", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "scheduleShow", "onAppScreenShown", "shown", "getShown", "()Z", "show", "hide", "windowParams", "Landroid/view/WindowManager$LayoutParams;", com.shilapi.xcertplay.MapEmbedService.KEY_WIDTH, com.shilapi.xcertplay.MapEmbedService.KEY_HEIGHT, "overlayArea", "Lkotlin/Pair;", "windows", "Landroid/view/WindowManager;", "metrics", "Landroid/util/DisplayMetrics;", "diPlayInFront", "openCarPlay", "BubbleView", "BubbleLabel", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class LauncherBubble {
     private static final float CORNER_SHARE = 0.12f;
@@ -46,7 +45,6 @@ public final class LauncherBubble {
         return drawable == null ? androidx.core.content.ContextCompat.getDrawable(context, com.shilapi.xcertplay.host.R.drawable.ic_carplay) : drawable;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void showIfBackground$lambda$1() {
         com.shilapi.xcertplay.LauncherBubble launcherBubble = INSTANCE;
         if (launcherBubble.fpDiStreamInFore()) {
@@ -66,10 +64,7 @@ public final class LauncherBubble {
     }
 
     public final void fpQueuePresent() {
-        android.os.Handler handler = main;
-        java.lang.Runnable runnable = showIfBackground;
-        handler.removeCallbacks(runnable);
-        handler.postDelayed(runnable, 600L);
+        // v1.0.10: 主程序不再提供桌面悬浮球
     }
 
     public final void fpOnClientSurfaceShown() {
@@ -81,89 +76,11 @@ public final class LauncherBubble {
         return root != null;
     }
 
-    /* JADX WARN: Code duplicated, block: B:28:0x0061  */
     public final boolean show() {
-        final android.content.Context context;
-        final android.view.WindowManager windowManager;
-        float intrinsicWidth;
-        java.lang.String str;
-        if (root != null) {
-            return true;
-        }
-        if (fpDiStreamInFore() || (context = appContext) == null || !com.shilapi.xcertplay.AirPlayPersistence.INSTANCE.fpPullLauncherBubble(context) || !permitted(context) || (windowManager = (android.view.WindowManager) context.getSystemService(android.view.WindowManager.class)) == null) {
-            return false;
-        }
-        final android.util.DisplayMetrics displayMetrics = context.getResources().getDisplayMetrics();
-        float f = displayMetrics.density;
-        int iFpPullLauncherBubbleDim = com.shilapi.xcertplay.AirPlayPersistence.INSTANCE.fpPullLauncherBubbleDim(context);
-        android.graphics.drawable.Drawable drawableFpClientGlyph = fpClientGlyph(context);
-        if (drawableFpClientGlyph == null) {
-            intrinsicWidth = 1.75f;
-        } else {
-            android.graphics.drawable.Drawable drawable = drawableFpClientGlyph.getIntrinsicHeight() > 0 ? drawableFpClientGlyph : null;
-            if (drawable != null) {
-                intrinsicWidth = drawable.getIntrinsicWidth() / drawable.getIntrinsicHeight();
-            } else {
-                intrinsicWidth = 1.75f;
-            }
-        }
-        com.shilapi.xcertplay.LauncherBubbleLayout.Box boxFpOpInitialBox = com.shilapi.xcertplay.LauncherBubbleLayout.INSTANCE.fpOpInitialBox(displayMetrics.widthPixels, displayMetrics.heightPixels, iFpPullLauncherBubbleDim, intrinsicWidth, f);
-        final int width = boxFpOpInitialBox.getWidth();
-        final int height = boxFpOpInitialBox.getHeight();
-        final int iRoundToInt = kotlin.math.MathKt.roundToInt(8 * f);
-        final android.content.SharedPreferences sharedPreferences = context.getSharedPreferences(PREFS, 0);
-        final java.lang.String string = context.getString(com.shilapi.xcertplay.host.R.string.settings_launcher_bubble_hold_to_lock);
-        kotlin.jvm.internal.Intrinsics.checkNotNullExpressionValue(string, "getString(...)");
-        final java.lang.String string2 = context.getString(com.shilapi.xcertplay.host.R.string.settings_launcher_bubble_hold_to_unlock);
-        kotlin.jvm.internal.Intrinsics.checkNotNullExpressionValue(string2, "getString(...)");
-        final kotlin.jvm.internal.Ref.BooleanRef booleanRef = new kotlin.jvm.internal.Ref.BooleanRef();
-        booleanRef.element = sharedPreferences.getBoolean(KEY_LOCKED, false);
-        final com.shilapi.xcertplay.LauncherBubble.BubbleView bubbleView = new com.shilapi.xcertplay.LauncherBubble.BubbleView(context, drawableFpClientGlyph, height);
-        bubbleView.fpAssignLocked(booleanRef.element);
-        final android.view.WindowManager.LayoutParams layoutParamsFpViewportParams = fpViewportParams(width, height);
-        layoutParamsFpViewportParams.gravity = 8388659;
-        kotlin.jvm.internal.Intrinsics.checkNotNull(displayMetrics);
-        kotlin.Pair<java.lang.Integer, java.lang.Integer> pairFpLayerArea = fpLayerArea(windowManager, displayMetrics);
-        final int iIntValue = ((java.lang.Number) pairFpLayerArea.component1()).intValue();
-        final int iIntValue2 = ((java.lang.Number) pairFpLayerArea.component2()).intValue();
-        com.shilapi.xcertplay.LauncherBubbleLayout.Box boxClamp = com.shilapi.xcertplay.LauncherBubbleLayout.INSTANCE.clamp(new com.shilapi.xcertplay.LauncherBubbleLayout.Box(width, height, sharedPreferences.getInt(KEY_X, boxFpOpInitialBox.getX()), sharedPreferences.getInt(KEY_Y, boxFpOpInitialBox.getY())), iIntValue, iIntValue2);
-        layoutParamsFpViewportParams.x = boxClamp.getX();
-        layoutParamsFpViewportParams.y = boxClamp.getY();
-        final kotlin.jvm.internal.Ref.FloatRef floatRef = new kotlin.jvm.internal.Ref.FloatRef();
-        final kotlin.jvm.internal.Ref.FloatRef floatRef2 = new kotlin.jvm.internal.Ref.FloatRef();
-        final kotlin.jvm.internal.Ref.IntRef intRef = new kotlin.jvm.internal.Ref.IntRef();
-        final kotlin.jvm.internal.Ref.IntRef intRef2 = new kotlin.jvm.internal.Ref.IntRef();
-        final kotlin.jvm.internal.Ref.BooleanRef booleanRef2 = new kotlin.jvm.internal.Ref.BooleanRef();
-        final kotlin.jvm.internal.Ref.BooleanRef booleanRef3 = new kotlin.jvm.internal.Ref.BooleanRef();
-        final kotlin.jvm.internal.Ref.ObjectRef objectRef = new kotlin.jvm.internal.Ref.ObjectRef();
-        final kotlin.jvm.internal.Ref.ObjectRef objectRef2 = new kotlin.jvm.internal.Ref.ObjectRef();
-        final int iRoundToInt2 = kotlin.math.MathKt.roundToInt(6 * f);
-        bubbleView.setOnTouchListener(new android.view.View.OnTouchListener() { // from class: com.shilapi.xcertplay.LauncherBubble$$ExternalSyntheticLambda1
-            @Override // android.view.View.OnTouchListener
-            public final boolean onTouch(android.view.View view, android.view.MotionEvent motionEvent) {
-                return com.shilapi.xcertplay.LauncherBubble.show$lambda$12(floatRef, floatRef2, intRef, layoutParamsFpViewportParams, intRef2, booleanRef2, iRoundToInt2, booleanRef, width, height, iIntValue, iIntValue2, sharedPreferences, booleanRef3, context, string2, string, objectRef, iRoundToInt, displayMetrics, objectRef2, windowManager, bubbleView, view, motionEvent);
-            }
-        });
-        try {
-            windowManager.addView(bubbleView, layoutParamsFpViewportParams);
-            root = bubbleView;
-            java.lang.String str2 = "bubble shown " + width + KEY_X + height + " at " + layoutParamsFpViewportParams.x + "," + layoutParamsFpViewportParams.y + " percent=" + iFpPullLauncherBubbleDim + " locked=" + booleanRef.element;
-            str = TAG;
-            try {
-                com.shilapi.xcertplay.DiagnosticLog.i(str, str2);
-                return true;
-            } catch (java.lang.RuntimeException e) {
-                e = e;
-                com.shilapi.xcertplay.DiagnosticLog.w(str, "bubble failed", e);
-                return false;
-            }
-        } catch (java.lang.RuntimeException e2) {
-            e = e2;
-            str = TAG;
-        }
+        // v1.0.10: 主程序不再提供桌面悬浮球
+        return false;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void show$hideLabel(kotlin.jvm.internal.Ref.ObjectRef<com.shilapi.xcertplay.LauncherBubble.BubbleLabel> objectRef, android.view.WindowManager windowManager) {
         java.lang.Object obj;
         com.shilapi.xcertplay.LauncherBubble.BubbleLabel bubbleLabel = (com.shilapi.xcertplay.LauncherBubble.BubbleLabel) objectRef.element;
@@ -266,7 +183,6 @@ public final class LauncherBubble {
         duration.start();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void show$startPress$lambda$10(com.shilapi.xcertplay.LauncherBubble.BubbleView bubbleView, android.animation.ValueAnimator valueAnimator) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(valueAnimator, com.shilapi.xcertplay.AppLocale.ITALIAN);
         java.lang.Object animatedValue = valueAnimator.getAnimatedValue();
@@ -274,7 +190,6 @@ public final class LauncherBubble {
         bubbleView.setProgress(((java.lang.Float) animatedValue).floatValue());
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean show$lambda$12(kotlin.jvm.internal.Ref.FloatRef floatRef, kotlin.jvm.internal.Ref.FloatRef floatRef2, kotlin.jvm.internal.Ref.IntRef intRef, android.view.WindowManager.LayoutParams layoutParams, kotlin.jvm.internal.Ref.IntRef intRef2, kotlin.jvm.internal.Ref.BooleanRef booleanRef, int i, kotlin.jvm.internal.Ref.BooleanRef booleanRef2, int i2, int i3, int i4, int i5, android.content.SharedPreferences sharedPreferences, kotlin.jvm.internal.Ref.BooleanRef booleanRef3, android.content.Context context, java.lang.String str, java.lang.String str2, kotlin.jvm.internal.Ref.ObjectRef objectRef, int i6, android.util.DisplayMetrics displayMetrics, kotlin.jvm.internal.Ref.ObjectRef objectRef2, android.view.WindowManager windowManager, com.shilapi.xcertplay.LauncherBubble.BubbleView bubbleView, android.view.View view, android.view.MotionEvent motionEvent) {
         int actionMasked = motionEvent.getActionMasked();
         if (actionMasked == 0) {
@@ -428,8 +343,6 @@ public final class LauncherBubble {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX INFO: compiled from: LauncherBubble.kt */
     @kotlin.Metadata(d1 = {"\u0000J\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\b\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0007\n\u0002\b\u0005\n\u0002\u0010\u000b\n\u0002\b\u0006\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\b\u0002\u0018\u00002\u00020\u0001B!\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\b\u0010\u0004\u001a\u0004\u0018\u00010\u0005\u0012\u0006\u0010\u0006\u001a\u00020\u0007¢\u0006\u0004\b\b\u0010\tJ\u0010\u0010\u001e\u001a\u00020\u001f2\u0006\u0010 \u001a\u00020!H\u0014J\u0010\u0010\"\u001a\u00020\u001f2\u0006\u0010 \u001a\u00020!H\u0002R\u0010\u0010\u0004\u001a\u0004\u0018\u00010\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0007X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\n\u001a\u00020\u000bX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\f\u001a\u00020\u000bX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\r\u001a\u00020\u000bX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u000e\u001a\u00020\u000bX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u000f\u001a\u00020\u0010X\u0082\u0004¢\u0006\u0002\n\u0000R$\u0010\u0013\u001a\u00020\u00122\u0006\u0010\u0011\u001a\u00020\u0012@FX\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b\u0014\u0010\u0015\"\u0004\b\u0016\u0010\u0017R$\u0010\u0019\u001a\u00020\u00182\u0006\u0010\u0011\u001a\u00020\u0018@FX\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b\u001a\u0010\u001b\"\u0004\b\u001c\u0010\u001d¨\u0006#"}, d2 = {"Lcom/shilapi/xcertplay/LauncherBubble$BubbleView;", "Landroid/view/View;", "context", "Landroid/content/Context;", "logo", "Landroid/graphics/drawable/Drawable;", "bubbleHeight", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Landroid/content/Context;Landroid/graphics/drawable/Drawable;I)V", "sweep", "Landroid/graphics/Paint;", "badge", "badgeRing", "lock", "shape", "Landroid/graphics/RectF;", "value", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "progress", "getProgress", "()F", "setProgress", "(F)V", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.LauncherBubble.KEY_LOCKED, "getLocked", "()Z", "setLocked", "(Z)V", "onDraw", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "canvas", "Landroid/graphics/Canvas;", "drawPadlock", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     static final class BubbleView extends android.view.View {
         private final android.graphics.Paint badge;
@@ -442,7 +355,6 @@ public final class LauncherBubble {
         private final android.graphics.RectF shape;
         private final android.graphics.Paint sweep;
 
-        /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
         public BubbleView(android.content.Context context, android.graphics.drawable.Drawable drawable, int i) {
             super(context);
             kotlin.jvm.internal.Intrinsics.checkNotNullParameter(context, "context");
@@ -472,7 +384,6 @@ public final class LauncherBubble {
             invalidate();
         }
 
-        /* JADX INFO: renamed from: fpFetchLocked, reason: from getter */
         public final boolean getLocked() {
             return this.locked;
         }
@@ -534,8 +445,6 @@ public final class LauncherBubble {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX INFO: compiled from: LauncherBubble.kt */
     @kotlin.Metadata(d1 = {"\u0000:\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\b\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0006\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\b\u0002\u0018\u00002\u00020\u0001B\u001f\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\u0006\u0010\u0006\u001a\u00020\u0007¢\u0006\u0004\b\b\u0010\tJ\u0010\u0010\u0014\u001a\u00020\u00152\u0006\u0010\u0016\u001a\u00020\u0017H\u0014R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\n\u001a\u00020\u000bX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\f\u001a\u00020\u000bX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\r\u001a\u00020\u000eX\u0082\u0004¢\u0006\u0002\n\u0000R\u0011\u0010\u000f\u001a\u00020\u0007¢\u0006\b\n\u0000\u001a\u0004\b\u0010\u0010\u0011R\u0011\u0010\u0012\u001a\u00020\u0007¢\u0006\b\n\u0000\u001a\u0004\b\u0013\u0010\u0011¨\u0006\u0018"}, d2 = {"Lcom/shilapi/xcertplay/LauncherBubble$BubbleLabel;", "Landroid/view/View;", "context", "Landroid/content/Context;", "message", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "bubbleHeight", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Landroid/content/Context;Ljava/lang/String;I)V", "background", "Landroid/graphics/Paint;", "text", "shape", "Landroid/graphics/RectF;", "pillHeight", "getPillHeight", "()I", "pillWidth", "getPillWidth", "onDraw", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "canvas", "Landroid/graphics/Canvas;", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     static final class BubbleLabel extends android.view.View {
         private final android.graphics.Paint background;
@@ -545,7 +454,6 @@ public final class LauncherBubble {
         private final android.graphics.RectF shape;
         private final android.graphics.Paint text;
 
-        /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
         public BubbleLabel(android.content.Context context, java.lang.String str, int i) {
             super(context);
             kotlin.jvm.internal.Intrinsics.checkNotNullParameter(context, "context");
@@ -565,12 +473,10 @@ public final class LauncherBubble {
             this.pillWidth = kotlin.ranges.RangesKt.coerceAtLeast((int) (paint2.measureText(str) + (paint2.getTextSize() * 1.6f)), (int) (iCoerceAtLeast * 1.6f));
         }
 
-        /* JADX INFO: renamed from: fpFetchPillTall, reason: from getter */
         public final int getPillHeight() {
             return this.pillHeight;
         }
 
-        /* JADX INFO: renamed from: fpFetchPillSpan, reason: from getter */
         public final int getPillWidth() {
             return this.pillWidth;
         }

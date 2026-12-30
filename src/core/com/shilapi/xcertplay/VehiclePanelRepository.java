@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay;
 
-/* JADX INFO: compiled from: VehiclePanelData.kt */
 @kotlin.Metadata(d1 = {"\u0000^\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\t\n\u0002\b\u0003\n\u0002\u0010#\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0006\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\u0007\n\u0002\b\u0002\n\u0002\u0010 \n\u0002\u0010\u000e\n\u0000\b\u0000\u0018\u00002\u00020\u0001B\u001f\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u000e\b\u0002\u0010\u0004\u001a\b\u0012\u0004\u0012\u00020\u00060\u0005¢\u0006\u0004\b\u0007\u0010\bJ\u0016\u0010\u0014\u001a\u00020\u000f2\u0006\u0010\u0015\u001a\u00020\u00162\u0006\u0010\u0017\u001a\u00020\u0001J\u000e\u0010\u0018\u001a\u00020\u000f2\u0006\u0010\u0017\u001a\u00020\u0001J\b\u0010\u0019\u001a\u00020\u000fH\u0002J\u0018\u0010\u001a\u001a\u00020\u000f2\u0006\u0010\u001b\u001a\u00020\u00062\u0006\u0010\u001c\u001a\u00020\u001dH\u0002J\u0018\u0010\u001e\u001a\u00020\u000f2\u0006\u0010\u001b\u001a\u00020\u00062\u0006\u0010\u001f\u001a\u00020 H\u0002J\u0006\u0010!\u001a\u00020\u0013J\f\u0010\"\u001a\b\u0012\u0004\u0012\u00020$0#R\u000e\u0010\u0002\u001a\u00020\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\u0004\u001a\b\u0012\u0004\u0012\u00020\u00060\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\t\u001a\b\u0012\u0004\u0012\u00020\u00010\nX\u0082\u0004¢\u0006\u0002\n\u0000R\u0016\u0010\u000b\u001a\n\u0018\u00010\fj\u0004\u0018\u0001`\rX\u0082\u000e¢\u0006\u0002\n\u0000R\u0016\u0010\u000e\u001a\n\u0012\u0004\u0012\u00020\u000f\u0018\u00010\u0005X\u0082\u000e¢\u0006\u0002\n\u0000R\u0016\u0010\u0010\u001a\n\u0012\u0004\u0012\u00020\u000f\u0018\u00010\u0005X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0011\u001a\u00020\u0006X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0012\u001a\u00020\u0013X\u0082\u000e¢\u0006\u0002\n\u0000¨\u0006%"}, d2 = {"Lcom/shilapi/xcertplay/VehiclePanelRepository;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "source", "Lcom/shilapi/xcertplay/VehiclePanelSource;", "clock", "Lkotlin/Function0;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Lcom/shilapi/xcertplay/VehiclePanelSource;Lkotlin/jvm/functions/Function0;)V", "owners", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "handle", "Ljava/lang/AutoCloseable;", "Lkotlin/AutoCloseable;", "leaveReading", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "leaveSpeed", "generation", "current", "Lcom/shilapi/xcertplay/VehicleSignalSnapshot;", "acquire", "context", "Landroid/content/Context;", "owner", "release", "closeSubscription", "acceptReading", "token", "reading", "Lcom/shilapi/xcertplay/ZeekrVehicleReading;", "acceptSpeed", "speed", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "snapshot", "report", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class VehiclePanelRepository {
     private final kotlin.jvm.functions.Function0<java.lang.Long> clock;
@@ -21,8 +20,6 @@ public final class VehiclePanelRepository {
         this.current = new com.shilapi.xcertplay.VehicleSignalSnapshot(null, null, 3, null);
     }
 
-    /* JADX INFO: renamed from: com.shilapi.xcertplay.VehiclePanelRepository$1, reason: invalid class name */
-    /* JADX INFO: compiled from: VehiclePanelData.kt */
     @kotlin.Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
     static final /* synthetic */ class AnonymousClass1 extends kotlin.jvm.internal.FunctionReferenceImpl implements kotlin.jvm.functions.Function0<java.lang.Long> {
         public static final com.shilapi.xcertplay.VehiclePanelRepository.AnonymousClass1 INSTANCE = new com.shilapi.xcertplay.VehiclePanelRepository.AnonymousClass1();
@@ -31,7 +28,6 @@ public final class VehiclePanelRepository {
             super(0, android.os.SystemClock.class, "elapsedRealtime", "elapsedRealtime()J", 0);
         }
 
-        /* JADX INFO: renamed from: invoke, reason: merged with bridge method [inline-methods] */
         public final java.lang.Long m466invoke() {
             return java.lang.Long.valueOf(android.os.SystemClock.elapsedRealtime());
         }
@@ -72,14 +68,12 @@ public final class VehiclePanelRepository {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit acquire$lambda$0(com.shilapi.xcertplay.VehiclePanelRepository vehiclePanelRepository, long j, com.shilapi.xcertplay.ZeekrVehicleReading zeekrVehicleReading) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(zeekrVehicleReading, "reading");
         vehiclePanelRepository.fpOpAcceptReading(j, zeekrVehicleReading);
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit acquire$lambda$1(com.shilapi.xcertplay.VehiclePanelRepository vehiclePanelRepository, long j, float f) {
         vehiclePanelRepository.fpAcceptVel(j, f);
         return kotlin.Unit.INSTANCE;
@@ -148,7 +142,6 @@ public final class VehiclePanelRepository {
         this.handle = null;
     }
 
-    /* JADX WARN: Code duplicated, block: B:20:0x00ec  */
     private final synchronized void fpOpAcceptReading(long j, com.shilapi.xcertplay.ZeekrVehicleReading zeekrVehicleReading) {
         if (j == this.generation && !this.owners.isEmpty()) {
             java.util.Map mapMapOf = kotlin.collections.MapsKt.mapOf(new kotlin.Pair[]{kotlin.TuplesKt.to(com.shilapi.xcertplay.VehicleSignal.BATTERY, zeekrVehicleReading.getBatteryPercent()), kotlin.TuplesKt.to(com.shilapi.xcertplay.VehicleSignal.RANGE, zeekrVehicleReading.getRangeKm()), kotlin.TuplesKt.to(com.shilapi.xcertplay.VehicleSignal.ODOMETER, zeekrVehicleReading.getOdometerKm()), kotlin.TuplesKt.to(com.shilapi.xcertplay.VehicleSignal.OUTSIDE_TEMP, zeekrVehicleReading.getOutsideCelsius()), kotlin.TuplesKt.to(com.shilapi.xcertplay.VehicleSignal.INSIDE_TEMP, zeekrVehicleReading.getInsideCelsius()), kotlin.TuplesKt.to(com.shilapi.xcertplay.VehicleSignal.FRONT_LEFT, kotlin.collections.CollectionsKt.getOrNull(zeekrVehicleReading.getTirePressureKpa(), 0)), kotlin.TuplesKt.to(com.shilapi.xcertplay.VehicleSignal.FRONT_RIGHT, kotlin.collections.CollectionsKt.getOrNull(zeekrVehicleReading.getTirePressureKpa(), 1)), kotlin.TuplesKt.to(com.shilapi.xcertplay.VehicleSignal.REAR_LEFT, kotlin.collections.CollectionsKt.getOrNull(zeekrVehicleReading.getTirePressureKpa(), 2)), kotlin.TuplesKt.to(com.shilapi.xcertplay.VehicleSignal.REAR_RIGHT, kotlin.collections.CollectionsKt.getOrNull(zeekrVehicleReading.getTirePressureKpa(), 3))});
@@ -195,7 +188,6 @@ public final class VehiclePanelRepository {
         this.current = this.current.copy(kotlin.collections.MapsKt.plus(this.current.fpFetchReadings(), kotlin.TuplesKt.to(com.shilapi.xcertplay.VehicleSignal.SPEED, new com.shilapi.xcertplay.VehicleSignalReading(f, ((java.lang.Number) this.clock.invoke()).longValue()))), "connected");
     }
 
-    /* JADX INFO: renamed from: snapshot, reason: from getter */
     public final com.shilapi.xcertplay.VehicleSignalSnapshot getCurrent() {
         return this.current;
     }

@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.hotspot;
 
-/* JADX INFO: compiled from: HotspotLanAssistServer.kt */
 @kotlin.Metadata(d1 = {"\u0000\u008a\u0001\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u0012\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0010\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010#\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0002\b\u0002\n\u0002\u0010\b\n\u0002\b\f\n\u0002\u0018\u0002\n\u0002\b\t\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0007\u0018\u0000 E2\u00020\u0001:\u0004BCDEBK\u0012\u0016\b\u0002\u0010\u0002\u001a\u0010\u0012\u0004\u0012\u00020\u0004\u0012\u0006\u0012\u0004\u0018\u00010\u00050\u0003\u0012\u000e\b\u0002\u0010\u0006\u001a\b\u0012\u0004\u0012\u00020\b0\u0007\u0012\u001a\b\u0002\u0010\t\u001a\u0014\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u000b\u0012\u0004\u0012\u00020\f0\n¢\u0006\u0004\b\r\u0010\u000eJ\u0012\u0010(\u001a\u0004\u0018\u00010)2\b\b\u0002\u0010*\u001a\u00020\u001cJ\u0006\u0010+\u001a\u00020\fJ\u0006\u0010,\u001a\u00020\fJ\u0012\u0010-\u001a\u0004\u0018\u00010\u00102\u0006\u0010.\u001a\u00020\u001cH\u0002J\b\u0010/\u001a\u00020\fH\u0002J\u0010\u00100\u001a\u00020\f2\u0006\u00101\u001a\u00020\u0017H\u0002J\u0010\u00102\u001a\u0002032\u0006\u00104\u001a\u000205H\u0002J*\u00106\u001a\u0002032\u0006\u00107\u001a\u00020\u001c2\u0006\u00108\u001a\u0002092\u0010\b\u0002\u0010:\u001a\n\u0012\u0004\u0012\u00020\f\u0018\u00010\u0007H\u0002J\u001a\u0010;\u001a\u0004\u0018\u0001052\u0006\u0010<\u001a\u00020=2\u0006\u0010>\u001a\u00020?H\u0002J\u0018\u0010@\u001a\u00020\f2\u0006\u0010>\u001a\u00020?2\u0006\u0010A\u001a\u000203H\u0002R\u001c\u0010\u0002\u001a\u0010\u0012\u0004\u0012\u00020\u0004\u0012\u0006\u0012\u0004\u0018\u00010\u00050\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\u0006\u001a\b\u0012\u0004\u0012\u00020\b0\u0007X\u0082\u0004¢\u0006\u0002\n\u0000R \u0010\t\u001a\u0014\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u000b\u0012\u0004\u0012\u00020\f0\nX\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\u000f\u001a\u0004\u0018\u00010\u0010X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u0011\u001a\u0004\u0018\u00010\u0012X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u0013\u001a\u0004\u0018\u00010\u0014X\u0082\u000e¢\u0006\u0002\n\u0000R\u0014\u0010\u0015\u001a\b\u0012\u0004\u0012\u00020\u00170\u0016X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0018\u001a\u00020\u0019X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u001a\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u001a\u0010\u001b\u001a\u00020\u001cX\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b\u001d\u0010\u001e\"\u0004\b\u001f\u0010 R\"\u0010!\u001a\n\u0012\u0004\u0012\u00020\f\u0018\u00010\u0007X\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b\"\u0010#\"\u0004\b$\u0010%R\u0011\u0010&\u001a\u00020\b8F¢\u0006\u0006\u001a\u0004\b&\u0010'¨\u0006F"}, d2 = {"Lcom/shilapi/xcertplay/hotspot/HotspotLanAssistServer;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "decodeQrImage", "Lkotlin/Function1;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Lcom/shilapi/xcertplay/network/CarHotspotSavedCredentials;", "onShowCastScreenRequested", "Lkotlin/Function0;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "onCredentialsReceived", "Lkotlin/Function2;", "Lcom/shilapi/xcertplay/hotspot/HotspotLanAssistServer$Source;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function2;)V", "server", "Ljava/net/ServerSocket;", "acceptThread", "Ljava/lang/Thread;", "pool", "Ljava/util/concurrent/ExecutorService;", "openSockets", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Ljava/net/Socket;", "token", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "closed", "idleTimeoutMillis", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "getIdleTimeoutMillis", "()I", "setIdleTimeoutMillis", "(I)V", "onIdle", "getOnIdle", "()Lkotlin/jvm/functions/Function0;", "setOnIdle", "(Lkotlin/jvm/functions/Function0;)V", "isRunning", "()Z", "start", "Lcom/shilapi/xcertplay/hotspot/HotspotLanEndpoint;", "preferredPort", "stopAccepting", "stop", "bindSocket", "port", "acceptLoop", "handleClient", "socket", "route", "Lcom/shilapi/xcertplay/hotspot/HotspotLanAssistServer$HttpResponse;", "request", "Lcom/shilapi/xcertplay/hotspot/HotspotLanAssistServer$HttpRequest;", "jsonResponse", "status", "json", "Lorg/json/JSONObject;", "afterSend", "readHttpRequest", "input", "Ljava/io/InputStream;", "output", "Ljava/io/OutputStream;", "writeHttpResponse", "response", "Source", "HttpRequest", "HttpResponse", "Companion", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class HotspotLanAssistServer {
     private static final int ACCEPT_POLL_MILLIS = 250;
@@ -23,11 +22,9 @@ public final class HotspotLanAssistServer {
     private java.net.ServerSocket server;
     private java.lang.String token;
 
-    /* JADX INFO: renamed from: Companion, reason: from kotlin metadata */
     public static final com.shilapi.xcertplay.hotspot.HotspotLanAssistServer.Companion INSTANCE = new com.shilapi.xcertplay.hotspot.HotspotLanAssistServer.Companion(null);
     private static final java.util.List<java.lang.String> NON_LAN_PREFIXES = kotlin.collections.CollectionsKt.listOf(new java.lang.String[]{"rmnet", "ccmni", "wwan", "pdp", "tun", "tap", "ppp", "dummy", "lo", "v4-", "clat", "ipsec", "vlan", "veth", "vt", "macvlan", "lxcbr", "br-", "docker", "virbr"});
 
-    /* JADX INFO: compiled from: HotspotLanAssistServer.kt */
     @kotlin.Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0010\u0010\n\u0002\b\u0005\b\u0086\u0081\u0002\u0018\u00002\b\u0012\u0004\u0012\u00020\u00000\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003j\u0002\b\u0004j\u0002\b\u0005¨\u0006\u0006"}, d2 = {"Lcom/shilapi/xcertplay/hotspot/HotspotLanAssistServer$Source;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Ljava/lang/String;I)V", "QR_PHOTO", "MANUAL_FORM", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public enum Source {
         QR_PHOTO,
@@ -44,13 +41,10 @@ public final class HotspotLanAssistServer {
         this(null, null, null, 7, null);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean _init_$lambda$0() {
         return false;
     }
 
-    /* JADX INFO: renamed from: com.shilapi.xcertplay.hotspot.HotspotLanAssistServer$1, reason: invalid class name */
-    /* JADX INFO: compiled from: HotspotLanAssistServer.kt */
     @kotlin.Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
     static final /* synthetic */ class AnonymousClass1 extends kotlin.jvm.internal.FunctionReferenceImpl implements kotlin.jvm.functions.Function1<byte[], com.shilapi.xcertplay.network.CarHotspotSavedCredentials> {
         AnonymousClass1(java.lang.Object obj) {
@@ -63,7 +57,6 @@ public final class HotspotLanAssistServer {
         }
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
     public HotspotLanAssistServer(kotlin.jvm.functions.Function1<? super byte[], com.shilapi.xcertplay.network.CarHotspotSavedCredentials> function1, kotlin.jvm.functions.Function0<java.lang.Boolean> function0, kotlin.jvm.functions.Function2<? super com.shilapi.xcertplay.network.CarHotspotSavedCredentials, ? super com.shilapi.xcertplay.hotspot.HotspotLanAssistServer.Source, kotlin.Unit> function2) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(function1, "decodeQrImage");
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(function0, "onShowCastScreenRequested");
@@ -91,14 +84,12 @@ public final class HotspotLanAssistServer {
         } : function2);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit _init_$lambda$1(com.shilapi.xcertplay.network.CarHotspotSavedCredentials carHotspotSavedCredentials, com.shilapi.xcertplay.hotspot.HotspotLanAssistServer.Source source) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(carHotspotSavedCredentials, "<unused var>");
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(source, "<unused var>");
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: compiled from: HotspotLanAssistServer.kt */
     @kotlin.Metadata(d1 = {"\u00000\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\u000e\n\u0002\b\u0002\n\u0002\u0010$\n\u0000\n\u0002\u0010\u0012\n\u0002\b\u000f\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0010\b\n\u0002\b\u0002\b\u0082\b\u0018\u00002\u00020\u0001B3\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0003\u0012\u0012\u0010\u0005\u001a\u000e\u0012\u0004\u0012\u00020\u0003\u0012\u0004\u0012\u00020\u00030\u0006\u0012\u0006\u0010\u0007\u001a\u00020\b¢\u0006\u0004\b\t\u0010\nJ\t\u0010\u0012\u001a\u00020\u0003HÆ\u0003J\t\u0010\u0013\u001a\u00020\u0003HÆ\u0003J\u0015\u0010\u0014\u001a\u000e\u0012\u0004\u0012\u00020\u0003\u0012\u0004\u0012\u00020\u00030\u0006HÆ\u0003J\t\u0010\u0015\u001a\u00020\bHÆ\u0003J=\u0010\u0016\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u00032\u0014\b\u0002\u0010\u0005\u001a\u000e\u0012\u0004\u0012\u00020\u0003\u0012\u0004\u0012\u00020\u00030\u00062\b\b\u0002\u0010\u0007\u001a\u00020\bHÆ\u0001J\u0013\u0010\u0017\u001a\u00020\u00182\b\u0010\u0019\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010\u001a\u001a\u00020\u001bHÖ\u0001J\t\u0010\u001c\u001a\u00020\u0003HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u000b\u0010\fR\u0011\u0010\u0004\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\r\u0010\fR\u001d\u0010\u0005\u001a\u000e\u0012\u0004\u0012\u00020\u0003\u0012\u0004\u0012\u00020\u00030\u0006¢\u0006\b\n\u0000\u001a\u0004\b\u000e\u0010\u000fR\u0011\u0010\u0007\u001a\u00020\b¢\u0006\b\n\u0000\u001a\u0004\b\u0010\u0010\u0011¨\u0006\u001d"}, d2 = {"Lcom/shilapi/xcertplay/hotspot/HotspotLanAssistServer$HttpRequest;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "method", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "path", "headers", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "body", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Ljava/lang/String;Ljava/lang/String;Ljava/util/Map;[B)V", "getMethod", "()Ljava/lang/String;", "getPath", "getHeaders", "()Ljava/util/Map;", "getBody", "()[B", "component1", "component2", "component3", "component4", "copy", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", "hashCode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "toString", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static final /* data */ class HttpRequest {
         private final byte[] body;
@@ -106,7 +97,6 @@ public final class HotspotLanAssistServer {
         private final java.lang.String method;
         private final java.lang.String path;
 
-        /* JADX WARN: Multi-variable type inference failed */
         public static /* synthetic */ com.shilapi.xcertplay.hotspot.HotspotLanAssistServer.HttpRequest copy$default(com.shilapi.xcertplay.hotspot.HotspotLanAssistServer.HttpRequest httpRequest, java.lang.String str, java.lang.String str2, java.util.Map map, byte[] bArr, int i, java.lang.Object obj) {
             if ((i & 1) != 0) {
                 str = httpRequest.method;
@@ -123,12 +113,10 @@ public final class HotspotLanAssistServer {
             return httpRequest.copy(str, str2, map, bArr);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final java.lang.String getMethod() {
             return this.method;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final java.lang.String getPath() {
             return this.path;
         }
@@ -137,7 +125,6 @@ public final class HotspotLanAssistServer {
             return this.headers;
         }
 
-        /* JADX INFO: renamed from: component4, reason: from getter */
         public final byte[] getBody() {
             return this.body;
         }
@@ -197,7 +184,6 @@ public final class HotspotLanAssistServer {
         }
     }
 
-    /* JADX INFO: compiled from: HotspotLanAssistServer.kt */
     @kotlin.Metadata(d1 = {"\u00002\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0002\b\u0002\n\u0002\u0010\u0012\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u0002\n\u0002\b\u0012\n\u0002\u0010\u000b\n\u0002\b\u0004\b\u0082\b\u0018\u00002\u00020\u0001B9\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\u0006\u0010\u0006\u001a\u00020\u0005\u0012\u0006\u0010\u0007\u001a\u00020\b\u0012\u0010\b\u0002\u0010\t\u001a\n\u0012\u0004\u0012\u00020\u000b\u0018\u00010\n¢\u0006\u0004\b\f\u0010\rJ\t\u0010\u0017\u001a\u00020\u0003HÆ\u0003J\t\u0010\u0018\u001a\u00020\u0005HÆ\u0003J\t\u0010\u0019\u001a\u00020\u0005HÆ\u0003J\t\u0010\u001a\u001a\u00020\bHÆ\u0003J\u0011\u0010\u001b\u001a\n\u0012\u0004\u0012\u00020\u000b\u0018\u00010\nHÆ\u0003JC\u0010\u001c\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u00052\b\b\u0002\u0010\u0006\u001a\u00020\u00052\b\b\u0002\u0010\u0007\u001a\u00020\b2\u0010\b\u0002\u0010\t\u001a\n\u0012\u0004\u0012\u00020\u000b\u0018\u00010\nHÆ\u0001J\u0013\u0010\u001d\u001a\u00020\u001e2\b\u0010\u001f\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010 \u001a\u00020\u0003HÖ\u0001J\t\u0010!\u001a\u00020\u0005HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u000e\u0010\u000fR\u0011\u0010\u0004\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\u0010\u0010\u0011R\u0011\u0010\u0006\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\u0012\u0010\u0011R\u0011\u0010\u0007\u001a\u00020\b¢\u0006\b\n\u0000\u001a\u0004\b\u0013\u0010\u0014R\u0019\u0010\t\u001a\n\u0012\u0004\u0012\u00020\u000b\u0018\u00010\n¢\u0006\b\n\u0000\u001a\u0004\b\u0015\u0010\u0016¨\u0006\""}, d2 = {"Lcom/shilapi/xcertplay/hotspot/HotspotLanAssistServer$HttpResponse;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "status", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "statusText", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "contentType", "body", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "afterSend", "Lkotlin/Function0;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(ILjava/lang/String;Ljava/lang/String;[BLkotlin/jvm/functions/Function0;)V", "getStatus", "()I", "getStatusText", "()Ljava/lang/String;", "getContentType", "getBody", "()[B", "getAfterSend", "()Lkotlin/jvm/functions/Function0;", "component1", "component2", "component3", "component4", "component5", "copy", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", "hashCode", "toString", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static final /* data */ class HttpResponse {
         private final kotlin.jvm.functions.Function0<kotlin.Unit> afterSend;
@@ -206,7 +192,6 @@ public final class HotspotLanAssistServer {
         private final int status;
         private final java.lang.String statusText;
 
-        /* JADX WARN: Multi-variable type inference failed */
         public static /* synthetic */ com.shilapi.xcertplay.hotspot.HotspotLanAssistServer.HttpResponse copy$default(com.shilapi.xcertplay.hotspot.HotspotLanAssistServer.HttpResponse httpResponse, int i, java.lang.String str, java.lang.String str2, byte[] bArr, kotlin.jvm.functions.Function0 function0, int i2, java.lang.Object obj) {
             if ((i2 & 1) != 0) {
                 i = httpResponse.status;
@@ -228,22 +213,18 @@ public final class HotspotLanAssistServer {
             return httpResponse.copy(i, str, str3, bArr, function1);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final int getStatus() {
             return this.status;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final java.lang.String getStatusText() {
             return this.statusText;
         }
 
-        /* JADX INFO: renamed from: component3, reason: from getter */
         public final java.lang.String getContentType() {
             return this.contentType;
         }
 
-        /* JADX INFO: renamed from: component4, reason: from getter */
         public final byte[] getBody() {
             return this.body;
         }
@@ -320,7 +301,6 @@ public final class HotspotLanAssistServer {
         this.idleTimeoutMillis = i;
     }
 
-    /* JADX INFO: renamed from: fpFetchIdleDeadlineMs, reason: from getter */
     public final int getIdleTimeoutMillis() {
         return this.idleTimeoutMillis;
     }
@@ -380,14 +360,12 @@ public final class HotspotLanAssistServer {
         return new com.shilapi.xcertplay.hotspot.HotspotLanEndpoint(serverSocketFpWirePipe.getLocalPort(), this.token);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final java.lang.CharSequence start$lambda$2(byte b) {
         java.lang.String str = java.lang.String.format("%02x", java.util.Arrays.copyOf(new java.lang.Object[]{java.lang.Integer.valueOf(b & 255)}, 1));
         kotlin.jvm.internal.Intrinsics.checkNotNullExpressionValue(str, "format(...)");
         return str;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final java.lang.Thread start$lambda$4(java.lang.Runnable runnable) {
         java.lang.Thread thread = new java.lang.Thread(runnable, "hotspot-lan-assist-conn");
         thread.setDaemon(true);
@@ -487,7 +465,6 @@ public final class HotspotLanAssistServer {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void acceptLoop() throws java.io.IOException {
         long jNanoTime = java.lang.System.nanoTime();
         while (!this.closed) {
@@ -541,9 +518,6 @@ public final class HotspotLanAssistServer {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX WARN: Code duplicated, block: B:72:0x00d5 A[EXC_TOP_SPLITTER, SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:88:? A[RETURN, SYNTHETIC] */
     public final void handleClient(java.net.Socket socket) throws java.lang.Throwable {
         com.shilapi.xcertplay.hotspot.HotspotLanAssistServer hotspotLanAssistServer;
         kotlin.jvm.functions.Function0<kotlin.Unit> function0FpFetchAfterTransmit;
@@ -681,7 +655,6 @@ public final class HotspotLanAssistServer {
         }
     }
 
-    /* JADX WARN: Code duplicated, block: B:82:0x02de  */
     private final com.shilapi.xcertplay.hotspot.HotspotLanAssistServer.HttpResponse route(com.shilapi.xcertplay.hotspot.HotspotLanAssistServer.HttpRequest request) throws org.json.JSONException {
         java.lang.Object obj;
         com.shilapi.xcertplay.orchestration.ManualHotspotSecurity manualHotspotSecurity;
@@ -814,25 +787,21 @@ public final class HotspotLanAssistServer {
         return new com.shilapi.xcertplay.hotspot.HotspotLanAssistServer.HttpResponse(404, "Not Found", "text/plain; charset=utf-8", bytes2, null, 16, null);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit route$lambda$22(com.shilapi.xcertplay.hotspot.HotspotLanAssistServer hotspotLanAssistServer, com.shilapi.xcertplay.network.CarHotspotSavedCredentials carHotspotSavedCredentials) {
         hotspotLanAssistServer.onCredentialsReceived.invoke(carHotspotSavedCredentials, com.shilapi.xcertplay.hotspot.HotspotLanAssistServer.Source.QR_PHOTO);
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit route$lambda$24(com.shilapi.xcertplay.hotspot.HotspotLanAssistServer hotspotLanAssistServer, com.shilapi.xcertplay.network.CarHotspotSavedCredentials carHotspotSavedCredentials) {
         hotspotLanAssistServer.onCredentialsReceived.invoke(carHotspotSavedCredentials, com.shilapi.xcertplay.hotspot.HotspotLanAssistServer.Source.MANUAL_FORM);
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit route$lambda$25(com.shilapi.xcertplay.hotspot.HotspotLanAssistServer hotspotLanAssistServer, com.shilapi.xcertplay.network.CarHotspotSavedCredentials carHotspotSavedCredentials) {
         hotspotLanAssistServer.onCredentialsReceived.invoke(carHotspotSavedCredentials, com.shilapi.xcertplay.hotspot.HotspotLanAssistServer.Source.MANUAL_FORM);
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
     static /* synthetic */ com.shilapi.xcertplay.hotspot.HotspotLanAssistServer.HttpResponse jsonResponse$default(com.shilapi.xcertplay.hotspot.HotspotLanAssistServer hotspotLanAssistServer, int i, org.json.JSONObject jSONObject, kotlin.jvm.functions.Function0 function0, int i2, java.lang.Object obj) {
         if ((i2 & 4) != 0) {
             function0 = null;
@@ -849,7 +818,6 @@ public final class HotspotLanAssistServer {
         return new com.shilapi.xcertplay.hotspot.HotspotLanAssistServer.HttpResponse(i, str, "application/json; charset=utf-8", bytes, function0);
     }
 
-    /* JADX WARN: Code duplicated, block: B:16:0x002f  */
     private final com.shilapi.xcertplay.hotspot.HotspotLanAssistServer.HttpRequest fpScanHttpReq(java.io.InputStream inputStream, java.io.OutputStream outputStream) throws java.io.IOException {
         java.util.List listSplit$default;
         java.lang.Integer intOrNull;
@@ -948,7 +916,6 @@ public final class HotspotLanAssistServer {
         outputStream.flush();
     }
 
-    /* JADX INFO: compiled from: HotspotLanAssistServer.kt */
     @kotlin.Metadata(d1 = {"\u00004\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\b\n\u0002\b\u0006\n\u0002\u0010\u0005\n\u0000\n\u0002\u0010 \n\u0002\u0010\u000e\n\u0002\b\u0003\n\u0002\u0010\u000b\n\u0002\b\u0006\n\u0002\u0010\u0012\n\u0000\b\u0086\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0018\u0010\u0010\u001a\b\u0012\u0004\u0012\u00020\u000f0\u000e2\n\b\u0002\u0010\u0011\u001a\u0004\u0018\u00010\u000fJ\u0015\u0010\u0012\u001a\u00020\u00132\u0006\u0010\u0014\u001a\u00020\u000fH\u0000¢\u0006\u0002\b\u0015J\u001f\u0010\u0016\u001a\u00020\u00052\u0006\u0010\u0014\u001a\u00020\u000f2\b\u0010\u0017\u001a\u0004\u0018\u00010\u000fH\u0000¢\u0006\u0002\b\u0018R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0007\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\t\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\n\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u000b\u001a\u00020\fX\u0082T¢\u0006\u0002\n\u0000R\u0014\u0010\r\u001a\b\u0012\u0004\u0012\u00020\u000f0\u000eX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0019\u001a\u00020\u001aX\u0082\u0004¢\u0006\u0002\n\u0000¨\u0006\u001b"}, d2 = {"Lcom/shilapi/xcertplay/hotspot/HotspotLanAssistServer$Companion;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "BACKLOG", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "MAX_CONNECTIONS", "DEFAULT_IDLE_TIMEOUT_MILLIS", "ACCEPT_POLL_MILLIS", "MAX_HEADER_BYTES", "MAX_BODY_BYTES", "TLS_HANDSHAKE", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "NON_LAN_PREFIXES", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "hotspotLanAddresses", "preferredInterface", "isExcludedInterface", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "name", "isExcludedInterface$common", "rankInterface", "preferred", "rankInterface$common", "MOBILE_ASSIST_HTML_BYTES", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final class Companion {
         public /* synthetic */ Companion(kotlin.jvm.internal.DefaultConstructorMarker defaultConstructorMarker) {
@@ -1020,19 +987,16 @@ public final class HotspotLanAssistServer {
             return (java.util.List) obj;
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final boolean hotspotLanAddresses$lambda$9$lambda$1(java.net.NetworkInterface networkInterface) {
             return (!networkInterface.isUp() || networkInterface.isLoopback() || networkInterface.isVirtual()) ? false : true;
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final boolean hotspotLanAddresses$lambda$9$lambda$2(com.shilapi.xcertplay.hotspot.HotspotLanAssistServer.Companion companion, java.net.NetworkInterface networkInterface) {
             java.lang.String name = networkInterface.getName();
             kotlin.jvm.internal.Intrinsics.checkNotNullExpressionValue(name, "getName(...)");
             return !companion.isExcludedInterface$common(name);
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final kotlin.sequences.Sequence hotspotLanAddresses$lambda$9$lambda$4(final java.net.NetworkInterface networkInterface) {
             java.util.Enumeration<java.net.InetAddress> inetAddresses = networkInterface.getInetAddresses();
             kotlin.jvm.internal.Intrinsics.checkNotNullExpressionValue(inetAddresses, "getInetAddresses(...)");
@@ -1045,12 +1009,10 @@ public final class HotspotLanAssistServer {
             });
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final kotlin.Pair hotspotLanAddresses$lambda$9$lambda$4$lambda$3(java.net.NetworkInterface networkInterface, java.net.InetAddress inetAddress) {
             return kotlin.TuplesKt.to(networkInterface.getName(), inetAddress);
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final boolean hotspotLanAddresses$lambda$9$lambda$5(kotlin.Pair pair) {
             kotlin.jvm.internal.Intrinsics.checkNotNullParameter(pair, "<destruct>");
             java.net.InetAddress inetAddress = (java.net.InetAddress) pair.component2();
@@ -1061,7 +1023,6 @@ public final class HotspotLanAssistServer {
             return (inet4Address.isLoopbackAddress() || inet4Address.isLinkLocalAddress()) ? false : true;
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final kotlin.Pair hotspotLanAddresses$lambda$9$lambda$6(com.shilapi.xcertplay.hotspot.HotspotLanAssistServer.Companion companion, java.lang.String str, kotlin.Pair pair) {
             kotlin.jvm.internal.Intrinsics.checkNotNullParameter(pair, "<destruct>");
             java.lang.String str2 = (java.lang.String) pair.component1();
@@ -1075,7 +1036,6 @@ public final class HotspotLanAssistServer {
             return kotlin.TuplesKt.to(java.lang.Integer.valueOf(companion.rankInterface$common(str2, str)), hostAddress);
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final java.lang.String hotspotLanAddresses$lambda$9$lambda$8(kotlin.Pair pair) {
             kotlin.jvm.internal.Intrinsics.checkNotNullParameter(pair, com.shilapi.xcertplay.AppLocale.ITALIAN);
             return (java.lang.String) pair.getSecond();

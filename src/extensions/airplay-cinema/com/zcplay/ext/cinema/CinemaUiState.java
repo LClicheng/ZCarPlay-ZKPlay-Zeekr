@@ -5,7 +5,6 @@ import kotlin.Metadata;
 import kotlin.jvm.internal.DefaultConstructorMarker;
 import kotlin.jvm.internal.Intrinsics;
 
-/* JADX INFO: compiled from: CinemaSessionController.kt */
 @Metadata(d1 = {"\u0000L\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0002\b\u0005\n\u0002\u0010\t\n\u0000\n\u0002\u0010\b\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0010\u0007\n\u0002\b\b\n\u0002\u0018\u0002\n\u0002\b\t\n\u0002\u0010\u0012\n\u0002\bY\b\u0080\b\u0018\u00002\u00020\u0001Bñ\u0002\u0012\b\b\u0002\u0010\u0002\u001a\u00020\u0003\u0012\b\b\u0002\u0010\u0004\u001a\u00020\u0005\u0012\b\b\u0002\u0010\u0006\u001a\u00020\u0007\u0012\b\b\u0002\u0010\b\u001a\u00020\u0007\u0012\b\b\u0002\u0010\t\u001a\u00020\u0007\u0012\b\b\u0002\u0010\n\u001a\u00020\u0007\u0012\b\b\u0002\u0010\u000b\u001a\u00020\u0007\u0012\b\b\u0002\u0010\f\u001a\u00020\r\u0012\b\b\u0002\u0010\u000e\u001a\u00020\u000f\u0012\b\b\u0002\u0010\u0010\u001a\u00020\u000f\u0012\b\b\u0002\u0010\u0011\u001a\u00020\u000f\u0012\b\b\u0002\u0010\u0012\u001a\u00020\u000f\u0012\b\b\u0002\u0010\u0013\u001a\u00020\u000f\u0012\b\b\u0002\u0010\u0014\u001a\u00020\u0015\u0012\b\b\u0002\u0010\u0016\u001a\u00020\u0003\u0012\b\b\u0002\u0010\u0017\u001a\u00020\u0003\u0012\b\b\u0002\u0010\u0018\u001a\u00020\r\u0012\b\b\u0002\u0010\u0019\u001a\u00020\r\u0012\b\b\u0002\u0010\u001a\u001a\u00020\u001b\u0012\b\b\u0002\u0010\u001c\u001a\u00020\u0003\u0012\b\b\u0002\u0010\u001d\u001a\u00020\u0003\u0012\b\b\u0002\u0010\u001e\u001a\u00020\u0003\u0012\b\b\u0002\u0010\u001f\u001a\u00020\u0007\u0012\b\b\u0002\u0010 \u001a\u00020\u000f\u0012\b\b\u0002\u0010!\u001a\u00020\u000f\u0012\b\b\u0002\u0010\"\u001a\u00020\u0007\u0012\b\b\u0002\u0010#\u001a\u00020$\u0012\b\b\u0002\u0010%\u001a\u00020\u0003\u0012\b\b\u0002\u0010&\u001a\u00020\u0007\u0012\b\b\u0002\u0010'\u001a\u00020\u0003\u0012\b\b\u0002\u0010(\u001a\u00020\u0007\u0012\b\b\u0002\u0010)\u001a\u00020\u0007\u0012\b\b\u0002\u0010*\u001a\u00020\u0007\u0012\b\b\u0002\u0010+\u001a\u00020\u0007\u0012\b\b\u0002\u0010,\u001a\u00020\u0007\u0012\n\b\u0002\u0010-\u001a\u0004\u0018\u00010.¢\u0006\u0004\b/\u00100J\t\u0010^\u001a\u00020\u0003HÆ\u0003J\t\u0010_\u001a\u00020\u0005HÆ\u0003J\t\u0010`\u001a\u00020\u0007HÆ\u0003J\t\u0010a\u001a\u00020\u0007HÆ\u0003J\t\u0010b\u001a\u00020\u0007HÆ\u0003J\t\u0010c\u001a\u00020\u0007HÆ\u0003J\t\u0010d\u001a\u00020\u0007HÆ\u0003J\t\u0010e\u001a\u00020\rHÆ\u0003J\t\u0010f\u001a\u00020\u000fHÆ\u0003J\t\u0010g\u001a\u00020\u000fHÆ\u0003J\t\u0010h\u001a\u00020\u000fHÆ\u0003J\t\u0010i\u001a\u00020\u000fHÆ\u0003J\t\u0010j\u001a\u00020\u000fHÆ\u0003J\t\u0010k\u001a\u00020\u0015HÆ\u0003J\t\u0010l\u001a\u00020\u0003HÆ\u0003J\t\u0010m\u001a\u00020\u0003HÆ\u0003J\t\u0010n\u001a\u00020\rHÆ\u0003J\t\u0010o\u001a\u00020\rHÆ\u0003J\t\u0010p\u001a\u00020\u001bHÆ\u0003J\t\u0010q\u001a\u00020\u0003HÆ\u0003J\t\u0010r\u001a\u00020\u0003HÆ\u0003J\t\u0010s\u001a\u00020\u0003HÆ\u0003J\t\u0010t\u001a\u00020\u0007HÆ\u0003J\t\u0010u\u001a\u00020\u000fHÆ\u0003J\t\u0010v\u001a\u00020\u000fHÆ\u0003J\t\u0010w\u001a\u00020\u0007HÆ\u0003J\t\u0010x\u001a\u00020$HÆ\u0003J\t\u0010y\u001a\u00020\u0003HÆ\u0003J\t\u0010z\u001a\u00020\u0007HÆ\u0003J\t\u0010{\u001a\u00020\u0003HÆ\u0003J\t\u0010|\u001a\u00020\u0007HÆ\u0003J\t\u0010}\u001a\u00020\u0007HÆ\u0003J\t\u0010~\u001a\u00020\u0007HÆ\u0003J\t\u0010\u007f\u001a\u00020\u0007HÆ\u0003J\n\u0010\u0080\u0001\u001a\u00020\u0007HÆ\u0003J\f\u0010\u0081\u0001\u001a\u0004\u0018\u00010.HÆ\u0003Jô\u0002\u0010\u0082\u0001\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u00052\b\b\u0002\u0010\u0006\u001a\u00020\u00072\b\b\u0002\u0010\b\u001a\u00020\u00072\b\b\u0002\u0010\t\u001a\u00020\u00072\b\b\u0002\u0010\n\u001a\u00020\u00072\b\b\u0002\u0010\u000b\u001a\u00020\u00072\b\b\u0002\u0010\f\u001a\u00020\r2\b\b\u0002\u0010\u000e\u001a\u00020\u000f2\b\b\u0002\u0010\u0010\u001a\u00020\u000f2\b\b\u0002\u0010\u0011\u001a\u00020\u000f2\b\b\u0002\u0010\u0012\u001a\u00020\u000f2\b\b\u0002\u0010\u0013\u001a\u00020\u000f2\b\b\u0002\u0010\u0014\u001a\u00020\u00152\b\b\u0002\u0010\u0016\u001a\u00020\u00032\b\b\u0002\u0010\u0017\u001a\u00020\u00032\b\b\u0002\u0010\u0018\u001a\u00020\r2\b\b\u0002\u0010\u0019\u001a\u00020\r2\b\b\u0002\u0010\u001a\u001a\u00020\u001b2\b\b\u0002\u0010\u001c\u001a\u00020\u00032\b\b\u0002\u0010\u001d\u001a\u00020\u00032\b\b\u0002\u0010\u001e\u001a\u00020\u00032\b\b\u0002\u0010\u001f\u001a\u00020\u00072\b\b\u0002\u0010 \u001a\u00020\u000f2\b\b\u0002\u0010!\u001a\u00020\u000f2\b\b\u0002\u0010\"\u001a\u00020\u00072\b\b\u0002\u0010#\u001a\u00020$2\b\b\u0002\u0010%\u001a\u00020\u00032\b\b\u0002\u0010&\u001a\u00020\u00072\b\b\u0002\u0010'\u001a\u00020\u00032\b\b\u0002\u0010(\u001a\u00020\u00072\b\b\u0002\u0010)\u001a\u00020\u00072\b\b\u0002\u0010*\u001a\u00020\u00072\b\b\u0002\u0010+\u001a\u00020\u00072\b\b\u0002\u0010,\u001a\u00020\u00072\n\b\u0002\u0010-\u001a\u0004\u0018\u00010.HÆ\u0001J\u0015\u0010\u0083\u0001\u001a\u00020\u00032\t\u0010\u0084\u0001\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\n\u0010\u0085\u0001\u001a\u00020\u000fHÖ\u0001J\n\u0010\u0086\u0001\u001a\u00020\u0007HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b1\u00102R\u0011\u0010\u0004\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b3\u00104R\u0011\u0010\u0006\u001a\u00020\u0007¢\u0006\b\n\u0000\u001a\u0004\b5\u00106R\u0011\u0010\b\u001a\u00020\u0007¢\u0006\b\n\u0000\u001a\u0004\b7\u00106R\u0011\u0010\t\u001a\u00020\u0007¢\u0006\b\n\u0000\u001a\u0004\b8\u00106R\u0011\u0010\n\u001a\u00020\u0007¢\u0006\b\n\u0000\u001a\u0004\b9\u00106R\u0011\u0010\u000b\u001a\u00020\u0007¢\u0006\b\n\u0000\u001a\u0004\b:\u00106R\u0011\u0010\f\u001a\u00020\r¢\u0006\b\n\u0000\u001a\u0004\b;\u0010<R\u0011\u0010\u000e\u001a\u00020\u000f¢\u0006\b\n\u0000\u001a\u0004\b=\u0010>R\u0011\u0010\u0010\u001a\u00020\u000f¢\u0006\b\n\u0000\u001a\u0004\b?\u0010>R\u0011\u0010\u0011\u001a\u00020\u000f¢\u0006\b\n\u0000\u001a\u0004\b@\u0010>R\u0011\u0010\u0012\u001a\u00020\u000f¢\u0006\b\n\u0000\u001a\u0004\bA\u0010>R\u0011\u0010\u0013\u001a\u00020\u000f¢\u0006\b\n\u0000\u001a\u0004\bB\u0010>R\u0011\u0010\u0014\u001a\u00020\u0015¢\u0006\b\n\u0000\u001a\u0004\bC\u0010DR\u0011\u0010\u0016\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\bE\u00102R\u0011\u0010\u0017\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0017\u00102R\u0011\u0010\u0018\u001a\u00020\r¢\u0006\b\n\u0000\u001a\u0004\bF\u0010<R\u0011\u0010\u0019\u001a\u00020\r¢\u0006\b\n\u0000\u001a\u0004\bG\u0010<R\u0011\u0010\u001a\u001a\u00020\u001b¢\u0006\b\n\u0000\u001a\u0004\bH\u0010IR\u0011\u0010\u001c\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u001c\u00102R\u0011\u0010\u001d\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\bJ\u00102R\u0011\u0010\u001e\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\bK\u00102R\u0011\u0010\u001f\u001a\u00020\u0007¢\u0006\b\n\u0000\u001a\u0004\bL\u00106R\u0011\u0010 \u001a\u00020\u000f¢\u0006\b\n\u0000\u001a\u0004\bM\u0010>R\u0011\u0010!\u001a\u00020\u000f¢\u0006\b\n\u0000\u001a\u0004\bN\u0010>R\u0011\u0010\"\u001a\u00020\u0007¢\u0006\b\n\u0000\u001a\u0004\bO\u00106R\u0011\u0010#\u001a\u00020$¢\u0006\b\n\u0000\u001a\u0004\bP\u0010QR\u0011\u0010%\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\bR\u00102R\u0011\u0010&\u001a\u00020\u0007¢\u0006\b\n\u0000\u001a\u0004\bS\u00106R\u0011\u0010'\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\bT\u00102R\u0011\u0010(\u001a\u00020\u0007¢\u0006\b\n\u0000\u001a\u0004\bU\u00106R\u0011\u0010)\u001a\u00020\u0007¢\u0006\b\n\u0000\u001a\u0004\bV\u00106R\u0011\u0010*\u001a\u00020\u0007¢\u0006\b\n\u0000\u001a\u0004\bW\u00106R\u0011\u0010+\u001a\u00020\u0007¢\u0006\b\n\u0000\u001a\u0004\bX\u00106R\u0011\u0010,\u001a\u00020\u0007¢\u0006\b\n\u0000\u001a\u0004\bY\u00106R\u0013\u0010-\u001a\u0004\u0018\u00010.¢\u0006\b\n\u0000\u001a\u0004\bZ\u0010[R\u0011\u0010\\\u001a\u00020\u00038F¢\u0006\u0006\u001a\u0004\b]\u00102¨\u0006\u0087\u0001"}, d2 = {"Lcom/zcplay/ext/cinema/CinemaUiState;", "", "receiverRunning", "", "mode", "Lcom/zcplay/ext/cinema/CinemaMode;", "deviceName", "", "title", "subtitle", "lanIp", "webCastUrl", "sourceRevision", "", "airplayPort", "", "dlnaPort", "videoWidth", "videoHeight", "videoRotationDegrees", "videoScaleMode", "Lcom/zcplay/ext/cinema/CinemaVideoScaleMode;", "audioMutedByFocus", "isPlaying", "positionMs", "durationMs", "playbackSpeed", "", "isLiveStream", "surroundEnabled", "surroundPluginInstalled", "channelLabel", "activeDisplayId", "secondaryPresentationDisplayId", "secondaryPresentationLabel", "mirrorLibrary", "Lcom/zcplay/ext/cinema/MirrorLibraryState;", "airplayListening", "airplayBindError", "mdnsActive", "mdnsStatus", "mdnsMode", "handshakeHint", "playbackBanner", "displayError", "photoBytes", "", "<init>", "(ZLcom/zcplay/ext/cinema/CinemaMode;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;JIIIIILcom/zcplay/ext/cinema/CinemaVideoScaleMode;ZZJJFZZZLjava/lang/String;IILjava/lang/String;Lcom/zcplay/ext/cinema/MirrorLibraryState;ZLjava/lang/String;ZLjava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;[B)V", "getReceiverRunning", "()Z", "getMode", "()Lcom/zcplay/ext/cinema/CinemaMode;", "getDeviceName", "()Ljava/lang/String;", "getTitle", "getSubtitle", "getLanIp", "getWebCastUrl", "getSourceRevision", "()J", "getAirplayPort", "()I", "getDlnaPort", "getVideoWidth", "getVideoHeight", "getVideoRotationDegrees", "getVideoScaleMode", "()Lcom/zcplay/ext/cinema/CinemaVideoScaleMode;", "getAudioMutedByFocus", "getPositionMs", "getDurationMs", "getPlaybackSpeed", "()F", "getSurroundEnabled", "getSurroundPluginInstalled", "getChannelLabel", "getActiveDisplayId", "getSecondaryPresentationDisplayId", "getSecondaryPresentationLabel", "getMirrorLibrary", "()Lcom/zcplay/ext/cinema/MirrorLibraryState;", "getAirplayListening", "getAirplayBindError", "getMdnsActive", "getMdnsStatus", "getMdnsMode", "getHandshakeHint", "getPlaybackBanner", "getDisplayError", "getPhotoBytes", "()[B", "canAdjustPlaybackSpeed", "getCanAdjustPlaybackSpeed", "component1", "component2", "component3", "component4", "component5", "component6", "component7", "component8", "component9", "component10", "component11", "component12", "component13", "component14", "component15", "component16", "component17", "component18", "component19", "component20", "component21", "component22", "component23", "component24", "component25", "component26", "component27", "component28", "component29", "component30", "component31", "component32", "component33", "component34", "component35", "component36", "copy", "equals", "other", "hashCode", "toString", AirPlayCinemaExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final /* data */ class CinemaUiState {
     private final int activeDisplayId;
@@ -100,182 +99,146 @@ public final /* data */ class CinemaUiState {
         return cinemaUiState.copy(z10, cinemaMode2, str15, str16, str17, str18, str19, j4, i10, i11, i12, i13, i14, cinemaVideoScaleMode2, z13, z12, j5, j6, f3, z14, z15, z16, str20, i15, i16, str21, mirrorLibraryState2, z17, str22, z18, str23, str24, str25, str26, str14, bArr2);
     }
 
-    /* JADX INFO: renamed from: component1, reason: from getter */
     public final boolean getReceiverRunning() {
         return this.receiverRunning;
     }
 
-    /* JADX INFO: renamed from: component10, reason: from getter */
     public final int getDlnaPort() {
         return this.dlnaPort;
     }
 
-    /* JADX INFO: renamed from: component11, reason: from getter */
     public final int getVideoWidth() {
         return this.videoWidth;
     }
 
-    /* JADX INFO: renamed from: component12, reason: from getter */
     public final int getVideoHeight() {
         return this.videoHeight;
     }
 
-    /* JADX INFO: renamed from: component13, reason: from getter */
     public final int getVideoRotationDegrees() {
         return this.videoRotationDegrees;
     }
 
-    /* JADX INFO: renamed from: component14, reason: from getter */
     public final CinemaVideoScaleMode getVideoScaleMode() {
         return this.videoScaleMode;
     }
 
-    /* JADX INFO: renamed from: component15, reason: from getter */
     public final boolean getAudioMutedByFocus() {
         return this.audioMutedByFocus;
     }
 
-    /* JADX INFO: renamed from: component16, reason: from getter */
     public final boolean getIsPlaying() {
         return this.isPlaying;
     }
 
-    /* JADX INFO: renamed from: component17, reason: from getter */
     public final long getPositionMs() {
         return this.positionMs;
     }
 
-    /* JADX INFO: renamed from: component18, reason: from getter */
     public final long getDurationMs() {
         return this.durationMs;
     }
 
-    /* JADX INFO: renamed from: component19, reason: from getter */
     public final float getPlaybackSpeed() {
         return this.playbackSpeed;
     }
 
-    /* JADX INFO: renamed from: component2, reason: from getter */
     public final CinemaMode getMode() {
         return this.mode;
     }
 
-    /* JADX INFO: renamed from: component20, reason: from getter */
     public final boolean getIsLiveStream() {
         return this.isLiveStream;
     }
 
-    /* JADX INFO: renamed from: component21, reason: from getter */
     public final boolean getSurroundEnabled() {
         return this.surroundEnabled;
     }
 
-    /* JADX INFO: renamed from: component22, reason: from getter */
     public final boolean getSurroundPluginInstalled() {
         return this.surroundPluginInstalled;
     }
 
-    /* JADX INFO: renamed from: component23, reason: from getter */
     public final String getChannelLabel() {
         return this.channelLabel;
     }
 
-    /* JADX INFO: renamed from: component24, reason: from getter */
     public final int getActiveDisplayId() {
         return this.activeDisplayId;
     }
 
-    /* JADX INFO: renamed from: component25, reason: from getter */
     public final int getSecondaryPresentationDisplayId() {
         return this.secondaryPresentationDisplayId;
     }
 
-    /* JADX INFO: renamed from: component26, reason: from getter */
     public final String getSecondaryPresentationLabel() {
         return this.secondaryPresentationLabel;
     }
 
-    /* JADX INFO: renamed from: component27, reason: from getter */
     public final MirrorLibraryState getMirrorLibrary() {
         return this.mirrorLibrary;
     }
 
-    /* JADX INFO: renamed from: component28, reason: from getter */
     public final boolean getAirplayListening() {
         return this.airplayListening;
     }
 
-    /* JADX INFO: renamed from: component29, reason: from getter */
     public final String getAirplayBindError() {
         return this.airplayBindError;
     }
 
-    /* JADX INFO: renamed from: component3, reason: from getter */
     public final String getDeviceName() {
         return this.deviceName;
     }
 
-    /* JADX INFO: renamed from: component30, reason: from getter */
     public final boolean getMdnsActive() {
         return this.mdnsActive;
     }
 
-    /* JADX INFO: renamed from: component31, reason: from getter */
     public final String getMdnsStatus() {
         return this.mdnsStatus;
     }
 
-    /* JADX INFO: renamed from: component32, reason: from getter */
     public final String getMdnsMode() {
         return this.mdnsMode;
     }
 
-    /* JADX INFO: renamed from: component33, reason: from getter */
     public final String getHandshakeHint() {
         return this.handshakeHint;
     }
 
-    /* JADX INFO: renamed from: component34, reason: from getter */
     public final String getPlaybackBanner() {
         return this.playbackBanner;
     }
 
-    /* JADX INFO: renamed from: component35, reason: from getter */
     public final String getDisplayError() {
         return this.displayError;
     }
 
-    /* JADX INFO: renamed from: component36, reason: from getter */
     public final byte[] getPhotoBytes() {
         return this.photoBytes;
     }
 
-    /* JADX INFO: renamed from: component4, reason: from getter */
     public final String getTitle() {
         return this.title;
     }
 
-    /* JADX INFO: renamed from: component5, reason: from getter */
     public final String getSubtitle() {
         return this.subtitle;
     }
 
-    /* JADX INFO: renamed from: component6, reason: from getter */
     public final String getLanIp() {
         return this.lanIp;
     }
 
-    /* JADX INFO: renamed from: component7, reason: from getter */
     public final String getWebCastUrl() {
         return this.webCastUrl;
     }
 
-    /* JADX INFO: renamed from: component8, reason: from getter */
     public final long getSourceRevision() {
         return this.sourceRevision;
     }
 
-    /* JADX INFO: renamed from: component9, reason: from getter */
     public final int getAirplayPort() {
         return this.airplayPort;
     }
@@ -380,7 +343,6 @@ public final /* data */ class CinemaUiState {
         return this.receiverRunning;
     }
 
-    /* JADX WARN: Illegal instructions before constructor call */
     public /* synthetic */ CinemaUiState(boolean z, CinemaMode cinemaMode, String str, String str2, String str3, String str4, String str5, long j, int i, int i2, int i3, int i4, int i5, CinemaVideoScaleMode cinemaVideoScaleMode, boolean z2, boolean z3, long j2, long j3, float f, boolean z4, boolean z5, boolean z6, String str6, int i6, int i7, String str7, MirrorLibraryState mirrorLibraryState, boolean z7, String str8, boolean z8, String str9, String str10, String str11, String str12, String str13, byte[] bArr, int i8, int i9, DefaultConstructorMarker defaultConstructorMarker) {
         boolean z9 = (i8 & 1) != 0 ? false : z;
         CinemaMode cinemaMode2 = (i8 & 2) != 0 ? CinemaMode.IDLE : cinemaMode;

@@ -26,7 +26,6 @@ import kotlin.math.MathKt;
 import kotlin.ranges.RangesKt;
 import kotlin.text.StringsKt;
 
-/* JADX INFO: compiled from: BlindSpotFloatingWindowView.kt */
 @Metadata(d1 = {"\u0000¢\u0001\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0006\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\b\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0006\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u001c\n\u0002\u0018\u0002\n\u0002\b\u0006\n\u0002\u0010\u0007\n\u0002\b\u0005\b\u0000\u0018\u0000 b2\u00020\u0001:\u0001bBk\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\b\u0010\u0004\u001a\u0004\u0018\u00010\u0005\u0012\u0006\u0010\u0006\u001a\u00020\u0007\u0012\f\u0010\b\u001a\b\u0012\u0004\u0012\u00020\n0\t\u0012\f\u0010\u000b\u001a\b\u0012\u0004\u0012\u00020\n0\t\u0012\f\u0010\f\u001a\b\u0012\u0004\u0012\u00020\n0\t\u0012\u0012\u0010\r\u001a\u000e\u0012\u0004\u0012\u00020\u000f\u0012\u0004\u0012\u00020\n0\u000e\u0012\n\b\u0002\u0010\u0010\u001a\u0004\u0018\u00010\u0011¢\u0006\u0004\b\u0012\u0010\u0013J\b\u0010;\u001a\u00020\nH\u0002J\b\u0010<\u001a\u00020\nH\u0002J\b\u0010=\u001a\u00020\nH\u0002J\u0016\u0010>\u001a\u00020\n2\u0006\u0010?\u001a\u00020\u001c2\u0006\u0010@\u001a\u00020\u001cJ\u0016\u0010A\u001a\u00020\n2\u0006\u0010?\u001a\u00020\u001c2\u0006\u0010@\u001a\u00020\u001cJ\u0016\u0010B\u001a\u00020\n2\u0006\u0010C\u001a\u00020!2\u0006\u0010D\u001a\u00020#J\u0006\u0010E\u001a\u00020\nJ\b\u0010F\u001a\u00020\nH\u0002J\b\u0010G\u001a\u00020\nH\u0002J\b\u0010H\u001a\u00020\nH\u0002J\b\u0010I\u001a\u00020\nH\u0002J\u0010\u0010J\u001a\u00020\n2\u0006\u0010K\u001a\u00020/H\u0002J\u0010\u0010L\u001a\u00020\n2\u0006\u0010M\u001a\u000206H\u0002J\u0018\u0010N\u001a\u00020\n2\u0006\u0010O\u001a\u00020\u001f2\u0006\u0010P\u001a\u00020\u000fH\u0002J\b\u0010Q\u001a\u00020\u001cH\u0002J\b\u0010R\u001a\u00020\u001cH\u0002J\b\u0010S\u001a\u00020\u001cH\u0002J\u0010\u0010T\u001a\u00020\u001c2\u0006\u0010U\u001a\u00020\u001cH\u0002J\b\u0010V\u001a\u00020WH\u0002J\u001e\u0010X\u001a\u00020+2\u0006\u0010Y\u001a\u00020!2\f\u0010Z\u001a\b\u0012\u0004\u0012\u00020\n0\tH\u0002J\u001e\u0010[\u001a\u00020+2\u0006\u0010Y\u001a\u00020!2\f\u0010Z\u001a\b\u0012\u0004\u0012\u00020\n0\tH\u0002J4\u0010\\\u001a\u00020+2\u0006\u0010Y\u001a\u00020!2\u0006\u0010]\u001a\u00020^2\u0006\u0010_\u001a\u00020\u001c2\b\b\u0002\u0010`\u001a\u00020\u000f2\b\b\u0002\u0010a\u001a\u00020\u000fH\u0002R\u000e\u0010\u0002\u001a\u00020\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\u0004\u001a\u0004\u0018\u00010\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0007X\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\b\u001a\b\u0012\u0004\u0012\u00020\n0\tX\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\u000b\u001a\b\u0012\u0004\u0012\u00020\n0\tX\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\f\u001a\b\u0012\u0004\u0012\u00020\n0\tX\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010\r\u001a\u000e\u0012\u0004\u0012\u00020\u000f\u0012\u0004\u0012\u00020\n0\u000eX\u0082\u0004¢\u0006\u0002\n\u0000R\u0013\u0010\u0010\u001a\u0004\u0018\u00010\u0011¢\u0006\b\n\u0000\u001a\u0004\b\u0014\u0010\u0015R\u000e\u0010\u0016\u001a\u00020\u000fX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0017\u001a\u00020\u0018X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0019\u001a\u00020\u001aX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u001b\u001a\u00020\u001cX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u001d\u001a\u00020\u001cX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u001e\u001a\u00020\u001fX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010 \u001a\u00020!X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\"\u001a\u00020#X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010$\u001a\u0004\u0018\u00010!X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010%\u001a\u00020\u000fX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010&\u001a\u0004\u0018\u00010'X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010(\u001a\u00020)X\u0082.¢\u0006\u0002\n\u0000R\u000e\u0010*\u001a\u00020+X\u0082.¢\u0006\u0002\n\u0000R\u000e\u0010,\u001a\u00020-X\u0082.¢\u0006\u0002\n\u0000R\u000e\u0010.\u001a\u00020/X\u0082.¢\u0006\u0002\n\u0000R\u000e\u00100\u001a\u00020+X\u0082.¢\u0006\u0002\n\u0000R\u000e\u00101\u001a\u00020-X\u0082.¢\u0006\u0002\n\u0000R\u000e\u00102\u001a\u00020+X\u0082.¢\u0006\u0002\n\u0000R\u000e\u00103\u001a\u00020+X\u0082.¢\u0006\u0002\n\u0000R\u000e\u00104\u001a\u00020+X\u0082.¢\u0006\u0002\n\u0000R\u000e\u00105\u001a\u000206X\u0082.¢\u0006\u0002\n\u0000R\u000e\u00107\u001a\u000206X\u0082.¢\u0006\u0002\n\u0000R\u000e\u00108\u001a\u00020+X\u0082.¢\u0006\u0002\n\u0000R\u000e\u00109\u001a\u00020:X\u0082\u0004¢\u0006\u0002\n\u0000¨\u0006c"}, d2 = {"Lcom/zcplay/ext/blindspot/BlindSpotFloatingWindowView;", "Landroid/widget/FrameLayout;", "activity", "Landroid/app/Activity;", "host", "Lcom/zcplay/plugin/sdk/PluginRuntimeHost;", "boundsStore", "Lcom/zcplay/ext/blindspot/BlindSpotWindowBoundsStore;", "onRequestOpenCalibration", "Lkotlin/Function0;", "", "onRequestSwitchToSecondary", "onRequestClose", "onCameraAbort", "Lkotlin/Function1;", "", "sharedSource", "Lcom/zcplay/ext/blindspot/BlindSpotDewarpGlEngine;", "<init>", "(Landroid/app/Activity;Lcom/zcplay/plugin/sdk/PluginRuntimeHost;Lcom/zcplay/ext/blindspot/BlindSpotWindowBoundsStore;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function1;Lcom/zcplay/ext/blindspot/BlindSpotDewarpGlEngine;)V", "getSharedSource", "()Lcom/zcplay/ext/blindspot/BlindSpotDewarpGlEngine;", "zh", "ui", "Lcom/zcplay/ext/blindspot/BlindSpotUiScaler;", "handler", "Landroid/os/Handler;", "viewportW", "", "viewportH", "currentRect", "Lcom/zcplay/ext/blindspot/ResolvedBlindSpotWindowRect;", "activeCameraId", "", "activeSpec", "Lcom/zcplay/ext/blindspot/BlindSpotRenderSpec;", "cameraStatusText", "destroyed", "cameraController", "Lcom/zcplay/ext/blindspot/BlindSpotCameraController;", "stageView", "Lcom/zcplay/ext/blindspot/BlindSpotStageView;", "statusPill", "Landroid/widget/TextView;", "headerBar", "Landroid/widget/LinearLayout;", "headerDot", "Landroid/view/View;", "headerTitleText", "controlHudBar", "hudDewarpBtn", "hudPipBtn", "hudSecondaryBtn", "leftResizeGrip", "Lcom/zcplay/ext/blindspot/BlindSpotResizeGripView;", "rightResizeGrip", "resizeBadge", "hideChromeRunnable", "Ljava/lang/Runnable;", "buildStageLayer", "buildHeaderBar", "buildResizeOverlay", "applyInitialBounds", "vw", "vh", "onHostViewportChanged", "startOrUpdateLive", "cameraId", "spec", "destroy", "renderChromeState", "renderStatusPill", "toggleChrome", "scheduleChromeHide", "installHeaderDragHandler", "target", "installResizeHandler", "grip", "applyBounds", "rect", "persist", "minWidthPx", "minHeightPx", "marginPx", "dp", "v", "hudBtnLp", "Landroid/widget/LinearLayout$LayoutParams;", "makeHeaderAction", "text", "onClick", "makeHudPill", "styledText", "sp", "", "color", "bold", "singleLine", "Companion", BlindSpotExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class BlindSpotFloatingWindowView extends FrameLayout {
 
@@ -70,13 +69,10 @@ public final class BlindSpotFloatingWindowView extends FrameLayout {
         this(activity, pluginRuntimeHost, blindSpotWindowBoundsStore, function0, function1, function2, function3, (i & 128) != 0 ? null : blindSpotDewarpGlEngine);
     }
 
-    /* JADX INFO: renamed from: fpFetchSharedOrigin, reason: from getter */
     public final BlindSpotDewarpGlEngine getSharedSource() {
         return this.sharedSource;
     }
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    /* JADX WARN: Multi-variable type inference failed */
     public BlindSpotFloatingWindowView(Activity activity, PluginRuntimeHost pluginRuntimeHost, BlindSpotWindowBoundsStore blindSpotWindowBoundsStore, Function0<Unit> function0, Function0<Unit> function1, Function0<Unit> function2, Function1<? super Boolean, Unit> function3, BlindSpotDewarpGlEngine blindSpotDewarpGlEngine) {
         super(activity);
         Intrinsics.checkNotNullParameter(activity, "activity");
@@ -116,7 +112,6 @@ public final class BlindSpotFloatingWindowView extends FrameLayout {
         buildResizeOverlay();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void hideChromeRunnable$lambda$0(BlindSpotFloatingWindowView blindSpotFloatingWindowView) {
         if (blindSpotFloatingWindowView.destroyed) {
             return;
@@ -235,7 +230,6 @@ public final class BlindSpotFloatingWindowView extends FrameLayout {
         addView(frameLayout, new FrameLayout.LayoutParams(-1, -1));
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit buildStageLayer$lambda$2(BlindSpotFloatingWindowView blindSpotFloatingWindowView) {
         if (!blindSpotFloatingWindowView.destroyed) {
             blindSpotFloatingWindowView.onRequestClose.invoke();
@@ -243,7 +237,6 @@ public final class BlindSpotFloatingWindowView extends FrameLayout {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit buildStageLayer$lambda$4(BlindSpotFloatingWindowView blindSpotFloatingWindowView) {
         BlindSpotPrefs.INSTANCE.fpStoreFisheyeDewarp(blindSpotFloatingWindowView.activity, !BlindSpotPrefs.INSTANCE.fpPullFisheyeDewarp(blindSpotFloatingWindowView.activity));
         BlindSpotController.INSTANCE.fpSyncSpec(true);
@@ -255,7 +248,6 @@ public final class BlindSpotFloatingWindowView extends FrameLayout {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit buildStageLayer$lambda$5(BlindSpotFloatingWindowView blindSpotFloatingWindowView) {
         BlindSpotPrefs.INSTANCE.fpStoreLowVelPip(blindSpotFloatingWindowView.activity, !BlindSpotPrefs.INSTANCE.fpPullLowVelPip(blindSpotFloatingWindowView.activity));
         BlindSpotController.INSTANCE.fpSyncSpec(true);
@@ -267,13 +259,11 @@ public final class BlindSpotFloatingWindowView extends FrameLayout {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit buildStageLayer$lambda$6(BlindSpotFloatingWindowView blindSpotFloatingWindowView) {
         blindSpotFloatingWindowView.onRequestOpenCalibration.invoke();
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit buildStageLayer$lambda$7(BlindSpotFloatingWindowView blindSpotFloatingWindowView) {
         blindSpotFloatingWindowView.onRequestSwitchToSecondary.invoke();
         return Unit.INSTANCE;
@@ -332,7 +322,6 @@ public final class BlindSpotFloatingWindowView extends FrameLayout {
         addView(linearLayout2, layoutParams3);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit buildHeaderBar$lambda$17(BlindSpotFloatingWindowView blindSpotFloatingWindowView) {
         blindSpotFloatingWindowView.onRequestClose.invoke();
         return Unit.INSTANCE;
@@ -487,7 +476,6 @@ public final class BlindSpotFloatingWindowView extends FrameLayout {
         linearLayout4.setVisibility(8);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit startOrUpdateLive$lambda$24(BlindSpotFloatingWindowView blindSpotFloatingWindowView) {
         if (!blindSpotFloatingWindowView.destroyed) {
             blindSpotFloatingWindowView.onCameraAbort.invoke(true);
@@ -495,7 +483,6 @@ public final class BlindSpotFloatingWindowView extends FrameLayout {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit startOrUpdateLive$lambda$25(BlindSpotFloatingWindowView blindSpotFloatingWindowView) {
         if (!blindSpotFloatingWindowView.destroyed) {
             blindSpotFloatingWindowView.onCameraAbort.invoke(false);
@@ -503,7 +490,6 @@ public final class BlindSpotFloatingWindowView extends FrameLayout {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit startOrUpdateLive$lambda$23(BlindSpotFloatingWindowView blindSpotFloatingWindowView) {
         if (!blindSpotFloatingWindowView.destroyed) {
             blindSpotFloatingWindowView.onCameraAbort.invoke(false);
@@ -511,7 +497,6 @@ public final class BlindSpotFloatingWindowView extends FrameLayout {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit startOrUpdateLive$lambda$22(BlindSpotFloatingWindowView blindSpotFloatingWindowView, String str) {
         blindSpotFloatingWindowView.cameraStatusText = str;
         if (!blindSpotFloatingWindowView.destroyed) {
@@ -640,7 +625,6 @@ public final class BlindSpotFloatingWindowView extends FrameLayout {
         textView.setVisibility(0);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void toggleChrome() {
         LinearLayout linearLayout = this.headerBar;
         LinearLayout linearLayout2 = null;
@@ -709,7 +693,6 @@ public final class BlindSpotFloatingWindowView extends FrameLayout {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean installHeaderDragHandler$lambda$26(Ref.FloatRef floatRef, Ref.FloatRef floatRef2, Ref.IntRef intRef, BlindSpotFloatingWindowView blindSpotFloatingWindowView, Ref.IntRef intRef2, Ref.BooleanRef booleanRef, int i, View view, MotionEvent motionEvent) {
         int actionMasked = motionEvent.getActionMasked();
         if (actionMasked == 0) {
@@ -760,8 +743,6 @@ public final class BlindSpotFloatingWindowView extends FrameLayout {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     public static final boolean installResizeHandler$lambda$27(Ref.FloatRef floatRef, Ref.FloatRef floatRef2, Ref.ObjectRef objectRef, BlindSpotFloatingWindowView blindSpotFloatingWindowView, BlindSpotResizeGripView blindSpotResizeGripView, View view, MotionEvent motionEvent) throws NoWhenBranchMatchedException {
         int actionMasked = motionEvent.getActionMasked();
         TextView textView = null;
@@ -908,7 +889,6 @@ public final class BlindSpotFloatingWindowView extends FrameLayout {
         return textView;
     }
 
-    /* JADX INFO: compiled from: BlindSpotFloatingWindowView.kt */
     @Metadata(d1 = {"\u0000\u0012\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\t\n\u0000\b\u0082\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003R\u000e\u0010\u0004\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000¨\u0006\u0006"}, d2 = {"Lcom/zcplay/ext/blindspot/BlindSpotFloatingWindowView$Companion;", "", "<init>", "()V", "CHROME_AUTO_HIDE_MS", "", BlindSpotExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static final class Companion {
         public /* synthetic */ Companion(DefaultConstructorMarker defaultConstructorMarker) {

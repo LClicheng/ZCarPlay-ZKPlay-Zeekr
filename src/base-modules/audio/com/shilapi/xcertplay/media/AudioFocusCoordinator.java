@@ -26,7 +26,6 @@ import kotlin.jvm.internal.DefaultConstructorMarker;
 import kotlin.jvm.internal.Intrinsics;
 import kotlin.ranges.RangesKt;
 
-/* JADX INFO: compiled from: AudioFocusCoordinator.kt */
 @Metadata(d1 = {"\u0000|\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\u0010\u000e\n\u0002\u0010\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0007\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0007\n\u0002\b\u0004\n\u0002\u0010\t\n\u0000\n\u0002\u0018\u0002\n\u0002\b\b\n\u0002\u0010\b\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0002\b\u0012\b\u0000\u0018\u0000 G2\u00020\u0001:\u0002FGB\u0092\u0001\u0012\b\u0010\u0002\u001a\u0004\u0018\u00010\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\b\b\u0002\u0010\u0006\u001a\u00020\u0005\u0012\u0014\b\u0002\u0010\u0007\u001a\u000e\u0012\u0004\u0012\u00020\t\u0012\u0004\u0012\u00020\n0\b\u0012\b\b\u0002\u0010\u000b\u001a\u00020\u0005\u0012M\b\u0002\u0010\f\u001aG\u0012\u0013\u0012\u00110\u0005¢\u0006\f\b\u000e\u0012\b\b\u000f\u0012\u0004\b\b(\u0010\u0012\u0013\u0012\u00110\u0005¢\u0006\f\b\u000e\u0012\b\b\u000f\u0012\u0004\b\b(\u0011\u0012\u0013\u0012\u00110\u0005¢\u0006\f\b\u000e\u0012\b\b\u000f\u0012\u0004\b\b(\u0012\u0012\u0004\u0012\u00020\n0\r¢\u0006\u0004\b\u0013\u0010\u0014J\u0010\u0010,\u001a\u00020'2\u0006\u0010-\u001a\u00020%H\u0002J\u0018\u0010.\u001a\u00020\n2\u0006\u0010/\u001a\u0002002\u0006\u00101\u001a\u00020\tH\u0002J\u001e\u00102\u001a\u00020\n2\u0006\u00103\u001a\u00020\u00182\u0006\u00104\u001a\u00020\u001e2\u0006\u00105\u001a\u000206J\u000e\u00107\u001a\u00020\n2\u0006\u00103\u001a\u00020\u0018J\u000e\u00108\u001a\u00020\n2\u0006\u0010/\u001a\u000200J\u000e\u00109\u001a\u00020\n2\u0006\u0010:\u001a\u000200J\u0017\u0010;\u001a\u0004\u0018\u00010 2\b\u00103\u001a\u0004\u0018\u00010\u0018¢\u0006\u0002\u0010<J\u0006\u0010=\u001a\u00020\u0005J\u0006\u0010>\u001a\u00020\nJ\u0012\u0010?\u001a\u00020\n2\b\b\u0002\u0010\u0011\u001a\u00020\u0005H\u0002J\b\u0010@\u001a\u00020\nH\u0002J\u0010\u0010A\u001a\u00020\n2\u0006\u0010B\u001a\u00020 H\u0002J\u0018\u0010C\u001a\u00020\n2\u0006\u00103\u001a\u00020\u00182\u0006\u0010D\u001a\u00020\u0019H\u0002J\f\u0010E\u001a\u000200*\u00020\u001eH\u0002R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010\u0007\u001a\u000e\u0012\u0004\u0012\u00020\t\u0012\u0004\u0012\u00020\n0\bX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u000b\u001a\u00020\u0005X\u0082\u0004¢\u0006\u0002\n\u0000RS\u0010\f\u001aG\u0012\u0013\u0012\u00110\u0005¢\u0006\f\b\u000e\u0012\b\b\u000f\u0012\u0004\b\b(\u0010\u0012\u0013\u0012\u00110\u0005¢\u0006\f\b\u000e\u0012\b\b\u000f\u0012\u0004\b\b(\u0011\u0012\u0013\u0012\u00110\u0005¢\u0006\f\b\u000e\u0012\b\b\u000f\u0012\u0004\b\b(\u0012\u0012\u0004\u0012\u00020\n0\rX\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\u0015\u001a\u0004\u0018\u00010\u0016X\u0082\u0004¢\u0006\u0002\n\u0000R*\u0010\u0010\u001a\u001e\u0012\u0004\u0012\u00020\u0018\u0012\u0004\u0012\u00020\u00190\u0017j\u000e\u0012\u0004\u0012\u00020\u0018\u0012\u0004\u0012\u00020\u0019`\u001aX\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\u001b\u001a\u0004\u0018\u00010\u001cX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u001d\u001a\u0004\u0018\u00010\u001eX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u001f\u001a\u00020 X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010!\u001a\u00020 X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\"\u001a\u00020\u0005X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010#\u001a\u00020\u0005X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010$\u001a\u00020%X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010&\u001a\u00020'X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010(\u001a\u00020\u0005X\u0082\u000e¢\u0006\u0002\n\u0000R\u0014\u0010)\u001a\u00020'8@X\u0080\u0004¢\u0006\u0006\u001a\u0004\b*\u0010+¨\u0006H"}, d2 = {"Lcom/shilapi/xcertplay/media/AudioFocusCoordinator;", "", "context", "Landroid/content/Context;", "enabled", "", "muteMediaOnTransientLoss", "report", "Lkotlin/Function1;", "", "", "mediaFocusManagedExternally", "onPriorityVoiceChanged", "Lkotlin/Function3;", "Lkotlin/ParameterName;", "name", "active", "mediaSpeechReleased", "mediaAvailable", "<init>", "(Landroid/content/Context;ZZLkotlin/jvm/functions/Function1;ZLkotlin/jvm/functions/Function3;)V", "manager", "Landroid/media/AudioManager;", "Ljava/util/LinkedHashMap;", "Landroid/media/AudioTrack;", "Lcom/shilapi/xcertplay/media/AudioFocusCoordinator$Entry;", "Lkotlin/collections/LinkedHashMap;", "request", "Lcom/shilapi/xcertplay/compat/AudioFocusRequestCompat;", "requestedChannel", "Lcom/shilapi/xcertplay/media/AudioChannel;", "mediaVolume", "", "duckedVolume", "ducking", "closed", "focusGeneration", "", "currentListener", "Landroid/media/AudioManager$OnAudioFocusChangeListener;", "priorityVoiceActive", "listener", "getListener$shared", "()Landroid/media/AudioManager$OnAudioFocusChangeListener;", "listenerFor", "generation", "applyMediaFocusChangeLocked", "change", "", "lease", "acquire", "track", "channel", "attributes", "Landroid/media/AudioAttributes;", "release", "onExternalFocusChange", "setMusicDuckPercent", "percent", "mediaGain", "(Landroid/media/AudioTrack;)Ljava/lang/Float;", "hasPriorityVoice", "close", "publishPriorityVoice", "refreshRequest", "setMediaVolume", "volume", "applyMediaVolume", "entry", "focusPriority", "Entry", "Companion", "shared"}, k = 1, mv = {2, 2, 0}, xi = AudioRenderer.NAVIGATION_AUDIBLE_PEAK_MIN)
 public final class AudioFocusCoordinator {
     private static final Companion Companion = new Companion(null);
@@ -56,7 +55,6 @@ public final class AudioFocusCoordinator {
     private AudioFocusRequestCompat request;
     private AudioChannel requestedChannel;
 
-    /* JADX INFO: compiled from: AudioFocusCoordinator.kt */
     @Metadata(k = 3, mv = {2, 2, 0}, xi = AudioRenderer.NAVIGATION_AUDIBLE_PEAK_MIN)
     public static final /* synthetic */ class WhenMappings {
         public static final /* synthetic */ int[] $EnumSwitchMapping$0;
@@ -83,7 +81,6 @@ public final class AudioFocusCoordinator {
         }
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
     public AudioFocusCoordinator(Context context, boolean z, boolean z2, Function1<? super String, Unit> function1, boolean z3, Function3<? super Boolean, ? super Boolean, ? super Boolean, Unit> function3) {
         Intrinsics.checkNotNullParameter(function1, "report");
         Intrinsics.checkNotNullParameter(function3, "onPriorityVoiceChanged");
@@ -112,18 +109,15 @@ public final class AudioFocusCoordinator {
         } : function3);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit _init_$lambda$0(String str) {
         Intrinsics.checkNotNullParameter(str, "it");
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit _init_$lambda$1(boolean z, boolean z2, boolean z3) {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: compiled from: AudioFocusCoordinator.kt */
     @Metadata(d1 = {"\u00002\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0007\n\u0002\b\u000f\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0000\b\u0082\b\u0018\u00002\u00020\u0001B!\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\b\b\u0002\u0010\u0006\u001a\u00020\u0007¢\u0006\u0004\b\b\u0010\tJ\t\u0010\u0012\u001a\u00020\u0003HÆ\u0003J\t\u0010\u0013\u001a\u00020\u0005HÆ\u0003J\t\u0010\u0014\u001a\u00020\u0007HÆ\u0003J'\u0010\u0015\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u00052\b\b\u0002\u0010\u0006\u001a\u00020\u0007HÆ\u0001J\u0013\u0010\u0016\u001a\u00020\u00172\b\u0010\u0018\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010\u0019\u001a\u00020\u001aHÖ\u0001J\t\u0010\u001b\u001a\u00020\u001cHÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\n\u0010\u000bR\u0011\u0010\u0004\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\f\u0010\rR\u001a\u0010\u0006\u001a\u00020\u0007X\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b\u000e\u0010\u000f\"\u0004\b\u0010\u0010\u0011¨\u0006\u001d"}, d2 = {"Lcom/shilapi/xcertplay/media/AudioFocusCoordinator$Entry;", "", "channel", "Lcom/shilapi/xcertplay/media/AudioChannel;", "attributes", "Landroid/media/AudioAttributes;", "appliedVolume", "", "<init>", "(Lcom/shilapi/xcertplay/media/AudioChannel;Landroid/media/AudioAttributes;F)V", "getChannel", "()Lcom/shilapi/xcertplay/media/AudioChannel;", "getAttributes", "()Landroid/media/AudioAttributes;", "getAppliedVolume", "()F", "setAppliedVolume", "(F)V", "component1", "component2", "component3", "copy", "equals", "", "other", "hashCode", "", "toString", "", "shared"}, k = 1, mv = {2, 2, 0}, xi = AudioRenderer.NAVIGATION_AUDIBLE_PEAK_MIN)
     private static final /* data */ class Entry {
         private float appliedVolume;
@@ -143,17 +137,14 @@ public final class AudioFocusCoordinator {
             return entry.copy(audioChannel, audioAttributes, f);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final AudioChannel getChannel() {
             return this.channel;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final AudioAttributes getAttributes() {
             return this.attributes;
         }
 
-        /* JADX INFO: renamed from: component3, reason: from getter */
         public final float getAppliedVolume() {
             return this.appliedVolume;
         }
@@ -212,7 +203,6 @@ public final class AudioFocusCoordinator {
         }
     }
 
-    /* JADX INFO: renamed from: getListener$shared, reason: from getter */
     public final AudioManager.OnAudioFocusChangeListener getCurrentListener() {
         return this.currentListener;
     }
@@ -226,7 +216,6 @@ public final class AudioFocusCoordinator {
         };
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void listenerFor$lambda$5(AudioFocusCoordinator audioFocusCoordinator, long j, int i) {
         String strName;
         String strName2;
@@ -326,7 +315,6 @@ public final class AudioFocusCoordinator {
         }
     }
 
-    /* JADX WARN: Code duplicated, block: B:12:0x0029  */
     public final synchronized void release(AudioTrack track) {
         boolean z;
         Intrinsics.checkNotNullParameter(track, "track");
@@ -464,7 +452,6 @@ public final class AudioFocusCoordinator {
         }
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     private final void fpSyncReq() throws NoWhenBranchMatchedException {
         Object next;
         int i;
@@ -661,7 +648,6 @@ public final class AudioFocusCoordinator {
         }
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     private final int fpSelPriority(AudioChannel audioChannel) throws NoWhenBranchMatchedException {
         int i = WhenMappings.$EnumSwitchMapping$0[audioChannel.ordinal()];
         if (i == 1) {
@@ -679,7 +665,6 @@ public final class AudioFocusCoordinator {
         throw new NoWhenBranchMatchedException();
     }
 
-    /* JADX INFO: compiled from: AudioFocusCoordinator.kt */
     @Metadata(d1 = {"\u0000\u001a\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\u0007\n\u0002\b\u0002\b\u0082\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003R\u000e\u0010\u0004\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0007X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\u0007X\u0086T¢\u0006\u0002\n\u0000¨\u0006\t"}, d2 = {"Lcom/shilapi/xcertplay/media/AudioFocusCoordinator$Companion;", "", "<init>", "()V", "TAG", "", "FULL_VOLUME", "", "DUCKED_VOLUME", "shared"}, k = 1, mv = {2, 2, 0}, xi = AudioRenderer.NAVIGATION_AUDIBLE_PEAK_MIN)
     private static final class Companion {
         public /* synthetic */ Companion(DefaultConstructorMarker defaultConstructorMarker) {

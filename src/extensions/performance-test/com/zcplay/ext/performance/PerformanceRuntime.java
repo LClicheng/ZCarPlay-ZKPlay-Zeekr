@@ -37,7 +37,6 @@ import kotlin.ranges.RangesKt;
 import org.json.JSONException;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: PerformanceRuntime.kt */
 @Metadata(d1 = {"\u0000¨\u0001\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\n\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0010\u0006\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\u0010\u0002\n\u0002\b\u000b\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0010\b\n\u0002\b\r\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\bÀ\u0002\u0018\u00002\u00020\u0001:\u0001`B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u000e\u00101\u001a\u0002002\u0006\u00102\u001a\u00020\rJ\u0006\u00103\u001a\u000200J\u0016\u00104\u001a\u0002002\u0006\u00105\u001a\u00020\u00112\u0006\u00106\u001a\u00020\u000fJ\u0018\u00107\u001a\u0002002\u0006\u00105\u001a\u00020\u00112\b\u00106\u001a\u0004\u0018\u00010\u000fJ\u0006\u00108\u001a\u00020,J\r\u00109\u001a\u0004\u0018\u00010#¢\u0006\u0002\u0010:J\u000e\u0010;\u001a\u00020<2\u0006\u00106\u001a\u00020\u000fJ\u000e\u0010=\u001a\u00020>2\u0006\u00106\u001a\u00020\u000fJ2\u0010?\u001a\u00020,2\u0006\u00106\u001a\u00020\u000f2\u0006\u0010@\u001a\u00020\u00162\u0006\u0010A\u001a\u00020\u00052\u0012\u0010B\u001a\u000e\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u0002000CJ\u0006\u0010D\u001a\u000200J\u0006\u0010E\u001a\u000200J\u0010\u0010F\u001a\u0002002\b\u0010G\u001a\u0004\u0018\u00010\u0005J\u0018\u0010H\u001a\u0004\u0018\u00010I2\u0006\u00106\u001a\u00020\u000f2\u0006\u0010J\u001a\u00020\u0005J\u000e\u0010K\u001a\u00020\u00052\u0006\u00106\u001a\u00020\u000fJO\u0010L\u001a\u0002002\u0006\u00106\u001a\u00020\u000f2\n\b\u0002\u0010M\u001a\u0004\u0018\u00010,2\n\b\u0002\u0010N\u001a\u0004\u0018\u00010O2\n\b\u0002\u0010P\u001a\u0004\u0018\u00010O2\n\b\u0002\u0010Q\u001a\u0004\u0018\u00010,2\n\b\u0002\u0010R\u001a\u0004\u0018\u00010O¢\u0006\u0002\u0010SJ\u0010\u0010T\u001a\u0002002\u0006\u00106\u001a\u00020\u000fH\u0002J\b\u0010U\u001a\u000200H\u0002J\u0010\u0010V\u001a\u0002002\u0006\u0010W\u001a\u00020\u000fH\u0002J\b\u0010X\u001a\u000200H\u0002J\b\u0010Y\u001a\u000200H\u0002J\b\u0010Z\u001a\u000200H\u0002J\b\u0010[\u001a\u000200H\u0002J\u000e\u0010\\\u001a\u00020]2\u0006\u0010^\u001a\u00020_R\u000e\u0010\u0004\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0007\u001a\u00020\bX\u0082\u0004¢\u0006\u0002\n\u0000R\u0016\u0010\t\u001a\n \u000b*\u0004\u0018\u00010\n0\nX\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\f\u001a\u0004\u0018\u00010\rX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u000e\u001a\u0004\u0018\u00010\u000fX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u0010\u001a\u0004\u0018\u00010\u0011X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u0012\u001a\u0004\u0018\u00010\u0013X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u0014\u001a\u0004\u0018\u00010\u0001X\u0082\u000e¢\u0006\u0002\n\u0000R\"\u0010\u0017\u001a\u0004\u0018\u00010\u00162\b\u0010\u0015\u001a\u0004\u0018\u00010\u0016@BX\u0086\u000e¢\u0006\b\n\u0000\u001a\u0004\b\u0018\u0010\u0019R\"\u0010\u001a\u001a\u0004\u0018\u00010\u00052\b\u0010\u0015\u001a\u0004\u0018\u00010\u0005@BX\u0086\u000e¢\u0006\b\n\u0000\u001a\u0004\b\u001b\u0010\u001cR\"\u0010\u001d\u001a\u0004\u0018\u00010\u00052\b\u0010\u0015\u001a\u0004\u0018\u00010\u0005@BX\u0086\u000e¢\u0006\b\n\u0000\u001a\u0004\b\u001e\u0010\u001cR\u001e\u0010\u001f\u001a\u00020\u00052\u0006\u0010\u0015\u001a\u00020\u0005@BX\u0086\u000e¢\u0006\b\n\u0000\u001a\u0004\b \u0010\u001cRF\u0010$\u001a\u0016\u0012\u0004\u0012\u00020\"\u0012\u0004\u0012\u00020\"\u0012\u0004\u0012\u00020#\u0018\u00010!2\u001a\u0010\u0015\u001a\u0016\u0012\u0004\u0012\u00020\"\u0012\u0004\u0012\u00020\"\u0012\u0004\u0012\u00020#\u0018\u00010!@BX\u0086\u000e¢\u0006\b\n\u0000\u001a\u0004\b%\u0010&R\u0010\u0010'\u001a\u0004\u0018\u00010(X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010)\u001a\u0004\u0018\u00010*X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010+\u001a\u00020,X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010-\u001a\u00020,X\u0082\u000e¢\u0006\u0002\n\u0000R\u0014\u0010.\u001a\b\u0012\u0004\u0012\u0002000/X\u0082\u0004¢\u0006\u0002\n\u0000¨\u0006a"}, d2 = {"Lcom/zcplay/ext/performance/PerformanceRuntime;", "", "<init>", "()V", "ACTION_KEEP_ALIVE", "", "TAG", "ui", "Landroid/os/Handler;", "io", "Ljava/util/concurrent/ExecutorService;", "kotlin.jvm.PlatformType", "host", "Lcom/zcplay/plugin/sdk/PluginRuntimeHost;", "appContext", "Landroid/content/Context;", "attachedScreen", "Lcom/zcplay/ext/performance/Screen;", "session", "Lcom/zcplay/ext/performance/TrackSession;", "activeVehicle", "value", "Lcom/zcplay/ext/performance/Target;", "lastTarget", "getLastTarget", "()Lcom/zcplay/ext/performance/Target;", "lastFullFrame", "getLastFullFrame", "()Ljava/lang/String;", "lastCompactFrame", "getLastCompactFrame", "referenceBest", "getReferenceBest", "Lkotlin/Triple;", "Lcom/zcplay/ext/performance/GateLine;", "", "lastCapturedStage", "getLastCapturedStage", "()Lkotlin/Triple;", "soundEngine", "Lcom/zcplay/ext/performance/EngineSoundPlayer;", "bgSampler", "Lcom/zcplay/ext/performance/BackgroundSoundSampler;", "keepAliveActive", "", "lifecycleRegistered", "lifecycleListener", "Lkotlin/Function0;", "", "attach", "pluginHost", "detach", "attachScreen", "screen", "context", "detachScreen", "isTestActive", "currentSessionHeartbeat", "()Ljava/lang/Double;", "resultsStore", "Lcom/zcplay/ext/performance/Results;", "stageStore", "Lcom/zcplay/ext/performance/CustomStageStore;", "startSession", "target", "referenceBestJson", "onError", "Lkotlin/Function1;", "finishSession", "markStartLine", "abortSession", "reasonMessage", "saveCapturedStage", "Lcom/zcplay/ext/performance/CustomStage;", "name", "soundStateJson", "updateSoundConfig", "enabled", "profile", "", "volume", "bgDriving", "mode", "(Landroid/content/Context;Ljava/lang/Boolean;Ljava/lang/Integer;Ljava/lang/Integer;Ljava/lang/Boolean;Ljava/lang/Integer;)V", "pushSoundState", "onPluginsChanged", "syncSoundAndKeepAlive", "app", "stopBackgroundSampler", "stopSoundEngine", "startKeepAliveService", "stopKeepAliveService", "createServiceDelegate", "Lcom/zcplay/shell/api/ServiceDelegate;", "service", "Landroid/app/Service;", "PerformanceKeepAliveDelegate", "ext-performance"}, k = SoundProfile.ELECTRIC, mv = {SoundProfile.V8, SoundProfile.V8, SoundProfile.FLAT6}, xi = 48)
 public final class PerformanceRuntime {
     public static final String ACTION_KEEP_ALIVE = "com.zcplay.ext.performance.KEEP_ALIVE";
@@ -73,7 +72,6 @@ public final class PerformanceRuntime {
     private PerformanceRuntime() {
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Thread io$lambda$1(Runnable runnable) {
         Thread thread = new Thread(runnable, "zkperf-runtime-io");
         thread.setDaemon(true);
@@ -100,7 +98,6 @@ public final class PerformanceRuntime {
         return lastCapturedStage;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit lifecycleListener$lambda$3() {
         ui.post(new Runnable() { // from class: com.zcplay.ext.performance.PerformanceRuntime$$ExternalSyntheticLambda0
             @Override // java.lang.Runnable
@@ -111,7 +108,6 @@ public final class PerformanceRuntime {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void lifecycleListener$lambda$3$lambda$2() throws JSONException {
         INSTANCE.fpOpOnPluginsChanged();
     }
@@ -132,7 +128,6 @@ public final class PerformanceRuntime {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void attach$lambda$4() {
         Context context = appContext;
         if (context == null) {
@@ -334,7 +329,6 @@ public final class PerformanceRuntime {
         return true;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit startSession$lambda$7(Ref.ObjectRef objectRef, DriveSnapshot driveSnapshot) {
         TrackSession trackSession;
         EngineSoundPlayer engineSoundPlayer;
@@ -352,7 +346,6 @@ public final class PerformanceRuntime {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final EngineSoundPlayer startSession$lambda$9(Ref.ObjectRef objectRef) {
         TrackSession trackSession;
         EngineSoundPlayer engineSoundPlayer = soundEngine;
@@ -369,7 +362,6 @@ public final class PerformanceRuntime {
         return null;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit startSession$lambda$16(final Ref.ObjectRef objectRef, final VehicleTelemetryController vehicleTelemetryController, final Context context, final Results results, final String str, final boolean z) {
         Intrinsics.checkNotNullParameter(str, "frame");
         ui.post(new Runnable() { // from class: com.zcplay.ext.performance.PerformanceRuntime$$ExternalSyntheticLambda10
@@ -381,7 +373,6 @@ public final class PerformanceRuntime {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void startSession$lambda$16$lambda$15(Ref.ObjectRef objectRef, final String str, boolean z, VehicleTelemetryController vehicleTelemetryController, Context context, final Results results) {
         TrackSession trackSession;
         TrackSession trackSession2;
@@ -467,7 +458,6 @@ public final class PerformanceRuntime {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void startSession$lambda$16$lambda$15$lambda$14(Results results, String str) {
         Object obj;
         try {
@@ -488,7 +478,6 @@ public final class PerformanceRuntime {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void startSession$lambda$16$lambda$15$lambda$14$lambda$13$lambda$12() {
         Screen screen = attachedScreen;
         if (screen != null) {
@@ -722,19 +711,16 @@ public final class PerformanceRuntime {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit syncSoundAndKeepAlive$lambda$22(Context context, String str) throws JSONException {
         Intrinsics.checkNotNullParameter(str, "it");
         INSTANCE.fpOfferSoundPhase(context);
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean syncSoundAndKeepAlive$lambda$24(Context context) {
         return PerformancePrefs.INSTANCE.fpPullFractionalPedals(context);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit syncSoundAndKeepAlive$lambda$25(EngineSoundPlayer engineSoundPlayer, long j, Double d, Double d2) {
         if (session == null && soundEngine == engineSoundPlayer) {
             engineSoundPlayer.fpPatchPedals(j, d, d2);
@@ -742,7 +728,6 @@ public final class PerformanceRuntime {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit syncSoundAndKeepAlive$lambda$26(EngineSoundPlayer engineSoundPlayer, DriveSnapshot driveSnapshot) {
         Intrinsics.checkNotNullParameter(driveSnapshot, "it");
         if (session == null && soundEngine == engineSoundPlayer) {
@@ -829,7 +814,6 @@ public final class PerformanceRuntime {
         return new PerformanceKeepAliveDelegate(service);
     }
 
-    /* JADX INFO: compiled from: PerformanceRuntime.kt */
     @Metadata(d1 = {"\u0000(\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\b\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u0002\n\u0002\b\u0003\b\u0002\u0018\u0000 \u000f2\u00020\u0001:\u0001\u000fB\u000f\u0012\u0006\u0010\u0002\u001a\u00020\u0003¢\u0006\u0004\b\u0004\u0010\u0005J\"\u0010\u0006\u001a\u00020\u00072\b\u0010\b\u001a\u0004\u0018\u00010\t2\u0006\u0010\n\u001a\u00020\u00072\u0006\u0010\u000b\u001a\u00020\u0007H\u0016J\b\u0010\f\u001a\u00020\rH\u0016J\b\u0010\u000e\u001a\u00020\rH\u0002R\u000e\u0010\u0002\u001a\u00020\u0003X\u0082\u0004¢\u0006\u0002\n\u0000¨\u0006\u0010"}, d2 = {"Lcom/zcplay/ext/performance/PerformanceRuntime$PerformanceKeepAliveDelegate;", "Lcom/zcplay/shell/api/ServiceDelegate;", "service", "Landroid/app/Service;", "<init>", "(Landroid/app/Service;)V", "onStartCommand", "", "intent", "Landroid/content/Intent;", "flags", "startId", "onDestroy", "", "promoteForeground", "Companion", "ext-performance"}, k = SoundProfile.ELECTRIC, mv = {SoundProfile.V8, SoundProfile.V8, SoundProfile.FLAT6}, xi = 48)
     private static final class PerformanceKeepAliveDelegate implements ServiceDelegate {
         private static final String CHANNEL_ID = "zcplay_performance_fg";
@@ -867,7 +851,6 @@ public final class PerformanceRuntime {
             PerformanceRuntime.keepAliveActive = false;
         }
 
-        /* JADX WARN: Code duplicated, block: B:23:0x0063  */
         private final void promoteForeground() {
             Object obj;
             int iIntValue;

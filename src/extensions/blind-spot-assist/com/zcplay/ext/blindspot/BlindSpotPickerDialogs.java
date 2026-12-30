@@ -47,12 +47,10 @@ import kotlin.math.MathKt;
 import kotlin.ranges.RangesKt;
 import kotlin.text.StringsKt;
 
-/* JADX INFO: compiled from: BlindSpotPickerDialogs.kt */
 @Metadata(d1 = {"\u0000\u0088\u0001\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010 \n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0010\b\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\"\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0017\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\bÀ\u0002\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J,\u0010\u0004\u001a\u00020\u00052\u0006\u0010\u0006\u001a\u00020\u00072\u0006\u0010\b\u001a\u00020\u00052\f\u0010\t\u001a\b\u0012\u0004\u0012\u00020\u000b0\n2\u0006\u0010\f\u001a\u00020\rJ,\u0010\u000e\u001a\u00020\u00052\u0006\u0010\u0006\u001a\u00020\u00072\u0006\u0010\u000f\u001a\u00020\u00102\f\u0010\u0011\u001a\b\u0012\u0004\u0012\u00020\u00120\n2\u0006\u0010\f\u001a\u00020\rJJ\u0010\u0013\u001a\u00020\u00142\u0006\u0010\u0015\u001a\u00020\u00162\u0006\u0010\u0017\u001a\u00020\u00052\u0006\u0010\u0018\u001a\u00020\u00052\u0006\u0010\u0019\u001a\u00020\u00052\u0012\u0010\u001a\u001a\u000e\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u00140\u001b2\u000e\b\u0002\u0010\u001c\u001a\b\u0012\u0004\u0012\u00020\u00140\u001dJ\u0089\u0001\u0010\u001e\u001a\u00020\u00142\u0006\u0010\u0015\u001a\u00020\u00162\u0006\u0010\u0017\u001a\u00020\u00052\f\u0010\u001f\u001a\b\u0012\u0004\u0012\u00020\u00100 2S\u0010\u001a\u001aO\u0012\u0019\u0012\u0017\u0012\u0004\u0012\u00020\u00100 ¢\u0006\f\b\"\u0012\b\b#\u0012\u0004\b\b($\u0012\u0015\u0012\u0013\u0018\u00010\r¢\u0006\f\b\"\u0012\b\b#\u0012\u0004\b\b(%\u0012\u0013\u0012\u00110\r¢\u0006\f\b\"\u0012\b\b#\u0012\u0004\b\b(&\u0012\u0004\u0012\u00020\u00140!2\u000e\b\u0002\u0010\u001c\u001a\b\u0012\u0004\u0012\u00020\u00140\u001dJ^\u0010'\u001a\u0016\u0012\u0004\u0012\u00020)\u0012\u0006\u0012\u0004\u0018\u00010*\u0012\u0004\u0012\u00020*0(2\u0006\u0010\u0015\u001a\u00020\u00162\u0006\u0010+\u001a\u00020,2\u0006\u0010-\u001a\u00020\r2\u0006\u0010\u0017\u001a\u00020\u00052\u0006\u0010.\u001a\u00020\u00052\b\u0010/\u001a\u0004\u0018\u00010\u00052\u000e\u00100\u001a\n\u0012\u0004\u0012\u00020\u0014\u0018\u00010\u001dH\u0002J\u008a\u0001\u00101\u001a\u00020)2\u0006\u0010\u0015\u001a\u00020\u00162\u0006\u0010+\u001a\u00020,2\u0006\u0010-\u001a\u00020\r2\u0006\u00102\u001a\u00020\r2\b\b\u0002\u0010&\u001a\u00020\r2\u0006\u00103\u001a\u00020\u00052\b\u00104\u001a\u0004\u0018\u00010\u00052\u0006\u00105\u001a\u00020\r2\u0006\u00106\u001a\u00020\u00052\u0006\u00107\u001a\u00020\u00052\u0006\u00108\u001a\u00020\r2\u0006\u0010\f\u001a\u00020\r2\f\u00109\u001a\b\u0012\u0004\u0012\u00020\u00140\u001d2\u000e\u0010:\u001a\n\u0012\u0004\u0012\u00020\u0014\u0018\u00010\u001dH\u0002J<\u0010;\u001a\u00020\u00142\u0006\u0010\u0015\u001a\u00020\u00162\u0006\u0010<\u001a\u00020\u00052\u0006\u0010=\u001a\u00020\u00052\u0006\u0010\f\u001a\u00020\r2\u0012\u0010>\u001a\u000e\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u00140\u001bH\u0002J:\u0010?\u001a\u00020*2\u0006\u0010\u0015\u001a\u00020\u00162\u0006\u0010+\u001a\u00020,2\u0006\u0010-\u001a\u00020\r2\u0006\u0010@\u001a\u00020\u00052\u0006\u0010A\u001a\u00020\r2\b\b\u0002\u0010B\u001a\u00020\rH\u0002J(\u0010C\u001a\u00020D2\u0006\u0010\u0015\u001a\u00020\u00162\u0006\u0010E\u001a\u00020F2\u0006\u0010G\u001a\u00020\u00102\u0006\u0010H\u001a\u00020\u0010H\u0002¨\u0006I"}, d2 = {"Lcom/zcplay/ext/blindspot/BlindSpotPickerDialogs;", "", "<init>", "()V", "formatCameraBadge", "", "context", "Landroid/content/Context;", "cameraId", "cameras", "", "Lcom/zcplay/ext/blindspot/BlindSpotCameraOption;", "zh", "", "formatDisplayBadge", "displayId", "", "displays", "Lcom/zcplay/ext/blindspot/BlindSpotDisplayOption;", "showCameraPicker", "", "activity", "Landroid/app/Activity;", "title", "currentCameraId", "otherSideCameraId", "onSelected", "Lkotlin/Function1;", "onNoteChanged", "Lkotlin/Function0;", "showDisplayPicker", "currentDisplayIds", "", "Lkotlin/Function3;", "Lkotlin/ParameterName;", "name", "displayIds", "hudFollowTurn", "multiple", "buildHeader", "Lkotlin/Triple;", "Landroid/widget/LinearLayout;", "Landroid/widget/TextView;", "ui", "Lcom/zcplay/ext/blindspot/BlindSpotUiScaler;", "night", "subtitle", "actionLabel", "onActionClick", "buildPickerRow", "selected", "primaryText", "tagText", "tagWarning", "subText", "noteText", "showNoteButton", "onSelect", "onEditNote", "showNoteEditorDialog", "targetLabel", "initialNote", "onSave", "makeActionPill", "label", "primary", "small", "createGlassModalDialog", "Landroid/app/Dialog;", "contentView", "Landroid/view/View;", "screenW", "screenH", BlindSpotExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class BlindSpotPickerDialogs {
     public static final BlindSpotPickerDialogs INSTANCE = new BlindSpotPickerDialogs();
 
-    /* JADX INFO: compiled from: BlindSpotPickerDialogs.kt */
     @Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
     public static final /* synthetic */ class WhenMappings {
         public static final /* synthetic */ int[] $EnumSwitchMapping$0;
@@ -82,112 +80,10 @@ public final class BlindSpotPickerDialogs {
     private BlindSpotPickerDialogs() {
     }
 
-    /*  JADX ERROR: ConcurrentModificationException in pass: ConstructorVisitor
-        java.util.ConcurrentModificationException
-        	at java.base/java.util.ArrayList$Itr.checkForComodification(ArrayList.java:1104)
-        	at java.base/java.util.ArrayList$Itr.next(ArrayList.java:1058)
-        	at jadx.core.dex.visitors.ConstructorVisitor.insertPhiInsn(ConstructorVisitor.java:139)
-        	at jadx.core.dex.visitors.ConstructorVisitor.processInvoke(ConstructorVisitor.java:91)
-        	at jadx.core.dex.visitors.ConstructorVisitor.replaceInvoke(ConstructorVisitor.java:56)
-        	at jadx.core.dex.visitors.ConstructorVisitor.visit(ConstructorVisitor.java:42)
-        */
     public final java.lang.String fpShapeLensPill(
-    /*  JADX ERROR: ConcurrentModificationException in pass: ConstructorVisitor
-        java.util.ConcurrentModificationException
-        	at java.base/java.util.ArrayList$Itr.checkForComodification(ArrayList.java:1104)
-        	at java.base/java.util.ArrayList$Itr.next(ArrayList.java:1058)
-        	at jadx.core.dex.visitors.ConstructorVisitor.insertPhiInsn(ConstructorVisitor.java:139)
-        	at jadx.core.dex.visitors.ConstructorVisitor.processInvoke(ConstructorVisitor.java:91)
-        	at jadx.core.dex.visitors.ConstructorVisitor.replaceInvoke(ConstructorVisitor.java:56)
-        */
-    /*  JADX ERROR: Method generation error
-        jadx.core.utils.exceptions.JadxRuntimeException: Code variable not set in r3v0 ??
-        	at jadx.core.dex.instructions.args.SSAVar.getCodeVar(SSAVar.java:236)
-        	at jadx.core.codegen.MethodGen.addMethodArguments(MethodGen.java:215)
-        	at jadx.core.codegen.MethodGen.addDefinition(MethodGen.java:150)
-        	at jadx.core.codegen.ClassGen.addMethodCode(ClassGen.java:415)
-        	at jadx.core.codegen.ClassGen.addMethod(ClassGen.java:345)
-        	at jadx.core.codegen.ClassGen.lambda$addInnerClsAndMethods$2(ClassGen.java:299)
-        	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:186)
-        	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
-        	at java.base/java.util.stream.SortedOps$RefSortingSink.end(SortedOps.java:395)
-        	at java.base/java.util.stream.Sink$ChainedReference.end(Sink.java:261)
-        	at java.base/java.util.stream.ReferencePipeline$7$1FlatMap.end(ReferencePipeline.java:284)
-        	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:571)
-        	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:560)
-        	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:153)
-        	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:176)
-        	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:265)
-        	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:632)
-        	at jadx.core.codegen.ClassGen.addInnerClsAndMethods(ClassGen.java:295)
-        	at jadx.core.codegen.ClassGen.addClassBody(ClassGen.java:284)
-        	at jadx.core.codegen.ClassGen.addClassBody(ClassGen.java:268)
-        	at jadx.core.codegen.ClassGen.addClassCode(ClassGen.java:160)
-        	at jadx.core.codegen.ClassGen.makeClass(ClassGen.java:104)
-        	at jadx.core.codegen.CodeGen.wrapCodeGen(CodeGen.java:45)
-        	at jadx.core.codegen.CodeGen.generateJavaCode(CodeGen.java:34)
-        	at jadx.core.codegen.CodeGen.generate(CodeGen.java:22)
-        	at jadx.core.ProcessClass.process(ProcessClass.java:89)
-        	at jadx.core.ProcessClass.generateCode(ProcessClass.java:127)
-        	at jadx.core.dex.nodes.ClassNode.generateClassCode(ClassNode.java:405)
-        	at jadx.core.dex.nodes.ClassNode.decompile(ClassNode.java:393)
-        	at jadx.core.dex.nodes.ClassNode.getCode(ClassNode.java:343)
-        */
 
-    /*  JADX ERROR: ConcurrentModificationException in pass: ConstructorVisitor
-        java.util.ConcurrentModificationException
-        	at java.base/java.util.ArrayList$Itr.checkForComodification(ArrayList.java:1104)
-        	at java.base/java.util.ArrayList$Itr.next(ArrayList.java:1058)
-        	at jadx.core.dex.visitors.ConstructorVisitor.insertPhiInsn(ConstructorVisitor.java:139)
-        	at jadx.core.dex.visitors.ConstructorVisitor.processInvoke(ConstructorVisitor.java:91)
-        	at jadx.core.dex.visitors.ConstructorVisitor.replaceInvoke(ConstructorVisitor.java:56)
-        	at jadx.core.dex.visitors.ConstructorVisitor.visit(ConstructorVisitor.java:42)
-        */
     public final java.lang.String fpShapePanelPill(
-    /*  JADX ERROR: ConcurrentModificationException in pass: ConstructorVisitor
-        java.util.ConcurrentModificationException
-        	at java.base/java.util.ArrayList$Itr.checkForComodification(ArrayList.java:1104)
-        	at java.base/java.util.ArrayList$Itr.next(ArrayList.java:1058)
-        	at jadx.core.dex.visitors.ConstructorVisitor.insertPhiInsn(ConstructorVisitor.java:139)
-        	at jadx.core.dex.visitors.ConstructorVisitor.processInvoke(ConstructorVisitor.java:91)
-        	at jadx.core.dex.visitors.ConstructorVisitor.replaceInvoke(ConstructorVisitor.java:56)
-        */
-    /*  JADX ERROR: Method generation error
-        jadx.core.utils.exceptions.JadxRuntimeException: Code variable not set in r5v0 ??
-        	at jadx.core.dex.instructions.args.SSAVar.getCodeVar(SSAVar.java:236)
-        	at jadx.core.codegen.MethodGen.addMethodArguments(MethodGen.java:215)
-        	at jadx.core.codegen.MethodGen.addDefinition(MethodGen.java:150)
-        	at jadx.core.codegen.ClassGen.addMethodCode(ClassGen.java:415)
-        	at jadx.core.codegen.ClassGen.addMethod(ClassGen.java:345)
-        	at jadx.core.codegen.ClassGen.lambda$addInnerClsAndMethods$2(ClassGen.java:299)
-        	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:186)
-        	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
-        	at java.base/java.util.stream.SortedOps$RefSortingSink.end(SortedOps.java:395)
-        	at java.base/java.util.stream.Sink$ChainedReference.end(Sink.java:261)
-        	at java.base/java.util.stream.ReferencePipeline$7$1FlatMap.end(ReferencePipeline.java:284)
-        	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:571)
-        	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:560)
-        	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:153)
-        	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:176)
-        	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:265)
-        	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:632)
-        	at jadx.core.codegen.ClassGen.addInnerClsAndMethods(ClassGen.java:295)
-        	at jadx.core.codegen.ClassGen.addClassBody(ClassGen.java:284)
-        	at jadx.core.codegen.ClassGen.addClassBody(ClassGen.java:268)
-        	at jadx.core.codegen.ClassGen.addClassCode(ClassGen.java:160)
-        	at jadx.core.codegen.ClassGen.makeClass(ClassGen.java:104)
-        	at jadx.core.codegen.CodeGen.wrapCodeGen(CodeGen.java:45)
-        	at jadx.core.codegen.CodeGen.generateJavaCode(CodeGen.java:34)
-        	at jadx.core.codegen.CodeGen.generate(CodeGen.java:22)
-        	at jadx.core.ProcessClass.process(ProcessClass.java:89)
-        	at jadx.core.ProcessClass.generateCode(ProcessClass.java:127)
-        	at jadx.core.dex.nodes.ClassNode.generateClassCode(ClassNode.java:405)
-        	at jadx.core.dex.nodes.ClassNode.decompile(ClassNode.java:393)
-        	at jadx.core.dex.nodes.ClassNode.getCode(ClassNode.java:343)
-        */
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
-    /* JADX WARN: Multi-variable type inference failed */
     public static /* synthetic */ void showCameraPicker$default(BlindSpotPickerDialogs blindSpotPickerDialogs, Activity activity, String str, String str2, String str3, Function1 function1, Function0 function0, int i, Object obj) throws NoWhenBranchMatchedException {
         if ((i & 32) != 0) {
             function0 = new Function0() { // from class: com.zcplay.ext.blindspot.BlindSpotPickerDialogs$$ExternalSyntheticLambda0
@@ -199,7 +95,6 @@ public final class BlindSpotPickerDialogs {
         blindSpotPickerDialogs.fpPresentLensPicker(activity, str, str2, str3, function1, function0);
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     public final void fpPresentLensPicker(final Activity activity, String str, String str2, final String str3, final Function1<? super String, Unit> function1, final Function0<Unit> function0) throws NoWhenBranchMatchedException {
         String str4;
         Ref.ObjectRef objectRef;
@@ -273,7 +168,6 @@ public final class BlindSpotPickerDialogs {
         TextView textView = (TextView) tripleFpComposeTop.getSecond();
         if (textView != null) {
             View.OnClickListener onClickListener = new View.OnClickListener() { // from class: com.zcplay.ext.blindspot.BlindSpotPickerDialogs$$ExternalSyntheticLambda5
-                /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
                 @Override // android.view.View.OnClickListener
                 public final void onClick(View view2) throws NoWhenBranchMatchedException {
                     BlindSpotPickerDialogs.showCameraPicker$lambda$21(objectRef3, activity, linearLayout2, strFpPullFlipSavedLensUid, str3, booleanRef2, blindSpotUiScaler2, zIsNight, objectRef4, zFpSideZoneChinese, function0, view2);
@@ -313,7 +207,6 @@ public final class BlindSpotPickerDialogs {
         dialogFpSpawnGlassModalModal.show();
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     private static final void showCameraPicker$rebuildCameraRows(final LinearLayout linearLayout, final Ref.ObjectRef<List<BlindSpotCameraOption>> objectRef, final String str, final String str2, final Ref.BooleanRef booleanRef, final Activity activity, final BlindSpotUiScaler blindSpotUiScaler, final boolean z, final Ref.ObjectRef<String> objectRef2, final boolean z2, final Function0<Unit> function0) throws NoWhenBranchMatchedException {
         boolean z3;
         String str3;
@@ -391,7 +284,6 @@ public final class BlindSpotPickerDialogs {
         textView.setFocusable(true);
         final boolean z5 = z4;
         View.OnClickListener onClickListener = new View.OnClickListener() { // from class: com.zcplay.ext.blindspot.BlindSpotPickerDialogs$$ExternalSyntheticLambda3
-            /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
             @Override // android.view.View.OnClickListener
             public final void onClick(View view) throws NoWhenBranchMatchedException {
                 BlindSpotPickerDialogs.showCameraPicker$rebuildCameraRows$lambda$20$lambda$19(booleanRef, z5, linearLayout4, objectRef, str, str2, activity, blindSpotUiScaler, z, objectRef2, z2, function0, view);
@@ -419,15 +311,12 @@ public final class BlindSpotPickerDialogs {
         linearLayout.addView(view, layoutParams);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     public static final Unit showCameraPicker$rebuildCameraRows$lambda$15(Ref.ObjectRef objectRef, LinearLayout linearLayout, Ref.ObjectRef objectRef2, String str, String str2, Ref.BooleanRef booleanRef, Activity activity, BlindSpotUiScaler blindSpotUiScaler, boolean z, boolean z2, Function0 function0) throws NoWhenBranchMatchedException {
         objectRef.element = "";
         showCameraPicker$rebuildCameraRows(linearLayout, objectRef2, str, str2, booleanRef, activity, blindSpotUiScaler, z, objectRef, z2, function0);
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     private static final void showCameraPicker$rebuildCameraRows$addCameraRow(final Activity activity, final String str, final String str2, final boolean z, final LinearLayout linearLayout, final BlindSpotUiScaler blindSpotUiScaler, final boolean z2, final Ref.ObjectRef<String> objectRef, final Ref.ObjectRef<List<BlindSpotCameraOption>> objectRef2, final Ref.BooleanRef booleanRef, final Function0<Unit> function0, final BlindSpotCameraOption blindSpotCameraOption) throws NoWhenBranchMatchedException {
         String str3;
         Pair pair;
@@ -502,15 +391,12 @@ public final class BlindSpotPickerDialogs {
         }, 16, null), new LinearLayout.LayoutParams(-1, -2));
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     public static final Unit showCameraPicker$rebuildCameraRows$addCameraRow$lambda$16(Ref.ObjectRef objectRef, BlindSpotCameraOption blindSpotCameraOption, LinearLayout linearLayout, Ref.ObjectRef objectRef2, String str, String str2, Ref.BooleanRef booleanRef, Activity activity, BlindSpotUiScaler blindSpotUiScaler, boolean z, boolean z2, Function0 function0) throws NoWhenBranchMatchedException {
         objectRef.element = blindSpotCameraOption.getId();
         showCameraPicker$rebuildCameraRows(linearLayout, objectRef2, str, str2, booleanRef, activity, blindSpotUiScaler, z, objectRef, z2, function0);
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit showCameraPicker$rebuildCameraRows$addCameraRow$lambda$18(final Activity activity, String str, final BlindSpotCameraOption blindSpotCameraOption, final boolean z, final Function0 function0, final LinearLayout linearLayout, final Ref.ObjectRef objectRef, final String str2, final String str3, final Ref.BooleanRef booleanRef, final BlindSpotUiScaler blindSpotUiScaler, final boolean z2, final Ref.ObjectRef objectRef2) {
         INSTANCE.fpPresentNoteEditorModal(activity, str, BlindSpotPrefs.INSTANCE.fpPullLensNote(activity, blindSpotCameraOption.getId()), z, new Function1() { // from class: com.zcplay.ext.blindspot.BlindSpotPickerDialogs$$ExternalSyntheticLambda23
             public final Object invoke(Object obj) {
@@ -520,8 +406,6 @@ public final class BlindSpotPickerDialogs {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     public static final Unit showCameraPicker$rebuildCameraRows$addCameraRow$lambda$18$lambda$17(Activity activity, BlindSpotCameraOption blindSpotCameraOption, Function0 function0, LinearLayout linearLayout, Ref.ObjectRef objectRef, String str, String str2, Ref.BooleanRef booleanRef, BlindSpotUiScaler blindSpotUiScaler, boolean z, Ref.ObjectRef objectRef2, boolean z2, String str3) throws NoWhenBranchMatchedException {
         Intrinsics.checkNotNullParameter(str3, "newNote");
         BlindSpotPrefs.INSTANCE.fpStoreLensNote(activity, blindSpotCameraOption.getId(), str3);
@@ -530,21 +414,16 @@ public final class BlindSpotPickerDialogs {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     public static final void showCameraPicker$rebuildCameraRows$lambda$20$lambda$19(Ref.BooleanRef booleanRef, boolean z, LinearLayout linearLayout, Ref.ObjectRef objectRef, String str, String str2, Activity activity, BlindSpotUiScaler blindSpotUiScaler, boolean z2, Ref.ObjectRef objectRef2, boolean z3, Function0 function0, View view) throws NoWhenBranchMatchedException {
         booleanRef.element = !z;
         showCameraPicker$rebuildCameraRows(linearLayout, objectRef, str, str2, booleanRef, activity, blindSpotUiScaler, z2, objectRef2, z3, function0);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     public static final void showCameraPicker$lambda$21(Ref.ObjectRef objectRef, Activity activity, LinearLayout linearLayout, String str, String str2, Ref.BooleanRef booleanRef, BlindSpotUiScaler blindSpotUiScaler, boolean z, Ref.ObjectRef objectRef2, boolean z2, Function0 function0, View view) throws NoWhenBranchMatchedException {
         objectRef.element = BlindSpotDeviceScanner.INSTANCE.listCameras(activity, true);
         showCameraPicker$rebuildCameraRows(linearLayout, objectRef, str, str2, booleanRef, activity, blindSpotUiScaler, z, objectRef2, z2, function0);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void showCameraPicker$lambda$24(final Ref.ObjectRef objectRef, String str, Activity activity, boolean z, final Function1 function1, final Dialog dialog, View view) {
         String str2;
         if (((CharSequence) objectRef.element).length() > 0 && str.length() > 0 && Intrinsics.areEqual(objectRef.element, str)) {
@@ -566,13 +445,11 @@ public final class BlindSpotPickerDialogs {
         dialog.dismiss();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void showCameraPicker$lambda$24$lambda$23(Function1 function1, Ref.ObjectRef objectRef, Dialog dialog, DialogInterface dialogInterface, int i) {
         function1.invoke(objectRef.element);
         dialog.dismiss();
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
     public static /* synthetic */ void showDisplayPicker$default(BlindSpotPickerDialogs blindSpotPickerDialogs, Activity activity, String str, Set set, Function3 function3, Function0 function0, int i, Object obj) {
         if ((i & 16) != 0) {
             function0 = new Function0() { // from class: com.zcplay.ext.blindspot.BlindSpotPickerDialogs$$ExternalSyntheticLambda22
@@ -878,14 +755,12 @@ public final class BlindSpotPickerDialogs {
         linearLayout.addView(view, layoutParams);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit showDisplayPicker$rebuildDisplayRows$lambda$39(Ref.BooleanRef booleanRef, Set set, Ref.ObjectRef objectRef, Ref.IntRef intRef, LinearLayout linearLayout, Ref.BooleanRef booleanRef2, TextView textView, boolean z, Triple triple, Activity activity, BlindSpotUiScaler blindSpotUiScaler, boolean z2, Ref.ObjectRef objectRef2, Function0 function0, Ref.BooleanRef booleanRef3) {
         showDisplayPicker$toggle(booleanRef, set, objectRef, intRef, 0);
         showDisplayPicker$rebuildDisplayRows(linearLayout, booleanRef2, textView, set, booleanRef, z, triple, activity, blindSpotUiScaler, z2, objectRef2, function0, objectRef, intRef, booleanRef3);
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit showDisplayPicker$rebuildDisplayRows$lambda$41(final Activity activity, final boolean z, final Function0 function0, final LinearLayout linearLayout, final Ref.BooleanRef booleanRef, final TextView textView, final Set set, final Ref.BooleanRef booleanRef2, final Triple triple, final BlindSpotUiScaler blindSpotUiScaler, final boolean z2, final Ref.ObjectRef objectRef, final Ref.ObjectRef objectRef2, final Ref.IntRef intRef, final Ref.BooleanRef booleanRef3) {
         INSTANCE.fpPresentNoteEditorModal(activity, z ? "车机主屏" : "Main Screen", BlindSpotPrefs.INSTANCE.fpPullPanelNote(activity, 0), z, new Function1() { // from class: com.zcplay.ext.blindspot.BlindSpotPickerDialogs$$ExternalSyntheticLambda26
             public final Object invoke(Object obj) {
@@ -895,7 +770,6 @@ public final class BlindSpotPickerDialogs {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit showDisplayPicker$rebuildDisplayRows$lambda$41$lambda$40(Activity activity, Function0 function0, LinearLayout linearLayout, Ref.BooleanRef booleanRef, TextView textView, Set set, Ref.BooleanRef booleanRef2, boolean z, Triple triple, BlindSpotUiScaler blindSpotUiScaler, boolean z2, Ref.ObjectRef objectRef, Ref.ObjectRef objectRef2, Ref.IntRef intRef, Ref.BooleanRef booleanRef3, String str) {
         Intrinsics.checkNotNullParameter(str, "newNote");
         BlindSpotPrefs.INSTANCE.fpStorePanelNote(activity, 0, str);
@@ -945,7 +819,6 @@ public final class BlindSpotPickerDialogs {
         linearLayout.addView(textViewFpCraftOpPill, layoutParams);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void showDisplayPicker$rebuildDisplayRows$addHudPositionOptions$addMode$lambda$44(Ref.BooleanRef booleanRef, boolean z, LinearLayout linearLayout, Ref.BooleanRef booleanRef2, TextView textView, Set set, Ref.BooleanRef booleanRef3, boolean z2, Triple triple, Activity activity, BlindSpotUiScaler blindSpotUiScaler, boolean z3, Ref.ObjectRef objectRef, Function0 function0, Ref.ObjectRef objectRef2, Ref.IntRef intRef, View view) {
         if (booleanRef.element != z) {
             booleanRef.element = z;
@@ -953,28 +826,24 @@ public final class BlindSpotPickerDialogs {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void showDisplayPicker$rebuildDisplayRows$addHudPositionOptions$lambda$46(LinearLayout linearLayout) {
         if (linearLayout.isAttachedToWindow()) {
             linearLayout.requestRectangleOnScreen(new Rect(0, 0, linearLayout.getWidth(), linearLayout.getHeight()), true);
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit showDisplayPicker$rebuildDisplayRows$lambda$49(int i, Ref.BooleanRef booleanRef, Set set, Ref.ObjectRef objectRef, Ref.IntRef intRef, LinearLayout linearLayout, Ref.BooleanRef booleanRef2, TextView textView, boolean z, Triple triple, Activity activity, BlindSpotUiScaler blindSpotUiScaler, boolean z2, Ref.ObjectRef objectRef2, Function0 function0, Ref.BooleanRef booleanRef3) {
         showDisplayPicker$toggle(booleanRef, set, objectRef, intRef, i);
         showDisplayPicker$rebuildDisplayRows(linearLayout, booleanRef2, textView, set, booleanRef, z, triple, activity, blindSpotUiScaler, z2, objectRef2, function0, objectRef, intRef, booleanRef3);
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit showDisplayPicker$rebuildDisplayRows$lambda$51(BlindSpotDisplayOption blindSpotDisplayOption, Ref.BooleanRef booleanRef, Set set, Ref.ObjectRef objectRef, Ref.IntRef intRef, LinearLayout linearLayout, Ref.BooleanRef booleanRef2, TextView textView, boolean z, Triple triple, Activity activity, BlindSpotUiScaler blindSpotUiScaler, boolean z2, Ref.ObjectRef objectRef2, Function0 function0, Ref.BooleanRef booleanRef3) {
         showDisplayPicker$toggle(booleanRef, set, objectRef, intRef, blindSpotDisplayOption.getDisplayId());
         showDisplayPicker$rebuildDisplayRows(linearLayout, booleanRef2, textView, set, booleanRef, z, triple, activity, blindSpotUiScaler, z2, objectRef2, function0, objectRef, intRef, booleanRef3);
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit showDisplayPicker$rebuildDisplayRows$lambda$53(final Activity activity, final BlindSpotDisplayOption blindSpotDisplayOption, final boolean z, final Function0 function0, final LinearLayout linearLayout, final Ref.BooleanRef booleanRef, final TextView textView, final Set set, final Ref.BooleanRef booleanRef2, final Triple triple, final BlindSpotUiScaler blindSpotUiScaler, final boolean z2, final Ref.ObjectRef objectRef, final Ref.ObjectRef objectRef2, final Ref.IntRef intRef, final Ref.BooleanRef booleanRef3) {
         INSTANCE.fpPresentNoteEditorModal(activity, "#" + blindSpotDisplayOption.getDisplayId() + " " + blindSpotDisplayOption.getName(), BlindSpotPrefs.INSTANCE.fpPullPanelNote(activity, blindSpotDisplayOption.getDisplayId()), z, new Function1() { // from class: com.zcplay.ext.blindspot.BlindSpotPickerDialogs$$ExternalSyntheticLambda29
             public final Object invoke(Object obj) {
@@ -984,7 +853,6 @@ public final class BlindSpotPickerDialogs {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit showDisplayPicker$rebuildDisplayRows$lambda$53$lambda$52(Activity activity, BlindSpotDisplayOption blindSpotDisplayOption, Function0 function0, LinearLayout linearLayout, Ref.BooleanRef booleanRef, TextView textView, Set set, Ref.BooleanRef booleanRef2, boolean z, Triple triple, BlindSpotUiScaler blindSpotUiScaler, boolean z2, Ref.ObjectRef objectRef, Ref.ObjectRef objectRef2, Ref.IntRef intRef, Ref.BooleanRef booleanRef3, String str) {
         Intrinsics.checkNotNullParameter(str, "newNote");
         BlindSpotPrefs.INSTANCE.fpStorePanelNote(activity, blindSpotDisplayOption.getDisplayId(), str);
@@ -993,7 +861,6 @@ public final class BlindSpotPickerDialogs {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void showDisplayPicker$lambda$54(Ref.BooleanRef booleanRef, Set set, Ref.ObjectRef objectRef, Ref.IntRef intRef, LinearLayout linearLayout, Ref.BooleanRef booleanRef2, TextView textView, boolean z, Triple triple, Activity activity, BlindSpotUiScaler blindSpotUiScaler, boolean z2, Ref.ObjectRef objectRef2, Function0 function0, Ref.BooleanRef booleanRef3, CompoundButton compoundButton, boolean z3) {
         Ref.IntRef intRef2;
         Intrinsics.checkNotNullParameter(compoundButton, "<unused var>");
@@ -1010,13 +877,11 @@ public final class BlindSpotPickerDialogs {
         showDisplayPicker$rebuildDisplayRows(linearLayout, booleanRef2, textView, set, booleanRef, z, triple, activity, blindSpotUiScaler, z2, objectRef2, function0, objectRef, intRef2, booleanRef3);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void showDisplayPicker$lambda$55(Ref.ObjectRef objectRef, Activity activity, LinearLayout linearLayout, Ref.BooleanRef booleanRef, TextView textView, Set set, Ref.BooleanRef booleanRef2, boolean z, Triple triple, BlindSpotUiScaler blindSpotUiScaler, boolean z2, Function0 function0, Ref.ObjectRef objectRef2, Ref.IntRef intRef, Ref.BooleanRef booleanRef3, View view) {
         objectRef.element = BlindSpotDeviceScanner.INSTANCE.listSecondaryDisplays(activity, true);
         showDisplayPicker$rebuildDisplayRows(linearLayout, booleanRef, textView, set, booleanRef2, z, triple, activity, blindSpotUiScaler, z2, objectRef, function0, objectRef2, intRef, booleanRef3);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void showDisplayPicker$lambda$58(Set set, Function3 function3, Ref.BooleanRef booleanRef, Ref.BooleanRef booleanRef2, Dialog dialog, Ref.BooleanRef booleanRef3, View view) {
         if (set.isEmpty()) {
             return;
@@ -1277,7 +1142,6 @@ public final class BlindSpotPickerDialogs {
         }).setNegativeButton(z ? "取消" : "Cancel", (DialogInterface.OnClickListener) null).show();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void showNoteEditorDialog$lambda$96(Function1 function1, EditText editText, DialogInterface dialogInterface, int i) {
         String string;
         Editable text = editText.getText();

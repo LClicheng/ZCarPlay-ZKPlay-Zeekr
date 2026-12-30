@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.settings;
 
-/* JADX INFO: compiled from: ZCarPlayDashboard.kt */
 @kotlin.Metadata(d1 = {"\u0000°\u0001\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\b\n\u0002\b\u0004\n\u0002\u0010\u0007\n\u0002\b\b\n\u0002\u0018\u0002\n\u0002\b\u000b\n\u0002\u0018\u0002\n\u0002\b\t\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0007\n\u0002\u0018\u0002\n\u0002\u0010\u0002\n\u0000\n\u0002\u0010 \n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0010\u000e\n\u0002\b\u000b\n\u0002\u0018\u0002\n\u0002\b\u0012\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0019\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\r\b\u0000\u0018\u0000 \u009b\u00012\u00020\u0001:\u0010\u0094\u0001\u0095\u0001\u0096\u0001\u0097\u0001\u0098\u0001\u0099\u0001\u009a\u0001\u009b\u0001B;\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\u0006\u0010\u0006\u001a\u00020\u0007\u0012\u0006\u0010\b\u001a\u00020\t\u0012\u0006\u0010\n\u001a\u00020\u000b\u0012\n\b\u0002\u0010\f\u001a\u0004\u0018\u00010\r¢\u0006\u0004\b\u000e\u0010\u000fJ&\u0010D\u001a\u00020=2\u0006\u0010E\u001a\u00020F2\f\u0010G\u001a\b\u0012\u0004\u0012\u00020@0?2\b\b\u0002\u0010H\u001a\u00020\u0007J\u008c\u0001\u0010I\u001a\u00020=2\u0006\u0010J\u001a\u00020\u00072\u0006\u0010K\u001a\u00020\u00072\u0006\u0010L\u001a\u00020\u00072\u0006\u0010M\u001a\u00020\u00072\u0006\u0010N\u001a\u00020\u00072\u0006\u0010O\u001a\u00020F2\u0006\u0010P\u001a\u00020F2\u0006\u0010Q\u001a\u00020R2\u0006\u0010S\u001a\u00020F2\u0006\u0010T\u001a\u00020R2\u0006\u0010U\u001a\u00020F2\u0006\u0010V\u001a\u00020R2\u0006\u0010W\u001a\u00020F2\b\b\u0002\u0010X\u001a\u00020F2\b\b\u0002\u0010Y\u001a\u00020R2\b\b\u0002\u0010Z\u001a\u00020FJ\u000e\u0010[\u001a\u00020=2\u0006\u0010\\\u001a\u00020FJ\u000e\u0010]\u001a\u00020=2\u0006\u0010\\\u001a\u00020FJ\u0016\u0010^\u001a\u00020=2\u0006\u0010_\u001a\u00020F2\u0006\u0010`\u001a\u00020FJ6\u0010a\u001a\u00020\u0001\"\u0004\b\u0000\u0010b2\u0012\u0010c\u001a\u000e\u0012\n\u0012\b\u0012\u0004\u0012\u0002Hb0?0?2\u0012\u0010d\u001a\u000e\u0012\u0004\u0012\u0002Hb\u0012\u0004\u0012\u00020f0eH\u0002J\u0018\u0010g\u001a\u00020\u00012\u0006\u0010h\u001a\u00020@2\u0006\u0010i\u001a\u00020\rH\u0002J\u0010\u0010j\u001a\u00020\u00012\u0006\u0010k\u001a\u00020lH\u0002J\u001a\u0010m\u001a\u00020\u00012\u0006\u0010E\u001a\u00020F2\b\b\u0002\u0010n\u001a\u00020FH\u0002J\u0018\u0010o\u001a\u00020p2\u0006\u0010q\u001a\u00020r2\u0006\u0010i\u001a\u00020\rH\u0002J \u0010s\u001a\u00020\u00012\u0006\u0010t\u001a\u0002042\u0006\u0010u\u001a\u00020F2\u0006\u0010v\u001a\u00020fH\u0002J\u0018\u0010w\u001a\u0002012\u0006\u0010x\u001a\u00020F2\u0006\u0010y\u001a\u00020RH\u0002J \u0010z\u001a\u00020=2\u0006\u0010v\u001a\u0002012\u0006\u0010{\u001a\u00020F2\u0006\u0010y\u001a\u00020RH\u0002J\b\u0010|\u001a\u00020\u0001H\u0002J\u001c\u0010}\u001a\u00020f2\b\b\u0002\u0010~\u001a\u00020\r2\b\b\u0002\u0010\u007f\u001a\u00020\rH\u0002J\t\u0010\u0080\u0001\u001a\u00020fH\u0002J\t\u0010\u0081\u0001\u001a\u00020\u0001H\u0002J.\u0010\u0082\u0001\u001a\u00020\u001b2\u0006\u0010\\\u001a\u00020F2\u0007\u0010\u0083\u0001\u001a\u00020\r2\u0007\u0010\u0084\u0001\u001a\u00020\r2\t\b\u0002\u0010\u0085\u0001\u001a\u00020\u0007H\u0002J \u0010\u0086\u0001\u001a\u00020'2\u0006\u0010E\u001a\u00020F2\r\u0010\u0087\u0001\u001a\b\u0012\u0004\u0012\u00020=0<H\u0002J \u0010\u0088\u0001\u001a\u00020'2\u0006\u0010E\u001a\u00020F2\r\u0010\u0087\u0001\u001a\b\u0012\u0004\u0012\u00020=0<H\u0002J \u0010\u0089\u0001\u001a\u00020'2\u0006\u0010E\u001a\u00020F2\r\u0010\u0087\u0001\u001a\b\u0012\u0004\u0012\u00020=0<H\u0002J\u001c\u0010\u008a\u0001\u001a\u0002042\u0006\u0010q\u001a\u00020r2\t\b\u0002\u0010\u0084\u0001\u001a\u00020\rH\u0002J\u0015\u0010\u008b\u0001\u001a\u00030\u008c\u00012\t\b\u0002\u0010\u008d\u0001\u001a\u00020\rH\u0002J\u0013\u0010\u008e\u0001\u001a\u00030\u008f\u00012\u0007\u0010\u0090\u0001\u001a\u00020\u0007H\u0002J\u0015\u0010\u0091\u0001\u001a\u00030\u008f\u00012\t\b\u0002\u0010\u0092\u0001\u001a\u00020\rH\u0002J\u0011\u0010\u0093\u0001\u001a\u00020\r2\u0006\u0010\\\u001a\u00020\rH\u0002R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0007X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\tX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0010\u001a\u00020\rX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0011\u001a\u00020\u0012X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0013\u001a\u00020\u0007X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0014\u001a\u00020\rX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0015\u001a\u00020\u0007X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0016\u001a\u00020\rX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0017\u001a\u00020\rX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0018\u001a\u00020\u0007X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0019\u001a\u00020\u0007X\u0082\u0004¢\u0006\u0002\n\u0000R\u0011\u0010\u001a\u001a\u00020\u001b¢\u0006\b\n\u0000\u001a\u0004\b\u001c\u0010\u001dR\u0011\u0010\u001e\u001a\u00020\u001b¢\u0006\b\n\u0000\u001a\u0004\b\u001f\u0010\u001dR\u0011\u0010 \u001a\u00020\u001b¢\u0006\b\n\u0000\u001a\u0004\b!\u0010\u001dR\u0011\u0010\"\u001a\u00020\u001b¢\u0006\b\n\u0000\u001a\u0004\b#\u0010\u001dR\u0011\u0010$\u001a\u00020\u001b¢\u0006\b\n\u0000\u001a\u0004\b%\u0010\u001dR\u0011\u0010&\u001a\u00020'¢\u0006\b\n\u0000\u001a\u0004\b(\u0010)R\u0011\u0010*\u001a\u00020'¢\u0006\b\n\u0000\u001a\u0004\b+\u0010)R\u000e\u0010,\u001a\u00020\u001bX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010-\u001a\u00020\u001bX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010.\u001a\u00020\u001bX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010/\u001a\u00020\u001bX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u00100\u001a\u000201X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u00102\u001a\u00020\u001bX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u00103\u001a\u000204X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u00105\u001a\u000201X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u00106\u001a\u000201X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u00107\u001a\u000201X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u00108\u001a\u000201X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u00109\u001a\u000204X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010:\u001a\u00020\u001bX\u0082\u0004¢\u0006\u0002\n\u0000R\u0016\u0010;\u001a\n\u0012\u0004\u0012\u00020=\u0018\u00010<X\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010>\u001a\b\u0012\u0004\u0012\u00020@0?X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010A\u001a\u00020\u0007X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010B\u001a\u00020\u0001X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010C\u001a\u0004\u0018\u00010\u001bX\u0082\u000e¢\u0006\u0002\n\u0000¨\u0006\u009c\u0001"}, d2 = {"Lcom/shilapi/xcertplay/settings/ZCarPlayDashboard;", "Landroid/widget/LinearLayout;", "context", "Landroid/content/Context;", "palette", "Lcom/shilapi/xcertplay/DiPlayPalette;", "night", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "copy", "Lcom/shilapi/xcertplay/settings/ZCarPlayDashboard$Copy;", "actions", "Lcom/shilapi/xcertplay/settings/ZCarPlayDashboard$Actions;", "railWidthOverrideDp", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Landroid/content/Context;Lcom/shilapi/xcertplay/DiPlayPalette;ZLcom/shilapi/xcertplay/settings/ZCarPlayDashboard$Copy;Lcom/shilapi/xcertplay/settings/ZCarPlayDashboard$Actions;Ljava/lang/Integer;)V", "contentWidthDp", "fontScale", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "wide", "shortcutColumns", "largeScreen", "heroWidthDp", "deviceWidthDp", "showHeroArt", "stackDeviceActions", "heroTitleLabel", "Landroid/widget/TextView;", "getHeroTitleLabel", "()Landroid/widget/TextView;", "transportLabel", "getTransportLabel", "statusLabel", "getStatusLabel", "hintLabel", "getHintLabel", "problemLabel", "getProblemLabel", "connectButton", "Landroid/widget/Button;", "getConnectButton", "()Landroid/widget/Button;", "disconnectButton", "getDisconnectButton", "phoneLabel", "deviceTransport", "navigationHeadline", "navigationDetail", "heroPhasePill", "Lcom/shilapi/xcertplay/settings/ZCarPlayDashboard$PillViews;", "heroMetaStateValue", "heroTransportIcon", "Landroid/widget/ImageView;", "bluetoothPill", "linkPill", "sessionPill", "connectedDevicePill", "linkRowIcon", "readinessSummaryView", "extensionsAction", "Lkotlin/Function0;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "shownVehicleFigures", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Lcom/shilapi/xcertplay/settings/ZCarPlayDashboard$VehicleFigure;", "shownVehicleLive", "vehicleSection", "audioCapabilityView", "updateVehicle", "title", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "figures", "live", "updateSessionState", "running", "active", "hasError", "phoneChosen", "wireless", "phaseText", "bluetoothText", "bluetoothTone", "Lcom/shilapi/xcertplay/settings/ZCarPlayChrome$PillTone;", "linkText", "linkTone", "sessionText", "sessionTone", "summaryHint", "connectedDeviceText", "connectedDeviceTone", "heroTitle", "updateAudio", "value", "updateNavigation", "updateDevice", "phone", "transport", "buildUnifiedTray", "T", "rows", "buildCell", "Lkotlin/Function1;", "Landroid/view/View;", "vehicleCell", "figure", "index", "shortcutCell", "item", "Lcom/shilapi/xcertplay/settings/ZCarPlayDashboard$Shortcut;", "sectionHeader", "badge", "iconBadge", "Landroid/widget/FrameLayout;", "kind", "Lcom/shilapi/xcertplay/settings/ZCarPlaySymbol$Kind;", "readinessRow", "icon", "labelText", "pill", "statusPill", "initialText", "tone", "applyPill", "textValue", "recessedSurface", "hairline", "horizontalInsetDp", "topMarginDp", "verticalHairline", "horizontal", "text", "size", "color", "bold", "heroPrimaryAction", "click", "heroSecondaryAction", "devicePillAction", "symbol", "focusRing", "Landroid/graphics/drawable/StateListDrawable;", "radiusDp", "heroActionParams", "Landroid/widget/LinearLayout$LayoutParams;", "first", "params", "top", "dp", "Copy", "Actions", "Shortcut", "PillViews", "VehicleFigure", "EqualHeightPairRow", "HeroActionsRow", "Companion", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class ZCarPlayDashboard extends android.widget.LinearLayout {
 
@@ -141,7 +140,6 @@ public final class ZCarPlayDashboard extends android.widget.LinearLayout {
     private final android.widget.LinearLayout vehicleSection;
     private final boolean wide;
 
-    /* JADX INFO: compiled from: ZCarPlayDashboard.kt */
     @kotlin.Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
     public static final /* synthetic */ class WhenMappings {
         public static final /* synthetic */ int[] $EnumSwitchMapping$0;
@@ -172,7 +170,6 @@ public final class ZCarPlayDashboard extends android.widget.LinearLayout {
         this(context, diPlayPalette, z, copy, actions, (i & 32) != 0 ? null : num);
     }
 
-    /* JADX INFO: compiled from: ZCarPlayDashboard.kt */
     @kotlin.Metadata(d1 = {"\u0000\"\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\u000e\n\u0002\by\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0010\b\n\u0002\b\u0002\b\u0086\b\u0018\u00002\u00020\u0001Bå\u0002\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0003\u0012\u0006\u0010\u0005\u001a\u00020\u0003\u0012\u0006\u0010\u0006\u001a\u00020\u0003\u0012\u0006\u0010\u0007\u001a\u00020\u0003\u0012\u0006\u0010\b\u001a\u00020\u0003\u0012\u0006\u0010\t\u001a\u00020\u0003\u0012\u0006\u0010\n\u001a\u00020\u0003\u0012\u0006\u0010\u000b\u001a\u00020\u0003\u0012\u0006\u0010\f\u001a\u00020\u0003\u0012\u0006\u0010\r\u001a\u00020\u0003\u0012\u0006\u0010\u000e\u001a\u00020\u0003\u0012\u0006\u0010\u000f\u001a\u00020\u0003\u0012\u0006\u0010\u0010\u001a\u00020\u0003\u0012\u0006\u0010\u0011\u001a\u00020\u0003\u0012\u0006\u0010\u0012\u001a\u00020\u0003\u0012\u0006\u0010\u0013\u001a\u00020\u0003\u0012\u0006\u0010\u0014\u001a\u00020\u0003\u0012\u0006\u0010\u0015\u001a\u00020\u0003\u0012\u0006\u0010\u0016\u001a\u00020\u0003\u0012\b\b\u0002\u0010\u0017\u001a\u00020\u0003\u0012\b\b\u0002\u0010\u0018\u001a\u00020\u0003\u0012\b\b\u0002\u0010\u0019\u001a\u00020\u0003\u0012\b\b\u0002\u0010\u001a\u001a\u00020\u0003\u0012\b\b\u0002\u0010\u001b\u001a\u00020\u0003\u0012\b\b\u0002\u0010\u001c\u001a\u00020\u0003\u0012\b\b\u0002\u0010\u001d\u001a\u00020\u0003\u0012\b\b\u0002\u0010\u001e\u001a\u00020\u0003\u0012\b\b\u0002\u0010\u001f\u001a\u00020\u0003\u0012\b\b\u0002\u0010 \u001a\u00020\u0003\u0012\b\b\u0002\u0010!\u001a\u00020\u0003\u0012\b\b\u0002\u0010\"\u001a\u00020\u0003\u0012\b\b\u0002\u0010#\u001a\u00020\u0003\u0012\b\b\u0002\u0010$\u001a\u00020\u0003\u0012\b\b\u0002\u0010%\u001a\u00020\u0003\u0012\b\b\u0002\u0010&\u001a\u00020\u0003\u0012\b\b\u0002\u0010'\u001a\u00020\u0003\u0012\b\b\u0002\u0010(\u001a\u00020\u0003\u0012\b\b\u0002\u0010)\u001a\u00020\u0003¢\u0006\u0004\b*\u0010+J\t\u0010T\u001a\u00020\u0003HÆ\u0003J\t\u0010U\u001a\u00020\u0003HÆ\u0003J\t\u0010V\u001a\u00020\u0003HÆ\u0003J\t\u0010W\u001a\u00020\u0003HÆ\u0003J\t\u0010X\u001a\u00020\u0003HÆ\u0003J\t\u0010Y\u001a\u00020\u0003HÆ\u0003J\t\u0010Z\u001a\u00020\u0003HÆ\u0003J\t\u0010[\u001a\u00020\u0003HÆ\u0003J\t\u0010\\\u001a\u00020\u0003HÆ\u0003J\t\u0010]\u001a\u00020\u0003HÆ\u0003J\t\u0010^\u001a\u00020\u0003HÆ\u0003J\t\u0010_\u001a\u00020\u0003HÆ\u0003J\t\u0010`\u001a\u00020\u0003HÆ\u0003J\t\u0010a\u001a\u00020\u0003HÆ\u0003J\t\u0010b\u001a\u00020\u0003HÆ\u0003J\t\u0010c\u001a\u00020\u0003HÆ\u0003J\t\u0010d\u001a\u00020\u0003HÆ\u0003J\t\u0010e\u001a\u00020\u0003HÆ\u0003J\t\u0010f\u001a\u00020\u0003HÆ\u0003J\t\u0010g\u001a\u00020\u0003HÆ\u0003J\t\u0010h\u001a\u00020\u0003HÆ\u0003J\t\u0010i\u001a\u00020\u0003HÆ\u0003J\t\u0010j\u001a\u00020\u0003HÆ\u0003J\t\u0010k\u001a\u00020\u0003HÆ\u0003J\t\u0010l\u001a\u00020\u0003HÆ\u0003J\t\u0010m\u001a\u00020\u0003HÆ\u0003J\t\u0010n\u001a\u00020\u0003HÆ\u0003J\t\u0010o\u001a\u00020\u0003HÆ\u0003J\t\u0010p\u001a\u00020\u0003HÆ\u0003J\t\u0010q\u001a\u00020\u0003HÆ\u0003J\t\u0010r\u001a\u00020\u0003HÆ\u0003J\t\u0010s\u001a\u00020\u0003HÆ\u0003J\t\u0010t\u001a\u00020\u0003HÆ\u0003J\t\u0010u\u001a\u00020\u0003HÆ\u0003J\t\u0010v\u001a\u00020\u0003HÆ\u0003J\t\u0010w\u001a\u00020\u0003HÆ\u0003J\t\u0010x\u001a\u00020\u0003HÆ\u0003J\t\u0010y\u001a\u00020\u0003HÆ\u0003J\t\u0010z\u001a\u00020\u0003HÆ\u0003J\u008f\u0003\u0010{\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u00032\b\b\u0002\u0010\u0005\u001a\u00020\u00032\b\b\u0002\u0010\u0006\u001a\u00020\u00032\b\b\u0002\u0010\u0007\u001a\u00020\u00032\b\b\u0002\u0010\b\u001a\u00020\u00032\b\b\u0002\u0010\t\u001a\u00020\u00032\b\b\u0002\u0010\n\u001a\u00020\u00032\b\b\u0002\u0010\u000b\u001a\u00020\u00032\b\b\u0002\u0010\f\u001a\u00020\u00032\b\b\u0002\u0010\r\u001a\u00020\u00032\b\b\u0002\u0010\u000e\u001a\u00020\u00032\b\b\u0002\u0010\u000f\u001a\u00020\u00032\b\b\u0002\u0010\u0010\u001a\u00020\u00032\b\b\u0002\u0010\u0011\u001a\u00020\u00032\b\b\u0002\u0010\u0012\u001a\u00020\u00032\b\b\u0002\u0010\u0013\u001a\u00020\u00032\b\b\u0002\u0010\u0014\u001a\u00020\u00032\b\b\u0002\u0010\u0015\u001a\u00020\u00032\b\b\u0002\u0010\u0016\u001a\u00020\u00032\b\b\u0002\u0010\u0017\u001a\u00020\u00032\b\b\u0002\u0010\u0018\u001a\u00020\u00032\b\b\u0002\u0010\u0019\u001a\u00020\u00032\b\b\u0002\u0010\u001a\u001a\u00020\u00032\b\b\u0002\u0010\u001b\u001a\u00020\u00032\b\b\u0002\u0010\u001c\u001a\u00020\u00032\b\b\u0002\u0010\u001d\u001a\u00020\u00032\b\b\u0002\u0010\u001e\u001a\u00020\u00032\b\b\u0002\u0010\u001f\u001a\u00020\u00032\b\b\u0002\u0010 \u001a\u00020\u00032\b\b\u0002\u0010!\u001a\u00020\u00032\b\b\u0002\u0010\"\u001a\u00020\u00032\b\b\u0002\u0010#\u001a\u00020\u00032\b\b\u0002\u0010$\u001a\u00020\u00032\b\b\u0002\u0010%\u001a\u00020\u00032\b\b\u0002\u0010&\u001a\u00020\u00032\b\b\u0002\u0010'\u001a\u00020\u00032\b\b\u0002\u0010(\u001a\u00020\u00032\b\b\u0002\u0010)\u001a\u00020\u0003HÆ\u0001J\u0013\u0010|\u001a\u00020}2\b\u0010~\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\n\u0010\u007f\u001a\u00030\u0080\u0001HÖ\u0001J\n\u0010\u0081\u0001\u001a\u00020\u0003HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b,\u0010-R\u0011\u0010\u0004\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b.\u0010-R\u0011\u0010\u0005\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b/\u0010-R\u0011\u0010\u0006\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b0\u0010-R\u0011\u0010\u0007\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b1\u0010-R\u0011\u0010\b\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b2\u0010-R\u0011\u0010\t\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b3\u0010-R\u0011\u0010\n\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b4\u0010-R\u0011\u0010\u000b\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b5\u0010-R\u0011\u0010\f\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b6\u0010-R\u0011\u0010\r\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b7\u0010-R\u0011\u0010\u000e\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b8\u0010-R\u0011\u0010\u000f\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b9\u0010-R\u0011\u0010\u0010\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b:\u0010-R\u0011\u0010\u0011\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b;\u0010-R\u0011\u0010\u0012\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b<\u0010-R\u0011\u0010\u0013\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b=\u0010-R\u0011\u0010\u0014\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b>\u0010-R\u0011\u0010\u0015\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b?\u0010-R\u0011\u0010\u0016\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b@\u0010-R\u0011\u0010\u0017\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\bA\u0010-R\u0011\u0010\u0018\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\bB\u0010-R\u0011\u0010\u0019\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\bC\u0010-R\u0011\u0010\u001a\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\bD\u0010-R\u0011\u0010\u001b\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\bE\u0010-R\u0011\u0010\u001c\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\bF\u0010-R\u0011\u0010\u001d\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\bG\u0010-R\u0011\u0010\u001e\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\bH\u0010-R\u0011\u0010\u001f\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\bI\u0010-R\u0011\u0010 \u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\bJ\u0010-R\u0011\u0010!\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\bK\u0010-R\u0011\u0010\"\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\bL\u0010-R\u0011\u0010#\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\bM\u0010-R\u0011\u0010$\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\bN\u0010-R\u0011\u0010%\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\bO\u0010-R\u0011\u0010&\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\bP\u0010-R\u0011\u0010'\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\bQ\u0010-R\u0011\u0010(\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\bR\u0010-R\u0011\u0010)\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\bS\u0010-¨\u0006\u0082\u0001"}, d2 = {"Lcom/shilapi/xcertplay/settings/ZCarPlayDashboard$Copy;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "welcome", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "subtitle", "transport", "ready", "connect", "hint", "device", "phone", "choose", "usb", "disconnect", "quick", "display", "videoPreference", "audio", "audioSummary", "connection", "diagnostics", "diagnosticsSummary", "version", "navigation", "navigationValue", "status", "audioCapability", "receiverBadge", "vehicleLiveBadge", "readinessTitle", "bluetoothLabel", "linkLabel", "sessionLabel", "connectedDeviceLabel", "stateReadyLabel", "stateConnectedLabel", "stateConnectingLabel", "stateWaitingLabel", "stateAttentionLabel", "stateDisconnectedLabel", "connectionModeCaption", "sessionStateCaption", "<init>", "(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V", "getWelcome", "()Ljava/lang/String;", "getSubtitle", "getTransport", "getReady", "getConnect", "getHint", "getDevice", "getPhone", "getChoose", "getUsb", "getDisconnect", "getQuick", "getDisplay", "getVideoPreference", "getAudio", "getAudioSummary", "getConnection", "getDiagnostics", "getDiagnosticsSummary", "getVersion", "getNavigation", "getNavigationValue", "getStatus", "getAudioCapability", "getReceiverBadge", "getVehicleLiveBadge", "getReadinessTitle", "getBluetoothLabel", "getLinkLabel", "getSessionLabel", "getConnectedDeviceLabel", "getStateReadyLabel", "getStateConnectedLabel", "getStateConnectingLabel", "getStateWaitingLabel", "getStateAttentionLabel", "getStateDisconnectedLabel", "getConnectionModeCaption", "getSessionStateCaption", "component1", "component2", "component3", "component4", "component5", "component6", "component7", "component8", "component9", "component10", "component11", "component12", "component13", "component14", "component15", "component16", "component17", "component18", "component19", "component20", "component21", "component22", "component23", "component24", "component25", "component26", "component27", "component28", "component29", "component30", "component31", "component32", "component33", "component34", "component35", "component36", "component37", "component38", "component39", "copy", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", "hashCode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "toString", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final /* data */ class Copy {
         private final java.lang.String audio;
@@ -267,197 +264,158 @@ public final class ZCarPlayDashboard extends android.widget.LinearLayout {
             return copy.copy(str56, str43, str44, str45, str46, str47, str48, str49, str50, str51, str52, str53, str54, str55, str57, str58, str59, str60, str61, str62, str63, str64, str65, str66, str67, str68, str69, str70, str71, str72, str73, str74, str75, str76, str77, str78, str79, str41, str40);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final java.lang.String getWelcome() {
             return this.welcome;
         }
 
-        /* JADX INFO: renamed from: component10, reason: from getter */
         public final java.lang.String getUsb() {
             return this.usb;
         }
 
-        /* JADX INFO: renamed from: component11, reason: from getter */
         public final java.lang.String getDisconnect() {
             return this.disconnect;
         }
 
-        /* JADX INFO: renamed from: component12, reason: from getter */
         public final java.lang.String getQuick() {
             return this.quick;
         }
 
-        /* JADX INFO: renamed from: component13, reason: from getter */
         public final java.lang.String getDisplay() {
             return this.display;
         }
 
-        /* JADX INFO: renamed from: component14, reason: from getter */
         public final java.lang.String getVideoPreference() {
             return this.videoPreference;
         }
 
-        /* JADX INFO: renamed from: component15, reason: from getter */
         public final java.lang.String getAudio() {
             return this.audio;
         }
 
-        /* JADX INFO: renamed from: component16, reason: from getter */
         public final java.lang.String getAudioSummary() {
             return this.audioSummary;
         }
 
-        /* JADX INFO: renamed from: component17, reason: from getter */
         public final java.lang.String getConnection() {
             return this.connection;
         }
 
-        /* JADX INFO: renamed from: component18, reason: from getter */
         public final java.lang.String getDiagnostics() {
             return this.diagnostics;
         }
 
-        /* JADX INFO: renamed from: component19, reason: from getter */
         public final java.lang.String getDiagnosticsSummary() {
             return this.diagnosticsSummary;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final java.lang.String getSubtitle() {
             return this.subtitle;
         }
 
-        /* JADX INFO: renamed from: component20, reason: from getter */
         public final java.lang.String getVersion() {
             return this.version;
         }
 
-        /* JADX INFO: renamed from: component21, reason: from getter */
         public final java.lang.String getNavigation() {
             return this.navigation;
         }
 
-        /* JADX INFO: renamed from: component22, reason: from getter */
         public final java.lang.String getNavigationValue() {
             return this.navigationValue;
         }
 
-        /* JADX INFO: renamed from: component23, reason: from getter */
         public final java.lang.String getStatus() {
             return this.status;
         }
 
-        /* JADX INFO: renamed from: component24, reason: from getter */
         public final java.lang.String getAudioCapability() {
             return this.audioCapability;
         }
 
-        /* JADX INFO: renamed from: component25, reason: from getter */
         public final java.lang.String getReceiverBadge() {
             return this.receiverBadge;
         }
 
-        /* JADX INFO: renamed from: component26, reason: from getter */
         public final java.lang.String getVehicleLiveBadge() {
             return this.vehicleLiveBadge;
         }
 
-        /* JADX INFO: renamed from: component27, reason: from getter */
         public final java.lang.String getReadinessTitle() {
             return this.readinessTitle;
         }
 
-        /* JADX INFO: renamed from: component28, reason: from getter */
         public final java.lang.String getBluetoothLabel() {
             return this.bluetoothLabel;
         }
 
-        /* JADX INFO: renamed from: component29, reason: from getter */
         public final java.lang.String getLinkLabel() {
             return this.linkLabel;
         }
 
-        /* JADX INFO: renamed from: component3, reason: from getter */
         public final java.lang.String getTransport() {
             return this.transport;
         }
 
-        /* JADX INFO: renamed from: component30, reason: from getter */
         public final java.lang.String getSessionLabel() {
             return this.sessionLabel;
         }
 
-        /* JADX INFO: renamed from: component31, reason: from getter */
         public final java.lang.String getConnectedDeviceLabel() {
             return this.connectedDeviceLabel;
         }
 
-        /* JADX INFO: renamed from: component32, reason: from getter */
         public final java.lang.String getStateReadyLabel() {
             return this.stateReadyLabel;
         }
 
-        /* JADX INFO: renamed from: component33, reason: from getter */
         public final java.lang.String getStateConnectedLabel() {
             return this.stateConnectedLabel;
         }
 
-        /* JADX INFO: renamed from: component34, reason: from getter */
         public final java.lang.String getStateConnectingLabel() {
             return this.stateConnectingLabel;
         }
 
-        /* JADX INFO: renamed from: component35, reason: from getter */
         public final java.lang.String getStateWaitingLabel() {
             return this.stateWaitingLabel;
         }
 
-        /* JADX INFO: renamed from: component36, reason: from getter */
         public final java.lang.String getStateAttentionLabel() {
             return this.stateAttentionLabel;
         }
 
-        /* JADX INFO: renamed from: component37, reason: from getter */
         public final java.lang.String getStateDisconnectedLabel() {
             return this.stateDisconnectedLabel;
         }
 
-        /* JADX INFO: renamed from: component38, reason: from getter */
         public final java.lang.String getConnectionModeCaption() {
             return this.connectionModeCaption;
         }
 
-        /* JADX INFO: renamed from: component39, reason: from getter */
         public final java.lang.String getSessionStateCaption() {
             return this.sessionStateCaption;
         }
 
-        /* JADX INFO: renamed from: component4, reason: from getter */
         public final java.lang.String getReady() {
             return this.ready;
         }
 
-        /* JADX INFO: renamed from: component5, reason: from getter */
         public final java.lang.String getConnect() {
             return this.connect;
         }
 
-        /* JADX INFO: renamed from: component6, reason: from getter */
         public final java.lang.String getHint() {
             return this.hint;
         }
 
-        /* JADX INFO: renamed from: component7, reason: from getter */
         public final java.lang.String getDevice() {
             return this.device;
         }
 
-        /* JADX INFO: renamed from: component8, reason: from getter */
         public final java.lang.String getPhone() {
             return this.phone;
         }
 
-        /* JADX INFO: renamed from: component9, reason: from getter */
         public final java.lang.String getChoose() {
             return this.choose;
         }
@@ -766,7 +724,6 @@ public final class ZCarPlayDashboard extends android.widget.LinearLayout {
         }
     }
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
     public ZCarPlayDashboard(android.content.Context context, com.shilapi.xcertplay.DiPlayPalette diPlayPalette, boolean z, com.shilapi.xcertplay.settings.ZCarPlayDashboard.Copy copy, com.shilapi.xcertplay.settings.ZCarPlayDashboard.Actions actions, java.lang.Integer num) {
         int i;
         int i2;
@@ -1050,7 +1007,6 @@ public final class ZCarPlayDashboard extends android.widget.LinearLayout {
         updateNavigation(copy.fpFetchNavVal());
     }
 
-    /* JADX INFO: compiled from: ZCarPlayDashboard.kt */
     @kotlin.Metadata(d1 = {"\u0000*\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u0002\n\u0002\b\n\n\u0002\u0010\u000b\n\u0002\b\u001e\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0000\b\u0086\b\u0018\u00002\u00020\u0001B¥\u0001\u0012\f\u0010\u0002\u001a\b\u0012\u0004\u0012\u00020\u00040\u0003\u0012\f\u0010\u0005\u001a\b\u0012\u0004\u0012\u00020\u00040\u0003\u0012\f\u0010\u0006\u001a\b\u0012\u0004\u0012\u00020\u00040\u0003\u0012\f\u0010\u0007\u001a\b\u0012\u0004\u0012\u00020\u00040\u0003\u0012\f\u0010\b\u001a\b\u0012\u0004\u0012\u00020\u00040\u0003\u0012\f\u0010\t\u001a\b\u0012\u0004\u0012\u00020\u00040\u0003\u0012\f\u0010\n\u001a\b\u0012\u0004\u0012\u00020\u00040\u0003\u0012\f\u0010\u000b\u001a\b\u0012\u0004\u0012\u00020\u00040\u0003\u0012\u0010\b\u0002\u0010\f\u001a\n\u0012\u0004\u0012\u00020\u0004\u0018\u00010\u0003\u0012\u0010\b\u0002\u0010\r\u001a\n\u0012\u0004\u0012\u00020\u0004\u0018\u00010\u0003\u0012\b\b\u0002\u0010\u000e\u001a\u00020\u000f¢\u0006\u0004\b\u0010\u0010\u0011J\u000f\u0010\u001f\u001a\b\u0012\u0004\u0012\u00020\u00040\u0003HÆ\u0003J\u000f\u0010 \u001a\b\u0012\u0004\u0012\u00020\u00040\u0003HÆ\u0003J\u000f\u0010!\u001a\b\u0012\u0004\u0012\u00020\u00040\u0003HÆ\u0003J\u000f\u0010\"\u001a\b\u0012\u0004\u0012\u00020\u00040\u0003HÆ\u0003J\u000f\u0010#\u001a\b\u0012\u0004\u0012\u00020\u00040\u0003HÆ\u0003J\u000f\u0010$\u001a\b\u0012\u0004\u0012\u00020\u00040\u0003HÆ\u0003J\u000f\u0010%\u001a\b\u0012\u0004\u0012\u00020\u00040\u0003HÆ\u0003J\u000f\u0010&\u001a\b\u0012\u0004\u0012\u00020\u00040\u0003HÆ\u0003J\u0011\u0010'\u001a\n\u0012\u0004\u0012\u00020\u0004\u0018\u00010\u0003HÆ\u0003J\u0011\u0010(\u001a\n\u0012\u0004\u0012\u00020\u0004\u0018\u00010\u0003HÆ\u0003J\t\u0010)\u001a\u00020\u000fHÆ\u0003J·\u0001\u0010*\u001a\u00020\u00002\u000e\b\u0002\u0010\u0002\u001a\b\u0012\u0004\u0012\u00020\u00040\u00032\u000e\b\u0002\u0010\u0005\u001a\b\u0012\u0004\u0012\u00020\u00040\u00032\u000e\b\u0002\u0010\u0006\u001a\b\u0012\u0004\u0012\u00020\u00040\u00032\u000e\b\u0002\u0010\u0007\u001a\b\u0012\u0004\u0012\u00020\u00040\u00032\u000e\b\u0002\u0010\b\u001a\b\u0012\u0004\u0012\u00020\u00040\u00032\u000e\b\u0002\u0010\t\u001a\b\u0012\u0004\u0012\u00020\u00040\u00032\u000e\b\u0002\u0010\n\u001a\b\u0012\u0004\u0012\u00020\u00040\u00032\u000e\b\u0002\u0010\u000b\u001a\b\u0012\u0004\u0012\u00020\u00040\u00032\u0010\b\u0002\u0010\f\u001a\n\u0012\u0004\u0012\u00020\u0004\u0018\u00010\u00032\u0010\b\u0002\u0010\r\u001a\n\u0012\u0004\u0012\u00020\u0004\u0018\u00010\u00032\b\b\u0002\u0010\u000e\u001a\u00020\u000fHÆ\u0001J\u0013\u0010+\u001a\u00020\u000f2\b\u0010,\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010-\u001a\u00020.HÖ\u0001J\t\u0010/\u001a\u000200HÖ\u0001R\u0017\u0010\u0002\u001a\b\u0012\u0004\u0012\u00020\u00040\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0012\u0010\u0013R\u0017\u0010\u0005\u001a\b\u0012\u0004\u0012\u00020\u00040\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0014\u0010\u0013R\u0017\u0010\u0006\u001a\b\u0012\u0004\u0012\u00020\u00040\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0015\u0010\u0013R\u0017\u0010\u0007\u001a\b\u0012\u0004\u0012\u00020\u00040\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0016\u0010\u0013R\u0017\u0010\b\u001a\b\u0012\u0004\u0012\u00020\u00040\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0017\u0010\u0013R\u0017\u0010\t\u001a\b\u0012\u0004\u0012\u00020\u00040\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0018\u0010\u0013R\u0017\u0010\n\u001a\b\u0012\u0004\u0012\u00020\u00040\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0019\u0010\u0013R\u0017\u0010\u000b\u001a\b\u0012\u0004\u0012\u00020\u00040\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u001a\u0010\u0013R\u0019\u0010\f\u001a\n\u0012\u0004\u0012\u00020\u0004\u0018\u00010\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u001b\u0010\u0013R\u0019\u0010\r\u001a\n\u0012\u0004\u0012\u00020\u0004\u0018\u00010\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u001c\u0010\u0013R\u0011\u0010\u000e\u001a\u00020\u000f¢\u0006\b\n\u0000\u001a\u0004\b\u001d\u0010\u001e¨\u00061"}, d2 = {"Lcom/shilapi/xcertplay/settings/ZCarPlayDashboard$Actions;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "connect", "Lkotlin/Function0;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "usb", "choose", "disconnect", "display", "audio", "connection", "diagnostics", "navigation", com.shilapi.xcertplay.update.UpdateNotices.EXTENSIONS, "usbEnabled", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Z)V", "getConnect", "()Lkotlin/jvm/functions/Function0;", "getUsb", "getChoose", "getDisconnect", "getDisplay", "getAudio", "getConnection", "getDiagnostics", "getNavigation", "getExtensions", "getUsbEnabled", "()Z", "component1", "component2", "component3", "component4", "component5", "component6", "component7", "component8", "component9", "component10", "component11", "copy", "equals", "other", "hashCode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "toString", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final /* data */ class Actions {
         private final kotlin.jvm.functions.Function0<kotlin.Unit> audio;
@@ -1065,7 +1021,6 @@ public final class ZCarPlayDashboard extends android.widget.LinearLayout {
         private final kotlin.jvm.functions.Function0<kotlin.Unit> usb;
         private final boolean usbEnabled;
 
-        /* JADX WARN: Multi-variable type inference failed */
         public static /* synthetic */ com.shilapi.xcertplay.settings.ZCarPlayDashboard.Actions copy$default(com.shilapi.xcertplay.settings.ZCarPlayDashboard.Actions actions, kotlin.jvm.functions.Function0 function0, kotlin.jvm.functions.Function0 function1, kotlin.jvm.functions.Function0 function2, kotlin.jvm.functions.Function0 function3, kotlin.jvm.functions.Function0 function4, kotlin.jvm.functions.Function0 function5, kotlin.jvm.functions.Function0 function6, kotlin.jvm.functions.Function0 function7, kotlin.jvm.functions.Function0 function8, kotlin.jvm.functions.Function0 function9, boolean z, int i, java.lang.Object obj) {
             if ((i & 1) != 0) {
                 function0 = actions.connect;
@@ -1119,7 +1074,6 @@ public final class ZCarPlayDashboard extends android.widget.LinearLayout {
             return this.extensions;
         }
 
-        /* JADX INFO: renamed from: component11, reason: from getter */
         public final boolean getUsbEnabled() {
             return this.usbEnabled;
         }
@@ -1262,8 +1216,6 @@ public final class ZCarPlayDashboard extends android.widget.LinearLayout {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX INFO: compiled from: ZCarPlayDashboard.kt */
     @kotlin.Metadata(d1 = {"\u00002\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\b\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\u0010\u0002\n\u0002\b\u0012\n\u0002\u0010\u000b\n\u0002\b\u0004\b\u0082\b\u0018\u00002\u00020\u0001B5\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\u0006\u0010\u0006\u001a\u00020\u0007\u0012\u0006\u0010\b\u001a\u00020\u0003\u0012\f\u0010\t\u001a\b\u0012\u0004\u0012\u00020\u000b0\n¢\u0006\u0004\b\f\u0010\rJ\t\u0010\u0017\u001a\u00020\u0003HÆ\u0003J\t\u0010\u0018\u001a\u00020\u0005HÆ\u0003J\t\u0010\u0019\u001a\u00020\u0007HÆ\u0003J\t\u0010\u001a\u001a\u00020\u0003HÆ\u0003J\u000f\u0010\u001b\u001a\b\u0012\u0004\u0012\u00020\u000b0\nHÆ\u0003JA\u0010\u001c\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u00052\b\b\u0002\u0010\u0006\u001a\u00020\u00072\b\b\u0002\u0010\b\u001a\u00020\u00032\u000e\b\u0002\u0010\t\u001a\b\u0012\u0004\u0012\u00020\u000b0\nHÆ\u0001J\u0013\u0010\u001d\u001a\u00020\u001e2\b\u0010\u001f\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010 \u001a\u00020\u0007HÖ\u0001J\t\u0010!\u001a\u00020\u0003HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u000e\u0010\u000fR\u0011\u0010\u0004\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\u0010\u0010\u0011R\u0011\u0010\u0006\u001a\u00020\u0007¢\u0006\b\n\u0000\u001a\u0004\b\u0012\u0010\u0013R\u0011\u0010\b\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0014\u0010\u000fR\u0017\u0010\t\u001a\b\u0012\u0004\u0012\u00020\u000b0\n¢\u0006\b\n\u0000\u001a\u0004\b\u0015\u0010\u0016¨\u0006\""}, d2 = {"Lcom/shilapi/xcertplay/settings/ZCarPlayDashboard$Shortcut;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "title", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "icon", "Lcom/shilapi/xcertplay/settings/ZCarPlaySymbol$Kind;", "badgeIndex", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "value", "click", "Lkotlin/Function0;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Ljava/lang/String;Lcom/shilapi/xcertplay/settings/ZCarPlaySymbol$Kind;ILjava/lang/String;Lkotlin/jvm/functions/Function0;)V", "getTitle", "()Ljava/lang/String;", "getIcon", "()Lcom/shilapi/xcertplay/settings/ZCarPlaySymbol$Kind;", "getBadgeIndex", "()I", "getValue", "getClick", "()Lkotlin/jvm/functions/Function0;", "component1", "component2", "component3", "component4", "component5", "copy", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", "hashCode", "toString", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     static final /* data */ class Shortcut {
         private final int badgeIndex;
@@ -1272,7 +1224,6 @@ public final class ZCarPlayDashboard extends android.widget.LinearLayout {
         private final java.lang.String title;
         private final java.lang.String value;
 
-        /* JADX WARN: Multi-variable type inference failed */
         public static /* synthetic */ com.shilapi.xcertplay.settings.ZCarPlayDashboard.Shortcut copy$default(com.shilapi.xcertplay.settings.ZCarPlayDashboard.Shortcut shortcut, java.lang.String str, com.shilapi.xcertplay.settings.ZCarPlaySymbol.Kind kind, int i, java.lang.String str2, kotlin.jvm.functions.Function0 function0, int i2, java.lang.Object obj) {
             if ((i2 & 1) != 0) {
                 str = shortcut.title;
@@ -1294,22 +1245,18 @@ public final class ZCarPlayDashboard extends android.widget.LinearLayout {
             return shortcut.copy(str, kind, i3, str2, function1);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final java.lang.String getTitle() {
             return this.title;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final com.shilapi.xcertplay.settings.ZCarPlaySymbol.Kind getIcon() {
             return this.icon;
         }
 
-        /* JADX INFO: renamed from: component3, reason: from getter */
         public final int getBadgeIndex() {
             return this.badgeIndex;
         }
 
-        /* JADX INFO: renamed from: component4, reason: from getter */
         public final java.lang.String getValue() {
             return this.value;
         }
@@ -1378,7 +1325,6 @@ public final class ZCarPlayDashboard extends android.widget.LinearLayout {
         }
     }
 
-    /* JADX INFO: compiled from: ZCarPlayDashboard.kt */
     @kotlin.Metadata(d1 = {"\u00002\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\r\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0000\b\u0082\b\u0018\u00002\u00020\u0001B\u001f\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\u0006\u0010\u0006\u001a\u00020\u0007¢\u0006\u0004\b\b\u0010\tJ\t\u0010\u0010\u001a\u00020\u0003HÆ\u0003J\t\u0010\u0011\u001a\u00020\u0005HÆ\u0003J\t\u0010\u0012\u001a\u00020\u0007HÆ\u0003J'\u0010\u0013\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u00052\b\b\u0002\u0010\u0006\u001a\u00020\u0007HÆ\u0001J\u0013\u0010\u0014\u001a\u00020\u00152\b\u0010\u0016\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010\u0017\u001a\u00020\u0018HÖ\u0001J\t\u0010\u0019\u001a\u00020\u001aHÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\n\u0010\u000bR\u0011\u0010\u0004\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\f\u0010\rR\u0011\u0010\u0006\u001a\u00020\u0007¢\u0006\b\n\u0000\u001a\u0004\b\u000e\u0010\u000f¨\u0006\u001b"}, d2 = {"Lcom/shilapi/xcertplay/settings/ZCarPlayDashboard$PillViews;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "container", "Landroid/widget/LinearLayout;", "dot", "Landroid/view/View;", "label", "Landroid/widget/TextView;", "<init>", "(Landroid/widget/LinearLayout;Landroid/view/View;Landroid/widget/TextView;)V", "getContainer", "()Landroid/widget/LinearLayout;", "getDot", "()Landroid/view/View;", "getLabel", "()Landroid/widget/TextView;", "component1", "component2", "component3", "copy", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", "hashCode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "toString", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static final /* data */ class PillViews {
         private final android.widget.LinearLayout container;
@@ -1398,17 +1344,14 @@ public final class ZCarPlayDashboard extends android.widget.LinearLayout {
             return pillViews.copy(linearLayout, view, textView);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final android.widget.LinearLayout getContainer() {
             return this.container;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final android.view.View getDot() {
             return this.dot;
         }
 
-        /* JADX INFO: renamed from: component3, reason: from getter */
         public final android.widget.TextView getLabel() {
             return this.label;
         }
@@ -1461,48 +1404,39 @@ public final class ZCarPlayDashboard extends android.widget.LinearLayout {
         }
     }
 
-    /* JADX INFO: renamed from: fpFetchHeroHeadingCaption, reason: from getter */
     public final android.widget.TextView getHeroTitleLabel() {
         return this.heroTitleLabel;
     }
 
-    /* JADX INFO: renamed from: fpFetchLinkCaption, reason: from getter */
     public final android.widget.TextView getTransportLabel() {
         return this.transportLabel;
     }
 
-    /* JADX INFO: renamed from: fpFetchStateCaption, reason: from getter */
     public final android.widget.TextView getStatusLabel() {
         return this.statusLabel;
     }
 
-    /* JADX INFO: renamed from: fpFetchHintCaption, reason: from getter */
     public final android.widget.TextView getHintLabel() {
         return this.hintLabel;
     }
 
-    /* JADX INFO: renamed from: fpFetchProblemCaption, reason: from getter */
     public final android.widget.TextView getProblemLabel() {
         return this.problemLabel;
     }
 
-    /* JADX INFO: renamed from: fpFetchAttachCtrl, reason: from getter */
     public final android.widget.Button getConnectButton() {
         return this.connectButton;
     }
 
-    /* JADX INFO: renamed from: fpFetchDetachCtrl, reason: from getter */
     public final android.widget.Button getDisconnectButton() {
         return this.disconnectButton;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final android.view.View _init_$lambda$41(com.shilapi.xcertplay.settings.ZCarPlayDashboard zcplayDashboard, com.shilapi.xcertplay.settings.ZCarPlayDashboard.Shortcut shortcut) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(shortcut, "item");
         return zcplayDashboard.fpOpShortcutCell(shortcut);
     }
 
-    /* JADX INFO: compiled from: ZCarPlayDashboard.kt */
     @kotlin.Metadata(d1 = {"\u0000(\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0002\b\u0013\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0010\b\n\u0002\b\u0002\b\u0086\b\u0018\u00002\u00020\u0001B3\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\u0006\u0010\u0006\u001a\u00020\u0005\u0012\b\b\u0002\u0010\u0007\u001a\u00020\u0005\u0012\b\b\u0002\u0010\b\u001a\u00020\u0005¢\u0006\u0004\b\t\u0010\nJ\t\u0010\u0012\u001a\u00020\u0003HÆ\u0003J\t\u0010\u0013\u001a\u00020\u0005HÆ\u0003J\t\u0010\u0014\u001a\u00020\u0005HÆ\u0003J\t\u0010\u0015\u001a\u00020\u0005HÆ\u0003J\t\u0010\u0016\u001a\u00020\u0005HÆ\u0003J;\u0010\u0017\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u00052\b\b\u0002\u0010\u0006\u001a\u00020\u00052\b\b\u0002\u0010\u0007\u001a\u00020\u00052\b\b\u0002\u0010\b\u001a\u00020\u0005HÆ\u0001J\u0013\u0010\u0018\u001a\u00020\u00192\b\u0010\u001a\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010\u001b\u001a\u00020\u001cHÖ\u0001J\t\u0010\u001d\u001a\u00020\u0005HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u000b\u0010\fR\u0011\u0010\u0004\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\r\u0010\u000eR\u0011\u0010\u0006\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\u000f\u0010\u000eR\u0011\u0010\u0007\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\u0010\u0010\u000eR\u0011\u0010\b\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\u0011\u0010\u000e¨\u0006\u001e"}, d2 = {"Lcom/shilapi/xcertplay/settings/ZCarPlayDashboard$VehicleFigure;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "icon", "Lcom/shilapi/xcertplay/settings/ZCarPlaySymbol$Kind;", "title", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "value", "secondary", "trailingHint", "<init>", "(Lcom/shilapi/xcertplay/settings/ZCarPlaySymbol$Kind;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V", "getIcon", "()Lcom/shilapi/xcertplay/settings/ZCarPlaySymbol$Kind;", "getTitle", "()Ljava/lang/String;", "getValue", "getSecondary", "getTrailingHint", "component1", "component2", "component3", "component4", "component5", "copy", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", "hashCode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "toString", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final /* data */ class VehicleFigure {
         private final com.shilapi.xcertplay.settings.ZCarPlaySymbol.Kind icon;
@@ -1532,27 +1466,22 @@ public final class ZCarPlayDashboard extends android.widget.LinearLayout {
             return vehicleFigure.copy(kind, str, str6, str3, str5);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final com.shilapi.xcertplay.settings.ZCarPlaySymbol.Kind getIcon() {
             return this.icon;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final java.lang.String getTitle() {
             return this.title;
         }
 
-        /* JADX INFO: renamed from: component3, reason: from getter */
         public final java.lang.String getValue() {
             return this.value;
         }
 
-        /* JADX INFO: renamed from: component4, reason: from getter */
         public final java.lang.String getSecondary() {
             return this.secondary;
         }
 
-        /* JADX INFO: renamed from: component5, reason: from getter */
         public final java.lang.String getTrailingHint() {
             return this.trailingHint;
         }
@@ -1662,7 +1591,6 @@ public final class ZCarPlayDashboard extends android.widget.LinearLayout {
         }), params(10));
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final android.view.View updateVehicle$lambda$43(com.shilapi.xcertplay.settings.ZCarPlayDashboard zcplayDashboard, kotlin.Pair pair) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(pair, "<destruct>");
         return zcplayDashboard.fpCarCell((com.shilapi.xcertplay.settings.ZCarPlayDashboard.VehicleFigure) pair.component2(), ((java.lang.Number) pair.component1()).intValue());
@@ -1886,8 +1814,6 @@ public final class ZCarPlayDashboard extends android.widget.LinearLayout {
         return linearLayout;
     }
 
-    /* JADX WARN: Code duplicated, block: B:10:0x0109 A[PHI: r1
-      0x0109: PHI (r1v51 java.lang.Integer) = (r1v20 java.lang.Integer), (r1v24 java.lang.Integer) binds: [B:9:0x0107, B:15:0x0132] A[DONT_GENERATE, DONT_INLINE]] */
     private final android.widget.LinearLayout fpOpShortcutCell(final com.shilapi.xcertplay.settings.ZCarPlayDashboard.Shortcut shortcut) {
         int iIntValue;
         android.widget.LinearLayout linearLayout = new android.widget.LinearLayout(getContext());
@@ -1961,7 +1887,6 @@ public final class ZCarPlayDashboard extends android.widget.LinearLayout {
         return linearLayout;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void shortcutCell$lambda$68$lambda$67(com.shilapi.xcertplay.settings.ZCarPlayDashboard.Shortcut shortcut, android.view.View view) {
         shortcut.fpFetchClick().invoke();
     }
@@ -2138,12 +2063,10 @@ public final class ZCarPlayDashboard extends android.widget.LinearLayout {
         return zcplayDashboard.text(str, i, i2, z);
     }
 
-    /* JADX INFO: compiled from: ZCarPlayDashboard.kt */
     @kotlin.Metadata(d1 = {"\u0000 \n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u0002\n\u0000\n\u0002\u0010\b\n\u0002\b\u0002\b\u0082\u0004\u0018\u00002\u00020\u0001B\u000f\u0012\u0006\u0010\u0002\u001a\u00020\u0003¢\u0006\u0004\b\u0004\u0010\u0005J\u0018\u0010\u0006\u001a\u00020\u00072\u0006\u0010\b\u001a\u00020\t2\u0006\u0010\n\u001a\u00020\tH\u0014¨\u0006\u000b"}, d2 = {"Lcom/shilapi/xcertplay/settings/ZCarPlayDashboard$EqualHeightPairRow;", "Landroid/widget/LinearLayout;", "context", "Landroid/content/Context;", "<init>", "(Lcom/shilapi/xcertplay/settings/ZCarPlayDashboard;Landroid/content/Context;)V", "onMeasure", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "widthMeasureSpec", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "heightMeasureSpec", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     private final class EqualHeightPairRow extends android.widget.LinearLayout {
         final /* synthetic */ com.shilapi.xcertplay.settings.ZCarPlayDashboard this$0;
 
-        /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
         public EqualHeightPairRow(com.shilapi.xcertplay.settings.ZCarPlayDashboard zcplayDashboard, android.content.Context context) {
             super(context);
             kotlin.jvm.internal.Intrinsics.checkNotNullParameter(context, "context");
@@ -2190,12 +2113,10 @@ public final class ZCarPlayDashboard extends android.widget.LinearLayout {
         }
     }
 
-    /* JADX INFO: compiled from: ZCarPlayDashboard.kt */
     @kotlin.Metadata(d1 = {"\u0000 \n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u0002\n\u0000\n\u0002\u0010\b\n\u0002\b\u0002\b\u0082\u0004\u0018\u00002\u00020\u0001B\u000f\u0012\u0006\u0010\u0002\u001a\u00020\u0003¢\u0006\u0004\b\u0004\u0010\u0005J\u0018\u0010\u0006\u001a\u00020\u00072\u0006\u0010\b\u001a\u00020\t2\u0006\u0010\n\u001a\u00020\tH\u0014¨\u0006\u000b"}, d2 = {"Lcom/shilapi/xcertplay/settings/ZCarPlayDashboard$HeroActionsRow;", "Landroid/widget/LinearLayout;", "context", "Landroid/content/Context;", "<init>", "(Lcom/shilapi/xcertplay/settings/ZCarPlayDashboard;Landroid/content/Context;)V", "onMeasure", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "widthMeasureSpec", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "heightMeasureSpec", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     private final class HeroActionsRow extends android.widget.LinearLayout {
         final /* synthetic */ com.shilapi.xcertplay.settings.ZCarPlayDashboard this$0;
 
-        /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
         public HeroActionsRow(com.shilapi.xcertplay.settings.ZCarPlayDashboard zcplayDashboard, android.content.Context context) {
             super(context);
             kotlin.jvm.internal.Intrinsics.checkNotNullParameter(context, "context");
@@ -2387,7 +2308,6 @@ public final class ZCarPlayDashboard extends android.widget.LinearLayout {
         return layoutParams;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final int dp(int value) {
         com.shilapi.xcertplay.settings.ZCarPlayChrome zcplayChrome = com.shilapi.xcertplay.settings.ZCarPlayChrome.INSTANCE;
         android.content.Context context = getContext();
@@ -2395,7 +2315,6 @@ public final class ZCarPlayDashboard extends android.widget.LinearLayout {
         return zcplayChrome.dp(context, value);
     }
 
-    /* JADX INFO: compiled from: ZCarPlayDashboard.kt */
     @kotlin.Metadata(d1 = {"\u0000\u001a\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\u0007\n\u0000\n\u0002\u0010\b\n\u0002\b \b\u0082\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003R\u000e\u0010\u0004\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0007X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\u0007X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\t\u001a\u00020\u0007X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\n\u001a\u00020\u0007X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u000b\u001a\u00020\u0007X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\f\u001a\u00020\u0007X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\r\u001a\u00020\u0007X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u000e\u001a\u00020\u0007X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u000f\u001a\u00020\u0007X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0010\u001a\u00020\u0007X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0011\u001a\u00020\u0007X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0012\u001a\u00020\u0007X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0013\u001a\u00020\u0007X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0014\u001a\u00020\u0007X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0015\u001a\u00020\u0007X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0016\u001a\u00020\u0007X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0017\u001a\u00020\u0007X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0018\u001a\u00020\u0007X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0019\u001a\u00020\u0007X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u001a\u001a\u00020\u0007X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u001b\u001a\u00020\u0007X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u001c\u001a\u00020\u0007X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u001d\u001a\u00020\u0007X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u001e\u001a\u00020\u0007X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u001f\u001a\u00020\u0007X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010 \u001a\u00020\u0007X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010!\u001a\u00020\u0007X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\"\u001a\u00020\u0007X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010#\u001a\u00020\u0007X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010$\u001a\u00020\u0007X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010%\u001a\u00020\u0007X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010&\u001a\u00020\u0007X\u0086T¢\u0006\u0002\n\u0000¨\u0006'"}, d2 = {"Lcom/shilapi/xcertplay/settings/ZCarPlayDashboard$Companion;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "HERO_WEIGHT", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "HERO_ART_MIN_WIDTH_DP", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "DEVICE_TWO_BTN_MIN_WIDTH_DP", "HERO_SP", "TITLE_WIDE_SP", "TITLE_COMPACT_SP", "DEVICE_NAME_SP", "VEHICLE_VALUE_SP", "VEHICLE_MULTI_VALUE_SP", "VEHICLE_HINT_SP", "TRAY_VALUE_SP", "SECTION_SP", "BODY_SP", "HERO_ACTION_SP", "HERO_ACTION_MIN_WIDTH_DP", "SMALL_SP", "CAPTION_SP", "DEVICE_BTN_SP", "FOOTER_SP", "PILL_SP", "EYEBROW_SP", "BADGE_DP", "BADGE_ICON_DP", "DEVICE_BTN_HEIGHT_DP", "DEVICE_BTN_RADIUS_DP", "HERO_COPY_TOP_DP", "HERO_ACTION_GAP_DP", "SECTION_TOP_GAP_DP", "ACTION_INSET_DP", "COMPACT_ACTION_INSET_DP", "ACTION_VERTICAL_INSET_DP", "LINE_GAP_DP", "FOCUS_RING_DP", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static final class Companion {
         public /* synthetic */ Companion(kotlin.jvm.internal.DefaultConstructorMarker defaultConstructorMarker) {

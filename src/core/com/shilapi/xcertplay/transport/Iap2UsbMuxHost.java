@@ -1,12 +1,10 @@
 package com.shilapi.xcertplay.transport;
 
-/* JADX INFO: compiled from: Iap2UsbMuxHost.kt */
 @kotlin.Metadata(d1 = {"\u0000p\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\t\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u000e\n\u0002\u0010\u0002\n\u0002\b\u0003\n\u0002\u0010\u0000\n\u0002\b\u0002\n\u0002\u0010%\n\u0002\u0010\b\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\n\n\u0002\u0010\u0012\n\u0002\b\u0006\n\u0002\u0018\u0002\n\u0002\b\u000b\u0018\u0000 =2\u00020\u0001:\u0001=B-\b\u0002\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\u0012\u0010\u0006\u001a\u000e\u0012\u0004\u0012\u00020\b\u0012\u0004\u0012\u00020\t0\u0007¢\u0006\u0004\b\n\u0010\u000bJ\u001a\u0010\"\u001a\u00020\u00122\b\b\u0002\u0010#\u001a\u00020\u00112\b\b\u0002\u0010$\u001a\u00020\u0005J\b\u0010%\u001a\u00020\tH\u0016J=\u0010&\u001a\u00020\t2\u0006\u0010'\u001a\u00020\u00112\u0006\u0010#\u001a\u00020\u00112\u0006\u0010(\u001a\u00020\u00112\u0006\u0010)\u001a\u00020\u00112\u0006\u0010*\u001a\u00020\u00112\u0006\u0010+\u001a\u00020,H\u0000¢\u0006\u0002\b-J\u0015\u0010.\u001a\u00020\t2\u0006\u0010/\u001a\u00020\u0012H\u0000¢\u0006\u0002\b0J\b\u00101\u001a\u00020\tH\u0002J\u0012\u00102\u001a\u0004\u0018\u0001032\u0006\u0010$\u001a\u00020\u0005H\u0002J\u0018\u00104\u001a\u00020\t2\u0006\u00105\u001a\u00020\u00112\u0006\u0010+\u001a\u00020,H\u0002J\b\u00106\u001a\u00020\tH\u0002J\u0010\u00107\u001a\u00020\t2\u0006\u00108\u001a\u00020,H\u0002J\u0010\u00109\u001a\u00020\t2\u0006\u0010:\u001a\u00020\u0016H\u0002J\b\u0010;\u001a\u00020\u0011H\u0002J\b\u0010<\u001a\u00020\tH\u0002R\u000e\u0010\u0002\u001a\u00020\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010\u0006\u001a\u000e\u0012\u0004\u0012\u00020\b\u0012\u0004\u0012\u00020\t0\u0007X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\f\u001a\u00020\rX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u000e\u001a\u00020\rX\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010\u000f\u001a\u000e\u0012\u0004\u0012\u00020\u0011\u0012\u0004\u0012\u00020\u00120\u0010X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0013\u001a\u00020\u0014X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u0015\u001a\u0004\u0018\u00010\u0016X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0017\u001a\u00020\u0011X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0018\u001a\u00020\u0011X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0019\u001a\u00020\u0011X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u001a\u001a\u00020\u001bX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u001c\u001a\u00020\u001bX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u001d\u001a\u00020\u0011X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u001e\u001a\u00020\u001fX\u0082.¢\u0006\u0002\n\u0000R\u000e\u0010 \u001a\u00020!X\u0082\u0004¢\u0006\u0002\n\u0000¨\u0006>"}, d2 = {"Lcom/shilapi/xcertplay/transport/Iap2UsbMuxHost;", "Ljava/io/Closeable;", "pipe", "Lcom/shilapi/xcertplay/transport/Iap2UsbSession;", "readTimeoutMillis", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "onDiagnostic", "Lkotlin/Function1;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Lcom/shilapi/xcertplay/transport/Iap2UsbSession;JLkotlin/jvm/functions/Function1;)V", "stateLock", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "writeLock", "connections", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Lcom/shilapi/xcertplay/transport/Iap2UsbMuxTcpConnection;", "closed", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "failure", "Lcom/shilapi/xcertplay/transport/IphoneUsbException;", "nextMuxSequence", "nextMuxAcknowledgement", "receivedFrames", "loggedControlFrames", "Ljava/util/concurrent/atomic/AtomicInteger;", "loggedLargeWrites", "nextSourcePort", "readerThread", "Ljava/lang/Thread;", "receiveFrames", "Lcom/shilapi/xcertplay/transport/UsbMuxFrameBuffer;", "connect", "destinationPort", "timeoutMillis", "close", "sendTcp", "sourcePort", "sequence", "acknowledgement", "flags", "payload", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "sendTcp$shared", "removeConnection", "connection", "removeConnection$shared", "begin", "takeFrame", "Lcom/shilapi/xcertplay/transport/UsbMuxFrame;", "sendFrame", "protocol", "readerLoop", "dispatchTcp", "frame", "fail", com.shilapi.xcertplay.MapEmbedService.KEY_ERROR, "allocateSourcePortLocked", "checkOpenLocked", "Companion", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class Iap2UsbMuxHost implements java.io.Closeable {
     private static final long CLOSE_JOIN_MARGIN_MILLIS = 100;
     private static final long CONNECT_TIMEOUT_MILLIS = 5000;
 
-    /* JADX INFO: renamed from: Companion, reason: from kotlin metadata */
     public static final com.shilapi.xcertplay.transport.Iap2UsbMuxHost.Companion INSTANCE = new com.shilapi.xcertplay.transport.Iap2UsbMuxHost.Companion(null);
     private static final int FIRST_SOURCE_PORT = 1;
     private static final long HANDSHAKE_TIMEOUT_MILLIS = 60000;
@@ -47,7 +45,6 @@ public final class Iap2UsbMuxHost implements java.io.Closeable {
         this(iap2UsbSession, j, function1);
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
     private Iap2UsbMuxHost(com.shilapi.xcertplay.transport.Iap2UsbSession iap2UsbSession, long j, kotlin.jvm.functions.Function1<? super java.lang.String, kotlin.Unit> function1) {
         this.pipe = iap2UsbSession;
         this.readTimeoutMillis = j;
@@ -65,7 +62,6 @@ public final class Iap2UsbMuxHost implements java.io.Closeable {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit receiveFrames$lambda$1(com.shilapi.xcertplay.transport.Iap2UsbMuxHost iap2UsbMuxHost, java.lang.String str) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, "line");
         com.shilapi.xcertplay.DiagnosticLog.w("xcertplay-usb", str);
@@ -189,7 +185,6 @@ public final class Iap2UsbMuxHost implements java.io.Closeable {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void begin() throws com.shilapi.xcertplay.transport.IphoneUsbException.TimedOut, com.shilapi.xcertplay.transport.IphoneUsbException.Protocol {
         byte[] bArr = new byte[20];
         com.shilapi.xcertplay.transport.Iap2UsbMuxHost.Companion companion = INSTANCE;
@@ -292,7 +287,6 @@ public final class Iap2UsbMuxHost implements java.io.Closeable {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void fpOpReaderLoop() {
         while (true) {
             try {
@@ -383,7 +377,6 @@ public final class Iap2UsbMuxHost implements java.io.Closeable {
         }
     }
 
-    /* JADX INFO: compiled from: Iap2UsbMuxHost.kt */
     @kotlin.Metadata(d1 = {"\u0000B\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\b\n\u0002\b\t\n\u0002\u0010\t\n\u0002\b\u000b\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\u0010\u000e\n\u0002\u0010\u0002\n\u0002\b\u0002\n\u0002\u0010\u0012\n\u0002\b\u0007\b\u0086\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J.\u0010\u001a\u001a\u00020\u001b2\u0006\u0010\u001c\u001a\u00020\u001d2\b\b\u0002\u0010\u001e\u001a\u00020\u000f2\u0014\b\u0002\u0010\u001f\u001a\u000e\u0012\u0004\u0012\u00020!\u0012\u0004\u0012\u00020\"0 J \u0010#\u001a\u00020\"2\u0006\u0010$\u001a\u00020%2\u0006\u0010&\u001a\u00020\u00052\u0006\u0010'\u001a\u00020\u0005H\u0002J \u0010(\u001a\u00020\"2\u0006\u0010$\u001a\u00020%2\u0006\u0010&\u001a\u00020\u00052\u0006\u0010'\u001a\u00020\u0005H\u0002J\u0018\u0010)\u001a\u00020\u00052\u0006\u0010*\u001a\u00020%2\u0006\u0010&\u001a\u00020\u0005H\u0002J\u0018\u0010+\u001a\u00020\u00052\u0006\u0010*\u001a\u00020%2\u0006\u0010&\u001a\u00020\u0005H\u0002R\u000e\u0010\u0004\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0007\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\t\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\n\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u000b\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\f\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\r\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u000e\u001a\u00020\u000fX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0010\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0011\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0012\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0013\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0014\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0015\u001a\u00020\u000fX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0016\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0017\u001a\u00020\u000fX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0018\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0019\u001a\u00020\u000fX\u0082T¢\u0006\u0002\n\u0000¨\u0006,"}, d2 = {"Lcom/shilapi/xcertplay/transport/Iap2UsbMuxHost$Companion;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "LOCKDOWN_PORT", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "LOGGED_RX_FRAMES", "PROTOCOL_VERSION", "PROTOCOL_SETUP", "PROTOCOL_TCP", "USBMUX_VERSION", "SETUP_VALUE", "MUX_MAGIC", "VERSION_MESSAGE_BYTES", "NANOS_PER_MILLISECOND", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "MUX_HEADER_BYTES", "TCP_HEADER_BYTES", "TCP_SYN_FIN_RST", "TCP_WINDOW_FIELD", "FIRST_SOURCE_PORT", "HANDSHAKE_TIMEOUT_MILLIS", "MAX_STALE_HANDSHAKE_FRAMES", "CONNECT_TIMEOUT_MILLIS", "WRITE_TIMEOUT_MILLIS", "CLOSE_JOIN_MARGIN_MILLIS", "open", "Lcom/shilapi/xcertplay/transport/Iap2UsbMuxHost;", "pipe", "Lcom/shilapi/xcertplay/transport/Iap2UsbSession;", "readTimeoutMillis", "onDiagnostic", "Lkotlin/Function1;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "putU16", "target", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "offset", "value", "putU32", "readU16", "source", "readU32", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final class Companion {
         public /* synthetic */ Companion(kotlin.jvm.internal.DefaultConstructorMarker defaultConstructorMarker) {
@@ -393,7 +386,6 @@ public final class Iap2UsbMuxHost implements java.io.Closeable {
         private Companion() {
         }
 
-        /* JADX WARN: Multi-variable type inference failed */
         public static /* synthetic */ com.shilapi.xcertplay.transport.Iap2UsbMuxHost open$default(com.shilapi.xcertplay.transport.Iap2UsbMuxHost.Companion companion, com.shilapi.xcertplay.transport.Iap2UsbSession iap2UsbSession, long j, kotlin.jvm.functions.Function1 function1, int i, java.lang.Object obj) {
             if ((i & 2) != 0) {
                 j = 1000;
@@ -408,7 +400,6 @@ public final class Iap2UsbMuxHost implements java.io.Closeable {
             return companion.open(iap2UsbSession, j, function1);
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final kotlin.Unit open$lambda$0(java.lang.String str) {
             kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, com.shilapi.xcertplay.AppLocale.ITALIAN);
             return kotlin.Unit.INSTANCE;
@@ -430,13 +421,11 @@ public final class Iap2UsbMuxHost implements java.io.Closeable {
             }
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public final void fpPlaceU16(byte[] bArr, int i, int i2) {
             bArr[i] = (byte) (i2 >>> 8);
             bArr[i + 1] = (byte) i2;
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public final void fpPlaceU32(byte[] bArr, int i, int i2) {
             bArr[i] = (byte) (i2 >>> 24);
             bArr[i + 1] = (byte) (i2 >>> 16);
@@ -444,12 +433,10 @@ public final class Iap2UsbMuxHost implements java.io.Closeable {
             bArr[i + 3] = (byte) i2;
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public final int fpScanU16(byte[] bArr, int i) {
             return (bArr[i + 1] & 255) | ((bArr[i] & 255) << 8);
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public final int readU32(byte[] source, int offset) {
             return (source[offset + 3] & 255) | ((source[offset] & 255) << 24) | ((source[offset + 1] & 255) << 16) | ((source[offset + 2] & 255) << 8);
         }

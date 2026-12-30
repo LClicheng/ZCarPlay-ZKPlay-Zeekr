@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.network;
 
-/* JADX INFO: compiled from: HotspotJoinRepair.kt */
 @kotlin.Metadata(d1 = {"\u0000<\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\u0002\n\u0002\b\u0005\u0018\u0000 \u00172\u00020\u0001:\u0004\u0014\u0015\u0016\u0017B\u0007¢\u0006\u0004\b\u0002\u0010\u0003J\"\u0010\f\u001a\u00020\r2\u0006\u0010\u000e\u001a\u00020\u000b2\u0006\u0010\u000f\u001a\u00020\u00102\n\b\u0002\u0010\u0011\u001a\u0004\u0018\u00010\tJ\u0006\u0010\u0012\u001a\u00020\u0013R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\u0006\u001a\u0004\u0018\u00010\u0007X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\b\u001a\u0004\u0018\u00010\tX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\n\u001a\u0004\u0018\u00010\u000bX\u0082\u000e¢\u0006\u0002\n\u0000¨\u0006\u0018"}, d2 = {"Lcom/shilapi/xcertplay/network/HotspotJoinRepair;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", com.shilapi.xcertplay.network.WifiScanPauseSession.CANCELLED, "Ljava/util/concurrent/atomic/AtomicBoolean;", "adb", "Lcom/shilapi/xcertplay/adb/LocalAdb;", "request", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "app", "Landroid/content/Context;", "run", "Lcom/shilapi/xcertplay/network/HotspotJoinRepair$Result;", "context", "action", "Lcom/shilapi/xcertplay/network/HotspotJoinRepair$Action;", "token", "cancel", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Action", "Code", "Result", "Companion", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class HotspotJoinRepair {
     public static final java.lang.String HEADER = "DIPLAY_HOTSPOT_JOIN_V1";
@@ -9,11 +8,9 @@ public final class HotspotJoinRepair {
     private final java.util.concurrent.atomic.AtomicBoolean cancelled = new java.util.concurrent.atomic.AtomicBoolean();
     private volatile java.lang.String request;
 
-    /* JADX INFO: renamed from: Companion, reason: from kotlin metadata */
     public static final com.shilapi.xcertplay.network.HotspotJoinRepair.Companion INSTANCE = new com.shilapi.xcertplay.network.HotspotJoinRepair.Companion(null);
     private static final java.util.concurrent.locks.ReentrantLock operations = new java.util.concurrent.locks.ReentrantLock();
 
-    /* JADX INFO: compiled from: HotspotJoinRepair.kt */
     @kotlin.Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0010\u0010\n\u0002\b\u0006\b\u0086\u0081\u0002\u0018\u00002\b\u0012\u0004\u0012\u00020\u00000\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003j\u0002\b\u0004j\u0002\b\u0005j\u0002\b\u0006¨\u0006\u0007"}, d2 = {"Lcom/shilapi/xcertplay/network/HotspotJoinRepair$Action;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Ljava/lang/String;I)V", "CHECK", "APPLY", "RESTORE", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public enum Action {
         CHECK,
@@ -27,7 +24,6 @@ public final class HotspotJoinRepair {
         }
     }
 
-    /* JADX INFO: compiled from: HotspotJoinRepair.kt */
     @kotlin.Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0010\u0010\n\u0002\b\u0015\b\u0086\u0081\u0002\u0018\u00002\b\u0012\u0004\u0012\u00020\u00000\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003j\u0002\b\u0004j\u0002\b\u0005j\u0002\b\u0006j\u0002\b\u0007j\u0002\b\bj\u0002\b\tj\u0002\b\nj\u0002\b\u000bj\u0002\b\fj\u0002\b\rj\u0002\b\u000ej\u0002\b\u000fj\u0002\b\u0010j\u0002\b\u0011j\u0002\b\u0012j\u0002\b\u0013j\u0002\b\u0014j\u0002\b\u0015¨\u0006\u0016"}, d2 = {"Lcom/shilapi/xcertplay/network/HotspotJoinRepair$Code;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Ljava/lang/String;I)V", "READY", "ALREADY_PRESENT", "APPLIED", "RESTORED", "UNSUPPORTED", "DRIFT", "FIRMWARE_CHANGED", "HOTSPOT_ON", "UNKNOWN_STATE", "CANCELLED", "FAILED_ROLLED_BACK", "RECOVERY_REQUIRED", "STORAGE_FAILED", "BUSY", "ADB_OFF", "NOT_APPROVED", "PAIRING_ONLY", "UNKNOWN", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public enum Code {
         READY,
@@ -56,7 +52,6 @@ public final class HotspotJoinRepair {
         }
     }
 
-    /* JADX INFO: compiled from: HotspotJoinRepair.kt */
     @kotlin.Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
     public static final /* synthetic */ class WhenMappings {
         public static final /* synthetic */ int[] $EnumSwitchMapping$0;
@@ -83,7 +78,6 @@ public final class HotspotJoinRepair {
         }
     }
 
-    /* JADX INFO: compiled from: HotspotJoinRepair.kt */
     @kotlin.Metadata(d1 = {"\u0000&\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\u000b\n\u0002\b\u000f\n\u0002\u0010\b\n\u0002\b\u0002\b\u0086\b\u0018\u00002\u00020\u0001B%\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\n\b\u0002\u0010\u0004\u001a\u0004\u0018\u00010\u0005\u0012\b\b\u0002\u0010\u0006\u001a\u00020\u0007¢\u0006\u0004\b\b\u0010\tJ\t\u0010\u0010\u001a\u00020\u0003HÆ\u0003J\u000b\u0010\u0011\u001a\u0004\u0018\u00010\u0005HÆ\u0003J\t\u0010\u0012\u001a\u00020\u0007HÆ\u0003J)\u0010\u0013\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\n\b\u0002\u0010\u0004\u001a\u0004\u0018\u00010\u00052\b\b\u0002\u0010\u0006\u001a\u00020\u0007HÆ\u0001J\u0013\u0010\u0014\u001a\u00020\u00072\b\u0010\u0015\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010\u0016\u001a\u00020\u0017HÖ\u0001J\t\u0010\u0018\u001a\u00020\u0005HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\n\u0010\u000bR\u0013\u0010\u0004\u001a\u0004\u0018\u00010\u0005¢\u0006\b\n\u0000\u001a\u0004\b\f\u0010\rR\u0011\u0010\u0006\u001a\u00020\u0007¢\u0006\b\n\u0000\u001a\u0004\b\u000e\u0010\u000f¨\u0006\u0019"}, d2 = {"Lcom/shilapi/xcertplay/network/HotspotJoinRepair$Result;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "code", "Lcom/shilapi/xcertplay/network/HotspotJoinRepair$Code;", "token", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "rollback", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Lcom/shilapi/xcertplay/network/HotspotJoinRepair$Code;Ljava/lang/String;Z)V", "getCode", "()Lcom/shilapi/xcertplay/network/HotspotJoinRepair$Code;", "getToken", "()Ljava/lang/String;", "getRollback", "()Z", "component1", "component2", "component3", "copy", "equals", "other", "hashCode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "toString", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final /* data */ class Result {
         private final com.shilapi.xcertplay.network.HotspotJoinRepair.Code code;
@@ -103,17 +97,14 @@ public final class HotspotJoinRepair {
             return result.copy(code, str, z);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final com.shilapi.xcertplay.network.HotspotJoinRepair.Code getCode() {
             return this.code;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final java.lang.String getToken() {
             return this.token;
         }
 
-        /* JADX INFO: renamed from: component3, reason: from getter */
         public final boolean getRollback() {
             return this.rollback;
         }
@@ -285,7 +276,6 @@ public final class HotspotJoinRepair {
         thread.start();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void cancel$lambda$4(com.shilapi.xcertplay.network.HotspotJoinRepair hotspotJoinRepair, android.content.Context context, java.lang.String str) {
         try {
             kotlin.Result.Companion companion = kotlin.Result.Companion;
@@ -316,7 +306,6 @@ public final class HotspotJoinRepair {
         }
     }
 
-    /* JADX INFO: compiled from: HotspotJoinRepair.kt */
     @kotlin.Metadata(d1 = {"\u0000(\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\u000b\n\u0002\b\n\n\u0002\u0018\u0002\n\u0002\b\u0003\b\u0086\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0015\u0010\b\u001a\u00020\t2\u0006\u0010\n\u001a\u00020\u0007H\u0000¢\u0006\u0002\b\u000bJ7\u0010\f\u001a\u00020\u00072\u0006\u0010\r\u001a\u00020\u00072\u0006\u0010\u000e\u001a\u00020\u00072\u0006\u0010\u000f\u001a\u00020\u00072\u0006\u0010\u0010\u001a\u00020\u00072\b\u0010\u0011\u001a\u0004\u0018\u00010\u0007H\u0000¢\u0006\u0002\b\u0012J\u0017\u0010\u0013\u001a\u00020\u00142\b\u0010\u0015\u001a\u0004\u0018\u00010\u0007H\u0000¢\u0006\u0002\b\u0016R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0007X\u0080T¢\u0006\u0002\n\u0000¨\u0006\u0017"}, d2 = {"Lcom/shilapi/xcertplay/network/HotspotJoinRepair$Companion;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "operations", "Ljava/util/concurrent/locks/ReentrantLock;", "HEADER", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "validToken", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "value", "validToken$shared", "command", "apk", "packageName", "action", "request", "token", "command$shared", "parse", "Lcom/shilapi/xcertplay/network/HotspotJoinRepair$Result;", "output", "parse$shared", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final class Companion {
         public /* synthetic */ Companion(kotlin.jvm.internal.DefaultConstructorMarker defaultConstructorMarker) {

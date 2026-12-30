@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay;
 
-/* JADX INFO: compiled from: VehicleFusionLayout.kt */
 @kotlin.Metadata(d1 = {"\u00002\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\u0007\n\u0002\b\u0005\n\u0002\u0010\b\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0010\u000b\n\u0002\b\u0006\n\u0002\u0018\u0002\n\u0002\b\u0004\bÀ\u0002\u0018\u00002\u00020\u0001:\u0001\u001cB\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003JW\u0010\n\u001a\u0004\u0018\u00010\u000b2\u0006\u0010\f\u001a\u00020\r2\u0006\u0010\u000e\u001a\u00020\u000b2\u0006\u0010\u000f\u001a\u00020\u000b2\u0006\u0010\u0010\u001a\u00020\u00052\u0006\u0010\u0011\u001a\u00020\u00122\u0006\u0010\u0013\u001a\u00020\u00122\u0006\u0010\u0014\u001a\u00020\u00122\u0006\u0010\u0015\u001a\u00020\u00122\b\b\u0002\u0010\u0016\u001a\u00020\u0005¢\u0006\u0002\u0010\u0017J0\u0010\u0018\u001a\u00020\u00192\u0006\u0010\u001a\u001a\u00020\u00052\u0006\u0010\u001b\u001a\u00020\u00052\u0006\u0010\u0011\u001a\u00020\u00122\u0006\u0010\u0014\u001a\u00020\u00122\b\b\u0002\u0010\u0016\u001a\u00020\u0005R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0007\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\t\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000¨\u0006\u001d"}, d2 = {"Lcom/shilapi/xcertplay/VehicleFusionLayout;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "DESIRED_SHARE", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "MAX_SHARE", "MIN_READABLE_WIDTH_DP", "MAX_WIDTH_DP", "MIN_HEIGHT_DP", "selectArea", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "areas", "Lcom/shilapi/xcertplay/CarPlayViewAreas;", com.shilapi.xcertplay.MapEmbedService.KEY_WIDTH, com.shilapi.xcertplay.MapEmbedService.KEY_HEIGHT, "density", "multiWindow", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "portrait", "enabled", "requestedVisible", "fontScale", "(Lcom/shilapi/xcertplay/CarPlayViewAreas;IIFZZZZF)Ljava/lang/Integer;", "resolve", "Lcom/shilapi/xcertplay/VehicleFusionLayout$Plan;", "widthDp", "heightDp", "Plan", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class VehicleFusionLayout {
     private static final float DESIRED_SHARE = 0.2f;
@@ -13,7 +12,6 @@ public final class VehicleFusionLayout {
     private VehicleFusionLayout() {
     }
 
-    /* JADX INFO: compiled from: VehicleFusionLayout.kt */
     @kotlin.Metadata(d1 = {"\u0000$\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\u0007\n\u0000\n\u0002\u0010\u000b\n\u0002\b\u000e\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0000\b\u0086\b\u0018\u00002\u00020\u0001B\u0017\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005¢\u0006\u0004\b\u0006\u0010\u0007J\u000e\u0010\f\u001a\u00020\u00032\u0006\u0010\r\u001a\u00020\u0003J\t\u0010\u000e\u001a\u00020\u0003HÆ\u0003J\t\u0010\u000f\u001a\u00020\u0005HÆ\u0003J\u001d\u0010\u0010\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u0005HÆ\u0001J\u0013\u0010\u0011\u001a\u00020\u00052\b\u0010\u0012\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010\u0013\u001a\u00020\u0014HÖ\u0001J\t\u0010\u0015\u001a\u00020\u0016HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\b\u0010\tR\u0011\u0010\u0004\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\n\u0010\u000b¨\u0006\u0017"}, d2 = {"Lcom/shilapi/xcertplay/VehicleFusionLayout$Plan;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "panelWidthDp", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "visible", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(FZ)V", "getPanelWidthDp", "()F", "getVisible", "()Z", "projectionShare", "windowWidthDp", "component1", "component2", "copy", "equals", "other", "hashCode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "toString", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final /* data */ class Plan {
         private final float panelWidthDp;
@@ -29,12 +27,10 @@ public final class VehicleFusionLayout {
             return plan.copy(f, z);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final float getPanelWidthDp() {
             return this.panelWidthDp;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final boolean getVisible() {
             return this.visible;
         }

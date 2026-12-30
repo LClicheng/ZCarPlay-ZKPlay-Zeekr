@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.orchestration;
 
-/* JADX INFO: compiled from: CarPlayController.kt */
 @kotlin.Metadata(d1 = {"\u0000\u0096\u0005\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0010\b\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0010\t\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0002\b\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0010#\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\b\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u000e\n\u0002\u0010\u0012\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010$\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0007\n\u0002\u0018\u0002\n\u0002\b\u0007\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\b\u000b\n\u0002\u0010 \n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\n\n\u0002\u0018\u0002\n\u0002\b\u0010\n\u0002\u0018\u0002\n\u0002\b\u000e\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0002\b\t\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0002\b\f\n\u0002\u0018\u0002\n\u0002\b\t\n\u0002\u0018\u0002\n\u0002\b\n\n\u0002\u0018\u0002\n\u0002\b\r\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\u0003\n\u0002\b\b\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u000b\n\u0002\u0010\"\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b'*\u0004Ó\u0001Û\u0001\u0018\u0000 ¸\u00032\u00020\u0001:\u000e²\u0003³\u0003´\u0003µ\u0003¶\u0003·\u0003¸\u0003B£\u0001\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\u0006\u0010\u0006\u001a\u00020\u0007\u0012\u0006\u0010\b\u001a\u00020\t\u0012\u0006\u0010\n\u001a\u00020\u000b\u0012\u0006\u0010\f\u001a\u00020\r\u0012\u0006\u0010\u000e\u001a\u00020\u000f\u0012\u0012\u0010\u0010\u001a\u000e\u0012\u0004\u0012\u00020\u0012\u0012\u0004\u0012\u00020\u00130\u0011\u0012\u0010\b\u0002\u0010\u0014\u001a\n\u0012\u0006\u0012\u0004\u0018\u00010\u00160\u0015\u0012\u0014\b\u0002\u0010\u0017\u001a\u000e\u0012\u0004\u0012\u00020\u0016\u0012\u0004\u0012\u00020\u00130\u0011\u0012\u000e\b\u0002\u0010\u0018\u001a\b\u0012\u0004\u0012\u00020\u00130\u0015\u0012\n\b\u0002\u0010\u0019\u001a\u0004\u0018\u00010\u001a\u0012\n\b\u0002\u0010\u001b\u001a\u0004\u0018\u00010\u001c¢\u0006\u0004\b\u001d\u0010\u001eJ\n\u0010+\u001a\u0004\u0018\u00010,H\u0002J\u001a\u0010-\u001a\u00020.2\u0006\u0010/\u001a\u00020,2\b\b\u0002\u00100\u001a\u000201H\u0002J\b\u0010s\u001a\u0004\u0018\u00010tJ\u0006\u0010u\u001a\u00020vJ\u0006\u0010w\u001a\u00020.J\u0006\u0010x\u001a\u000201J\u0017\u0010y\u001a\u0004\u0018\u00010r2\b\u0010z\u001a\u0004\u0018\u00010&¢\u0006\u0002\u0010{J(\u0010\u0090\u0001\u001a\u00020.2\u0007\u0010\u0091\u0001\u001a\u0002012\u0016\u0010\u0092\u0001\u001a\u0011\u0012\u0004\u0012\u00020?\u0012\u0006\u0012\u0004\u0018\u00010B0\u0093\u0001J\t\u0010×\u0001\u001a\u0004\u0018\u00010eJ\u001d\u0010Ø\u0001\u001a\u0018\u0012\u0004\u0012\u00020e\u0012\u0005\u0012\u00030\u0085\u0001\u0012\u0004\u0012\u00020&\u0018\u00010Ù\u0001J#\u0010Ý\u0001\u001a\u00020\u00132\u0006\u0010\f\u001a\u00020\r2\u0012\u0010\u0010\u001a\u000e\u0012\u0004\u0012\u00020\u0012\u0012\u0004\u0012\u00020\u00130\u0011J\u0007\u0010Þ\u0001\u001a\u00020.J\t\u0010ß\u0001\u001a\u0004\u0018\u00010BJ\u0007\u0010à\u0001\u001a\u00020.J\u0007\u0010á\u0001\u001a\u00020\u0013J\u0007\u0010â\u0001\u001a\u00020\u0013J\u0007\u0010ã\u0001\u001a\u00020\u0013J\u0018\u0010ê\u0001\u001a\u00020.2\u000f\u0010ë\u0001\u001a\n\u0012\u0005\u0012\u00030ç\u00010æ\u0001J\u001a\u0010ì\u0001\u001a\u00020.2\u000f\u0010ë\u0001\u001a\n\u0012\u0005\u0012\u00030ç\u00010æ\u0001H\u0002J-\u0010í\u0001\u001a\u00020.2\u0011\u0010î\u0001\u001a\f\u0012\u0005\u0012\u00030ç\u0001\u0018\u00010æ\u00012\u000f\u0010ï\u0001\u001a\n\u0012\u0005\u0012\u00030ç\u00010æ\u0001H\u0002J\u0010\u0010ð\u0001\u001a\u00020.2\u0007\u0010ñ\u0001\u001a\u00020&J\u001c\u0010ò\u0001\u001a\u00020.2\b\u0010ó\u0001\u001a\u00030ô\u00012\t\b\u0002\u0010õ\u0001\u001a\u00020.J\u0010\u0010ö\u0001\u001a\u00020\u00132\u0007\u0010÷\u0001\u001a\u00020.J\u0015\u0010ø\u0001\u001a\u0010\u0012\u0004\u0012\u00020&\u0012\u0004\u0012\u00020&\u0018\u00010iJ\t\u0010ù\u0001\u001a\u0004\u0018\u00010BJ\u0007\u0010ú\u0001\u001a\u00020.J\u0010\u0010û\u0001\u001a\u00020.2\u0007\u0010ü\u0001\u001a\u00020.J\u0007\u0010ý\u0001\u001a\u00020.J\u0007\u0010þ\u0001\u001a\u00020.J\u0007\u0010ÿ\u0001\u001a\u00020.J\u0012\u0010\u0080\u0002\u001a\u00020.2\u0007\u0010ñ\u0001\u001a\u00020&H\u0002J\u0010\u0010\u0086\u0002\u001a\u00020.2\u0007\u0010ñ\u0001\u001a\u00020&J\u0010\u0010\u0087\u0002\u001a\u00020.2\u0007\u0010ñ\u0001\u001a\u00020&J\t\u0010\u0088\u0002\u001a\u00020\u0013H\u0016J%\u0010\u0089\u0002\u001a\u00020\u00132\u0007\u0010\u008a\u0002\u001a\u00020?2\u0013\u0010\u008b\u0002\u001a\u000e\u0012\u0004\u0012\u00020.\u0012\u0004\u0012\u00020\u00130\u0011J\u0012\u0010\u008c\u0002\u001a\u00020\u00132\u0007\u0010\u008d\u0002\u001a\u00020eH\u0002J\u0012\u0010\u008e\u0002\u001a\u00020\u00132\u0007\u0010\u008f\u0002\u001a\u00020.H\u0002J\u000f\u0010\u0090\u0002\u001a\u00020.2\u0006\u00100\u001a\u000201J\u001c\u0010\u0091\u0002\u001a\u00020\u00132\u0007\u0010\u0092\u0002\u001a\u00020?2\b\u0010\u0093\u0002\u001a\u00030\u0094\u0002H\u0002J?\u0010\u0095\u0002\u001a\u00020\u00132\r\u0010\u0096\u0002\u001a\b\u0012\u0004\u0012\u00020.0\u00152\u000f\b\u0002\u0010\u0097\u0002\u001a\b\u0012\u0004\u0012\u00020.0\u00152\u0016\b\u0002\u0010\u0098\u0002\u001a\u000f\u0012\u0005\u0012\u00030\u0099\u0002\u0012\u0004\u0012\u00020\u00130\u0011J\u0012\u0010\u009a\u0002\u001a\u00020\u00132\u0007\u0010\u009b\u0002\u001a\u00020rH\u0002J\t\u0010\u009c\u0002\u001a\u00020\u0013H\u0002J\u0013\u0010\u009d\u0002\u001a\u00020\u00132\b\u0010\u009e\u0002\u001a\u00030\u009f\u0002H\u0002J\t\u0010 \u0002\u001a\u00020\u0013H\u0002J\u0012\u0010¡\u0002\u001a\u00020\u00132\u0007\u0010¢\u0002\u001a\u00020]H\u0002J\u0012\u0010£\u0002\u001a\u00020\u00132\u0007\u0010¢\u0002\u001a\u00020]H\u0002J\t\u0010¤\u0002\u001a\u00020\u0013H\u0002J\u0012\u0010¥\u0002\u001a\u00020\u00132\u0007\u0010¦\u0002\u001a\u00020QH\u0002J\u0013\u0010§\u0002\u001a\u00020\u00132\b\u0010¨\u0002\u001a\u00030©\u0002H\u0002J\u0012\u0010ª\u0002\u001a\u00020\u00132\u0007\u0010¦\u0002\u001a\u00020QH\u0002J\u0012\u0010«\u0002\u001a\u00020\u00132\u0007\u0010¦\u0002\u001a\u00020QH\u0002J\u001c\u0010®\u0002\u001a\u00030¯\u00022\u0007\u0010\u001f\u001a\u00030°\u00022\u0007\u0010±\u0002\u001a\u00020&H\u0002J-\u0010²\u0002\u001a\u00020&2\u0007\u0010\u001f\u001a\u00030°\u00022\u0007\u0010±\u0002\u001a\u00020&2\u0007\u0010³\u0002\u001a\u00020&2\u0007\u0010´\u0002\u001a\u00020&H\u0002J4\u0010µ\u0002\u001a\u00030¶\u00022\b\u0010·\u0002\u001a\u00030¶\u00022\u0007\u0010\u001f\u001a\u00030°\u00022\u0015\u0010¸\u0002\u001a\u0010\u0012\u0004\u0012\u00020&\u0012\u0005\u0012\u00030¯\u00020\u0093\u0001H\u0002J\t\u0010¹\u0002\u001a\u00020\u0013H\u0002J\t\u0010º\u0002\u001a\u00020\u0013H\u0002J\u001c\u0010»\u0002\u001a\u00020\u00132\u000b\b\u0002\u0010¼\u0002\u001a\u0004\u0018\u00010&H\u0002¢\u0006\u0003\u0010½\u0002J\t\u0010¾\u0002\u001a\u00020\u0013H\u0002J\u0012\u0010¿\u0002\u001a\u00020\u00132\u0007\u0010À\u0002\u001a\u00020&H\u0002J\u0013\u0010Á\u0002\u001a\u00020.2\b\u0010Â\u0002\u001a\u00030Ã\u0002H\u0002J\u001c\u0010Ä\u0002\u001a\u00020\r2\u0007\u0010À\u0002\u001a\u00020&2\b\u0010Å\u0002\u001a\u00030\u009f\u0001H\u0002J\u0012\u0010Æ\u0002\u001a\u00020\u00132\u0007\u0010À\u0002\u001a\u00020&H\u0002J\t\u0010Ç\u0002\u001a\u00020\u0013H\u0002J\u0012\u0010È\u0002\u001a\u00020.2\u0007\u0010À\u0002\u001a\u00020&H\u0002J\u0012\u0010É\u0002\u001a\u00020\u00132\u0007\u0010À\u0002\u001a\u00020&H\u0002J\u0012\u0010Ê\u0002\u001a\u00020\u00132\u0007\u0010À\u0002\u001a\u00020&H\u0002J\u0013\u0010Ë\u0002\u001a\u0002012\b\u0010Ì\u0002\u001a\u00030Í\u0002H\u0002J\t\u0010Î\u0002\u001a\u00020\u0013H\u0002J\t\u0010Ï\u0002\u001a\u00020\u0013H\u0002J\t\u0010Ð\u0002\u001a\u00020\u0013H\u0002J\t\u0010Ñ\u0002\u001a\u00020\u0013H\u0002J\u0012\u0010Ò\u0002\u001a\u00020\u00132\u0007\u0010¦\u0002\u001a\u00020QH\u0002J\u001d\u0010Ó\u0002\u001a\u00020\u00132\u0007\u0010¦\u0002\u001a\u00020Q2\t\b\u0002\u0010Ô\u0002\u001a\u00020.H\u0002J\u0012\u0010Õ\u0002\u001a\u00020?2\u0007\u0010¦\u0002\u001a\u00020QH\u0002J\u0012\u0010Ö\u0002\u001a\u00020\u00132\u0007\u0010¦\u0002\u001a\u00020QH\u0002J\u0013\u0010×\u0002\u001a\u00020\u00132\b\u0010¨\u0002\u001a\u00030Ø\u0002H\u0002J\u001d\u0010Ù\u0002\u001a\u00020\u00132\u0007\u0010¦\u0002\u001a\u00020Q2\t\b\u0002\u0010Ú\u0002\u001a\u00020.H\u0002J(\u0010Û\u0002\u001a\u00020\u00132\u0007\u0010¦\u0002\u001a\u00020Q2\t\b\u0002\u0010Ü\u0002\u001a\u00020.2\t\b\u0002\u0010Ý\u0002\u001a\u00020.H\u0002J\u0012\u0010Þ\u0002\u001a\u00020\u00132\u0007\u0010¦\u0002\u001a\u00020QH\u0002J\u001b\u0010Þ\u0002\u001a\u00020\u00132\u0007\u0010¦\u0002\u001a\u00020Q2\u0007\u0010ß\u0002\u001a\u000201H\u0002J\u0012\u0010à\u0002\u001a\u00020\u00132\u0007\u0010¦\u0002\u001a\u00020QH\u0002J\u0012\u0010á\u0002\u001a\u00020\u00132\u0007\u0010¦\u0002\u001a\u00020QH\u0002J \u0010â\u0002\u001a\u00020\u00132\u0006\u0010Z\u001a\u00020[2\r\u0010ã\u0002\u001a\b\u0012\u0004\u0012\u00020\u00130\u0015H\u0002J\u0012\u0010ä\u0002\u001a\u00020\u00132\u0007\u0010¦\u0002\u001a\u00020QH\u0002J\u0013\u0010å\u0002\u001a\u00030æ\u00022\u0007\u0010¦\u0002\u001a\u00020QH\u0002J\u001d\u0010ç\u0002\u001a\u00020\u00132\b\u0010è\u0002\u001a\u00030é\u00022\b\u0010ê\u0002\u001a\u00030æ\u0002H\u0002J\u0013\u0010ë\u0002\u001a\u00020\u00132\b\u0010ê\u0002\u001a\u00030æ\u0002H\u0002J\u0013\u0010ì\u0002\u001a\u00020\u00162\b\u0010·\u0002\u001a\u00030í\u0002H\u0002J\u0015\u0010î\u0002\u001a\u0004\u0018\u00010?2\b\u0010ï\u0002\u001a\u00030ð\u0002H\u0002J\u0012\u0010ñ\u0002\u001a\u00020.2\u0007\u0010ò\u0002\u001a\u00020?H\u0002J\u001d\u0010ó\u0002\u001a\u00020\u00132\u0007\u0010\u008d\u0002\u001a\u00020e2\t\u0010ô\u0002\u001a\u0004\u0018\u00010BH\u0002J#\u0010õ\u0002\u001a\u0011\u0012\u0005\u0012\u00030³\u0001\u0012\u0004\u0012\u00020?\u0018\u00010i2\t\u0010ô\u0002\u001a\u0004\u0018\u00010BH\u0002J\u0016\u0010ö\u0002\u001a\u0004\u0018\u00010?2\t\u0010÷\u0002\u001a\u0004\u0018\u00010BH\u0002J\u0013\u0010ø\u0002\u001a\u00030ù\u00022\u0007\u0010À\u0002\u001a\u00020&H\u0002J\u0012\u0010ú\u0002\u001a\u00020.2\u0007\u0010À\u0002\u001a\u00020&H\u0002J\u0013\u0010û\u0002\u001a\u00020\u00132\b\u0010ü\u0002\u001a\u00030ý\u0002H\u0002J\u0012\u0010þ\u0002\u001a\u00030³\u00012\u0006\u0010/\u001a\u00020,H\u0002J\u0013\u0010ÿ\u0002\u001a\u00020\u00132\b\u0010\u0092\u0002\u001a\u00030\u009d\u0001H\u0002J\u001f\u0010\u0080\u0003\u001a\u0005\u0018\u00010\u0081\u00032\b\u0010\u0092\u0002\u001a\u00030\u009d\u00012\u0007\u0010\u0082\u0003\u001a\u00020?H\u0002J\u001c\u0010\u0083\u0003\u001a\u00020\u00132\b\u0010\u0084\u0003\u001a\u00030¯\u00012\u0007\u0010\u0085\u0003\u001a\u00020?H\u0002J\u001c\u0010\u0086\u0003\u001a\u00020\u00132\b\u0010¦\u0002\u001a\u00030³\u00012\u0007\u0010\u0087\u0003\u001a\u00020?H\u0002J*\u0010\u0088\u0003\u001a\u00020\u00132\f\b\u0002\u0010\u0089\u0003\u001a\u0005\u0018\u00010¾\u00012\u000b\b\u0002\u0010À\u0002\u001a\u0004\u0018\u00010&H\u0002¢\u0006\u0003\u0010\u008a\u0003J\u0013\u0010\u008b\u0003\u001a\u00020.2\b\u0010¦\u0002\u001a\u00030³\u0001H\u0002J\u0019\u0010\u008c\u0003\u001a\n\u0012\u0005\u0012\u00030³\u00010\u008d\u00032\u0006\u0010/\u001a\u00020,H\u0002J?\u0010\u008c\u0003\u001a\n\u0012\u0005\u0012\u00030³\u00010\u008d\u0003\"\n\b\u0000\u0010\u008e\u0003*\u00030\u008f\u00032\u0006\u0010/\u001a\u00020,2\u0007\u0010\u0090\u0003\u001a\u00020&2\u000f\u0010\u0091\u0003\u001a\n\u0012\u0005\u0012\u0003H\u008e\u00030\u0092\u0003H\u0002J\u0011\u0010\u0093\u0003\u001a\u00020?2\u0006\u0010/\u001a\u00020,H\u0002J\u0012\u0010\u0094\u0003\u001a\u00020\u00132\u0007\u0010À\u0002\u001a\u00020&H\u0002J&\u0010\u0095\u0003\u001a\n\u0012\u0005\u0012\u00030¦\u00010æ\u00012\b\u0010\u0096\u0003\u001a\u00030ù\u00022\t\b\u0002\u0010\u0097\u0003\u001a\u00020.H\u0002J\u0013\u0010\u0098\u0003\u001a\u00020?2\b\u0010\u0085\u0003\u001a\u00030¦\u0001H\u0002J!\u0010\u0099\u0003\u001a\u00020\u00132\u0007\u0010\u009a\u0003\u001a\u00020?2\r\u0010\u0088\u0002\u001a\b\u0012\u0004\u0012\u00020\u00130\u0015H\u0002J\t\u0010\u009b\u0003\u001a\u000201H\u0002J\u001d\u0010\u009c\u0003\u001a\u00020.2\b\u0010ê\u0002\u001a\u00030æ\u00022\b\u0010\u009d\u0003\u001a\u00030\u0085\u0001H\u0002J\u000e\u0010\u009e\u0003\u001a\u00020?*\u00030\u0085\u0001H\u0002J\f\u0010\u009f\u0003\u001a\u0005\u0018\u00010¾\u0001H\u0002J\t\u0010 \u0003\u001a\u00020\u0013H\u0002J\t\u0010¡\u0003\u001a\u00020\u0013H\u0002J\t\u0010¢\u0003\u001a\u00020\u0013H\u0002J\t\u0010£\u0003\u001a\u00020\u0013H\u0002J\t\u0010¤\u0003\u001a\u00020*H\u0002J\t\u0010¥\u0003\u001a\u00020.H\u0002J&\u0010¦\u0003\u001a\u00020\u00132\b\u0010ï\u0002\u001a\u00030ð\u00022\u000b\b\u0002\u0010À\u0002\u001a\u0004\u0018\u00010&H\u0002¢\u0006\u0003\u0010§\u0003J\u0012\u0010¨\u0003\u001a\u00020\u00132\u0007\u0010\u0092\u0001\u001a\u00020?H\u0002J\u0012\u0010©\u0003\u001a\u00020\u00132\u0007\u0010\u0092\u0001\u001a\u00020?H\u0002J\u0013\u0010ª\u0003\u001a\u00020?2\b\u0010ï\u0002\u001a\u00030ð\u0002H\u0002J\u0012\u0010«\u0003\u001a\u0002012\u0007\u0010¬\u0003\u001a\u000201H\u0002J\u001c\u0010¨\u0003\u001a\u00020\u00132\u0007\u0010\u0092\u0001\u001a\u00020?2\b\u0010ï\u0002\u001a\u00030ð\u0002H\u0002J\u0013\u0010\u00ad\u0003\u001a\u00020?2\b\u0010ï\u0002\u001a\u00030ð\u0002H\u0002J%\u0010®\u0003\u001a\u00020\u00132\u0007\u0010¯\u0003\u001a\u00020\u00122\u000b\b\u0002\u0010À\u0002\u001a\u0004\u0018\u00010&H\u0002¢\u0006\u0003\u0010°\u0003J\r\u0010±\u0003\u001a\u00020?*\u00020\u0012H\u0002R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0007X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\tX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\n\u001a\u00020\u000bX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u000e\u001a\u00020\u000fX\u0082\u0004¢\u0006\u0002\n\u0000R\u0016\u0010\u0014\u001a\n\u0012\u0006\u0012\u0004\u0018\u00010\u00160\u0015X\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010\u0017\u001a\u000e\u0012\u0004\u0012\u00020\u0016\u0012\u0004\u0012\u00020\u00130\u0011X\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\u0018\u001a\b\u0012\u0004\u0012\u00020\u00130\u0015X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\u0019\u001a\u0004\u0018\u00010\u001aX\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\u001b\u001a\u0004\u0018\u00010\u001cX\u0082\u0004¢\u0006\u0002\n\u0000R\u0011\u0010\u001f\u001a\u00020 8F¢\u0006\u0006\u001a\u0004\b!\u0010\"R\u0016\u0010#\u001a\n $*\u0004\u0018\u00010\u00030\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010%\u001a\u00020&X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010'\u001a\u00020(X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010)\u001a\u0004\u0018\u00010*X\u0082\u0004¢\u0006\u0002\n\u0000R\u001b\u00102\u001a\u0002038BX\u0082\u0084\u0002¢\u0006\f\n\u0004\b6\u00107\u001a\u0004\b4\u00105R\u000e\u00108\u001a\u000209X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010:\u001a\u000209X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010;\u001a\u000209X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010<\u001a\u00020=X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010>\u001a\u00020?X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010@\u001a\u00020?X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010A\u001a\u00020BX\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010C\u001a\u0004\u0018\u00010\rX\u0082\u000e¢\u0006\u0002\n\u0000R\u001c\u0010D\u001a\u0010\u0012\u0004\u0012\u00020\u0012\u0012\u0004\u0012\u00020\u0013\u0018\u00010\u0011X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010E\u001a\u00020FX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010G\u001a\u00020(X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010H\u001a\u00020&X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010I\u001a\u00020&X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010J\u001a\u0004\u0018\u00010?X\u0082\u000e¢\u0006\u0002\n\u0000R\u0014\u0010K\u001a\b\u0012\u0004\u0012\u00020?0LX\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010M\u001a\b\u0012\u0004\u0012\u00020?0LX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010N\u001a\u00020.X\u0082\u000e¢\u0006\u0002\n\u0000R,\u0010O\u001a\u0014\u0012\u0004\u0012\u00020\u0003\u0012\u0004\u0012\u00020Q\u0012\u0004\u0012\u00020R0PX\u0080\u000e¢\u0006\u000e\n\u0000\u001a\u0004\bS\u0010T\"\u0004\bU\u0010VR\u0010\u0010W\u001a\u0004\u0018\u00010\u0012X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010X\u001a\u00020.X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010Y\u001a\u00020.X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010Z\u001a\u00020[X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\\\u001a\u0004\u0018\u00010]X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010^\u001a\u0004\u0018\u00010_X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010`\u001a\u0004\u0018\u00010aX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010b\u001a\u0004\u0018\u00010cX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010d\u001a\u0004\u0018\u00010eX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010f\u001a\u0004\u0018\u00010?X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010g\u001a\u00020BX\u0082\u0004¢\u0006\u0002\n\u0000R\u001c\u0010h\u001a\u0010\u0012\u0004\u0012\u00020e\u0012\u0004\u0012\u00020&\u0018\u00010iX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010j\u001a\u00020.X\u0082\u000e¢\u0006\u0002\n\u0000R(\u0010k\u001a\u001c\u0012\u0010\u0012\u000e\u0012\u0004\u0012\u00020e\u0012\u0004\u0012\u00020&0i\u0012\u0004\u0012\u00020.\u0018\u00010iX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010l\u001a\u00020.X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010m\u001a\u00020(X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010n\u001a\u00020oX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010p\u001a\u00020BX\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010q\u001a\u0004\u0018\u00010rX\u0082\u000e¢\u0006\u0002\n\u0000R)\u0010|\u001a\u0010\u0012\u0004\u0012\u00020.\u0012\u0004\u0012\u00020\u0013\u0018\u00010\u0011X\u0086\u000e¢\u0006\u000f\n\u0000\u001a\u0004\b}\u0010~\"\u0005\b\u007f\u0010\u0080\u0001R,\u0010\u0081\u0001\u001a\u0010\u0012\u0004\u0012\u00020v\u0012\u0004\u0012\u00020\u0013\u0018\u00010\u0011X\u0086\u000e¢\u0006\u0011\n\u0000\u001a\u0005\b\u0082\u0001\u0010~\"\u0006\b\u0083\u0001\u0010\u0080\u0001R2\u0010\u0084\u0001\u001a\u0017\u0012\u0004\u0012\u00020&\u0012\u0005\u0012\u00030\u0085\u0001\u0012\u0004\u0012\u00020\u0013\u0018\u00010PX\u0086\u000e¢\u0006\u0010\n\u0000\u001a\u0005\b\u0086\u0001\u0010T\"\u0005\b\u0087\u0001\u0010VR\"\u0010\u0088\u0001\u001a\u0005\u0018\u00010\u0089\u0001X\u0086\u000e¢\u0006\u0012\n\u0000\u001a\u0006\b\u008a\u0001\u0010\u008b\u0001\"\u0006\b\u008c\u0001\u0010\u008d\u0001R\u0012\u0010\u008e\u0001\u001a\u0005\u0018\u00010\u008f\u0001X\u0082\u000e¢\u0006\u0002\n\u0000R\u0012\u0010\u0094\u0001\u001a\u0005\u0018\u00010\u0095\u0001X\u0082\u000e¢\u0006\u0002\n\u0000R\u0012\u0010\u0096\u0001\u001a\u0005\u0018\u00010\u0097\u0001X\u0082\u000e¢\u0006\u0002\n\u0000R\u0012\u0010\u0098\u0001\u001a\u0005\u0018\u00010\u0099\u0001X\u0082\u000e¢\u0006\u0002\n\u0000R\u000f\u0010\u009a\u0001\u001a\u00020BX\u0082\u0004¢\u0006\u0002\n\u0000R\u000f\u0010\u009b\u0001\u001a\u00020FX\u0082\u0004¢\u0006\u0002\n\u0000R\u0012\u0010\u009c\u0001\u001a\u0005\u0018\u00010\u009d\u0001X\u0082\u000e¢\u0006\u0002\n\u0000R\u0012\u0010\u009e\u0001\u001a\u0005\u0018\u00010\u009f\u0001X\u0082\u000e¢\u0006\u0002\n\u0000R\u0012\u0010 \u0001\u001a\u0005\u0018\u00010¡\u0001X\u0082\u000e¢\u0006\u0002\n\u0000R\u000f\u0010¢\u0001\u001a\u00020.X\u0082\u000e¢\u0006\u0002\n\u0000R\u0014\u0010£\u0001\u001a\u0004\u0018\u000101X\u0082\u000e¢\u0006\u0005\n\u0003\u0010¤\u0001R\u0012\u0010¥\u0001\u001a\u0005\u0018\u00010¦\u0001X\u0082\u000e¢\u0006\u0002\n\u0000R\u0012\u0010§\u0001\u001a\u0005\u0018\u00010¦\u0001X\u0082\u000e¢\u0006\u0002\n\u0000R\u0012\u0010¨\u0001\u001a\u0005\u0018\u00010©\u0001X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010ª\u0001\u001a\u00030«\u0001X\u0082\u0004¢\u0006\u0002\n\u0000R\u0012\u0010¬\u0001\u001a\u0005\u0018\u00010\u00ad\u0001X\u0082\u000e¢\u0006\u0002\n\u0000R\u0012\u0010®\u0001\u001a\u0005\u0018\u00010¯\u0001X\u0082\u000e¢\u0006\u0002\n\u0000R\u0012\u0010°\u0001\u001a\u0005\u0018\u00010±\u0001X\u0082\u000e¢\u0006\u0002\n\u0000R\u0012\u0010²\u0001\u001a\u0005\u0018\u00010³\u0001X\u0082\u000e¢\u0006\u0002\n\u0000R\u0012\u0010´\u0001\u001a\u0005\u0018\u00010µ\u0001X\u0082\u000e¢\u0006\u0002\n\u0000R\u0011\u0010¶\u0001\u001a\u0004\u0018\u00010?X\u0082\u000e¢\u0006\u0002\n\u0000R\u000f\u0010·\u0001\u001a\u00020FX\u0082\u0004¢\u0006\u0002\n\u0000R\u0011\u0010¸\u0001\u001a\u0004\u0018\u00010cX\u0082\u000e¢\u0006\u0002\n\u0000R\u0012\u0010¹\u0001\u001a\u0005\u0018\u00010º\u0001X\u0082\u000e¢\u0006\u0002\n\u0000R\u0012\u0010»\u0001\u001a\u0005\u0018\u00010¼\u0001X\u0082\u000e¢\u0006\u0002\n\u0000R\u0012\u0010½\u0001\u001a\u0005\u0018\u00010¾\u0001X\u0082\u000e¢\u0006\u0002\n\u0000R\u0012\u0010¿\u0001\u001a\u0005\u0018\u00010À\u0001X\u0082\u000e¢\u0006\u0002\n\u0000R\u000f\u0010Á\u0001\u001a\u00020.X\u0082\u000e¢\u0006\u0002\n\u0000R\u000f\u0010Â\u0001\u001a\u00020FX\u0082\u0004¢\u0006\u0002\n\u0000R\u000f\u0010Ã\u0001\u001a\u00020FX\u0082\u0004¢\u0006\u0002\n\u0000R\u000f\u0010Ä\u0001\u001a\u00020FX\u0082\u0004¢\u0006\u0002\n\u0000R\u000f\u0010Å\u0001\u001a\u00020FX\u0082\u0004¢\u0006\u0002\n\u0000R\u000f\u0010Æ\u0001\u001a\u00020(X\u0082\u0004¢\u0006\u0002\n\u0000R\u0016\u0010Ç\u0001\u001a\t\u0012\u0004\u0012\u00020e0È\u0001X\u0082\u0004¢\u0006\u0002\n\u0000R\u0011\u0010É\u0001\u001a\u0004\u0018\u00010\u0001X\u0082\u000e¢\u0006\u0002\n\u0000R\u0011\u0010Ê\u0001\u001a\u0004\u0018\u00010\u0001X\u0082\u000e¢\u0006\u0002\n\u0000R\u0011\u0010Ë\u0001\u001a\u0004\u0018\u00010\u0001X\u0082\u000e¢\u0006\u0002\n\u0000R\u0011\u0010Ì\u0001\u001a\u0004\u0018\u00010?X\u0082\u000e¢\u0006\u0002\n\u0000R\u0011\u0010Í\u0001\u001a\u0004\u0018\u00010?X\u0082\u000e¢\u0006\u0002\n\u0000R\u0014\u0010Î\u0001\u001a\u0004\u0018\u000101X\u0082\u000e¢\u0006\u0005\n\u0003\u0010¤\u0001R\u0010\u0010Ï\u0001\u001a\u00030Ð\u0001X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010Ñ\u0001\u001a\u00030Ð\u0001X\u0082\u0004¢\u0006\u0002\n\u0000R\u0013\u0010Ò\u0001\u001a\u00030Ó\u0001X\u0082\u0004¢\u0006\u0005\n\u0003\u0010Ô\u0001R\u0012\u0010Õ\u0001\u001a\u0005\u0018\u00010Ö\u0001X\u0082\u000e¢\u0006\u0002\n\u0000R\u0013\u0010Ú\u0001\u001a\u00030Û\u0001X\u0082\u0004¢\u0006\u0005\n\u0003\u0010Ü\u0001R\u000f\u0010ä\u0001\u001a\u00020BX\u0082\u0004¢\u0006\u0002\n\u0000R\u0019\u0010å\u0001\u001a\f\u0012\u0005\u0012\u00030ç\u0001\u0018\u00010æ\u0001X\u0082\u000e¢\u0006\u0002\n\u0000R\u0012\u0010è\u0001\u001a\u0005\u0018\u00010é\u0001X\u0082\u000e¢\u0006\u0002\n\u0000R,\u0010\u0081\u0002\u001a\u0010\u0012\u0004\u0012\u00020&\u0012\u0004\u0012\u00020.\u0018\u00010\u0011X\u0086\u000e¢\u0006\u0011\n\u0000\u001a\u0005\b\u0082\u0002\u0010~\"\u0006\b\u0083\u0002\u0010\u0080\u0001R\u0010\u0010\u0084\u0002\u001a\u00030\u0085\u0002X\u0082\u0004¢\u0006\u0002\n\u0000R\u0016\u0010¬\u0002\u001a\t\u0012\u0004\u0012\u00020&0æ\u0001X\u0082\u0004¢\u0006\u0002\n\u0000R\u000f\u0010\u00ad\u0002\u001a\u00020&X\u0082D¢\u0006\u0002\n\u0000¨\u0006¹\u0003"}, d2 = {"Lcom/shilapi/xcertplay/orchestration/CarPlayController;", "Ljava/io/Closeable;", "context", "Landroid/content/Context;", "config", "Lcom/shilapi/xcertplay/orchestration/CarPlayRuntimeConfig;", "airPlayConfig", "Lcom/shilapi/xcertplay/airplay/AirPlayConfig;", "identity", "Lcom/shilapi/xcertplay/airplay/AirPlayIdentity;", "pairings", "Lcom/shilapi/xcertplay/airplay/PairingStore;", "listener", "Lcom/shilapi/xcertplay/airplay/AirPlaySessionListener;", "media", "Lcom/shilapi/xcertplay/airplay/AirPlayMediaHandler;", "reportStatus", "Lkotlin/Function1;", "Lcom/shilapi/xcertplay/orchestration/CarPlayStatus;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "loadPairRecord", "Lkotlin/Function0;", "Lcom/shilapi/xcertplay/transport/LockdownPairRecord;", "savePairRecord", "clearPairRecord", "locationProvider", "Lcom/shilapi/xcertplay/transport/Iap2LocationProvider;", "vehicleStatusProvider", "Lcom/shilapi/xcertplay/transport/VehicleStatusProvider;", "<init>", "(Landroid/content/Context;Lcom/shilapi/xcertplay/orchestration/CarPlayRuntimeConfig;Lcom/shilapi/xcertplay/airplay/AirPlayConfig;Lcom/shilapi/xcertplay/airplay/AirPlayIdentity;Lcom/shilapi/xcertplay/airplay/PairingStore;Lcom/shilapi/xcertplay/airplay/AirPlaySessionListener;Lcom/shilapi/xcertplay/airplay/AirPlayMediaHandler;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function0;Lcom/shilapi/xcertplay/transport/Iap2LocationProvider;Lcom/shilapi/xcertplay/transport/VehicleStatusProvider;)V", "transport", "Lcom/shilapi/xcertplay/orchestration/CarPlayTransport;", "getTransport", "()Lcom/shilapi/xcertplay/orchestration/CarPlayTransport;", "appContext", "kotlin.jvm.PlatformType", "diagnosticAttempt", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "diagnosticRun", "Ljava/util/concurrent/atomic/AtomicInteger;", "usbManager", "Landroid/hardware/usb/UsbManager;", "currentBluetoothAdapter", "Landroid/bluetooth/BluetoothAdapter;", "awaitBluetoothEnabled", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "adapter", "timeoutMillis", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "iphoneHost", "Lcom/shilapi/xcertplay/transport/IphoneUsbHost;", "getIphoneHost", "()Lcom/shilapi/xcertplay/transport/IphoneUsbHost;", "iphoneHost$delegate", "Lkotlin/Lazy;", "executor", "Ljava/util/concurrent/ExecutorService;", "touchExecutor", "tunnelExecutor", "mainHandler", "Landroid/os/Handler;", "hostId", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "systemBuid", "lifecycleLock", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "uiListener", "uiStatusReporter", "permissionGrant", "Ljava/util/concurrent/atomic/AtomicBoolean;", "availabilityPollGeneration", "permissionPollGeneration", "reenumerationAttempts", "wiredDeviceName", "usbAdbGrantAttempts", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "pendingUsbAdbGrants", "adbUsbGrantUnavailable", "usbAdbGranter", "Lkotlin/Function2;", "Landroid/hardware/usb/UsbDevice;", "Lcom/shilapi/xcertplay/transport/IphoneUsbAdbGrant$Result;", "getUsbAdbGranter$shared", "()Lkotlin/jvm/functions/Function2;", "setUsbAdbGranter$shared", "(Lkotlin/jvm/functions/Function2;)V", "lastReportedStatus", "mfiResetLogged", "closed", "phase", "Lcom/shilapi/xcertplay/orchestration/CarPlayController$Phase;", "ch341Host", "Lcom/shilapi/xcertplay/transport/Ch341UsbHost;", "mfiSession", "Lcom/shilapi/xcertplay/orchestration/MfiSession;", "mux", "Lcom/shilapi/xcertplay/transport/Iap2UsbMuxHost;", "csm", "Lcom/shilapi/xcertplay/iap2/session/Iap2Session;", "activeSession", "Lcom/shilapi/xcertplay/airplay/AirPlaySession;", "requestedDashboardUrl", "clusterUiLock", "clusterUiStream", "Lkotlin/Pair;", "clusterUiShown", "clusterUiVisibility", "dashboardMapOutputVisible", "dashboardMapEpoch", "playbackStatus", "Lcom/shilapi/xcertplay/media/CarPlayPlaybackStatus;", "albumReplayLock", "initialArtworkReplay", "Lcom/shilapi/xcertplay/transport/Iap2ArtworkTransfer;", "locationReportingSnapshot", "Lcom/shilapi/xcertplay/transport/LocationReportingSnapshot;", "nowPlayingSnapshot", "Lcom/shilapi/xcertplay/media/CarPlayNowPlaying;", "isNowPlayingStaleElapsed", "nowPlayingElapsedCount", "matchingArtworkSnapshot", "id", "(Ljava/lang/Integer;)Lcom/shilapi/xcertplay/transport/Iap2ArtworkTransfer;", "playbackListener", "getPlaybackListener", "()Lkotlin/jvm/functions/Function1;", "setPlaybackListener", "(Lkotlin/jvm/functions/Function1;)V", "nowPlayingListener", "getNowPlayingListener", "setNowPlayingListener", "artworkListener", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "getArtworkListener", "setArtworkListener", "videoListener", "Lcom/shilapi/xcertplay/orchestration/CarPlayVideoListener;", "getVideoListener", "()Lcom/shilapi/xcertplay/orchestration/CarPlayVideoListener;", "setVideoListener", "(Lcom/shilapi/xcertplay/orchestration/CarPlayVideoListener;)V", "videoGate", "Lcom/shilapi/xcertplay/orchestration/VideoInCarGate;", "sendVideoMessage", "streamId", "message", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "hotspot", "Lcom/shilapi/xcertplay/network/WirelessHotspotManager;", "wifiScanPause", "Lcom/shilapi/xcertplay/network/WifiScanPause;", "bonjour", "Lcom/shilapi/xcertplay/network/CarPlayBonjour;", "wirelessResourceLock", "wirelessFailureReported", "instantBluetoothLink", "Lcom/shilapi/xcertplay/orchestration/CarPlayController$InstantBluetoothLink;", "firstTcpWatchdog", "Lcom/shilapi/xcertplay/orchestration/FirstTcpWatchdog;", "wiredStartWatchdog", "Lcom/shilapi/xcertplay/orchestration/WiredStartWatchdog;", "wiredSessionActive", "wiredStartSentAtNanos", "Ljava/lang/Long;", "wirelessPublishedAddress", "Ljava/net/InetAddress;", "wirelessAlternateAddress", "wirelessAddressRecovery", "Lcom/shilapi/xcertplay/network/HotspotAddressRecovery;", "startupTimer", "Ljava/util/concurrent/ScheduledThreadPoolExecutor;", "wirelessDiagnostics", "Lcom/shilapi/xcertplay/network/WirelessStartupDiagnostics;", "bluetoothSocket", "Landroid/bluetooth/BluetoothSocket;", "bluetoothStream", "Lcom/shilapi/xcertplay/transport/BluetoothRfcommDuplexStream;", "wirelessBluetoothTarget", "Landroid/bluetooth/BluetoothDevice;", "bluetoothMediaHandoff", "Lcom/shilapi/xcertplay/orchestration/CarPlayBluetoothMediaHandoff;", "wiredPeerDeviceName", "wiredBluetoothHandoffRequested", "wirelessTunnelChannel", "wirelessRuntimeIdentification", "Lcom/shilapi/xcertplay/transport/Iap2IdentificationConfig;", "wirelessAirPlayEndpoint", "Lcom/shilapi/xcertplay/transport/Iap2WirelessCarPlayEndpoint;", "vpnService", "Lcom/shilapi/xcertplay/network/CarPlayVpnService;", "wiredAirPlayServer", "Lcom/shilapi/xcertplay/network/WiredLwipAirPlayServer;", "vpnBound", "wirelessHandoffRequested", "wirelessTunnelReady", "wirelessActiveReported", "wirelessHandoffFellBack", "wirelessGeneration", "wirelessConnectionProof", "Lcom/shilapi/xcertplay/orchestration/WirelessConnectionProof;", "permissionCloseable", "attachCloseable", "ch341PermissionCloseable", "lastCh341Listing", "lastIphoneListing", "iphoneWaitStartedAt", "vpnLatch", "Ljava/util/concurrent/CountDownLatch;", "teardownComplete", "serviceConnection", "com/shilapi/xcertplay/orchestration/CarPlayController$serviceConnection$1", "Lcom/shilapi/xcertplay/orchestration/CarPlayController$serviceConnection$1;", "currentCornerMask", "Lcom/shilapi/xcertplay/orchestration/CarPlayController$SessionCornerMask;", "activeAirPlaySession", "activeIphoneCornerMask", "Lkotlin/Triple;", "sessionListener", "com/shilapi/xcertplay/orchestration/CarPlayController$sessionListener$1", "Lcom/shilapi/xcertplay/orchestration/CarPlayController$sessionListener$1;", "attachUi", "isClosed", "activeAirPlaySessionToken", "hasActiveAirPlayAttachment", "start", "reconnectMfi", "reconnectIphone", "touchLock", "lastTouch", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Lcom/shilapi/xcertplay/airplay/AirPlayContact;", "pendingMove", "Lcom/shilapi/xcertplay/orchestration/CarPlayController$PendingMove;", "sendTouch", "contacts", "allContactsDown", "sameActiveTouchIds", "previous", "current", "showViewArea", "index", "sendKnob", "state", "Lcom/shilapi/xcertplay/airplay/AirPlayKnobState;", "momentary", "setDashboardMapOutputVisible", "visible", "configuredClusterSize", "dashboardMapRoute", "dashboardMapStreaming", "zoomDashboardMap", "zoomIn", "requestSiri", "answerCall", "endCall", "sendTelephony", "mediaButtonRouter", "getMediaButtonRouter", "setMediaButtonRouter", "seekHold", "Lcom/shilapi/xcertplay/orchestration/CarPlayMediaSeekHold;", "sendMediaButton", "sendMediaButtonToPhone", "close", "showDashboardContent", "url", "onComplete", "restoreDashboardContent", "session", "applyClusterUi", "shown", "awaitClosed", "onRouteFrame", "link", "frame", "Lcom/shilapi/xcertplay/iap2/wire/Iap2Frame;", "refreshInitialNowPlaying", "stillNeeded", "beforeSend", "onFinished", "Lcom/shilapi/xcertplay/orchestration/CarPlayController$InitialAlbumRefreshResult;", "onArtworkTransfer", "transfer", "startMfi", "openLocalMfi", "directory", "Ljava/io/File;", "openRemoteMfi", "checkCh341Mfi", "host", "reportCh341Missing", "openLinuxMfi", "requestCh341Permission", "device", "onCh341Permission", "result", "Lcom/shilapi/xcertplay/transport/Ch341UsbHost$PermissionResult;", "pollCh341Permission", "openCh341", "mfiCandidateAddresses", "maxMfiCertificateBytes", "probeMfiCandidate", "Lcom/shilapi/xcertplay/orchestration/CarPlayController$MfiCandidateProbe;", "Lcom/shilapi/xcertplay/transport/I2cTransport;", "address7Bit", "readMfiRegister", "register", "length", "preferCertificateBearingAddress", "Lcom/shilapi/xcertplay/mfi/MfiAuthenticationClient;", "client", "probes", "waitForMfi", "startPhone", "startWireless", "expectedGeneration", "(Ljava/lang/Integer;)V", "restartWireless", "runWireless", "generation", "startWirelessTunnelControl", "stream", "Lcom/shilapi/xcertplay/transport/BlockingDuplexByteStream;", "wirelessSessionListener", "watchdog", "onWirelessTunnelReady", "maybeCompleteWirelessHandoff", "keepBluetoothControlAlive", "armWirelessHandoffWatchdog", "handleWirelessHandoffTimeout", "btSuspendDelayMs", "prefs", "Landroid/content/SharedPreferences;", "closeBluetoothBootstrapTransport", "startIphone", "checkIphoneAvailability", "reportIphoneMissing", "requestIphonePermission", "doRequestIphonePermission", "allowAdbFallback", "usbAdbGrantKey", "attemptIphoneUsbAdbGrant", "onIphonePermission", "Lcom/shilapi/xcertplay/transport/IphoneUsbHost$PermissionResult;", "pollIphonePermission", "afterMissingUiAdbFailure", "beginReenumeration", "fallbackAfterRejection", "alreadyInCarPlayMode", "watchReenumeration", "waitMillis", "onIphoneAttached", "awaitDefaultGrantThenRequestIphonePermission", "scheduleAvailabilityPoll", "check", "openDataPaths", "openNcm", "Lcom/shilapi/xcertplay/transport/NcmUsbBridge;", "runStack", "usbSession", "Lcom/shilapi/xcertplay/transport/Iap2UsbSession;", "ncm", "scheduleWiredLinkProbe", "pairNewRecord", "Lcom/shilapi/xcertplay/transport/LockdownPairingClient;", "rejectedPairRecordError", com.shilapi.xcertplay.MapEmbedService.KEY_ERROR, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "isBluetoothHandoffCommand", "type", "startWiredBluetoothHandoff", "deviceIdParam", "resolveWiredBluetoothTarget", "normalizeBluetoothMac", "raw", "startWirelessHotspot", "Lcom/shilapi/xcertplay/network/WirelessHotspotInfo;", "isStaleWirelessRun", "pauseWifiScans", "backend", "Lcom/shilapi/xcertplay/network/WirelessHotspotBackend;", "selectWirelessBluetoothDevice", "watchForUnrealBluetooth", "unrealBluetoothFailure", "Lcom/shilapi/xcertplay/network/WirelessStartupException;", "trigger", "connectBluetoothSocket", "socket", "address", "logBluetoothConnectionSnapshot", "point", "closeWirelessStack", "service", "(Lcom/shilapi/xcertplay/network/CarPlayVpnService;Ljava/lang/Integer;)V", "isBluetoothDeviceConnected", "connectedBluetoothDevices", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "T", "Landroid/bluetooth/BluetoothProfile;", "profile", "profileClass", "Ljava/lang/Class;", "accessoryBluetoothMac", "flipWirelessAddressFamily", "hotspotCandidates", "info", "fallbackToSnapshot", "hostAddressText", "closeBestEffort", "name", "controlLoopTimeoutMillis", "attachWiredNetwork", "hostMac", "macString", "awaitVpnService", "bindVpn", "unbindVpn", "closeReceivers", "closeMfiSession", "requireUsbManager", "hasRequiredUsbService", "fail", "(Ljava/lang/Throwable;Ljava/lang/Integer;)V", "debugLog", "connectionDiagnostic", "diagnosticFailureClass", "elapsedMillis", "startedNanos", "describeThrowable", "onStatus", "status", "(Lcom/shilapi/xcertplay/orchestration/CarPlayStatus;Ljava/lang/Integer;)V", "debugLogMessage", "Phase", "SessionCornerMask", "PendingMove", "InitialAlbumRefreshResult", "MfiCandidateProbe", "InstantBluetoothLink", "Companion", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class CarPlayController implements java.io.Closeable {
     private static final java.lang.String ADAPTER_ADDRESS_PLACEHOLDER = "02:00:00:00:00:00";
@@ -67,7 +66,6 @@ public final class CarPlayController implements java.io.Closeable {
     private com.shilapi.xcertplay.transport.Iap2ArtworkTransfer initialArtworkReplay;
     private volatile com.shilapi.xcertplay.orchestration.CarPlayController.InstantBluetoothLink instantBluetoothLink;
 
-    /* JADX INFO: renamed from: iphoneHost$delegate, reason: from kotlin metadata */
     private final kotlin.Lazy iphoneHost;
     private java.lang.Long iphoneWaitStartedAt;
     private java.lang.String lastCh341Listing;
@@ -146,7 +144,6 @@ public final class CarPlayController implements java.io.Closeable {
     private static final java.util.concurrent.atomic.AtomicBoolean processAdbUsbGrantUnavailable = new java.util.concurrent.atomic.AtomicBoolean(false);
     private static final kotlin.text.Regex BLUETOOTH_ADDRESS = new kotlin.text.Regex("^[0-9A-Fa-f]{2}(:[0-9A-Fa-f]{2}){5}$");
 
-    /* JADX INFO: compiled from: CarPlayController.kt */
     @kotlin.Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0010\u0010\n\u0002\b\t\b\u0086\u0081\u0002\u0018\u00002\b\u0012\u0004\u0012\u00020\u00000\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003j\u0002\b\u0004j\u0002\b\u0005j\u0002\b\u0006j\u0002\b\u0007j\u0002\b\bj\u0002\b\t¨\u0006\n"}, d2 = {"Lcom/shilapi/xcertplay/orchestration/CarPlayController$InitialAlbumRefreshResult;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Ljava/lang/String;I)V", "SENT", "FAILED", "CLOSED", "INACTIVE_SESSION", "CANCELLED", "CHANNEL_UNAVAILABLE", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public enum InitialAlbumRefreshResult {
         SENT,
@@ -163,8 +160,6 @@ public final class CarPlayController implements java.io.Closeable {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX INFO: compiled from: CarPlayController.kt */
     @kotlin.Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0010\u0010\n\u0002\b\n\b\u0082\u0081\u0002\u0018\u00002\b\u0012\u0004\u0012\u00020\u00000\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003j\u0002\b\u0004j\u0002\b\u0005j\u0002\b\u0006j\u0002\b\u0007j\u0002\b\bj\u0002\b\tj\u0002\b\n¨\u0006\u000b"}, d2 = {"Lcom/shilapi/xcertplay/orchestration/CarPlayController$Phase;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Ljava/lang/String;I)V", "IDLE", "MFI", "WIRELESS", "IPHONE", "REENUMERATION", "DATAPATHS", "CONTROL", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     enum Phase {
         IDLE,
@@ -182,7 +177,6 @@ public final class CarPlayController implements java.io.Closeable {
         }
     }
 
-    /* JADX INFO: compiled from: CarPlayController.kt */
     @kotlin.Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
     public static final /* synthetic */ class WhenMappings {
         public static final /* synthetic */ int[] $EnumSwitchMapping$0;
@@ -291,13 +285,10 @@ public final class CarPlayController implements java.io.Closeable {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean refreshInitialNowPlaying$lambda$72() {
         return true;
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
-    /* JADX WARN: Type inference failed for: r2v31, types: [com.shilapi.xcertplay.orchestration.CarPlayController$serviceConnection$1] */
     public CarPlayController(android.content.Context context, com.shilapi.xcertplay.orchestration.CarPlayRuntimeConfig carPlayRuntimeConfig, com.shilapi.xcertplay.airplay.AirPlayConfig airPlayConfig, com.shilapi.xcertplay.airplay.AirPlayIdentity airPlayIdentity, com.shilapi.xcertplay.airplay.PairingStore pairingStore, com.shilapi.xcertplay.airplay.AirPlaySessionListener airPlaySessionListener, com.shilapi.xcertplay.airplay.AirPlayMediaHandler airPlayMediaHandler, kotlin.jvm.functions.Function1<? super com.shilapi.xcertplay.orchestration.CarPlayStatus, kotlin.Unit> function1, kotlin.jvm.functions.Function0<com.shilapi.xcertplay.transport.LockdownPairRecord> function0, kotlin.jvm.functions.Function1<? super com.shilapi.xcertplay.transport.LockdownPairRecord, kotlin.Unit> function2, kotlin.jvm.functions.Function0<kotlin.Unit> function3, com.shilapi.xcertplay.transport.Iap2LocationProvider iap2LocationProvider, com.shilapi.xcertplay.transport.VehicleStatusProvider vehicleStatusProvider) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(context, "context");
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(carPlayRuntimeConfig, "config");
@@ -444,14 +435,11 @@ public final class CarPlayController implements java.io.Closeable {
         } : function3, (i & 2048) != 0 ? null : iap2LocationProvider, (i & com.shilapi.xcertplay.airplay.AudioStream.DATAGRAM_BYTES) != 0 ? null : vehicleStatusProvider);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit _init_$lambda$0(com.shilapi.xcertplay.transport.LockdownPairRecord lockdownPairRecord) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(lockdownPairRecord, com.shilapi.xcertplay.AppLocale.ITALIAN);
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: renamed from: com.shilapi.xcertplay.orchestration.CarPlayController$5, reason: invalid class name */
-    /* JADX INFO: compiled from: CarPlayController.kt */
     @kotlin.Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
     static final /* synthetic */ class AnonymousClass5 extends kotlin.jvm.internal.FunctionReferenceImpl implements kotlin.jvm.functions.Function1<java.lang.Boolean, kotlin.Unit> {
         AnonymousClass5(java.lang.Object obj) {
@@ -540,12 +528,10 @@ public final class CarPlayController implements java.io.Closeable {
         return bluetoothAdapter.isEnabled();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final com.shilapi.xcertplay.transport.IphoneUsbHost fpFetchHandsetPeer() {
         return (com.shilapi.xcertplay.transport.IphoneUsbHost) this.iphoneHost.getValue();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final com.shilapi.xcertplay.transport.IphoneUsbHost iphoneHost_delegate$lambda$6(com.shilapi.xcertplay.orchestration.CarPlayController carPlayController) throws java.io.IOException {
         com.shilapi.xcertplay.transport.IphoneUsbMatcher iphoneUsbMatcherFpOpAppleVendor;
         android.content.Context context = carPlayController.appContext;
@@ -559,7 +545,6 @@ public final class CarPlayController implements java.io.Closeable {
         return new com.shilapi.xcertplay.transport.IphoneUsbHost(context, usbManagerFpRequireBusMgr, iphoneUsbMatcherFpOpAppleVendor, null, new com.shilapi.xcertplay.orchestration.CarPlayController$iphoneHost$2$1(carPlayController), 8, null);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final java.lang.Thread touchExecutor$lambda$10(final com.shilapi.xcertplay.orchestration.CarPlayController carPlayController, final java.lang.Runnable runnable) {
         java.lang.Thread thread = new java.lang.Thread(new java.lang.Runnable() { // from class: com.shilapi.xcertplay.orchestration.CarPlayController$$ExternalSyntheticLambda1
             @Override // java.lang.Runnable
@@ -571,7 +556,6 @@ public final class CarPlayController implements java.io.Closeable {
         return thread;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void touchExecutor$lambda$10$lambda$8(com.shilapi.xcertplay.orchestration.CarPlayController carPlayController, java.lang.Runnable runnable) {
         try {
             kotlin.Result.Companion companion = kotlin.Result.Companion;
@@ -664,7 +648,6 @@ public final class CarPlayController implements java.io.Closeable {
         this.videoListener = carPlayVideoListener;
     }
 
-    /* JADX INFO: renamed from: fpFetchVisualSink, reason: from getter */
     public final com.shilapi.xcertplay.orchestration.CarPlayVideoListener getVideoListener() {
         return this.videoListener;
     }
@@ -678,15 +661,12 @@ public final class CarPlayController implements java.io.Closeable {
         return false;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final java.lang.Thread startupTimer$lambda$17(java.lang.Runnable runnable) {
         java.lang.Thread thread = new java.lang.Thread(runnable, "diplay-first-tcp-timeout");
         thread.setDaemon(true);
         return thread;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX INFO: compiled from: CarPlayController.kt */
     @kotlin.Metadata(d1 = {"\u0000,\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0012\n\u0000\n\u0002\u0010\b\n\u0002\b\r\n\u0002\u0010\u000b\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0000\b\u0082\b\u0018\u00002\u00020\u0001B\u001f\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\u0006\u0010\u0006\u001a\u00020\u0007¢\u0006\u0004\b\b\u0010\tJ\t\u0010\u0010\u001a\u00020\u0003HÆ\u0003J\t\u0010\u0011\u001a\u00020\u0005HÆ\u0003J\t\u0010\u0012\u001a\u00020\u0007HÆ\u0003J'\u0010\u0013\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u00052\b\b\u0002\u0010\u0006\u001a\u00020\u0007HÆ\u0001J\u0013\u0010\u0014\u001a\u00020\u00152\b\u0010\u0016\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010\u0017\u001a\u00020\u0007HÖ\u0001J\t\u0010\u0018\u001a\u00020\u0019HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\n\u0010\u000bR\u0011\u0010\u0004\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\f\u0010\rR\u0011\u0010\u0006\u001a\u00020\u0007¢\u0006\b\n\u0000\u001a\u0004\b\u000e\u0010\u000f¨\u0006\u001a"}, d2 = {"Lcom/shilapi/xcertplay/orchestration/CarPlayController$SessionCornerMask;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "session", "Lcom/shilapi/xcertplay/airplay/AirPlaySession;", "png", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.MapEmbedService.KEY_WIDTH, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Lcom/shilapi/xcertplay/airplay/AirPlaySession;[BI)V", "getSession", "()Lcom/shilapi/xcertplay/airplay/AirPlaySession;", "getPng", "()[B", "getWidth", "()I", "component1", "component2", "component3", "copy", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", "hashCode", "toString", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     static final /* data */ class SessionCornerMask {
         private final byte[] png;
@@ -706,17 +686,14 @@ public final class CarPlayController implements java.io.Closeable {
             return sessionCornerMask.copy(airPlaySession, bArr, i);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final com.shilapi.xcertplay.airplay.AirPlaySession getSession() {
             return this.session;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final byte[] getPng() {
             return this.png;
         }
 
-        /* JADX INFO: renamed from: component3, reason: from getter */
         public final int getWidth() {
             return this.width;
         }
@@ -800,7 +777,6 @@ public final class CarPlayController implements java.io.Closeable {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void attachUi$lambda$20(com.shilapi.xcertplay.orchestration.CarPlayController carPlayController, com.shilapi.xcertplay.airplay.AirPlaySessionListener airPlaySessionListener, kotlin.jvm.functions.Function1 function1) {
         com.shilapi.xcertplay.orchestration.CarPlayStatus carPlayStatus;
         if (carPlayController.uiListener != airPlaySessionListener || (carPlayStatus = carPlayController.lastReportedStatus) == null) {
@@ -809,7 +785,6 @@ public final class CarPlayController implements java.io.Closeable {
         function1.invoke(carPlayStatus);
     }
 
-    /* JADX INFO: renamed from: isClosed, reason: from getter */
     public final boolean getClosed() {
         return this.closed;
     }
@@ -823,7 +798,6 @@ public final class CarPlayController implements java.io.Closeable {
         return objMainScreenSessionToken$shared;
     }
 
-    /* JADX WARN: Code duplicated, block: B:16:0x001e  */
     public final boolean fpHoldsLiveAirStreamAttachment() {
         boolean z;
         com.shilapi.xcertplay.network.WiredLwipAirPlayServer wiredLwipAirPlayServer;
@@ -841,7 +815,6 @@ public final class CarPlayController implements java.io.Closeable {
         return z;
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     public final void start() throws kotlin.NoWhenBranchMatchedException {
         synchronized (this) {
             if (this.closed) {
@@ -873,7 +846,6 @@ public final class CarPlayController implements java.io.Closeable {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit start$lambda$27$lambda$24(com.shilapi.xcertplay.orchestration.CarPlayController carPlayController, com.shilapi.xcertplay.orchestration.CarPlayVideoListener carPlayVideoListener, boolean z) {
         com.shilapi.xcertplay.airplay.VideoPlaybackDelivery videoPlaybackAllowed$shared;
         com.shilapi.xcertplay.airplay.AirPlaySession airPlaySession = carPlayController.activeSession;
@@ -885,8 +857,6 @@ public final class CarPlayController implements java.io.Closeable {
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     public static final kotlin.Unit start$lambda$27$lambda$25(com.shilapi.xcertplay.orchestration.CarPlayController carPlayController, java.lang.Boolean bool) throws kotlin.NoWhenBranchMatchedException {
         java.lang.String str;
         if (kotlin.jvm.internal.Intrinsics.areEqual(bool, true)) {
@@ -903,29 +873,23 @@ public final class CarPlayController implements java.io.Closeable {
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: renamed from: com.shilapi.xcertplay.orchestration.CarPlayController$start$3, reason: invalid class name and case insensitive filesystem */
-    /* JADX INFO: compiled from: CarPlayController.kt */
     @kotlin.Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
     static final /* synthetic */ class C00033 extends kotlin.jvm.internal.FunctionReferenceImpl implements kotlin.jvm.functions.Function1<com.shilapi.xcertplay.transport.IphoneUsbHost.PermissionResult, kotlin.Unit> {
         C00033(java.lang.Object obj) {
             super(1, obj, com.shilapi.xcertplay.orchestration.CarPlayController.class, "onIphonePermission", "onIphonePermission(Lcom/shilapi/xcertplay/transport/IphoneUsbHost$PermissionResult;)V", 0);
         }
 
-        /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
         public /* bridge */ /* synthetic */ java.lang.Object invoke(java.lang.Object obj) throws kotlin.NoWhenBranchMatchedException {
             invoke((com.shilapi.xcertplay.transport.IphoneUsbHost.PermissionResult) obj);
             return kotlin.Unit.INSTANCE;
         }
 
-        /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
         public final void invoke(com.shilapi.xcertplay.transport.IphoneUsbHost.PermissionResult permissionResult) throws kotlin.NoWhenBranchMatchedException {
             kotlin.jvm.internal.Intrinsics.checkNotNullParameter(permissionResult, "p0");
             ((com.shilapi.xcertplay.orchestration.CarPlayController) this.receiver).onIphonePermission(permissionResult);
         }
     }
 
-    /* JADX INFO: renamed from: com.shilapi.xcertplay.orchestration.CarPlayController$start$4, reason: invalid class name */
-    /* JADX INFO: compiled from: CarPlayController.kt */
     @kotlin.Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
     static final /* synthetic */ class AnonymousClass4 extends kotlin.jvm.internal.FunctionReferenceImpl implements kotlin.jvm.functions.Function1<android.hardware.usb.UsbDevice, kotlin.Unit> {
         AnonymousClass4(java.lang.Object obj) {
@@ -970,8 +934,6 @@ public final class CarPlayController implements java.io.Closeable {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX INFO: compiled from: CarPlayController.kt */
     @kotlin.Metadata(d1 = {"\u0000\u001c\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010 \n\u0002\u0018\u0002\n\u0002\b\t\b\u0002\u0018\u00002\u00020\u0001B\u001d\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\f\u0010\u0004\u001a\b\u0012\u0004\u0012\u00020\u00060\u0005¢\u0006\u0004\b\u0007\u0010\bR\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\t\u0010\nR \u0010\u0004\u001a\b\u0012\u0004\u0012\u00020\u00060\u0005X\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b\u000b\u0010\f\"\u0004\b\r\u0010\u000e¨\u0006\u000f"}, d2 = {"Lcom/shilapi/xcertplay/orchestration/CarPlayController$PendingMove;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "session", "Lcom/shilapi/xcertplay/airplay/AirPlaySession;", "contacts", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Lcom/shilapi/xcertplay/airplay/AirPlayContact;", "<init>", "(Lcom/shilapi/xcertplay/airplay/AirPlaySession;Ljava/util/List;)V", "getSession", "()Lcom/shilapi/xcertplay/airplay/AirPlaySession;", "getContacts", "()Ljava/util/List;", "setContacts", "(Ljava/util/List;)V", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     static final class PendingMove {
         private java.util.List<com.shilapi.xcertplay.airplay.AirPlayContact> contacts;
@@ -1039,7 +1001,6 @@ public final class CarPlayController implements java.io.Closeable {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void sendTouch$lambda$33$lambda$32(com.shilapi.xcertplay.orchestration.CarPlayController carPlayController, com.shilapi.xcertplay.airplay.AirPlaySession airPlaySession, com.shilapi.xcertplay.orchestration.CarPlayController.PendingMove pendingMove) {
         java.util.List<com.shilapi.xcertplay.airplay.AirPlayContact> listFpFetchContacts;
         synchronized (carPlayController.touchLock) {
@@ -1110,7 +1071,6 @@ public final class CarPlayController implements java.io.Closeable {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void showViewArea$lambda$34(com.shilapi.xcertplay.orchestration.CarPlayController carPlayController, com.shilapi.xcertplay.airplay.AirPlaySession airPlaySession, java.lang.Object obj, int i) {
         if (!carPlayController.closed && carPlayController.activeSession == airPlaySession && airPlaySession.mainScreenSessionToken$shared() == obj) {
             carPlayController.debugLog("View area " + i + " sent=" + airPlaySession.fpPresentWidgetArea(i));
@@ -1143,7 +1103,6 @@ public final class CarPlayController implements java.io.Closeable {
         return false;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void sendKnob$lambda$35(com.shilapi.xcertplay.orchestration.CarPlayController carPlayController, com.shilapi.xcertplay.airplay.AirPlaySession airPlaySession, java.lang.Object obj, com.shilapi.xcertplay.airplay.AirPlayKnobState airPlayKnobState, boolean z) {
         if (!carPlayController.closed && carPlayController.activeSession == airPlaySession && airPlaySession.mainScreenSessionToken$shared() == obj) {
             airPlaySession.sendKnob(airPlayKnobState, z);
@@ -1167,7 +1126,6 @@ public final class CarPlayController implements java.io.Closeable {
         return null;
     }
 
-    /* JADX WARN: Code duplicated, block: B:16:0x003c  */
     public final java.lang.Object dashboardMapRoute() {
         kotlin.Triple<java.lang.Integer, java.lang.String, java.lang.Object> tripleClusterContentRoute$shared;
         boolean zBooleanValue;
@@ -1219,7 +1177,6 @@ public final class CarPlayController implements java.io.Closeable {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void zoomDashboardMap$lambda$38(com.shilapi.xcertplay.orchestration.CarPlayController carPlayController, com.shilapi.xcertplay.airplay.AirPlaySession airPlaySession, java.lang.Object obj, boolean z) {
         if (carPlayController.activeSession == airPlaySession && kotlin.jvm.internal.Intrinsics.areEqual(carPlayController.dashboardMapRoute(), obj)) {
             airPlaySession.changeMapZoomLevel(z);
@@ -1301,12 +1258,6 @@ public final class CarPlayController implements java.io.Closeable {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX WARN: Code duplicated, block: B:43:0x0097  */
-    /* JADX WARN: Code duplicated, block: B:46:0x00ae  */
-    /* JADX WARN: Code duplicated, block: B:60:? A[RETURN, SYNTHETIC] */
-    /* JADX WARN: Instruction removed from duplicated block: B:43:0x0097, please report this as an issue */
-    /* JADX WARN: Instruction removed from duplicated block: B:46:0x00ae, please report this as an issue */
     public static final void sendMediaButtonToPhone$lambda$48(com.shilapi.xcertplay.orchestration.CarPlayController carPlayController, final com.shilapi.xcertplay.airplay.AirPlaySession airPlaySession, int i) {
         final com.shilapi.xcertplay.orchestration.CarPlayController carPlayController2;
         final int i2;
@@ -1398,7 +1349,6 @@ public final class CarPlayController implements java.io.Closeable {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void sendMediaButtonToPhone$lambda$48$lambda$45$lambda$44$lambda$43(final com.shilapi.xcertplay.orchestration.CarPlayController carPlayController, final com.shilapi.xcertplay.airplay.AirPlaySession airPlaySession, final long j, final int i) {
         try {
             kotlin.Result.Companion companion = kotlin.Result.Companion;
@@ -1415,7 +1365,6 @@ public final class CarPlayController implements java.io.Closeable {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void sendMediaButtonToPhone$lambda$48$lambda$45$lambda$44$lambda$43$lambda$42$lambda$41(com.shilapi.xcertplay.orchestration.CarPlayController carPlayController, com.shilapi.xcertplay.airplay.AirPlaySession airPlaySession, long j, int i) {
         if (!carPlayController.closed && carPlayController.activeSession == airPlaySession && carPlayController.seekHold.expire(j, new com.shilapi.xcertplay.orchestration.CarPlayController$sendMediaButtonToPhone$1$1$1$1$1$1$1(airPlaySession))) {
             carPlayController.connectionDiagnostic("media seek released index=" + i + " reason=lease-expired");
@@ -1484,15 +1433,12 @@ public final class CarPlayController implements java.io.Closeable {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit close$lambda$50(com.shilapi.xcertplay.orchestration.CarPlayController carPlayController, java.lang.String str) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, com.shilapi.xcertplay.AppLocale.ITALIAN);
         carPlayController.debugLog(str);
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: renamed from: com.shilapi.xcertplay.orchestration.CarPlayController$close$3, reason: invalid class name */
-    /* JADX INFO: compiled from: CarPlayController.kt */
     @kotlin.Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
     static final /* synthetic */ class AnonymousClass3 extends kotlin.jvm.internal.FunctionReferenceImpl implements kotlin.jvm.functions.Function1<java.lang.Boolean, kotlin.Unit> {
         AnonymousClass3(java.lang.Object obj) {
@@ -1509,7 +1455,6 @@ public final class CarPlayController implements java.io.Closeable {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void close$lambda$60(final com.shilapi.xcertplay.orchestration.CarPlayController carPlayController, long j, final com.shilapi.xcertplay.network.CarPlayVpnService carPlayVpnService, final com.shilapi.xcertplay.network.WiredLwipAirPlayServer wiredLwipAirPlayServer) {
         boolean zAwaitTermination = false;
         try {
@@ -1592,13 +1537,11 @@ public final class CarPlayController implements java.io.Closeable {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit close$lambda$60$lambda$51(com.shilapi.xcertplay.orchestration.CarPlayController carPlayController, com.shilapi.xcertplay.network.CarPlayVpnService carPlayVpnService) {
         closeWirelessStack$default(carPlayController, carPlayVpnService, null, 2, null);
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit close$lambda$60$lambda$52(com.shilapi.xcertplay.orchestration.CarPlayController carPlayController) {
         com.shilapi.xcertplay.network.WifiScanPause wifiScanPause = carPlayController.wifiScanPause;
         if (wifiScanPause != null) {
@@ -1607,7 +1550,6 @@ public final class CarPlayController implements java.io.Closeable {
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit close$lambda$60$lambda$53(com.shilapi.xcertplay.orchestration.CarPlayController carPlayController) {
         com.shilapi.xcertplay.transport.Iap2UsbMuxHost iap2UsbMuxHost = carPlayController.mux;
         if (iap2UsbMuxHost != null) {
@@ -1616,7 +1558,6 @@ public final class CarPlayController implements java.io.Closeable {
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit close$lambda$60$lambda$55(com.shilapi.xcertplay.network.WiredLwipAirPlayServer wiredLwipAirPlayServer) {
         if (wiredLwipAirPlayServer != null) {
             wiredLwipAirPlayServer.detach();
@@ -1624,7 +1565,6 @@ public final class CarPlayController implements java.io.Closeable {
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit close$lambda$60$lambda$56(com.shilapi.xcertplay.orchestration.CarPlayController carPlayController) {
         com.shilapi.xcertplay.iap2.session.Iap2Session iap2Session = carPlayController.csm;
         if (iap2Session != null) {
@@ -1633,7 +1573,6 @@ public final class CarPlayController implements java.io.Closeable {
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit close$lambda$60$lambda$57(com.shilapi.xcertplay.orchestration.CarPlayController carPlayController) {
         com.shilapi.xcertplay.transport.Iap2UsbMuxHost iap2UsbMuxHost = carPlayController.mux;
         if (iap2UsbMuxHost != null) {
@@ -1642,7 +1581,6 @@ public final class CarPlayController implements java.io.Closeable {
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit close$lambda$60$lambda$58(com.shilapi.xcertplay.orchestration.CarPlayController carPlayController) throws java.io.IOException {
         com.shilapi.xcertplay.orchestration.MfiSession mfiSession = carPlayController.mfiSession;
         if (mfiSession != null) {
@@ -1651,7 +1589,6 @@ public final class CarPlayController implements java.io.Closeable {
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit close$lambda$60$lambda$59(com.shilapi.xcertplay.orchestration.CarPlayController carPlayController) {
         com.shilapi.xcertplay.transport.Iap2LocationProvider iap2LocationProvider = carPlayController.locationProvider;
         if (iap2LocationProvider != null) {
@@ -1687,7 +1624,6 @@ public final class CarPlayController implements java.io.Closeable {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void showDashboardContent$lambda$63(com.shilapi.xcertplay.orchestration.CarPlayController carPlayController, kotlin.jvm.functions.Function1 function1, com.shilapi.xcertplay.airplay.AirPlaySession airPlaySession, int i, java.lang.String str) {
         boolean z;
         synchronized (carPlayController.clusterUiLock) {
@@ -1706,7 +1642,6 @@ public final class CarPlayController implements java.io.Closeable {
         function1.invoke(java.lang.Boolean.valueOf(z));
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void fpRecoverDashboardContent(final com.shilapi.xcertplay.airplay.AirPlaySession airPlaySession) {
         try {
             this.touchExecutor.execute(new java.lang.Runnable() { // from class: com.shilapi.xcertplay.orchestration.CarPlayController$$ExternalSyntheticLambda111
@@ -1719,7 +1654,6 @@ public final class CarPlayController implements java.io.Closeable {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void restoreDashboardContent$lambda$65(com.shilapi.xcertplay.orchestration.CarPlayController carPlayController, com.shilapi.xcertplay.airplay.AirPlaySession airPlaySession) {
         java.lang.String str;
         synchronized (carPlayController.clusterUiLock) {
@@ -1733,7 +1667,6 @@ public final class CarPlayController implements java.io.Closeable {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void applyClusterUi(boolean shown) {
         synchronized (this.clusterUiLock) {
             com.shilapi.xcertplay.airplay.AirPlaySession airPlaySession = this.activeSession;
@@ -1801,7 +1734,6 @@ public final class CarPlayController implements java.io.Closeable {
         }
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
     public static /* synthetic */ void refreshInitialNowPlaying$default(com.shilapi.xcertplay.orchestration.CarPlayController carPlayController, kotlin.jvm.functions.Function0 function0, kotlin.jvm.functions.Function0 function1, kotlin.jvm.functions.Function1 function2, int i, java.lang.Object obj) {
         if ((i & 2) != 0) {
             function1 = new kotlin.jvm.functions.Function0() { // from class: com.shilapi.xcertplay.orchestration.CarPlayController$$ExternalSyntheticLambda19
@@ -1820,7 +1752,6 @@ public final class CarPlayController implements java.io.Closeable {
         carPlayController.fpSyncInitialNowPlaying(function0, function1, function2);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit refreshInitialNowPlaying$lambda$73(com.shilapi.xcertplay.orchestration.CarPlayController.InitialAlbumRefreshResult initialAlbumRefreshResult) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(initialAlbumRefreshResult, com.shilapi.xcertplay.AppLocale.ITALIAN);
         return kotlin.Unit.INSTANCE;
@@ -1874,7 +1805,6 @@ public final class CarPlayController implements java.io.Closeable {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void onArtworkTransfer(com.shilapi.xcertplay.transport.Iap2ArtworkTransfer transfer) {
         if (this.closed) {
             return;
@@ -1894,7 +1824,6 @@ public final class CarPlayController implements java.io.Closeable {
         }
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     private final void fpLaunchMfi() throws kotlin.NoWhenBranchMatchedException {
         if (fpHoldsRequiredBusSvc()) {
             this.availabilityPollGeneration.incrementAndGet();
@@ -1947,7 +1876,6 @@ public final class CarPlayController implements java.io.Closeable {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void openLocalMfi$lambda$79(java.io.File file, final com.shilapi.xcertplay.orchestration.CarPlayController carPlayController) {
         try {
             final java.util.concurrent.atomic.AtomicInteger atomicInteger = new java.util.concurrent.atomic.AtomicInteger(0);
@@ -1967,7 +1895,6 @@ public final class CarPlayController implements java.io.Closeable {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit openLocalMfi$lambda$79$lambda$78(com.shilapi.xcertplay.orchestration.CarPlayController carPlayController, java.util.concurrent.atomic.AtomicInteger atomicInteger, int i) {
         carPlayController.debugLog("mfi local signature count=" + atomicInteger.incrementAndGet() + " digestBytes=" + i);
         return kotlin.Unit.INSTANCE;
@@ -1982,7 +1909,6 @@ public final class CarPlayController implements java.io.Closeable {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void openRemoteMfi$lambda$80(com.shilapi.xcertplay.orchestration.CarPlayController carPlayController) {
         try {
             java.lang.String remoteMfiServer = carPlayController.config.getRemoteMfiServer();
@@ -2050,7 +1976,6 @@ public final class CarPlayController implements java.io.Closeable {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void openLinuxMfi$lambda$83(com.shilapi.xcertplay.orchestration.CarPlayController carPlayController) {
         try {
             com.shilapi.xcertplay.transport.LinuxI2cTransport.Companion companion = com.shilapi.xcertplay.transport.LinuxI2cTransport.INSTANCE;
@@ -2095,8 +2020,6 @@ public final class CarPlayController implements java.io.Closeable {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     public final void onCh341Permission(com.shilapi.xcertplay.transport.Ch341UsbHost.PermissionResult result) throws kotlin.NoWhenBranchMatchedException {
         if (this.closed || this.phase != com.shilapi.xcertplay.orchestration.CarPlayController.Phase.MFI) {
             return;
@@ -2121,7 +2044,6 @@ public final class CarPlayController implements java.io.Closeable {
         this.permissionPollGeneration = i;
         final long jNanoTime = java.lang.System.nanoTime() + 120000000000L;
         this.mainHandler.postDelayed(new java.lang.Runnable() { // from class: com.shilapi.xcertplay.orchestration.CarPlayController$pollCh341Permission$check$1
-            /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
             @Override // java.lang.Runnable
             public void run() throws kotlin.NoWhenBranchMatchedException {
                 if (!this.this$0.closed && this.this$0.phase == com.shilapi.xcertplay.orchestration.CarPlayController.Phase.MFI && i == this.this$0.permissionPollGeneration) {
@@ -2152,8 +2074,6 @@ public final class CarPlayController implements java.io.Closeable {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     public static final kotlin.Unit openCh341$lambda$86(com.shilapi.xcertplay.orchestration.CarPlayController carPlayController, com.shilapi.xcertplay.transport.Ch341UsbHost.OpenResult openResult) throws kotlin.NoWhenBranchMatchedException {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(openResult, "result");
         if (openResult instanceof com.shilapi.xcertplay.transport.Ch341UsbHost.OpenResult.Connected) {
@@ -2222,7 +2142,6 @@ public final class CarPlayController implements java.io.Closeable {
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: compiled from: CarPlayController.kt */
     @kotlin.Metadata(d1 = {"\u0000\"\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0002\b\u0005\n\u0002\u0010\u000e\n\u0002\b\f\n\u0002\u0010\u000b\n\u0002\b\u0013\b\u0082\b\u0018\u00002\u00020\u0001BC\u0012\b\u0010\u0002\u001a\u0004\u0018\u00010\u0003\u0012\b\u0010\u0004\u001a\u0004\u0018\u00010\u0003\u0012\b\u0010\u0005\u001a\u0004\u0018\u00010\u0003\u0012\b\u0010\u0006\u001a\u0004\u0018\u00010\u0003\u0012\b\u0010\u0007\u001a\u0004\u0018\u00010\u0003\u0012\b\u0010\b\u001a\u0004\u0018\u00010\t¢\u0006\u0004\b\n\u0010\u000bJ\u0006\u0010\u0019\u001a\u00020\tJ\u0017\u0010\u001a\u001a\u00020\t2\b\u0010\u001b\u001a\u0004\u0018\u00010\u0003H\u0002¢\u0006\u0002\u0010\u001cJ\u0010\u0010\u001d\u001a\u0004\u0018\u00010\u0003HÆ\u0003¢\u0006\u0002\u0010\rJ\u0010\u0010\u001e\u001a\u0004\u0018\u00010\u0003HÆ\u0003¢\u0006\u0002\u0010\rJ\u0010\u0010\u001f\u001a\u0004\u0018\u00010\u0003HÆ\u0003¢\u0006\u0002\u0010\rJ\u0010\u0010 \u001a\u0004\u0018\u00010\u0003HÆ\u0003¢\u0006\u0002\u0010\rJ\u0010\u0010!\u001a\u0004\u0018\u00010\u0003HÆ\u0003¢\u0006\u0002\u0010\rJ\u000b\u0010\"\u001a\u0004\u0018\u00010\tHÆ\u0003JV\u0010#\u001a\u00020\u00002\n\b\u0002\u0010\u0002\u001a\u0004\u0018\u00010\u00032\n\b\u0002\u0010\u0004\u001a\u0004\u0018\u00010\u00032\n\b\u0002\u0010\u0005\u001a\u0004\u0018\u00010\u00032\n\b\u0002\u0010\u0006\u001a\u0004\u0018\u00010\u00032\n\b\u0002\u0010\u0007\u001a\u0004\u0018\u00010\u00032\n\b\u0002\u0010\b\u001a\u0004\u0018\u00010\tHÆ\u0001¢\u0006\u0002\u0010$J\u0013\u0010%\u001a\u00020\u00162\b\u0010&\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010'\u001a\u00020\u0003HÖ\u0001J\t\u0010(\u001a\u00020\tHÖ\u0001R\u0015\u0010\u0002\u001a\u0004\u0018\u00010\u0003¢\u0006\n\n\u0002\u0010\u000e\u001a\u0004\b\f\u0010\rR\u0015\u0010\u0004\u001a\u0004\u0018\u00010\u0003¢\u0006\n\n\u0002\u0010\u000e\u001a\u0004\b\u000f\u0010\rR\u0015\u0010\u0005\u001a\u0004\u0018\u00010\u0003¢\u0006\n\n\u0002\u0010\u000e\u001a\u0004\b\u0010\u0010\rR\u0015\u0010\u0006\u001a\u0004\u0018\u00010\u0003¢\u0006\n\n\u0002\u0010\u000e\u001a\u0004\b\u0011\u0010\rR\u0015\u0010\u0007\u001a\u0004\u0018\u00010\u0003¢\u0006\n\n\u0002\u0010\u000e\u001a\u0004\b\u0012\u0010\rR\u0013\u0010\b\u001a\u0004\u0018\u00010\t¢\u0006\b\n\u0000\u001a\u0004\b\u0013\u0010\u0014R\u0011\u0010\u0015\u001a\u00020\u00168F¢\u0006\u0006\u001a\u0004\b\u0017\u0010\u0018¨\u0006)"}, d2 = {"Lcom/shilapi/xcertplay/orchestration/CarPlayController$MfiCandidateProbe;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "deviceVersion", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "firmwareVersion", "protocolMajor", "accessoryCertificateLength", "appleCertificateLength", "failure", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Ljava/lang/Integer;Ljava/lang/Integer;Ljava/lang/Integer;Ljava/lang/Integer;Ljava/lang/Integer;Ljava/lang/String;)V", "getDeviceVersion", "()Ljava/lang/Integer;", "Ljava/lang/Integer;", "getFirmwareVersion", "getProtocolMajor", "getAccessoryCertificateLength", "getAppleCertificateLength", "getFailure", "()Ljava/lang/String;", "hasAccessoryCertificate", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "getHasAccessoryCertificate", "()Z", "describe", "hex", "value", "(Ljava/lang/Integer;)Ljava/lang/String;", "component1", "component2", "component3", "component4", "component5", "component6", "copy", "(Ljava/lang/Integer;Ljava/lang/Integer;Ljava/lang/Integer;Ljava/lang/Integer;Ljava/lang/Integer;Ljava/lang/String;)Lcom/shilapi/xcertplay/orchestration/CarPlayController$MfiCandidateProbe;", "equals", "other", "hashCode", "toString", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static final /* data */ class MfiCandidateProbe {
         private final java.lang.Integer accessoryCertificateLength;
@@ -2256,32 +2175,26 @@ public final class CarPlayController implements java.io.Closeable {
             return mfiCandidateProbe.copy(num, num2, num3, num4, num6, str2);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final java.lang.Integer getDeviceVersion() {
             return this.deviceVersion;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final java.lang.Integer getFirmwareVersion() {
             return this.firmwareVersion;
         }
 
-        /* JADX INFO: renamed from: component3, reason: from getter */
         public final java.lang.Integer getProtocolMajor() {
             return this.protocolMajor;
         }
 
-        /* JADX INFO: renamed from: component4, reason: from getter */
         public final java.lang.Integer getAccessoryCertificateLength() {
             return this.accessoryCertificateLength;
         }
 
-        /* JADX INFO: renamed from: component5, reason: from getter */
         public final java.lang.Integer getAppleCertificateLength() {
             return this.appleCertificateLength;
         }
 
-        /* JADX INFO: renamed from: component6, reason: from getter */
         public final java.lang.String getFailure() {
             return this.failure;
         }
@@ -2438,8 +2351,6 @@ public final class CarPlayController implements java.io.Closeable {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     public static final kotlin.Unit waitForMfi$lambda$88(com.shilapi.xcertplay.orchestration.CarPlayController carPlayController) throws kotlin.NoWhenBranchMatchedException {
         int i = com.shilapi.xcertplay.orchestration.CarPlayController.WhenMappings.$EnumSwitchMapping$0[carPlayController.config.getMfiTarget().ordinal()];
         if (i != 1) {
@@ -2530,52 +2441,11 @@ public final class CarPlayController implements java.io.Closeable {
         thread.start();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void restartWireless$lambda$92(com.shilapi.xcertplay.orchestration.CarPlayController carPlayController, int i) {
         closeWirelessStack$default(carPlayController, null, java.lang.Integer.valueOf(i), 1, null);
         carPlayController.fpLaunchRadio(java.lang.Integer.valueOf(i));
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX WARN: Code duplicated, block: B:416:0x0acb  */
-    /* JADX WARN: Code duplicated, block: B:63:0x017c A[Catch: all -> 0x0a82, TryCatch #20 {all -> 0x0a82, blocks: (B:3:0x000c, B:5:0x002b, B:7:0x0031, B:10:0x003b, B:12:0x0063, B:14:0x0069, B:16:0x0073, B:18:0x0079, B:19:0x007c, B:24:0x008a, B:26:0x0094, B:28:0x00a7, B:31:0x00b3, B:33:0x011d, B:36:0x0124, B:37:0x012b, B:38:0x012c, B:39:0x012e, B:42:0x0135, B:45:0x0145, B:46:0x0146, B:48:0x014a, B:50:0x0153, B:53:0x015d, B:54:0x0164, B:55:0x0165, B:57:0x016f, B:64:0x0182, B:67:0x0192, B:73:0x01a1, B:77:0x01a8, B:81:0x01b7, B:83:0x01c9, B:63:0x017c), top: B:456:0x000c }] */
-    /* JADX WARN: Multi-variable type inference failed */
-    /* JADX WARN: Type inference failed for: r18v10 */
-    /* JADX WARN: Type inference failed for: r18v4 */
-    /* JADX WARN: Type inference failed for: r18v6, types: [com.shilapi.xcertplay.network.CarPlayBonjour] */
-    /* JADX WARN: Type inference failed for: r18v7 */
-    /* JADX WARN: Type inference failed for: r18v9 */
-    /* JADX WARN: Type inference failed for: r1v0, types: [int] */
-    /* JADX WARN: Type inference failed for: r1v1 */
-    /* JADX WARN: Type inference failed for: r1v16 */
-    /* JADX WARN: Type inference failed for: r1v18, types: [com.shilapi.xcertplay.network.CarPlayBonjour] */
-    /* JADX WARN: Type inference failed for: r1v2, types: [int] */
-    /* JADX WARN: Type inference failed for: r1v20 */
-    /* JADX WARN: Type inference failed for: r1v21 */
-    /* JADX WARN: Type inference failed for: r1v22 */
-    /* JADX WARN: Type inference failed for: r1v23 */
-    /* JADX WARN: Type inference failed for: r1v24 */
-    /* JADX WARN: Type inference failed for: r1v25 */
-    /* JADX WARN: Type inference failed for: r1v34 */
-    /* JADX WARN: Type inference failed for: r1v35, types: [int] */
-    /* JADX WARN: Type inference failed for: r1v4 */
-    /* JADX WARN: Type inference failed for: r1v49 */
-    /* JADX WARN: Type inference failed for: r1v5 */
-    /* JADX WARN: Type inference failed for: r1v50 */
-    /* JADX WARN: Type inference failed for: r1v51 */
-    /* JADX WARN: Type inference failed for: r1v52 */
-    /* JADX WARN: Type inference failed for: r1v8, types: [java.util.concurrent.atomic.AtomicReference] */
-    /* JADX WARN: Type inference failed for: r1v9 */
-    /* JADX WARN: Type inference failed for: r21v6, types: [java.util.concurrent.atomic.AtomicReference] */
-    /* JADX WARN: Type inference failed for: r21v9 */
-    /* JADX WARN: Type inference failed for: r5v0, types: [java.lang.StringBuilder] */
-    /* JADX WARN: Type inference failed for: r6v0 */
-    /* JADX WARN: Type inference failed for: r6v1, types: [com.shilapi.xcertplay.orchestration.CarPlayController] */
-    /* JADX WARN: Type inference failed for: r6v16 */
-    /* JADX WARN: Type inference failed for: r6v17, types: [com.shilapi.xcertplay.orchestration.CarPlayController, java.lang.Object] */
-    /* JADX WARN: Type inference failed for: r6v3 */
-    /* JADX WARN: Type inference failed for: r6v6, types: [com.shilapi.xcertplay.network.WirelessHotspotInfo] */
-    /* JADX WARN: Type inference failed for: r6v8 */
     public final void fpRunRadio(final int i) throws com.shilapi.xcertplay.network.WirelessStartupException {
         final ?? FpLaunchRadioAp;
         com.shilapi.xcertplay.network.WirelessStartupException wirelessStartupExceptionFpUnrealBtFailure;
@@ -3214,7 +3084,6 @@ public final class CarPlayController implements java.io.Closeable {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.jvm.functions.Function0 runWireless$lambda$96(com.shilapi.xcertplay.orchestration.CarPlayController carPlayController, long j, final kotlin.jvm.functions.Function0 function0) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(function0, "action");
         final java.util.concurrent.ScheduledFuture<?> scheduledFutureSchedule = carPlayController.startupTimer.schedule(new java.lang.Runnable() { // from class: com.shilapi.xcertplay.orchestration.CarPlayController$$ExternalSyntheticLambda35
@@ -3230,13 +3099,11 @@ public final class CarPlayController implements java.io.Closeable {
         };
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit runWireless$lambda$96$lambda$95(java.util.concurrent.ScheduledFuture scheduledFuture) {
         scheduledFuture.cancel(false);
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit runWireless$lambda$99(final com.shilapi.xcertplay.orchestration.CarPlayController carPlayController, final int i) {
         if (!carPlayController.closed && i == carPlayController.wirelessGeneration.get()) {
             carPlayController.fpFlipRadioAddrFamily(i);
@@ -3253,19 +3120,16 @@ public final class CarPlayController implements java.io.Closeable {
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void runWireless$lambda$99$lambda$97(com.shilapi.xcertplay.orchestration.CarPlayController carPlayController, int i) {
         closeWirelessStack$default(carPlayController, null, java.lang.Integer.valueOf(i), 1, null);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit runWireless$lambda$100(com.shilapi.xcertplay.orchestration.CarPlayController carPlayController, int i, com.shilapi.xcertplay.airplay.AirPlayListenerIdentity airPlayListenerIdentity, java.lang.String str) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, com.shilapi.xcertplay.AppLocale.ITALIAN);
         carPlayController.debugLog("wireless startup generation=" + i + " listener=" + airPlayListenerIdentity.getId() + " " + str);
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit runWireless$lambda$102(com.shilapi.xcertplay.orchestration.CarPlayController carPlayController, int i, com.shilapi.xcertplay.network.WirelessHotspotManager wirelessHotspotManager) {
         if (!carPlayController.fpVerifyStaleRadioRun(i) && wirelessHotspotManager != null) {
             wirelessHotspotManager.onCarPlayConfirmed();
@@ -3273,12 +3137,10 @@ public final class CarPlayController implements java.io.Closeable {
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final java.util.List runWireless$lambda$103(com.shilapi.xcertplay.orchestration.CarPlayController carPlayController, com.shilapi.xcertplay.network.WirelessHotspotInfo wirelessHotspotInfo) {
         return carPlayController.fpApCandidates(wirelessHotspotInfo, false);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit runWireless$lambda$105(com.shilapi.xcertplay.orchestration.CarPlayController carPlayController, int i, java.lang.String str) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, com.shilapi.xcertplay.AppLocale.ITALIAN);
         if (!carPlayController.fpVerifyStaleRadioRun(i)) {
@@ -3287,7 +3149,6 @@ public final class CarPlayController implements java.io.Closeable {
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final java.lang.String runWireless$lambda$108(com.shilapi.xcertplay.network.WirelessHotspotInfo wirelessHotspotInfo, com.shilapi.xcertplay.network.WirelessHotspotManager wirelessHotspotManager, java.util.concurrent.atomic.AtomicReference atomicReference, com.shilapi.xcertplay.network.WirelessReceiveDiagnostics wirelessReceiveDiagnostics) {
         java.lang.String strConnectionDiagnosticSnapshot;
         java.lang.String strFpDiagSnapshot;
@@ -3302,7 +3163,6 @@ public final class CarPlayController implements java.io.Closeable {
         return strSnapshot + " " + strConnectionDiagnosticSnapshot + " " + strFpDiagSnapshot + "\n" + wirelessReceiveDiagnostics.snapshot();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit runWireless$lambda$109(com.shilapi.xcertplay.orchestration.CarPlayController carPlayController, int i, java.lang.String str) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, "message");
         if (!carPlayController.fpVerifyStaleRadioRun(i)) {
@@ -3311,15 +3171,12 @@ public final class CarPlayController implements java.io.Closeable {
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     public static final kotlin.Unit runWireless$lambda$113(com.shilapi.xcertplay.orchestration.CarPlayController carPlayController, com.shilapi.xcertplay.network.CarPlayBonjourEvent carPlayBonjourEvent) throws kotlin.NoWhenBranchMatchedException {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(carPlayBonjourEvent, "event");
         carPlayController.debugLog("wireless bonjour: " + com.shilapi.xcertplay.network.CarPlayBonjourKt.diagnosticSummary(carPlayBonjourEvent));
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void runWireless$lambda$117(com.shilapi.xcertplay.network.CarPlayBonjour carPlayBonjour, com.shilapi.xcertplay.orchestration.CarPlayController carPlayController, int i, java.util.concurrent.atomic.AtomicReference atomicReference, com.shilapi.xcertplay.network.WirelessStartupDiagnostics wirelessStartupDiagnostics, com.shilapi.xcertplay.network.WirelessHotspotInfo wirelessHotspotInfo, java.util.concurrent.atomic.AtomicReference atomicReference2) {
         try {
             carPlayBonjour.start();
@@ -3347,7 +3204,6 @@ public final class CarPlayController implements java.io.Closeable {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit runWireless$lambda$137(com.shilapi.xcertplay.network.WirelessHotspotManager wirelessHotspotManager) {
         if (wirelessHotspotManager != null) {
             wirelessHotspotManager.validateReady();
@@ -3355,21 +3211,18 @@ public final class CarPlayController implements java.io.Closeable {
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit runWireless$lambda$138(com.shilapi.xcertplay.orchestration.FirstTcpWatchdog firstTcpWatchdog, com.shilapi.xcertplay.transport.Iap2StartSessionSent iap2StartSessionSent) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(iap2StartSessionSent, com.shilapi.xcertplay.AppLocale.ITALIAN);
         firstTcpWatchdog.fpLaunchSessSent(iap2StartSessionSent.fpFetchSentAtNanos());
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit runWireless$lambda$139(com.shilapi.xcertplay.orchestration.CarPlayController carPlayController, com.shilapi.xcertplay.iap2.wire.Iap2Frame iap2Frame) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(iap2Frame, com.shilapi.xcertplay.AppLocale.ITALIAN);
         carPlayController.fpOnCourseSlice("BT", iap2Frame);
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit runWireless$lambda$141(com.shilapi.xcertplay.network.WirelessStartupDiagnostics wirelessStartupDiagnostics, com.shilapi.xcertplay.orchestration.CarPlayController carPlayController, java.lang.String str) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, "message");
         wirelessStartupDiagnostics.fpOpControlProgress(str);
@@ -3377,7 +3230,6 @@ public final class CarPlayController implements java.io.Closeable {
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final boolean startWirelessTunnelControl(com.shilapi.xcertplay.transport.BlockingDuplexByteStream stream) {
         final com.shilapi.xcertplay.transport.Iap2WirelessCarPlayEndpoint iap2WirelessCarPlayEndpoint;
         final com.shilapi.xcertplay.mfi.MfiAuthenticator client;
@@ -3433,7 +3285,6 @@ public final class CarPlayController implements java.io.Closeable {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void startWirelessTunnelControl$lambda$148(com.shilapi.xcertplay.iap2.session.Iap2Session iap2Session, com.shilapi.xcertplay.mfi.MfiAuthenticator mfiAuthenticator, com.shilapi.xcertplay.transport.Iap2IdentificationConfig iap2IdentificationConfig, com.shilapi.xcertplay.transport.Iap2WirelessCarPlayEndpoint iap2WirelessCarPlayEndpoint, final com.shilapi.xcertplay.orchestration.CarPlayController carPlayController, final int i) {
         try {
             com.shilapi.xcertplay.transport.Iap2WirelessControlClient iap2WirelessControlClient = new com.shilapi.xcertplay.transport.Iap2WirelessControlClient(iap2Session, new com.shilapi.xcertplay.mfi.Iap2MfiAuthenticationClient(mfiAuthenticator, 0, 2, null));
@@ -3514,27 +3365,23 @@ public final class CarPlayController implements java.io.Closeable {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit startWirelessTunnelControl$lambda$148$lambda$145(com.shilapi.xcertplay.orchestration.CarPlayController carPlayController, int i) {
         carPlayController.fpOnRadioTunnelPrimed(i);
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit startWirelessTunnelControl$lambda$148$lambda$146(com.shilapi.xcertplay.orchestration.CarPlayController carPlayController, com.shilapi.xcertplay.iap2.wire.Iap2Frame iap2Frame) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(iap2Frame, com.shilapi.xcertplay.AppLocale.ITALIAN);
         carPlayController.fpOnCourseSlice("Wi-Fi", iap2Frame);
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit startWirelessTunnelControl$lambda$148$lambda$147(com.shilapi.xcertplay.orchestration.CarPlayController carPlayController, java.lang.String str) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, "message");
         carPlayController.debugLog("iAP tunnel " + str);
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit startWirelessTunnelControl$lambda$149(com.shilapi.xcertplay.iap2.session.Iap2Session iap2Session) {
         iap2Session.close();
         return kotlin.Unit.INSTANCE;
@@ -3684,7 +3531,6 @@ public final class CarPlayController implements java.io.Closeable {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void fpMaybeCompleteRadioHandoff() {
         synchronized (this.wirelessResourceLock) {
             if (!this.closed && this.phase == com.shilapi.xcertplay.orchestration.CarPlayController.Phase.WIRELESS && !this.wirelessFailureReported.get() && this.wirelessHandoffRequested.get() && this.wirelessTunnelReady.get()) {
@@ -3705,7 +3551,6 @@ public final class CarPlayController implements java.io.Closeable {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void maybeCompleteWirelessHandoff$lambda$156(final com.shilapi.xcertplay.orchestration.CarPlayController carPlayController, final int i) {
         synchronized (carPlayController.wirelessResourceLock) {
             if (!carPlayController.closed && carPlayController.phase == com.shilapi.xcertplay.orchestration.CarPlayController.Phase.WIRELESS && i == carPlayController.wirelessGeneration.get() && !carPlayController.wirelessFailureReported.get() && carPlayController.wirelessTunnelReady.get()) {
@@ -3738,12 +3583,10 @@ public final class CarPlayController implements java.io.Closeable {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean maybeCompleteWirelessHandoff$lambda$156$lambda$155$lambda$154$lambda$152(com.shilapi.xcertplay.orchestration.CarPlayController carPlayController, int i) {
         return !carPlayController.closed && carPlayController.phase == com.shilapi.xcertplay.orchestration.CarPlayController.Phase.WIRELESS && carPlayController.activeSession != null && i == carPlayController.wirelessGeneration.get() && carPlayController.wirelessTunnelReady.get() && carPlayController.wirelessActiveReported.get() && !carPlayController.wirelessFailureReported.get();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final boolean fpKeepBtControlAlive(int i) {
         boolean z;
         synchronized (this.wirelessResourceLock) {
@@ -3752,7 +3595,6 @@ public final class CarPlayController implements java.io.Closeable {
         return z;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void fpArmRadioHandoffWatchdog(final int i) {
         this.mainHandler.postDelayed(new java.lang.Runnable() { // from class: com.shilapi.xcertplay.orchestration.CarPlayController$$ExternalSyntheticLambda98
             @Override // java.lang.Runnable
@@ -3762,7 +3604,6 @@ public final class CarPlayController implements java.io.Closeable {
         }, 45000L);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void armWirelessHandoffWatchdog$lambda$161(final com.shilapi.xcertplay.orchestration.CarPlayController carPlayController, final int i) {
         if (!carPlayController.closed && carPlayController.phase == com.shilapi.xcertplay.orchestration.CarPlayController.Phase.WIRELESS && i == carPlayController.wirelessGeneration.get() && carPlayController.wirelessHandoffRequested.get() && !carPlayController.wirelessActiveReported.get()) {
             carPlayController.debugLog("wireless handoff timed out waiting for tunnel iAP2 readiness");
@@ -3777,7 +3618,6 @@ public final class CarPlayController implements java.io.Closeable {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void fpProcessRadioHandoffDeadline(int i) {
         synchronized (this.wirelessResourceLock) {
             if (!this.closed && this.phase == com.shilapi.xcertplay.orchestration.CarPlayController.Phase.WIRELESS && i == this.wirelessGeneration.get() && !this.wirelessFailureReported.get() && this.wirelessHandoffRequested.get() && !this.wirelessActiveReported.get() && !this.wirelessTunnelReady.get()) {
@@ -3796,7 +3636,6 @@ public final class CarPlayController implements java.io.Closeable {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final long fpBtSuspendWaitMs(android.content.SharedPreferences sharedPreferences) {
         int i = sharedPreferences.getInt("bt_suspend_delay_seconds", 10);
         if (i == 5) {
@@ -3838,19 +3677,16 @@ public final class CarPlayController implements java.io.Closeable {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit closeBluetoothBootstrapTransport$lambda$163(com.shilapi.xcertplay.iap2.session.Iap2Session iap2Session) {
         iap2Session.close();
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit closeBluetoothBootstrapTransport$lambda$164(com.shilapi.xcertplay.transport.BluetoothRfcommDuplexStream bluetoothRfcommDuplexStream) throws java.io.IOException {
         bluetoothRfcommDuplexStream.close();
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit closeBluetoothBootstrapTransport$lambda$165(android.bluetooth.BluetoothSocket bluetoothSocket) throws java.io.IOException {
         bluetoothSocket.close();
         return kotlin.Unit.INSTANCE;
@@ -3870,7 +3706,6 @@ public final class CarPlayController implements java.io.Closeable {
         checkIphoneAvailability();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void checkIphoneAvailability() {
         java.lang.Object obj;
         long jLongValue;
@@ -3923,8 +3758,6 @@ public final class CarPlayController implements java.io.Closeable {
         }
     }
 
-    /* JADX INFO: renamed from: com.shilapi.xcertplay.orchestration.CarPlayController$checkIphoneAvailability$1, reason: invalid class name and case insensitive filesystem */
-    /* JADX INFO: compiled from: CarPlayController.kt */
     @kotlin.Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
     static final /* synthetic */ class C00021 extends kotlin.jvm.internal.FunctionReferenceImpl implements kotlin.jvm.functions.Function0<kotlin.Unit> {
         C00021(java.lang.Object obj) {
@@ -3936,7 +3769,6 @@ public final class CarPlayController implements java.io.Closeable {
             return kotlin.Unit.INSTANCE;
         }
 
-        /* JADX INFO: renamed from: invoke, reason: collision with other method in class */
         public final void m697invoke() {
             ((com.shilapi.xcertplay.orchestration.CarPlayController) this.receiver).checkIphoneAvailability();
         }
@@ -3972,7 +3804,6 @@ public final class CarPlayController implements java.io.Closeable {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: package-private */
     public static /* synthetic */ void doRequestIphonePermission$default(com.shilapi.xcertplay.orchestration.CarPlayController carPlayController, android.hardware.usb.UsbDevice usbDevice, boolean z, int i, java.lang.Object obj) {
         if ((i & 2) != 0) {
             z = true;
@@ -4047,7 +3878,6 @@ public final class CarPlayController implements java.io.Closeable {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void attemptIphoneUsbAdbGrant$lambda$174(final com.shilapi.xcertplay.orchestration.CarPlayController carPlayController, final android.hardware.usb.UsbDevice usbDevice, final com.shilapi.xcertplay.orchestration.CarPlayController.Phase phase, final int i, final java.lang.String str) {
         java.lang.Object result;
         try {
@@ -4073,7 +3903,6 @@ public final class CarPlayController implements java.io.Closeable {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void attemptIphoneUsbAdbGrant$lambda$174$lambda$173(com.shilapi.xcertplay.orchestration.CarPlayController carPlayController, com.shilapi.xcertplay.orchestration.CarPlayController.Phase phase, int i, java.lang.String str, com.shilapi.xcertplay.transport.IphoneUsbAdbGrant.Result result, android.hardware.usb.UsbDevice usbDevice) {
         if (!carPlayController.closed && carPlayController.phase == phase && carPlayController.permissionPollGeneration == i) {
             carPlayController.pendingUsbAdbGrants.remove(str);
@@ -4096,8 +3925,6 @@ public final class CarPlayController implements java.io.Closeable {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     public final void onIphonePermission(com.shilapi.xcertplay.transport.IphoneUsbHost.PermissionResult result) throws kotlin.NoWhenBranchMatchedException {
         if (result instanceof com.shilapi.xcertplay.transport.IphoneUsbHost.PermissionResult.Granted) {
             if (this.permissionGrant.compareAndSet(false, true)) {
@@ -4160,7 +3987,6 @@ public final class CarPlayController implements java.io.Closeable {
         this.permissionPollGeneration = i;
         final long jNanoTime = java.lang.System.nanoTime() + 120000000000L;
         this.mainHandler.postDelayed(new java.lang.Runnable() { // from class: com.shilapi.xcertplay.orchestration.CarPlayController$pollIphonePermission$check$1
-            /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
             @Override // java.lang.Runnable
             public void run() throws kotlin.NoWhenBranchMatchedException {
                 java.lang.String str;
@@ -4219,8 +4045,6 @@ public final class CarPlayController implements java.io.Closeable {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     public static final kotlin.Unit beginReenumeration$lambda$178(final com.shilapi.xcertplay.orchestration.CarPlayController carPlayController, boolean z, final android.hardware.usb.UsbDevice usbDevice, final long j, com.shilapi.xcertplay.transport.IphoneUsbHost.TransitionResult transitionResult) throws kotlin.NoWhenBranchMatchedException {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(transitionResult, "transition");
         if (kotlin.jvm.internal.Intrinsics.areEqual(transitionResult, com.shilapi.xcertplay.transport.IphoneUsbHost.TransitionResult.ReenumerationRequested.INSTANCE)) {
@@ -4250,7 +4074,6 @@ public final class CarPlayController implements java.io.Closeable {
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void beginReenumeration$lambda$178$lambda$177(com.shilapi.xcertplay.orchestration.CarPlayController carPlayController, android.hardware.usb.UsbDevice usbDevice) {
         if (carPlayController.closed || carPlayController.phase != com.shilapi.xcertplay.orchestration.CarPlayController.Phase.REENUMERATION) {
             return;
@@ -4262,7 +4085,6 @@ public final class CarPlayController implements java.io.Closeable {
         fpMonitorReenumerationCore(usbDevice, 10000L);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void fpMonitorReenumerationCore(final android.hardware.usb.UsbDevice usbDevice, final long j) {
         final int i = this.reenumerationAttempts;
         final int i2 = this.availabilityPollGeneration.get();
@@ -4274,7 +4096,6 @@ public final class CarPlayController implements java.io.Closeable {
         }, j);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void watchReenumeration$lambda$180(com.shilapi.xcertplay.orchestration.CarPlayController carPlayController, int i, int i2, long j, android.hardware.usb.UsbDevice usbDevice) {
         java.lang.Object next;
         if (!carPlayController.closed && carPlayController.phase == com.shilapi.xcertplay.orchestration.CarPlayController.Phase.REENUMERATION && i == carPlayController.reenumerationAttempts && i2 == carPlayController.availabilityPollGeneration.get()) {
@@ -4295,7 +4116,6 @@ public final class CarPlayController implements java.io.Closeable {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void onIphoneAttached(android.hardware.usb.UsbDevice device) {
         int i = com.shilapi.xcertplay.orchestration.CarPlayController.WhenMappings.$EnumSwitchMapping$3[this.phase.ordinal()];
         if (i == 1 || i == 2) {
@@ -4357,7 +4177,6 @@ public final class CarPlayController implements java.io.Closeable {
         }, DEVICE_AVAILABILITY_POLL_INTERVAL_MILLIS);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void scheduleAvailabilityPoll$lambda$181(com.shilapi.xcertplay.orchestration.CarPlayController carPlayController, com.shilapi.xcertplay.orchestration.CarPlayController.Phase phase, int i, kotlin.jvm.functions.Function0 function0) {
         if (!carPlayController.closed && carPlayController.phase == phase && i == carPlayController.availabilityPollGeneration.get()) {
             function0.invoke();
@@ -4377,8 +4196,6 @@ public final class CarPlayController implements java.io.Closeable {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     public static final kotlin.Unit openDataPaths$lambda$182(com.shilapi.xcertplay.orchestration.CarPlayController carPlayController, android.hardware.usb.UsbDevice usbDevice, com.shilapi.xcertplay.transport.IphoneUsbHost.Iap2SessionResult iap2SessionResult) throws kotlin.NoWhenBranchMatchedException {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(iap2SessionResult, "result");
         if (iap2SessionResult instanceof com.shilapi.xcertplay.transport.IphoneUsbHost.Iap2SessionResult.Connected) {
@@ -4397,7 +4214,6 @@ public final class CarPlayController implements java.io.Closeable {
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX WARN: Code duplicated, block: B:10:0x005d  */
     private final com.shilapi.xcertplay.transport.NcmUsbBridge fpEnterNcm(android.hardware.usb.UsbDevice usbDevice) throws com.shilapi.xcertplay.transport.IphoneUsbException.DeviceUnavailable, com.shilapi.xcertplay.transport.IphoneUsbException.Protocol {
         java.lang.String str;
         android.hardware.usb.UsbConfiguration usbConfigurationFind = com.shilapi.xcertplay.transport.IphoneCarPlayConfiguration.INSTANCE.find(usbDevice);
@@ -4440,7 +4256,6 @@ public final class CarPlayController implements java.io.Closeable {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit openNcm$lambda$184(com.shilapi.xcertplay.orchestration.CarPlayController carPlayController) {
         com.shilapi.xcertplay.network.WiredLwipAirPlayServer wiredLwipAirPlayServer;
         if (!carPlayController.closed && carPlayController.phase == com.shilapi.xcertplay.orchestration.CarPlayController.Phase.CONTROL && !carPlayController.wiredSessionActive && (wiredLwipAirPlayServer = carPlayController.wiredAirPlayServer) != null) {
@@ -4449,9 +4264,6 @@ public final class CarPlayController implements java.io.Closeable {
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX WARN: Code duplicated, block: B:117:? A[RETURN, SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:93:0x02a1 A[DONT_GENERATE] */
-    /* JADX WARN: Code duplicated, block: B:95:0x02a6 A[DONT_GENERATE] */
     private final void fpOpRunStack(com.shilapi.xcertplay.transport.Iap2UsbSession iap2UsbSession, final com.shilapi.xcertplay.transport.NcmUsbBridge ncmUsbBridge) {
         com.shilapi.xcertplay.network.WiredLwipAirPlayServer wiredLwipAirPlayServer;
         final com.shilapi.xcertplay.transport.BlockingDuplexByteStream blockingDuplexByteStreamOpen;
@@ -4698,7 +4510,6 @@ public final class CarPlayController implements java.io.Closeable {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void runStack$lambda$186(com.shilapi.xcertplay.transport.LockdownCarKitClient lockdownCarKitClient, com.shilapi.xcertplay.transport.LockdownPairRecord lockdownPairRecord, com.shilapi.xcertplay.orchestration.CarPlayController carPlayController) {
         try {
             com.shilapi.xcertplay.transport.BlockingDuplexByteStream blockingDuplexByteStreamFpEnterSvc = lockdownCarKitClient.fpEnterSvc(lockdownPairRecord, carPlayController.config.getLabel(), "com.apple.syslog_relay");
@@ -4745,7 +4556,6 @@ public final class CarPlayController implements java.io.Closeable {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final com.shilapi.xcertplay.transport.Iap2WiredControlClient.StartAgain runStack$startAgain(com.shilapi.xcertplay.transport.NcmUsbBridge ncmUsbBridge, com.shilapi.xcertplay.orchestration.CarPlayController carPlayController, com.shilapi.xcertplay.transport.Iap2WiredCarPlayEndpoint iap2WiredCarPlayEndpoint, kotlin.jvm.internal.Ref.IntRef intRef, kotlin.jvm.internal.Ref.ObjectRef<java.lang.Long> objectRef) {
         java.lang.Long linkOpenedAtNanos = ncmUsbBridge.getLinkOpenedAtNanos();
         com.shilapi.xcertplay.orchestration.WiredStartAgain wiredStartAgain = com.shilapi.xcertplay.orchestration.WiredStartAgain.INSTANCE;
@@ -4754,7 +4564,6 @@ public final class CarPlayController implements java.io.Closeable {
         return wiredStartAgain.decide(jNanoTime, l != null ? l.longValue() : java.lang.System.nanoTime(), linkOpenedAtNanos, carPlayController.wiredSessionActive, linkOpenedAtNanos != null && ncmUsbBridge.fpConnAttemptSince(iap2WiredCarPlayEndpoint.getAirPlayPort(), linkOpenedAtNanos.longValue()), intRef.element, (java.lang.Long) objectRef.element);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.jvm.functions.Function0 runStack$lambda$191(com.shilapi.xcertplay.orchestration.CarPlayController carPlayController, long j, final kotlin.jvm.functions.Function0 function0) {
         java.lang.Object obj;
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(function0, "action");
@@ -4781,7 +4590,6 @@ public final class CarPlayController implements java.io.Closeable {
         };
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit runStack$lambda$191$lambda$190(java.util.concurrent.ScheduledFuture scheduledFuture) {
         if (scheduledFuture != null) {
             scheduledFuture.cancel(false);
@@ -4789,7 +4597,6 @@ public final class CarPlayController implements java.io.Closeable {
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit runStack$lambda$193(com.shilapi.xcertplay.orchestration.CarPlayController carPlayController, kotlin.jvm.internal.Ref.ObjectRef objectRef, com.shilapi.xcertplay.transport.NcmUsbBridge ncmUsbBridge, com.shilapi.xcertplay.transport.Iap2WiredCarPlayEndpoint iap2WiredCarPlayEndpoint) {
         com.shilapi.xcertplay.orchestration.WiredStartWatchdog wiredStartWatchdog;
         java.lang.Long lValueOf;
@@ -4815,25 +4622,21 @@ public final class CarPlayController implements java.io.Closeable {
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean runStack$lambda$194(com.shilapi.xcertplay.transport.NcmUsbBridge ncmUsbBridge, com.shilapi.xcertplay.orchestration.CarPlayController carPlayController, com.shilapi.xcertplay.transport.Iap2WiredCarPlayEndpoint iap2WiredCarPlayEndpoint, kotlin.jvm.internal.Ref.IntRef intRef, kotlin.jvm.internal.Ref.ObjectRef objectRef) {
         return runStack$startAgain(ncmUsbBridge, carPlayController, iap2WiredCarPlayEndpoint, intRef, objectRef) != com.shilapi.xcertplay.transport.Iap2WiredControlClient.StartAgain.DONE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit runStack$lambda$195(com.shilapi.xcertplay.orchestration.CarPlayController carPlayController, com.shilapi.xcertplay.transport.NcmUsbBridge ncmUsbBridge, com.shilapi.xcertplay.transport.Iap2WiredCarPlayEndpoint iap2WiredCarPlayEndpoint) {
         carPlayController.debugLog("wired start: no AirPlay session 30 s after carplay-start-session; holding the limit until 45 s for the second request; NCM " + ncmUsbBridge.fpTrafficBrief(java.lang.Integer.valueOf(iap2WiredCarPlayEndpoint.getAirPlayPort())));
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit runStack$lambda$196(com.shilapi.xcertplay.orchestration.CarPlayController carPlayController, com.shilapi.xcertplay.iap2.wire.Iap2Frame iap2Frame) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(iap2Frame, com.shilapi.xcertplay.AppLocale.ITALIAN);
         carPlayController.fpOnCourseSlice("USB", iap2Frame);
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit runStack$lambda$198(kotlin.jvm.internal.Ref.IntRef intRef, kotlin.jvm.internal.Ref.ObjectRef objectRef, kotlin.jvm.internal.Ref.ObjectRef objectRef2, com.shilapi.xcertplay.orchestration.CarPlayController carPlayController, com.shilapi.xcertplay.transport.NcmUsbBridge ncmUsbBridge, java.lang.String str) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, "message");
         com.shilapi.xcertplay.orchestration.WiredStartWatchdog wiredStartWatchdog = null;
@@ -4888,7 +4691,6 @@ public final class CarPlayController implements java.io.Closeable {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void scheduleWiredLinkProbe$lambda$200$lambda$199(com.shilapi.xcertplay.orchestration.CarPlayController carPlayController, com.shilapi.xcertplay.transport.NcmUsbBridge ncmUsbBridge) {
         com.shilapi.xcertplay.network.WiredLwipAirPlayServer wiredLwipAirPlayServer;
         if (carPlayController.closed || carPlayController.phase != com.shilapi.xcertplay.orchestration.CarPlayController.Phase.CONTROL || carPlayController.wiredSessionActive || ncmUsbBridge.getLinkOpenedAtNanos() != null || (wiredLwipAirPlayServer = carPlayController.wiredAirPlayServer) == null) {
@@ -4925,12 +4727,10 @@ public final class CarPlayController implements java.io.Closeable {
         return null;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final boolean fpVerifyBtHandoffCommand(java.lang.String str) {
         return kotlin.text.StringsKt.equals(str, "disableBluetooth", true) || kotlin.text.StringsKt.equals(str, "disable-bluetooth", true);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void fpLaunchCableBtHandoff(final com.shilapi.xcertplay.airplay.AirPlaySession airPlaySession, final java.lang.Object obj) {
         java.lang.Thread thread = new java.lang.Thread(new java.lang.Runnable() { // from class: com.shilapi.xcertplay.orchestration.CarPlayController$$ExternalSyntheticLambda26
             @Override // java.lang.Runnable
@@ -4942,7 +4742,6 @@ public final class CarPlayController implements java.io.Closeable {
         thread.start();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void startWiredBluetoothHandoff$lambda$207(final com.shilapi.xcertplay.orchestration.CarPlayController carPlayController, final com.shilapi.xcertplay.airplay.AirPlaySession airPlaySession, java.lang.Object obj) {
         java.lang.Object obj2;
         if (carPlayController.closed || carPlayController.activeSession != airPlaySession || airPlaySession.isClosed$shared()) {
@@ -4994,7 +4793,6 @@ public final class CarPlayController implements java.io.Closeable {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean startWiredBluetoothHandoff$lambda$207$lambda$206$lambda$204(com.shilapi.xcertplay.orchestration.CarPlayController carPlayController, com.shilapi.xcertplay.airplay.AirPlaySession airPlaySession) {
         return (carPlayController.closed || carPlayController.activeSession != airPlaySession || airPlaySession.isClosed$shared()) ? false : true;
     }
@@ -5240,14 +5038,12 @@ public final class CarPlayController implements java.io.Closeable {
         }, 30, (java.lang.Object) null);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final java.lang.CharSequence normalizeBluetoothMac$lambda$232(byte b) {
         java.lang.String str = java.lang.String.format("%02X", java.util.Arrays.copyOf(new java.lang.Object[]{java.lang.Integer.valueOf(b & 255)}, 1));
         kotlin.jvm.internal.Intrinsics.checkNotNullExpressionValue(str, "format(...)");
         return str;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final java.lang.CharSequence normalizeBluetoothMac$lambda$234(java.lang.String str, int i) {
         java.lang.String strSubstring = str.substring(i, i + 2);
         kotlin.jvm.internal.Intrinsics.checkNotNullExpressionValue(strSubstring, "substring(...)");
@@ -5258,8 +5054,6 @@ public final class CarPlayController implements java.io.Closeable {
         return upperCase;
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
-    /* JADX WARN: Code duplicated, block: B:13:0x0081  */
     private final com.shilapi.xcertplay.network.WirelessHotspotInfo fpLaunchRadioAp(final int i) throws java.lang.Exception {
         boolean zAreEqual;
         com.shilapi.xcertplay.network.WifiP2pGroupManager wifiP2pGroupManager;
@@ -5427,7 +5221,6 @@ public final class CarPlayController implements java.io.Closeable {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean startWirelessHotspot$lambda$235(com.shilapi.xcertplay.orchestration.CarPlayController carPlayController, int i) {
         if (carPlayController.fpVerifyStaleRadioRun(i)) {
             return true;
@@ -5438,14 +5231,12 @@ public final class CarPlayController implements java.io.Closeable {
         return !carHotspotSettings.enabled(context);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit startWirelessHotspot$lambda$236(com.shilapi.xcertplay.orchestration.CarPlayController carPlayController, int i, java.lang.String str) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, com.shilapi.xcertplay.AppLocale.ITALIAN);
         carPlayController.debugLog("generation=" + i + " atNs=" + java.lang.System.nanoTime() + " " + str + "; awaiting hotspot interface");
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit startWirelessHotspot$lambda$237(com.shilapi.xcertplay.orchestration.CarPlayController carPlayController, int i) {
         if (!carPlayController.fpVerifyStaleRadioRun(i)) {
             carPlayController.fpRestartRadio();
@@ -5453,20 +5244,17 @@ public final class CarPlayController implements java.io.Closeable {
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit startWirelessHotspot$lambda$238(com.shilapi.xcertplay.orchestration.CarPlayController carPlayController, int i, java.lang.String str) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, com.shilapi.xcertplay.AppLocale.ITALIAN);
         carPlayController.debugLog("generation=" + i + " " + str);
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit startWirelessHotspot$lambda$241(com.shilapi.xcertplay.network.WirelessHotspotManager wirelessHotspotManager) {
         wirelessHotspotManager.close();
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final boolean fpVerifyStaleRadioRun(int i) {
         return this.closed || this.phase != com.shilapi.xcertplay.orchestration.CarPlayController.Phase.WIRELESS || i != this.wirelessGeneration.get() || this.wirelessFailureReported.get();
     }
@@ -5578,7 +5366,6 @@ public final class CarPlayController implements java.io.Closeable {
         throw new com.shilapi.xcertplay.orchestration.ConnectionFailureException(com.shilapi.xcertplay.orchestration.ConnectionFailureCause.CHOSEN_IPHONE_NOT_PAIRED, "The selected iPhone is no longer paired. Choose it again in ZCarPlay.", null, 4, null);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final java.lang.CharSequence selectWirelessBluetoothDevice$lambda$250(android.bluetooth.BluetoothDevice bluetoothDevice) {
         java.lang.String name = bluetoothDevice.getName();
         if (name == null) {
@@ -5587,8 +5374,6 @@ public final class CarPlayController implements java.io.Closeable {
         return name + " (" + bluetoothDevice.getAddress() + ")";
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX INFO: compiled from: CarPlayController.kt */
     @kotlin.Metadata(d1 = {"\u0000$\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\t\n\u0002\b\u000b\b\u0002\u0018\u00002\u00020\u0001B'\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\u0006\u0010\u0006\u001a\u00020\u0007\u0012\u0006\u0010\b\u001a\u00020\t¢\u0006\u0004\b\n\u0010\u000bR\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\f\u0010\rR\u0011\u0010\u0004\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\u000e\u0010\u000fR\u0011\u0010\u0006\u001a\u00020\u0007¢\u0006\b\n\u0000\u001a\u0004\b\u0010\u0010\u0011R\u0011\u0010\b\u001a\u00020\t¢\u0006\b\n\u0000\u001a\u0004\b\u0012\u0010\u0013¨\u0006\u0014"}, d2 = {"Lcom/shilapi/xcertplay/orchestration/CarPlayController$InstantBluetoothLink;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "generation", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "device", "Landroid/bluetooth/BluetoothDevice;", "stream", "Lcom/shilapi/xcertplay/transport/BluetoothRfcommDuplexStream;", "connectMillis", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(ILandroid/bluetooth/BluetoothDevice;Lcom/shilapi/xcertplay/transport/BluetoothRfcommDuplexStream;J)V", "getGeneration", "()I", "getDevice", "()Landroid/bluetooth/BluetoothDevice;", "getStream", "()Lcom/shilapi/xcertplay/transport/BluetoothRfcommDuplexStream;", "getConnectMillis", "()J", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     static final class InstantBluetoothLink {
         private final long connectMillis;
@@ -5617,7 +5402,6 @@ public final class CarPlayController implements java.io.Closeable {
             return this.stream;
         }
 
-        /* JADX INFO: renamed from: fpFetchAttachMs, reason: from getter */
         public final long getConnectMillis() {
             return this.connectMillis;
         }
@@ -5634,7 +5418,6 @@ public final class CarPlayController implements java.io.Closeable {
         thread.start();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void watchForUnrealBluetooth$lambda$251(com.shilapi.xcertplay.orchestration.CarPlayController carPlayController, com.shilapi.xcertplay.orchestration.CarPlayController.InstantBluetoothLink instantBluetoothLink) {
         com.shilapi.xcertplay.network.WirelessStartupException wirelessStartupExceptionFpUnrealBtFailure;
         try {
@@ -5736,7 +5519,6 @@ public final class CarPlayController implements java.io.Closeable {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void connectBluetoothSocket$lambda$255(android.bluetooth.BluetoothSocket bluetoothSocket, java.util.concurrent.atomic.AtomicReference atomicReference, java.util.concurrent.CountDownLatch countDownLatch) {
         try {
             bluetoothSocket.connect();
@@ -5814,15 +5596,6 @@ public final class CarPlayController implements java.io.Closeable {
         carPlayController.fpShutRadioStack(carPlayVpnService, num);
     }
 
-    /* JADX WARN: Code duplicated, block: B:10:0x001b  */
-    /* JADX WARN: Code duplicated, block: B:13:0x0020 A[Catch: all -> 0x00a5, TryCatch #0 {, blocks: (B:5:0x0005, B:33:0x00a1, B:7:0x0011, B:9:0x0016, B:11:0x001c, B:13:0x0020, B:14:0x0023, B:16:0x0029, B:17:0x002c, B:19:0x003c, B:20:0x0046, B:22:0x004d, B:23:0x0050, B:25:0x005a, B:26:0x0064, B:28:0x006a, B:29:0x0074, B:32:0x0097), top: B:39:0x0005 }] */
-    /* JADX WARN: Code duplicated, block: B:16:0x0029 A[Catch: all -> 0x00a5, TryCatch #0 {, blocks: (B:5:0x0005, B:33:0x00a1, B:7:0x0011, B:9:0x0016, B:11:0x001c, B:13:0x0020, B:14:0x0023, B:16:0x0029, B:17:0x002c, B:19:0x003c, B:20:0x0046, B:22:0x004d, B:23:0x0050, B:25:0x005a, B:26:0x0064, B:28:0x006a, B:29:0x0074, B:32:0x0097), top: B:39:0x0005 }] */
-    /* JADX WARN: Code duplicated, block: B:19:0x003c A[Catch: all -> 0x00a5, TryCatch #0 {, blocks: (B:5:0x0005, B:33:0x00a1, B:7:0x0011, B:9:0x0016, B:11:0x001c, B:13:0x0020, B:14:0x0023, B:16:0x0029, B:17:0x002c, B:19:0x003c, B:20:0x0046, B:22:0x004d, B:23:0x0050, B:25:0x005a, B:26:0x0064, B:28:0x006a, B:29:0x0074, B:32:0x0097), top: B:39:0x0005 }] */
-    /* JADX WARN: Code duplicated, block: B:22:0x004d A[Catch: all -> 0x00a5, TryCatch #0 {, blocks: (B:5:0x0005, B:33:0x00a1, B:7:0x0011, B:9:0x0016, B:11:0x001c, B:13:0x0020, B:14:0x0023, B:16:0x0029, B:17:0x002c, B:19:0x003c, B:20:0x0046, B:22:0x004d, B:23:0x0050, B:25:0x005a, B:26:0x0064, B:28:0x006a, B:29:0x0074, B:32:0x0097), top: B:39:0x0005 }] */
-    /* JADX WARN: Code duplicated, block: B:25:0x005a A[Catch: all -> 0x00a5, TryCatch #0 {, blocks: (B:5:0x0005, B:33:0x00a1, B:7:0x0011, B:9:0x0016, B:11:0x001c, B:13:0x0020, B:14:0x0023, B:16:0x0029, B:17:0x002c, B:19:0x003c, B:20:0x0046, B:22:0x004d, B:23:0x0050, B:25:0x005a, B:26:0x0064, B:28:0x006a, B:29:0x0074, B:32:0x0097), top: B:39:0x0005 }] */
-    /* JADX WARN: Code duplicated, block: B:28:0x006a A[Catch: all -> 0x00a5, TryCatch #0 {, blocks: (B:5:0x0005, B:33:0x00a1, B:7:0x0011, B:9:0x0016, B:11:0x001c, B:13:0x0020, B:14:0x0023, B:16:0x0029, B:17:0x002c, B:19:0x003c, B:20:0x0046, B:22:0x004d, B:23:0x0050, B:25:0x005a, B:26:0x0064, B:28:0x006a, B:29:0x0074, B:32:0x0097), top: B:39:0x0005 }] */
-    /* JADX WARN: Code duplicated, block: B:7:0x0011 A[Catch: all -> 0x00a5, TryCatch #0 {, blocks: (B:5:0x0005, B:33:0x00a1, B:7:0x0011, B:9:0x0016, B:11:0x001c, B:13:0x0020, B:14:0x0023, B:16:0x0029, B:17:0x002c, B:19:0x003c, B:20:0x0046, B:22:0x004d, B:23:0x0050, B:25:0x005a, B:26:0x0064, B:28:0x006a, B:29:0x0074, B:32:0x0097), top: B:39:0x0005 }] */
-    /* JADX WARN: Code duplicated, block: B:9:0x0016 A[Catch: all -> 0x00a5, TryCatch #0 {, blocks: (B:5:0x0005, B:33:0x00a1, B:7:0x0011, B:9:0x0016, B:11:0x001c, B:13:0x0020, B:14:0x0023, B:16:0x0029, B:17:0x002c, B:19:0x003c, B:20:0x0046, B:22:0x004d, B:23:0x0050, B:25:0x005a, B:26:0x0064, B:28:0x006a, B:29:0x0074, B:32:0x0097), top: B:39:0x0005 }] */
     private final void fpShutRadioStack(final com.shilapi.xcertplay.network.CarPlayVpnService carPlayVpnService, java.lang.Integer num) {
         com.shilapi.xcertplay.orchestration.FirstTcpWatchdog firstTcpWatchdog;
         final com.shilapi.xcertplay.airplay.AirPlayListenerIdentity listener;
@@ -5978,25 +5751,21 @@ public final class CarPlayController implements java.io.Closeable {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit closeWirelessStack$lambda$265$lambda$261(com.shilapi.xcertplay.iap2.session.Iap2Session iap2Session) {
         iap2Session.close();
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit closeWirelessStack$lambda$265$lambda$262(com.shilapi.xcertplay.network.CarPlayBonjour carPlayBonjour) {
         carPlayBonjour.close();
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit closeWirelessStack$lambda$265$lambda$263(com.shilapi.xcertplay.network.WirelessHotspotManager wirelessHotspotManager) {
         wirelessHotspotManager.close();
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit closeWirelessStack$lambda$265$lambda$264(com.shilapi.xcertplay.network.CarPlayVpnService carPlayVpnService, com.shilapi.xcertplay.airplay.AirPlayListenerIdentity airPlayListenerIdentity) {
         carPlayVpnService.fpUnmountRadio(airPlayListenerIdentity);
         return kotlin.Unit.INSTANCE;
@@ -6189,7 +5958,6 @@ public final class CarPlayController implements java.io.Closeable {
         return this.config.getLocationReportingEnabled() ? 86400000L : 300000L;
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     private final boolean fpMountCableNet(com.shilapi.xcertplay.transport.NcmUsbBridge ncmUsbBridge, byte[] bArr) throws kotlin.NoWhenBranchMatchedException {
         onStatus$default(this, com.shilapi.xcertplay.orchestration.CarPlayStatus.AttachingNetwork.INSTANCE, null, 2, null);
         synchronized (this.lifecycleLock) {
@@ -6245,7 +6013,6 @@ public final class CarPlayController implements java.io.Closeable {
         }, 30, (java.lang.Object) null);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final java.lang.CharSequence macString$lambda$274(byte b) {
         java.lang.String str = java.lang.String.format("%02x", java.util.Arrays.copyOf(new java.lang.Object[]{java.lang.Integer.valueOf(b & 255)}, 1));
         kotlin.jvm.internal.Intrinsics.checkNotNullExpressionValue(str, "format(...)");
@@ -6323,7 +6090,6 @@ public final class CarPlayController implements java.io.Closeable {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void closeMfiSession$lambda$277(com.shilapi.xcertplay.orchestration.MfiSession mfiSession) {
         try {
             mfiSession.close();
@@ -6331,7 +6097,6 @@ public final class CarPlayController implements java.io.Closeable {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final android.hardware.usb.UsbManager fpRequireBusMgr() throws java.io.IOException {
         android.hardware.usb.UsbManager usbManager = this.usbManager;
         if (usbManager != null) {
@@ -6427,13 +6192,11 @@ public final class CarPlayController implements java.io.Closeable {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final java.lang.Throwable fail$lambda$281$lambda$278(java.lang.Throwable th) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(th, com.shilapi.xcertplay.AppLocale.ITALIAN);
         return th.getCause();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void debugLog(java.lang.String message) {
         if (com.shilapi.xcertplay.DiagnosticReportingState.INSTANCE.isEnabled()) {
             com.shilapi.xcertplay.DiagnosticLog.i("xcertplay-usb", message);
@@ -6448,7 +6211,6 @@ public final class CarPlayController implements java.io.Closeable {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void connectionDiagnostic(java.lang.String message) {
         if (com.shilapi.xcertplay.DiagnosticReportingState.INSTANCE.isEnabled()) {
             try {
@@ -6465,7 +6227,6 @@ public final class CarPlayController implements java.io.Closeable {
         return new kotlin.text.Regex("[^A-Za-z0-9_$]").replace(kotlin.text.StringsKt.take(simpleName, 80), "?");
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final long fpElapsedMs(long j) {
         return kotlin.ranges.RangesKt.coerceAtLeast((java.lang.System.nanoTime() - j) / 1000000, 0L);
     }
@@ -6538,7 +6299,6 @@ public final class CarPlayController implements java.io.Closeable {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void onStatus$lambda$284(com.shilapi.xcertplay.orchestration.CarPlayController carPlayController, java.lang.Integer num, com.shilapi.xcertplay.orchestration.CarPlayStatus carPlayStatus) {
         if (carPlayController.closed) {
             return;
@@ -6563,7 +6323,6 @@ public final class CarPlayController implements java.io.Closeable {
         }
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     private final java.lang.String fpDebugTracePacket(com.shilapi.xcertplay.orchestration.CarPlayStatus carPlayStatus) throws kotlin.NoWhenBranchMatchedException {
         if (kotlin.jvm.internal.Intrinsics.areEqual(carPlayStatus, com.shilapi.xcertplay.orchestration.CarPlayStatus.DiscoveringMfi.INSTANCE)) {
             return "STEP mfi/start: preparing the configured MFi authentication provider";

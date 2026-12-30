@@ -10,7 +10,6 @@ import kotlin.Metadata;
 import kotlin.jvm.internal.Intrinsics;
 import kotlin.text.StringsKt;
 
-/* JADX INFO: compiled from: InstrumentReadout.kt */
 @Metadata(d1 = {"\u0000\u0014\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\u001a\u0018\u0010\u0000\u001a\u00020\u00012\u0006\u0010\u0002\u001a\u00020\u00032\u0006\u0010\u0004\u001a\u00020\u0005H\u0000¨\u0006\u0006"}, d2 = {"dashboardArea", "Landroid/widget/FrameLayout;", "context", "Landroid/content/Context;", "content", "Landroid/view/View;", "ext-performance"}, k = SoundProfile.V8, mv = {SoundProfile.V8, SoundProfile.V8, SoundProfile.FLAT6}, xi = 48)
 public final class InstrumentReadoutKt {
     public static final FrameLayout fpOpDashboardArea(final Context context, final View view) {
@@ -35,7 +34,6 @@ public final class InstrumentReadoutKt {
             final /* synthetic */ View $content;
             final /* synthetic */ Context $context;
 
-            /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
             {
                 super(context);
                 this.$content = view;

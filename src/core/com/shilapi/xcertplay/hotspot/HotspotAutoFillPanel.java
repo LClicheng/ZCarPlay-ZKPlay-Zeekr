@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.hotspot;
 
-/* JADX INFO: compiled from: HotspotAutoFillPanel.kt */
 @kotlin.Metadata(d1 = {"\u0000|\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u000e\n\u0002\u0010\u000b\n\u0002\u0018\u0002\n\u0002\u0010\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\b\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0002\b\t\n\u0002\u0010\u0007\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\b\u0007\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b,\b\u0000\u0018\u0000 e2\u00020\u0001:\u0001eB±\u0001\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012$\u0010\u0006\u001a \u0012\u0004\u0012\u00020\b\u0012\u0004\u0012\u00020\t\u0012\n\u0012\b\u0012\u0004\u0012\u00020\u000b0\n\u0012\u0004\u0012\u00020\f0\u0007\u0012$\u0010\r\u001a \u0012\u0004\u0012\u00020\b\u0012\u0004\u0012\u00020\u000f\u0012\u0004\u0012\u00020\u000f\u0012\u0004\u0012\u00020\t\u0012\u0004\u0012\u00020\u00100\u000e\u0012\u0006\u0010\u0011\u001a\u00020\u000f\u0012\u0006\u0010\u0012\u001a\u00020\u000f\u0012\f\u0010\u0013\u001a\b\u0012\u0004\u0012\u00020\u000b0\n\u0012\f\u0010\u0014\u001a\b\u0012\u0004\u0012\u00020\u000b0\n\u0012\u0012\u0010\u0015\u001a\u000e\u0012\u0004\u0012\u00020\b\u0012\u0004\u0012\u00020\u000b0\u0016\u0012\f\u0010\u0017\u001a\b\u0012\u0004\u0012\u00020\u000b0\n¢\u0006\u0004\b\u0018\u0010\u0019J\u0010\u0010\u001d\u001a\u00020\u000f2\u0006\u0010\u001e\u001a\u00020\u000fH\u0002J\u0010\u0010\u001f\u001a\u00020 2\u0006\u0010\u001e\u001a\u00020\u000fH\u0002J \u0010!\u001a\u00020\"2\u0006\u0010#\u001a\u00020\u000f2\u0006\u0010$\u001a\u00020\u000f2\u0006\u0010%\u001a\u00020\u000fH\u0002J \u0010&\u001a\u00020'2\u0006\u0010(\u001a\u00020\b2\u0006\u0010)\u001a\u00020\u000f2\u0006\u0010*\u001a\u00020\u000fH\u0002J\u0012\u0010+\u001a\u00020,2\b\b\u0002\u0010-\u001a\u00020\tH\u0002J\u001c\u0010.\u001a\u00020,2\u0006\u0010/\u001a\u00020\b2\n\b\u0002\u00100\u001a\u0004\u0018\u00010\bH\u0002J \u0010O\u001a\u00020,2\u0006\u0010.\u001a\u00020,2\u0006\u0010P\u001a\u00020\u00102\u0006\u0010\u0006\u001a\u00020\fH\u0002J\u0018\u0010Q\u001a\u00020\u000b2\b\u0010R\u001a\u0004\u0018\u00010\b2\u0006\u0010S\u001a\u00020\tJ\b\u0010T\u001a\u00020\u000bH\u0002J\u000e\u0010U\u001a\u00020\u000b2\u0006\u0010V\u001a\u00020\tJ\u0016\u0010W\u001a\u00020\u000b2\u0006\u0010K\u001a\u00020\b2\u0006\u0010X\u001a\u00020\u000fJ\u0018\u0010Y\u001a\u00020\u000b2\u0006\u0010Z\u001a\u00020\u000f2\u0006\u0010[\u001a\u00020\u000fH\u0014J.\u0010\\\u001a\u00020\u000b*\u00020\f2\u0006\u0010K\u001a\u00020\b2\u0006\u0010]\u001a\u00020\u000f2\u0006\u0010^\u001a\u00020\u000f2\b\u0010(\u001a\u0004\u0018\u00010\bH\u0002J\u001c\u0010_\u001a\u00020\u000b*\u00020,2\u0006\u0010`\u001a\u00020\u000f2\u0006\u0010^\u001a\u00020\u000fH\u0002J\u0018\u0010a\u001a\u00020\u000f2\u0006\u0010b\u001a\u00020:2\u0006\u0010]\u001a\u00020\u000fH\u0002J\u0018\u0010c\u001a\u00020\u000b2\u0006\u0010]\u001a\u00020\u000f2\u0006\u0010d\u001a\u00020\u000fH\u0002R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R,\u0010\r\u001a \u0012\u0004\u0012\u00020\b\u0012\u0004\u0012\u00020\u000f\u0012\u0004\u0012\u00020\u000f\u0012\u0004\u0012\u00020\t\u0012\u0004\u0012\u00020\u00100\u000eX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0011\u001a\u00020\u000fX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0012\u001a\u00020\u000fX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u001a\u001a\u00020\tX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u001b\u001a\u00020\u000fX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u001c\u001a\u00020\u000fX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u00101\u001a\u00020,X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u00102\u001a\u00020,X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010/\u001a\u00020\u0010X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u00103\u001a\u000204X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u00105\u001a\u00020,X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u00106\u001a\u00020,X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u00107\u001a\u000208X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u00109\u001a\u00020:X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010;\u001a\u00020\fX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010<\u001a\u00020\fX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010=\u001a\u00020\u0010X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010>\u001a\u00020\u0010X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010?\u001a\u00020,X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010@\u001a\u00020,X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010A\u001a\u00020,X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010B\u001a\u00020,X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010C\u001a\u00020\fX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010D\u001a\u00020\u0001X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010E\u001a\u000204X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010F\u001a\u00020\u0010X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010G\u001a\u00020\u0010X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010H\u001a\u0004\u0018\u00010\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010I\u001a\u00020\u000fX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010J\u001a\u00020\u000fX\u0082\u000e¢\u0006\u0002\n\u0000R\"\u0010L\u001a\u0004\u0018\u00010\b2\b\u0010K\u001a\u0004\u0018\u00010\b@BX\u0086\u000e¢\u0006\b\n\u0000\u001a\u0004\bM\u0010N¨\u0006f"}, d2 = {"Lcom/shilapi/xcertplay/hotspot/HotspotAutoFillPanel;", "Landroid/widget/FrameLayout;", "context", "Landroid/content/Context;", "copy", "Lcom/shilapi/xcertplay/hotspot/HotspotAutoFillCopy$Panel;", "button", "Lkotlin/Function3;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Lkotlin/Function0;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Landroid/widget/Button;", "label", "Lkotlin/Function4;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Landroid/widget/TextView;", "textColor", "muted", "openHotspot", "sync", "showAddress", "Lkotlin/Function1;", "close", "<init>", "(Landroid/content/Context;Lcom/shilapi/xcertplay/hotspot/HotspotAutoFillCopy$Panel;Lkotlin/jvm/functions/Function3;Lkotlin/jvm/functions/Function4;IILkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function0;)V", "night", "line", "copper", "dp", "n", "sp", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "surface", "Landroid/graphics/drawable/GradientDrawable;", "start", "end", "radius", "icon", "Landroid/graphics/drawable/ShapeDrawable;", "path", "side", "tint", "strip", "Landroid/widget/LinearLayout;", "vertical", "heading", "title", "badge", "card", "header", "wifi", "Landroid/widget/ImageView;", "body", "actions", "actionScroll", "Landroid/widget/ScrollView;", "divider", "Landroid/view/View;", "open", "share", "connectHint", "syncHint", "connect", "bluetooth", "scan", "scanTitle", "link", "codeBox", "code", "waiting", "caption", "status", "lastWidth", "lastHeight", "value", "address", "getAddress", "()Ljava/lang/String;", "action", "hint", "setEndpoint", "url", "running", "renderCode", "setSyncing", "busy", "showStatus", "color", "onMeasure", "widthMeasureSpec", "heightMeasureSpec", "setAction", com.shilapi.xcertplay.MapEmbedService.KEY_WIDTH, "size", "sizeHeading", "available", "heightOf", "view", "arrange", com.shilapi.xcertplay.MapEmbedService.KEY_HEIGHT, "Companion", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class HotspotAutoFillPanel extends android.widget.FrameLayout {
 
@@ -157,8 +156,6 @@ public final class HotspotAutoFillPanel extends android.widget.FrameLayout {
     private final android.widget.TextView waiting;
     private final android.widget.ImageView wifi;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    /* JADX WARN: Multi-variable type inference failed */
     public HotspotAutoFillPanel(android.content.Context context, com.shilapi.xcertplay.hotspot.HotspotAutoFillCopy.Panel panel, kotlin.jvm.functions.Function3<? super java.lang.String, ? super java.lang.Boolean, ? super kotlin.jvm.functions.Function0<kotlin.Unit>, ? extends android.widget.Button> function3, kotlin.jvm.functions.Function4<? super java.lang.String, ? super java.lang.Integer, ? super java.lang.Integer, ? super java.lang.Boolean, ? extends android.widget.TextView> function4, int i, int i2, kotlin.jvm.functions.Function0<kotlin.Unit> function0, kotlin.jvm.functions.Function0<kotlin.Unit> function1, final kotlin.jvm.functions.Function1<? super java.lang.String, kotlin.Unit> function2, final kotlin.jvm.functions.Function0<kotlin.Unit> function5) {
         android.graphics.drawable.GradientDrawable gradientDrawableSurface;
         android.graphics.drawable.GradientDrawable gradientDrawableSurface2;
@@ -397,7 +394,6 @@ public final class HotspotAutoFillPanel extends android.widget.FrameLayout {
         return linearLayoutStrip$default;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void link$lambda$15$lambda$14(com.shilapi.xcertplay.hotspot.HotspotAutoFillPanel hotspotAutoFillPanel, kotlin.jvm.functions.Function1 function1, android.view.View view) {
         java.lang.String str = hotspotAutoFillPanel.address;
         if (str != null) {
@@ -405,7 +401,6 @@ public final class HotspotAutoFillPanel extends android.widget.FrameLayout {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void code$lambda$17$lambda$16(com.shilapi.xcertplay.hotspot.HotspotAutoFillPanel hotspotAutoFillPanel, android.view.View view, int i, int i2, int i3, int i4, int i5, int i6, int i7, int i8) {
         if (i3 - i != i7 - i5) {
             hotspotAutoFillPanel.fpPaintCode();
@@ -528,84 +523,6 @@ public final class HotspotAutoFillPanel extends android.widget.FrameLayout {
         return view.getMeasuredHeight();
     }
 
-    /* JADX WARN: Code duplicated, block: B:100:0x015e  */
-    /* JADX WARN: Code duplicated, block: B:101:0x0161 A[DONT_INVERT] */
-    /* JADX WARN: Code duplicated, block: B:102:0x0163  */
-    /* JADX WARN: Code duplicated, block: B:103:0x0168  */
-    /* JADX WARN: Code duplicated, block: B:106:0x0186  */
-    /* JADX WARN: Code duplicated, block: B:107:0x0189  */
-    /* JADX WARN: Code duplicated, block: B:110:0x01a7  */
-    /* JADX WARN: Code duplicated, block: B:111:0x01aa  */
-    /* JADX WARN: Code duplicated, block: B:114:0x01cb  */
-    /* JADX WARN: Code duplicated, block: B:115:0x01ce  */
-    /* JADX WARN: Code duplicated, block: B:118:0x01e5  */
-    /* JADX WARN: Code duplicated, block: B:119:0x01e8  */
-    /* JADX WARN: Code duplicated, block: B:122:0x01fe  */
-    /* JADX WARN: Code duplicated, block: B:123:0x0200  */
-    /* JADX WARN: Code duplicated, block: B:125:0x0207  */
-    /* JADX WARN: Code duplicated, block: B:127:0x020b  */
-    /* JADX WARN: Code duplicated, block: B:128:0x020e  */
-    /* JADX WARN: Code duplicated, block: B:130:0x021a  */
-    /* JADX WARN: Code duplicated, block: B:132:0x021d  */
-    /* JADX WARN: Code duplicated, block: B:133:0x0227  */
-    /* JADX WARN: Code duplicated, block: B:135:0x022a  */
-    /* JADX WARN: Code duplicated, block: B:136:0x022d A[DONT_INVERT] */
-    /* JADX WARN: Code duplicated, block: B:137:0x022f  */
-    /* JADX WARN: Code duplicated, block: B:138:0x0232  */
-    /* JADX WARN: Code duplicated, block: B:145:0x0246  */
-    /* JADX WARN: Code duplicated, block: B:148:0x024c  */
-    /* JADX WARN: Code duplicated, block: B:149:0x0253 A[DONT_INVERT] */
-    /* JADX WARN: Code duplicated, block: B:150:0x0255  */
-    /* JADX WARN: Code duplicated, block: B:151:0x0260  */
-    /* JADX WARN: Code duplicated, block: B:154:0x026c  */
-    /* JADX WARN: Code duplicated, block: B:155:0x0271  */
-    /* JADX WARN: Code duplicated, block: B:157:0x0277  */
-    /* JADX WARN: Code duplicated, block: B:158:0x027d  */
-    /* JADX WARN: Code duplicated, block: B:161:0x029d  */
-    /* JADX WARN: Code duplicated, block: B:162:0x02a4 A[DONT_INVERT] */
-    /* JADX WARN: Code duplicated, block: B:163:0x02a6  */
-    /* JADX WARN: Code duplicated, block: B:164:0x02ad  */
-    /* JADX WARN: Code duplicated, block: B:167:0x02b6  */
-    /* JADX WARN: Code duplicated, block: B:171:0x02d4  */
-    /* JADX WARN: Code duplicated, block: B:176:0x0307  */
-    /* JADX WARN: Code duplicated, block: B:179:0x0318  */
-    /* JADX WARN: Code duplicated, block: B:184:0x032e A[DONT_INVERT] */
-    /* JADX WARN: Code duplicated, block: B:185:0x0330  */
-    /* JADX WARN: Code duplicated, block: B:186:0x0333  */
-    /* JADX WARN: Code duplicated, block: B:191:0x034b  */
-    /* JADX WARN: Code duplicated, block: B:192:0x0350  */
-    /* JADX WARN: Code duplicated, block: B:196:0x0362  */
-    /* JADX WARN: Code duplicated, block: B:198:0x0366  */
-    /* JADX WARN: Code duplicated, block: B:199:0x036b  */
-    /* JADX WARN: Code duplicated, block: B:202:0x0379  */
-    /* JADX WARN: Code duplicated, block: B:203:0x037c  */
-    /* JADX WARN: Code duplicated, block: B:206:0x0384  */
-    /* JADX WARN: Code duplicated, block: B:209:0x0396  */
-    /* JADX WARN: Code duplicated, block: B:210:0x0399  */
-    /* JADX WARN: Code duplicated, block: B:213:0x03be  */
-    /* JADX WARN: Code duplicated, block: B:215:0x03c9  */
-    /* JADX WARN: Code duplicated, block: B:220:0x03eb  */
-    /* JADX WARN: Code duplicated, block: B:223:0x03fd  */
-    /* JADX WARN: Code duplicated, block: B:225:0x0403  */
-    /* JADX WARN: Code duplicated, block: B:226:0x0405  */
-    /* JADX WARN: Code duplicated, block: B:232:0x0441  */
-    /* JADX WARN: Code duplicated, block: B:235:0x0455  */
-    /* JADX WARN: Code duplicated, block: B:236:0x0459  */
-    /* JADX WARN: Code duplicated, block: B:61:0x00ae  */
-    /* JADX WARN: Code duplicated, block: B:62:0x00b1  */
-    /* JADX WARN: Code duplicated, block: B:65:0x00cb  */
-    /* JADX WARN: Code duplicated, block: B:66:0x00d0  */
-    /* JADX WARN: Code duplicated, block: B:69:0x00e4  */
-    /* JADX WARN: Code duplicated, block: B:70:0x00e7  */
-    /* JADX WARN: Code duplicated, block: B:78:0x010b  */
-    /* JADX WARN: Code duplicated, block: B:81:0x0121  */
-    /* JADX WARN: Code duplicated, block: B:83:0x0126  */
-    /* JADX WARN: Code duplicated, block: B:84:0x012a  */
-    /* JADX WARN: Code duplicated, block: B:86:0x0134  */
-    /* JADX WARN: Code duplicated, block: B:88:0x0137  */
-    /* JADX WARN: Code duplicated, block: B:94:0x0142  */
-    /* JADX WARN: Code duplicated, block: B:97:0x0159  */
-    /* JADX WARN: Code duplicated, block: B:98:0x015b  */
     private final void fpOpArrange(int i, int i2) {
         int i3;
         int i4;
@@ -1284,7 +1201,6 @@ public final class HotspotAutoFillPanel extends android.widget.FrameLayout {
         this.card.setLayoutParams(new android.widget.FrameLayout.LayoutParams(iMin4, -2, 17));
     }
 
-    /* JADX INFO: compiled from: HotspotAutoFillPanel.kt */
     @kotlin.Metadata(d1 = {"\u0000\u001c\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\b\n\u0002\b$\n\u0002\u0010\u000e\n\u0002\b\u0004\b\u0082\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003R\u000e\u0010\u0004\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0007\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\t\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\n\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u000b\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\f\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\r\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u000e\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u000f\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0010\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0011\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0012\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0013\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0014\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0015\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0016\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0017\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0018\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0019\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u001a\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u001b\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u001c\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u001d\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u001e\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u001f\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010 \u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010!\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\"\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010#\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010$\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010%\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010&\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010'\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010(\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010)\u001a\u00020*X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010+\u001a\u00020*X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010,\u001a\u00020*X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010-\u001a\u00020*X\u0086T¢\u0006\u0002\n\u0000¨\u0006."}, d2 = {"Lcom/shilapi/xcertplay/hotspot/HotspotAutoFillPanel$Companion;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "MAX_WIDTH", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "MAX_COLUMN", "EXPANDED", "WIDE", "NARROW", "SHORT_WIDE", "SHORT", "FULL_PAD", "NORMAL_PAD", "COMPACT_PAD", "FULL_GAP", "FULL_TOP", "NORMAL_GAP", "LABEL_GAP", "BADGE_PAD", "BADGE_RADIUS", "SMALL_GAP", "TOUCH", "FULL_HEADER", "COLUMN_HEADER", "LOW_HEADER", "FULL_BUTTON", "COLUMN_BUTTON", "TIGHT_BUTTON", "LONG_BUTTON", "LINK", "SHORT_LINK", "TIGHT_SCAN", "WIDE_CODE", "COLUMN_CODE", "MIN_CODE", "BAR_WIDTH", "BAR_HEIGHT", "WIFI_SIZE", "ICON_SIZE", "ACTION_ICON", "CROSS", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "OPEN_ICON", "BLUETOOTH_ICON", "LINK_ICON", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static final class Companion {
         public /* synthetic */ Companion(kotlin.jvm.internal.DefaultConstructorMarker defaultConstructorMarker) {

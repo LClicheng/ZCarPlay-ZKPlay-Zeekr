@@ -6,7 +6,6 @@ import kotlin.jvm.functions.Function1;
 import kotlin.jvm.internal.FunctionReferenceImpl;
 import kotlin.jvm.internal.Intrinsics;
 
-/* JADX INFO: compiled from: BlindSpotHudCalibrationDialog.kt */
 @Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
 final /* synthetic */ class BlindSpotHudCalibrationDialog$canvas$1 extends FunctionReferenceImpl implements Function1<BlindSpotViewportRect, Unit> {
     BlindSpotHudCalibrationDialog$canvas$1(Object obj) {

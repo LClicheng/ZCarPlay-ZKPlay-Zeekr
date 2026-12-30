@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.airplay;
 
-/* JADX INFO: compiled from: IapTunnel.kt */
 @kotlin.Metadata(d1 = {"\u0000t\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0012\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010!\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\b\n\u0002\b\u0002\n\u0002\u0010\u0002\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\t\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0002\b\t\u0018\u0000 12\u00020\u0001:\u000201B+\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\b\b\u0002\u0010\u0006\u001a\u00020\u0005\u0012\b\b\u0002\u0010\u0007\u001a\u00020\b¢\u0006\u0004\b\t\u0010\nJ\u000e\u0010\u001b\u001a\u00020\u001c2\u0006\u0010\u0019\u001a\u00020\u001aJ\b\u0010\u001d\u001a\u00020\u0012H\u0002J\b\u0010\u001e\u001a\u00020\u001fH\u0016J\u000e\u0010 \u001a\u00020!2\u0006\u0010\"\u001a\u00020#J\u0010\u0010$\u001a\u00020\u001f2\u0006\u0010%\u001a\u00020\u0012H\u0002J\u0010\u0010&\u001a\u00020\u001f2\u0006\u0010'\u001a\u00020\u0014H\u0002J\u001c\u0010(\u001a\u000e\u0012\u0004\u0012\u00020\u0003\u0012\u0004\u0012\u00020\u00030)2\u0006\u0010*\u001a\u00020\u0003H\u0002J\u0010\u0010+\u001a\u00020\u00032\u0006\u0010*\u001a\u00020\u0003H\u0002J\u0018\u0010,\u001a\u00020\u001c2\u0006\u0010-\u001a\u00020\u00032\u0006\u0010.\u001a\u00020\u001cH\u0002J\u0018\u0010/\u001a\u00020\u001c2\u0006\u0010-\u001a\u00020\u00032\u0006\u0010.\u001a\u00020\u001cH\u0002R\u000e\u0010\u0002\u001a\u00020\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0007\u001a\u00020\bX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u000b\u001a\u00020\fX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\r\u001a\u00020\u000eX\u0082\u0004¢\u0006\u0002\n\u0000R\u0016\u0010\u0006\u001a\n \u000f*\u0004\u0018\u00010\u00050\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\u0010\u001a\b\u0012\u0004\u0012\u00020\u00120\u0011X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\u0013\u001a\u0004\u0018\u00010\u0014X\u0082\u000e¢\u0006\u0002\n\u0000R\u0014\u0010\u0015\u001a\b\u0012\u0004\u0012\u00020\u00160\u0011X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0017\u001a\u00020\u0018X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0019\u001a\u00020\u001aX\u0082\u000e¢\u0006\u0002\n\u0000¨\u00062"}, d2 = {"Lcom/shilapi/xcertplay/airplay/IapTunnel;", "Ljava/io/Closeable;", "readKey", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "expectedPeer", "Ljava/net/InetAddress;", "bindAddress", "networkStack", "Lcom/shilapi/xcertplay/airplay/AirPlayNetworkStack;", "<init>", "([BLjava/net/InetAddress;Ljava/net/InetAddress;Lcom/shilapi/xcertplay/airplay/AirPlayNetworkStack;)V", "closed", "Ljava/util/concurrent/atomic/AtomicBoolean;", "readCounter", "Ljava/util/concurrent/atomic/AtomicLong;", "kotlin.jvm.PlatformType", "servers", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Ljava/net/ServerSocket;", "socket", "Ljava/net/Socket;", "threads", "Ljava/lang/Thread;", "peerConnected", "Ljava/util/concurrent/CountDownLatch;", "listener", "Lcom/shilapi/xcertplay/airplay/IapTunnel$Listener;", "listen", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "bindAny", "close", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "awaitPeerConnection", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "timeoutMillis", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "accept", "bound", "run", "sock", "decryptFrames", "Lkotlin/Pair;", "buffer", "parsePackages", "readU16Le", "source", "offset", "readU32Be", "Listener", "Companion", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class IapTunnel implements java.io.Closeable {
     private static final com.shilapi.xcertplay.airplay.IapTunnel.Companion Companion = new com.shilapi.xcertplay.airplay.IapTunnel.Companion(null);
@@ -74,7 +73,6 @@ public final class IapTunnel implements java.io.Closeable {
         };
     }
 
-    /* JADX WARN: Illegal instructions before constructor call */
     public /* synthetic */ IapTunnel(byte[] bArr, java.net.InetAddress inetAddress, java.net.InetAddress inetAddress2, com.shilapi.xcertplay.airplay.AirPlayNetworkStack airPlayNetworkStack, int i, kotlin.jvm.internal.DefaultConstructorMarker defaultConstructorMarker) throws java.net.UnknownHostException {
         if ((i & 4) != 0) {
             inetAddress2 = java.net.InetAddress.getByName("0.0.0.0");
@@ -83,7 +81,6 @@ public final class IapTunnel implements java.io.Closeable {
         this(bArr, inetAddress, inetAddress2, (i & 8) != 0 ? com.shilapi.xcertplay.airplay.AirPlayNetworkStack.INSTANCE.fpFetchSys() : airPlayNetworkStack);
     }
 
-    /* JADX INFO: compiled from: IapTunnel.kt */
     @kotlin.Metadata(d1 = {"\u0000&\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\u0002\n\u0000\n\u0002\u0010\u000e\n\u0002\b\u0002\n\u0002\u0010\u0012\n\u0002\b\u0004\n\u0002\u0010\u0003\n\u0000\bf\u0018\u00002\u00020\u0001J\u0012\u0010\u0002\u001a\u00020\u00032\b\u0010\u0004\u001a\u0004\u0018\u00010\u0005H\u0016J\u0010\u0010\u0006\u001a\u00020\u00032\u0006\u0010\u0007\u001a\u00020\bH\u0016J\u0010\u0010\t\u001a\u00020\u00032\u0006\u0010\n\u001a\u00020\u0005H\u0016J\u0012\u0010\u000b\u001a\u00020\u00032\b\u0010\f\u001a\u0004\u0018\u00010\rH\u0016¨\u0006\u000eÀ\u0006\u0003"}, d2 = {"Lcom/shilapi/xcertplay/airplay/IapTunnel$Listener;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "onOpen", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "remoteAddress", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "onIap", "bytes", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "onDebug", "message", "onClosed", "cause", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public interface Listener {
         default void onClosed(java.lang.Throwable cause) {
@@ -100,7 +97,6 @@ public final class IapTunnel implements java.io.Closeable {
         default void onOpen(java.lang.String remoteAddress) {
         }
 
-        /* JADX INFO: compiled from: IapTunnel.kt */
         @kotlin.Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
         public static final class DefaultImpls {
             @java.lang.Deprecated
@@ -209,7 +205,6 @@ public final class IapTunnel implements java.io.Closeable {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void accept(java.net.ServerSocket bound) throws java.net.SocketException {
         this.listener.onDebug("AirPlay iAP tunnel accepting local=" + bound.getLocalSocketAddress());
         while (!this.closed.get()) {
@@ -340,7 +335,6 @@ public final class IapTunnel implements java.io.Closeable {
         return (bArr[i + 3] & 255) | ((bArr[i] & 255) << 24) | ((bArr[i + 1] & 255) << 16) | ((bArr[i + 2] & 255) << 8);
     }
 
-    /* JADX INFO: compiled from: IapTunnel.kt */
     @kotlin.Metadata(d1 = {"\u0000\u0014\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\b\n\u0002\b\u0007\b\u0082\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003R\u000e\u0010\u0004\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0007\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\t\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\n\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u000b\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000¨\u0006\f"}, d2 = {"Lcom/shilapi/xcertplay/airplay/IapTunnel$Companion;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "FRAME_HEADER_LEN", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "TAG_SIZE", "PACKAGE_HEADER_LEN", "MESSAGE_TYPE_OFFSET", "MSG_TYPE_COMM", "MAX_PACKAGE", "READ_CHUNK_BYTES", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static final class Companion {
         public /* synthetic */ Companion(kotlin.jvm.internal.DefaultConstructorMarker defaultConstructorMarker) {

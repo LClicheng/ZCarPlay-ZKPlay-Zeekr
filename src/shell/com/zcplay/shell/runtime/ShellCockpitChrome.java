@@ -56,7 +56,6 @@ import org.bouncycastle.i18n.MessageBundle;
 import org.bouncycastle.jcajce.util.AnnotatedPrivateKey;
 import org.concentus.SilkConstants;
 
-/* JADX INFO: compiled from: ShellCockpitChrome.kt */
 @Metadata(d1 = {"\u0000\u0092\u0001\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\b\n\u0002\b\u0004\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010 \n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0010\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0006\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0010\bÀ\u0002\u0018\u00002\u00020\u0001:\u0007GHIJKLMB\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u000e\u0010\t\u001a\u00020\n2\u0006\u0010\u000b\u001a\u00020\fJ\u000e\u0010\r\u001a\u00020\u000e2\u0006\u0010\u000f\u001a\u00020\nJ\u0018\u0010\u0013\u001a\u0004\u0018\u00010\u00142\u0006\u0010\u0015\u001a\u00020\u00162\u0006\u0010\u0017\u001a\u00020\fJ\u0018\u0010\u0018\u001a\u00020\n2\u0006\u0010\u0019\u001a\u00020\u001a2\b\u0010\u001b\u001a\u0004\u0018\u00010\u0014J\u0016\u0010\u001c\u001a\u00020\u00052\u0006\u0010\u000b\u001a\u00020\f2\u0006\u0010\u001d\u001a\u00020\u0005J\u0016\u0010\u001e\u001a\u00020\u001f2\u0006\u0010\u0015\u001a\u00020 2\u0006\u0010\r\u001a\u00020\u000eJ\u000e\u0010!\u001a\u00020\u00052\u0006\u0010\u000f\u001a\u00020\nJ\u000e\u0010\"\u001a\u00020#2\u0006\u0010\u000f\u001a\u00020\nJ\u0016\u0010$\u001a\u00020#2\u0006\u0010\u000b\u001a\u00020\f2\u0006\u0010\u000f\u001a\u00020\nJ \u0010%\u001a\u00020#2\u0006\u0010\u000b\u001a\u00020\f2\u0006\u0010\u000f\u001a\u00020\n2\b\b\u0002\u0010&\u001a\u00020\nJ\u0016\u0010'\u001a\u00020#2\u0006\u0010\u000b\u001a\u00020\f2\u0006\u0010\u000f\u001a\u00020\nJ\u0016\u0010(\u001a\u00020#2\u0006\u0010\u000b\u001a\u00020\f2\u0006\u0010\u000f\u001a\u00020\nJ\u0016\u0010)\u001a\u00020*2\u0006\u0010\u000f\u001a\u00020\n2\u0006\u0010+\u001a\u00020,J&\u0010-\u001a\u00020.2\u0006\u0010\u000b\u001a\u00020\f2\u0006\u0010\u000f\u001a\u00020\n2\u0006\u0010/\u001a\u0002002\u0006\u0010+\u001a\u00020,J.\u00101\u001a\u00020\u001f2\u0006\u0010\u000b\u001a\u00020\f2\u0006\u00102\u001a\u00020.2\u0006\u0010\u000f\u001a\u00020\n2\u0006\u0010/\u001a\u0002002\u0006\u0010+\u001a\u00020,J\u001e\u00103\u001a\u0002042\u0006\u0010\u000b\u001a\u00020\f2\u0006\u0010\r\u001a\u00020\u000e2\u0006\u00105\u001a\u000200J4\u00106\u001a\u0002072\u0006\u0010\u000b\u001a\u00020\f2\u0006\u0010\r\u001a\u00020\u000e2\u0006\u00108\u001a\u0002002\u0006\u00109\u001a\u00020\n2\f\u0010:\u001a\b\u0012\u0004\u0012\u00020\u001f0;J\u000e\u0010<\u001a\u00020#2\u0006\u0010\u000f\u001a\u00020\nJ\u0018\u0010=\u001a\u0004\u0018\u00010>2\u0006\u0010?\u001a\u0002002\u0006\u0010@\u001a\u00020\u0005J\u0018\u0010A\u001a\u00020\u00052\u0006\u0010B\u001a\u00020\u00052\u0006\u0010C\u001a\u00020\u0005H\u0002J\u0010\u0010F\u001a\u00020>2\u0006\u0010\u000f\u001a\u00020\nH\u0002R\u000e\u0010\u0004\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0007\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0010\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u0014\u0010\u0011\u001a\b\u0012\u0004\u0012\u00020\u00050\u0012X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010D\u001a\u0004\u0018\u00010>X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010E\u001a\u0004\u0018\u00010>X\u0082\u000e¢\u0006\u0002\n\u0000¨\u0006N"}, d2 = {"Lcom/zcplay/shell/runtime/ShellCockpitChrome;", "", "<init>", "()V", "CARD_RADIUS_DP", "", "HERO_RADIUS_DP", "TRAY_RADIUS_DP", "ROW_RADIUS_DP", "isNightMode", "", "context", "Landroid/content/Context;", "palette", "Lcom/zcplay/shell/runtime/ShellCockpitChrome$Palette;", "night", "AUTO_SMALLEST_WIDTH_DP", "INTERFACE_SIZE_CHOICES", "", "attachInterfaceSize", "Landroid/content/res/Configuration;", "activity", "Landroid/view/ContextThemeWrapper;", TtmlNode.RUBY_BASE, "enforceInterfaceSize", "resources", "Landroid/content/res/Resources;", "override", "dp", "value", "applyWindowChrome", "", "Landroid/app/Activity;", "dialogTheme", "backdrop", "Landroid/graphics/drawable/Drawable;", "heroCard", "recessedCard", "isTray", "heroBottomBar", "sectionAccentBar", "pillStyle", "Lcom/zcplay/shell/runtime/ShellCockpitChrome$PillStyle;", "tone", "Lcom/zcplay/shell/runtime/ShellCockpitChrome$PillTone;", "pillView", "Landroid/widget/TextView;", "text", "", "updatePillView", "view", "sectionHeader", "Landroid/widget/LinearLayout;", MessageBundle.TITLE_ENTRY, "actionButton", "Landroid/widget/Button;", AnnotatedPrivateKey.LABEL, "primary", "onClick", "Lkotlin/Function0;", "layeredProjectionArt", "generateQrBitmap", "Landroid/graphics/Bitmap;", "content", "sizePx", "withAlpha", TtmlNode.ATTR_TTS_COLOR, "alpha", "cachedDarkBackdrop", "cachedLightBackdrop", "obtainBackdropBitmap", "PillTone", "Palette", "PillStyle", "CockpitBackdropDrawable", "HeroGlassCard", "RecessedGlassCard", "LayeredGlassProjectionDrawable", "shell-runtime"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class ShellCockpitChrome {
     private static final int AUTO_SMALLEST_WIDTH_DP = 720;
@@ -69,7 +68,6 @@ public final class ShellCockpitChrome {
     private static volatile Bitmap cachedDarkBackdrop;
     private static volatile Bitmap cachedLightBackdrop;
 
-    /* JADX INFO: compiled from: ShellCockpitChrome.kt */
     @Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0010\u0010\n\u0002\b\u0006\b\u0086\u0081\u0002\u0018\u00002\b\u0012\u0004\u0012\u00020\u00000\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003j\u0002\b\u0004j\u0002\b\u0005j\u0002\b\u0006¨\u0006\u0007"}, d2 = {"Lcom/zcplay/shell/runtime/ShellCockpitChrome$PillTone;", "", "<init>", "(Ljava/lang/String;I)V", "GOOD", "WARNING", "QUIET", "shell-runtime"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public enum PillTone {
         GOOD,
@@ -83,7 +81,6 @@ public final class ShellCockpitChrome {
         }
     }
 
-    /* JADX INFO: compiled from: ShellCockpitChrome.kt */
     @Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
     public static final /* synthetic */ class WhenMappings {
         public static final /* synthetic */ int[] $EnumSwitchMapping$0;
@@ -113,7 +110,6 @@ public final class ShellCockpitChrome {
     private ShellCockpitChrome() {
     }
 
-    /* JADX INFO: compiled from: ShellCockpitChrome.kt */
     @Metadata(d1 = {"\u0000\u001e\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\b\n\u0002\b1\n\u0002\u0010\u000e\n\u0000\b\u0086\b\u0018\u00002\u00020\u0001Bw\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\u0006\u0010\u0006\u001a\u00020\u0005\u0012\u0006\u0010\u0007\u001a\u00020\u0005\u0012\u0006\u0010\b\u001a\u00020\u0005\u0012\u0006\u0010\t\u001a\u00020\u0005\u0012\u0006\u0010\n\u001a\u00020\u0005\u0012\u0006\u0010\u000b\u001a\u00020\u0005\u0012\u0006\u0010\f\u001a\u00020\u0005\u0012\u0006\u0010\r\u001a\u00020\u0005\u0012\u0006\u0010\u000e\u001a\u00020\u0005\u0012\u0006\u0010\u000f\u001a\u00020\u0005\u0012\u0006\u0010\u0010\u001a\u00020\u0005\u0012\u0006\u0010\u0011\u001a\u00020\u0003¢\u0006\u0004\b\u0012\u0010\u0013J\t\u0010$\u001a\u00020\u0003HÆ\u0003J\t\u0010%\u001a\u00020\u0005HÆ\u0003J\t\u0010&\u001a\u00020\u0005HÆ\u0003J\t\u0010'\u001a\u00020\u0005HÆ\u0003J\t\u0010(\u001a\u00020\u0005HÆ\u0003J\t\u0010)\u001a\u00020\u0005HÆ\u0003J\t\u0010*\u001a\u00020\u0005HÆ\u0003J\t\u0010+\u001a\u00020\u0005HÆ\u0003J\t\u0010,\u001a\u00020\u0005HÆ\u0003J\t\u0010-\u001a\u00020\u0005HÆ\u0003J\t\u0010.\u001a\u00020\u0005HÆ\u0003J\t\u0010/\u001a\u00020\u0005HÆ\u0003J\t\u00100\u001a\u00020\u0005HÆ\u0003J\t\u00101\u001a\u00020\u0003HÆ\u0003J\u0095\u0001\u00102\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u00052\b\b\u0002\u0010\u0006\u001a\u00020\u00052\b\b\u0002\u0010\u0007\u001a\u00020\u00052\b\b\u0002\u0010\b\u001a\u00020\u00052\b\b\u0002\u0010\t\u001a\u00020\u00052\b\b\u0002\u0010\n\u001a\u00020\u00052\b\b\u0002\u0010\u000b\u001a\u00020\u00052\b\b\u0002\u0010\f\u001a\u00020\u00052\b\b\u0002\u0010\r\u001a\u00020\u00052\b\b\u0002\u0010\u000e\u001a\u00020\u00052\b\b\u0002\u0010\u000f\u001a\u00020\u00052\b\b\u0002\u0010\u0010\u001a\u00020\u00052\b\b\u0002\u0010\u0011\u001a\u00020\u0003HÆ\u0001J\u0013\u00103\u001a\u00020\u00032\b\u00104\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u00105\u001a\u00020\u0005HÖ\u0001J\t\u00106\u001a\u000207HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0014\u0010\u0015R\u0011\u0010\u0004\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\u0016\u0010\u0017R\u0011\u0010\u0006\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\u0018\u0010\u0017R\u0011\u0010\u0007\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\u0019\u0010\u0017R\u0011\u0010\b\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\u001a\u0010\u0017R\u0011\u0010\t\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\u001b\u0010\u0017R\u0011\u0010\n\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\u001c\u0010\u0017R\u0011\u0010\u000b\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\u001d\u0010\u0017R\u0011\u0010\f\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\u001e\u0010\u0017R\u0011\u0010\r\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\u001f\u0010\u0017R\u0011\u0010\u000e\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b \u0010\u0017R\u0011\u0010\u000f\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b!\u0010\u0017R\u0011\u0010\u0010\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\"\u0010\u0017R\u0011\u0010\u0011\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b#\u0010\u0015¨\u00068"}, d2 = {"Lcom/zcplay/shell/runtime/ShellCockpitChrome$Palette;", "", "night", "", "primaryText", "", "secondaryText", "faintText", "sectionTitle", "accent", "onAccent", "periodAccent", "warning", "success", "ripple", "hairline", "systemBar", "lightSystemBarIcons", "<init>", "(ZIIIIIIIIIIIIZ)V", "getNight", "()Z", "getPrimaryText", "()I", "getSecondaryText", "getFaintText", "getSectionTitle", "getAccent", "getOnAccent", "getPeriodAccent", "getWarning", "getSuccess", "getRipple", "getHairline", "getSystemBar", "getLightSystemBarIcons", "component1", "component2", "component3", "component4", "component5", "component6", "component7", "component8", "component9", "component10", "component11", "component12", "component13", "component14", "copy", "equals", "other", "hashCode", "toString", "", "shell-runtime"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final /* data */ class Palette {
         private final int accent;
@@ -131,72 +127,58 @@ public final class ShellCockpitChrome {
         private final int systemBar;
         private final int warning;
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final boolean getNight() {
             return this.night;
         }
 
-        /* JADX INFO: renamed from: component10, reason: from getter */
         public final int getSuccess() {
             return this.success;
         }
 
-        /* JADX INFO: renamed from: component11, reason: from getter */
         public final int getRipple() {
             return this.ripple;
         }
 
-        /* JADX INFO: renamed from: component12, reason: from getter */
         public final int getHairline() {
             return this.hairline;
         }
 
-        /* JADX INFO: renamed from: component13, reason: from getter */
         public final int getSystemBar() {
             return this.systemBar;
         }
 
-        /* JADX INFO: renamed from: component14, reason: from getter */
         public final boolean getLightSystemBarIcons() {
             return this.lightSystemBarIcons;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final int getPrimaryText() {
             return this.primaryText;
         }
 
-        /* JADX INFO: renamed from: component3, reason: from getter */
         public final int getSecondaryText() {
             return this.secondaryText;
         }
 
-        /* JADX INFO: renamed from: component4, reason: from getter */
         public final int getFaintText() {
             return this.faintText;
         }
 
-        /* JADX INFO: renamed from: component5, reason: from getter */
         public final int getSectionTitle() {
             return this.sectionTitle;
         }
 
-        /* JADX INFO: renamed from: component6, reason: from getter */
         public final int getAccent() {
             return this.accent;
         }
 
-        /* JADX INFO: renamed from: component7, reason: from getter */
         public final int getOnAccent() {
             return this.onAccent;
         }
 
-        /* JADX INFO: renamed from: component8, reason: from getter */
         public final int getPeriodAccent() {
             return this.periodAccent;
         }
 
-        /* JADX INFO: renamed from: component9, reason: from getter */
         public final int getWarning() {
             return this.warning;
         }
@@ -298,7 +280,6 @@ public final class ShellCockpitChrome {
         }
     }
 
-    /* JADX INFO: compiled from: ShellCockpitChrome.kt */
     @Metadata(d1 = {"\u0000 \n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0002\b\r\n\u0002\u0010\u000b\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0000\b\u0086\b\u0018\u00002\u00020\u0001B\u001f\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0003\u0012\u0006\u0010\u0005\u001a\u00020\u0003¢\u0006\u0004\b\u0006\u0010\u0007J\t\u0010\f\u001a\u00020\u0003HÆ\u0003J\t\u0010\r\u001a\u00020\u0003HÆ\u0003J\t\u0010\u000e\u001a\u00020\u0003HÆ\u0003J'\u0010\u000f\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u00032\b\b\u0002\u0010\u0005\u001a\u00020\u0003HÆ\u0001J\u0013\u0010\u0010\u001a\u00020\u00112\b\u0010\u0012\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010\u0013\u001a\u00020\u0003HÖ\u0001J\t\u0010\u0014\u001a\u00020\u0015HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\b\u0010\tR\u0011\u0010\u0004\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\n\u0010\tR\u0011\u0010\u0005\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u000b\u0010\t¨\u0006\u0016"}, d2 = {"Lcom/zcplay/shell/runtime/ShellCockpitChrome$PillStyle;", "", "text", "", "background", "border", "<init>", "(III)V", "getText", "()I", "getBackground", "getBorder", "component1", "component2", "component3", "copy", "equals", "", "other", "hashCode", "toString", "", "shell-runtime"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final /* data */ class PillStyle {
         private final int background;
@@ -318,17 +299,14 @@ public final class ShellCockpitChrome {
             return pillStyle.copy(i, i2, i3);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final int getText() {
             return this.text;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final int getBackground() {
             return this.background;
         }
 
-        /* JADX INFO: renamed from: component3, reason: from getter */
         public final int getBorder() {
             return this.border;
         }
@@ -409,10 +387,6 @@ public final class ShellCockpitChrome {
         return new Palette(false, Color.rgb(43, 45, 50), Color.rgb(98, 101, 110), -8681579, -11707026, Color.rgb(150, 84, 40), -12899037, -4751787, Color.rgb(122, 69, 0), Color.rgb(40, 107, 63), 865489960, 611683233, Color.rgb(238, 239, 240), true);
     }
 
-    /* JADX WARN: Code duplicated, block: B:27:0x0086 A[RETURN] */
-    /* JADX WARN: Code duplicated, block: B:28:0x0087  */
-    /* JADX WARN: Code duplicated, block: B:30:0x00c5  */
-    /* JADX WARN: Code duplicated, block: B:33:0x00ea  */
     public final Configuration attachInterfaceSize(ContextThemeWrapper activity, Context base) {
         Object objM511constructorimpl;
         float f;
@@ -835,7 +809,6 @@ public final class ShellCockpitChrome {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final int withAlpha(int color, int alpha) {
         if (alpha >= 255) {
             return color;
@@ -843,7 +816,6 @@ public final class ShellCockpitChrome {
         return (RangesKt.coerceIn((Color.alpha(color) * alpha) / 255, 0, 255) << 24) | (color & ViewCompat.MEASURED_SIZE_MASK);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final Bitmap obtainBackdropBitmap(boolean night) {
         int[] iArr;
         Bitmap bitmap = night ? cachedDarkBackdrop : cachedLightBackdrop;
@@ -873,7 +845,6 @@ public final class ShellCockpitChrome {
         return bitmapCreateBitmap;
     }
 
-    /* JADX INFO: compiled from: ShellCockpitChrome.kt */
     @Metadata(d1 = {"\u0000:\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\b\u0002\b\u0002\u0018\u00002\u00020\u0001B\u000f\u0012\u0006\u0010\u0002\u001a\u00020\u0003¢\u0006\u0004\b\u0004\u0010\u0005J\u0010\u0010\f\u001a\u00020\r2\u0006\u0010\u000e\u001a\u00020\u000fH\u0016J\u0010\u0010\u0010\u001a\u00020\r2\u0006\u0010\u0011\u001a\u00020\u000bH\u0016J\u0012\u0010\u0012\u001a\u00020\r2\b\u0010\u0013\u001a\u0004\u0018\u00010\u0014H\u0016J\b\u0010\u0015\u001a\u00020\u000bH\u0017R\u000e\u0010\u0006\u001a\u00020\u0007X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\tX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\n\u001a\u00020\u000bX\u0082\u000e¢\u0006\u0002\n\u0000¨\u0006\u0016"}, d2 = {"Lcom/zcplay/shell/runtime/ShellCockpitChrome$CockpitBackdropDrawable;", "Landroid/graphics/drawable/Drawable;", "night", "", "<init>", "(Z)V", "paint", "Landroid/graphics/Paint;", "bitmap", "Landroid/graphics/Bitmap;", "drawAlpha", "", "draw", "", "canvas", "Landroid/graphics/Canvas;", "setAlpha", "alpha", "setColorFilter", "filter", "Landroid/graphics/ColorFilter;", "getOpacity", "shell-runtime"}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static final class CockpitBackdropDrawable extends Drawable {
         private final Bitmap bitmap;
@@ -913,7 +884,6 @@ public final class ShellCockpitChrome {
         }
     }
 
-    /* JADX INFO: compiled from: ShellCockpitChrome.kt */
     @Metadata(d1 = {"\u0000b\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0002\b\u0003\n\u0002\u0010\u0007\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\b\u0002\b\u0002\u0018\u00002\u00020\u0001B\u0017\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005¢\u0006\u0004\b\u0006\u0010\u0007J\u0010\u0010\u0017\u001a\u00020\u00182\u0006\u0010\u0019\u001a\u00020\u001aH\u0014J\u0010\u0010\u001b\u001a\u00020\u00182\u0006\u0010\u001c\u001a\u00020\u001dH\u0016J\u0010\u0010\u001e\u001a\u00020\u00182\u0006\u0010\u001f\u001a\u00020 H\u0016J\u0010\u0010!\u001a\u00020\u00182\u0006\u0010\"\u001a\u00020\u0016H\u0016J\u0012\u0010#\u001a\u00020\u00182\b\u0010$\u001a\u0004\u0018\u00010%H\u0016J\b\u0010&\u001a\u00020\u0016H\u0017R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\tX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\n\u001a\u00020\tX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u000b\u001a\u00020\fX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\r\u001a\u00020\u000eX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u000f\u001a\u00020\u000eX\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\u0010\u001a\u0004\u0018\u00010\u0011X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u0012\u001a\u0004\u0018\u00010\u0011X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u0013\u001a\u0004\u0018\u00010\u0011X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u0014\u001a\u0004\u0018\u00010\u0011X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0015\u001a\u00020\u0016X\u0082\u000e¢\u0006\u0002\n\u0000¨\u0006'"}, d2 = {"Lcom/zcplay/shell/runtime/ShellCockpitChrome$HeroGlassCard;", "Landroid/graphics/drawable/Drawable;", "context", "Landroid/content/Context;", "night", "", "<init>", "(Landroid/content/Context;Z)V", "radius", "", "strokeWidth", "paint", "Landroid/graphics/Paint;", "area", "Landroid/graphics/RectF;", "inner", "baseFill", "Landroid/graphics/Shader;", "warmRadial", "coolRadial", "borderShader", "drawAlpha", "", "onBoundsChange", "", "bounds", "Landroid/graphics/Rect;", "draw", "canvas", "Landroid/graphics/Canvas;", "getOutline", "outline", "Landroid/graphics/Outline;", "setAlpha", "alpha", "setColorFilter", "filter", "Landroid/graphics/ColorFilter;", "getOpacity", "shell-runtime"}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static final class HeroGlassCard extends Drawable {
         private final RectF area;
@@ -1019,7 +989,6 @@ public final class ShellCockpitChrome {
         }
     }
 
-    /* JADX INFO: compiled from: ShellCockpitChrome.kt */
     @Metadata(d1 = {"\u0000b\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\b\n\u0002\b\u0004\n\u0002\u0010\u0007\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\b\u0002\b\u0002\u0018\u00002\u00020\u0001B)\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\u0006\u0010\u0006\u001a\u00020\u0007\u0012\b\b\u0002\u0010\b\u001a\u00020\u0005¢\u0006\u0004\b\t\u0010\nJ\u0010\u0010\u0017\u001a\u00020\u00182\u0006\u0010\u0019\u001a\u00020\u001aH\u0014J\u0010\u0010\u001b\u001a\u00020\u00182\u0006\u0010\u001c\u001a\u00020\u001dH\u0016J\u0010\u0010\u001e\u001a\u00020\u00182\u0006\u0010\u001f\u001a\u00020 H\u0016J\u0010\u0010!\u001a\u00020\u00182\u0006\u0010\"\u001a\u00020\u0007H\u0016J\u0012\u0010#\u001a\u00020\u00182\b\u0010$\u001a\u0004\u0018\u00010%H\u0016J\b\u0010&\u001a\u00020\u0007H\u0017R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u000b\u001a\u00020\fX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\r\u001a\u00020\fX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u000e\u001a\u00020\u000fX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0010\u001a\u00020\u0011X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0012\u001a\u00020\u0011X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\u0013\u001a\u0004\u0018\u00010\u0014X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u0015\u001a\u0004\u0018\u00010\u0014X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0016\u001a\u00020\u0007X\u0082\u000e¢\u0006\u0002\n\u0000¨\u0006'"}, d2 = {"Lcom/zcplay/shell/runtime/ShellCockpitChrome$RecessedGlassCard;", "Landroid/graphics/drawable/Drawable;", "context", "Landroid/content/Context;", "night", "", "radiusDp", "", "isTray", "<init>", "(Landroid/content/Context;ZIZ)V", "radius", "", "strokeWidth", "paint", "Landroid/graphics/Paint;", "area", "Landroid/graphics/RectF;", "inner", "fill", "Landroid/graphics/Shader;", "topSheen", "drawAlpha", "onBoundsChange", "", "bounds", "Landroid/graphics/Rect;", "draw", "canvas", "Landroid/graphics/Canvas;", "getOutline", "outline", "Landroid/graphics/Outline;", "setAlpha", "alpha", "setColorFilter", "filter", "Landroid/graphics/ColorFilter;", "getOpacity", "shell-runtime"}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static final class RecessedGlassCard extends Drawable {
         private final RectF area;
@@ -1133,8 +1102,6 @@ public final class ShellCockpitChrome {
         }
     }
 
-    /* JADX INFO: compiled from: ShellCockpitChrome.kt */
-    /* JADX INFO: loaded from: classes.dex */
     @Metadata(d1 = {"\u0000L\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\b\u0002\b\u0002\u0018\u00002\u00020\u0001B\u000f\u0012\u0006\u0010\u0002\u001a\u00020\u0003¢\u0006\u0004\b\u0004\u0010\u0005J\u0010\u0010\u0016\u001a\u00020\u00172\u0006\u0010\u0018\u001a\u00020\u0019H\u0016J\u0010\u0010\u001a\u001a\u00020\u00172\u0006\u0010\u001b\u001a\u00020\u0015H\u0016J\u0012\u0010\u001c\u001a\u00020\u00172\b\u0010\u001d\u001a\u0004\u0018\u00010\u001eH\u0016J\b\u0010\u001f\u001a\u00020\u0015H\u0017R\u000e\u0010\u0002\u001a\u00020\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0007X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\tX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\n\u001a\u00020\tX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u000b\u001a\u00020\fX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\r\u001a\u00020\fX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u000e\u001a\u00020\fX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u000f\u001a\u00020\u0010X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0011\u001a\u00020\u0010X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0012\u001a\u00020\u0010X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0013\u001a\u00020\u0010X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0014\u001a\u00020\u0015X\u0082\u000e¢\u0006\u0002\n\u0000¨\u0006 "}, d2 = {"Lcom/zcplay/shell/runtime/ShellCockpitChrome$LayeredGlassProjectionDrawable;", "Landroid/graphics/drawable/Drawable;", "night", "", "<init>", "(Z)V", "paint", "Landroid/graphics/Paint;", "backRect", "Landroid/graphics/RectF;", "frontRect", "frontClip", "Landroid/graphics/Path;", "refractCurve", "playTriangle", "backFill", "Landroid/graphics/LinearGradient;", "frontFill", "frontEdge", "playFill", "drawAlpha", "", "draw", "", "canvas", "Landroid/graphics/Canvas;", "setAlpha", "alpha", "setColorFilter", "filter", "Landroid/graphics/ColorFilter;", "getOpacity", "shell-runtime"}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static final class LayeredGlassProjectionDrawable extends Drawable {
         private final LinearGradient backFill;

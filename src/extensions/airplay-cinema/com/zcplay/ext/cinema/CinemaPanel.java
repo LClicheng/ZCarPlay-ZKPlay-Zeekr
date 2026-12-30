@@ -32,11 +32,9 @@ import kotlin.jvm.internal.Intrinsics;
 import kotlin.jvm.internal.Ref;
 import kotlin.ranges.RangesKt;
 
-/* JADX INFO: compiled from: CinemaPanel.kt */
 @Metadata(d1 = {"\u0000\u0082\u0001\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\b\n\u0002\b\u0007\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u0002\n\u0002\b\t\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0010\u0007\n\u0002\b\b\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u0011\n\u0002\b\u0004\b\u0000\u0018\u0000 H2\u00020\u0001:\u0001HB5\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\u0006\u0010\u0006\u001a\u00020\u0007\u0012\b\b\u0002\u0010\b\u001a\u00020\t\u0012\n\b\u0002\u0010\n\u001a\u0004\u0018\u00010\t¢\u0006\u0004\b\u000b\u0010\fJ\u0006\u0010'\u001a\u00020%J\u0018\u0010(\u001a\u00020\u00002\u0010\b\u0002\u0010)\u001a\n\u0012\u0004\u0012\u00020%\u0018\u00010$J\b\u0010*\u001a\u00020%H\u0002J\u000e\u0010+\u001a\u00020%2\u0006\u0010,\u001a\u00020\u001dJ&\u0010-\u001a\u00020%2\u001e\u0010.\u001a\u001a\u0012\u0004\u0012\u00020\t\u0012\u0004\u0012\u00020\t\u0012\u0004\u0012\u00020\u001d\u0012\u0004\u0012\u00020%0/J\u000e\u00100\u001a\u00020\t2\u0006\u00101\u001a\u00020\tJ*\u00102\u001a\u00020\u001d2\u0006\u00103\u001a\u00020\u00052\u0006\u00104\u001a\u0002052\b\b\u0002\u00106\u001a\u00020\u00072\b\b\u0002\u00107\u001a\u00020\u0007J&\u00108\u001a\u00020\u001d2\u0006\u0010\u0004\u001a\u00020\u00052\b\b\u0002\u00109\u001a\u00020\u00072\f\u0010:\u001a\b\u0012\u0004\u0012\u00020%0$J\u0016\u0010;\u001a\u00020%2\u0006\u0010<\u001a\u00020\u001d2\u0006\u00109\u001a\u00020\u0007J\u000e\u0010=\u001a\u00020>2\u0006\u0010?\u001a\u00020\u0005J\u0006\u0010@\u001a\u00020AJ'\u0010B\u001a\u00020%2\u0006\u0010C\u001a\u00020\u00172\u0012\u0010D\u001a\n\u0012\u0006\b\u0001\u0012\u00020 0E\"\u00020 ¢\u0006\u0002\u0010FJ&\u0010G\u001a\u00020\u001d2\u0006\u0010\u0004\u001a\u00020\u00052\b\b\u0002\u00109\u001a\u00020\u00072\f\u0010:\u001a\b\u0012\u0004\u0012\u00020%0$R\u000e\u0010\u0002\u001a\u00020\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u0011\u0010\u0006\u001a\u00020\u0007¢\u0006\b\n\u0000\u001a\u0004\b\r\u0010\u000eR\u000e\u0010\b\u001a\u00020\tX\u0082\u0004¢\u0006\u0002\n\u0000R\u0012\u0010\n\u001a\u0004\u0018\u00010\tX\u0082\u0004¢\u0006\u0004\n\u0002\u0010\u000fR\u000e\u0010\u0010\u001a\u00020\u0011X\u0082\u0004¢\u0006\u0002\n\u0000R\u0011\u0010\u0012\u001a\u00020\u0013¢\u0006\b\n\u0000\u001a\u0004\b\u0014\u0010\u0015R\u0011\u0010\u0016\u001a\u00020\u0017¢\u0006\b\n\u0000\u001a\u0004\b\u0018\u0010\u0019R\u0011\u0010\u001a\u001a\u00020\u0017¢\u0006\b\n\u0000\u001a\u0004\b\u001b\u0010\u0019R\u000e\u0010\u001c\u001a\u00020\u001dX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u001e\u001a\u00020\u0017X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u001f\u001a\u00020 X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010!\u001a\u00020\"X\u0082\u0004¢\u0006\u0002\n\u0000R\u0016\u0010#\u001a\n\u0012\u0004\u0012\u00020%\u0018\u00010$X\u0082\u000e¢\u0006\u0002\n\u0000R\u0011\u0010&\u001a\u00020\u00078F¢\u0006\u0006\u001a\u0004\b&\u0010\u000e¨\u0006I"}, d2 = {"Lcom/zcplay/ext/cinema/CinemaPanel;", "", "activity", "Landroid/app/Activity;", "title", "", "night", "", "preferredWidthDp", "", "preferredHeightDp", "<init>", "(Landroid/app/Activity;Ljava/lang/String;ZILjava/lang/Integer;)V", "getNight", "()Z", "Ljava/lang/Integer;", "dialog", "Landroid/app/Dialog;", "ui", "Lcom/zcplay/ext/cinema/CinemaUiScaler;", "getUi", "()Lcom/zcplay/ext/cinema/CinemaUiScaler;", "content", "Landroid/widget/LinearLayout;", "getContent", "()Landroid/widget/LinearLayout;", "footer", "getFooter", "heading", "Landroid/widget/TextView;", "titleRow", "hostView", "Landroid/view/View;", "relayout", "Landroid/view/View$OnLayoutChangeListener;", "onClosed", "Lkotlin/Function0;", "", "isShowing", "dismiss", "show", "onDismiss", "fitWindow", "addTitleAction", "button", "adaptHeader", "update", "Lkotlin/Function3;", "dp", "n", "label", "text", "size", "", "bold", "secondary", "action", "primary", "onClick", "applyActionAppearance", "view", "input", "Landroid/widget/EditText;", "hintText", "list", "Landroid/widget/ListView;", "addActions", "parent", "buttons", "", "(Landroid/widget/LinearLayout;[Landroid/view/View;)V", "addFooter", "Companion", AirPlayCinemaExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = CinemaPanel.TOUCH_HEIGHT)
 public final class CinemaPanel {
 
-    /* JADX INFO: renamed from: Companion, reason: from kotlin metadata */
     public static final Companion INSTANCE = new Companion(null);
     private static final int GAP = 8;
     private static final int INSET = 18;
@@ -135,7 +133,6 @@ public final class CinemaPanel {
         return this.night;
     }
 
-    /* JADX INFO: renamed from: fpFetchUi, reason: from getter */
     public final CinemaUiScaler getUi() {
         return this.ui;
     }
@@ -144,12 +141,10 @@ public final class CinemaPanel {
         return this.content;
     }
 
-    /* JADX INFO: renamed from: fpFetchBottom, reason: from getter */
     public final LinearLayout getFooter() {
         return this.footer;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void relayout$lambda$4(CinemaPanel cinemaPanel, View view, int i, int i2, int i3, int i4, int i5, int i6, int i7, int i8) {
         if (i3 - i == i7 - i5 && i4 - i2 == i8 - i6) {
             return;
@@ -157,7 +152,6 @@ public final class CinemaPanel {
         cinemaPanel.fpFitViewport();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void _init_$lambda$10(CinemaPanel cinemaPanel, DialogInterface dialogInterface) {
         cinemaPanel.hostView.removeOnLayoutChangeListener(cinemaPanel.relayout);
         Function0<Unit> function0 = cinemaPanel.onClosed;
@@ -174,7 +168,6 @@ public final class CinemaPanel {
         this.dialog.dismiss();
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
     public static /* synthetic */ CinemaPanel show$default(CinemaPanel cinemaPanel, Function0 function0, int i, Object obj) {
         if ((i & 1) != 0) {
             function0 = null;
@@ -230,7 +223,6 @@ public final class CinemaPanel {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void adaptHeader$lambda$13(Ref.IntRef intRef, Ref.IntRef intRef2, CinemaPanel cinemaPanel, LinearLayout linearLayout, Function3 function3, View view, int i, int i2, int i3, int i4, int i5, int i6, int i7, int i8) {
         int i9 = i3 - i;
         if (i9 == intRef.element && i4 - i2 == intRef2.element) {
@@ -382,7 +374,6 @@ public final class CinemaPanel {
         return textViewAction;
     }
 
-    /* JADX INFO: compiled from: CinemaPanel.kt */
     @Metadata(d1 = {"\u0000F\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\b\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010 \n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\b\u0086\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003JT\u0010\b\u001a\u00020\t2\u0006\u0010\n\u001a\u00020\u000b2\u0006\u0010\f\u001a\u00020\r2\f\u0010\u000e\u001a\b\u0012\u0004\u0012\u00020\u00100\u000f2\b\b\u0002\u0010\u0011\u001a\u00020\u00122\u0010\b\u0002\u0010\u0013\u001a\n\u0012\u0004\u0012\u00020\u0015\u0018\u00010\u00142\u0012\u0010\u0016\u001a\u000e\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u00150\u0017R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0007\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000¨\u0006\u0018"}, d2 = {"Lcom/zcplay/ext/cinema/CinemaPanel$Companion;", "", "<init>", "()V", "INSET", "", "GAP", "TOUCH_HEIGHT", "choose", "Lcom/zcplay/ext/cinema/CinemaPanel;", "activity", "Landroid/app/Activity;", "title", "", "options", "", "Lcom/zcplay/ext/cinema/CinemaPanelOption;", "night", "", "onDismiss", "Lkotlin/Function0;", "", "onSelection", "Lkotlin/Function1;", AirPlayCinemaExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = CinemaPanel.TOUCH_HEIGHT)
     public static final class Companion {
         public /* synthetic */ Companion(DefaultConstructorMarker defaultConstructorMarker) {
@@ -392,7 +383,6 @@ public final class CinemaPanel {
         private Companion() {
         }
 
-        /* JADX WARN: Multi-variable type inference failed */
         public static /* synthetic */ CinemaPanel choose$default(Companion companion, Activity activity, String str, List list, boolean z, Function0 function0, Function1 function1, int i, Object obj) {
             if ((i & 8) != 0) {
                 z = CinemaTheme.INSTANCE.isNight(activity);
@@ -496,13 +486,11 @@ public final class CinemaPanel {
             return cinemaPanel.show(onDismiss);
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final void choose$lambda$2$lambda$0(CinemaPanel cinemaPanel, Function1 function1, AdapterView adapterView, View view, int i, long j) {
             cinemaPanel.dismiss();
             function1.invoke(Integer.valueOf(i));
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final Unit choose$lambda$3(CinemaPanel cinemaPanel) {
             cinemaPanel.dismiss();
             return Unit.INSTANCE;

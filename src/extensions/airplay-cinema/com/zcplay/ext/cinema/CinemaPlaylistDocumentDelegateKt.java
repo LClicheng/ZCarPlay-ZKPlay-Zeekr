@@ -11,7 +11,6 @@ import kotlin.Metadata;
 import kotlin.io.CloseableKt;
 import kotlin.jvm.internal.Intrinsics;
 
-/* JADX INFO: compiled from: CinemaPlaylistDocumentDelegate.kt */
 @Metadata(d1 = {"\u0000\u001a\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\u001a\b\u0010\u0000\u001a\u00020\u0001H\u0000\u001a\u0018\u0010\u0002\u001a\u00020\u00032\u0006\u0010\u0004\u001a\u00020\u00052\u0006\u0010\u0006\u001a\u00020\u0007H\u0000¨\u0006\b"}, d2 = {"cinemaPlaylistDocumentIntent", "Landroid/content/Intent;", "importCinemaPlaylistDocument", "Lcom/zcplay/ext/cinema/CinemaDocumentImport;", "context", "Landroid/content/Context;", "uri", "Landroid/net/Uri;", AirPlayCinemaExtensionPlugin.MODULE_ID}, k = 2, mv = {2, 2, 0}, xi = 48)
 public final class CinemaPlaylistDocumentDelegateKt {
     public static final Intent fpTheaterPlaylistDocumentAct() {
@@ -21,9 +20,6 @@ public final class CinemaPlaylistDocumentDelegateKt {
         return intent;
     }
 
-    /* JADX WARN: Code duplicated, block: B:27:0x0061  */
-    /* JADX WARN: Code duplicated, block: B:29:0x0067  */
-    /* JADX WARN: Code duplicated, block: B:30:0x006a  */
     public static final CinemaDocumentImport fpIngestTheaterPlaylistDocument(Context context, Uri uri) throws FileNotFoundException {
         String string;
         Intrinsics.checkNotNullParameter(context, "context");

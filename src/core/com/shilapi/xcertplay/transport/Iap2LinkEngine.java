@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.transport;
 
-/* JADX INFO: compiled from: Iap2LinkEngine.kt */
 @kotlin.Metadata(d1 = {"\u0000\u0082\u0001\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\b\n\u0002\b\u0007\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\t\n\u0002\b\u0005\n\u0002\u0010\u0012\n\u0002\b\u0004\n\u0002\u0010\u0002\n\u0002\b\u001c\n\u0002\u0010 \n\u0002\b\u0007\n\u0002\u0010\u000e\n\u0002\b\u000f\u0018\u0000 b2\u00020\u0001:\b[\\]^_`abB\u0011\u0012\b\b\u0002\u0010\u0002\u001a\u00020\u0003¢\u0006\u0004\b\u0004\u0010\u0005J\u0006\u0010\u0006\u001a\u00020\u0007J\u0006\u0010\u0013\u001a\u00020\u000bJ\u0006\u0010\b\u001a\u00020\tJ\u0006\u0010)\u001a\u00020*J\b\u0010+\u001a\u0004\u0018\u00010\u001cJ\r\u0010,\u001a\u0004\u0018\u00010$¢\u0006\u0002\u0010-J\u0016\u0010.\u001a\u00020/2\u0006\u00100\u001a\u00020\u000b2\u0006\u00101\u001a\u00020$J\u0016\u00102\u001a\u00020/2\u0006\u00103\u001a\u00020*2\u0006\u00101\u001a\u00020$J\u0006\u00104\u001a\u00020/J\u000e\u00105\u001a\u00020/2\u0006\u00101\u001a\u00020$J\u0016\u00106\u001a\u00020/2\u0006\u00103\u001a\u00020*2\u0006\u00101\u001a\u00020$J\u001e\u00107\u001a\u00020/2\u0006\u00108\u001a\u00020\r2\u0006\u00103\u001a\u00020*2\u0006\u00101\u001a\u00020$J\u0010\u00109\u001a\u00020\u000b2\u0006\u00101\u001a\u00020$H\u0002J\u0010\u0010:\u001a\u00020/2\u0006\u00101\u001a\u00020$H\u0002J\"\u0010;\u001a\u00020/2\u0006\u0010<\u001a\u00020\"2\b\u0010=\u001a\u0004\u0018\u00010*2\u0006\u00101\u001a\u00020$H\u0002J\u0018\u0010>\u001a\u00020/2\u0006\u0010?\u001a\u00020\t2\u0006\u0010@\u001a\u00020\rH\u0002J\u0018\u0010A\u001a\u00020/2\u0006\u0010B\u001a\u00020\r2\u0006\u00101\u001a\u00020$H\u0002J\u0010\u0010C\u001a\u00020/2\u0006\u0010D\u001a\u00020*H\u0002J\u0018\u0010E\u001a\u00020/2\u0006\u0010F\u001a\u00020\u00162\u0006\u00101\u001a\u00020$H\u0002J\u0018\u0010G\u001a\u00020/2\u0006\u0010F\u001a\u00020\u00162\u0006\u00101\u001a\u00020$H\u0002J\u0010\u0010H\u001a\u00020/2\u0006\u00101\u001a\u00020$H\u0002J\b\u0010I\u001a\u00020/H\u0002J\b\u0010J\u001a\u00020/H\u0002J\u0016\u0010K\u001a\u00020/2\f\u0010D\u001a\b\u0012\u0004\u0012\u00020\r0LH\u0002J \u0010M\u001a\u00020/2\u0006\u0010@\u001a\u00020\r2\u0006\u00108\u001a\u00020\r2\u0006\u0010=\u001a\u00020*H\u0002J*\u0010N\u001a\u00020/2\b\u0010=\u001a\u0004\u0018\u00010*2\u0006\u0010@\u001a\u00020\r2\u0006\u0010O\u001a\u00020\r2\u0006\u00108\u001a\u00020\rH\u0002J\u0010\u0010P\u001a\u00020/2\u0006\u0010Q\u001a\u00020\u000bH\u0002J\u0012\u0010R\u001a\u00020/2\b\u0010S\u001a\u0004\u0018\u00010TH\u0002J\u0010\u0010U\u001a\u00020\u000b2\u0006\u00103\u001a\u00020*H\u0002J\u0010\u0010V\u001a\u00020/2\u0006\u0010W\u001a\u00020\u001cH\u0002J\b\u0010X\u001a\u00020\u000bH\u0002J\u0010\u0010Y\u001a\u00020\u000b2\u0006\u0010=\u001a\u00020*H\u0002J\b\u0010Z\u001a\u00020\tH\u0002R\u000e\u0010\u0002\u001a\u00020\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0007X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\tX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\n\u001a\u00020\u000bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\f\u001a\u00020\rX\u0082\u000e¢\u0006\u0002\n\u0000R\u0012\u0010\u000e\u001a\u0004\u0018\u00010\rX\u0082\u000e¢\u0006\u0004\n\u0002\u0010\u000fR\u000e\u0010\u0010\u001a\u00020\rX\u0082\u000e¢\u0006\u0002\n\u0000R\u0012\u0010\u0011\u001a\u0004\u0018\u00010\rX\u0082\u000e¢\u0006\u0004\n\u0002\u0010\u000fR\u000e\u0010\u0012\u001a\u00020\rX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0013\u001a\u00020\u000bX\u0082\u000e¢\u0006\u0002\n\u0000R\u001e\u0010\u0014\u001a\u0012\u0012\u0004\u0012\u00020\u00160\u0015j\b\u0012\u0004\u0012\u00020\u0016`\u0017X\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\u0018\u001a\b\u0012\u0004\u0012\u00020\u00160\u0019X\u0082\u0004¢\u0006\u0002\n\u0000R\u001e\u0010\u001a\u001a\u0012\u0012\u0004\u0012\u00020\u00160\u0015j\b\u0012\u0004\u0012\u00020\u0016`\u0017X\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\u001b\u001a\b\u0012\u0004\u0012\u00020\u001c0\u0019X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u001d\u001a\u00020\u001eX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u001f\u001a\u00020 X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010!\u001a\u0004\u0018\u00010\"X\u0082\u000e¢\u0006\u0002\n\u0000R\u0012\u0010#\u001a\u0004\u0018\u00010$X\u0082\u000e¢\u0006\u0004\n\u0002\u0010%R\u0012\u0010&\u001a\u0004\u0018\u00010$X\u0082\u000e¢\u0006\u0004\n\u0002\u0010%R\u0012\u0010'\u001a\u0004\u0018\u00010$X\u0082\u000e¢\u0006\u0004\n\u0002\u0010%R\u0012\u0010(\u001a\u0004\u0018\u00010$X\u0082\u000e¢\u0006\u0004\n\u0002\u0010%¨\u0006c"}, d2 = {"Lcom/shilapi/xcertplay/transport/Iap2LinkEngine;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "config", "Lcom/shilapi/xcertplay/transport/Iap2LinkConfig;", "<init>", "(Lcom/shilapi/xcertplay/transport/Iap2LinkConfig;)V", "state", "Lcom/shilapi/xcertplay/transport/Iap2LinkEngine$State;", "peerSynchronization", "Lcom/shilapi/xcertplay/transport/Iap2LinkEngine$SynchronizationPayload;", "peerSynchronizationReceived", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "sentSequence", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "lastSentAcknowledged", "Ljava/lang/Integer;", "lastReceivedInOrder", "lastAcknowledgedReceived", "accumulatedAcknowledgements", "writable", "unacknowledged", "Ljava/util/ArrayList;", "Lcom/shilapi/xcertplay/transport/Iap2LinkEngine$Packet;", "Lkotlin/collections/ArrayList;", "queued", "Ljava/util/ArrayDeque;", "outOfOrder", "events", "Lcom/shilapi/xcertplay/transport/Iap2LinkEngine$Event;", "output", "Ljava/io/ByteArrayOutputStream;", "receive", "Lcom/shilapi/xcertplay/transport/Iap2LinkEngine$ReceiveBuffer;", "awaitingPayload", "Lcom/shilapi/xcertplay/transport/Iap2LinkEngine$Header;", "markerDeadlineMillis", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Ljava/lang/Long;", "synchronizationDeadlineMillis", "sendAcknowledgementDeadlineMillis", "receiveAcknowledgementDeadlineMillis", "takeOutput", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "pollEvent", "nextDeadlineMillis", "()Ljava/lang/Long;", "start", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "wiredInitiator", "nowMillis", "feed", "bytes", "feedEof", "advanceTime", "sendControl", "sendSession", "sessionId", "parseAvailable", "enterNegotiating", "processFrame", "header", "payload", "handleSynchronization", "sync", "sequence", "handleAcknowledgement", "acknowledgement", "handleExtendedAcknowledgement", "missing", "handleData", "packet", "sendPacket", "retransmitDuePacket", "sendSynchronization", "sendAcknowledgement", "sendExtendedAcknowledgement", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "sendData", "writePacket", "control", "setWritable", "value", "die", "reason", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "appendOutput", "enqueueEvent", "event", "peerLimitsAreUsable", "peerPayloadIsAcceptable", "localSynchronization", "State", "Event", "SessionDescriptor", "SynchronizationPayload", "Header", "Packet", "ReceiveBuffer", "Companion", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class Iap2LinkEngine {
     private static final int ACK_SLACK = 10;
@@ -47,12 +46,10 @@ public final class Iap2LinkEngine {
     private final java.util.ArrayList<com.shilapi.xcertplay.transport.Iap2LinkEngine.Packet> unacknowledged;
     private boolean writable;
 
-    /* JADX INFO: renamed from: Companion, reason: from kotlin metadata */
     public static final com.shilapi.xcertplay.transport.Iap2LinkEngine.Companion INSTANCE = new com.shilapi.xcertplay.transport.Iap2LinkEngine.Companion(null);
     private static final byte LINK_START_HIGH = -1;
     private static final byte[] IAP2_MARKER = {LINK_START_HIGH, 85, 2, 0, -18, 16};
 
-    /* JADX INFO: compiled from: Iap2LinkEngine.kt */
     @kotlin.Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0010\u0010\n\u0002\b\b\b\u0086\u0081\u0002\u0018\u00002\b\u0012\u0004\u0012\u00020\u00000\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003j\u0002\b\u0004j\u0002\b\u0005j\u0002\b\u0006j\u0002\b\u0007j\u0002\b\b¨\u0006\t"}, d2 = {"Lcom/shilapi/xcertplay/transport/Iap2LinkEngine$State;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Ljava/lang/String;I)V", "IDLE", "DETECTING", "NEGOTIATING", "NORMAL", "DEAD", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public enum State {
         IDLE,
@@ -68,7 +65,6 @@ public final class Iap2LinkEngine {
         }
     }
 
-    /* JADX WARN: Illegal instructions before constructor call */
     public Iap2LinkEngine() {
         com.shilapi.xcertplay.transport.Iap2LinkConfig iap2LinkConfig = null;
         this(iap2LinkConfig, 1, iap2LinkConfig);
@@ -92,14 +88,12 @@ public final class Iap2LinkEngine {
         this((i & 1) != 0 ? new com.shilapi.xcertplay.transport.Iap2LinkConfig(0, 0, 0, false, 0, 0, 0, 0, 0, 511, null) : iap2LinkConfig);
     }
 
-    /* JADX INFO: compiled from: Iap2LinkEngine.kt */
     @kotlin.Metadata(d1 = {"\u0000\u001e\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0006\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\b6\u0018\u00002\u00020\u0001:\u0004\u0004\u0005\u0006\u0007B\t\b\u0004¢\u0006\u0004\b\u0002\u0010\u0003\u0082\u0001\u0004\b\t\n\u000b¨\u0006\f"}, d2 = {"Lcom/shilapi/xcertplay/transport/Iap2LinkEngine$Event;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "Control", "Session", "Writable", "Dead", "Lcom/shilapi/xcertplay/transport/Iap2LinkEngine$Event$Control;", "Lcom/shilapi/xcertplay/transport/Iap2LinkEngine$Event$Dead;", "Lcom/shilapi/xcertplay/transport/Iap2LinkEngine$Event$Session;", "Lcom/shilapi/xcertplay/transport/Iap2LinkEngine$Event$Writable;", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static abstract class Event {
         public /* synthetic */ Event(kotlin.jvm.internal.DefaultConstructorMarker defaultConstructorMarker) {
             this();
         }
 
-        /* JADX INFO: compiled from: Iap2LinkEngine.kt */
         @kotlin.Metadata(d1 = {"\u0000*\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0012\n\u0002\b\u0007\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0000\b\u0086\b\u0018\u00002\u00020\u0001B\u000f\u0012\u0006\u0010\u0002\u001a\u00020\u0003¢\u0006\u0004\b\u0004\u0010\u0005J\t\u0010\b\u001a\u00020\u0003HÆ\u0003J\u0013\u0010\t\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u0003HÆ\u0001J\u0013\u0010\n\u001a\u00020\u000b2\b\u0010\f\u001a\u0004\u0018\u00010\rHÖ\u0003J\t\u0010\u000e\u001a\u00020\u000fHÖ\u0001J\t\u0010\u0010\u001a\u00020\u0011HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0006\u0010\u0007¨\u0006\u0012"}, d2 = {"Lcom/shilapi/xcertplay/transport/Iap2LinkEngine$Event$Control;", "Lcom/shilapi/xcertplay/transport/Iap2LinkEngine$Event;", "bytes", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "([B)V", "getBytes", "()[B", "component1", "copy", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "hashCode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "toString", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
         public static final /* data */ class Control extends com.shilapi.xcertplay.transport.Iap2LinkEngine.Event {
             private final byte[] bytes;
@@ -111,7 +105,6 @@ public final class Iap2LinkEngine {
                 return control.copy(bArr);
             }
 
-            /* JADX INFO: renamed from: component1, reason: from getter */
             public final byte[] getBytes() {
                 return this.bytes;
             }
@@ -136,7 +129,6 @@ public final class Iap2LinkEngine {
                 return "Control(bytes=" + java.util.Arrays.toString(this.bytes) + ")";
             }
 
-            /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
             public Control(byte[] bArr) {
                 super(null);
                 kotlin.jvm.internal.Intrinsics.checkNotNullParameter(bArr, "bytes");
@@ -151,7 +143,6 @@ public final class Iap2LinkEngine {
         private Event() {
         }
 
-        /* JADX INFO: compiled from: Iap2LinkEngine.kt */
         @kotlin.Metadata(d1 = {"\u0000,\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u0012\n\u0002\b\n\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\u0000\n\u0002\b\u0002\n\u0002\u0010\u000e\n\u0000\b\u0086\b\u0018\u00002\u00020\u0001B\u0017\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005¢\u0006\u0004\b\u0006\u0010\u0007J\t\u0010\f\u001a\u00020\u0003HÆ\u0003J\t\u0010\r\u001a\u00020\u0005HÆ\u0003J\u001d\u0010\u000e\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u0005HÆ\u0001J\u0013\u0010\u000f\u001a\u00020\u00102\b\u0010\u0011\u001a\u0004\u0018\u00010\u0012HÖ\u0003J\t\u0010\u0013\u001a\u00020\u0003HÖ\u0001J\t\u0010\u0014\u001a\u00020\u0015HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\b\u0010\tR\u0011\u0010\u0004\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\n\u0010\u000b¨\u0006\u0016"}, d2 = {"Lcom/shilapi/xcertplay/transport/Iap2LinkEngine$Event$Session;", "Lcom/shilapi/xcertplay/transport/Iap2LinkEngine$Event;", "sessionId", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "bytes", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(I[B)V", "getSessionId", "()I", "getBytes", "()[B", "component1", "component2", "copy", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "hashCode", "toString", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
         public static final /* data */ class Session extends com.shilapi.xcertplay.transport.Iap2LinkEngine.Event {
             private final byte[] bytes;
@@ -167,12 +158,10 @@ public final class Iap2LinkEngine {
                 return session.copy(i, bArr);
             }
 
-            /* JADX INFO: renamed from: component1, reason: from getter */
             public final int getSessionId() {
                 return this.sessionId;
             }
 
-            /* JADX INFO: renamed from: component2, reason: from getter */
             public final byte[] getBytes() {
                 return this.bytes;
             }
@@ -201,7 +190,6 @@ public final class Iap2LinkEngine {
                 return "Session(sessionId=" + this.sessionId + ", bytes=" + java.util.Arrays.toString(this.bytes) + ")";
             }
 
-            /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
             public Session(int i, byte[] bArr) {
                 super(null);
                 kotlin.jvm.internal.Intrinsics.checkNotNullParameter(bArr, "bytes");
@@ -218,7 +206,6 @@ public final class Iap2LinkEngine {
             }
         }
 
-        /* JADX INFO: compiled from: Iap2LinkEngine.kt */
         @kotlin.Metadata(d1 = {"\u0000$\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0002\b\b\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0000\b\u0086\b\u0018\u00002\u00020\u0001B\u000f\u0012\u0006\u0010\u0002\u001a\u00020\u0003¢\u0006\u0004\b\u0004\u0010\u0005J\t\u0010\b\u001a\u00020\u0003HÆ\u0003J\u0013\u0010\t\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u0003HÆ\u0001J\u0013\u0010\n\u001a\u00020\u00032\b\u0010\u000b\u001a\u0004\u0018\u00010\fHÖ\u0003J\t\u0010\r\u001a\u00020\u000eHÖ\u0001J\t\u0010\u000f\u001a\u00020\u0010HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0006\u0010\u0007¨\u0006\u0011"}, d2 = {"Lcom/shilapi/xcertplay/transport/Iap2LinkEngine$Event$Writable;", "Lcom/shilapi/xcertplay/transport/Iap2LinkEngine$Event;", "value", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Z)V", "getValue", "()Z", "component1", "copy", "equals", "other", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "hashCode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "toString", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
         public static final /* data */ class Writable extends com.shilapi.xcertplay.transport.Iap2LinkEngine.Event {
             private final boolean value;
@@ -230,7 +217,6 @@ public final class Iap2LinkEngine {
                 return writable.copy(z);
             }
 
-            /* JADX INFO: renamed from: component1, reason: from getter */
             public final boolean getValue() {
                 return this.value;
             }
@@ -264,7 +250,6 @@ public final class Iap2LinkEngine {
             }
         }
 
-        /* JADX INFO: compiled from: Iap2LinkEngine.kt */
         @kotlin.Metadata(d1 = {"\u0000&\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0002\b\u0007\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0002\b\u0002\b\u0086\b\u0018\u00002\u00020\u0001B\u0011\u0012\b\u0010\u0002\u001a\u0004\u0018\u00010\u0003¢\u0006\u0004\b\u0004\u0010\u0005J\u000b\u0010\b\u001a\u0004\u0018\u00010\u0003HÆ\u0003J\u0015\u0010\t\u001a\u00020\u00002\n\b\u0002\u0010\u0002\u001a\u0004\u0018\u00010\u0003HÆ\u0001J\u0013\u0010\n\u001a\u00020\u000b2\b\u0010\f\u001a\u0004\u0018\u00010\rHÖ\u0003J\t\u0010\u000e\u001a\u00020\u000fHÖ\u0001J\t\u0010\u0010\u001a\u00020\u0003HÖ\u0001R\u0013\u0010\u0002\u001a\u0004\u0018\u00010\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0006\u0010\u0007¨\u0006\u0011"}, d2 = {"Lcom/shilapi/xcertplay/transport/Iap2LinkEngine$Event$Dead;", "Lcom/shilapi/xcertplay/transport/Iap2LinkEngine$Event;", "reason", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Ljava/lang/String;)V", "getReason", "()Ljava/lang/String;", "component1", "copy", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "hashCode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "toString", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
         public static final /* data */ class Dead extends com.shilapi.xcertplay.transport.Iap2LinkEngine.Event {
             private final java.lang.String reason;
@@ -276,7 +261,6 @@ public final class Iap2LinkEngine {
                 return dead.copy(str);
             }
 
-            /* JADX INFO: renamed from: component1, reason: from getter */
             public final java.lang.String getReason() {
                 return this.reason;
             }
@@ -315,7 +299,6 @@ public final class Iap2LinkEngine {
         }
     }
 
-    /* JADX INFO: compiled from: Iap2LinkEngine.kt */
     @kotlin.Metadata(d1 = {"\u0000 \n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0002\b\r\n\u0002\u0010\u000b\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0000\b\u0086\b\u0018\u00002\u00020\u0001B\u001f\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0003\u0012\u0006\u0010\u0005\u001a\u00020\u0003¢\u0006\u0004\b\u0006\u0010\u0007J\t\u0010\f\u001a\u00020\u0003HÆ\u0003J\t\u0010\r\u001a\u00020\u0003HÆ\u0003J\t\u0010\u000e\u001a\u00020\u0003HÆ\u0003J'\u0010\u000f\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u00032\b\b\u0002\u0010\u0005\u001a\u00020\u0003HÆ\u0001J\u0013\u0010\u0010\u001a\u00020\u00112\b\u0010\u0012\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010\u0013\u001a\u00020\u0003HÖ\u0001J\t\u0010\u0014\u001a\u00020\u0015HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\b\u0010\tR\u0011\u0010\u0004\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\n\u0010\tR\u0011\u0010\u0005\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u000b\u0010\t¨\u0006\u0016"}, d2 = {"Lcom/shilapi/xcertplay/transport/Iap2LinkEngine$SessionDescriptor;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "id", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "kind", "version", "<init>", "(III)V", "getId", "()I", "getKind", "getVersion", "component1", "component2", "component3", "copy", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", "hashCode", "toString", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final /* data */ class SessionDescriptor {
         private final int id;
@@ -335,17 +318,14 @@ public final class Iap2LinkEngine {
             return sessionDescriptor.copy(i, i2, i3);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final int getId() {
             return this.id;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final int getKind() {
             return this.kind;
         }
 
-        /* JADX INFO: renamed from: component3, reason: from getter */
         public final int getVersion() {
             return this.version;
         }
@@ -401,11 +381,9 @@ public final class Iap2LinkEngine {
         }
     }
 
-    /* JADX INFO: compiled from: Iap2LinkEngine.kt */
     @kotlin.Metadata(d1 = {"\u00006\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0002\b\u0006\n\u0002\u0010 \n\u0002\u0018\u0002\n\u0002\b\f\n\u0002\u0010\u0012\n\u0002\b\t\n\u0002\u0010\u000b\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0002\b\u0002\b\u0086\b\u0018\u0000 '2\u00020\u0001:\u0001'BE\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0003\u0012\u0006\u0010\u0005\u001a\u00020\u0003\u0012\u0006\u0010\u0006\u001a\u00020\u0003\u0012\u0006\u0010\u0007\u001a\u00020\u0003\u0012\u0006\u0010\b\u001a\u00020\u0003\u0012\f\u0010\t\u001a\b\u0012\u0004\u0012\u00020\u000b0\n¢\u0006\u0004\b\f\u0010\rJ\u0006\u0010\u0017\u001a\u00020\u0018J\t\u0010\u0019\u001a\u00020\u0003HÆ\u0003J\t\u0010\u001a\u001a\u00020\u0003HÆ\u0003J\t\u0010\u001b\u001a\u00020\u0003HÆ\u0003J\t\u0010\u001c\u001a\u00020\u0003HÆ\u0003J\t\u0010\u001d\u001a\u00020\u0003HÆ\u0003J\t\u0010\u001e\u001a\u00020\u0003HÆ\u0003J\u000f\u0010\u001f\u001a\b\u0012\u0004\u0012\u00020\u000b0\nHÆ\u0003JU\u0010 \u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u00032\b\b\u0002\u0010\u0005\u001a\u00020\u00032\b\b\u0002\u0010\u0006\u001a\u00020\u00032\b\b\u0002\u0010\u0007\u001a\u00020\u00032\b\b\u0002\u0010\b\u001a\u00020\u00032\u000e\b\u0002\u0010\t\u001a\b\u0012\u0004\u0012\u00020\u000b0\nHÆ\u0001J\u0013\u0010!\u001a\u00020\"2\b\u0010#\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010$\u001a\u00020\u0003HÖ\u0001J\t\u0010%\u001a\u00020&HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u000e\u0010\u000fR\u0011\u0010\u0004\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0010\u0010\u000fR\u0011\u0010\u0005\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0011\u0010\u000fR\u0011\u0010\u0006\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0012\u0010\u000fR\u0011\u0010\u0007\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0013\u0010\u000fR\u0011\u0010\b\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0014\u0010\u000fR\u0017\u0010\t\u001a\b\u0012\u0004\u0012\u00020\u000b0\n¢\u0006\b\n\u0000\u001a\u0004\b\u0015\u0010\u0016¨\u0006("}, d2 = {"Lcom/shilapi/xcertplay/transport/Iap2LinkEngine$SynchronizationPayload;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "maxOutgoing", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "maxLength", "retransmissionTimeoutMillis", "acknowledgementTimeoutMillis", "maxRetransmissions", "maxAcknowledgements", "sessions", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Lcom/shilapi/xcertplay/transport/Iap2LinkEngine$SessionDescriptor;", "<init>", "(IIIIIILjava/util/List;)V", "getMaxOutgoing", "()I", "getMaxLength", "getRetransmissionTimeoutMillis", "getAcknowledgementTimeoutMillis", "getMaxRetransmissions", "getMaxAcknowledgements", "getSessions", "()Ljava/util/List;", "encode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "component1", "component2", "component3", "component4", "component5", "component6", "component7", "copy", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", "hashCode", "toString", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Companion", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final /* data */ class SynchronizationPayload {
 
-        /* JADX INFO: renamed from: Companion, reason: from kotlin metadata */
         public static final com.shilapi.xcertplay.transport.Iap2LinkEngine.SynchronizationPayload.Companion INSTANCE = new com.shilapi.xcertplay.transport.Iap2LinkEngine.SynchronizationPayload.Companion(null);
         private final int acknowledgementTimeoutMillis;
         private final int maxAcknowledgements;
@@ -415,7 +393,6 @@ public final class Iap2LinkEngine {
         private final int retransmissionTimeoutMillis;
         private final java.util.List<com.shilapi.xcertplay.transport.Iap2LinkEngine.SessionDescriptor> sessions;
 
-        /* JADX WARN: Multi-variable type inference failed */
         public static /* synthetic */ com.shilapi.xcertplay.transport.Iap2LinkEngine.SynchronizationPayload copy$default(com.shilapi.xcertplay.transport.Iap2LinkEngine.SynchronizationPayload synchronizationPayload, int i, int i2, int i3, int i4, int i5, int i6, java.util.List list, int i7, java.lang.Object obj) {
             if ((i7 & 1) != 0) {
                 i = synchronizationPayload.maxOutgoing;
@@ -445,32 +422,26 @@ public final class Iap2LinkEngine {
             return synchronizationPayload.copy(i, i2, i10, i4, i9, i8, list2);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final int getMaxOutgoing() {
             return this.maxOutgoing;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final int getMaxLength() {
             return this.maxLength;
         }
 
-        /* JADX INFO: renamed from: component3, reason: from getter */
         public final int getRetransmissionTimeoutMillis() {
             return this.retransmissionTimeoutMillis;
         }
 
-        /* JADX INFO: renamed from: component4, reason: from getter */
         public final int getAcknowledgementTimeoutMillis() {
             return this.acknowledgementTimeoutMillis;
         }
 
-        /* JADX INFO: renamed from: component5, reason: from getter */
         public final int getMaxRetransmissions() {
             return this.maxRetransmissions;
         }
 
-        /* JADX INFO: renamed from: component6, reason: from getter */
         public final int getMaxAcknowledgements() {
             return this.maxAcknowledgements;
         }
@@ -579,7 +550,6 @@ public final class Iap2LinkEngine {
             return byteArray;
         }
 
-        /* JADX INFO: compiled from: Iap2LinkEngine.kt */
         @kotlin.Metadata(d1 = {"\u0000\u0018\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0012\n\u0000\b\u0086\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0010\u0010\u0004\u001a\u0004\u0018\u00010\u00052\u0006\u0010\u0006\u001a\u00020\u0007¨\u0006\b"}, d2 = {"Lcom/shilapi/xcertplay/transport/Iap2LinkEngine$SynchronizationPayload$Companion;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "decode", "Lcom/shilapi/xcertplay/transport/Iap2LinkEngine$SynchronizationPayload;", "bytes", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
         public static final class Companion {
             public /* synthetic */ Companion(kotlin.jvm.internal.DefaultConstructorMarker defaultConstructorMarker) {
@@ -608,7 +578,6 @@ public final class Iap2LinkEngine {
         }
     }
 
-    /* JADX INFO: compiled from: Iap2LinkEngine.kt */
     @kotlin.Metadata(d1 = {"\u0000 \n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0002\b\u0013\n\u0002\u0010\u000b\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0000\b\u0082\b\u0018\u00002\u00020\u0001B/\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0003\u0012\u0006\u0010\u0005\u001a\u00020\u0003\u0012\u0006\u0010\u0006\u001a\u00020\u0003\u0012\u0006\u0010\u0007\u001a\u00020\u0003¢\u0006\u0004\b\b\u0010\tJ\t\u0010\u0010\u001a\u00020\u0003HÆ\u0003J\t\u0010\u0011\u001a\u00020\u0003HÆ\u0003J\t\u0010\u0012\u001a\u00020\u0003HÆ\u0003J\t\u0010\u0013\u001a\u00020\u0003HÆ\u0003J\t\u0010\u0014\u001a\u00020\u0003HÆ\u0003J;\u0010\u0015\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u00032\b\b\u0002\u0010\u0005\u001a\u00020\u00032\b\b\u0002\u0010\u0006\u001a\u00020\u00032\b\b\u0002\u0010\u0007\u001a\u00020\u0003HÆ\u0001J\u0013\u0010\u0016\u001a\u00020\u00172\b\u0010\u0018\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010\u0019\u001a\u00020\u0003HÖ\u0001J\t\u0010\u001a\u001a\u00020\u001bHÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\n\u0010\u000bR\u0011\u0010\u0004\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\f\u0010\u000bR\u0011\u0010\u0005\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\r\u0010\u000bR\u0011\u0010\u0006\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u000e\u0010\u000bR\u0011\u0010\u0007\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u000f\u0010\u000b¨\u0006\u001c"}, d2 = {"Lcom/shilapi/xcertplay/transport/Iap2LinkEngine$Header;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "length", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "control", "sequence", "acknowledgement", "sessionId", "<init>", "(IIIII)V", "getLength", "()I", "getControl", "getSequence", "getAcknowledgement", "getSessionId", "component1", "component2", "component3", "component4", "component5", "copy", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", "hashCode", "toString", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static final /* data */ class Header {
         private final int acknowledgement;
@@ -638,27 +607,22 @@ public final class Iap2LinkEngine {
             return header.copy(i, i2, i8, i4, i7);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final int getLength() {
             return this.length;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final int getControl() {
             return this.control;
         }
 
-        /* JADX INFO: renamed from: component3, reason: from getter */
         public final int getSequence() {
             return this.sequence;
         }
 
-        /* JADX INFO: renamed from: component4, reason: from getter */
         public final int getAcknowledgement() {
             return this.acknowledgement;
         }
 
-        /* JADX INFO: renamed from: component5, reason: from getter */
         public final int getSessionId() {
             return this.sessionId;
         }
@@ -715,8 +679,6 @@ public final class Iap2LinkEngine {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX INFO: compiled from: Iap2LinkEngine.kt */
     @kotlin.Metadata(d1 = {"\u00000\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0002\b\u0002\n\u0002\u0010\u0012\n\u0002\b\u0002\n\u0002\u0010\t\n\u0002\b\u0016\n\u0002\u0010\u000b\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0000\b\u0082\b\u0018\u00002\u00020\u0001B3\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0003\u0012\u0006\u0010\u0005\u001a\u00020\u0006\u0012\b\b\u0002\u0010\u0007\u001a\u00020\u0003\u0012\b\b\u0002\u0010\b\u001a\u00020\t¢\u0006\u0004\b\n\u0010\u000bJ\t\u0010\u0019\u001a\u00020\u0003HÆ\u0003J\t\u0010\u001a\u001a\u00020\u0003HÆ\u0003J\t\u0010\u001b\u001a\u00020\u0006HÆ\u0003J\t\u0010\u001c\u001a\u00020\u0003HÆ\u0003J\t\u0010\u001d\u001a\u00020\tHÆ\u0003J;\u0010\u001e\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u00032\b\b\u0002\u0010\u0005\u001a\u00020\u00062\b\b\u0002\u0010\u0007\u001a\u00020\u00032\b\b\u0002\u0010\b\u001a\u00020\tHÆ\u0001J\u0013\u0010\u001f\u001a\u00020 2\b\u0010!\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010\"\u001a\u00020\u0003HÖ\u0001J\t\u0010#\u001a\u00020$HÖ\u0001R\u001a\u0010\u0002\u001a\u00020\u0003X\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b\f\u0010\r\"\u0004\b\u000e\u0010\u000fR\u0011\u0010\u0004\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0010\u0010\rR\u0011\u0010\u0005\u001a\u00020\u0006¢\u0006\b\n\u0000\u001a\u0004\b\u0011\u0010\u0012R\u001a\u0010\u0007\u001a\u00020\u0003X\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b\u0013\u0010\r\"\u0004\b\u0014\u0010\u000fR\u001a\u0010\b\u001a\u00020\tX\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b\u0015\u0010\u0016\"\u0004\b\u0017\u0010\u0018¨\u0006%"}, d2 = {"Lcom/shilapi/xcertplay/transport/Iap2LinkEngine$Packet;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "sequence", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "sessionId", "payload", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "retransmissions", "deadlineMillis", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(II[BIJ)V", "getSequence", "()I", "setSequence", "(I)V", "getSessionId", "getPayload", "()[B", "getRetransmissions", "setRetransmissions", "getDeadlineMillis", "()J", "setDeadlineMillis", "(J)V", "component1", "component2", "component3", "component4", "component5", "copy", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", "hashCode", "toString", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     static final /* data */ class Packet {
         private long deadlineMillis;
@@ -745,27 +707,22 @@ public final class Iap2LinkEngine {
             return packet.copy(i, i2, bArr, i3, j2);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final int getSequence() {
             return this.sequence;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final int getSessionId() {
             return this.sessionId;
         }
 
-        /* JADX INFO: renamed from: component3, reason: from getter */
         public final byte[] getPayload() {
             return this.payload;
         }
 
-        /* JADX INFO: renamed from: component4, reason: from getter */
         public final int getRetransmissions() {
             return this.retransmissions;
         }
 
-        /* JADX INFO: renamed from: component5, reason: from getter */
         public final long getDeadlineMillis() {
             return this.deadlineMillis;
         }
@@ -840,17 +797,14 @@ public final class Iap2LinkEngine {
         }
     }
 
-    /* JADX INFO: renamed from: state, reason: from getter */
     public final com.shilapi.xcertplay.transport.Iap2LinkEngine.State getState() {
         return this.state;
     }
 
-    /* JADX INFO: renamed from: writable, reason: from getter */
     public final boolean getWritable() {
         return this.writable;
     }
 
-    /* JADX INFO: renamed from: fpOpPeerSynchronization, reason: from getter */
     public final com.shilapi.xcertplay.transport.Iap2LinkEngine.SynchronizationPayload getPeerSynchronization() {
         return this.peerSynchronization;
     }
@@ -1186,7 +1140,6 @@ public final class Iap2LinkEngine {
             java.util.ArrayList<com.shilapi.xcertplay.transport.Iap2LinkEngine.Packet> arrayList3 = this.outOfOrder;
             if (arrayList3.size() > 1) {
                 kotlin.collections.CollectionsKt.sortWith(arrayList3, new java.util.Comparator() { // from class: com.shilapi.xcertplay.transport.Iap2LinkEngine$handleData$$inlined$sortBy$1
-                    /* JADX WARN: Multi-variable type inference failed */
                     @Override // java.util.Comparator
                     public final int compare(T t, T t2) {
                         return kotlin.comparisons.ComparisonsKt.compareValues(java.lang.Integer.valueOf(com.shilapi.xcertplay.transport.Iap2LinkEngine.INSTANCE.fpOpSequenceDistance(((com.shilapi.xcertplay.transport.Iap2LinkEngine.Packet) t).getSequence(), java.lang.Integer.valueOf(this.this$0.lastReceivedInOrder))), java.lang.Integer.valueOf(com.shilapi.xcertplay.transport.Iap2LinkEngine.INSTANCE.fpOpSequenceDistance(((com.shilapi.xcertplay.transport.Iap2LinkEngine.Packet) t2).getSequence(), java.lang.Integer.valueOf(this.this$0.lastReceivedInOrder))));
@@ -1413,7 +1366,6 @@ public final class Iap2LinkEngine {
         return new com.shilapi.xcertplay.transport.Iap2LinkEngine.SynchronizationPayload(this.config.fpFetchMaxOutgoing(), 65535, this.config.fpFetchZeroAcknowledgements() ? 0 : DEFAULT_RETRANSMISSION_TIMEOUT_MILLIS, this.config.fpFetchZeroAcknowledgements() ? 0 : this.config.fpFetchAcknowledgementDeadlineMs(), this.config.fpFetchZeroAcknowledgements() ? 0 : 4, this.config.fpFetchZeroAcknowledgements() ? 0 : 3, kotlin.collections.CollectionsKt.listOf(new com.shilapi.xcertplay.transport.Iap2LinkEngine.SessionDescriptor[]{new com.shilapi.xcertplay.transport.Iap2LinkEngine.SessionDescriptor(10, 0, this.config.fpFetchControlSessRev()), new com.shilapi.xcertplay.transport.Iap2LinkEngine.SessionDescriptor(11, 2, 1), new com.shilapi.xcertplay.transport.Iap2LinkEngine.SessionDescriptor(12, 1, 2)}));
     }
 
-    /* JADX INFO: compiled from: Iap2LinkEngine.kt */
     @kotlin.Metadata(d1 = {"\u00002\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\u0012\n\u0000\n\u0002\u0010\b\n\u0002\b\u0006\n\u0002\u0010\u0005\n\u0002\b\u0002\n\u0002\u0010\u0002\n\u0002\b\u0006\n\u0002\u0010\u000b\n\u0002\b\u0003\b\u0002\u0018\u00002\u00020\u0001B\u0007¢\u0006\u0004\b\u0002\u0010\u0003J\u0006\u0010\f\u001a\u00020\u0007J\u0011\u0010\r\u001a\u00020\u000e2\u0006\u0010\u000f\u001a\u00020\u0007H\u0086\u0002J\u001e\u0010\u0010\u001a\u00020\u00112\u0006\u0010\u0012\u001a\u00020\u00052\u0006\u0010\u0013\u001a\u00020\u00072\u0006\u0010\u0014\u001a\u00020\u0007J\u000e\u0010\u0015\u001a\u00020\u00112\u0006\u0010\u0014\u001a\u00020\u0007J\u000e\u0010\u0016\u001a\u00020\u00052\u0006\u0010\u0014\u001a\u00020\u0007J\u000e\u0010\u0017\u001a\u00020\u00182\u0006\u0010\u0019\u001a\u00020\u0005J\b\u0010\u001a\u001a\u00020\u0011H\u0002R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0007X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\u0007X\u0082\u000e¢\u0006\u0002\n\u0000R\u0011\u0010\t\u001a\u00020\u00078F¢\u0006\u0006\u001a\u0004\b\n\u0010\u000b¨\u0006\u001b"}, d2 = {"Lcom/shilapi/xcertplay/transport/Iap2LinkEngine$ReceiveBuffer;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "bytes", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "head", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "tail", "size", "getSize", "()I", "remainingCapacity", "get", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "index", "append", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "source", "offset", "count", "discard", "take", "matches", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "expected", "compact", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static final class ReceiveBuffer {
         private final byte[] bytes = new byte[65535];
@@ -1496,19 +1448,16 @@ public final class Iap2LinkEngine {
         }
     }
 
-    /* JADX INFO: compiled from: Iap2LinkEngine.kt */
     @kotlin.Metadata(d1 = {"\u0000J\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\b\n\u0002\b\u0003\n\u0002\u0010\u0012\n\u0002\b\n\n\u0002\u0010\u0005\n\u0002\b\u0007\n\u0002\u0010\t\n\u0002\b\u0006\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\u000b\n\u0002\b\f\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\b\u0086\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0012\u0010\"\u001a\u0004\u0018\u00010#2\u0006\u0010$\u001a\u00020\tH\u0002J\u0010\u0010%\u001a\u00020&2\u0006\u0010$\u001a\u00020\tH\u0002J\u0018\u0010'\u001a\u00020\u00052\u0006\u0010$\u001a\u00020\t2\u0006\u0010(\u001a\u00020\u0005H\u0002J\u001f\u0010)\u001a\u00020\u00052\u0006\u0010*\u001a\u00020\u00052\b\u0010+\u001a\u0004\u0018\u00010\u0005H\u0002¢\u0006\u0002\u0010,J\u0010\u0010-\u001a\u00020\u00052\u0006\u0010*\u001a\u00020\u0005H\u0002J\u0018\u0010.\u001a\u00020\u00052\u0006\u0010$\u001a\u00020\t2\u0006\u0010/\u001a\u00020\u0005H\u0002J\u0010\u00100\u001a\u00020\u00052\u0006\u00101\u001a\u00020\u0014H\u0002J\u0018\u00102\u001a\u0002032\u0006\u00104\u001a\u0002052\u0006\u00106\u001a\u00020\u0005H\u0002R\u000e\u0010\u0004\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0007\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u0011\u0010\b\u001a\u00020\t¢\u0006\b\n\u0000\u001a\u0004\b\n\u0010\u000bR\u000e\u0010\f\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\r\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u000e\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u000f\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0010\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0011\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0012\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0013\u001a\u00020\u0014X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0015\u001a\u00020\u0014X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0016\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0017\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0018\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0019\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u001a\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u001b\u001a\u00020\u001cX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u001d\u001a\u00020\u001cX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u001e\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u001f\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010 \u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010!\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000¨\u00067"}, d2 = {"Lcom/shilapi/xcertplay/transport/Iap2LinkEngine$Companion;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "CONTROL_SESSION_ID", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "EA_SESSION_ID", "FILE_TRANSFER_SESSION_ID", "IAP2_MARKER", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "getIAP2_MARKER", "()[B", "HEADER_BYTES", "CHECKSUM_BYTES", "MAX_WIRE_FRAME_BYTES", "MAX_PAYLOAD_BYTES", "SESSION_DESCRIPTOR_BYTES", "SYNCHRONIZATION_FIXED_BYTES", "SYNCHRONIZATION_VERSION", "LINK_START_HIGH", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "LINK_START_LOW", "CONTROL_SYNCHRONIZE", "CONTROL_ACKNOWLEDGEMENT", "CONTROL_EXTENDED_ACKNOWLEDGEMENT", "CONTROL_RESET", "INITIAL_SEQUENCE", "MARKER_RESEND_MILLIS", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "SYNCHRONIZATION_RESEND_MILLIS", "DEFAULT_RETRANSMISSION_TIMEOUT_MILLIS", "DEFAULT_MAX_RETRANSMISSIONS", "DEFAULT_MAX_ACKNOWLEDGEMENTS", "ACK_SLACK", "parseHeader", "Lcom/shilapi/xcertplay/transport/Iap2LinkEngine$Header;", "bytes", "checksumValid", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "checksum", "count", "sequenceDistance", "sequence", "previous", "(ILjava/lang/Integer;)I", "nextSequence", "readU16", "offset", "u8", "byte", "writeU16", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "out", "Ljava/io/ByteArrayOutputStream;", "value", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final class Companion {
         public /* synthetic */ Companion(kotlin.jvm.internal.DefaultConstructorMarker defaultConstructorMarker) {
             this();
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public final int fpUpcomingSequence(int i) {
             return (i + 1) & 255;
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public final int u8(byte b) {
             return b & com.shilapi.xcertplay.transport.Iap2LinkEngine.LINK_START_HIGH;
         }
@@ -1520,7 +1469,6 @@ public final class Iap2LinkEngine {
             return com.shilapi.xcertplay.transport.Iap2LinkEngine.IAP2_MARKER;
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public final com.shilapi.xcertplay.transport.Iap2LinkEngine.Header parseHeader(byte[] bytes) {
             if (bytes.length == 9 && fpChecksumOk(bytes) && bytes[0] == -1 && bytes[1] == 90) {
                 return new com.shilapi.xcertplay.transport.Iap2LinkEngine.Header(fpScanU16(bytes, 2), u8(bytes[4]), u8(bytes[5]), u8(bytes[6]), u8(bytes[7]));
@@ -1528,7 +1476,6 @@ public final class Iap2LinkEngine {
             return null;
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public final int checksum(byte[] bytes, int count) {
             java.util.Iterator it = kotlin.collections.ArraysKt.take(bytes, count).iterator();
             int iU8 = 0;
@@ -1538,7 +1485,6 @@ public final class Iap2LinkEngine {
             return (-iU8) & 255;
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public final int fpOpSequenceDistance(int i, java.lang.Integer num) {
             if (num == null) {
                 return 0;
@@ -1546,18 +1492,15 @@ public final class Iap2LinkEngine {
             return (i - num.intValue()) & 255;
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public final int fpScanU16(byte[] bArr, int i) {
             return u8(bArr[i + 1]) | (u8(bArr[i]) << 8);
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public final void writeU16(java.io.ByteArrayOutputStream out, int value) {
             out.write(value >>> 8);
             out.write(value);
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public final boolean fpChecksumOk(byte[] bArr) {
             int iU8 = 0;
             for (byte b : bArr) {

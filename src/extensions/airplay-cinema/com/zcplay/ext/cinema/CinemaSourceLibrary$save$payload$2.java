@@ -6,7 +6,6 @@ import kotlin.jvm.internal.FunctionReferenceImpl;
 import kotlin.jvm.internal.Intrinsics;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: CinemaSourceLibrary.kt */
 @Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
 final /* synthetic */ class CinemaSourceLibrary$save$payload$2 extends FunctionReferenceImpl implements Function1<CinemaChannel, JSONObject> {
     CinemaSourceLibrary$save$payload$2(Object obj) {

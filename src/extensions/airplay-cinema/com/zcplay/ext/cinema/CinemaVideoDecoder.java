@@ -22,7 +22,6 @@ import kotlin.jvm.internal.DefaultConstructorMarker;
 import kotlin.jvm.internal.Intrinsics;
 import kotlin.ranges.RangesKt;
 
-/* JADX INFO: compiled from: CinemaVideoDecoder.kt */
 @Metadata(d1 = {"\u0000\u0082\u0001\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u000e\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\b\n\u0002\u0018\u0002\n\u0002\b\u0006\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0002\b\u0003\n\u0002\u0010\u0012\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\t\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u0003\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\n\n\u0002\u0018\u0002\n\u0002\b!\n\u0002\u0018\u0002\n\u0002\b\b\b\u0000\u0018\u0000 c2\u00020\u0001:\u0001cBU\u0012\u0012\u0010\u0002\u001a\u000e\u0012\u0004\u0012\u00020\u0004\u0012\u0004\u0012\u00020\u00050\u0003\u00128\b\u0002\u0010\u0006\u001a2\u0012\u0013\u0012\u00110\b¢\u0006\f\b\t\u0012\b\b\n\u0012\u0004\b\b(\u000b\u0012\u0013\u0012\u00110\b¢\u0006\f\b\t\u0012\b\b\n\u0012\u0004\b\b(\f\u0012\u0004\u0012\u00020\u00050\u0007¢\u0006\u0004\b\r\u0010\u000eJ\r\u00105\u001a\u00020\u0014H\u0000¢\u0006\u0002\b6J \u00107\u001a\u00020\u00052\b\u00108\u001a\u0004\u0018\u00010\u00122\f\u00109\u001a\b\u0012\u0004\u0012\u00020\u00140:H\u0016J\u0010\u00107\u001a\u00020\u00052\b\u00108\u001a\u0004\u0018\u00010\u0012J\u001e\u0010;\u001a\u00020\u00052\u0006\u0010<\u001a\u00020\u001a2\f\u00109\u001a\b\u0012\u0004\u0012\u00020\u00140:H\u0016J\u000e\u0010;\u001a\u00020\u00052\u0006\u0010<\u001a\u00020\u001aJ6\u0010=\u001a\u00020\u00052\u0006\u0010>\u001a\u00020\u00182\u0006\u0010?\u001a\u00020\b2\u0006\u0010@\u001a\u00020\u001d2\u0006\u0010A\u001a\u00020\u00142\f\u00109\u001a\b\u0012\u0004\u0012\u00020\u00140:H\u0016J&\u0010=\u001a\u00020\u00052\u0006\u0010>\u001a\u00020\u00182\u0006\u0010?\u001a\u00020\b2\u0006\u0010@\u001a\u00020\u001d2\u0006\u0010A\u001a\u00020\u0014J\u0018\u0010B\u001a\u00020\u00052\u0006\u0010<\u001a\u00020\u001a2\u0006\u00108\u001a\u00020\u0012H\u0002J:\u0010C\u001a\u0004\u0018\u00010\u00102\u0006\u0010D\u001a\u00020\u00042\u0006\u0010\u000b\u001a\u00020\b2\u0006\u0010\f\u001a\u00020\b2\u0006\u0010E\u001a\u00020\u00182\u0006\u00108\u001a\u00020\u00122\u0006\u0010F\u001a\u00020\u0014H\u0002J\u0018\u0010G\u001a\u00020\u00142\u0006\u0010H\u001a\u00020\u00102\u0006\u00108\u001a\u00020\u0012H\u0002J6\u0010I\u001a\u00020\u00142\u0006\u0010J\u001a\u00020\u00182\u0006\u0010?\u001a\u00020\b2\u0006\u0010@\u001a\u00020\u001d2\u0006\u0010K\u001a\u00020\b2\f\u00109\u001a\b\u0012\u0004\u0012\u00020\u00140:H\u0002J\b\u0010L\u001a\u00020\u0005H\u0002J\b\u0010M\u001a\u00020\u0005H\u0016J\b\u0010N\u001a\u00020\u0005H\u0002J\b\u0010O\u001a\u00020\u0005H\u0002J\b\u0010P\u001a\u00020\u0005H\u0002J\u0010\u0010Q\u001a\u00020\u00052\u0006\u0010H\u001a\u00020\u0010H\u0002J\b\u0010R\u001a\u00020\u0005H\u0002J\n\u0010S\u001a\u0004\u0018\u00010+H\u0002J\b\u0010T\u001a\u00020\u001dH\u0002J\u0012\u0010U\u001a\u00020\u00052\b\u0010V\u001a\u0004\u0018\u00010\u0010H\u0002J\u0018\u0010W\u001a\u00020\u00052\u0006\u0010X\u001a\u00020/2\u0006\u0010Y\u001a\u00020\u001dH\u0002J(\u0010Z\u001a\u00020\b2\u0006\u0010[\u001a\u00020\\2\u0006\u0010]\u001a\u00020\u00042\u0006\u0010^\u001a\u00020\u00042\u0006\u0010_\u001a\u00020\u0004H\u0002J\b\u0010`\u001a\u00020\u0005H\u0016J\b\u0010a\u001a\u00020\u0005H\u0016J\b\u0010b\u001a\u00020\u0005H\u0002R\u001a\u0010\u0002\u001a\u000e\u0012\u0004\u0012\u00020\u0004\u0012\u0004\u0012\u00020\u00050\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R>\u0010\u0006\u001a2\u0012\u0013\u0012\u00110\b¢\u0006\f\b\t\u0012\b\b\n\u0012\u0004\b\b(\u000b\u0012\u0013\u0012\u00110\b¢\u0006\f\b\t\u0012\b\b\n\u0012\u0004\b\b(\f\u0012\u0004\u0012\u00020\u00050\u0007X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\u000f\u001a\u0004\u0018\u00010\u0010X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u0011\u001a\u0004\u0018\u00010\u0012X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0013\u001a\u00020\u0014X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0015\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0016\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u0017\u001a\u0004\u0018\u00010\u0018X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u0019\u001a\u0004\u0018\u00010\u001aX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u001b\u001a\u0004\u0018\u00010\u0018X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u001c\u001a\u00020\u001dX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u001e\u001a\u00020\u0014X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u001f\u001a\u00020\u0014X\u0082\u000e¢\u0006\u0002\n\u0000R\u001b\u0010 \u001a\u00020!8BX\u0082\u0084\u0002¢\u0006\f\n\u0004\b$\u0010%\u001a\u0004\b\"\u0010#R\u000e\u0010&\u001a\u00020'X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010(\u001a\u0004\u0018\u00010\u0010X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010)\u001a\u0004\u0018\u00010\u0010X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010*\u001a\u0004\u0018\u00010+X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010,\u001a\u00020\u0014X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010-\u001a\u00020\u0014X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010.\u001a\u0004\u0018\u00010/X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00100\u001a\u00020\u001dX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00101\u001a\u00020\u001dX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00102\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00103\u001a\u00020\u001dX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00104\u001a\u00020\u001dX\u0082\u000e¢\u0006\u0002\n\u0000¨\u0006d"}, d2 = {"Lcom/zcplay/ext/cinema/CinemaVideoDecoder;", "Lcom/zcplay/ext/cinema/CinemaVideoFrameSink;", "onLog", "Lkotlin/Function1;", "", "", "onDecodedSizeChanged", "Lkotlin/Function2;", "", "Lkotlin/ParameterName;", "name", "width", "height", "<init>", "(Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function2;)V", "codec", "Landroid/media/MediaCodec;", "outputSurface", "Landroid/view/Surface;", "activeIsH265", "", "activeWidth", "activeHeight", "activeCsd", "", "lastConfig", "Lcom/zcplay/ext/cinema/MirrorVideoConfig;", "lastKeyFrame", "lastKeyFramePtsUs", "", "awaitingKeyFrame", "firstFrameRendered", "syncBufferInfo", "Landroid/media/MediaCodec$BufferInfo;", "getSyncBufferInfo", "()Landroid/media/MediaCodec$BufferInfo;", "syncBufferInfo$delegate", "Lkotlin/Lazy;", "outputLock", "Ljava/lang/Object;", "activeCodec", "dequeuingCodec", "outputFailure", "", "outputThreadRunning", "outputSurfaceSwitching", "outputThread", "Ljava/lang/Thread;", "lastQueuedNanos", "renderedFrameCount", "consecutiveRecoveries", "lastRecoveryRenderedCount", "nextAllowedReconfigureNs", "hasCachedKeyFrameForTest", "hasCachedKeyFrameForTest$ext_airplay_cinema", "attachSurface", "surface", "shouldAbort", "Lkotlin/Function0;", "onConfig", "config", "onFrame", "annexB", "length", "ptsUs", "isKeyFrame", "configureLocked", "tryCreateAndStart", "mime", "csdAnnexB", "tuned", "switchOutputSurfaceLocked", "mc", "queueBufferLocked", "data", "flags", "handleRecoverableCodecFailure", "invalidateChain", "ensureOutputThreadLocked", "stopOutputThread", "runOutputLoop", "drainOutputSyncLocked", "notifyFrameQueued", "currentOutputFailure", "renderedFrames", "awaitNotDequeuingLocked", "target", "joinUninterruptibly", "thread", "timeoutMs", "resolveDecodedDimension", "fmt", "Landroid/media/MediaFormat;", "cropStartKey", "cropEndKey", "fallbackKey", "stopSession", "close", "releaseCodecOnly", "Companion", AirPlayCinemaExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class CinemaVideoDecoder implements CinemaVideoFrameSink {
     private static final Companion Companion = new Companion(null);
@@ -82,25 +81,20 @@ public final class CinemaVideoDecoder implements CinemaVideoFrameSink {
     private boolean outputThreadRunning;
     private long renderedFrameCount;
 
-    /* JADX INFO: renamed from: syncBufferInfo$delegate, reason: from kotlin metadata */
     private final Lazy syncBufferInfo;
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean attachSurface$lambda$2() {
         return false;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean onConfig$lambda$3() {
         return false;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean onFrame$lambda$4() {
         return false;
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
     public CinemaVideoDecoder(Function1<? super String, Unit> function1, Function2<? super Integer, ? super Integer, Unit> function2) {
         Intrinsics.checkNotNullParameter(function1, "onLog");
         Intrinsics.checkNotNullParameter(function2, "onDecodedSizeChanged");
@@ -123,7 +117,6 @@ public final class CinemaVideoDecoder implements CinemaVideoFrameSink {
         } : function2);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit _init_$lambda$0(int i, int i2) {
         return Unit.INSTANCE;
     }
@@ -132,7 +125,6 @@ public final class CinemaVideoDecoder implements CinemaVideoFrameSink {
         return (MediaCodec.BufferInfo) this.syncBufferInfo.getValue();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final MediaCodec.BufferInfo syncBufferInfo_delegate$lambda$1() {
         return new MediaCodec.BufferInfo();
     }
@@ -141,7 +133,6 @@ public final class CinemaVideoDecoder implements CinemaVideoFrameSink {
         return this.lastKeyFrame != null;
     }
 
-    /* JADX WARN: Code duplicated, block: B:39:0x0077  */
     @Override // com.zcplay.ext.cinema.CinemaVideoFrameSink
     public synchronized void attachSurface(Surface surface, Function0<Boolean> shouldAbort) throws Throwable {
         Throwable th;
@@ -200,7 +191,6 @@ public final class CinemaVideoDecoder implements CinemaVideoFrameSink {
         });
     }
 
-    /* JADX WARN: Code duplicated, block: B:17:0x0042  */
     @Override // com.zcplay.ext.cinema.CinemaVideoFrameSink
     public synchronized void onConfig(MirrorVideoConfig config, Function0<Boolean> shouldAbort) throws Throwable {
         Throwable th;
@@ -530,13 +520,11 @@ public final class CinemaVideoDecoder implements CinemaVideoFrameSink {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean queueBufferLocked$lambda$18$lambda$13(Function0 function0, CinemaVideoDecoder cinemaVideoDecoder, MediaCodec mediaCodec) {
         Surface surface;
         return !((Boolean) function0.invoke()).booleanValue() && cinemaVideoDecoder.codec == mediaCodec && (surface = cinemaVideoDecoder.outputSurface) != null && surface.isValid() && cinemaVideoDecoder.fpActiveOutFailure() == null;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit queueBufferLocked$lambda$18$lambda$14(boolean z, CinemaVideoDecoder cinemaVideoDecoder, MediaCodec mediaCodec) {
         if (!z) {
             cinemaVideoDecoder.fpDrainOutReconcileLocked(mediaCodec);
@@ -544,7 +532,6 @@ public final class CinemaVideoDecoder implements CinemaVideoFrameSink {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final int queueBufferLocked$lambda$18$lambda$15(MediaCodec mediaCodec) {
         return mediaCodec.dequeueInputBuffer(10000L);
     }
@@ -619,7 +606,6 @@ public final class CinemaVideoDecoder implements CinemaVideoFrameSink {
         joinUninterruptibly(thread, 500L);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void fpRunOutLoop() {
         MediaCodec mediaCodec;
         Pair pair;
@@ -887,7 +873,6 @@ public final class CinemaVideoDecoder implements CinemaVideoFrameSink {
         }
     }
 
-    /* JADX INFO: compiled from: CinemaVideoDecoder.kt */
     @Metadata(d1 = {"\u0000\u001c\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\t\n\u0002\b\u0006\n\u0002\u0010\b\n\u0002\b\u0004\b\u0082\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003R\u000e\u0010\u0004\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0007\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\t\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\n\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u000b\u001a\u00020\fX\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\r\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u000e\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u000f\u001a\u00020\fX\u0086T¢\u0006\u0002\n\u0000¨\u0006\u0010"}, d2 = {"Lcom/zcplay/ext/cinema/CinemaVideoDecoder$Companion;", "", "<init>", "()V", "INPUT_DEQUEUE_SLICE_US", "", "INPUT_STALL_TIMEOUT_NS", "OUTPUT_DEQUEUE_TIMEOUT_US", "OUTPUT_IDLE_WAIT_MS", "OUTPUT_STILL_WAIT_MS", "OUTPUT_EXIT_WAIT_MS", "OUTPUT_BURST_MAX", "", "STILL_SCREEN_GAP_NS", "RECOVERY_COOLDOWN_NS", "MAX_CONSECUTIVE_RECOVERIES_WITH_CACHED_IDR", AirPlayCinemaExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static final class Companion {
         public /* synthetic */ Companion(DefaultConstructorMarker defaultConstructorMarker) {

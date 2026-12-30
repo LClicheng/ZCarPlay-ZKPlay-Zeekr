@@ -21,7 +21,6 @@ import org.json.JSONArray;
 import org.json.JSONException;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: Results.kt */
 @Metadata(d1 = {"\u0000J\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010 \n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\t\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\u0002\n\u0002\b\u0002\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\b\n\u0000\b\u0000\u0018\u00002\u00020\u0001B\u000f\u0012\u0006\u0010\u0002\u001a\u00020\u0003¢\u0006\u0004\b\u0004\u0010\u0005J\u0016\u0010\u0006\u001a\u0010\u0012\f\u0012\n \b*\u0004\u0018\u00010\u00030\u00030\u0007H\u0002J\u0012\u0010\t\u001a\u0004\u0018\u00010\n2\u0006\u0010\u000b\u001a\u00020\u0003H\u0002J\u0010\u0010\f\u001a\u0004\u0018\u00010\n2\u0006\u0010\r\u001a\u00020\u000eJ\u0006\u0010\u000f\u001a\u00020\u0010J\u0010\u0010\u0011\u001a\u0004\u0018\u00010\n2\u0006\u0010\u0012\u001a\u00020\u0013J\u000e\u0010\u0014\u001a\u00020\u00152\u0006\u0010\u0016\u001a\u00020\u0013J\u000e\u0010\u0017\u001a\u00020\u00182\u0006\u0010\r\u001a\u00020\u000eJ\u0006\u0010\u0019\u001a\u00020\u001aR\u000e\u0010\u0002\u001a\u00020\u0003X\u0082\u0004¢\u0006\u0002\n\u0000¨\u0006\u001b"}, d2 = {"Lcom/zcplay/ext/performance/Results;", "", "dir", "Ljava/io/File;", "<init>", "(Ljava/io/File;)V", "files", "", "kotlin.jvm.PlatformType", "read", "Lorg/json/JSONObject;", "f", "get", "id", "", "index", "Lorg/json/JSONArray;", "best", "key", "", "save", "", "text", "delete", "", "clearAll", "", "ext-performance"}, k = SoundProfile.ELECTRIC, mv = {SoundProfile.V8, SoundProfile.V8, SoundProfile.FLAT6}, xi = 48)
 public final class Results {
     private final File dir;
@@ -45,7 +44,6 @@ public final class Results {
             }
         }
         return CollectionsKt.sortedWith(arrayList, new Comparator() { // from class: com.zcplay.ext.performance.Results$files$$inlined$sortedByDescending$1
-            /* JADX WARN: Multi-variable type inference failed */
             @Override // java.util.Comparator
             public final int compare(T t, T t2) {
                 return ComparisonsKt.compareValues(((File) t2).getName(), ((File) t).getName());
@@ -53,7 +51,6 @@ public final class Results {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final JSONObject read(File f) {
         Object obj;
         try {
@@ -115,7 +112,6 @@ public final class Results {
         return (JSONObject) next;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean best$lambda$6(String str, JSONObject jSONObject) {
         Intrinsics.checkNotNullParameter(jSONObject, "it");
         return Intrinsics.areEqual(jSONObject.optString("key"), str) && !jSONObject.optBoolean("slow") && jSONObject.optDouble("score") > 0.0d;

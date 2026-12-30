@@ -30,7 +30,6 @@ import org.json.JSONArray;
 import org.json.JSONException;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: CinemaSourceLibrary.kt */
 @Metadata(d1 = {"\u0000Z\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0002\b\u0002\n\u0002\u0010 \n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0010\u0002\n\u0002\b\b\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0004\b\u0000\u0018\u0000 )2\u00020\u0001:\u0001)B\u000f\u0012\u0006\u0010\u0002\u001a\u00020\u0003¢\u0006\u0004\b\u0004\u0010\u0005J\u0006\u0010\n\u001a\u00020\u000bJ&\u0010\f\u001a\u00020\r2\u0006\u0010\u000e\u001a\u00020\u000f2\b\u0010\u0010\u001a\u0004\u0018\u00010\u000f2\f\u0010\u0011\u001a\b\u0012\u0004\u0012\u00020\u00130\u0012J$\u0010\u0014\u001a\u00020\r2\u0006\u0010\u0015\u001a\u00020\u000f2\f\u0010\u0011\u001a\b\u0012\u0004\u0012\u00020\u00130\u00122\u0006\u0010\u0016\u001a\u00020\u000fJ\u0016\u0010\u0017\u001a\u00020\u00182\u0006\u0010\u0015\u001a\u00020\u000f2\u0006\u0010\u000e\u001a\u00020\u000fJ\u000e\u0010\u0019\u001a\u00020\u00182\u0006\u0010\u0015\u001a\u00020\u000fJ\u000e\u0010\u001a\u001a\u00020\u00182\u0006\u0010\u001b\u001a\u00020\u0013J\b\u0010\u001c\u001a\u00020\u000bH\u0002J\u0010\u0010\u001d\u001a\u00020\u00182\u0006\u0010\u001e\u001a\u00020\u000bH\u0002J\u0010\u0010\u001f\u001a\u00020\u00132\u0006\u0010 \u001a\u00020!H\u0002J\u0010\u0010\"\u001a\u00020!2\u0006\u0010\u001b\u001a\u00020\u0013H\u0002J,\u0010#\u001a\b\u0012\u0004\u0012\u0002H$0\u0012\"\u0004\b\u0000\u0010$*\u00020%2\u0012\u0010\u001c\u001a\u000e\u0012\u0004\u0012\u00020!\u0012\u0004\u0012\u0002H$0&H\u0002J,\u0010'\u001a\u00020%\"\u0004\b\u0000\u0010$*\b\u0012\u0004\u0012\u0002H$0\u00122\u0012\u0010(\u001a\u000e\u0012\u0004\u0012\u0002H$\u0012\u0004\u0012\u00020!0&H\u0002R\u000e\u0010\u0006\u001a\u00020\u0007X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\tX\u0082\u0004¢\u0006\u0002\n\u0000¨\u0006*"}, d2 = {"Lcom/zcplay/ext/cinema/CinemaSourceLibrary;", "", "context", "Landroid/content/Context;", "<init>", "(Landroid/content/Context;)V", "target", "Ljava/io/File;", "file", "Landroid/util/AtomicFile;", "snapshot", "Lcom/zcplay/ext/cinema/CinemaSourceSnapshot;", "import", "Lcom/zcplay/ext/cinema/CinemaSource;", "name", "", "remoteUrl", "channels", "", "Lcom/zcplay/ext/cinema/CinemaChannel;", "refresh", "id", "address", "rename", "", "remove", "toggleFavorite", "channel", "read", "save", "state", "decodeChannel", "obj", "Lorg/json/JSONObject;", "encodeChannel", "decode", "T", "Lorg/json/JSONArray;", "Lkotlin/Function1;", "encode", "write", "Companion", AirPlayCinemaExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class CinemaSourceLibrary {
     private static final Object lock = new Object();
@@ -52,7 +51,6 @@ public final class CinemaSourceLibrary {
         return cinemaSourceSnapshot;
     }
 
-    /* JADX INFO: renamed from: import, reason: not valid java name */
     public final CinemaSource m102import(String name, String remoteUrl, List<CinemaChannel> channels) {
         Object next;
         CinemaSource cinemaSource;
@@ -216,7 +214,6 @@ public final class CinemaSourceLibrary {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final CinemaSource read$lambda$19(CinemaSourceLibrary cinemaSourceLibrary, JSONObject jSONObject) throws JSONException {
         Intrinsics.checkNotNullParameter(jSONObject, "obj");
         String string = jSONObject.getString("id");
@@ -232,8 +229,6 @@ public final class CinemaSourceLibrary {
         return new CinemaSource(string, string2, strOptString, cinemaSourceLibrary.decode(jSONArray, new CinemaSourceLibrary$read$sources$1$2(cinemaSourceLibrary)));
     }
 
-    /* JADX INFO: renamed from: com.zcplay.ext.cinema.CinemaSourceLibrary$read$1, reason: invalid class name */
-    /* JADX INFO: compiled from: CinemaSourceLibrary.kt */
     @Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
     static final /* synthetic */ class AnonymousClass1 extends FunctionReferenceImpl implements Function1<JSONObject, CinemaChannel> {
         AnonymousClass1(Object obj) {
@@ -302,7 +297,6 @@ public final class CinemaSourceLibrary {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final JSONObject save$lambda$22(CinemaSourceLibrary cinemaSourceLibrary, CinemaSource cinemaSource) throws JSONException {
         Intrinsics.checkNotNullParameter(cinemaSource, "it");
         JSONObject jSONObjectPut = new JSONObject().put("id", cinemaSource.getId()).put("name", cinemaSource.getName());
@@ -315,7 +309,6 @@ public final class CinemaSourceLibrary {
         return jSONObjectPut2;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final CinemaChannel decodeChannel(JSONObject obj) throws JSONException {
         JSONObject jSONObject = obj.getJSONObject("headers");
         Iterator<String> itKeys = jSONObject.keys();
@@ -334,7 +327,6 @@ public final class CinemaSourceLibrary {
         return new CinemaChannel(string, string2, string3, linkedHashMap);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final JSONObject encodeChannel(CinemaChannel channel) throws JSONException {
         JSONObject jSONObjectPut = new JSONObject().put("url", channel.getUrl()).put("title", channel.getTitle()).put("group", channel.getGroup()).put("headers", new JSONObject(channel.getHeaders()));
         Intrinsics.checkNotNullExpressionValue(jSONObjectPut, "put(...)");

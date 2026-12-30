@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay;
 
-/* JADX INFO: compiled from: AdbClusterRouter.kt */
 @kotlin.Metadata(d1 = {"\u00006\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\b\n\u0002\b\u0010\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0005\bÀ\u0002\u0018\u00002\u00020\u0001:\u0001#B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u000e\u0010\u0006\u001a\u00020\u00072\u0006\u0010\b\u001a\u00020\tJ\u0019\u0010\n\u001a\u0004\u0018\u00010\u000b2\u0006\u0010\f\u001a\u00020\u0005H\u0000¢\u0006\u0004\b\r\u0010\u000eJ%\u0010\u000f\u001a\u00020\u00052\u0006\u0010\u0010\u001a\u00020\u00052\u0006\u0010\u0011\u001a\u00020\u000b2\u0006\u0010\u0012\u001a\u00020\u0005H\u0000¢\u0006\u0002\b\u0013J\u0015\u0010\u0014\u001a\u00020\u00072\u0006\u0010\u0015\u001a\u00020\u0005H\u0000¢\u0006\u0002\b\u0016J)\u0010\u0017\u001a\u0004\u0018\u00010\u000b2\u0006\u0010\f\u001a\u00020\u00052\u0006\u0010\u0010\u001a\u00020\u00052\u0006\u0010\u0018\u001a\u00020\u000bH\u0000¢\u0006\u0004\b\u0019\u0010\u001aJ4\u0010\u001b\u001a\u00020\u001c2\u0006\u0010\b\u001a\u00020\t2\u0006\u0010\u0012\u001a\u00020\u00052\b\b\u0002\u0010\u001d\u001a\u00020\u00072\u0012\u0010\u001e\u001a\u000e\u0012\u0004\u0012\u00020\u000b\u0012\u0004\u0012\u00020\u00070\u001fJ\u001d\u0010 \u001a\u0004\u0018\u00010\u000b2\u0006\u0010\b\u001a\u00020\t2\u0006\u0010\u0018\u001a\u00020\u000b¢\u0006\u0002\u0010!J\u000e\u0010\"\u001a\u00020\u00052\u0006\u0010\b\u001a\u00020\tR\u000e\u0010\u0004\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000¨\u0006$"}, d2 = {"Lcom/shilapi/xcertplay/AdbClusterRouter;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "REPORT", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "enabled", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "context", "Landroid/content/Context;", com.shilapi.xcertplay.MapEmbedService.KEY_DISPLAY_ID, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "dump", "displayId$common", "(Ljava/lang/String;)Ljava/lang/Integer;", "launchCommand", "pkg", "display", "token", "launchCommand$common", "accepted", "output", "accepted$common", "activityDisplay", "task", "activityDisplay$common", "(Ljava/lang/String;Ljava/lang/String;I)Ljava/lang/Integer;", "launch", "Lcom/shilapi/xcertplay/AdbClusterRouter$Result;", "holdStockMap", "prepare", "Lkotlin/Function1;", "verify", "(Landroid/content/Context;I)Ljava/lang/Integer;", "report", "Result", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class AdbClusterRouter {
     public static final com.shilapi.xcertplay.AdbClusterRouter INSTANCE = new com.shilapi.xcertplay.AdbClusterRouter();
@@ -9,7 +8,6 @@ public final class AdbClusterRouter {
     private AdbClusterRouter() {
     }
 
-    /* JADX INFO: compiled from: AdbClusterRouter.kt */
     @kotlin.Metadata(d1 = {"\u0000 \n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\u000e\n\u0002\b\f\n\u0002\u0010\b\n\u0002\b\u0002\b\u0086\b\u0018\u00002\u00020\u0001B\u0017\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005¢\u0006\u0004\b\u0006\u0010\u0007J\t\u0010\f\u001a\u00020\u0003HÆ\u0003J\t\u0010\r\u001a\u00020\u0005HÆ\u0003J\u001d\u0010\u000e\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u0005HÆ\u0001J\u0013\u0010\u000f\u001a\u00020\u00032\b\u0010\u0010\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010\u0011\u001a\u00020\u0012HÖ\u0001J\t\u0010\u0013\u001a\u00020\u0005HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\b\u0010\tR\u0011\u0010\u0004\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\n\u0010\u000b¨\u0006\u0014"}, d2 = {"Lcom/shilapi/xcertplay/AdbClusterRouter$Result;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "success", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "report", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(ZLjava/lang/String;)V", "getSuccess", "()Z", "getReport", "()Ljava/lang/String;", "component1", "component2", "copy", "equals", "other", "hashCode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "toString", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final /* data */ class Result {
         private final java.lang.String report;
@@ -25,12 +23,10 @@ public final class AdbClusterRouter {
             return result.copy(z, str);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final boolean getSuccess() {
             return this.success;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final java.lang.String getReport() {
             return this.report;
         }
@@ -76,7 +72,8 @@ public final class AdbClusterRouter {
 
     public final boolean enabled(android.content.Context context) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(context, "context");
-        return com.shilapi.xcertplay.AirPlayPersistence.INSTANCE.fpPullDbgDashEnabled(context) && context.getSharedPreferences("zcplay_cluster", 0).getInt("display_id", -1) > 0;
+        // v1.0.10: 全局禁用 ADB 仪表路由
+        return false;
     }
 
     public final java.lang.Integer displayId$common(java.lang.String dump) {
@@ -92,7 +89,6 @@ public final class AdbClusterRouter {
         }))));
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean displayId$lambda$0(java.lang.String str) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, "line");
         java.lang.String str2 = str;
@@ -107,7 +103,6 @@ public final class AdbClusterRouter {
         return false;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final java.lang.Integer displayId$lambda$2(java.lang.String str) {
         java.util.List groupValues;
         java.lang.String str2;

@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.transport;
 
-/* JADX INFO: compiled from: IphoneUsbHost.kt */
 @kotlin.Metadata(d1 = {"\u0000\u009e\u0001\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u0002\n\u0002\b\u0005\n\u0002\u0010 \n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\b\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\n\u0018\u0000 F2\u00020\u0001:\u0005BCDEFB?\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\u0006\u0010\u0006\u001a\u00020\u0007\u0012\b\b\u0002\u0010\b\u001a\u00020\t\u0012\u0014\b\u0002\u0010\n\u001a\u000e\u0012\u0004\u0012\u00020\t\u0012\u0004\u0012\u00020\f0\u000b¢\u0006\u0004\b\r\u0010\u000eJ\f\u0010\u0011\u001a\b\u0012\u0004\u0012\u00020\u00130\u0012J\f\u0010\u0014\u001a\b\u0012\u0004\u0012\u00020\t0\u0012J\u0006\u0010\u0015\u001a\u00020\u0016J\u0018\u0010\u0017\u001a\u00020\u00182\u0006\u0010\u0019\u001a\u00020\u00132\b\b\u0002\u0010\u001a\u001a\u00020\u0016J\u0010\u0010\u001b\u001a\u0004\u0018\u00010\u001c2\u0006\u0010\u001d\u001a\u00020\u001eJ\u0010\u0010\u001f\u001a\u0004\u0018\u00010\u00132\u0006\u0010\u001d\u001a\u00020\u001eJ\u001a\u0010 \u001a\u00020!2\u0012\u0010\"\u001a\u000e\u0012\u0004\u0012\u00020\u001c\u0012\u0004\u0012\u00020\f0\u000bJ\u001a\u0010#\u001a\u00020!2\u0012\u0010$\u001a\u000e\u0012\u0004\u0012\u00020\u0013\u0012\u0004\u0012\u00020\f0\u000bJ*\u0010%\u001a\u00020\f2\u0006\u0010\u0019\u001a\u00020\u00132\u0006\u0010&\u001a\u00020'2\u0012\u0010(\u001a\u000e\u0012\u0004\u0012\u00020)\u0012\u0004\u0012\u00020\f0\u000bJ*\u0010*\u001a\u00020\f2\u0006\u0010\u0019\u001a\u00020\u00132\u0006\u0010&\u001a\u00020'2\u0012\u0010(\u001a\u000e\u0012\u0004\u0012\u00020+\u0012\u0004\u0012\u00020\f0\u000bJ$\u0010,\u001a\u00020)2\u0006\u0010\u0019\u001a\u00020\u00132\u0012\u0010-\u001a\u000e\u0012\u0004\u0012\u00020.\u0012\u0004\u0012\u00020)0\u000bH\u0002J\u0010\u0010/\u001a\u0002002\u0006\u0010\u0019\u001a\u00020\u0013H\u0002J \u00101\u001a\u00020.2\u0006\u00102\u001a\u00020.2\u0006\u0010\u0019\u001a\u00020\u00132\u0006\u00103\u001a\u000204H\u0002J\u0017\u00105\u001a\u0004\u0018\u0001062\u0006\u00102\u001a\u00020.H\u0002¢\u0006\u0002\u00107J\u0010\u00108\u001a\u00020\f2\u0006\u0010\u0019\u001a\u00020\u0013H\u0002J\b\u00109\u001a\u00020:H\u0002J.\u0010;\u001a\u00020!2\u0006\u0010<\u001a\u00020=2\b\b\u0002\u0010>\u001a\u00020\u00162\u0012\u0010?\u001a\u000e\u0012\u0004\u0012\u00020\u001e\u0012\u0004\u0012\u00020\f0\u000bH\u0002J\u000e\u0010@\u001a\u0004\u0018\u00010\u0013*\u00020\u001eH\u0002J\u0018\u0010A\u001a\u00020\t2\u0006\u00102\u001a\u00020.2\u0006\u0010\u0019\u001a\u00020\u0013H\u0002R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0007X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\tX\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010\n\u001a\u000e\u0012\u0004\u0012\u00020\t\u0012\u0004\u0012\u00020\f0\u000bX\u0082\u0004¢\u0006\u0002\n\u0000R\u0016\u0010\u000f\u001a\n \u0010*\u0004\u0018\u00010\u00030\u0003X\u0082\u0004¢\u0006\u0002\n\u0000¨\u0006G"}, d2 = {"Lcom/shilapi/xcertplay/transport/IphoneUsbHost;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "context", "Landroid/content/Context;", "usbManager", "Landroid/hardware/usb/UsbManager;", "matcher", "Lcom/shilapi/xcertplay/transport/IphoneUsbMatcher;", "permissionAction", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "onDiagnostic", "Lkotlin/Function1;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Landroid/content/Context;Landroid/hardware/usb/UsbManager;Lcom/shilapi/xcertplay/transport/IphoneUsbMatcher;Ljava/lang/String;Lkotlin/jvm/functions/Function1;)V", "appContext", "kotlin.jvm.PlatformType", "discover", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Landroid/hardware/usb/UsbDevice;", "listedDevices", "listsNonHubDevice", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "requestPermission", "Lcom/shilapi/xcertplay/transport/IphoneUsbHost$PermissionRequest;", "device", "allowAdbFallback", "parsePermissionResult", "Lcom/shilapi/xcertplay/transport/IphoneUsbHost$PermissionResult;", "intent", "Landroid/content/Intent;", "parseAttachedDevice", "registerPermissionReceiver", "Ljava/io/Closeable;", "onResult", "registerAttachReceiver", "onAttached", "requestCarPlayReenumerationAsync", "executor", "Ljava/util/concurrent/Executor;", "callback", "Lcom/shilapi/xcertplay/transport/IphoneUsbHost$TransitionResult;", "openIap2UsbSessionAsync", "Lcom/shilapi/xcertplay/transport/IphoneUsbHost$Iap2SessionResult;", "runTransition", "operation", "Landroid/hardware/usb/UsbDeviceConnection;", "openIap2UsbSession", "Lcom/shilapi/xcertplay/transport/Iap2UsbSession;", "selectConfiguration", "connection", "configuration", "Landroid/hardware/usb/UsbConfiguration;", "activeConfiguration", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "(Landroid/hardware/usb/UsbDeviceConnection;)Ljava/lang/Integer;", "requireConfiguredDevice", "permissionPendingIntent", "Landroid/app/PendingIntent;", "registerReceiver", "filter", "Landroid/content/IntentFilter;", "guarded", "onReceive", "usbDevice", "modeRejectionDiagnostic", "PermissionRequest", "PermissionResult", "TransitionResult", "Iap2SessionResult", "Companion", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class IphoneUsbHost {
     private static final int CARPLAY_CONFIGURATION_INDEX = 4;
@@ -21,11 +20,9 @@ public final class IphoneUsbHost {
     private final java.lang.String permissionAction;
     private final android.hardware.usb.UsbManager usbManager;
 
-    /* JADX INFO: renamed from: Companion, reason: from kotlin metadata */
     public static final com.shilapi.xcertplay.transport.IphoneUsbHost.Companion INSTANCE = new com.shilapi.xcertplay.transport.IphoneUsbHost.Companion(null);
     private static final java.lang.Object inFlightPermissionLock = new java.lang.Object();
 
-    /* JADX WARN: Multi-variable type inference failed */
     public IphoneUsbHost(android.content.Context context, android.hardware.usb.UsbManager usbManager, com.shilapi.xcertplay.transport.IphoneUsbMatcher iphoneUsbMatcher, java.lang.String str, kotlin.jvm.functions.Function1<? super java.lang.String, kotlin.Unit> function1) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(context, "context");
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(usbManager, "usbManager");
@@ -39,7 +36,6 @@ public final class IphoneUsbHost {
         this.appContext = context.getApplicationContext();
     }
 
-    /* JADX WARN: Illegal instructions before constructor call */
     public /* synthetic */ IphoneUsbHost(android.content.Context context, android.hardware.usb.UsbManager usbManager, com.shilapi.xcertplay.transport.IphoneUsbMatcher iphoneUsbMatcher, java.lang.String str, kotlin.jvm.functions.Function1 function1, int i, kotlin.jvm.internal.DefaultConstructorMarker defaultConstructorMarker) {
         if ((i & 8) != 0) {
             str = context.getPackageName() + ".IPHONE_USB_PERMISSION";
@@ -51,20 +47,17 @@ public final class IphoneUsbHost {
         } : function1);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit _init_$lambda$0(java.lang.String str) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, com.shilapi.xcertplay.AppLocale.ITALIAN);
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: compiled from: IphoneUsbHost.kt */
     @kotlin.Metadata(d1 = {"\u0000\u001a\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\b6\u0018\u00002\u00020\u0001:\u0003\u0004\u0005\u0006B\t\b\u0004¢\u0006\u0004\b\u0002\u0010\u0003\u0082\u0001\u0003\u0007\b\t¨\u0006\n"}, d2 = {"Lcom/shilapi/xcertplay/transport/IphoneUsbHost$PermissionRequest;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "AlreadyGranted", "Requested", "AdbRequired", "Lcom/shilapi/xcertplay/transport/IphoneUsbHost$PermissionRequest$AdbRequired;", "Lcom/shilapi/xcertplay/transport/IphoneUsbHost$PermissionRequest$AlreadyGranted;", "Lcom/shilapi/xcertplay/transport/IphoneUsbHost$PermissionRequest$Requested;", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static abstract class PermissionRequest {
         public /* synthetic */ PermissionRequest(kotlin.jvm.internal.DefaultConstructorMarker defaultConstructorMarker) {
             this();
         }
 
-        /* JADX INFO: compiled from: IphoneUsbHost.kt */
         @kotlin.Metadata(d1 = {"\u0000*\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0007\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0000\b\u0086\b\u0018\u00002\u00020\u0001B\u000f\u0012\u0006\u0010\u0002\u001a\u00020\u0003¢\u0006\u0004\b\u0004\u0010\u0005J\t\u0010\b\u001a\u00020\u0003HÆ\u0003J\u0013\u0010\t\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u0003HÆ\u0001J\u0013\u0010\n\u001a\u00020\u000b2\b\u0010\f\u001a\u0004\u0018\u00010\rHÖ\u0003J\t\u0010\u000e\u001a\u00020\u000fHÖ\u0001J\t\u0010\u0010\u001a\u00020\u0011HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0006\u0010\u0007¨\u0006\u0012"}, d2 = {"Lcom/shilapi/xcertplay/transport/IphoneUsbHost$PermissionRequest$AlreadyGranted;", "Lcom/shilapi/xcertplay/transport/IphoneUsbHost$PermissionRequest;", "device", "Landroid/hardware/usb/UsbDevice;", "<init>", "(Landroid/hardware/usb/UsbDevice;)V", "getDevice", "()Landroid/hardware/usb/UsbDevice;", "component1", "copy", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "hashCode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "toString", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
         public static final /* data */ class AlreadyGranted extends com.shilapi.xcertplay.transport.IphoneUsbHost.PermissionRequest {
             private final android.hardware.usb.UsbDevice device;
@@ -76,7 +69,6 @@ public final class IphoneUsbHost {
                 return alreadyGranted.copy(usbDevice);
             }
 
-            /* JADX INFO: renamed from: component1, reason: from getter */
             public final android.hardware.usb.UsbDevice getDevice() {
                 return this.device;
             }
@@ -101,7 +93,6 @@ public final class IphoneUsbHost {
                 return "AlreadyGranted(device=" + this.device + ")";
             }
 
-            /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
             public AlreadyGranted(android.hardware.usb.UsbDevice usbDevice) {
                 super(null);
                 kotlin.jvm.internal.Intrinsics.checkNotNullParameter(usbDevice, "device");
@@ -116,7 +107,6 @@ public final class IphoneUsbHost {
         private PermissionRequest() {
         }
 
-        /* JADX INFO: compiled from: IphoneUsbHost.kt */
         @kotlin.Metadata(d1 = {"\u0000*\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0002\b\u000b\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0000\b\u0086\b\u0018\u00002\u00020\u0001B\u0019\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\b\b\u0002\u0010\u0004\u001a\u00020\u0005¢\u0006\u0004\b\u0006\u0010\u0007J\t\u0010\f\u001a\u00020\u0003HÆ\u0003J\t\u0010\r\u001a\u00020\u0005HÆ\u0003J\u001d\u0010\u000e\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u0005HÆ\u0001J\u0013\u0010\u000f\u001a\u00020\u00052\b\u0010\u0010\u001a\u0004\u0018\u00010\u0011HÖ\u0003J\t\u0010\u0012\u001a\u00020\u0013HÖ\u0001J\t\u0010\u0014\u001a\u00020\u0015HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\b\u0010\tR\u0011\u0010\u0004\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\n\u0010\u000b¨\u0006\u0016"}, d2 = {"Lcom/shilapi/xcertplay/transport/IphoneUsbHost$PermissionRequest$Requested;", "Lcom/shilapi/xcertplay/transport/IphoneUsbHost$PermissionRequest;", "device", "Landroid/hardware/usb/UsbDevice;", "afterMissingUiAdbFailure", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Landroid/hardware/usb/UsbDevice;Z)V", "getDevice", "()Landroid/hardware/usb/UsbDevice;", "getAfterMissingUiAdbFailure", "()Z", "component1", "component2", "copy", "equals", "other", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "hashCode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "toString", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
         public static final /* data */ class Requested extends com.shilapi.xcertplay.transport.IphoneUsbHost.PermissionRequest {
             private final boolean afterMissingUiAdbFailure;
@@ -132,12 +122,10 @@ public final class IphoneUsbHost {
                 return requested.copy(usbDevice, z);
             }
 
-            /* JADX INFO: renamed from: component1, reason: from getter */
             public final android.hardware.usb.UsbDevice getDevice() {
                 return this.device;
             }
 
-            /* JADX INFO: renamed from: component2, reason: from getter */
             public final boolean getAfterMissingUiAdbFailure() {
                 return this.afterMissingUiAdbFailure;
             }
@@ -178,7 +166,6 @@ public final class IphoneUsbHost {
                 return this.afterMissingUiAdbFailure;
             }
 
-            /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
             public Requested(android.hardware.usb.UsbDevice usbDevice, boolean z) {
                 super(null);
                 kotlin.jvm.internal.Intrinsics.checkNotNullParameter(usbDevice, "device");
@@ -187,7 +174,6 @@ public final class IphoneUsbHost {
             }
         }
 
-        /* JADX INFO: compiled from: IphoneUsbHost.kt */
         @kotlin.Metadata(d1 = {"\u0000*\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0007\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0000\b\u0086\b\u0018\u00002\u00020\u0001B\u000f\u0012\u0006\u0010\u0002\u001a\u00020\u0003¢\u0006\u0004\b\u0004\u0010\u0005J\t\u0010\b\u001a\u00020\u0003HÆ\u0003J\u0013\u0010\t\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u0003HÆ\u0001J\u0013\u0010\n\u001a\u00020\u000b2\b\u0010\f\u001a\u0004\u0018\u00010\rHÖ\u0003J\t\u0010\u000e\u001a\u00020\u000fHÖ\u0001J\t\u0010\u0010\u001a\u00020\u0011HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0006\u0010\u0007¨\u0006\u0012"}, d2 = {"Lcom/shilapi/xcertplay/transport/IphoneUsbHost$PermissionRequest$AdbRequired;", "Lcom/shilapi/xcertplay/transport/IphoneUsbHost$PermissionRequest;", "device", "Landroid/hardware/usb/UsbDevice;", "<init>", "(Landroid/hardware/usb/UsbDevice;)V", "getDevice", "()Landroid/hardware/usb/UsbDevice;", "component1", "copy", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "hashCode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "toString", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
         public static final /* data */ class AdbRequired extends com.shilapi.xcertplay.transport.IphoneUsbHost.PermissionRequest {
             private final android.hardware.usb.UsbDevice device;
@@ -199,7 +185,6 @@ public final class IphoneUsbHost {
                 return adbRequired.copy(usbDevice);
             }
 
-            /* JADX INFO: renamed from: component1, reason: from getter */
             public final android.hardware.usb.UsbDevice getDevice() {
                 return this.device;
             }
@@ -224,7 +209,6 @@ public final class IphoneUsbHost {
                 return "AdbRequired(device=" + this.device + ")";
             }
 
-            /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
             public AdbRequired(android.hardware.usb.UsbDevice usbDevice) {
                 super(null);
                 kotlin.jvm.internal.Intrinsics.checkNotNullParameter(usbDevice, "device");
@@ -237,14 +221,12 @@ public final class IphoneUsbHost {
         }
     }
 
-    /* JADX INFO: compiled from: IphoneUsbHost.kt */
     @kotlin.Metadata(d1 = {"\u0000\u0016\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\b6\u0018\u00002\u00020\u0001:\u0002\u0004\u0005B\t\b\u0004¢\u0006\u0004\b\u0002\u0010\u0003\u0082\u0001\u0002\u0006\u0007¨\u0006\b"}, d2 = {"Lcom/shilapi/xcertplay/transport/IphoneUsbHost$PermissionResult;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "Granted", "Denied", "Lcom/shilapi/xcertplay/transport/IphoneUsbHost$PermissionResult$Denied;", "Lcom/shilapi/xcertplay/transport/IphoneUsbHost$PermissionResult$Granted;", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static abstract class PermissionResult {
         public /* synthetic */ PermissionResult(kotlin.jvm.internal.DefaultConstructorMarker defaultConstructorMarker) {
             this();
         }
 
-        /* JADX INFO: compiled from: IphoneUsbHost.kt */
         @kotlin.Metadata(d1 = {"\u0000*\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0007\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0000\b\u0086\b\u0018\u00002\u00020\u0001B\u000f\u0012\u0006\u0010\u0002\u001a\u00020\u0003¢\u0006\u0004\b\u0004\u0010\u0005J\t\u0010\b\u001a\u00020\u0003HÆ\u0003J\u0013\u0010\t\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u0003HÆ\u0001J\u0013\u0010\n\u001a\u00020\u000b2\b\u0010\f\u001a\u0004\u0018\u00010\rHÖ\u0003J\t\u0010\u000e\u001a\u00020\u000fHÖ\u0001J\t\u0010\u0010\u001a\u00020\u0011HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0006\u0010\u0007¨\u0006\u0012"}, d2 = {"Lcom/shilapi/xcertplay/transport/IphoneUsbHost$PermissionResult$Granted;", "Lcom/shilapi/xcertplay/transport/IphoneUsbHost$PermissionResult;", "device", "Landroid/hardware/usb/UsbDevice;", "<init>", "(Landroid/hardware/usb/UsbDevice;)V", "getDevice", "()Landroid/hardware/usb/UsbDevice;", "component1", "copy", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "hashCode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "toString", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
         public static final /* data */ class Granted extends com.shilapi.xcertplay.transport.IphoneUsbHost.PermissionResult {
             private final android.hardware.usb.UsbDevice device;
@@ -256,7 +238,6 @@ public final class IphoneUsbHost {
                 return granted.copy(usbDevice);
             }
 
-            /* JADX INFO: renamed from: component1, reason: from getter */
             public final android.hardware.usb.UsbDevice getDevice() {
                 return this.device;
             }
@@ -281,7 +262,6 @@ public final class IphoneUsbHost {
                 return "Granted(device=" + this.device + ")";
             }
 
-            /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
             public Granted(android.hardware.usb.UsbDevice usbDevice) {
                 super(null);
                 kotlin.jvm.internal.Intrinsics.checkNotNullParameter(usbDevice, "device");
@@ -296,7 +276,6 @@ public final class IphoneUsbHost {
         private PermissionResult() {
         }
 
-        /* JADX INFO: compiled from: IphoneUsbHost.kt */
         @kotlin.Metadata(d1 = {"\u0000*\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0007\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0000\b\u0086\b\u0018\u00002\u00020\u0001B\u000f\u0012\u0006\u0010\u0002\u001a\u00020\u0003¢\u0006\u0004\b\u0004\u0010\u0005J\t\u0010\b\u001a\u00020\u0003HÆ\u0003J\u0013\u0010\t\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u0003HÆ\u0001J\u0013\u0010\n\u001a\u00020\u000b2\b\u0010\f\u001a\u0004\u0018\u00010\rHÖ\u0003J\t\u0010\u000e\u001a\u00020\u000fHÖ\u0001J\t\u0010\u0010\u001a\u00020\u0011HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0006\u0010\u0007¨\u0006\u0012"}, d2 = {"Lcom/shilapi/xcertplay/transport/IphoneUsbHost$PermissionResult$Denied;", "Lcom/shilapi/xcertplay/transport/IphoneUsbHost$PermissionResult;", "device", "Landroid/hardware/usb/UsbDevice;", "<init>", "(Landroid/hardware/usb/UsbDevice;)V", "getDevice", "()Landroid/hardware/usb/UsbDevice;", "component1", "copy", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "hashCode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "toString", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
         public static final /* data */ class Denied extends com.shilapi.xcertplay.transport.IphoneUsbHost.PermissionResult {
             private final android.hardware.usb.UsbDevice device;
@@ -308,7 +287,6 @@ public final class IphoneUsbHost {
                 return denied.copy(usbDevice);
             }
 
-            /* JADX INFO: renamed from: component1, reason: from getter */
             public final android.hardware.usb.UsbDevice getDevice() {
                 return this.device;
             }
@@ -333,7 +311,6 @@ public final class IphoneUsbHost {
                 return "Denied(device=" + this.device + ")";
             }
 
-            /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
             public Denied(android.hardware.usb.UsbDevice usbDevice) {
                 super(null);
                 kotlin.jvm.internal.Intrinsics.checkNotNullParameter(usbDevice, "device");
@@ -346,7 +323,6 @@ public final class IphoneUsbHost {
         }
     }
 
-    /* JADX INFO: compiled from: IphoneUsbHost.kt */
     @kotlin.Metadata(d1 = {"\u0000\u0016\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\b6\u0018\u00002\u00020\u0001:\u0002\u0004\u0005B\t\b\u0004¢\u0006\u0004\b\u0002\u0010\u0003\u0082\u0001\u0002\u0006\u0007¨\u0006\b"}, d2 = {"Lcom/shilapi/xcertplay/transport/IphoneUsbHost$TransitionResult;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "ReenumerationRequested", "Failed", "Lcom/shilapi/xcertplay/transport/IphoneUsbHost$TransitionResult$Failed;", "Lcom/shilapi/xcertplay/transport/IphoneUsbHost$TransitionResult$ReenumerationRequested;", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static abstract class TransitionResult {
         public /* synthetic */ TransitionResult(kotlin.jvm.internal.DefaultConstructorMarker defaultConstructorMarker) {
@@ -356,7 +332,6 @@ public final class IphoneUsbHost {
         private TransitionResult() {
         }
 
-        /* JADX INFO: compiled from: IphoneUsbHost.kt */
         @kotlin.Metadata(d1 = {"\u0000$\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0000\bÆ\n\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0013\u0010\u0004\u001a\u00020\u00052\b\u0010\u0006\u001a\u0004\u0018\u00010\u0007HÖ\u0003J\t\u0010\b\u001a\u00020\tHÖ\u0001J\t\u0010\n\u001a\u00020\u000bHÖ\u0001¨\u0006\f"}, d2 = {"Lcom/shilapi/xcertplay/transport/IphoneUsbHost$TransitionResult$ReenumerationRequested;", "Lcom/shilapi/xcertplay/transport/IphoneUsbHost$TransitionResult;", "<init>", "()V", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "hashCode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "toString", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
         public static final /* data */ class ReenumerationRequested extends com.shilapi.xcertplay.transport.IphoneUsbHost.TransitionResult {
             public static final com.shilapi.xcertplay.transport.IphoneUsbHost.TransitionResult.ReenumerationRequested INSTANCE = new com.shilapi.xcertplay.transport.IphoneUsbHost.TransitionResult.ReenumerationRequested();
@@ -384,7 +359,6 @@ public final class IphoneUsbHost {
             }
         }
 
-        /* JADX INFO: compiled from: IphoneUsbHost.kt */
         @kotlin.Metadata(d1 = {"\u0000*\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0007\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0000\b\u0086\b\u0018\u00002\u00020\u0001B\u000f\u0012\u0006\u0010\u0002\u001a\u00020\u0003¢\u0006\u0004\b\u0004\u0010\u0005J\t\u0010\b\u001a\u00020\u0003HÆ\u0003J\u0013\u0010\t\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u0003HÆ\u0001J\u0013\u0010\n\u001a\u00020\u000b2\b\u0010\f\u001a\u0004\u0018\u00010\rHÖ\u0003J\t\u0010\u000e\u001a\u00020\u000fHÖ\u0001J\t\u0010\u0010\u001a\u00020\u0011HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0006\u0010\u0007¨\u0006\u0012"}, d2 = {"Lcom/shilapi/xcertplay/transport/IphoneUsbHost$TransitionResult$Failed;", "Lcom/shilapi/xcertplay/transport/IphoneUsbHost$TransitionResult;", com.shilapi.xcertplay.MapEmbedService.KEY_ERROR, "Lcom/shilapi/xcertplay/transport/IphoneUsbException;", "<init>", "(Lcom/shilapi/xcertplay/transport/IphoneUsbException;)V", "getError", "()Lcom/shilapi/xcertplay/transport/IphoneUsbException;", "component1", "copy", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "hashCode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "toString", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
         public static final /* data */ class Failed extends com.shilapi.xcertplay.transport.IphoneUsbHost.TransitionResult {
             private final com.shilapi.xcertplay.transport.IphoneUsbException error;
@@ -396,7 +370,6 @@ public final class IphoneUsbHost {
                 return failed.copy(iphoneUsbException);
             }
 
-            /* JADX INFO: renamed from: component1, reason: from getter */
             public final com.shilapi.xcertplay.transport.IphoneUsbException getError() {
                 return this.error;
             }
@@ -421,7 +394,6 @@ public final class IphoneUsbHost {
                 return "Failed(error=" + this.error + ")";
             }
 
-            /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
             public Failed(com.shilapi.xcertplay.transport.IphoneUsbException iphoneUsbException) {
                 super(null);
                 kotlin.jvm.internal.Intrinsics.checkNotNullParameter(iphoneUsbException, com.shilapi.xcertplay.MapEmbedService.KEY_ERROR);
@@ -434,14 +406,12 @@ public final class IphoneUsbHost {
         }
     }
 
-    /* JADX INFO: compiled from: IphoneUsbHost.kt */
     @kotlin.Metadata(d1 = {"\u0000\u0016\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\b6\u0018\u00002\u00020\u0001:\u0002\u0004\u0005B\t\b\u0004¢\u0006\u0004\b\u0002\u0010\u0003\u0082\u0001\u0002\u0006\u0007¨\u0006\b"}, d2 = {"Lcom/shilapi/xcertplay/transport/IphoneUsbHost$Iap2SessionResult;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "Connected", "Failed", "Lcom/shilapi/xcertplay/transport/IphoneUsbHost$Iap2SessionResult$Connected;", "Lcom/shilapi/xcertplay/transport/IphoneUsbHost$Iap2SessionResult$Failed;", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static abstract class Iap2SessionResult {
         public /* synthetic */ Iap2SessionResult(kotlin.jvm.internal.DefaultConstructorMarker defaultConstructorMarker) {
             this();
         }
 
-        /* JADX INFO: compiled from: IphoneUsbHost.kt */
         @kotlin.Metadata(d1 = {"\u0000*\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0007\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0000\b\u0086\b\u0018\u00002\u00020\u0001B\u000f\u0012\u0006\u0010\u0002\u001a\u00020\u0003¢\u0006\u0004\b\u0004\u0010\u0005J\t\u0010\b\u001a\u00020\u0003HÆ\u0003J\u0013\u0010\t\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u0003HÆ\u0001J\u0013\u0010\n\u001a\u00020\u000b2\b\u0010\f\u001a\u0004\u0018\u00010\rHÖ\u0003J\t\u0010\u000e\u001a\u00020\u000fHÖ\u0001J\t\u0010\u0010\u001a\u00020\u0011HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0006\u0010\u0007¨\u0006\u0012"}, d2 = {"Lcom/shilapi/xcertplay/transport/IphoneUsbHost$Iap2SessionResult$Connected;", "Lcom/shilapi/xcertplay/transport/IphoneUsbHost$Iap2SessionResult;", "session", "Lcom/shilapi/xcertplay/transport/Iap2UsbSession;", "<init>", "(Lcom/shilapi/xcertplay/transport/Iap2UsbSession;)V", "getSession", "()Lcom/shilapi/xcertplay/transport/Iap2UsbSession;", "component1", "copy", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "hashCode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "toString", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
         public static final /* data */ class Connected extends com.shilapi.xcertplay.transport.IphoneUsbHost.Iap2SessionResult {
             private final com.shilapi.xcertplay.transport.Iap2UsbSession session;
@@ -453,7 +423,6 @@ public final class IphoneUsbHost {
                 return connected.copy(iap2UsbSession);
             }
 
-            /* JADX INFO: renamed from: component1, reason: from getter */
             public final com.shilapi.xcertplay.transport.Iap2UsbSession getSession() {
                 return this.session;
             }
@@ -478,7 +447,6 @@ public final class IphoneUsbHost {
                 return "Connected(session=" + this.session + ")";
             }
 
-            /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
             public Connected(com.shilapi.xcertplay.transport.Iap2UsbSession iap2UsbSession) {
                 super(null);
                 kotlin.jvm.internal.Intrinsics.checkNotNullParameter(iap2UsbSession, "session");
@@ -493,7 +461,6 @@ public final class IphoneUsbHost {
         private Iap2SessionResult() {
         }
 
-        /* JADX INFO: compiled from: IphoneUsbHost.kt */
         @kotlin.Metadata(d1 = {"\u0000*\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0007\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0000\b\u0086\b\u0018\u00002\u00020\u0001B\u000f\u0012\u0006\u0010\u0002\u001a\u00020\u0003¢\u0006\u0004\b\u0004\u0010\u0005J\t\u0010\b\u001a\u00020\u0003HÆ\u0003J\u0013\u0010\t\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u0003HÆ\u0001J\u0013\u0010\n\u001a\u00020\u000b2\b\u0010\f\u001a\u0004\u0018\u00010\rHÖ\u0003J\t\u0010\u000e\u001a\u00020\u000fHÖ\u0001J\t\u0010\u0010\u001a\u00020\u0011HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0006\u0010\u0007¨\u0006\u0012"}, d2 = {"Lcom/shilapi/xcertplay/transport/IphoneUsbHost$Iap2SessionResult$Failed;", "Lcom/shilapi/xcertplay/transport/IphoneUsbHost$Iap2SessionResult;", com.shilapi.xcertplay.MapEmbedService.KEY_ERROR, "Lcom/shilapi/xcertplay/transport/IphoneUsbException;", "<init>", "(Lcom/shilapi/xcertplay/transport/IphoneUsbException;)V", "getError", "()Lcom/shilapi/xcertplay/transport/IphoneUsbException;", "component1", "copy", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "hashCode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "toString", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
         public static final /* data */ class Failed extends com.shilapi.xcertplay.transport.IphoneUsbHost.Iap2SessionResult {
             private final com.shilapi.xcertplay.transport.IphoneUsbException error;
@@ -505,7 +472,6 @@ public final class IphoneUsbHost {
                 return failed.copy(iphoneUsbException);
             }
 
-            /* JADX INFO: renamed from: component1, reason: from getter */
             public final com.shilapi.xcertplay.transport.IphoneUsbException getError() {
                 return this.error;
             }
@@ -530,7 +496,6 @@ public final class IphoneUsbHost {
                 return "Failed(error=" + this.error + ")";
             }
 
-            /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
             public Failed(com.shilapi.xcertplay.transport.IphoneUsbException iphoneUsbException) {
                 super(null);
                 kotlin.jvm.internal.Intrinsics.checkNotNullParameter(iphoneUsbException, com.shilapi.xcertplay.MapEmbedService.KEY_ERROR);
@@ -654,7 +619,6 @@ public final class IphoneUsbHost {
         return null;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit registerPermissionReceiver$lambda$6(com.shilapi.xcertplay.transport.IphoneUsbHost iphoneUsbHost, kotlin.jvm.functions.Function1 function1, android.content.Intent intent) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(intent, com.shilapi.xcertplay.AppLocale.ITALIAN);
         com.shilapi.xcertplay.transport.IphoneUsbHost.PermissionResult permissionResultFpDecodeGrantRes = iphoneUsbHost.fpDecodeGrantRes(intent);
@@ -682,7 +646,6 @@ public final class IphoneUsbHost {
         }, 2, null);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit registerAttachReceiver$lambda$7(com.shilapi.xcertplay.transport.IphoneUsbHost iphoneUsbHost, kotlin.jvm.functions.Function1 function1, android.content.Intent intent) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(intent, com.shilapi.xcertplay.AppLocale.ITALIAN);
         android.hardware.usb.UsbDevice usbDeviceFpDecodeAttachedNode = iphoneUsbHost.fpDecodeAttachedNode(intent);
@@ -704,7 +667,6 @@ public final class IphoneUsbHost {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void requestCarPlayReenumerationAsync$lambda$10(kotlin.jvm.functions.Function1 function1, final com.shilapi.xcertplay.transport.IphoneUsbHost iphoneUsbHost, final android.hardware.usb.UsbDevice usbDevice) {
         function1.invoke(iphoneUsbHost.fpOpRunTransition(usbDevice, new kotlin.jvm.functions.Function1() { // from class: com.shilapi.xcertplay.transport.IphoneUsbHost$$ExternalSyntheticLambda9
             public final java.lang.Object invoke(java.lang.Object obj) {
@@ -713,7 +675,6 @@ public final class IphoneUsbHost {
         }));
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final com.shilapi.xcertplay.transport.IphoneUsbHost.TransitionResult requestCarPlayReenumerationAsync$lambda$10$lambda$9(com.shilapi.xcertplay.transport.IphoneUsbHost iphoneUsbHost, android.hardware.usb.UsbDevice usbDevice, android.hardware.usb.UsbDeviceConnection usbDeviceConnection) throws com.shilapi.xcertplay.transport.IphoneUsbException.Protocol {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(usbDeviceConnection, "connection");
         int iControlTransfer = usbDeviceConnection.controlTransfer(192, 82, 0, 4, new byte[1], 1, 1000);
@@ -743,7 +704,6 @@ public final class IphoneUsbHost {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void openIap2UsbSessionAsync$lambda$11(com.shilapi.xcertplay.transport.IphoneUsbHost iphoneUsbHost, android.hardware.usb.UsbDevice usbDevice, kotlin.jvm.functions.Function1 function1) {
         com.shilapi.xcertplay.transport.IphoneUsbHost.Iap2SessionResult.Failed failed;
         try {
@@ -908,22 +868,18 @@ public final class IphoneUsbHost {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean selectConfiguration$lambda$16(kotlin.jvm.internal.Ref.ObjectRef objectRef, android.hardware.usb.UsbConfiguration usbConfiguration) {
         return ((android.hardware.usb.UsbDeviceConnection) objectRef.element).setConfiguration(usbConfiguration);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final java.lang.Integer selectConfiguration$lambda$17(com.shilapi.xcertplay.transport.IphoneUsbHost iphoneUsbHost, kotlin.jvm.internal.Ref.ObjectRef objectRef) {
         return iphoneUsbHost.activeConfiguration((android.hardware.usb.UsbDeviceConnection) objectRef.element);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean selectConfiguration$lambda$18(kotlin.jvm.internal.Ref.ObjectRef objectRef, java.util.Map map, int i) {
         return ((android.hardware.usb.UsbDeviceConnection) objectRef.element).claimInterface((android.hardware.usb.UsbInterface) kotlin.collections.MapsKt.getValue(map, java.lang.Integer.valueOf(i)), true);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit selectConfiguration$lambda$19(kotlin.jvm.internal.Ref.ObjectRef objectRef, com.shilapi.xcertplay.transport.IphoneUsbHost iphoneUsbHost, android.hardware.usb.UsbDevice usbDevice) throws com.shilapi.xcertplay.transport.IphoneUsbException.DeviceUnavailable {
         ((android.hardware.usb.UsbDeviceConnection) objectRef.element).close();
         android.hardware.usb.UsbDeviceConnection usbDeviceConnectionOpenDevice = iphoneUsbHost.usbManager.openDevice(usbDevice);
@@ -964,7 +920,6 @@ public final class IphoneUsbHost {
         return iphoneUsbHost.registerReceiver(intentFilter, z, function1);
     }
 
-    /* JADX WARN: Type inference failed for: r0v0, types: [com.shilapi.xcertplay.transport.IphoneUsbHost$registerReceiver$receiver$1] */
     private final java.io.Closeable registerReceiver(android.content.IntentFilter filter, boolean guarded, final kotlin.jvm.functions.Function1<? super android.content.Intent, kotlin.Unit> onReceive) {
         final ?? r0 = new android.content.BroadcastReceiver() { // from class: com.shilapi.xcertplay.transport.IphoneUsbHost$registerReceiver$receiver$1
             @Override // android.content.BroadcastReceiver
@@ -994,7 +949,6 @@ public final class IphoneUsbHost {
         };
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void registerReceiver$lambda$21(java.util.concurrent.atomic.AtomicBoolean atomicBoolean, com.shilapi.xcertplay.transport.IphoneUsbHost iphoneUsbHost, com.shilapi.xcertplay.transport.IphoneUsbHost$registerReceiver$receiver$1 iphoneUsbHost$registerReceiver$receiver$1) {
         if (atomicBoolean.compareAndSet(true, false)) {
             iphoneUsbHost.appContext.unregisterReceiver(iphoneUsbHost$registerReceiver$receiver$1);
@@ -1030,7 +984,6 @@ public final class IphoneUsbHost {
         return companion.usbModeDiagnostic$shared(iControlTransfer, bArr, version, arrayList3);
     }
 
-    /* JADX INFO: compiled from: IphoneUsbHost.kt */
     @kotlin.Metadata(d1 = {"\u0000L\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\b\n\u0002\b\t\n\u0002\u0010\t\n\u0002\b\u0002\n\u0002\u0010\u000e\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0010\u0002\n\u0002\b\u0004\n\u0002\u0010\u0012\n\u0002\b\u0002\n\u0002\u0010 \n\u0002\b\u0006\b\u0086\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0018\u0010\u0014\u001a\u00020\u00122\u0006\u0010\u0015\u001a\u00020\u00162\u0006\u0010\u0017\u001a\u00020\u0012H\u0002J\u001f\u0010\u0018\u001a\u00020\u00192\u0006\u0010\u0015\u001a\u00020\u00162\b\u0010\u0017\u001a\u0004\u0018\u00010\u0012H\u0000¢\u0006\u0002\b\u001aJ%\u0010\u001b\u001a\u00020\u001c2\n\b\u0002\u0010\u0015\u001a\u0004\u0018\u00010\u00162\n\b\u0002\u0010\u0017\u001a\u0004\u0018\u00010\u0012H\u0000¢\u0006\u0002\b\u001dJ5\u0010\u001e\u001a\u00020\u00122\u0006\u0010\u001f\u001a\u00020\u00052\u0006\u0010 \u001a\u00020!2\b\u0010\"\u001a\u0004\u0018\u00010\u00122\f\u0010#\u001a\b\u0012\u0004\u0012\u00020\u00120$H\u0000¢\u0006\u0002\b%J#\u0010&\u001a\u00020\u00192\u0006\u0010'\u001a\u00020\u00052\f\u0010(\u001a\b\u0012\u0004\u0012\u00020\u00050$H\u0000¢\u0006\u0002\b)R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0007\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\t\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\n\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u000b\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\f\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\r\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u000e\u001a\u00020\u000fX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0010\u001a\u00020\u0001X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\u0011\u001a\u0004\u0018\u00010\u0012X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0013\u001a\u00020\u000fX\u0082\u000e¢\u0006\u0002\n\u0000¨\u0006*"}, d2 = {"Lcom/shilapi/xcertplay/transport/IphoneUsbHost$Companion;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "USB_VENDOR_DEVICE_IN", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "USB_STANDARD_DEVICE_IN", "GET_CONFIGURATION_REQUEST", "GET_USB_MODE_REQUEST", "USB_MODE_RESPONSE_LENGTH", "CARPLAY_CONFIGURATION_REQUEST", "CARPLAY_CONFIGURATION_INDEX", "VENDOR_RESPONSE_LENGTH", "CONTROL_TRANSFER_TIMEOUT_MILLIS", "PERMISSION_DEDUP_NANOS", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "inFlightPermissionLock", "inFlightKey", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "inFlightAtNanos", "permissionKey", "usbManager", "Landroid/hardware/usb/UsbManager;", "deviceName", "markPermissionInFlight", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "markPermissionInFlight$shared", "clearInFlightPermission", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "clearInFlightPermission$shared", "usbModeDiagnostic", "read", "mode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "deviceVersion", "configurations", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "usbModeDiagnostic$shared", "isHub", "deviceClass", "interfaceClasses", "isHub$shared", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final class Companion {
         public /* synthetic */ Companion(kotlin.jvm.internal.DefaultConstructorMarker defaultConstructorMarker) {
@@ -1077,8 +1030,6 @@ public final class IphoneUsbHost {
             companion.clearInFlightPermission$shared(usbManager, str);
         }
 
-        /* JADX WARN: Code duplicated, block: B:14:0x001f  */
-        /* JADX WARN: Code duplicated, block: B:23:0x0049 A[Catch: all -> 0x001d, TryCatch #0 {all -> 0x001d, blocks: (B:6:0x000a, B:8:0x000f, B:11:0x0016, B:16:0x0022, B:19:0x002e, B:21:0x0034, B:24:0x0055, B:23:0x0049), top: B:29:0x000a }] */
         public final void clearInFlightPermission$shared(android.hardware.usb.UsbManager usbManager, java.lang.String deviceName) {
             java.lang.String strFpGrantTok;
             java.lang.String str;
@@ -1114,7 +1065,6 @@ public final class IphoneUsbHost {
             }
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final java.lang.CharSequence usbModeDiagnostic$lambda$2(byte b) {
             return java.lang.String.valueOf(b & 255);
         }

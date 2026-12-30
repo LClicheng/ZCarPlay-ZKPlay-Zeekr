@@ -34,7 +34,6 @@ import kotlin.math.MathKt;
 import kotlin.ranges.RangesKt;
 import kotlin.text.StringsKt;
 
-/* JADX INFO: compiled from: StreamingMirrorFloatingView.kt */
 @Metadata(d1 = {"\u0000z\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0007\n\u0000\n\u0002\u0010\b\n\u0002\b\u0004\n\u0002\u0010\u000b\n\u0002\b\n\n\u0002\u0018\u0002\n\u0002\b\r\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u0002\n\u0002\b\u000e\n\u0002\u0018\u0002\n\u0002\b\u0015\n\u0002\u0010\u000e\n\u0002\b\u001e\b\u0000\u0018\u0000 y2\u00020\u00012\u00020\u0002:\u0001yB\u0017\u0012\u0006\u0010\u0003\u001a\u00020\u0004\u0012\u0006\u0010\u0005\u001a\u00020\u0006¢\u0006\u0004\b\u0007\u0010\bJ\b\u0010\u0011\u001a\u00020\u0012H\u0002J\b\u00108\u001a\u000207H\u0014J(\u00109\u001a\u0002072\u0006\u0010:\u001a\u00020\u00142\u0006\u0010;\u001a\u00020\u00142\u0006\u0010<\u001a\u00020\u00142\u0006\u0010=\u001a\u00020\u0014H\u0014J\u001e\u0010>\u001a\u0002072\u0006\u0010\u0017\u001a\u00020\u00142\u0006\u0010?\u001a\u00020\u00192\u0006\u0010@\u001a\u00020\u0014J&\u0010>\u001a\u0002072\u0006\u0010\u0017\u001a\u00020\u00142\u0006\u0010?\u001a\u00020\u00192\u0006\u0010@\u001a\u00020\u00142\u0006\u0010A\u001a\u00020\u0014J.\u0010>\u001a\u0002072\u0006\u0010\u0017\u001a\u00020\u00142\u0006\u0010?\u001a\u00020\u00192\u0006\u0010@\u001a\u00020\u00142\u0006\u0010A\u001a\u00020\u00142\u0006\u0010B\u001a\u00020\u0014J.\u0010C\u001a\u0002072\u0006\u0010\u0013\u001a\u00020\u00142\u0006\u0010\u0015\u001a\u00020\u00142\u0006\u0010\u0016\u001a\u00020\u00142\u0006\u0010D\u001a\u00020\u00192\u0006\u0010\u001f\u001a\u00020\u0019J\u001c\u0010E\u001a\u000e\u0012\u0004\u0012\u00020\u0014\u0012\u0004\u0012\u00020\u00140F2\u0006\u0010G\u001a\u00020\u0014H\u0002J\b\u0010H\u001a\u00020\u0019H\u0002J\b\u0010I\u001a\u00020\u0019H\u0002J\u0014\u0010J\u001a\u000e\u0012\u0004\u0012\u00020\u0014\u0012\u0004\u0012\u00020\u00140FH\u0002J\u0014\u0010K\u001a\u000e\u0012\u0004\u0012\u00020\u0014\u0012\u0004\u0012\u00020\u00190FH\u0002JD\u0010L\u001a\u000e\u0012\u0004\u0012\u00020\u0014\u0012\u0004\u0012\u00020\u00140F2\u0006\u0010G\u001a\u00020\u00142\u0006\u0010M\u001a\u00020\u00192\u0006\u0010N\u001a\u00020\u00142\u0006\u0010O\u001a\u00020\u00142\u0006\u0010P\u001a\u00020\u00142\u0006\u0010Q\u001a\u00020\u0014H\u0002J\b\u0010R\u001a\u00020\u0019H\u0002J\u0006\u0010S\u001a\u00020\u0014J\u0006\u0010T\u001a\u00020\u0014J\u0006\u0010U\u001a\u000207J\u0006\u0010V\u001a\u000207J\u0006\u0010W\u001a\u00020\u0019J\u0006\u0010X\u001a\u000207J\b\u0010Y\u001a\u000207H\u0014J0\u0010Z\u001a\u00020\u00192\u0006\u0010[\u001a\u00020\\2\u0006\u0010]\u001a\u00020\u00122\u0006\u0010^\u001a\u00020\u00192\u0006\u0010_\u001a\u00020\u00142\u0006\u0010`\u001a\u00020\u0019H\u0016J\u0010\u0010a\u001a\u0002072\u0006\u0010b\u001a\u00020\u0019H\u0016J\b\u0010c\u001a\u000207H\u0016J(\u0010d\u001a\u0002072\u0006\u0010]\u001a\u00020\u00122\u0006\u0010^\u001a\u00020\u00192\u0006\u0010_\u001a\u00020\u00142\u0006\u0010`\u001a\u00020\u0019H\u0016J \u0010e\u001a\u0002072\u0006\u0010[\u001a\u00020\\2\u0006\u0010]\u001a\u00020\u00122\u0006\u0010^\u001a\u00020\u0019H\u0016J\b\u0010f\u001a\u00020\u0019H\u0016J\b\u0010g\u001a\u00020\u0019H\u0016J\b\u0010h\u001a\u000207H\u0002J0\u0010i\u001a\u0002072\u0006\u0010[\u001a\u00020\\2\u0006\u0010]\u001a\u00020\u00122\u0006\u0010^\u001a\u00020\u00192\u0006\u0010_\u001a\u00020\u00142\u0006\u0010`\u001a\u00020\u0019H\u0002J\u0010\u0010j\u001a\u0002072\u0006\u0010b\u001a\u00020\u0019H\u0002J\b\u0010k\u001a\u00020\\H\u0002J\b\u0010l\u001a\u000207H\u0002J\b\u0010m\u001a\u000207H\u0002J\u0010\u0010n\u001a\u0002072\u0006\u0010o\u001a\u00020\u0019H\u0002J(\u0010p\u001a\u0002072\u0006\u0010P\u001a\u00020\u00142\u0006\u0010Q\u001a\u00020\u00142\u0006\u0010q\u001a\u00020\u00142\u0006\u0010r\u001a\u00020\u0014H\u0002J\b\u0010s\u001a\u000207H\u0002J\u0014\u0010t\u001a\u000e\u0012\u0004\u0012\u00020\u0014\u0012\u0004\u0012\u00020\u00190FH\u0002J\b\u0010u\u001a\u000207H\u0002J\b\u0010v\u001a\u000207H\u0002J\u0010\u0010w\u001a\u00020\u00142\u0006\u0010x\u001a\u00020\u0014H\u0002R\u000e\u0010\u0003\u001a\u00020\u0004X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0005\u001a\u00020\u0006X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\t\u001a\u00020\nX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u000b\u001a\u00020\fX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\r\u001a\u00020\u000eX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u000f\u001a\u00020\u0010X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0013\u001a\u00020\u0014X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0015\u001a\u00020\u0014X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0016\u001a\u00020\u0014X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0017\u001a\u00020\u0014X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0018\u001a\u00020\u0019X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u001a\u001a\u00020\u0014X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u001b\u001a\u00020\u0014X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u001c\u001a\u00020\u0014X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u001d\u001a\u00020\u0019X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u001e\u001a\u00020\u0019X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u001f\u001a\u00020\u0019X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010 \u001a\u00020\u0019X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010!\u001a\u00020\u0019X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\"\u001a\u00020\u0019X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010#\u001a\u0004\u0018\u00010$X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010%\u001a\u00020\u0019X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010&\u001a\u00020\u0012X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010'\u001a\u00020\u0012X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010(\u001a\u00020\u0012X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010)\u001a\u00020\u0012X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010*\u001a\u00020\u0012X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010+\u001a\u00020\u0012X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010,\u001a\u00020\u0014X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010-\u001a\u00020\u0014X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010.\u001a\u00020\u0014X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010/\u001a\u00020\u0014X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00100\u001a\u00020\u0019X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00101\u001a\u000202X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u00103\u001a\u000204X\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u00105\u001a\b\u0012\u0004\u0012\u00020706X\u0082\u0004¢\u0006\u0002\n\u0000¨\u0006z"}, d2 = {"Lcom/zcplay/ext/streaming/StreamingMirrorOverlayView;", "Landroid/widget/FrameLayout;", "Lcom/shilapi/xcertplay/StreamingMirrorPresenterImpl$MainDisplayFloatingHost;", "activity", "Landroid/app/Activity;", "host", "Lcom/zcplay/plugin/sdk/PluginRuntimeHost;", "<init>", "(Landroid/app/Activity;Lcom/zcplay/plugin/sdk/PluginRuntimeHost;)V", "sp", "Landroid/content/SharedPreferences;", "prefs", "Lcom/zcplay/ext/streaming/StreamingMirrorOverlayPrefs;", "windowBoundsStore", "Lcom/zcplay/ext/streaming/MirrorWindowBoundsStore;", "uiHandler", "Landroid/os/Handler;", "currentDensity", "", "viewportWidth", "", "viewportHeight", "reservedTopPx", "dockEdgeGravity", "dockRightHandDrive", "", "dockStackOffsetPx", "dockEdgeInsetPx", "dockButtonSizePx", "hostAnchorProvided", "hostDockSlotProvided", "sessionVisible", "hostResumed", "expanded", "destroyed", "floatingWindow", "Lcom/zcplay/ext/streaming/StreamingMirrorFloatingWindowView;", "isDraggingButton", "downRawX", "downRawY", "lastRawX", "lastRawY", "dragStartRawX", "dragStartRawY", "dragStartLeftPx", "dragStartTopPx", "currentDragLeftPx", "currentDragTopPx", "movedBeforeLongPress", "longPressDragRunnable", "Ljava/lang/Runnable;", "button", "Lcom/zcplay/ext/streaming/StreamingMirrorButtonView;", "stateListener", "Lkotlin/Function0;", "", "onAttachedToWindow", "onSizeChanged", "w", "h", "oldw", "oldh", "onHostDockAnchorChanged", "rightHandDrive", "stackOffsetPx", "edgeInsetPx", "buttonSizePx", "onHostLayoutChanged", "darkMode", "resolvedButtonSizePx", "Lkotlin/Pair;", "edge", "isQuickButtonSettingEnabled", "isButtonAllowedNow", "liveOverlaySizePx", "resolveActiveDockAnchor", "computeDefaultButtonTopLeft", "rhd", "liveW", "liveH", "btnW", "btnH", "occupiesDefaultDockSlot", "floatingButtonWidthPx", "floatingButtonHeightPx", "onHostResume", "onHostPause", "onBackPressed", "onHostDestroy", "onDetachedFromWindow", "openOrUpdateMainFloatingWindow", "cameraId", "", "cropScale", "horizontalFlip", "rotationDegrees", "fillMode", "closeMainFloatingWindow", "markPaused", "releaseLocalCameraForSecondary", "updateMainFloatingTransform", "switchMainFloatingCamera", "isMainFloatingWindowShowing", "isHostReadyForMainFloating", "maybeAutoSyncMainFloating", "expandOrUpdateMainFloatingWindow", "collapseMainFloatingWindow", "resolveBestCameraId", "installButtonDragHandler", "enterButtonDragMode", "finishButtonDrag", "savePosition", "applyAbsoluteButtonPosition", "leftPx", "topPx", "syncActiveVisual", "resolveFallbackDockAnchor", "applyVisibilityAndPosition", "toggleMirror", "dp", "value", "Companion", "ext-streaming-mirror"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class StreamingMirrorOverlayView extends FrameLayout implements StreamingMirrorPresenterImpl.MainDisplayFloatingHost {
 
@@ -81,7 +80,6 @@ public final class StreamingMirrorOverlayView extends FrameLayout implements Str
     private int viewportWidth;
     private final MirrorWindowBoundsStore windowBoundsStore;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
     public StreamingMirrorOverlayView(Activity activity, PluginRuntimeHost pluginRuntimeHost) {
         super(activity);
         Intrinsics.checkNotNullParameter(activity, "activity");
@@ -138,7 +136,6 @@ public final class StreamingMirrorOverlayView extends FrameLayout implements Str
         return RangesKt.coerceAtLeast(getResources().getDisplayMetrics().density, 0.75f);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit stateListener$lambda$2(final StreamingMirrorOverlayView streamingMirrorOverlayView) {
         streamingMirrorOverlayView.uiHandler.post(new Runnable() { // from class: com.zcplay.ext.streaming.StreamingMirrorOverlayView$$ExternalSyntheticLambda4
             @Override // java.lang.Runnable
@@ -149,7 +146,6 @@ public final class StreamingMirrorOverlayView extends FrameLayout implements Str
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void stateListener$lambda$2$lambda$1(StreamingMirrorOverlayView streamingMirrorOverlayView) {
         if (streamingMirrorOverlayView.destroyed) {
             return;
@@ -172,7 +168,6 @@ public final class StreamingMirrorOverlayView extends FrameLayout implements Str
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void onAttachedToWindow$lambda$5(StreamingMirrorOverlayView streamingMirrorOverlayView) {
         if (streamingMirrorOverlayView.destroyed || !streamingMirrorOverlayView.isAttachedToWindow()) {
             return;
@@ -198,7 +193,6 @@ public final class StreamingMirrorOverlayView extends FrameLayout implements Str
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void onSizeChanged$lambda$6(StreamingMirrorOverlayView streamingMirrorOverlayView, int i, int i2) {
         if (streamingMirrorOverlayView.destroyed) {
             return;
@@ -346,8 +340,6 @@ public final class StreamingMirrorOverlayView extends FrameLayout implements Str
         return fpVerifyQuickCtrlPrefEnabled();
     }
 
-    /* JADX WARN: Code duplicated, block: B:7:0x001e A[PHI: r1
-      0x001e: PHI (r1v10 java.lang.Integer) = (r1v2 java.lang.Integer), (r1v5 java.lang.Integer) binds: [B:6:0x001c, B:12:0x0034] A[DONT_GENERATE, DONT_INLINE]] */
     private final Pair<Integer, Integer> liveOverlaySizePx() {
         int iIntValue;
         int iIntValue2;
@@ -774,13 +766,11 @@ public final class StreamingMirrorOverlayView extends FrameLayout implements Str
         applyVisibilityAndPosition();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit expandOrUpdateMainFloatingWindow$lambda$27(StreamingMirrorOverlayView streamingMirrorOverlayView) {
         streamingMirrorOverlayView.host.notifySettingsChanged();
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit expandOrUpdateMainFloatingWindow$lambda$28(StreamingMirrorOverlayView streamingMirrorOverlayView) {
         streamingMirrorOverlayView.fpCollapseMainFloatViewport(!StreamingMirrorPresenterImpl.INSTANCE.isSecondaryShowing$ext_streaming_mirror());
         return Unit.INSTANCE;
@@ -870,7 +860,6 @@ public final class StreamingMirrorOverlayView extends FrameLayout implements Str
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean installButtonDragHandler$lambda$37(StreamingMirrorOverlayView streamingMirrorOverlayView, View view, MotionEvent motionEvent) {
         int iDp;
         Integer num;
@@ -958,7 +947,6 @@ public final class StreamingMirrorOverlayView extends FrameLayout implements Str
         return true;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void enterButtonDragMode() {
         int iDp;
         int iDp2;
@@ -1075,8 +1063,6 @@ public final class StreamingMirrorOverlayView extends FrameLayout implements Str
         this.button.setActive(StreamingMirrorPresenterImpl.INSTANCE.isActiveOrStarting());
     }
 
-    /* JADX WARN: Code duplicated, block: B:23:0x0079  */
-    /* JADX WARN: Code duplicated, block: B:24:0x007b  */
     private final Pair<Integer, Boolean> resolveFallbackDockAnchor() {
         Object obj;
         Object obj2;
@@ -1281,7 +1267,6 @@ public final class StreamingMirrorOverlayView extends FrameLayout implements Str
         this.button.setVisibility(0);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void fpFlipFlip() {
         if (this.destroyed) {
             return;
@@ -1388,7 +1373,6 @@ public final class StreamingMirrorOverlayView extends FrameLayout implements Str
         return MathKt.roundToInt(value * currentDensity());
     }
 
-    /* JADX INFO: compiled from: StreamingMirrorFloatingView.kt */
     @Metadata(d1 = {"\u0000\u0018\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\b\n\u0000\n\u0002\u0010\t\n\u0000\b\u0082\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003R\u000e\u0010\u0004\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0007X\u0086T¢\u0006\u0002\n\u0000¨\u0006\b"}, d2 = {"Lcom/zcplay/ext/streaming/StreamingMirrorOverlayView$Companion;", "", "<init>", "()V", "CAMERA_REQ_CODE", "", "LONG_PRESS_DRAG_MS", "", "ext-streaming-mirror"}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static final class Companion {
         public /* synthetic */ Companion(DefaultConstructorMarker defaultConstructorMarker) {

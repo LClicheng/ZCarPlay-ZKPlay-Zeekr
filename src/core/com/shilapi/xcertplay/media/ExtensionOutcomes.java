@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.media;
 
-/* JADX INFO: compiled from: ExtensionOutcomes.kt */
 @kotlin.Metadata(d1 = {"\u0000R\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\t\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0002\b\u0006\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0002\bÀ\u0002\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0018\u0010\u000b\u001a\n \u0006*\u0004\u0018\u00010\f0\f2\u0006\u0010\r\u001a\u00020\u000eH\u0002J\u0017\u0010\u000f\u001a\u0004\u0018\u00010\u00102\u0006\u0010\u0011\u001a\u00020\u0010H\u0000¢\u0006\u0002\b\u0012J\u0015\u0010\u0013\u001a\u00020\u00102\u0006\u0010\u0014\u001a\u00020\u0010H\u0000¢\u0006\u0002\b\u0015J\u0015\u0010\u0016\u001a\u00020\u00172\u0006\u0010\u0018\u001a\u00020\u0019H\u0000¢\u0006\u0002\b\u001aJ>\u0010\u001b\u001a\u00020\u001c2\u0006\u0010\r\u001a\u00020\u000e2\u0006\u0010\u0011\u001a\u00020\u00102\u0006\u0010\u001d\u001a\u00020\u00102\b\b\u0002\u0010\u001e\u001a\u00020\u00102\u0014\b\u0002\u0010\u001f\u001a\u000e\u0012\u0004\u0012\u00020\u0019\u0012\u0004\u0012\u00020\u00170 J$\u0010!\u001a\u00020\u001c2\u0006\u0010\r\u001a\u00020\u000e2\u0014\b\u0002\u0010\u001f\u001a\u000e\u0012\u0004\u0012\u00020\u0019\u0012\u0004\u0012\u00020\u00170 R\u0016\u0010\u0004\u001a\n \u0006*\u0004\u0018\u00010\u00050\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0007\u001a\u00020\bX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\t\u001a\u00020\nX\u0082T¢\u0006\u0002\n\u0000¨\u0006\""}, d2 = {"Lcom/shilapi/xcertplay/media/ExtensionOutcomes;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "sender", "Ljava/util/concurrent/ExecutorService;", "kotlin.jvm.PlatformType", "running", "Ljava/util/concurrent/atomic/AtomicBoolean;", "maxAge", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "queue", "Landroid/content/SharedPreferences;", "c", "Landroid/content/Context;", "trace", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "url", "trace$shared", "reason", "value", "reason$shared", "submit", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "body", "Lorg/json/JSONObject;", "submit$shared", "record", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "state", com.shilapi.xcertplay.MapEmbedService.KEY_ERROR, "send", "Lkotlin/Function1;", "flush", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class ExtensionOutcomes {
     private static final long maxAge = 604800000;
@@ -19,7 +18,6 @@ public final class ExtensionOutcomes {
     private ExtensionOutcomes() {
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final java.lang.Thread sender$lambda$1(java.lang.Runnable runnable) {
         java.lang.Thread thread = new java.lang.Thread(runnable, "ZCarPlay-outcomes");
         thread.setDaemon(true);
@@ -67,7 +65,6 @@ public final class ExtensionOutcomes {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final java.lang.CharSequence trace$lambda$3$lambda$2(byte b) {
         java.lang.String str = java.lang.String.format("%02x", java.util.Arrays.copyOf(new java.lang.Object[]{java.lang.Byte.valueOf(b)}, 1));
         kotlin.jvm.internal.Intrinsics.checkNotNullExpressionValue(str, "format(...)");
@@ -108,8 +105,6 @@ public final class ExtensionOutcomes {
         return com.shilapi.xcertplay.media.ExtensionStoreClient.INSTANCE.requestJson$shared("POST", "https://offline.invalid/api/v1/extension-outcomes", body) instanceof com.shilapi.xcertplay.media.ExtensionStoreClient.Result.Ok;
     }
 
-    /* JADX INFO: renamed from: com.shilapi.xcertplay.media.ExtensionOutcomes$record$1, reason: invalid class name and case insensitive filesystem */
-    /* JADX INFO: compiled from: ExtensionOutcomes.kt */
     @kotlin.Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
     static final /* synthetic */ class C00011 extends kotlin.jvm.internal.FunctionReferenceImpl implements kotlin.jvm.functions.Function1<org.json.JSONObject, java.lang.Boolean> {
         C00011(java.lang.Object obj) {
@@ -122,7 +117,6 @@ public final class ExtensionOutcomes {
         }
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
     public static /* synthetic */ void record$default(com.shilapi.xcertplay.media.ExtensionOutcomes extensionOutcomes, android.content.Context context, java.lang.String str, java.lang.String str2, java.lang.String str3, kotlin.jvm.functions.Function1 function1, int i, java.lang.Object obj) {
         if ((i & 8) != 0) {
             str3 = com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO;
@@ -212,8 +206,6 @@ public final class ExtensionOutcomes {
         }
     }
 
-    /* JADX INFO: renamed from: com.shilapi.xcertplay.media.ExtensionOutcomes$flush$1, reason: invalid class name */
-    /* JADX INFO: compiled from: ExtensionOutcomes.kt */
     @kotlin.Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
     static final /* synthetic */ class AnonymousClass1 extends kotlin.jvm.internal.FunctionReferenceImpl implements kotlin.jvm.functions.Function1<org.json.JSONObject, java.lang.Boolean> {
         AnonymousClass1(java.lang.Object obj) {
@@ -226,7 +218,6 @@ public final class ExtensionOutcomes {
         }
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
     public static /* synthetic */ void flush$default(com.shilapi.xcertplay.media.ExtensionOutcomes extensionOutcomes, android.content.Context context, kotlin.jvm.functions.Function1 function1, int i, java.lang.Object obj) {
         if ((i & 2) != 0) {
             function1 = new com.shilapi.xcertplay.media.ExtensionOutcomes.AnonymousClass1(extensionOutcomes);
@@ -234,7 +225,6 @@ public final class ExtensionOutcomes {
         extensionOutcomes.flush(context, function1);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void flush$lambda$13$lambda$12(com.shilapi.xcertplay.media.ExtensionOutcomes extensionOutcomes, android.content.Context context, kotlin.jvm.functions.Function1 function1) {
         java.lang.Object obj;
         java.util.Map<java.lang.String, ?> all = extensionOutcomes.queue(context).getAll();

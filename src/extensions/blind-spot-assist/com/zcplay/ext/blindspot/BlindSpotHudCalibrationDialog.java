@@ -45,7 +45,6 @@ import kotlin.math.MathKt;
 import kotlin.ranges.RangesKt;
 import kotlin.text.StringsKt;
 
-/* JADX INFO: compiled from: BlindSpotHudCalibrationDialog.kt */
 @Metadata(d1 = {"\u0000À\u0001\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u0002\n\u0002\b\b\n\u0002\u0010\u000e\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0007\n\u0000\n\u0002\u0010\b\n\u0002\b\b\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0007\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010!\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0007\n\u0002\u0010 \n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\b\t\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u000b\n\u0002\u0018\u0002\n\u0002\b\t\b\u0000\u0018\u00002\u00020\u0001BE\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\u0006\u0010\u0006\u001a\u00020\u0007\u0012\b\u0010\b\u001a\u0004\u0018\u00010\t\u0012\u0006\u0010\n\u001a\u00020\u000b\u0012\u0012\u0010\f\u001a\u000e\u0012\u0004\u0012\u00020\u0000\u0012\u0004\u0012\u00020\u000e0\r¢\u0006\u0004\b\u000f\u0010\u0010J\u0018\u0010\u0016\u001a\u00020\u00172\u0006\u0010\u0018\u001a\u00020\u00172\u0006\u0010\u0019\u001a\u00020\u0017H\u0002J\u0010\u0010\u001e\u001a\u00020\u001f2\u0006\u0010 \u001a\u00020\u001fH\u0002J\"\u0010M\u001a\u00020N2\u0006\u0010O\u001a\u00020\u001f2\u0006\u0010P\u001a\u00020\u001f2\b\b\u0002\u0010Q\u001a\u00020\u001fH\u0002J\u0012\u0010R\u001a\u00020S2\b\b\u0002\u0010T\u001a\u00020\u000bH\u0002J,\u0010U\u001a\u0002062\u0006\u0010V\u001a\u00020\u00172\u0006\u0010W\u001a\u00020\u001f2\b\b\u0002\u0010X\u001a\u00020\u001f2\b\b\u0002\u0010Y\u001a\u00020\u000bH\u0002J*\u0010Z\u001a\u0002062\u0006\u0010[\u001a\u00020\u00172\b\b\u0002\u0010W\u001a\u00020\u001f2\u000e\b\u0002\u0010\\\u001a\b\u0012\u0004\u0012\u00020\u000e0]H\u0002J2\u0010^\u001a\u00020\u000e*\u00020S2\u0006\u0010_\u001a\u00020`2\b\b\u0002\u0010a\u001a\u00020\u001d2\b\b\u0002\u0010b\u001a\u00020\u001f2\b\b\u0002\u0010c\u001a\u00020\u001fH\u0002J0\u0010d\u001a\u00020\u000e*\u00020S2\u0006\u0010_\u001a\u00020`2\u0006\u0010e\u001a\u00020\u001f2\b\b\u0002\u0010b\u001a\u00020\u001f2\b\b\u0002\u0010a\u001a\u00020\u001dH\u0002J\u0018\u0010f\u001a\u00020\u000e2\u0006\u0010_\u001a\u0002062\u0006\u0010g\u001a\u00020\u000bH\u0002J\u0010\u0010h\u001a\u00020\u000e2\u0006\u0010i\u001a\u00020+H\u0002J\b\u0010j\u001a\u00020\u0017H\u0002J\b\u0010k\u001a\u00020lH\u0002J\u0006\u0010m\u001a\u00020\u000eJ\u0014\u0010n\u001a\u00020\u000e2\n\b\u0002\u0010o\u001a\u0004\u0018\u00010\u0017H\u0002J\b\u0010p\u001a\u00020\u000eH\u0002J\b\u0010q\u001a\u00020\u000eH\u0002J\b\u0010r\u001a\u00020\u000eH\u0014J\u0006\u0010s\u001a\u00020\u000eJ\b\u0010t\u001a\u00020\u000eH\u0002R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0011\u0010\u0012R\u0011\u0010\u0004\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\u0013\u0010\u0014R\u000e\u0010\u0006\u001a\u00020\u0007X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\b\u001a\u0004\u0018\u00010\tX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\n\u001a\u00020\u000bX\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010\f\u001a\u000e\u0012\u0004\u0012\u00020\u0000\u0012\u0004\u0012\u00020\u000e0\rX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0015\u001a\u00020\u000bX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u001a\u001a\u00020\u001bX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u001c\u001a\u00020\u001dX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010!\u001a\u00020\u001fX\u0082D¢\u0006\u0002\n\u0000R\u000e\u0010\"\u001a\u00020\u001fX\u0082D¢\u0006\u0002\n\u0000R\u000e\u0010#\u001a\u00020\u001fX\u0082D¢\u0006\u0002\n\u0000R\u000e\u0010$\u001a\u00020\u001fX\u0082D¢\u0006\u0002\n\u0000R\u000e\u0010%\u001a\u00020\u001fX\u0082D¢\u0006\u0002\n\u0000R\u000e\u0010&\u001a\u00020\u001fX\u0082D¢\u0006\u0002\n\u0000R\u000e\u0010'\u001a\u00020(X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010)\u001a\u00020\u000bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010*\u001a\u00020+X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010,\u001a\u00020+X\u0082\u000e¢\u0006\u0002\n\u0000R\u0014\u0010-\u001a\u00020+8BX\u0082\u0004¢\u0006\u0006\u001a\u0004\b.\u0010/R\u000e\u00100\u001a\u00020\u000bX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u00101\u001a\u00020\u000bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00102\u001a\u000203X\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u00104\u001a\b\u0012\u0004\u0012\u00020605X\u0082\u0004¢\u0006\u0002\n\u0000R\u0016\u00107\u001a\n 9*\u0004\u0018\u00010808X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010:\u001a\u0004\u0018\u00010;X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010<\u001a\u00020\u000bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010=\u001a\u00020\u000bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010>\u001a\u00020\u000bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010?\u001a\u00020\u000bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010@\u001a\u00020\u001fX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010A\u001a\u00020\u001fX\u0082\u000e¢\u0006\u0002\n\u0000R&\u0010B\u001a\r\u0012\t\u0012\u00070D¢\u0006\u0002\bE0C8BX\u0082\u0084\u0002¢\u0006\f\n\u0004\bH\u0010I\u001a\u0004\bF\u0010GR\u000e\u0010J\u001a\u00020KX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010L\u001a\u00020KX\u0082\u0004¢\u0006\u0002\n\u0000¨\u0006u"}, d2 = {"Lcom/zcplay/ext/blindspot/BlindSpotHudCalibrationDialog;", "Landroid/app/Dialog;", "activity", "Landroid/app/Activity;", "target", "Landroid/view/Display;", "plane", "Lcom/zcplay/ext/blindspot/BlindSpotHudPlane;", "host", "Lcom/zcplay/plugin/sdk/PluginRuntimeHost;", "canOverlay", "", "finished", "Lkotlin/Function1;", "", "<init>", "(Landroid/app/Activity;Landroid/view/Display;Lcom/zcplay/ext/blindspot/BlindSpotHudPlane;Lcom/zcplay/plugin/sdk/PluginRuntimeHost;ZLkotlin/jvm/functions/Function1;)V", "getActivity", "()Landroid/app/Activity;", "getTarget", "()Landroid/view/Display;", "zh", "text", "", "cn", "en", "handler", "Landroid/os/Handler;", "density", "", "dp", "", "n", "accent", "dark", "button", "muted", "darkText", "active", "tone", "Lcom/zcplay/ext/blindspot/HudTone;", "left", "leftFrame", "Lcom/zcplay/ext/blindspot/BlindSpotViewportRect;", "rightFrame", "frame", "getFrame", "()Lcom/zcplay/ext/blindspot/BlindSpotViewportRect;", "dewarp", "pip", "canvas", "Lcom/zcplay/ext/blindspot/BlindSpotHudEditorView;", "values", "", "Landroid/widget/TextView;", "pixels", "Ljava/text/NumberFormat;", "kotlin.jvm.PlatformType", "projection", "Lcom/zcplay/ext/blindspot/BlindSpotController$BlindSpotPresentation;", "closing", "completed", "live", "copying", "generation", "bufferIndex", "buffers", "", "Landroid/graphics/Bitmap;", "Lkotlin/jvm/internal/EnhancedNullability;", "getBuffers", "()Ljava/util/List;", "buffers$delegate", "Lkotlin/Lazy;", "poll", "Ljava/lang/Runnable;", "complete", "shape", "Landroid/graphics/drawable/GradientDrawable;", "fill", "radius", "stroke", "row", "Landroid/widget/LinearLayout;", "vertical", "label", "value", "size", "color", "bold", "action", "name", "click", "Lkotlin/Function0;", "slot", "view", "Landroid/view/View;", "weight", "gap", "height", "line", "h", "mark", "checked", "update", "next", "cameraId", "spec", "Lcom/zcplay/ext/blindspot/BlindSpotRenderSpec;", "startProjection", "waiting", "message", "scheduleSample", "sample", "onStop", "closeEditor", "releaseProjection", BlindSpotExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class BlindSpotHudCalibrationDialog extends Dialog {
     private final int accent;
@@ -53,7 +52,6 @@ public final class BlindSpotHudCalibrationDialog extends Dialog {
     private final Activity activity;
     private int bufferIndex;
 
-    /* JADX INFO: renamed from: buffers$delegate, reason: from kotlin metadata */
     private final Lazy buffers;
     private final int button;
     private final boolean canOverlay;
@@ -93,11 +91,6 @@ public final class BlindSpotHudCalibrationDialog extends Dialog {
         return this.target;
     }
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    /* JADX WARN: Multi-variable type inference failed */
-    /* JADX WARN: Type inference failed for: r10v0 */
-    /* JADX WARN: Type inference failed for: r10v1, types: [boolean, int] */
-    /* JADX WARN: Type inference failed for: r10v4 */
     public BlindSpotHudCalibrationDialog(Activity activity, Display display, BlindSpotHudPlane blindSpotHudPlane, PluginRuntimeHost pluginRuntimeHost, boolean z, Function1<? super BlindSpotHudCalibrationDialog, Unit> function1) {
         int i;
         final BlindSpotHudCalibrationDialog blindSpotHudCalibrationDialog;
@@ -373,7 +366,6 @@ public final class BlindSpotHudCalibrationDialog extends Dialog {
         return this.left ? this.leftFrame : this.rightFrame;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final List buffers_delegate$lambda$2() {
         ArrayList arrayList = new ArrayList(2);
         for (int i = 0; i < 2; i++) {
@@ -386,7 +378,6 @@ public final class BlindSpotHudCalibrationDialog extends Dialog {
         return (List) this.buffers.getValue();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void complete$lambda$4(BlindSpotHudCalibrationDialog blindSpotHudCalibrationDialog) {
         if (blindSpotHudCalibrationDialog.completed) {
             return;
@@ -456,7 +447,6 @@ public final class BlindSpotHudCalibrationDialog extends Dialog {
         return textView;
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
     static /* synthetic */ TextView action$default(BlindSpotHudCalibrationDialog blindSpotHudCalibrationDialog, String str, int i, Function0 function0, int i2, Object obj) {
         if ((i2 & 2) != 0) {
             i = 16;
@@ -546,7 +536,6 @@ public final class BlindSpotHudCalibrationDialog extends Dialog {
         textView.setPadding(blindSpotHudCalibrationDialog.dp(6), 0, blindSpotHudCalibrationDialog.dp(7), 0);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void _init_$lambda$18(BlindSpotHudCalibrationDialog blindSpotHudCalibrationDialog, TextView textView, View view) {
         boolean z = !blindSpotHudCalibrationDialog.pip;
         blindSpotHudCalibrationDialog.pip = z;
@@ -557,14 +546,12 @@ public final class BlindSpotHudCalibrationDialog extends Dialog {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void _init_$lambda$19(BlindSpotHudCalibrationDialog blindSpotHudCalibrationDialog, TextView textView, View view) {
         BlindSpotHudEditorView blindSpotHudEditorView = blindSpotHudCalibrationDialog.canvas;
         blindSpotHudEditorView.fpAssignGuides(!blindSpotHudEditorView.getGuides());
         _init_$toggle(blindSpotHudCalibrationDialog, textView, blindSpotHudCalibrationDialog.canvas.getGuides());
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void _init_$selectSide(BlindSpotHudCalibrationDialog blindSpotHudCalibrationDialog, TextView textView, TextView textView2, boolean z) {
         if (z == blindSpotHudCalibrationDialog.left) {
             return;
@@ -593,7 +580,6 @@ public final class BlindSpotHudCalibrationDialog extends Dialog {
         return textViewAction;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit nudge$lambda$25(BlindSpotHudCalibrationDialog blindSpotHudCalibrationDialog, HudField hudField, int i) {
         blindSpotHudCalibrationDialog.update(blindSpotHudCalibrationDialog.plane.fpOpNudge(blindSpotHudCalibrationDialog.getFrame(), blindSpotHudCalibrationDialog.left, hudField, i));
         return Unit.INSTANCE;
@@ -646,31 +632,26 @@ public final class BlindSpotHudCalibrationDialog extends Dialog {
         slot$default(blindSpotHudCalibrationDialog, linearLayout3, linearLayout4, 0.0f, i4, 0, 10, null);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit _init_$lambda$29(BlindSpotHudCalibrationDialog blindSpotHudCalibrationDialog, int i) {
         blindSpotHudCalibrationDialog.tone = HudTone.copy$default(blindSpotHudCalibrationDialog.tone, i, 0, 2, null);
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit _init_$lambda$30(BlindSpotHudCalibrationDialog blindSpotHudCalibrationDialog, int i) {
         blindSpotHudCalibrationDialog.tone = HudTone.copy$default(blindSpotHudCalibrationDialog.tone, 0, i, 1, null);
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit _init_$lambda$31(BlindSpotHudCalibrationDialog blindSpotHudCalibrationDialog) {
         blindSpotHudCalibrationDialog.update(blindSpotHudCalibrationDialog.plane.fpBaseSlice(blindSpotHudCalibrationDialog.left));
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit _init_$lambda$33(BlindSpotHudCalibrationDialog blindSpotHudCalibrationDialog) {
         blindSpotHudCalibrationDialog.dismiss();
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit _init_$lambda$34(BlindSpotHudCalibrationDialog blindSpotHudCalibrationDialog) {
         if (blindSpotHudCalibrationDialog.closing || !blindSpotHudCalibrationDialog.target.isValid()) {
             return Unit.INSTANCE;
@@ -684,7 +665,6 @@ public final class BlindSpotHudCalibrationDialog extends Dialog {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void update(BlindSpotViewportRect next) {
         boolean z = this.left;
         if (z) {
@@ -777,7 +757,6 @@ public final class BlindSpotHudCalibrationDialog extends Dialog {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit startProjection$attempt$lambda$37(BlindSpotHudCalibrationDialog blindSpotHudCalibrationDialog, Ref.ObjectRef objectRef, String str) {
         if (!blindSpotHudCalibrationDialog.closing && objectRef.element == blindSpotHudCalibrationDialog.projection && !StringsKt.isBlank(blindSpotHudCalibrationDialog.cameraId())) {
             if (str == null) {
@@ -794,7 +773,6 @@ public final class BlindSpotHudCalibrationDialog extends Dialog {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void startProjection$attempt$lambda$38(BlindSpotHudCalibrationDialog blindSpotHudCalibrationDialog, BlindSpotController.BlindSpotPresentation blindSpotPresentation, DialogInterface dialogInterface) {
         if (blindSpotHudCalibrationDialog.projection == blindSpotPresentation) {
             blindSpotHudCalibrationDialog.fpShutEditor();
@@ -831,7 +809,6 @@ public final class BlindSpotHudCalibrationDialog extends Dialog {
         this.handler.postDelayed(this.poll, 70L);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void sample() {
         BlindSpotController.BlindSpotPresentation blindSpotPresentation = this.projection;
         if (blindSpotPresentation == null || !isShowing() || !this.live || this.copying || this.closing) {
@@ -849,7 +826,6 @@ public final class BlindSpotHudCalibrationDialog extends Dialog {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit sample$lambda$40(BlindSpotHudCalibrationDialog blindSpotHudCalibrationDialog, int i, Bitmap bitmap, boolean z) {
         blindSpotHudCalibrationDialog.copying = false;
         if (!blindSpotHudCalibrationDialog.closing && i == blindSpotHudCalibrationDialog.generation && blindSpotHudCalibrationDialog.live) {
@@ -920,7 +896,6 @@ public final class BlindSpotHudCalibrationDialog extends Dialog {
         Result.box-impl(obj);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit releaseProjection$lambda$42$lambda$41(BlindSpotHudCalibrationDialog blindSpotHudCalibrationDialog) {
         blindSpotHudCalibrationDialog.handler.removeCallbacks(blindSpotHudCalibrationDialog.complete);
         blindSpotHudCalibrationDialog.complete.run();

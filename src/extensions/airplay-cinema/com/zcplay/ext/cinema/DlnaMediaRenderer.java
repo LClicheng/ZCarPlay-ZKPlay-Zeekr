@@ -60,7 +60,6 @@ import kotlin.text.Regex;
 import kotlin.text.RegexOption;
 import kotlin.text.StringsKt;
 
-/* JADX INFO: compiled from: DlnaMediaRenderer.kt */
 @Metadata(d1 = {"\u0000²\u0001\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u000b\n\u0002\u0010\u000b\n\u0002\b\b\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\b\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\f\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0010$\n\u0000\n\u0002\u0010\u0012\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\t\n\u0002\b\u0017\b\u0000\u0018\u0000 t2\u00020\u0001:\u0001tBI\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\f\u0010\u0006\u001a\b\u0012\u0004\u0012\u00020\u00050\u0007\u0012\u0006\u0010\b\u001a\u00020\t\u0012\u0006\u0010\n\u001a\u00020\u000b\u0012\u0012\u0010\f\u001a\u000e\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u000e0\r¢\u0006\u0004\b\u000f\u0010\u0010J\u0010\u0010,\u001a\u00020\u00152\u0006\u0010-\u001a\u00020\u0003H\u0002J\r\u0010.\u001a\u00020)H\u0000¢\u0006\u0002\b/J\u001e\u00100\u001a\u00020)2\u0016\b\u0002\u00101\u001a\u0010\u0012\u0004\u0012\u000203\u0012\u0004\u0012\u000204\u0018\u000102J(\u00105\u001a\u00020\u000e2\u0016\b\u0002\u00101\u001a\u0010\u0012\u0004\u0012\u000203\u0012\u0004\u0012\u000204\u0018\u0001022\b\b\u0002\u00106\u001a\u00020)J\b\u00107\u001a\u00020\u000eH\u0002J\u0018\u00108\u001a\u00020\u000e2\u0006\u00109\u001a\u0002032\u0006\u0010:\u001a\u000204H\u0002J(\u0010;\u001a\u00020\u000e2\u0006\u0010<\u001a\u00020=2\u0006\u0010>\u001a\u00020?2\u0006\u0010@\u001a\u00020\u00052\u0006\u0010A\u001a\u00020)H\u0002J\u000e\u0010E\u001a\u00020\u00052\u0006\u0010F\u001a\u00020\u0005J\u0010\u0010G\u001a\u00020\u000e2\u0006\u0010H\u001a\u00020\u0015H\u0002J\u0010\u0010I\u001a\u00020\u000e2\u0006\u0010J\u001a\u00020\u001dH\u0002JK\u0010K\u001a\u00020L2\u0006\u0010M\u001a\u00020\u00052\u0006\u0010N\u001a\u00020\u00052\u0006\u0010O\u001a\u00020\u00052\u0012\u0010P\u001a\u000e\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u00050Q2\u0006\u0010R\u001a\u00020S2\b\b\u0002\u0010T\u001a\u00020)H\u0000¢\u0006\u0002\bUJP\u0010V\u001a\u00020L2\u0012\u0010P\u001a\u000e\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u00050Q2\u0006\u0010R\u001a\u00020S2\"\u0010W\u001a\u001e\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u00050Xj\u000e\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u0005`Y2\u0006\u0010T\u001a\u00020)H\u0002J4\u0010Z\u001a\u00020L2\u0006\u0010[\u001a\u00020\\2\u0012\u0010P\u001a\u000e\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u00050Q2\u0006\u0010O\u001a\u00020\u00052\u0006\u0010]\u001a\u00020^H\u0002JF\u0010_\u001a\u00020L2\u0006\u0010`\u001a\u00020\u00052\u0006\u0010R\u001a\u00020\u00052\"\u0010a\u001a\u001e\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u00050Xj\u000e\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u0005`Y2\b\b\u0002\u0010T\u001a\u00020)H\u0002JF\u0010b\u001a\u00020L2\u0006\u0010`\u001a\u00020\u00052\u0006\u0010R\u001a\u00020\u00052\"\u0010a\u001a\u001e\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u00050Xj\u000e\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u0005`Y2\b\b\u0002\u0010T\u001a\u00020)H\u0002J>\u0010c\u001a\u00020L2\u0006\u0010`\u001a\u00020\u00052\"\u0010a\u001a\u001e\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u00050Xj\u000e\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u0005`Y2\b\b\u0002\u0010T\u001a\u00020)H\u0002J \u0010d\u001a\u00020\u00052\u0006\u0010e\u001a\u00020\u00052\u0006\u0010f\u001a\u00020\u00052\u0006\u0010g\u001a\u00020\u0005H\u0002J\u0018\u0010h\u001a\u00020\u00052\u0006\u0010i\u001a\u00020\u00032\u0006\u0010j\u001a\u00020\u0005H\u0002J\b\u0010k\u001a\u00020\u0005H\u0002J\b\u0010l\u001a\u00020\u0005H\u0002J\u001c\u0010m\u001a\u000e\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u00050Q2\u0006\u0010n\u001a\u00020\u0005H\u0002J\u0010\u0010o\u001a\u00020\u00052\u0006\u0010p\u001a\u00020\u0005H\u0002J\u0012\u0010q\u001a\u0004\u0018\u00010\u00052\u0006\u0010[\u001a\u00020\\H\u0002J\u0006\u0010r\u001a\u00020\u000eJ\u0006\u0010s\u001a\u00020\u000eR\u000e\u0010\u0002\u001a\u00020\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\u0006\u001a\b\u0012\u0004\u0012\u00020\u00050\u0007X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\tX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\n\u001a\u00020\u000bX\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010\f\u001a\u000e\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u000e0\rX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0011\u001a\u00020\u0012X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0013\u001a\u00020\u0001X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\u0014\u001a\u0004\u0018\u00010\u0015X\u0082\u000e¢\u0006\u0002\n\u0000R\u0014\u0010\u0016\u001a\b\u0012\u0004\u0012\u00020\u00180\u0017X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\u0019\u001a\u0004\u0018\u00010\u001aX\u0082\u000e¢\u0006\u0002\n\u0000R\u0014\u0010\u001b\u001a\b\u0012\u0004\u0012\u00020\u001a0\u0017X\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\u001c\u001a\b\u0012\u0004\u0012\u00020\u001d0\u0017X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u001e\u001a\u00020\u0005X\u0082\u000e¢\u0006\u0002\n\u0000R\u001e\u0010 \u001a\u00020\u00032\u0006\u0010\u001f\u001a\u00020\u0003@BX\u0086\u000e¢\u0006\b\n\u0000\u001a\u0004\b!\u0010\"R\"\u0010#\u001a\u0004\u0018\u00010\u00052\b\u0010\u001f\u001a\u0004\u0018\u00010\u0005@BX\u0086\u000e¢\u0006\b\n\u0000\u001a\u0004\b$\u0010%R\u0011\u0010&\u001a\u00020\u00038F¢\u0006\u0006\u001a\u0004\b'\u0010\"R\u0011\u0010(\u001a\u00020)8F¢\u0006\u0006\u001a\u0004\b*\u0010+R\u0014\u0010B\u001a\u00020\u0005X\u0080\u0004¢\u0006\b\n\u0000\u001a\u0004\bC\u0010%R\u000e\u0010D\u001a\u00020\u0012X\u0082\u0004¢\u0006\u0002\n\u0000¨\u0006u"}, d2 = {"Lcom/zcplay/ext/cinema/DlnaMediaRenderer;", "", "port", "", "udn", "", "deviceNameProvider", "Lkotlin/Function0;", "uploadCacheDir", "Ljava/io/File;", "listener", "Lcom/zcplay/ext/cinema/DlnaRendererListener;", "onLog", "Lkotlin/Function1;", "", "<init>", "(ILjava/lang/String;Lkotlin/jvm/functions/Function0;Ljava/io/File;Lcom/zcplay/ext/cinema/DlnaRendererListener;Lkotlin/jvm/functions/Function1;)V", "running", "Ljava/util/concurrent/atomic/AtomicBoolean;", "ssdpLock", "httpServer", "Ljava/net/ServerSocket;", "ssdpSockets", "Ljava/util/concurrent/CopyOnWriteArrayList;", "Ljava/net/MulticastSocket;", "httpThread", "Ljava/lang/Thread;", "ssdpThreads", "clientSockets", "Ljava/net/Socket;", "lastSsdpSignature", "value", "actualPort", "getActualPort", "()I", "boundIp", "getBoundIp", "()Ljava/lang/String;", "activeSsdpCount", "getActiveSsdpCount", "httpReady", "", "getHttpReady", "()Z", "listen", "bindPort", "ensureHttp", "ensureHttp$ext_airplay_cinema", "start", "preferredInterface", "Lkotlin/Pair;", "Ljava/net/NetworkInterface;", "Ljava/net/Inet4Address;", "refreshNetwork", "force", "stopSsdpLoopsLocked", "ssdpLoop", "iface", "localAddr", "sendSsdpNotify", "sock", "Ljava/net/DatagramSocket;", "group", "Ljava/net/InetAddress;", "location", "alive", "importToken", "getImportToken$ext_airplay_cinema", "importing", "webAddress", "ip", "httpAcceptLoop", "ss", "handleHttpClient", "socket", "routeHttpRequest", "Lcom/zcplay/ext/cinema/RtspHttpResponse;", "method", "cleanPath", "query", "headers", "", "body", "", "keepAlive", "routeHttpRequest$ext_airplay_cinema", "importSource", "response", "Ljava/util/LinkedHashMap;", "Lkotlin/collections/LinkedHashMap;", "handleStreamingUpload", "input", "Ljava/io/InputStream;", "contentLength", "", "handleAvTransportSoap", "soapAction", "respHeaders", "handleRenderingControlSoap", "handleConnectionManagerSoap", "wrapSoapResponse", "serviceUrn", "action", "innerXml", "wrapSoapFault", "code", "description", "buildDeviceXml", "buildWebCastHtml", "parseFormBody", "raw", "escapeJson", "s", "readAsciiLine", "cleanupOldUploads", "stop", "Companion", AirPlayCinemaExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class DlnaMediaRenderer {
     private static final int MAX_SOAP_BYTES = 524288;
@@ -86,11 +85,9 @@ public final class DlnaMediaRenderer {
     private final String udn;
     private final File uploadCacheDir;
 
-    /* JADX INFO: renamed from: Companion, reason: from kotlin metadata */
     public static final Companion INSTANCE = new Companion(null);
     private static final Set<String> SUPPORTED_SEARCH_TARGETS = SetsKt.setOf(new String[]{"ssdp:all", "upnp:rootdevice", "urn:schemas-upnp-org:device:MediaRenderer:1", "urn:schemas-upnp-org:service:AVTransport:1", "urn:schemas-upnp-org:service:RenderingControl:1", "urn:schemas-upnp-org:service:ConnectionManager:1"});
 
-    /* JADX WARN: Multi-variable type inference failed */
     public DlnaMediaRenderer(int i, String str, Function0<String> function0, File file, DlnaRendererListener dlnaRendererListener, Function1<? super String, Unit> function1) {
         Intrinsics.checkNotNullParameter(str, "udn");
         Intrinsics.checkNotNullParameter(function0, "deviceNameProvider");
@@ -115,7 +112,6 @@ public final class DlnaMediaRenderer {
         this.importing = new AtomicBoolean();
     }
 
-    /* JADX INFO: compiled from: DlnaMediaRenderer.kt */
     @Metadata(d1 = {"\u00006\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\b\n\u0002\b\u0002\n\u0002\u0010\t\n\u0000\n\u0002\u0010\"\n\u0002\b\f\n\u0002\u0010\u0012\n\u0000\n\u0002\u0018\u0002\n\u0002\b\r\b\u0086\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u000e\u0010\r\u001a\u00020\u00052\u0006\u0010\u000e\u001a\u00020\nJ\u000e\u0010\u000f\u001a\u00020\n2\u0006\u0010\u0010\u001a\u00020\u0005J\u0018\u0010\u0011\u001a\u0004\u0018\u00010\u00052\u0006\u0010\u0012\u001a\u00020\u00052\u0006\u0010\u0013\u001a\u00020\u0005J\u000e\u0010\u0014\u001a\u00020\u00052\u0006\u0010\u0010\u001a\u00020\u0005J\u000e\u0010\u0015\u001a\u00020\u00052\u0006\u0010\u0010\u001a\u00020\u0005J\u000e\u0010\u0016\u001a\u00020\u00052\u0006\u0010\u0017\u001a\u00020\u0005J\u0018\u0010\u0018\u001a\u0004\u0018\u00010\u00192\u0006\u0010\u001a\u001a\u00020\u001b2\u0006\u0010\u001c\u001a\u00020\u0007J\u0012\u0010\u001d\u001a\u0004\u0018\u00010\u00052\u0006\u0010\u001a\u001a\u00020\u001bH\u0002J\"\u0010\u001e\u001a\u00020\u00052\u0006\u0010\u001f\u001a\u00020\u00052\b\b\u0002\u0010 \u001a\u00020\u00052\b\b\u0002\u0010!\u001a\u00020\u0005J\u001e\u0010\"\u001a\u00020\u00052\u0006\u0010#\u001a\u00020\u00052\u0006\u0010$\u001a\u00020\u00052\u0006\u0010%\u001a\u00020\u0005J\u0018\u0010&\u001a\u0004\u0018\u00010\u00052\u0006\u0010'\u001a\u00020\u00052\u0006\u0010$\u001a\u00020\u0005R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0007X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\u0007X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\t\u001a\u00020\nX\u0082T¢\u0006\u0002\n\u0000R\u0014\u0010\u000b\u001a\b\u0012\u0004\u0012\u00020\u00050\fX\u0082\u0004¢\u0006\u0002\n\u0000¨\u0006("}, d2 = {"Lcom/zcplay/ext/cinema/DlnaMediaRenderer$Companion;", "", "<init>", "()V", "SSDP_ADDR", "", "SSDP_PORT", "", "MAX_SOAP_BYTES", "MAX_UPLOAD_BYTES", "", "SUPPORTED_SEARCH_TARGETS", "", "formatHhMmSs", "ms", "parseHhMmSsToMs", "raw", "extractXmlTag", "xml", "localTagName", "escapeXml", "unescapeXml", "normalizeHttpPath", "rawPath", "readChunkedBody", "", "input", "Ljava/io/InputStream;", "maxBytes", "readAsciiLineStatic", "extractDlnaMediaUri", "soapBody", "uriTagName", "metaTagName", "buildSsdpResponse", "st", "udn", "locationUrl", "shouldRespondToSsdpSearch", "message", AirPlayCinemaExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final class Companion {
         public /* synthetic */ Companion(DefaultConstructorMarker defaultConstructorMarker) {
@@ -363,12 +359,10 @@ public final class DlnaMediaRenderer {
         }
     }
 
-    /* JADX INFO: renamed from: fpFetchActualEp, reason: from getter */
     public final int getActualPort() {
         return this.actualPort;
     }
 
-    /* JADX INFO: renamed from: fpFetchBoundIp, reason: from getter */
     public final String getBoundIp() {
         return this.boundIp;
     }
@@ -485,7 +479,6 @@ public final class DlnaMediaRenderer {
         return zBooleanValue;
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
     public static /* synthetic */ boolean start$default(DlnaMediaRenderer dlnaMediaRenderer, Pair pair, int i, Object obj) {
         if ((i & 1) != 0) {
             pair = null;
@@ -501,7 +494,6 @@ public final class DlnaMediaRenderer {
         return true;
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
     public static /* synthetic */ void refreshNetwork$default(DlnaMediaRenderer dlnaMediaRenderer, Pair pair, boolean z, int i, Object obj) {
         if ((i & 1) != 0) {
             pair = null;
@@ -608,7 +600,6 @@ public final class DlnaMediaRenderer {
         this.lastSsdpSignature = "";
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void fpOpSsdpLoop(NetworkInterface networkInterface, Inet4Address inet4Address) {
         Object obj;
         Object obj2;
@@ -776,7 +767,6 @@ public final class DlnaMediaRenderer {
         }
     }
 
-    /* JADX INFO: renamed from: getImportToken$ext_airplay_cinema, reason: from getter */
     public final String getImportToken() {
         return this.importToken;
     }
@@ -789,7 +779,6 @@ public final class DlnaMediaRenderer {
         return "http://" + str + ":" + this.actualPort + "/#import=" + this.importToken;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void fpOpHttpAcceptLoop(ServerSocket serverSocket) {
         while (this.running.get() && !serverSocket.isClosed()) {
             try {
@@ -815,24 +804,11 @@ public final class DlnaMediaRenderer {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void httpAcceptLoop$lambda$23(DlnaMediaRenderer dlnaMediaRenderer, Socket socket) {
         Intrinsics.checkNotNull(socket);
         dlnaMediaRenderer.fpProcessHttpPeer(socket);
     }
 
-    /* JADX WARN: Code duplicated, block: B:102:0x02de A[Catch: all -> 0x03ba, TryCatch #1 {all -> 0x03ba, blocks: (B:3:0x000a, B:6:0x0020, B:8:0x0028, B:11:0x0030, B:14:0x003b, B:16:0x0044, B:18:0x0063, B:19:0x0099, B:26:0x00c1, B:28:0x00cb, B:30:0x00d5, B:32:0x00e3, B:33:0x00fb, B:37:0x0108, B:39:0x0122, B:41:0x0128, B:43:0x0139, B:45:0x014e, B:47:0x0156, B:48:0x016f, B:55:0x018c, B:59:0x01b2, B:61:0x01bb, B:91:0x027f, B:93:0x028b, B:100:0x02d6, B:102:0x02de, B:110:0x02fa, B:112:0x0313, B:106:0x02ed, B:95:0x0293, B:99:0x02a1, B:64:0x01e1, B:66:0x01e6, B:67:0x0207, B:69:0x020d, B:77:0x022d, B:79:0x0233, B:81:0x023b, B:83:0x0247, B:84:0x0252, B:86:0x025a, B:88:0x026d, B:89:0x0273, B:90:0x027c, B:116:0x031f, B:118:0x0341), top: B:129:0x000a, outer: #0 }] */
-    /* JADX WARN: Code duplicated, block: B:104:0x02eb  */
-    /* JADX WARN: Code duplicated, block: B:105:0x02ec  */
-    /* JADX WARN: Code duplicated, block: B:108:0x02f7 A[PHI: r14
-      0x02f7: PHI (r14v16 boolean) = (r14v15 boolean), (r14v17 boolean) binds: [B:107:0x02f5, B:104:0x02eb] A[DONT_GENERATE, DONT_INLINE]] */
-    /* JADX WARN: Code duplicated, block: B:109:0x02f9  */
-    /* JADX WARN: Code duplicated, block: B:112:0x0313 A[Catch: all -> 0x03ba, TryCatch #1 {all -> 0x03ba, blocks: (B:3:0x000a, B:6:0x0020, B:8:0x0028, B:11:0x0030, B:14:0x003b, B:16:0x0044, B:18:0x0063, B:19:0x0099, B:26:0x00c1, B:28:0x00cb, B:30:0x00d5, B:32:0x00e3, B:33:0x00fb, B:37:0x0108, B:39:0x0122, B:41:0x0128, B:43:0x0139, B:45:0x014e, B:47:0x0156, B:48:0x016f, B:55:0x018c, B:59:0x01b2, B:61:0x01bb, B:91:0x027f, B:93:0x028b, B:100:0x02d6, B:102:0x02de, B:110:0x02fa, B:112:0x0313, B:106:0x02ed, B:95:0x0293, B:99:0x02a1, B:64:0x01e1, B:66:0x01e6, B:67:0x0207, B:69:0x020d, B:77:0x022d, B:79:0x0233, B:81:0x023b, B:83:0x0247, B:84:0x0252, B:86:0x025a, B:88:0x026d, B:89:0x0273, B:90:0x027c, B:116:0x031f, B:118:0x0341), top: B:129:0x000a, outer: #0 }] */
-    /* JADX WARN: Code duplicated, block: B:141:0x03a7 A[ADDED_TO_REGION, EDGE_INSN: B:141:0x03a7->B:123:0x03a7 BREAK  A[LOOP:0: B:4:0x001c->B:122:0x039f], SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:93:0x028b A[Catch: all -> 0x03ba, TryCatch #1 {all -> 0x03ba, blocks: (B:3:0x000a, B:6:0x0020, B:8:0x0028, B:11:0x0030, B:14:0x003b, B:16:0x0044, B:18:0x0063, B:19:0x0099, B:26:0x00c1, B:28:0x00cb, B:30:0x00d5, B:32:0x00e3, B:33:0x00fb, B:37:0x0108, B:39:0x0122, B:41:0x0128, B:43:0x0139, B:45:0x014e, B:47:0x0156, B:48:0x016f, B:55:0x018c, B:59:0x01b2, B:61:0x01bb, B:91:0x027f, B:93:0x028b, B:100:0x02d6, B:102:0x02de, B:110:0x02fa, B:112:0x0313, B:106:0x02ed, B:95:0x0293, B:99:0x02a1, B:64:0x01e1, B:66:0x01e6, B:67:0x0207, B:69:0x020d, B:77:0x022d, B:79:0x0233, B:81:0x023b, B:83:0x0247, B:84:0x0252, B:86:0x025a, B:88:0x026d, B:89:0x0273, B:90:0x027c, B:116:0x031f, B:118:0x0341), top: B:129:0x000a, outer: #0 }] */
-    /* JADX WARN: Code duplicated, block: B:95:0x0293 A[Catch: all -> 0x03ba, TryCatch #1 {all -> 0x03ba, blocks: (B:3:0x000a, B:6:0x0020, B:8:0x0028, B:11:0x0030, B:14:0x003b, B:16:0x0044, B:18:0x0063, B:19:0x0099, B:26:0x00c1, B:28:0x00cb, B:30:0x00d5, B:32:0x00e3, B:33:0x00fb, B:37:0x0108, B:39:0x0122, B:41:0x0128, B:43:0x0139, B:45:0x014e, B:47:0x0156, B:48:0x016f, B:55:0x018c, B:59:0x01b2, B:61:0x01bb, B:91:0x027f, B:93:0x028b, B:100:0x02d6, B:102:0x02de, B:110:0x02fa, B:112:0x0313, B:106:0x02ed, B:95:0x0293, B:99:0x02a1, B:64:0x01e1, B:66:0x01e6, B:67:0x0207, B:69:0x020d, B:77:0x022d, B:79:0x0233, B:81:0x023b, B:83:0x0247, B:84:0x0252, B:86:0x025a, B:88:0x026d, B:89:0x0273, B:90:0x027c, B:116:0x031f, B:118:0x0341), top: B:129:0x000a, outer: #0 }] */
-    /* JADX WARN: Code duplicated, block: B:97:0x029f  */
-    /* JADX WARN: Code duplicated, block: B:98:0x02a0  */
     private final void fpProcessHttpPeer(Socket socket) {
         String asciiLine;
         String str;
@@ -1168,7 +1144,6 @@ public final class DlnaMediaRenderer {
         return dlnaMediaRenderer.routeHttpRequest$ext_airplay_cinema(str, str2, str3, map, bArr, z);
     }
 
-    /* JADX WARN: Failed to restore switch over string. Please report as a decompilation issue */
     public final RtspHttpResponse routeHttpRequest$ext_airplay_cinema(String method, String cleanPath, String query, Map<String, String> headers, byte[] body, boolean keepAlive) {
         String lowerCase;
         Long longOrNull;
@@ -1413,19 +1388,11 @@ public final class DlnaMediaRenderer {
         return new RtspHttpResponse("HTTP/1.1", 200, "OK", linkedHashMapLinkedMapOf, bytes12, !keepAlive);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final CharSequence routeHttpRequest$lambda$26(DlnaMediaRenderer dlnaMediaRenderer, CinemaDisplayChoice cinemaDisplayChoice) {
         Intrinsics.checkNotNullParameter(cinemaDisplayChoice, "screen");
         return "{\"id\":" + cinemaDisplayChoice.getDisplayId() + ",\"label\":\"" + dlnaMediaRenderer.fpOpEscapeJson(cinemaDisplayChoice.getLabel()) + "\"}";
     }
 
-    /* JADX WARN: Code duplicated, block: B:46:0x00e0  */
-    /* JADX WARN: Code duplicated, block: B:63:0x0165 A[Catch: all -> 0x020c, Exception -> 0x020e, TryCatch #0 {Exception -> 0x020e, blocks: (B:18:0x0055, B:22:0x0062, B:23:0x0077, B:25:0x007d, B:27:0x0087, B:28:0x008a, B:29:0x008d, B:31:0x00ad, B:38:0x00c4, B:44:0x00d8, B:47:0x00e2, B:61:0x015f, B:63:0x0165, B:65:0x0171, B:67:0x0184, B:68:0x019e, B:71:0x01d0, B:72:0x01db, B:73:0x01dc, B:74:0x01e7, B:41:0x00ce, B:48:0x00f8, B:50:0x0100, B:52:0x0105, B:54:0x0114, B:56:0x0139, B:58:0x0150, B:59:0x0154, B:60:0x015b, B:75:0x01e8, B:76:0x01f3, B:77:0x01f4, B:78:0x01ff, B:79:0x0200), top: B:105:0x0055, outer: #1 }] */
-    /* JADX WARN: Code duplicated, block: B:65:0x0171 A[Catch: all -> 0x020c, Exception -> 0x020e, TryCatch #0 {Exception -> 0x020e, blocks: (B:18:0x0055, B:22:0x0062, B:23:0x0077, B:25:0x007d, B:27:0x0087, B:28:0x008a, B:29:0x008d, B:31:0x00ad, B:38:0x00c4, B:44:0x00d8, B:47:0x00e2, B:61:0x015f, B:63:0x0165, B:65:0x0171, B:67:0x0184, B:68:0x019e, B:71:0x01d0, B:72:0x01db, B:73:0x01dc, B:74:0x01e7, B:41:0x00ce, B:48:0x00f8, B:50:0x0100, B:52:0x0105, B:54:0x0114, B:56:0x0139, B:58:0x0150, B:59:0x0154, B:60:0x015b, B:75:0x01e8, B:76:0x01f3, B:77:0x01f4, B:78:0x01ff, B:79:0x0200), top: B:105:0x0055, outer: #1 }] */
-    /* JADX WARN: Code duplicated, block: B:67:0x0184 A[Catch: all -> 0x020c, Exception -> 0x020e, TryCatch #0 {Exception -> 0x020e, blocks: (B:18:0x0055, B:22:0x0062, B:23:0x0077, B:25:0x007d, B:27:0x0087, B:28:0x008a, B:29:0x008d, B:31:0x00ad, B:38:0x00c4, B:44:0x00d8, B:47:0x00e2, B:61:0x015f, B:63:0x0165, B:65:0x0171, B:67:0x0184, B:68:0x019e, B:71:0x01d0, B:72:0x01db, B:73:0x01dc, B:74:0x01e7, B:41:0x00ce, B:48:0x00f8, B:50:0x0100, B:52:0x0105, B:54:0x0114, B:56:0x0139, B:58:0x0150, B:59:0x0154, B:60:0x015b, B:75:0x01e8, B:76:0x01f3, B:77:0x01f4, B:78:0x01ff, B:79:0x0200), top: B:105:0x0055, outer: #1 }] */
-    /* JADX WARN: Code duplicated, block: B:71:0x01d0 A[Catch: all -> 0x020c, Exception -> 0x020e, TRY_ENTER, TryCatch #0 {Exception -> 0x020e, blocks: (B:18:0x0055, B:22:0x0062, B:23:0x0077, B:25:0x007d, B:27:0x0087, B:28:0x008a, B:29:0x008d, B:31:0x00ad, B:38:0x00c4, B:44:0x00d8, B:47:0x00e2, B:61:0x015f, B:63:0x0165, B:65:0x0171, B:67:0x0184, B:68:0x019e, B:71:0x01d0, B:72:0x01db, B:73:0x01dc, B:74:0x01e7, B:41:0x00ce, B:48:0x00f8, B:50:0x0100, B:52:0x0105, B:54:0x0114, B:56:0x0139, B:58:0x0150, B:59:0x0154, B:60:0x015b, B:75:0x01e8, B:76:0x01f3, B:77:0x01f4, B:78:0x01ff, B:79:0x0200), top: B:105:0x0055, outer: #1 }] */
-    /* JADX WARN: Code duplicated, block: B:73:0x01dc A[Catch: all -> 0x020c, Exception -> 0x020e, TryCatch #0 {Exception -> 0x020e, blocks: (B:18:0x0055, B:22:0x0062, B:23:0x0077, B:25:0x007d, B:27:0x0087, B:28:0x008a, B:29:0x008d, B:31:0x00ad, B:38:0x00c4, B:44:0x00d8, B:47:0x00e2, B:61:0x015f, B:63:0x0165, B:65:0x0171, B:67:0x0184, B:68:0x019e, B:71:0x01d0, B:72:0x01db, B:73:0x01dc, B:74:0x01e7, B:41:0x00ce, B:48:0x00f8, B:50:0x0100, B:52:0x0105, B:54:0x0114, B:56:0x0139, B:58:0x0150, B:59:0x0154, B:60:0x015b, B:75:0x01e8, B:76:0x01f3, B:77:0x01f4, B:78:0x01ff, B:79:0x0200), top: B:105:0x0055, outer: #1 }] */
-    /* JADX WARN: Instruction removed from duplicated block: B:67:0x0184, please report this as an issue */
     private final RtspHttpResponse fpIngestOrigin(Map<String, String> map, byte[] bArr, LinkedHashMap<String, String> linkedHashMap, boolean z) {
         String message;
         String str;
@@ -1572,18 +1539,6 @@ public final class DlnaMediaRenderer {
         return new RtspHttpResponse("HTTP/1.1", i, str2, linkedHashMap, bytes, !z);
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
-    /* JADX WARN: Type inference failed for: r10v0, types: [java.lang.String] */
-    /* JADX WARN: Type inference failed for: r2v0, types: [long] */
-    /* JADX WARN: Type inference failed for: r2v11, types: [long] */
-    /* JADX WARN: Type inference failed for: r2v16 */
-    /* JADX WARN: Type inference failed for: r2v19 */
-    /* JADX WARN: Type inference failed for: r2v20 */
-    /* JADX WARN: Type inference failed for: r2v21 */
-    /* JADX WARN: Type inference failed for: r2v5 */
-    /* JADX WARN: Type inference failed for: r2v6 */
-    /* JADX WARN: Type inference failed for: r2v7 */
-    /* JADX WARN: Type inference failed for: r2v8, types: [java.lang.String] */
     private final RtspHttpResponse fpProcessStreamingPush(InputStream inputStream, Map<String, String> map, String str, long j) throws IOException {
         Object rtspHttpResponse;
         ?? r2;
@@ -1733,33 +1688,6 @@ public final class DlnaMediaRenderer {
         return dlnaMediaRenderer.fpProcessAvLinkSoap(str, str2, linkedHashMap, z);
     }
 
-    /* JADX WARN: Can't fix incorrect switch cases order, some code will duplicate */
-    /* JADX WARN: Code duplicated, block: B:112:0x0302  */
-    /* JADX WARN: Code duplicated, block: B:78:0x024d A[PHI: r5
-      0x024d: PHI (r5v1 java.lang.String) = 
-      (r5v0 java.lang.String)
-      (r5v0 java.lang.String)
-      (r5v0 java.lang.String)
-      (r5v0 java.lang.String)
-      (r5v0 java.lang.String)
-      (r5v0 java.lang.String)
-      (r5v0 java.lang.String)
-      (r5v0 java.lang.String)
-      (r5v0 java.lang.String)
-      (r5v0 java.lang.String)
-      (r5v0 java.lang.String)
-      (r5v0 java.lang.String)
-      (r5v0 java.lang.String)
-      (r5v0 java.lang.String)
-      (r5v7 java.lang.String)
-      (r5v0 java.lang.String)
-      (r5v10 java.lang.String)
-      (r5v0 java.lang.String)
-      (r5v12 java.lang.String)
-      (r5v0 java.lang.String)
-      (r5v13 java.lang.String)
-     binds: [B:20:0x0088, B:80:0x0257, B:83:0x026c, B:75:0x0237, B:77:0x023a, B:68:0x0219, B:73:0x0227, B:64:0x020a, B:66:0x020d, B:43:0x0152, B:60:0x018e, B:39:0x0141, B:41:0x0145, B:35:0x0133, B:37:0x0137, B:31:0x00dc, B:33:0x00e0, B:27:0x00a1, B:29:0x00a5, B:23:0x0093, B:25:0x0097] A[DONT_GENERATE, DONT_INLINE]] */
-    /* JADX WARN: Failed to restore switch over string. Please report as a decompilation issue */
     private final RtspHttpResponse fpProcessAvLinkSoap(String str, String str2, LinkedHashMap<String, String> linkedHashMap, boolean z) {
         String str3;
         Object next;
@@ -2045,7 +1973,6 @@ public final class DlnaMediaRenderer {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final String handleAvTransportSoap$lambda$44$lambda$42(MatchResult matchResult) {
         Intrinsics.checkNotNullParameter(matchResult, "it");
         return (String) matchResult.getGroupValues().get(1);
@@ -2058,7 +1985,6 @@ public final class DlnaMediaRenderer {
         return dlnaMediaRenderer.fpProcessRenderingControlSoap(str, str2, linkedHashMap, z);
     }
 
-    /* JADX WARN: Failed to restore switch over string. Please report as a decompilation issue */
     private final RtspHttpResponse fpProcessRenderingControlSoap(String str, String str2, LinkedHashMap<String, String> linkedHashMap, boolean z) {
         Integer intOrNull;
         String str3 = "";

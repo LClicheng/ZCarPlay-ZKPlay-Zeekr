@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.airplay;
 
-/* JADX INFO: compiled from: AirPlayControlDiagnostics.kt */
 @kotlin.Metadata(d1 = {"\u0000 \n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010$\n\u0002\b\u0004\n\u0002\u0010\b\n\u0000\bÀ\u0002\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u001c\u0010\u0004\u001a\u00020\u00052\u0014\u0010\u0006\u001a\u0010\u0012\u0004\u0012\u00020\u0005\u0012\u0006\u0012\u0004\u0018\u00010\u00010\u0007J\u001e\u0010\b\u001a\u00020\u00052\u0006\u0010\t\u001a\u00020\u00052\u0006\u0010\n\u001a\u00020\u00052\u0006\u0010\u000b\u001a\u00020\f¨\u0006\r"}, d2 = {"Lcom/shilapi/xcertplay/airplay/AirPlayControlDiagnostics;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "modes", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "params", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "request", "method", "path", "bytes", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class AirPlayControlDiagnostics {
     public static final com.shilapi.xcertplay.airplay.AirPlayControlDiagnostics INSTANCE = new com.shilapi.xcertplay.airplay.AirPlayControlDiagnostics();
@@ -8,10 +7,6 @@ public final class AirPlayControlDiagnostics {
     private AirPlayControlDiagnostics() {
     }
 
-    /* JADX WARN: Code duplicated, block: B:29:0x0089  */
-    /* JADX WARN: Code duplicated, block: B:57:0x011c  */
-    /* JADX WARN: Code duplicated, block: B:79:0x0172  */
-    /* JADX WARN: Code duplicated, block: B:88:0x019b  */
     public final java.lang.String modes(java.util.Map<java.lang.String, ? extends java.lang.Object> params) {
         java.lang.Integer numValueOf;
         java.lang.String str;

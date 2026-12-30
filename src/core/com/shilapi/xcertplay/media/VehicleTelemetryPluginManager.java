@@ -1,13 +1,11 @@
 package com.shilapi.xcertplay.media;
 
-/* JADX INFO: compiled from: VehicleTelemetryPluginManager.kt */
 @kotlin.Metadata(d1 = {"\u0000>\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0010\u0012\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\bÆ\u0002\u0018\u00002\u00020\u0001:\u0001\u001aB\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u000e\u0010\u000f\u001a\u00020\u00102\u0006\u0010\u0011\u001a\u00020\u0012J\u000e\u0010\u0013\u001a\u00020\r2\u0006\u0010\u0011\u001a\u00020\u0012J\u000e\u0010\u0014\u001a\u00020\r2\u0006\u0010\u0011\u001a\u00020\u0012J\u000e\u0010\u0015\u001a\u00020\r2\u0006\u0010\u0016\u001a\u00020\u0017J\u0010\u0010\u0018\u001a\u0004\u0018\u00010\u00192\u0006\u0010\u0011\u001a\u00020\u0012R\u000e\u0010\u0004\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u001c\u0010\u0006\u001a\u0004\u0018\u00010\u0007X\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b\b\u0010\t\"\u0004\b\n\u0010\u000bR\u0011\u0010\f\u001a\u00020\r8F¢\u0006\u0006\u001a\u0004\b\f\u0010\u000e¨\u0006\u001b"}, d2 = {"Lcom/shilapi/xcertplay/media/VehicleTelemetryPluginManager;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "PROFILE_FORMAT", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "testModeOverride", "Lcom/shilapi/xcertplay/media/VehicleTelemetryPluginManager$Mode;", "getTestModeOverride", "()Lcom/shilapi/xcertplay/media/VehicleTelemetryPluginManager$Mode;", "setTestModeOverride", "(Lcom/shilapi/xcertplay/media/VehicleTelemetryPluginManager$Mode;)V", "isBundled", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "()Z", "storedPayloadFile", "Ljava/io/File;", "context", "Landroid/content/Context;", "hasImportedPluginFile", "isInstalled", "validateProfile", "bytes", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "loadVerifiedProfile", "Lorg/json/JSONObject;", "Mode", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class VehicleTelemetryPluginManager {
     public static final com.shilapi.xcertplay.media.VehicleTelemetryPluginManager INSTANCE = new com.shilapi.xcertplay.media.VehicleTelemetryPluginManager();
     public static final java.lang.String PROFILE_FORMAT = "zcplay_vehicle_telemetry_v1";
     private static volatile com.shilapi.xcertplay.media.VehicleTelemetryPluginManager.Mode testModeOverride;
 
-    /* JADX INFO: compiled from: VehicleTelemetryPluginManager.kt */
     @kotlin.Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0010\u0010\n\u0002\b\u0006\b\u0086\u0081\u0002\u0018\u00002\b\u0012\u0004\u0012\u00020\u00000\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003j\u0002\b\u0004j\u0002\b\u0005j\u0002\b\u0006¨\u0006\u0007"}, d2 = {"Lcom/shilapi/xcertplay/media/VehicleTelemetryPluginManager$Mode;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Ljava/lang/String;I)V", "NONE", "BUNDLED", "EXTERNAL_PLUGIN", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public enum Mode {
         NONE,
@@ -59,7 +57,6 @@ public final class VehicleTelemetryPluginManager {
         return com.zcplay.plugin.sdk.PluginRegistry.INSTANCE.isExtensionLoaded(com.shilapi.xcertplay.media.HotUpdateExtensions.ID_VEHICLE_TELEMETRY);
     }
 
-    /* JADX WARN: Code duplicated, block: B:15:0x0048  */
     public final boolean fpInspectProfile(byte[] bArr) {
         java.lang.Object obj;
         boolean z;

@@ -45,7 +45,6 @@ import kotlin.ranges.RangesKt;
 import kotlin.reflect.KFunction;
 import kotlin.text.StringsKt;
 
-/* JADX INFO: compiled from: CinemaFloatingWindowView.kt */
 @Metadata(d1 = {"\u0000è\u0001\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u0002\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0006\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\b\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\u0012\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\b\r\n\u0002\u0018\u0002\n\u0002\b\t\n\u0002\u0018\u0002\n\u0002\b\u000b\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0014\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0002\b\u000e\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0010\u0007\n\u0002\b\b\b\u0000\u0018\u0000 £\u00012\u00020\u0001:\u0002£\u0001B-\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\u0006\u0010\u0006\u001a\u00020\u0007\u0012\f\u0010\b\u001a\b\u0012\u0004\u0012\u00020\n0\t¢\u0006\u0004\b\u000b\u0010\fJ\u0016\u0010n\u001a\u00020\n2\u0006\u0010o\u001a\u00020\"2\u0006\u0010p\u001a\u00020\"J\u0016\u0010q\u001a\u00020\n2\u0006\u0010o\u001a\u00020\"2\u0006\u0010p\u001a\u00020\"J\u0006\u0010r\u001a\u00020\u0007J\b\u0010s\u001a\u00020\nH\u0002J\u0006\u0010t\u001a\u00020\nJ\b\u0010u\u001a\u00020\nH\u0002J\u0006\u0010v\u001a\u00020\nJ\b\u0010w\u001a\u00020\nH\u0002J\b\u0010x\u001a\u00020\nH\u0002J\u0010\u0010y\u001a\u00020\n2\u0006\u0010z\u001a\u00020%H\u0002J\u0010\u0010{\u001a\u00020\n2\u0006\u0010|\u001a\u00020\"H\u0002J\b\u0010}\u001a\u00020\nH\u0002J\u0010\u0010~\u001a\u00020\n2\u0006\u0010\u007f\u001a\u00020iH\u0002J\u0013\u0010\u0080\u0001\u001a\u00020\n2\b\u0010\u0081\u0001\u001a\u00030\u0082\u0001H\u0002J\u0010\u0010\u0083\u0001\u001a\u00020\n2\u0007\u0010\u0084\u0001\u001a\u00020\u0007J\u0018\u0010\u0085\u0001\u001a\u00020\n2\r\u0010\u0086\u0001\u001a\b\u0012\u0004\u0012\u00020\n0\tH\u0002J\u0013\u0010\u0087\u0001\u001a\u00030\u0088\u00012\u0007\u0010\u0089\u0001\u001a\u000204H\u0002J\t\u0010\u008a\u0001\u001a\u00020\nH\u0002J\t\u0010\u008b\u0001\u001a\u00020\nH\u0002J\t\u0010\u008c\u0001\u001a\u00020\nH\u0002J\t\u0010\u008d\u0001\u001a\u00020\nH\u0002J\t\u0010\u008e\u0001\u001a\u00020\"H\u0002J\t\u0010\u008f\u0001\u001a\u00020\"H\u0002J,\u0010\u0090\u0001\u001a\u0002082\u0007\u0010\u0091\u0001\u001a\u00020\u00152\t\b\u0002\u0010\u0092\u0001\u001a\u00020\u00072\r\u0010\u0093\u0001\u001a\b\u0012\u0004\u0012\u00020\n0\tH\u0002J7\u0010\u0094\u0001\u001a\u0002082\u0007\u0010\u0091\u0001\u001a\u00020\u00152\t\b\u0002\u0010\u0095\u0001\u001a\u00020\u00072\t\b\u0002\u0010\u0092\u0001\u001a\u00020\u00072\r\u0010\u0093\u0001\u001a\b\u0012\u0004\u0012\u00020\n0\tH\u0002J\n\u0010\u0096\u0001\u001a\u00030\u0097\u0001H\u0002J\n\u0010\u0098\u0001\u001a\u00030\u0097\u0001H\u0002JF\u0010\u0099\u0001\u001a\u0002082\u0007\u0010\u009a\u0001\u001a\u00020\u00152\b\u0010\u009b\u0001\u001a\u00030\u009c\u00012\u0007\u0010\u009d\u0001\u001a\u00020\"2\t\b\u0002\u0010\u009e\u0001\u001a\u00020\u00072\t\b\u0002\u0010\u009f\u0001\u001a\u00020\u00072\t\b\u0002\u0010 \u0001\u001a\u00020\u0007H\u0002J\u0012\u0010¡\u0001\u001a\u00020\"2\u0007\u0010¢\u0001\u001a\u00020\"H\u0002R\u000e\u0010\u0002\u001a\u00020\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\b\u001a\b\u0012\u0004\u0012\u00020\n0\tX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\r\u001a\u00020\u0007X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u000e\u001a\u00020\u0007X\u0082\u000e¢\u0006\u0002\n\u0000R*\u0010\u000f\u001a\u001e\u0012\n\u0012\b\u0012\u0004\u0012\u00020\n0\t0\u0010j\u000e\u0012\n\u0012\b\u0012\u0004\u0012\u00020\n0\t`\u0011X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\u0012\u001a\u0004\u0018\u00010\u0013X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0014\u001a\u00020\u0015X\u0082\u000e¢\u0006\u0002\n\u0000R\u001b\u0010\u0016\u001a\u00020\u00178BX\u0082\u0084\u0002¢\u0006\f\n\u0004\b\u001a\u0010\u001b\u001a\u0004\b\u0018\u0010\u0019R\u000e\u0010\u001c\u001a\u00020\u0007X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u001d\u001a\u00020\u001eX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u001f\u001a\u00020 X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010!\u001a\u00020\"X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010#\u001a\u00020\"X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010$\u001a\u00020%X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010&\u001a\u0004\u0018\u00010'X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010(\u001a\u00020\"X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010)\u001a\u0004\u0018\u00010*X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010+\u001a\u00020,X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010-\u001a\u00020\u0007X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010.\u001a\u00020\u0007X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010/\u001a\u0004\u0018\u000100X\u0082\u000e¢\u0006\u0002\n\u0000R\u0016\u00101\u001a\n\u0012\u0004\u0012\u00020\n\u0018\u00010\tX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00102\u001a\u00020\u0007X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00103\u001a\u000204X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u00105\u001a\u000206X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u00107\u001a\u000208X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u00109\u001a\u000208X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010:\u001a\u000208X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010;\u001a\u000208X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010<\u001a\u00020\u0001X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010=\u001a\u00020>X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010?\u001a\u00020@X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010A\u001a\u000208X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010B\u001a\u000204X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010C\u001a\u000204X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010D\u001a\u00020EX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010F\u001a\u000208X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010G\u001a\u000208X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010H\u001a\u000208X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010I\u001a\u000208X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010J\u001a\u000208X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010K\u001a\u000208X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010L\u001a\u000208X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010M\u001a\u000208X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010N\u001a\u000208X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010O\u001a\u000208X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010P\u001a\u000208X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010Q\u001a\u000208X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010R\u001a\u00020SX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010T\u001a\u000204X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010U\u001a\u000204X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010V\u001a\u000204X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010W\u001a\u000208X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010X\u001a\u000208X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010Y\u001a\u000208X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010Z\u001a\u000208X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010[\u001a\u000208X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\\\u001a\u00020]X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010^\u001a\u000208X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010_\u001a\u000204X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010`\u001a\u000208X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010a\u001a\u000208X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010b\u001a\u000208X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010c\u001a\u000208X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010d\u001a\u000208X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010e\u001a\u000208X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010f\u001a\u000208X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010g\u001a\u000208X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010h\u001a\u00020iX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010j\u001a\u00020iX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010k\u001a\u000208X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010l\u001a\u00020mX\u0082\u0004¢\u0006\u0002\n\u0000¨\u0006¤\u0001"}, d2 = {"Lcom/zcplay/ext/cinema/CinemaFloatingWindowView;", "Landroid/widget/FrameLayout;", "activity", "Landroid/app/Activity;", "boundsStore", "Lcom/zcplay/ext/cinema/CinemaWindowBoundsStore;", "initialNight", "", "onRequestClose", "Lkotlin/Function0;", "", "<init>", "(Landroid/app/Activity;Lcom/zcplay/ext/cinema/CinemaWindowBoundsStore;ZLkotlin/jvm/functions/Function0;)V", "zh", "night", "appearanceUpdates", "Ljava/util/ArrayList;", "Lkotlin/collections/ArrayList;", "actionPanel", "Lcom/zcplay/ext/cinema/CinemaPanel;", "shownDisplayError", "", "sources", "Lcom/zcplay/ext/cinema/CinemaSourcesDialog;", "getSources", "()Lcom/zcplay/ext/cinema/CinemaSourcesDialog;", "sources$delegate", "Lkotlin/Lazy;", "sourcesOpened", "ui", "Lcom/zcplay/ext/cinema/CinemaUiScaler;", "handler", "Landroid/os/Handler;", "viewportW", "", "viewportH", "currentRect", "Lcom/zcplay/ext/cinema/ResolvedCinemaWindowRect;", "floatingBounds", "Lcom/zcplay/ext/cinema/RememberedCinemaWindowBounds;", "sizePresetIndex", "lastPhotoIdentity", "", "lastRenderedMode", "Lcom/zcplay/ext/cinema/CinemaMode;", "lastSecondaryPresentationActive", "seekingByUser", "activeSurface", "Landroid/view/Surface;", "detachStateListener", "destroyed", "headerBar", "Landroid/widget/LinearLayout;", "headerDot", "Landroid/view/View;", "headerTitleText", "Landroid/widget/TextView;", "headerDisplayBtn", "headerSizeBtn", "headerFullBtn", "videoLayer", "textureView", "Lcom/zcplay/ext/cinema/AspectRatioTextureView;", "photoView", "Landroid/widget/ImageView;", "bannerPill", "playbackHudBar", "hudSeekRow", "hudSeekBar", "Landroid/widget/SeekBar;", "hudTimeText", "hudRewBtn", "hudPlayPauseBtn", "hudFwdBtn", "hudSpeedBtn", "hudRotateBtn", "hudScaleBtn", "hudSnapBtn", "hudRestoreAudioBtn", "hudSurroundBtn", "hudStopBtn", "remoteStopBtn", "standbyScroll", "Landroid/widget/ScrollView;", "standbyPairRow", "standbyHeroCol", "standbyQrCol", "standbyDeviceName", "standbyNetSub", "standbyChannelText", "standbyHandshakeText", "standbySurroundBtn", "standbyQrImg", "Lcom/zcplay/ext/cinema/CinemaQrView;", "standbyQrUrl", "remoteClusterLayer", "remoteClusterTitle", "remoteClusterSub", "remoteClusterPlayBtn", "remoteClusterSpeedBtn", "remoteClusterRotateBtn", "remoteClusterScaleBtn", "remoteClusterRestoreAudioBtn", "remoteClusterSurroundBtn", "leftResizeGrip", "Lcom/zcplay/ext/cinema/CinemaResizeGripView;", "rightResizeGrip", "resizeBadge", "hideChromeRunnable", "Ljava/lang/Runnable;", "applyInitialBounds", "vw", "vh", "onHostViewportChanged", "restoreIfFullScreen", "toggleFullScreen", "onHostResume", "showNetworkSources", "destroy", "snapWindowToVideoAspect", "cycleWindowSizePreset", "applyBoundsRect", "rect", "updateStandbyOrientationForWidth", "windowWidthPx", "installHeaderDragListener", "installResizeGripListener", "grip", "renderState", "state", "Lcom/zcplay/ext/cinema/CinemaUiState;", "updateAppearance", "nextNight", "bindAppearance", "update", "scrollActions", "Landroid/widget/HorizontalScrollView;", "row", "togglePlaybackChrome", "rescheduleIfPlaying", "openSpeedPicker", "scheduleChromeHide", "minWindowWidthPx", "minWindowHeightPx", "makeHeaderAction", "label", "danger", "onClick", "makeHudPill", "primary", "headerBtnLp", "Landroid/widget/LinearLayout$LayoutParams;", "hudBtnLp", "styledText", "content", "spSize", "", "color", "bold", "singleLine", "followTheme", "dp", "v", "Companion", AirPlayCinemaExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class CinemaFloatingWindowView extends FrameLayout {
 
@@ -107,7 +106,6 @@ public final class CinemaFloatingWindowView extends FrameLayout {
     private String shownDisplayError;
     private int sizePresetIndex;
 
-    /* JADX INFO: renamed from: sources$delegate, reason: from kotlin metadata */
     private final Lazy sources;
     private boolean sourcesOpened;
     private final TextView standbyChannelText;
@@ -128,7 +126,6 @@ public final class CinemaFloatingWindowView extends FrameLayout {
     private int viewportW;
     private final boolean zh;
 
-    /* JADX INFO: compiled from: CinemaFloatingWindowView.kt */
     @Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
     public static final /* synthetic */ class WhenMappings {
         public static final /* synthetic */ int[] $EnumSwitchMapping$0;
@@ -143,7 +140,6 @@ public final class CinemaFloatingWindowView extends FrameLayout {
         }
     }
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
     public CinemaFloatingWindowView(Activity activity, CinemaWindowBoundsStore cinemaWindowBoundsStore, boolean z, Function0<Unit> function0) {
         super(activity);
         Intrinsics.checkNotNullParameter(activity, "activity");
@@ -764,7 +760,6 @@ public final class CinemaFloatingWindowView extends FrameLayout {
         return (CinemaSourcesDialog) this.sources.getValue();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final CinemaSourcesDialog sources_delegate$lambda$1(final CinemaFloatingWindowView cinemaFloatingWindowView) {
         return new CinemaSourcesDialog(cinemaFloatingWindowView.activity, new CinemaFloatingWindowView$sources$2$1(CinemaSessionController.INSTANCE), true, new Function0() { // from class: com.zcplay.ext.cinema.CinemaFloatingWindowView$$ExternalSyntheticLambda48
             public final Object invoke() {
@@ -773,7 +768,6 @@ public final class CinemaFloatingWindowView extends FrameLayout {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void hideChromeRunnable$lambda$2(CinemaFloatingWindowView cinemaFloatingWindowView) {
         CinemaUiState uiState = CinemaSessionController.INSTANCE.getUiState();
         if (uiState.getMode() == CinemaMode.IDLE || uiState.fpFetchLivePanelUid() > 0) {
@@ -783,34 +777,29 @@ public final class CinemaFloatingWindowView extends FrameLayout {
         cinemaFloatingWindowView.playbackHudBar.setVisibility(8);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit _init_$lambda$3(CinemaFloatingWindowView cinemaFloatingWindowView) {
         cinemaFloatingWindowView.setBackground(CinemaTheme.glassCard$default(CinemaTheme.INSTANCE, cinemaFloatingWindowView.ui, cinemaFloatingWindowView.night, 20, false, 8, (Object) null));
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit _init_$lambda$11(CinemaFloatingWindowView cinemaFloatingWindowView) {
         CinemaSessionController.INSTANCE.fpJumpByDeltaMs(-15000L);
         cinemaFloatingWindowView.scheduleChromeHide();
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit _init_$lambda$12(CinemaFloatingWindowView cinemaFloatingWindowView) {
         CinemaSessionController.INSTANCE.fpFlipStreamHold();
         cinemaFloatingWindowView.scheduleChromeHide();
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit _init_$lambda$13(CinemaFloatingWindowView cinemaFloatingWindowView) {
         CinemaSessionController.INSTANCE.fpJumpByDeltaMs(15000L);
         cinemaFloatingWindowView.scheduleChromeHide();
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit _init_$lambda$14(CinemaFloatingWindowView cinemaFloatingWindowView) {
         CinemaSessionController.INSTANCE.fpCyclePlaybackVel();
         cinemaFloatingWindowView.scheduleChromeHide();
@@ -829,48 +818,41 @@ public final class CinemaFloatingWindowView extends FrameLayout {
         return true;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit _init_$lambda$18(CinemaFloatingWindowView cinemaFloatingWindowView) {
         CinemaSessionController.INSTANCE.fpCycleVisualRotation();
         cinemaFloatingWindowView.scheduleChromeHide();
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit _init_$lambda$19(CinemaFloatingWindowView cinemaFloatingWindowView) {
         CinemaSessionController.INSTANCE.fpFlipVisualScaleProfile();
         cinemaFloatingWindowView.scheduleChromeHide();
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit _init_$lambda$20(CinemaFloatingWindowView cinemaFloatingWindowView) {
         cinemaFloatingWindowView.fpSnapViewportToVisualAspect();
         cinemaFloatingWindowView.scheduleChromeHide();
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit _init_$lambda$21(CinemaFloatingWindowView cinemaFloatingWindowView) {
         CinemaSessionController.INSTANCE.fpReclaimSoundSel();
         cinemaFloatingWindowView.scheduleChromeHide();
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit _init_$lambda$23(CinemaFloatingWindowView cinemaFloatingWindowView) {
         CinemaSessionController.INSTANCE.fpFlipSpatial();
         cinemaFloatingWindowView.scheduleChromeHide();
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit _init_$lambda$24() {
         CinemaSessionController.INSTANCE.fpHaltEveryPlayback();
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void _init_$lambda$29(CinemaFloatingWindowView cinemaFloatingWindowView, View view) {
         CinemaUiState uiState = CinemaSessionController.INSTANCE.getUiState();
         if (uiState.getMode() == CinemaMode.IDLE || uiState.fpFetchLivePanelUid() > 0) {
@@ -884,7 +866,6 @@ public final class CinemaFloatingWindowView extends FrameLayout {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit _init_$lambda$34(CinemaFloatingWindowView cinemaFloatingWindowView) {
         CinemaNameEditorDialog.INSTANCE.show(cinemaFloatingWindowView.activity, CinemaSessionController.INSTANCE.getUiState().getDeviceName(), cinemaFloatingWindowView.ui, new Function1() { // from class: com.zcplay.ext.cinema.CinemaFloatingWindowView$$ExternalSyntheticLambda49
             public final Object invoke(Object obj) {
@@ -930,37 +911,31 @@ public final class CinemaFloatingWindowView extends FrameLayout {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit _init_$lambda$70(CinemaFloatingWindowView cinemaFloatingWindowView) {
         CinemaSessionController.INSTANCE.fpSelectPlaybackPanel(0, cinemaFloatingWindowView.activity, true);
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit _init_$lambda$71() {
         CinemaSessionController.INSTANCE.fpCycleVisualRotation();
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit _init_$lambda$72() {
         CinemaSessionController.INSTANCE.fpFlipVisualScaleProfile();
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit _init_$lambda$73() {
         CinemaSessionController.INSTANCE.fpReclaimSoundSel();
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit _init_$lambda$75() {
         CinemaSessionController.INSTANCE.fpFlipStreamHold();
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit _init_$lambda$76() {
         CinemaSessionController.INSTANCE.fpCyclePlaybackVel();
         return Unit.INSTANCE;
@@ -978,13 +953,11 @@ public final class CinemaFloatingWindowView extends FrameLayout {
         return true;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit _init_$lambda$80() {
         CinemaSessionController.INSTANCE.fpFlipSpatial();
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit _init_$lambda$81() {
         CinemaSessionController.INSTANCE.fpHaltEveryPlayback();
         return Unit.INSTANCE;
@@ -995,15 +968,12 @@ public final class CinemaFloatingWindowView extends FrameLayout {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit _init_$lambda$89(CinemaFloatingWindowView cinemaFloatingWindowView) {
         cinemaFloatingWindowView.cycleWindowSizePreset();
         cinemaFloatingWindowView.rescheduleIfPlaying();
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: renamed from: com.zcplay.ext.cinema.CinemaFloatingWindowView$48, reason: invalid class name */
-    /* JADX INFO: compiled from: CinemaFloatingWindowView.kt */
     @Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
     static final /* synthetic */ class AnonymousClass48 extends FunctionReferenceImpl implements Function0<Unit> {
         AnonymousClass48(Object obj) {
@@ -1015,13 +985,11 @@ public final class CinemaFloatingWindowView extends FrameLayout {
             return Unit.INSTANCE;
         }
 
-        /* JADX INFO: renamed from: invoke, reason: collision with other method in class */
         public final void m38invoke() {
             ((CinemaFloatingWindowView) this.receiver).toggleFullScreen();
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit _init_$lambda$90(CinemaFloatingWindowView cinemaFloatingWindowView) {
         cinemaFloatingWindowView.handler.removeCallbacks(cinemaFloatingWindowView.hideChromeRunnable);
         CinemaPanel cinemaPanelFpPresentTheaterPanelPicker = CinemaPanelKt.fpPresentTheaterPanelPicker(cinemaFloatingWindowView.activity, cinemaFloatingWindowView.night, true, new CinemaFloatingWindowView$49$1(cinemaFloatingWindowView));
@@ -1032,7 +1000,6 @@ public final class CinemaFloatingWindowView extends FrameLayout {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit _init_$lambda$91(CinemaFloatingWindowView cinemaFloatingWindowView) {
         cinemaFloatingWindowView.onRequestClose.invoke();
         return Unit.INSTANCE;
@@ -1043,8 +1010,6 @@ public final class CinemaFloatingWindowView extends FrameLayout {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     public static final Unit _init_$lambda$99(CinemaFloatingWindowView cinemaFloatingWindowView, CinemaUiState cinemaUiState) throws NoWhenBranchMatchedException {
         Intrinsics.checkNotNullParameter(cinemaUiState, "state");
         if (!cinemaFloatingWindowView.destroyed) {
@@ -1091,7 +1056,6 @@ public final class CinemaFloatingWindowView extends FrameLayout {
         return true;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void toggleFullScreen() {
         int i;
         String str;
@@ -1128,7 +1092,6 @@ public final class CinemaFloatingWindowView extends FrameLayout {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void showNetworkSources() {
         this.sourcesOpened = true;
         CinemaSourcesDialog.show$default(getSources(), false, 1, null);
@@ -1255,7 +1218,6 @@ public final class CinemaFloatingWindowView extends FrameLayout {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean installHeaderDragListener$lambda$106(CinemaFloatingWindowView cinemaFloatingWindowView, Ref.FloatRef floatRef, Ref.FloatRef floatRef2, Ref.IntRef intRef, Ref.IntRef intRef2, Ref.BooleanRef booleanRef, View view, MotionEvent motionEvent) {
         if (cinemaFloatingWindowView.floatingBounds != null || cinemaFloatingWindowView.destroyed) {
             return false;
@@ -1318,8 +1280,6 @@ public final class CinemaFloatingWindowView extends FrameLayout {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     public static final boolean installResizeGripListener$lambda$108(CinemaFloatingWindowView cinemaFloatingWindowView, Ref.FloatRef floatRef, Ref.FloatRef floatRef2, Ref.ObjectRef objectRef, CinemaResizeGripView cinemaResizeGripView, View view, MotionEvent motionEvent) throws NoWhenBranchMatchedException {
         if (cinemaFloatingWindowView.destroyed) {
             return false;
@@ -1369,20 +1329,6 @@ public final class CinemaFloatingWindowView extends FrameLayout {
         return true;
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
-    /* JADX WARN: Multi-variable type inference failed */
-    /* JADX WARN: Type inference failed for: r0v127 */
-    /* JADX WARN: Type inference failed for: r0v130 */
-    /* JADX WARN: Type inference failed for: r0v40 */
-    /* JADX WARN: Type inference failed for: r0v41 */
-    /* JADX WARN: Type inference failed for: r0v45 */
-    /* JADX WARN: Type inference failed for: r0v46 */
-    /* JADX WARN: Type inference failed for: r3v108 */
-    /* JADX WARN: Type inference failed for: r3v3 */
-    /* JADX WARN: Type inference failed for: r3v4 */
-    /* JADX WARN: Type inference failed for: r5v15 */
-    /* JADX WARN: Type inference failed for: r5v2 */
-    /* JADX WARN: Type inference failed for: r5v3 */
     private final void renderState(CinemaUiState state) throws NoWhenBranchMatchedException {
         Object obj;
         String strFpFetchChCaption;
@@ -1790,7 +1736,6 @@ public final class CinemaFloatingWindowView extends FrameLayout {
         this.lastSecondaryPresentationActive = false;
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     public final void updateAppearance(boolean nextNight) throws NoWhenBranchMatchedException {
         if (this.destroyed || this.night == nextNight) {
             return;
@@ -1833,7 +1778,6 @@ public final class CinemaFloatingWindowView extends FrameLayout {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void rescheduleIfPlaying() {
         CinemaUiState uiState = CinemaSessionController.INSTANCE.getUiState();
         if (uiState.getMode() == CinemaMode.IDLE || uiState.fpFetchLivePanelUid() > 0) {
@@ -1854,7 +1798,6 @@ public final class CinemaFloatingWindowView extends FrameLayout {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void scheduleChromeHide() {
         this.handler.removeCallbacks(this.hideChromeRunnable);
         this.handler.postDelayed(this.hideChromeRunnable, CHROME_AUTO_HIDE_MS);
@@ -1894,7 +1837,6 @@ public final class CinemaFloatingWindowView extends FrameLayout {
         return textViewStyledText$default;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit makeHeaderAction$lambda$124$lambda$122(TextView textView, boolean z, CinemaFloatingWindowView cinemaFloatingWindowView) {
         GradientDrawable gradientDrawableSubtlePillButton;
         if (z) {
@@ -1935,7 +1877,6 @@ public final class CinemaFloatingWindowView extends FrameLayout {
         return textViewStyledText;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit makeHudPill$lambda$127$lambda$125(TextView textView, boolean z, CinemaFloatingWindowView cinemaFloatingWindowView, boolean z2) {
         GradientDrawable gradientDrawableSecondaryGlassButton;
         if (z) {
@@ -2003,7 +1944,6 @@ public final class CinemaFloatingWindowView extends FrameLayout {
         return textView;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit styledText$lambda$131$lambda$130(TextView textView, Function1 function1, CinemaFloatingWindowView cinemaFloatingWindowView, int i) {
         if (function1 != null) {
             i = ((Number) function1.invoke(Boolean.valueOf(cinemaFloatingWindowView.night))).intValue();
@@ -2016,7 +1956,6 @@ public final class CinemaFloatingWindowView extends FrameLayout {
         return this.ui.dp(v);
     }
 
-    /* JADX INFO: compiled from: CinemaFloatingWindowView.kt */
     @Metadata(d1 = {"\u0000\u0012\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\t\n\u0000\b\u0082\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003R\u000e\u0010\u0004\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000¨\u0006\u0006"}, d2 = {"Lcom/zcplay/ext/cinema/CinemaFloatingWindowView$Companion;", "", "<init>", "()V", "CHROME_AUTO_HIDE_MS", "", AirPlayCinemaExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static final class Companion {
         public /* synthetic */ Companion(DefaultConstructorMarker defaultConstructorMarker) {

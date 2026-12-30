@@ -4,7 +4,6 @@ import java.util.Set;
 import kotlin.Metadata;
 import kotlin.jvm.internal.Intrinsics;
 
-/* JADX INFO: compiled from: ModuleModels.kt */
 @Metadata(d1 = {"\u0000@\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\b\n\u0002\b\u0005\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0010\"\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\t\n\u0002\b-\b\u0086\b\u0018\u00002\u00020\u0001B\u008f\u0001\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\b\u0010\u0006\u001a\u0004\u0018\u00010\u0003\u0012\u0006\u0010\u0007\u001a\u00020\b\u0012\b\u0010\t\u001a\u0004\u0018\u00010\u0003\u0012\b\u0010\n\u001a\u0004\u0018\u00010\u0003\u0012\b\u0010\u000b\u001a\u0004\u0018\u00010\u0003\u0012\b\u0010\f\u001a\u0004\u0018\u00010\u0003\u0012\u0006\u0010\r\u001a\u00020\u000e\u0012\u0006\u0010\u000f\u001a\u00020\b\u0012\f\u0010\u0010\u001a\b\u0012\u0004\u0012\u00020\u00030\u0011\u0012\u0006\u0010\u0012\u001a\u00020\u0003\u0012\u0006\u0010\u0013\u001a\u00020\u0014\u0012\u0006\u0010\u0015\u001a\u00020\u000e\u0012\u0006\u0010\u0016\u001a\u00020\u0017¢\u0006\u0004\b\u0018\u0010\u0019J\t\u00100\u001a\u00020\u0003HÆ\u0003J\t\u00101\u001a\u00020\u0005HÆ\u0003J\u000b\u00102\u001a\u0004\u0018\u00010\u0003HÆ\u0003J\t\u00103\u001a\u00020\bHÆ\u0003J\u000b\u00104\u001a\u0004\u0018\u00010\u0003HÆ\u0003J\u000b\u00105\u001a\u0004\u0018\u00010\u0003HÆ\u0003J\u000b\u00106\u001a\u0004\u0018\u00010\u0003HÆ\u0003J\u000b\u00107\u001a\u0004\u0018\u00010\u0003HÆ\u0003J\t\u00108\u001a\u00020\u000eHÆ\u0003J\t\u00109\u001a\u00020\bHÆ\u0003J\u000f\u0010:\u001a\b\u0012\u0004\u0012\u00020\u00030\u0011HÆ\u0003J\t\u0010;\u001a\u00020\u0003HÆ\u0003J\t\u0010<\u001a\u00020\u0014HÆ\u0003J\t\u0010=\u001a\u00020\u000eHÆ\u0003J\t\u0010>\u001a\u00020\u0017HÆ\u0003J¯\u0001\u0010?\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u00052\n\b\u0002\u0010\u0006\u001a\u0004\u0018\u00010\u00032\b\b\u0002\u0010\u0007\u001a\u00020\b2\n\b\u0002\u0010\t\u001a\u0004\u0018\u00010\u00032\n\b\u0002\u0010\n\u001a\u0004\u0018\u00010\u00032\n\b\u0002\u0010\u000b\u001a\u0004\u0018\u00010\u00032\n\b\u0002\u0010\f\u001a\u0004\u0018\u00010\u00032\b\b\u0002\u0010\r\u001a\u00020\u000e2\b\b\u0002\u0010\u000f\u001a\u00020\b2\u000e\b\u0002\u0010\u0010\u001a\b\u0012\u0004\u0012\u00020\u00030\u00112\b\b\u0002\u0010\u0012\u001a\u00020\u00032\b\b\u0002\u0010\u0013\u001a\u00020\u00142\b\b\u0002\u0010\u0015\u001a\u00020\u000e2\b\b\u0002\u0010\u0016\u001a\u00020\u0017HÆ\u0001J\u0013\u0010@\u001a\u00020\u000e2\b\u0010A\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010B\u001a\u00020\bHÖ\u0001J\t\u0010C\u001a\u00020\u0003HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u001a\u0010\u001bR\u0011\u0010\u0004\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\u001c\u0010\u001dR\u0013\u0010\u0006\u001a\u0004\u0018\u00010\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u001e\u0010\u001bR\u0011\u0010\u0007\u001a\u00020\b¢\u0006\b\n\u0000\u001a\u0004\b\u001f\u0010 R\u0013\u0010\t\u001a\u0004\u0018\u00010\u0003¢\u0006\b\n\u0000\u001a\u0004\b!\u0010\u001bR\u0013\u0010\n\u001a\u0004\u0018\u00010\u0003¢\u0006\b\n\u0000\u001a\u0004\b\"\u0010\u001bR\u0013\u0010\u000b\u001a\u0004\u0018\u00010\u0003¢\u0006\b\n\u0000\u001a\u0004\b#\u0010\u001bR\u0013\u0010\f\u001a\u0004\u0018\u00010\u0003¢\u0006\b\n\u0000\u001a\u0004\b$\u0010\u001bR\u0011\u0010\r\u001a\u00020\u000e¢\u0006\b\n\u0000\u001a\u0004\b%\u0010&R\u0011\u0010\u000f\u001a\u00020\b¢\u0006\b\n\u0000\u001a\u0004\b'\u0010 R\u0017\u0010\u0010\u001a\b\u0012\u0004\u0012\u00020\u00030\u0011¢\u0006\b\n\u0000\u001a\u0004\b(\u0010)R\u0011\u0010\u0012\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b*\u0010\u001bR\u0011\u0010\u0013\u001a\u00020\u0014¢\u0006\b\n\u0000\u001a\u0004\b+\u0010,R\u0011\u0010\u0015\u001a\u00020\u000e¢\u0006\b\n\u0000\u001a\u0004\b-\u0010&R\u0011\u0010\u0016\u001a\u00020\u0017¢\u0006\b\n\u0000\u001a\u0004\b.\u0010/¨\u0006D"}, d2 = {"Lcom/zcplay/shell/api/ModuleSlotStatus;", "", "moduleId", "", "category", "Lcom/zcplay/shell/api/ModuleCategory;", "activeVersion", "activeVersionCode", "", "activeSlotKey", "previousVersion", "previousSlotKey", "pendingSlotKey", "confirmed", "", "crashCount", "blacklistedSlotKeys", "", "source", "reloadMode", "Lcom/zcplay/shell/api/ModuleReloadMode;", "licenseRequired", "updatedAtMs", "", "<init>", "(Ljava/lang/String;Lcom/zcplay/shell/api/ModuleCategory;Ljava/lang/String;ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ZILjava/util/Set;Ljava/lang/String;Lcom/zcplay/shell/api/ModuleReloadMode;ZJ)V", "getModuleId", "()Ljava/lang/String;", "getCategory", "()Lcom/zcplay/shell/api/ModuleCategory;", "getActiveVersion", "getActiveVersionCode", "()I", "getActiveSlotKey", "getPreviousVersion", "getPreviousSlotKey", "getPendingSlotKey", "getConfirmed", "()Z", "getCrashCount", "getBlacklistedSlotKeys", "()Ljava/util/Set;", "getSource", "getReloadMode", "()Lcom/zcplay/shell/api/ModuleReloadMode;", "getLicenseRequired", "getUpdatedAtMs", "()J", "component1", "component2", "component3", "component4", "component5", "component6", "component7", "component8", "component9", "component10", "component11", "component12", "component13", "component14", "component15", "copy", "equals", "other", "hashCode", "toString", "shell-api"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final /* data */ class ModuleSlotStatus {
     private final String activeSlotKey;
@@ -23,7 +22,6 @@ public final /* data */ class ModuleSlotStatus {
     private final String source;
     private final long updatedAtMs;
 
-    /* JADX WARN: Multi-variable type inference failed */
     public static /* synthetic */ ModuleSlotStatus copy$default(ModuleSlotStatus moduleSlotStatus, String str, ModuleCategory moduleCategory, String str2, int i, String str3, String str4, String str5, String str6, boolean z, int i2, Set set, String str7, ModuleReloadMode moduleReloadMode, boolean z2, long j, int i3, Object obj) {
         long j2;
         String str8;
@@ -51,12 +49,10 @@ public final /* data */ class ModuleSlotStatus {
         return moduleSlotStatus.copy(str8, moduleCategory2, str10, i4, str11, str12, str13, str14, z3, i5, set2, str15, moduleReloadMode2, z4, j2);
     }
 
-    /* JADX INFO: renamed from: component1, reason: from getter */
     public final String getModuleId() {
         return this.moduleId;
     }
 
-    /* JADX INFO: renamed from: component10, reason: from getter */
     public final int getCrashCount() {
         return this.crashCount;
     }
@@ -65,62 +61,50 @@ public final /* data */ class ModuleSlotStatus {
         return this.blacklistedSlotKeys;
     }
 
-    /* JADX INFO: renamed from: component12, reason: from getter */
     public final String getSource() {
         return this.source;
     }
 
-    /* JADX INFO: renamed from: component13, reason: from getter */
     public final ModuleReloadMode getReloadMode() {
         return this.reloadMode;
     }
 
-    /* JADX INFO: renamed from: component14, reason: from getter */
     public final boolean getLicenseRequired() {
         return this.licenseRequired;
     }
 
-    /* JADX INFO: renamed from: component15, reason: from getter */
     public final long getUpdatedAtMs() {
         return this.updatedAtMs;
     }
 
-    /* JADX INFO: renamed from: component2, reason: from getter */
     public final ModuleCategory getCategory() {
         return this.category;
     }
 
-    /* JADX INFO: renamed from: component3, reason: from getter */
     public final String getActiveVersion() {
         return this.activeVersion;
     }
 
-    /* JADX INFO: renamed from: component4, reason: from getter */
     public final int getActiveVersionCode() {
         return this.activeVersionCode;
     }
 
-    /* JADX INFO: renamed from: component5, reason: from getter */
     public final String getActiveSlotKey() {
         return this.activeSlotKey;
     }
 
-    /* JADX INFO: renamed from: component6, reason: from getter */
     public final String getPreviousVersion() {
         return this.previousVersion;
     }
 
-    /* JADX INFO: renamed from: component7, reason: from getter */
     public final String getPreviousSlotKey() {
         return this.previousSlotKey;
     }
 
-    /* JADX INFO: renamed from: component8, reason: from getter */
     public final String getPendingSlotKey() {
         return this.pendingSlotKey;
     }
 
-    /* JADX INFO: renamed from: component9, reason: from getter */
     public final boolean getConfirmed() {
         return this.confirmed;
     }

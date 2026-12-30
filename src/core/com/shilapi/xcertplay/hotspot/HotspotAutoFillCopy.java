@@ -1,11 +1,9 @@
 package com.shilapi.xcertplay.hotspot;
 
-/* JADX INFO: compiled from: HotspotAutoFillCopy.kt */
 @kotlin.Metadata(d1 = {"\u0000 \n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0002\b\u000f\bÀ\u0002\u0018\u00002\u00020\u0001:\u0002\u0016\u0017B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0010\u0010\u0004\u001a\u00020\u00052\u0006\u0010\u0006\u001a\u00020\u0007H\u0002J\u000e\u0010\b\u001a\u00020\t2\u0006\u0010\u0006\u001a\u00020\u0007J\u000e\u0010\n\u001a\u00020\t2\u0006\u0010\u0006\u001a\u00020\u0007J\u000e\u0010\u000b\u001a\u00020\t2\u0006\u0010\u0006\u001a\u00020\u0007J\u000e\u0010\f\u001a\u00020\t2\u0006\u0010\u0006\u001a\u00020\u0007J\u000e\u0010\r\u001a\u00020\t2\u0006\u0010\u0006\u001a\u00020\u0007J\u000e\u0010\u000e\u001a\u00020\t2\u0006\u0010\u0006\u001a\u00020\u0007J\u000e\u0010\u000f\u001a\u00020\t2\u0006\u0010\u0006\u001a\u00020\u0007J\u000e\u0010\u0010\u001a\u00020\t2\u0006\u0010\u0006\u001a\u00020\u0007J\u000e\u0010\u0011\u001a\u00020\t2\u0006\u0010\u0006\u001a\u00020\u0007J\u001a\u0010\u0012\u001a\u00020\t2\u0006\u0010\u0006\u001a\u00020\u00072\n\b\u0002\u0010\u0013\u001a\u0004\u0018\u00010\tJ\u0016\u0010\u0014\u001a\u00020\t2\u0006\u0010\u0006\u001a\u00020\u00072\u0006\u0010\u0015\u001a\u00020\t¨\u0006\u0018"}, d2 = {"Lcom/shilapi/xcertplay/hotspot/HotspotAutoFillCopy;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "lang", "Lcom/shilapi/xcertplay/hotspot/HotspotAutoFillCopy$Lang;", "locale", "Ljava/util/Locale;", "openZeekrCastHotspotButton", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "autoFillEntryButton", "iapConnectingStatus", "iapAwaitingApprovalStatus", "iapSessionBusyStatus", "iapUnsupportedStatus", "iapDeclinedStatus", "iapPhoneNotOnWifiStatus", "iapNoIphoneStatus", "iapTimeoutOrFailedStatus", "detail", "importedToast", "ssid", "Lang", "Panel", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class HotspotAutoFillCopy {
     public static final com.shilapi.xcertplay.hotspot.HotspotAutoFillCopy INSTANCE = new com.shilapi.xcertplay.hotspot.HotspotAutoFillCopy();
 
-    /* JADX INFO: compiled from: HotspotAutoFillCopy.kt */
     @kotlin.Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0010\u0010\n\u0002\b\u0006\b\u0082\u0081\u0002\u0018\u00002\b\u0012\u0004\u0012\u00020\u00000\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003j\u0002\b\u0004j\u0002\b\u0005j\u0002\b\u0006¨\u0006\u0007"}, d2 = {"Lcom/shilapi/xcertplay/hotspot/HotspotAutoFillCopy$Lang;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Ljava/lang/String;I)V", "ZH_CN", "ZH_TW", "EN", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     private enum Lang {
         ZH_CN,
@@ -19,7 +17,6 @@ public final class HotspotAutoFillCopy {
         }
     }
 
-    /* JADX INFO: compiled from: HotspotAutoFillCopy.kt */
     @kotlin.Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
     public static final /* synthetic */ class WhenMappings {
         public static final /* synthetic */ int[] $EnumSwitchMapping$0;
@@ -45,7 +42,6 @@ public final class HotspotAutoFillCopy {
     private HotspotAutoFillCopy() {
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final com.shilapi.xcertplay.hotspot.HotspotAutoFillCopy.Lang lang(java.util.Locale locale) {
         java.lang.String language = locale.getLanguage();
         kotlin.jvm.internal.Intrinsics.checkNotNullExpressionValue(language, "getLanguage(...)");
@@ -71,7 +67,6 @@ public final class HotspotAutoFillCopy {
         return com.shilapi.xcertplay.hotspot.HotspotAutoFillCopy.Lang.EN;
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     public final java.lang.String fpEnterZeekrMirrorApCtrl(java.util.Locale locale) throws kotlin.NoWhenBranchMatchedException {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(locale, "locale");
         int i = com.shilapi.xcertplay.hotspot.HotspotAutoFillCopy.WhenMappings.$EnumSwitchMapping$0[lang(locale).ordinal()];
@@ -87,7 +82,6 @@ public final class HotspotAutoFillCopy {
         return "Open Car Casting Hotspot (Turn On & Scan QR)";
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     public final java.lang.String fpSmartFillEntryCtrl(java.util.Locale locale) throws kotlin.NoWhenBranchMatchedException {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(locale, "locale");
         int i = com.shilapi.xcertplay.hotspot.HotspotAutoFillCopy.WhenMappings.$EnumSwitchMapping$0[lang(locale).ordinal()];
@@ -103,7 +97,6 @@ public final class HotspotAutoFillCopy {
         return "Auto-Fill Hotspot";
     }
 
-    /* JADX INFO: compiled from: HotspotAutoFillCopy.kt */
     @kotlin.Metadata(d1 = {"\u0000&\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0002\b/\u0018\u00002\u00020\u0001B\u0017\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005¢\u0006\u0004\b\u0006\u0010\u0007J \u0010\n\u001a\u00020\u000b2\u0006\u0010\f\u001a\u00020\u000b2\u0006\u0010\r\u001a\u00020\u000b2\u0006\u0010\u000e\u001a\u00020\u000bH\u0002R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\tX\u0082\u0004¢\u0006\u0002\n\u0000R\u0011\u0010\u000f\u001a\u00020\u000b¢\u0006\b\n\u0000\u001a\u0004\b\u0010\u0010\u0011R\u0011\u0010\u0012\u001a\u00020\u000b¢\u0006\b\n\u0000\u001a\u0004\b\u0013\u0010\u0011R\u0011\u0010\u0014\u001a\u00020\u000b¢\u0006\b\n\u0000\u001a\u0004\b\u0015\u0010\u0011R\u0011\u0010\u0016\u001a\u00020\u000b¢\u0006\b\n\u0000\u001a\u0004\b\u0017\u0010\u0011R\u0011\u0010\u0018\u001a\u00020\u000b¢\u0006\b\n\u0000\u001a\u0004\b\u0019\u0010\u0011R\u0011\u0010\u001a\u001a\u00020\u000b¢\u0006\b\n\u0000\u001a\u0004\b\u001b\u0010\u0011R\u0011\u0010\u001c\u001a\u00020\u000b¢\u0006\b\n\u0000\u001a\u0004\b\u001d\u0010\u0011R\u0011\u0010\u001e\u001a\u00020\u000b¢\u0006\b\n\u0000\u001a\u0004\b\u001f\u0010\u0011R\u0011\u0010 \u001a\u00020\u000b¢\u0006\b\n\u0000\u001a\u0004\b!\u0010\u0011R\u0011\u0010\"\u001a\u00020\u000b¢\u0006\b\n\u0000\u001a\u0004\b#\u0010\u0011R\u0011\u0010$\u001a\u00020\u000b¢\u0006\b\n\u0000\u001a\u0004\b%\u0010\u0011R\u0011\u0010&\u001a\u00020\u000b¢\u0006\b\n\u0000\u001a\u0004\b'\u0010\u0011R\u0011\u0010(\u001a\u00020\u000b¢\u0006\b\n\u0000\u001a\u0004\b)\u0010\u0011R\u0011\u0010*\u001a\u00020\u000b¢\u0006\b\n\u0000\u001a\u0004\b+\u0010\u0011R\u0011\u0010,\u001a\u00020\u000b¢\u0006\b\n\u0000\u001a\u0004\b-\u0010\u0011R\u0011\u0010.\u001a\u00020\u000b¢\u0006\b\n\u0000\u001a\u0004\b/\u0010\u0011R\u0011\u00100\u001a\u00020\u000b¢\u0006\b\n\u0000\u001a\u0004\b1\u0010\u0011R\u0011\u00102\u001a\u00020\u000b¢\u0006\b\n\u0000\u001a\u0004\b3\u0010\u0011R\u0011\u00104\u001a\u00020\u000b¢\u0006\b\n\u0000\u001a\u0004\b5\u0010\u0011R\u0011\u00106\u001a\u00020\u000b¢\u0006\b\n\u0000\u001a\u0004\b7\u0010\u0011R\u0011\u00108\u001a\u00020\u000b¢\u0006\b\n\u0000\u001a\u0004\b9\u0010\u0011¨\u0006:"}, d2 = {"Lcom/shilapi/xcertplay/hotspot/HotspotAutoFillCopy$Panel;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "locale", "Ljava/util/Locale;", "castInstalled", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Ljava/util/Locale;Z)V", "language", "Lcom/shilapi/xcertplay/hotspot/HotspotAutoFillCopy$Lang;", "text", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "cn", "tw", com.shilapi.xcertplay.AppLocale.ENGLISH, "title", "getTitle", "()Ljava/lang/String;", "shortTitle", "getShortTitle", "first", "getFirst", "connectHint", "getConnectHint", "briefConnect", "getBriefConnect", "open", "getOpen", "shortOpen", "getShortOpen", "methodA", "getMethodA", "methodB", "getMethodB", "bluetooth", "getBluetooth", "bluetoothHint", "getBluetoothHint", "briefBluetooth", "getBriefBluetooth", "sync", "getSync", "shortSync", "getShortSync", "syncing", "getSyncing", "scan", "getScan", "address", "getAddress", "scanHint", "getScanHint", "waiting", "getWaiting", "unavailable", "getUnavailable", "useUrl", "getUseUrl", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final class Panel {
         private final java.lang.String address;
@@ -130,7 +123,6 @@ public final class HotspotAutoFillCopy {
         private final java.lang.String useUrl;
         private final java.lang.String waiting;
 
-        /* JADX INFO: compiled from: HotspotAutoFillCopy.kt */
         @kotlin.Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
         public static final /* synthetic */ class WhenMappings {
             public static final /* synthetic */ int[] $EnumSwitchMapping$0;
@@ -153,7 +145,6 @@ public final class HotspotAutoFillCopy {
             }
         }
 
-        /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
         public Panel(java.util.Locale locale, boolean z) throws kotlin.NoWhenBranchMatchedException {
             java.lang.String strText;
             java.lang.String strText2;
@@ -199,7 +190,6 @@ public final class HotspotAutoFillCopy {
             this.useUrl = text("二维码生成失败，请点「查看网址」。", "QR Code 產生失敗，請點「查看網址」。", "Unable to create the QR code. Tap View URL.");
         }
 
-        /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
         private final java.lang.String text(java.lang.String cn, java.lang.String tw, java.lang.String en) throws kotlin.NoWhenBranchMatchedException {
             int i = com.shilapi.xcertplay.hotspot.HotspotAutoFillCopy.Panel.WhenMappings.$EnumSwitchMapping$0[this.language.ordinal()];
             if (i == 1) {
@@ -218,7 +208,6 @@ public final class HotspotAutoFillCopy {
             return this.title;
         }
 
-        /* JADX INFO: renamed from: fpFetchShortHeading, reason: from getter */
         public final java.lang.String getShortTitle() {
             return this.shortTitle;
         }
@@ -227,67 +216,54 @@ public final class HotspotAutoFillCopy {
             return this.first;
         }
 
-        /* JADX INFO: renamed from: fpFetchAttachHint, reason: from getter */
         public final java.lang.String getConnectHint() {
             return this.connectHint;
         }
 
-        /* JADX INFO: renamed from: fpFetchBriefAttach, reason: from getter */
         public final java.lang.String getBriefConnect() {
             return this.briefConnect;
         }
 
-        /* JADX INFO: renamed from: fpFetchEnter, reason: from getter */
         public final java.lang.String getOpen() {
             return this.open;
         }
 
-        /* JADX INFO: renamed from: fpFetchShortEnter, reason: from getter */
         public final java.lang.String getShortOpen() {
             return this.shortOpen;
         }
 
-        /* JADX INFO: renamed from: fpFetchMethodA, reason: from getter */
         public final java.lang.String getMethodA() {
             return this.methodA;
         }
 
-        /* JADX INFO: renamed from: fpFetchMethodB, reason: from getter */
         public final java.lang.String getMethodB() {
             return this.methodB;
         }
 
-        /* JADX INFO: renamed from: fpFetchBt, reason: from getter */
         public final java.lang.String getBluetooth() {
             return this.bluetooth;
         }
 
-        /* JADX INFO: renamed from: fpFetchBtHint, reason: from getter */
         public final java.lang.String getBluetoothHint() {
             return this.bluetoothHint;
         }
 
-        /* JADX INFO: renamed from: fpFetchBriefBt, reason: from getter */
         public final java.lang.String getBriefBluetooth() {
             return this.briefBluetooth;
         }
 
-        /* JADX INFO: renamed from: fpFetchReconcile, reason: from getter */
         public final java.lang.String getSync() {
             return this.sync;
         }
 
-        /* JADX INFO: renamed from: fpFetchShortReconcile, reason: from getter */
         public final java.lang.String getShortSync() {
             return this.shortSync;
         }
 
-        /* JADX INFO: renamed from: fpFetchSyncing, reason: from getter */
         public final java.lang.String getSyncing() {
             return this.syncing;
         }
 
-        /* JADX INFO: renamed from: fpFetchSweep, reason: from getter */
         public final java.lang.String getScan() {
             return this.scan;
         }
@@ -296,28 +272,23 @@ public final class HotspotAutoFillCopy {
             return this.address;
         }
 
-        /* JADX INFO: renamed from: fpFetchSweepHint, reason: from getter */
         public final java.lang.String getScanHint() {
             return this.scanHint;
         }
 
-        /* JADX INFO: renamed from: fpFetchWaiting, reason: from getter */
         public final java.lang.String getWaiting() {
             return this.waiting;
         }
 
-        /* JADX INFO: renamed from: fpFetchUnavailable, reason: from getter */
         public final java.lang.String getUnavailable() {
             return this.unavailable;
         }
 
-        /* JADX INFO: renamed from: fpFetchUseUri, reason: from getter */
         public final java.lang.String getUseUrl() {
             return this.useUrl;
         }
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     public final java.lang.String fpIapConnectingState(java.util.Locale locale) throws kotlin.NoWhenBranchMatchedException {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(locale, "locale");
         int i = com.shilapi.xcertplay.hotspot.HotspotAutoFillCopy.WhenMappings.$EnumSwitchMapping$0[lang(locale).ordinal()];
@@ -333,7 +304,6 @@ public final class HotspotAutoFillCopy {
         return "Connecting to paired iPhone over Bluetooth…";
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     public final java.lang.String fpIapAwaitingApprovalState(java.util.Locale locale) throws kotlin.NoWhenBranchMatchedException {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(locale, "locale");
         int i = com.shilapi.xcertplay.hotspot.HotspotAutoFillCopy.WhenMappings.$EnumSwitchMapping$0[lang(locale).ordinal()];
@@ -349,7 +319,6 @@ public final class HotspotAutoFillCopy {
         return "Request sent! Tap 'Allow' on your iPhone prompt to share the connected Wi-Fi…";
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     public final java.lang.String fpIapSessBusyState(java.util.Locale locale) throws kotlin.NoWhenBranchMatchedException {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(locale, "locale");
         int i = com.shilapi.xcertplay.hotspot.HotspotAutoFillCopy.WhenMappings.$EnumSwitchMapping$0[lang(locale).ordinal()];
@@ -365,7 +334,6 @@ public final class HotspotAutoFillCopy {
         return "A CarPlay session is active. Disconnect first or use the QR code in Method B.";
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     public final java.lang.String fpIapUnsupportedState(java.util.Locale locale) throws kotlin.NoWhenBranchMatchedException {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(locale, "locale");
         int i = com.shilapi.xcertplay.hotspot.HotspotAutoFillCopy.WhenMappings.$EnumSwitchMapping$0[lang(locale).ordinal()];
@@ -381,7 +349,6 @@ public final class HotspotAutoFillCopy {
         return "Current certificate or iOS Bluetooth link does not allow 0x5700 Wi-Fi sharing. Use Method B instead.";
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     public final java.lang.String fpIapDeclinedState(java.util.Locale locale) throws kotlin.NoWhenBranchMatchedException {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(locale, "locale");
         int i = com.shilapi.xcertplay.hotspot.HotspotAutoFillCopy.WhenMappings.$EnumSwitchMapping$0[lang(locale).ordinal()];
@@ -397,7 +364,6 @@ public final class HotspotAutoFillCopy {
         return "Wi-Fi sharing was declined on iPhone. Retry or use Method B.";
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     public final java.lang.String fpIapHandsetNotOnWlanState(java.util.Locale locale) throws kotlin.NoWhenBranchMatchedException {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(locale, "locale");
         int i = com.shilapi.xcertplay.hotspot.HotspotAutoFillCopy.WhenMappings.$EnumSwitchMapping$0[lang(locale).ordinal()];
@@ -413,7 +379,6 @@ public final class HotspotAutoFillCopy {
         return "Your iPhone is not connected to a Wi-Fi hotspot yet. Complete Step 1 first.";
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     public final java.lang.String fpIapNoHandsetState(java.util.Locale locale) throws kotlin.NoWhenBranchMatchedException {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(locale, "locale");
         int i = com.shilapi.xcertplay.hotspot.HotspotAutoFillCopy.WhenMappings.$EnumSwitchMapping$0[lang(locale).ordinal()];
@@ -436,7 +401,6 @@ public final class HotspotAutoFillCopy {
         return hotspotAutoFillCopy.fpIapDeadlineOrFailedState(locale, str);
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     public final java.lang.String fpIapDeadlineOrFailedState(java.util.Locale locale, java.lang.String str) throws kotlin.NoWhenBranchMatchedException {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(locale, "locale");
         int i = com.shilapi.xcertplay.hotspot.HotspotAutoFillCopy.WhenMappings.$EnumSwitchMapping$0[lang(locale).ordinal()];
@@ -487,7 +451,6 @@ public final class HotspotAutoFillCopy {
         return "Did not receive Wi-Fi details from iPhone" + str2 + ". Use Method B.";
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     public final java.lang.String fpImportedHint(java.util.Locale locale, java.lang.String str) throws kotlin.NoWhenBranchMatchedException {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(locale, "locale");
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, "ssid");

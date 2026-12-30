@@ -18,7 +18,6 @@ import kotlin.jvm.functions.Function1;
 import kotlin.jvm.internal.DefaultConstructorMarker;
 import kotlin.jvm.internal.Intrinsics;
 
-/* JADX INFO: compiled from: MegaphoneEngine.kt */
 @Metadata(d1 = {"\u0000^\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\b\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\u0010\u000e\n\u0002\u0010\u0002\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010 \n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0002\b\u0005\b\u0000\u0018\u0000 (2\u00020\u0001:\u0001(B9\u0012\f\u0010\u0002\u001a\b\u0012\u0004\u0012\u00020\u00040\u0003\u0012\f\u0010\u0005\u001a\b\u0012\u0004\u0012\u00020\u00040\u0003\u0012\u0014\b\u0002\u0010\u0006\u001a\u000e\u0012\u0004\u0012\u00020\b\u0012\u0004\u0012\u00020\t0\u0007¢\u0006\u0004\b\n\u0010\u000bJ~\u0010\u0017\u001a\u00020\u00102\u0006\u0010\u0018\u001a\u00020\u00192\f\u0010\u001a\u001a\b\u0012\u0004\u0012\u00020\b0\u001b2\u0006\u0010\u001c\u001a\u00020\u00102!\u0010\u001d\u001a\u001d\u0012\u0013\u0012\u00110\b¢\u0006\f\b\u001e\u0012\b\b\u001f\u0012\u0004\b\b( \u0012\u0004\u0012\u00020\t0\u00072!\u0010!\u001a\u001d\u0012\u0013\u0012\u00110\u0004¢\u0006\f\b\u001e\u0012\b\b\u001f\u0012\u0004\b\b(\"\u0012\u0004\u0012\u00020\t0\u00072\u0012\u0010#\u001a\u000e\u0012\u0004\u0012\u00020$\u0012\u0004\u0012\u00020\t0\u0007J\u0006\u0010%\u001a\u00020\tJN\u0010&\u001a\u00020$2\u0006\u0010'\u001a\u00020\u00192\f\u0010\u001a\u001a\b\u0012\u0004\u0012\u00020\b0\u001b2\u0006\u0010\u001c\u001a\u00020\u00102\u0012\u0010\u001d\u001a\u000e\u0012\u0004\u0012\u00020\b\u0012\u0004\u0012\u00020\t0\u00072\u0012\u0010!\u001a\u000e\u0012\u0004\u0012\u00020\u0004\u0012\u0004\u0012\u00020\t0\u0007H\u0002R\u0014\u0010\u0002\u001a\b\u0012\u0004\u0012\u00020\u00040\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\u0005\u001a\b\u0012\u0004\u0012\u00020\u00040\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010\u0006\u001a\u000e\u0012\u0004\u0012\u00020\b\u0012\u0004\u0012\u00020\t0\u0007X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\f\u001a\u00020\u0001X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\r\u001a\u00020\u000eX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u000f\u001a\u00020\u0010X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u0011\u001a\u0004\u0018\u00010\u0012X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u0013\u001a\u0004\u0018\u00010\u0014X\u0082\u000e¢\u0006\u0002\n\u0000R\u0011\u0010\u0015\u001a\u00020\u00108F¢\u0006\u0006\u001a\u0004\b\u0015\u0010\u0016¨\u0006)"}, d2 = {"Lcom/zcplay/ext/megaphone/MegaphoneEngine;", "", "readVolume", "Lkotlin/Function0;", "", "readBoost", "log", "Lkotlin/Function1;", "", "", "<init>", "(Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function1;)V", "lock", "main", "Landroid/os/Handler;", "running", "", "activeRecord", "Landroid/media/AudioRecord;", "worker", "Ljava/lang/Thread;", "isRunning", "()Z", "start", "context", "Landroid/content/Context;", "speakers", "", "allowAutoOuterFallback", "onLive", "Lkotlin/ParameterName;", "name", "routeSummary", "onLevel", "percent", "onStopped", "Lcom/zcplay/ext/megaphone/MegaphoneStopReason;", "stop", "runLoop", "app", "Companion", "ext-megaphone"}, k = MegaphonePrefs.BOOST_NORMAL, mv = {MegaphonePrefs.BOOST_HIGH, MegaphonePrefs.BOOST_HIGH, 0}, xi = 48)
 public final class MegaphoneEngine {
     public static final int CHUNK_BYTES = 1920;
@@ -33,7 +32,6 @@ public final class MegaphoneEngine {
     private volatile boolean running;
     private Thread worker;
 
-    /* JADX WARN: Multi-variable type inference failed */
     public MegaphoneEngine(Function0<Integer> function0, Function0<Integer> function1, Function1<? super String, Unit> function2) {
         Intrinsics.checkNotNullParameter(function0, "readVolume");
         Intrinsics.checkNotNullParameter(function1, "readBoost");
@@ -53,13 +51,11 @@ public final class MegaphoneEngine {
         } : function2);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit _init_$lambda$0(String str) {
         Intrinsics.checkNotNullParameter(str, "it");
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: renamed from: isRunning, reason: from getter */
     public final boolean getRunning() {
         return this.running;
     }
@@ -89,7 +85,6 @@ public final class MegaphoneEngine {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void start$lambda$5$lambda$4(MegaphoneEngine megaphoneEngine, Context context, List list, boolean z, Function1 function1, Function1 function2, final Function1 function3) throws Throwable {
         try {
             Result.Companion companion = Result.Companion;
@@ -144,23 +139,6 @@ public final class MegaphoneEngine {
         }
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
-    /* JADX WARN: Type inference failed for: r4v11, types: [com.zcplay.ext.megaphone.MegaphoneCabinMic] */
-    /* JADX WARN: Type inference failed for: r4v2, types: [android.media.AudioManager] */
-    /* JADX WARN: Type inference failed for: r4v3 */
-    /* JADX WARN: Type inference failed for: r6v0, types: [boolean] */
-    /* JADX WARN: Type inference failed for: r6v1 */
-    /* JADX WARN: Type inference failed for: r6v10 */
-    /* JADX WARN: Type inference fix 'apply assigned field type' failed
-    java.lang.UnsupportedOperationException: ArgType.getObject(), call class: class jadx.core.dex.instructions.args.ArgType$UnknownArg
-    	at jadx.core.dex.instructions.args.ArgType.getObject(ArgType.java:596)
-    	at jadx.core.dex.attributes.nodes.ClassTypeVarsAttr.getTypeVarsMapFor(ClassTypeVarsAttr.java:35)
-    	at jadx.core.dex.nodes.utils.TypeUtils.replaceClassGenerics(TypeUtils.java:177)
-    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.insertExplicitUseCast(FixTypesVisitor.java:397)
-    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.tryFieldTypeWithNewCasts(FixTypesVisitor.java:359)
-    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.applyFieldType(FixTypesVisitor.java:309)
-    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.visit(FixTypesVisitor.java:94)
-     */
     private final MegaphoneStopReason fpOpRunLoop(Context context, List<String> list, boolean z, final Function1<? super String, Unit> function1, final Function1<? super Integer, Unit> function2) throws Throwable {
         MegaphoneSpeakerSet megaphoneSpeakerSetOpen$default;
         MegaphoneCabinMic megaphoneCabinMicOpen = (AudioManager) context.getSystemService(AudioManager.class);
@@ -344,14 +322,12 @@ public final class MegaphoneEngine {
         return megaphoneStopReason10;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void runLoop$lambda$8(MegaphoneEngine megaphoneEngine, Function1 function1, String str) {
         if (megaphoneEngine.running) {
             function1.invoke(str);
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void runLoop$lambda$9(MegaphoneEngine megaphoneEngine, Function1 function1, int i) {
         if (megaphoneEngine.running) {
             function1.invoke(Integer.valueOf(i));

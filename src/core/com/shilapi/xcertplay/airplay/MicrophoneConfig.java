@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.airplay;
 
-/* JADX INFO: compiled from: MicrophonePacketizer.kt */
 @kotlin.Metadata(d1 = {"\u0000>\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\b\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\u0012\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b-\n\u0002\u0010\u000b\n\u0002\b\u0005\b\u0086\b\u0018\u0000 E2\u00020\u0001:\u0001EBq\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\u0006\u0010\u0006\u001a\u00020\u0005\u0012\u0006\u0010\u0007\u001a\u00020\u0005\u0012\u0006\u0010\b\u001a\u00020\u0005\u0012\u0006\u0010\t\u001a\u00020\n\u0012\u0006\u0010\u000b\u001a\u00020\u0005\u0012\u0006\u0010\f\u001a\u00020\r\u0012\b\b\u0002\u0010\u000e\u001a\u00020\u000f\u0012\n\b\u0002\u0010\u0010\u001a\u0004\u0018\u00010\u0005\u0012\b\b\u0002\u0010\u0011\u001a\u00020\u0005\u0012\b\b\u0002\u0010\u0012\u001a\u00020\u0013¢\u0006\u0004\b\u0014\u0010\u0015J\t\u00102\u001a\u00020\u0003HÆ\u0003J\t\u00103\u001a\u00020\u0005HÆ\u0003J\t\u00104\u001a\u00020\u0005HÆ\u0003J\t\u00105\u001a\u00020\u0005HÆ\u0003J\t\u00106\u001a\u00020\u0005HÆ\u0003J\t\u00107\u001a\u00020\nHÆ\u0003J\t\u00108\u001a\u00020\u0005HÆ\u0003J\t\u00109\u001a\u00020\rHÆ\u0003J\t\u0010:\u001a\u00020\u000fHÆ\u0003J\u0010\u0010;\u001a\u0004\u0018\u00010\u0005HÆ\u0003¢\u0006\u0002\u0010%J\t\u0010<\u001a\u00020\u0005HÆ\u0003J\t\u0010=\u001a\u00020\u0013HÆ\u0003J\u0088\u0001\u0010>\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u00052\b\b\u0002\u0010\u0006\u001a\u00020\u00052\b\b\u0002\u0010\u0007\u001a\u00020\u00052\b\b\u0002\u0010\b\u001a\u00020\u00052\b\b\u0002\u0010\t\u001a\u00020\n2\b\b\u0002\u0010\u000b\u001a\u00020\u00052\b\b\u0002\u0010\f\u001a\u00020\r2\b\b\u0002\u0010\u000e\u001a\u00020\u000f2\n\b\u0002\u0010\u0010\u001a\u0004\u0018\u00010\u00052\b\b\u0002\u0010\u0011\u001a\u00020\u00052\b\b\u0002\u0010\u0012\u001a\u00020\u0013HÆ\u0001¢\u0006\u0002\u0010?J\u0013\u0010@\u001a\u00020A2\b\u0010B\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010C\u001a\u00020\u0005HÖ\u0001J\t\u0010D\u001a\u00020\u0003HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0016\u0010\u0017R\u0011\u0010\u0004\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\u0018\u0010\u0019R\u0011\u0010\u0006\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\u001a\u0010\u0019R\u0011\u0010\u0007\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\u001b\u0010\u0019R\u0011\u0010\b\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\u001c\u0010\u0019R\u0011\u0010\t\u001a\u00020\n¢\u0006\b\n\u0000\u001a\u0004\b\u001d\u0010\u001eR\u0011\u0010\u000b\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\u001f\u0010\u0019R\u0011\u0010\f\u001a\u00020\r¢\u0006\b\n\u0000\u001a\u0004\b \u0010!R\u0011\u0010\u000e\u001a\u00020\u000f¢\u0006\b\n\u0000\u001a\u0004\b\"\u0010#R\u0015\u0010\u0010\u001a\u0004\u0018\u00010\u0005¢\u0006\n\n\u0002\u0010&\u001a\u0004\b$\u0010%R\u0011\u0010\u0011\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b'\u0010\u0019R\u0011\u0010\u0012\u001a\u00020\u0013¢\u0006\b\n\u0000\u001a\u0004\b(\u0010)R\u0011\u0010*\u001a\u00020\u00058F¢\u0006\u0006\u001a\u0004\b+\u0010\u0019R\u0011\u0010,\u001a\u00020\u00058F¢\u0006\u0006\u001a\u0004\b-\u0010\u0019R\u0011\u0010.\u001a\u00020\u00058F¢\u0006\u0006\u001a\u0004\b/\u0010\u0019R\u0011\u00100\u001a\u00020\u00058F¢\u0006\u0006\u001a\u0004\b1\u0010\u0019¨\u0006F"}, d2 = {"Lcom/shilapi/xcertplay/airplay/MicrophoneConfig;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "audioType", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "sampleRate", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "channels", "payloadType", "frameMillis", "host", "Ljava/net/InetAddress;", "port", "key", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "codec", "Lcom/shilapi/xcertplay/airplay/AudioCodecKind;", "bitrate", "opusClockRate", "networkStack", "Lcom/shilapi/xcertplay/airplay/AirPlayNetworkStack;", "<init>", "(Ljava/lang/String;IIIILjava/net/InetAddress;I[BLcom/shilapi/xcertplay/airplay/AudioCodecKind;Ljava/lang/Integer;ILcom/shilapi/xcertplay/airplay/AirPlayNetworkStack;)V", "getAudioType", "()Ljava/lang/String;", "getSampleRate", "()I", "getChannels", "getPayloadType", "getFrameMillis", "getHost", "()Ljava/net/InetAddress;", "getPort", "getKey", "()[B", "getCodec", "()Lcom/shilapi/xcertplay/airplay/AudioCodecKind;", "getBitrate", "()Ljava/lang/Integer;", "Ljava/lang/Integer;", "getOpusClockRate", "getNetworkStack", "()Lcom/shilapi/xcertplay/airplay/AirPlayNetworkStack;", "samplesPerPacket", "getSamplesPerPacket", "rtpClockRate", "getRtpClockRate", "rtpSamplesPerPacket", "getRtpSamplesPerPacket", "frameBytes", "getFrameBytes", "component1", "component2", "component3", "component4", "component5", "component6", "component7", "component8", "component9", "component10", "component11", "component12", "copy", "(Ljava/lang/String;IIIILjava/net/InetAddress;I[BLcom/shilapi/xcertplay/airplay/AudioCodecKind;Ljava/lang/Integer;ILcom/shilapi/xcertplay/airplay/AirPlayNetworkStack;)Lcom/shilapi/xcertplay/airplay/MicrophoneConfig;", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", "hashCode", "toString", "Companion", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final /* data */ class MicrophoneConfig {
     private static final int MAX_UDP_PAYLOAD = 1452;
@@ -20,7 +19,6 @@ public final /* data */ class MicrophoneConfig {
     private final int port;
     private final int sampleRate;
 
-    /* JADX INFO: renamed from: Companion, reason: from kotlin metadata */
     public static final com.shilapi.xcertplay.airplay.MicrophoneConfig.Companion INSTANCE = new com.shilapi.xcertplay.airplay.MicrophoneConfig.Companion(null);
     private static final java.util.List<java.lang.Integer> PCM_FRAME_MILLIS = kotlin.collections.CollectionsKt.listOf(new java.lang.Integer[]{20, 10, 5});
 
@@ -72,62 +70,50 @@ public final /* data */ class MicrophoneConfig {
         return microphoneConfig.copy(str, i, i2, i3, i10, inetAddress2, i9, bArr2, audioCodecKind2, num2, i8, airPlayNetworkStack2);
     }
 
-    /* JADX INFO: renamed from: component1, reason: from getter */
     public final java.lang.String getAudioType() {
         return this.audioType;
     }
 
-    /* JADX INFO: renamed from: component10, reason: from getter */
     public final java.lang.Integer getBitrate() {
         return this.bitrate;
     }
 
-    /* JADX INFO: renamed from: component11, reason: from getter */
     public final int getOpusClockRate() {
         return this.opusClockRate;
     }
 
-    /* JADX INFO: renamed from: component12, reason: from getter */
     public final com.shilapi.xcertplay.airplay.AirPlayNetworkStack getNetworkStack() {
         return this.networkStack;
     }
 
-    /* JADX INFO: renamed from: component2, reason: from getter */
     public final int getSampleRate() {
         return this.sampleRate;
     }
 
-    /* JADX INFO: renamed from: component3, reason: from getter */
     public final int getChannels() {
         return this.channels;
     }
 
-    /* JADX INFO: renamed from: component4, reason: from getter */
     public final int getPayloadType() {
         return this.payloadType;
     }
 
-    /* JADX INFO: renamed from: component5, reason: from getter */
     public final int getFrameMillis() {
         return this.frameMillis;
     }
 
-    /* JADX INFO: renamed from: component6, reason: from getter */
     public final java.net.InetAddress getHost() {
         return this.host;
     }
 
-    /* JADX INFO: renamed from: component7, reason: from getter */
     public final int getPort() {
         return this.port;
     }
 
-    /* JADX INFO: renamed from: component8, reason: from getter */
     public final byte[] getKey() {
         return this.key;
     }
 
-    /* JADX INFO: renamed from: component9, reason: from getter */
     public final com.shilapi.xcertplay.airplay.AudioCodecKind getCodec() {
         return this.codec;
     }
@@ -250,7 +236,6 @@ public final /* data */ class MicrophoneConfig {
         return fpFetchSamplesPerPacket() * this.channels * 2;
     }
 
-    /* JADX INFO: compiled from: MicrophonePacketizer.kt */
     @kotlin.Metadata(d1 = {"\u0000$\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\b\n\u0002\b\u0004\n\u0002\u0010\t\n\u0002\b\u0004\n\u0002\u0010 \n\u0002\b\u0002\b\u0086\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u000e\u0010\b\u001a\u00020\u00052\u0006\u0010\t\u001a\u00020\nJ\u0016\u0010\u000b\u001a\u00020\u00052\u0006\u0010\f\u001a\u00020\u00052\u0006\u0010\r\u001a\u00020\u0005R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0007\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u0014\u0010\u000e\u001a\b\u0012\u0004\u0012\u00020\u00050\u000fX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0010\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000¨\u0006\u0011"}, d2 = {"Lcom/shilapi/xcertplay/airplay/MicrophoneConfig$Companion;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "OPUS_SAMPLES_PER_PACKET", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "OPUS_CAPTURE_RATE", "OPUS_FRAME_MILLIS", "opusClockRate", "formatBits", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "pcmFrameMillis", "sampleRate", "channels", "PCM_FRAME_MILLIS", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "MAX_UDP_PAYLOAD", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final class Companion {
         public /* synthetic */ Companion(kotlin.jvm.internal.DefaultConstructorMarker defaultConstructorMarker) {

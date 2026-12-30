@@ -48,7 +48,6 @@ import kotlin.jvm.internal.Intrinsics;
 import kotlin.ranges.RangesKt;
 import kotlin.text.StringsKt;
 
-/* JADX INFO: compiled from: CinemaStageActivityDelegate.kt */
 @Metadata(d1 = {"\u0000º\u0001\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u0002\n\u0000\n\u0002\u0010\u0012\n\u0002\b\u0004\n\u0002\u0010\u000e\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0006\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u000b\n\u0002\u0018\u0002\n\u0002\b\r\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0010\b\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0007\n\u0002\u0010\u0007\n\u0002\b\u001f\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\b\u0000\u0018\u00002\u00020\u0001B\u000f\u0012\u0006\u0010\u0002\u001a\u00020\u0003¢\u0006\u0004\b\u0004\u0010\u0005J\u0012\u0010I\u001a\u00020\f2\b\u0010J\u001a\u0004\u0018\u00010KH\u0016J\b\u0010L\u001a\u00020\fH\u0016J\b\u0010M\u001a\u00020\fH\u0016J\"\u0010N\u001a\u00020\f2\u0006\u0010O\u001a\u00020P2\u0006\u0010Q\u001a\u00020P2\b\u0010R\u001a\u0004\u0018\u00010SH\u0016J\b\u0010T\u001a\u00020\fH\u0016J\b\u0010U\u001a\u00020\u0007H\u0016J\b\u0010V\u001a\u00020PH\u0002J\b\u0010W\u001a\u00020\fH\u0002J\u0010\u0010X\u001a\u00020P2\u0006\u0010Y\u001a\u00020PH\u0002J\u0010\u0010Z\u001a\u00020[2\u0006\u0010Y\u001a\u00020[H\u0002J4\u0010\\\u001a\u00020(2\u0006\u0010]\u001a\u00020\u00132\u0006\u0010^\u001a\u00020[2\u0006\u0010_\u001a\u00020P2\b\b\u0002\u0010`\u001a\u00020\u00072\b\b\u0002\u0010a\u001a\u00020\u0007H\u0002J\b\u0010b\u001a\u00020\fH\u0002J\b\u0010c\u001a\u00020*H\u0002J\b\u0010d\u001a\u00020,H\u0002J\u0010\u0010e\u001a\u00020,2\u0006\u0010f\u001a\u00020\u0007H\u0002J\u0010\u0010g\u001a\u00020,2\u0006\u0010f\u001a\u00020\u0007H\u0002J\u0010\u0010h\u001a\u00020,2\u0006\u0010f\u001a\u00020\u0007H\u0002J(\u0010i\u001a\u00020,2\u0006\u0010j\u001a\u00020P2\u0006\u0010k\u001a\u00020\u00132\u0006\u0010l\u001a\u00020\u00132\u0006\u0010m\u001a\u00020\u0013H\u0002J\b\u0010n\u001a\u00020,H\u0002J\b\u0010o\u001a\u00020,H\u0002J\u001e\u0010p\u001a\u00020(2\u0006\u0010q\u001a\u00020\u00132\f\u0010r\u001a\b\u0012\u0004\u0012\u00020\f0\u000bH\u0002J0\u0010s\u001a\u00020(2\u0006\u0010q\u001a\u00020\u00132\u0006\u0010t\u001a\u00020\u00072\b\b\u0002\u0010u\u001a\u00020\u00072\f\u0010r\u001a\b\u0012\u0004\u0012\u00020\f0\u000bH\u0002J\b\u0010v\u001a\u00020\fH\u0002J\b\u0010w\u001a\u00020\fH\u0002J\b\u0010x\u001a\u00020\fH\u0002J\u0018\u0010y\u001a\u00020\f2\u0006\u0010z\u001a\u00020{2\u0006\u0010q\u001a\u00020\u0013H\u0002J\u0010\u0010|\u001a\u00020\f2\u0006\u0010}\u001a\u00020~H\u0002J\b\u0010\u007f\u001a\u00020\fH\u0002J\t\u0010\u0080\u0001\u001a\u00020\fH\u0002R\u000e\u0010\u0002\u001a\u00020\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0007X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\tX\u0082\u0004¢\u0006\u0002\n\u0000R\u0016\u0010\n\u001a\n\u0012\u0004\u0012\u00020\f\u0018\u00010\u000bX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\r\u001a\u0004\u0018\u00010\u000eX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u000f\u001a\u00020\u0007X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0010\u001a\u00020\u0007X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0011\u001a\u00020\u0007X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0012\u001a\u00020\u0013X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u0014\u001a\u0004\u0018\u00010\u0015X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u0016\u001a\u0004\u0018\u00010\u0015X\u0082\u000e¢\u0006\u0002\n\u0000R\u001b\u0010\u0017\u001a\u00020\u00188BX\u0082\u0084\u0002¢\u0006\f\n\u0004\b\u001b\u0010\u001c\u001a\u0004\b\u0019\u0010\u001aR\u000e\u0010\u001d\u001a\u00020\u0007X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u001e\u001a\u0004\u0018\u00010\u001fX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010 \u001a\u00020\u0007X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010!\u001a\u00020\"X\u0082.¢\u0006\u0002\n\u0000R\u000e\u0010#\u001a\u00020$X\u0082.¢\u0006\u0002\n\u0000R\u000e\u0010%\u001a\u00020&X\u0082.¢\u0006\u0002\n\u0000R\u000e\u0010'\u001a\u00020(X\u0082.¢\u0006\u0002\n\u0000R\u000e\u0010)\u001a\u00020*X\u0082.¢\u0006\u0002\n\u0000R\u000e\u0010+\u001a\u00020,X\u0082.¢\u0006\u0002\n\u0000R\u000e\u0010-\u001a\u00020,X\u0082.¢\u0006\u0002\n\u0000R\u000e\u0010.\u001a\u00020,X\u0082.¢\u0006\u0002\n\u0000R\u000e\u0010/\u001a\u00020*X\u0082.¢\u0006\u0002\n\u0000R\u000e\u00100\u001a\u00020(X\u0082.¢\u0006\u0002\n\u0000R\u000e\u00101\u001a\u00020(X\u0082.¢\u0006\u0002\n\u0000R\u000e\u00102\u001a\u00020(X\u0082.¢\u0006\u0002\n\u0000R\u000e\u00103\u001a\u00020(X\u0082.¢\u0006\u0002\n\u0000R\u000e\u00104\u001a\u00020(X\u0082.¢\u0006\u0002\n\u0000R\u000e\u00105\u001a\u00020(X\u0082.¢\u0006\u0002\n\u0000R\u000e\u00106\u001a\u00020(X\u0082.¢\u0006\u0002\n\u0000R\u000e\u00107\u001a\u000208X\u0082.¢\u0006\u0002\n\u0000R\u000e\u00109\u001a\u00020(X\u0082.¢\u0006\u0002\n\u0000R\u000e\u0010:\u001a\u00020(X\u0082.¢\u0006\u0002\n\u0000R\u000e\u0010;\u001a\u00020(X\u0082.¢\u0006\u0002\n\u0000R\u000e\u0010<\u001a\u00020(X\u0082.¢\u0006\u0002\n\u0000R\u000e\u0010=\u001a\u00020(X\u0082.¢\u0006\u0002\n\u0000R\u000e\u0010>\u001a\u00020(X\u0082.¢\u0006\u0002\n\u0000R\u000e\u0010?\u001a\u00020(X\u0082.¢\u0006\u0002\n\u0000R\u000e\u0010@\u001a\u00020(X\u0082.¢\u0006\u0002\n\u0000R\u000e\u0010A\u001a\u00020(X\u0082.¢\u0006\u0002\n\u0000R\u000e\u0010B\u001a\u00020(X\u0082.¢\u0006\u0002\n\u0000R\u000e\u0010C\u001a\u00020(X\u0082.¢\u0006\u0002\n\u0000R\u000e\u0010D\u001a\u00020(X\u0082.¢\u0006\u0002\n\u0000R\u000e\u0010E\u001a\u00020FX\u0082.¢\u0006\u0002\n\u0000R\u000e\u0010G\u001a\u00020HX\u0082\u0004¢\u0006\u0002\n\u0000¨\u0006\u0081\u0001"}, d2 = {"Lcom/zcplay/ext/cinema/CinemaStageActivityDelegate;", "Lcom/zcplay/shell/api/ActivityDelegate;", "activity", "Landroid/app/Activity;", "<init>", "(Landroid/app/Activity;)V", "zh", "", "handler", "Landroid/os/Handler;", "detachStateListener", "Lkotlin/Function0;", "", "lastPhotoIdentity", "", "seekingByUser", "rejectedWrongDisplay", "lastCanAttachStage", "lastDisplayError", "", "displayPicker", "Lcom/zcplay/ext/cinema/CinemaPanel;", "speedPicker", "sources", "Lcom/zcplay/ext/cinema/CinemaSourcesDialog;", "getSources", "()Lcom/zcplay/ext/cinema/CinemaSourcesDialog;", "sources$delegate", "Lkotlin/Lazy;", "sourcesOpened", "activeSurface", "Landroid/view/Surface;", "night", "ui", "Lcom/zcplay/ext/cinema/CinemaUiScaler;", "textureView", "Lcom/zcplay/ext/cinema/AspectRatioTextureView;", "photoView", "Landroid/widget/ImageView;", "playbackBannerPill", "Landroid/widget/TextView;", "standbyLayer", "Landroid/view/View;", "hudTopBar", "Landroid/widget/LinearLayout;", "hudBottomBar", "headerStatusPill", "headerStatusDot", "headerStatusText", "headerDisplayBtn", "heroDeviceNameText", "heroNetworkSubText", "heroSurroundBtn", "heroMetaChannelVal", "heroMetaHandshakeVal", "qrImageView", "Lcom/zcplay/ext/cinema/CinemaQrView;", "qrUrlPillText", "hudModeBadge", "hudTitleText", "hudSubText", "hudRestoreAudioBtn", "hudRotateBtn", "hudScaleBtn", "hudSurroundBtn", "hudDisplayBtn", "hudPlayPauseBtn", "hudSpeedBtn", "hudTimeText", "hudSeekBar", "Landroid/widget/SeekBar;", "hideHudRunnable", "Ljava/lang/Runnable;", "onCreate", "savedInstanceState", "Landroid/os/Bundle;", "onResume", "onStop", "onActivityResult", "requestCode", "", "resultCode", "data", "Landroid/content/Intent;", "onDestroy", "onBackPressed", "resolveCurrentDisplayId", "applyImmersiveMode", "dp", "v", "sp", "", "styledText", "content", "spSize", "color", "bold", "singleLine", "buildContentView", "buildStandbyLayer", "buildHeaderBar", "buildHeroCard", "wide", "buildQrCard", "buildMethodsSection", "buildMethodCell", "index", "number", "title", "desc", "buildTopHudBar", "buildBottomHudBar", "makeHeaderButton", "label", "onClick", "makeHudButton", "danger", "primary", "showNetworkSources", "showPlaybackDisplayPicker", "showPlaybackSpeedPicker", "applyHeaderStatusPill", "tone", "Lcom/zcplay/ext/cinema/CinemaTheme$PillTone;", "renderState", "state", "Lcom/zcplay/ext/cinema/CinemaUiState;", "toggleHudVisibility", "scheduleHudHide", AirPlayCinemaExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class CinemaStageActivityDelegate implements ActivityDelegate, Runnable {
     private Surface activeSurface;
@@ -91,7 +90,6 @@ public final class CinemaStageActivityDelegate implements ActivityDelegate, Runn
     private boolean rejectedWrongDisplay;
     private boolean seekingByUser;
 
-    /* JADX INFO: renamed from: sources$delegate, reason: from kotlin metadata */
     private final Lazy sources;
     private boolean sourcesOpened;
     private CinemaPanel speedPicker;
@@ -100,7 +98,6 @@ public final class CinemaStageActivityDelegate implements ActivityDelegate, Runn
     private CinemaUiScaler ui;
     private final boolean zh;
 
-    /* JADX INFO: compiled from: CinemaStageActivityDelegate.kt */
     @Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
     public static final /* synthetic */ class WhenMappings {
         public static final /* synthetic */ int[] $EnumSwitchMapping$0;
@@ -225,12 +222,10 @@ public final class CinemaStageActivityDelegate implements ActivityDelegate, Runn
         return (CinemaSourcesDialog) this.sources.getValue();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final CinemaSourcesDialog sources_delegate$lambda$0(CinemaStageActivityDelegate cinemaStageActivityDelegate) {
         return new CinemaSourcesDialog(cinemaStageActivityDelegate.activity, new CinemaStageActivityDelegate$sources$2$1(CinemaSessionController.INSTANCE), false, null, 12, null);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void hideHudRunnable$lambda$1(CinemaStageActivityDelegate cinemaStageActivityDelegate) {
         if (CinemaSessionController.INSTANCE.getUiState().getMode() != CinemaMode.IDLE) {
             LinearLayout linearLayout = cinemaStageActivityDelegate.hudTopBar;
@@ -250,7 +245,6 @@ public final class CinemaStageActivityDelegate implements ActivityDelegate, Runn
         }
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     public void onCreate(Bundle savedInstanceState) throws NoWhenBranchMatchedException {
         Bundle bundleExtra;
         Bundle bundleExtra2;
@@ -296,8 +290,6 @@ public final class CinemaStageActivityDelegate implements ActivityDelegate, Runn
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     public static final Unit onCreate$lambda$3(CinemaStageActivityDelegate cinemaStageActivityDelegate, CinemaUiState cinemaUiState) throws NoWhenBranchMatchedException {
         Intrinsics.checkNotNullParameter(cinemaUiState, "state");
         cinemaStageActivityDelegate.renderState(cinemaUiState);
@@ -393,8 +385,6 @@ public final class CinemaStageActivityDelegate implements ActivityDelegate, Runn
         return true;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX WARN: Code duplicated, block: B:8:0x001d  */
     public final int fpLocateActivePanelUid() {
         Object obj;
         Integer numValueOf;
@@ -495,7 +485,6 @@ public final class CinemaStageActivityDelegate implements ActivityDelegate, Runn
         return textView;
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     private final void buildContentView() throws NoWhenBranchMatchedException {
         FrameLayout frameLayout = new FrameLayout(this.activity);
         frameLayout.setBackgroundColor(-16118510);
@@ -607,14 +596,12 @@ public final class CinemaStageActivityDelegate implements ActivityDelegate, Runn
         this.activity.setContentView(frameLayout);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void buildContentView$lambda$15(CinemaStageActivityDelegate cinemaStageActivityDelegate, View view) {
         if (CinemaSessionController.INSTANCE.getUiState().getMode() != CinemaMode.IDLE) {
             cinemaStageActivityDelegate.fpFlipHudVisibility();
         }
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     private final View fpComposeStandbyLayer() throws NoWhenBranchMatchedException {
         CinemaUiScaler cinemaUiScaler = this.ui;
         if (cinemaUiScaler == null) {
@@ -667,7 +654,6 @@ public final class CinemaStageActivityDelegate implements ActivityDelegate, Runn
         return scrollView;
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     private final LinearLayout buildHeaderBar() throws NoWhenBranchMatchedException {
         LinearLayout linearLayout = new LinearLayout(this.activity);
         linearLayout.setOrientation(0);
@@ -749,13 +735,11 @@ public final class CinemaStageActivityDelegate implements ActivityDelegate, Runn
         return linearLayout;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit buildHeaderBar$lambda$34(CinemaStageActivityDelegate cinemaStageActivityDelegate) {
         cinemaStageActivityDelegate.fpPresentPlaybackPanelPicker();
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit buildHeaderBar$lambda$37(CinemaStageActivityDelegate cinemaStageActivityDelegate) {
         cinemaStageActivityDelegate.activity.finish();
         return Unit.INSTANCE;
@@ -971,7 +955,6 @@ public final class CinemaStageActivityDelegate implements ActivityDelegate, Runn
         return linearLayout;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit buildHeroCard$lambda$44(CinemaStageActivityDelegate cinemaStageActivityDelegate) {
         CinemaNameEditorDialog cinemaNameEditorDialog = CinemaNameEditorDialog.INSTANCE;
         Activity activity = cinemaStageActivityDelegate.activity;
@@ -989,24 +972,20 @@ public final class CinemaStageActivityDelegate implements ActivityDelegate, Runn
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit buildHeroCard$lambda$44$lambda$43(String str) {
         Intrinsics.checkNotNullParameter(str, "newName");
         CinemaSessionController.INSTANCE.fpPatchNodeTag(str);
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void buildHeroCard$lambda$55$lambda$54(View view) {
         CinemaSessionController.INSTANCE.fpFlipSpatial();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void buildHeroCard$lambda$57$lambda$56(View view) {
         CinemaSessionController.INSTANCE.fpSyncNet();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit buildHeroCard$lambda$58(CinemaStageActivityDelegate cinemaStageActivityDelegate) {
         cinemaStageActivityDelegate.showNetworkSources();
         return Unit.INSTANCE;
@@ -1359,41 +1338,35 @@ public final class CinemaStageActivityDelegate implements ActivityDelegate, Runn
                 dp(12));
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit buildTopHudBar$lambda$95(CinemaStageActivityDelegate cinemaStageActivityDelegate) {
         cinemaStageActivityDelegate.activity.finish();
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit buildTopHudBar$lambda$100(CinemaStageActivityDelegate cinemaStageActivityDelegate) {
         CinemaSessionController.INSTANCE.fpReclaimSoundSel();
         cinemaStageActivityDelegate.scheduleHudHide();
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit buildTopHudBar$lambda$103(CinemaStageActivityDelegate cinemaStageActivityDelegate) {
         CinemaSessionController.INSTANCE.fpCycleVisualRotation();
         cinemaStageActivityDelegate.scheduleHudHide();
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit buildTopHudBar$lambda$106(CinemaStageActivityDelegate cinemaStageActivityDelegate) {
         CinemaSessionController.INSTANCE.fpFlipVisualScaleProfile();
         cinemaStageActivityDelegate.scheduleHudHide();
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit buildTopHudBar$lambda$109(CinemaStageActivityDelegate cinemaStageActivityDelegate) {
         CinemaSessionController.INSTANCE.fpFlipSpatial();
         cinemaStageActivityDelegate.scheduleHudHide();
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit buildTopHudBar$lambda$112(CinemaStageActivityDelegate cinemaStageActivityDelegate) {
         cinemaStageActivityDelegate.fpPresentPlaybackPanelPicker();
         return Unit.INSTANCE;
@@ -1523,35 +1496,30 @@ public final class CinemaStageActivityDelegate implements ActivityDelegate, Runn
         return linearLayout;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit buildBottomHudBar$lambda$118(CinemaStageActivityDelegate cinemaStageActivityDelegate) {
         CinemaSessionController.INSTANCE.fpJumpByDeltaMs(-15000L);
         cinemaStageActivityDelegate.scheduleHudHide();
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit buildBottomHudBar$lambda$119(CinemaStageActivityDelegate cinemaStageActivityDelegate) {
         CinemaSessionController.INSTANCE.fpFlipStreamHold();
         cinemaStageActivityDelegate.scheduleHudHide();
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit buildBottomHudBar$lambda$120(CinemaStageActivityDelegate cinemaStageActivityDelegate) {
         CinemaSessionController.INSTANCE.fpJumpByDeltaMs(15000L);
         cinemaStageActivityDelegate.scheduleHudHide();
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit buildBottomHudBar$lambda$121(CinemaStageActivityDelegate cinemaStageActivityDelegate) {
         CinemaSessionController.INSTANCE.fpCyclePlaybackVel();
         cinemaStageActivityDelegate.scheduleHudHide();
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean buildBottomHudBar$lambda$124$lambda$123(TextView textView, CinemaStageActivityDelegate cinemaStageActivityDelegate, View view) {
         try {
             Result.Companion companion = Result.Companion;
@@ -1564,13 +1532,11 @@ public final class CinemaStageActivityDelegate implements ActivityDelegate, Runn
         return true;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit buildBottomHudBar$lambda$125() {
         CinemaSessionController.INSTANCE.fpHaltEveryPlayback();
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit buildBottomHudBar$lambda$127(CinemaStageActivityDelegate cinemaStageActivityDelegate) {
         cinemaStageActivityDelegate.showNetworkSources();
         return Unit.INSTANCE;
@@ -1680,7 +1646,6 @@ public final class CinemaStageActivityDelegate implements ActivityDelegate, Runn
         }
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     private final void fpCommitTopStatePill(CinemaTheme.PillTone pillTone, String str) throws NoWhenBranchMatchedException {
         CinemaTheme.PillStyle pillStyle = CinemaTheme.INSTANCE.pillStyle(this.night, pillTone);
         LinearLayout linearLayout = this.headerStatusPill;
@@ -1717,10 +1682,6 @@ public final class CinemaStageActivityDelegate implements ActivityDelegate, Runn
         textView.setText(str);
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
-    /* JADX WARN: Code duplicated, block: B:246:0x03c5  */
-    /* JADX WARN: Code duplicated, block: B:249:0x03cf  */
-    /* JADX WARN: Code duplicated, block: B:252:0x03e0  */
     private final void renderState(CinemaUiState state) throws NoWhenBranchMatchedException {
         Object obj;
         int iFpFetchVisualRotationDegrees;
@@ -2446,7 +2407,6 @@ public final class CinemaStageActivityDelegate implements ActivityDelegate, Runn
         this.handler.removeCallbacks(this.hideHudRunnable);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void scheduleHudHide() {
         this.handler.removeCallbacks(this.hideHudRunnable);
         this.handler.postDelayed(this.hideHudRunnable, 4000L);

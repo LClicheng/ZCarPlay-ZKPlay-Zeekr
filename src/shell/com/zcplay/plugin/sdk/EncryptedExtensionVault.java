@@ -45,7 +45,6 @@ import kotlin.text.Charsets;
 import kotlin.text.Regex;
 import kotlin.text.StringsKt;
 
-/* JADX INFO: compiled from: EncryptedExtensionVault.kt */
 @Metadata(d1 = {"\u0000b\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\u0012\n\u0002\b\u0002\n\u0002\u0010\b\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\u000b\n\u0002\b\u000b\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0010 \n\u0002\b\u0006\bÆ\u0002\u0018\u00002\u00020\u0001:\u000389:B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0010\u0010\u000f\u001a\u00020\u00102\u0006\u0010\u0011\u001a\u00020\fH\u0002J\u000e\u0010\u0012\u001a\u00020\u00132\u0006\u0010\u0014\u001a\u00020\u0005J\u001e\u0010\u0015\u001a\u00020\u00102\u0006\u0010\u0016\u001a\u00020\u00052\u0006\u0010\u0017\u001a\u00020\f2\u0006\u0010\u0018\u001a\u00020\fJ0\u0010\u0019\u001a\u00020\u00052\u0006\u0010\u001a\u001a\u00020\u00052\u0006\u0010\u0016\u001a\u00020\u00052\u0006\u0010\u0017\u001a\u00020\f2\u0006\u0010\u0018\u001a\u00020\f2\b\b\u0002\u0010\u001b\u001a\u00020\u0005J&\u0010\u001c\u001a\u00020\u00052\u0006\u0010\u001d\u001a\u00020\u00052\u0006\u0010\u0016\u001a\u00020\u00052\u0006\u0010\u0017\u001a\u00020\f2\u0006\u0010\u0018\u001a\u00020\fJ8\u0010\u001e\u001a\u00020\u001f2\u0006\u0010 \u001a\u00020\u001f2\u0006\u0010!\u001a\u00020\f2\u0006\u0010\u0017\u001a\u00020\f2\u0006\u0010\"\u001a\u00020\f2\u0006\u0010\u001a\u001a\u00020\u00052\b\b\u0002\u0010#\u001a\u00020$J9\u0010%\u001a\u00020&2\u0006\u0010'\u001a\u00020\u001f2\u0006\u0010(\u001a\u00020\u00052\u001a\b\u0002\u0010)\u001a\u0014\u0012\u0004\u0012\u00020\u001f\u0012\u0004\u0012\u00020\u001f\u0012\u0004\u0012\u00020&0*H\u0000¢\u0006\u0002\b+J\u0018\u0010,\u001a\u00020&2\u0006\u0010-\u001a\u00020\u001f2\u0006\u0010'\u001a\u00020\u001fH\u0002J2\u0010.\u001a\u0004\u0018\u00010\u00052\u0006\u0010 \u001a\u00020\u001f2\u0006\u0010!\u001a\u00020\f2\u0006\u0010\u0017\u001a\u00020\f2\u0006\u0010\"\u001a\u00020\f2\b\b\u0002\u0010#\u001a\u00020$J\u000e\u0010 \u001a\u00020\u001f2\u0006\u0010/\u001a\u000200J\u0016\u00101\u001a\u00020\u001f2\u0006\u0010 \u001a\u00020\u001f2\u0006\u0010\u0017\u001a\u00020\fJ\u0016\u00102\u001a\u00020\u00132\u0006\u0010 \u001a\u00020\u001f2\u0006\u0010\u0017\u001a\u00020\fJ\u0016\u00103\u001a\u00020\u00132\u0006\u0010 \u001a\u00020\u001f2\u0006\u0010\u0017\u001a\u00020\fJ\u0014\u00104\u001a\b\u0012\u0004\u0012\u00020\f052\u0006\u0010 \u001a\u00020\u001fJ \u00106\u001a\u00020\u00052\u0006\u0010!\u001a\u00020\f2\u0006\u0010\u0017\u001a\u00020\f2\u0006\u0010\"\u001a\u00020\fH\u0002J\u0010\u00107\u001a\u00020\f2\u0006\u0010\u0017\u001a\u00020\fH\u0002R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0007\u001a\u00020\bX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\t\u001a\u00020\bX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\n\u001a\u00020\bX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u000b\u001a\u00020\fX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\r\u001a\u00020\fX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u000e\u001a\u00020\fX\u0082T¢\u0006\u0002\n\u0000¨\u0006;"}, d2 = {"Lcom/zcplay/plugin/sdk/EncryptedExtensionVault;", "", "<init>", "()V", "SERVER_ENVELOPE_MAGIC", "", "LOCAL_VAULT_MAGIC", "ENVELOPE_HEADER_LEN", "", "GCM_TAG_BITS", "NONCE_LEN", "KEYSTORE_PROVIDER", "", "VAULT_KEY_ALIAS", "VAULT_SUBDIR", "loadKey", "Ljavax/crypto/SecretKey;", "alias", "isServerEnvelope", "", "bytes", "deriveTransportAesKey", "transportSeedBytes", "extensionId", "deviceId", "wrapServerEnvelope", "rawZkModBytes", "nonce", "unwrapServerEnvelope", "envelopeBytes", "sealToVault", "Ljava/io/File;", "vaultRootDir", "packageName", "deviceFingerprint", "keyProvider", "Lcom/zcplay/plugin/sdk/EncryptedExtensionVault$VaultKeyProvider;", "writeSealedFile", "", "target", "ciphertext", "replace", "Lkotlin/Function2;", "writeSealedFile$plugin_sdk", "replaceVaultFile", "tmp", "openFromVault", "context", "Landroid/content/Context;", "vaultFile", "hasVaultEntry", "removeVaultEntry", "listSealedExtensionIds", "", "buildLocalVaultAad", "sanitizeExtensionFileName", "VaultKeyProvider", "AndroidKeyStoreVaultKeyProvider", "TrialKey", "plugin-sdk"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class EncryptedExtensionVault {
     private static final int ENVELOPE_HEADER_LEN = 18;
@@ -58,7 +57,6 @@ public final class EncryptedExtensionVault {
     private static final byte[] SERVER_ENVELOPE_MAGIC = {90, 75, 69, 49};
     private static final byte[] LOCAL_VAULT_MAGIC = {90, 75, 86, 49};
 
-    /* JADX INFO: compiled from: EncryptedExtensionVault.kt */
     @Metadata(d1 = {"\u0000\u0010\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0000\bf\u0018\u00002\u00020\u0001J\b\u0010\u0002\u001a\u00020\u0003H&¨\u0006\u0004À\u0006\u0003"}, d2 = {"Lcom/zcplay/plugin/sdk/EncryptedExtensionVault$VaultKeyProvider;", "", "getOrCreateAesKey", "Ljavax/crypto/SecretKey;", "plugin-sdk"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public interface VaultKeyProvider {
         SecretKey getOrCreateAesKey();
@@ -67,7 +65,6 @@ public final class EncryptedExtensionVault {
     private EncryptedExtensionVault() {
     }
 
-    /* JADX INFO: compiled from: EncryptedExtensionVault.kt */
     @Metadata(d1 = {"\u0000\u0012\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\bÆ\u0002\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\b\u0010\u0004\u001a\u00020\u0005H\u0016¨\u0006\u0006"}, d2 = {"Lcom/zcplay/plugin/sdk/EncryptedExtensionVault$AndroidKeyStoreVaultKeyProvider;", "Lcom/zcplay/plugin/sdk/EncryptedExtensionVault$VaultKeyProvider;", "<init>", "()V", "getOrCreateAesKey", "Ljavax/crypto/SecretKey;", "plugin-sdk"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final class AndroidKeyStoreVaultKeyProvider implements VaultKeyProvider {
         public static final AndroidKeyStoreVaultKeyProvider INSTANCE = new AndroidKeyStoreVaultKeyProvider();
@@ -81,7 +78,6 @@ public final class EncryptedExtensionVault {
         }
     }
 
-    /* JADX INFO: compiled from: EncryptedExtensionVault.kt */
     @Metadata(d1 = {"\u0000\u001e\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0002\n\u0000\u0018\u00002\u00020\u0001B\u000f\u0012\u0006\u0010\u0002\u001a\u00020\u0003¢\u0006\u0004\b\u0004\u0010\u0005J\b\u0010\u0007\u001a\u00020\bH\u0016J\u0006\u0010\t\u001a\u00020\nR\u000e\u0010\u0006\u001a\u00020\u0003X\u0082\u0004¢\u0006\u0002\n\u0000¨\u0006\u000b"}, d2 = {"Lcom/zcplay/plugin/sdk/EncryptedExtensionVault$TrialKey;", "Lcom/zcplay/plugin/sdk/EncryptedExtensionVault$VaultKeyProvider;", TtmlNode.ATTR_ID, "", "<init>", "(Ljava/lang/String;)V", "alias", "getOrCreateAesKey", "Ljavax/crypto/SecretKey;", "destroy", "", "plugin-sdk"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final class TrialKey implements VaultKeyProvider {
         private final String alias;
@@ -105,7 +101,6 @@ public final class EncryptedExtensionVault {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final synchronized SecretKey loadKey(String alias) {
         KeyStore keyStore = KeyStore.getInstance(KEYSTORE_PROVIDER);
         keyStore.load(null);
@@ -240,7 +235,6 @@ public final class EncryptedExtensionVault {
         return fileVaultFile;
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
     public static /* synthetic */ void writeSealedFile$plugin_sdk$default(EncryptedExtensionVault encryptedExtensionVault, File file, byte[] bArr, Function2 function2, int i, Object obj) throws IOException {
         if ((i & 4) != 0) {
             function2 = new EncryptedExtensionVault$writeSealedFile$1(encryptedExtensionVault);
@@ -282,7 +276,6 @@ public final class EncryptedExtensionVault {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void replaceVaultFile(File tmp, File target) throws IOException {
         if (Build.VERSION.SDK_INT >= 26) {
             try {
@@ -410,7 +403,6 @@ public final class EncryptedExtensionVault {
         return bArrDigest;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final String sanitizeExtensionFileName(String extensionId) {
         return new Regex("[^a-zA-Z0-9._-]").replace(StringsKt.trim((CharSequence) extensionId).toString(), "_");
     }

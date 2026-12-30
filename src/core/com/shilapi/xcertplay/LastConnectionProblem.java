@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay;
 
-/* JADX INFO: compiled from: LastConnectionProblem.kt */
 @kotlin.Metadata(d1 = {"\u0000H\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0002\b\u0003\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\bÀ\u0002\u0018\u00002\u00020\u0001:\u0001\u001bB\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0016\u0010\b\u001a\u00020\t2\u0006\u0010\n\u001a\u00020\u000b2\u0006\u0010\f\u001a\u00020\rJ\u000e\u0010\u000e\u001a\u00020\t2\u0006\u0010\n\u001a\u00020\u000bJ\u0010\u0010\u000f\u001a\u0004\u0018\u00010\u00102\u0006\u0010\n\u001a\u00020\u000bJ\u001a\u0010\u0011\u001a\u0004\u0018\u00010\u00052\u0006\u0010\n\u001a\u00020\u000b2\b\b\u0002\u0010\u0012\u001a\u00020\u0013J\u000e\u0010\u0014\u001a\u00020\u00052\u0006\u0010\n\u001a\u00020\u000bJ\u0012\u0010\u0015\u001a\u0004\u0018\u00010\u00162\u0006\u0010\u0017\u001a\u00020\u0005H\u0002J\u0018\u0010\u0018\u001a\n \u001a*\u0004\u0018\u00010\u00190\u00192\u0006\u0010\n\u001a\u00020\u000bH\u0002R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0007\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000¨\u0006\u001c"}, d2 = {"Lcom/shilapi/xcertplay/LastConnectionProblem;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "PREFS", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "KEY_PROBLEM", "KEY_AT", "follow", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "context", "Landroid/content/Context;", "status", "Lcom/shilapi/xcertplay/orchestration/CarPlayStatus;", "clear", "load", "Lcom/shilapi/xcertplay/LastConnectionProblem$Record;", "homeLine", "hideHotspotOff", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "report", "parse", "Lcom/shilapi/xcertplay/ConnectionProblem;", "token", "prefs", "Landroid/content/SharedPreferences;", "kotlin.jvm.PlatformType", "Record", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class LastConnectionProblem {
     public static final com.shilapi.xcertplay.LastConnectionProblem INSTANCE = new com.shilapi.xcertplay.LastConnectionProblem();
@@ -8,7 +7,6 @@ public final class LastConnectionProblem {
     private static final java.lang.String KEY_PROBLEM = "problem";
     private static final java.lang.String PREFS = "diplay_last_problem";
 
-    /* JADX INFO: compiled from: LastConnectionProblem.kt */
     @kotlin.Metadata(d1 = {"\u0000,\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\t\n\u0002\b\n\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0000\b\u0086\b\u0018\u00002\u00020\u0001B\u0017\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005¢\u0006\u0004\b\u0006\u0010\u0007J\t\u0010\f\u001a\u00020\u0003HÆ\u0003J\t\u0010\r\u001a\u00020\u0005HÆ\u0003J\u001d\u0010\u000e\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u0005HÆ\u0001J\u0013\u0010\u000f\u001a\u00020\u00102\b\u0010\u0011\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010\u0012\u001a\u00020\u0013HÖ\u0001J\t\u0010\u0014\u001a\u00020\u0015HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\b\u0010\tR\u0011\u0010\u0004\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\n\u0010\u000b¨\u0006\u0016"}, d2 = {"Lcom/shilapi/xcertplay/LastConnectionProblem$Record;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.LastConnectionProblem.KEY_PROBLEM, "Lcom/shilapi/xcertplay/ConnectionProblem;", "atMillis", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Lcom/shilapi/xcertplay/ConnectionProblem;J)V", "getProblem", "()Lcom/shilapi/xcertplay/ConnectionProblem;", "getAtMillis", "()J", "component1", "component2", "copy", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", "hashCode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "toString", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final /* data */ class Record {
         private final long atMillis;
@@ -24,12 +22,10 @@ public final class LastConnectionProblem {
             return record.copy(connectionProblem, j);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final com.shilapi.xcertplay.ConnectionProblem getProblem() {
             return this.problem;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final long getAtMillis() {
             return this.atMillis;
         }
@@ -141,7 +137,6 @@ public final class LastConnectionProblem {
         return context.getString(com.shilapi.xcertplay.host.R.string.last_connection_attempt, android.text.format.DateUtils.formatSameDayTime(recordLoad.getAtMillis(), java.lang.System.currentTimeMillis(), 3, 3), context.getString(recordLoad.fpFetchProblem().line()));
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     public final java.lang.String report(android.content.Context context) throws kotlin.NoWhenBranchMatchedException {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(context, "context");
         com.shilapi.xcertplay.LastConnectionProblem.Record recordLoad = load(context);

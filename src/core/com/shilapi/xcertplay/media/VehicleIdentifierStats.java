@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.media;
 
-/* JADX INFO: compiled from: VehicleIdentifierStats.kt */
 @kotlin.Metadata(d1 = {"\u0000r\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\t\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0010\"\n\u0002\b\b\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u000e\n\u0002\u0010\u0003\n\u0002\b\u0007\n\u0002\u0018\u0002\n\u0000\bÆ\u0002\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0015\u0010\f\u001a\u00020\r2\u0006\u0010\u000e\u001a\u00020\u000fH\u0000¢\u0006\u0002\b\u0010J\u0015\u0010\u001a\u001a\u00020\u00072\u0006\u0010\u001b\u001a\u00020\u0007H\u0000¢\u0006\u0002\b\u001cJ\u000e\u0010\u001d\u001a\u00020\r2\u0006\u0010\u001e\u001a\u00020\u000fJ \u0010\u001f\u001a\u00020\r2\u0006\u0010\u000e\u001a\u00020\u000f2\u0006\u0010 \u001a\u00020\u00072\u0006\u0010!\u001a\u00020\"H\u0002J\u0010\u0010#\u001a\u00020$2\u0006\u0010\u000e\u001a\u00020\u000fH\u0002Jm\u0010%\u001a\u0004\u0018\u00010\u00072\u0006\u0010\u000e\u001a\u00020\u000f2\b\b\u0002\u0010\u001b\u001a\u00020\u00072\u000e\b\u0002\u0010&\u001a\b\u0012\u0004\u0012\u00020$0'2 \b\u0002\u0010(\u001a\u001a\u0012\u0004\u0012\u00020\u000f\u0012\u0010\u0012\u000e\u0012\u0004\u0012\u00020+\u0012\u0004\u0012\u00020+0*0)2\u0016\b\u0002\u0010,\u001a\u0010\u0012\u0004\u0012\u00020+\u0012\u0006\u0012\u0004\u0018\u00010$0)H\u0000¢\u0006\u0004\b-\u0010.J\u0015\u0010/\u001a\u00020+2\u0006\u0010\u000e\u001a\u00020\u000fH\u0000¢\u0006\u0002\b0J\u001f\u00101\u001a\u0004\u0018\u00010$2\u0006\u0010\u000e\u001a\u00020\u000f2\u0006\u00102\u001a\u00020+H\u0002¢\u0006\u0002\u00103J\b\u00104\u001a\u00020$H\u0002J\u0018\u00105\u001a\n 6*\u0004\u0018\u00010+0+2\u0006\u00107\u001a\u00020\u0005H\u0002J\u0010\u00108\u001a\u00020+2\u0006\u00109\u001a\u00020:H\u0002J\u001d\u0010;\u001a\u00020+2\u0006\u0010<\u001a\u00020\u00012\u0006\u0010=\u001a\u00020$H\u0000¢\u0006\u0002\b>J\u001c\u0010?\u001a\u000e\u0012\u0004\u0012\u00020+\u0012\u0004\u0012\u00020+0*2\u0006\u0010\u000e\u001a\u00020\u000fH\u0002J*\u0010@\u001a\u000e\u0012\u0004\u0012\u00020+\u0012\u0004\u0012\u00020+0*2\u0006\u0010\u000e\u001a\u00020\u000f2\f\u0010A\u001a\b\u0012\u0004\u0012\u00020+0BH\u0002R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0007X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\t\u001a\u00020\nX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u000b\u001a\u00020\nX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0011\u001a\u00020\nX\u0082\u0004¢\u0006\u0002\n\u0000R\u001b\u0010\u0012\u001a\u00020\u00138BX\u0082\u0084\u0002¢\u0006\f\n\u0004\b\u0016\u0010\u0017\u001a\u0004\b\u0014\u0010\u0015R\u0014\u0010\u0018\u001a\b\u0012\u0004\u0012\u00020\u00050\u0019X\u0082\u0004¢\u0006\u0002\n\u0000¨\u0006C"}, d2 = {"Lcom/shilapi/xcertplay/media/VehicleIdentifierStats;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "PREFS", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "DAY", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "URL", "scheduled", "Ljava/util/concurrent/atomic/AtomicBoolean;", "enrolling", "enrollAfterPurchase", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "app", "Landroid/content/Context;", "enrollAfterPurchase$shared", "carBusy", "timer", "Landroid/os/Handler;", "getTimer", "()Landroid/os/Handler;", "timer$delegate", "Lkotlin/Lazy;", "placeholders", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "day", "now", "day$shared", "onAppOpened", "context", "schedule", "delay", "attempt", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "eligible", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "checkOnce", "available", "Lkotlin/Function0;", "read", "Lkotlin/Function1;", "Lkotlin/Pair;", "Lorg/json/JSONObject;", "send", "checkOnce$shared", "(Landroid/content/Context;JLkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;)Ljava/lang/Long;", "live", "live$shared", "submit", "payload", "(Landroid/content/Context;Lorg/json/JSONObject;)Ljava/lang/Boolean;", "serverEnabled", "failed", "kotlin.jvm.PlatformType", "reason", "failure", "t", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "readField", "manager", "vin", "readField$shared", "sample", "readCar", "fields", "Ljava/util/concurrent/atomic/AtomicReferenceArray;", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class VehicleIdentifierStats {
     private static final long DAY = 86400000;
@@ -11,7 +10,6 @@ public final class VehicleIdentifierStats {
     private static final java.util.concurrent.atomic.AtomicBoolean enrolling = new java.util.concurrent.atomic.AtomicBoolean();
     private static final java.util.concurrent.atomic.AtomicBoolean carBusy = new java.util.concurrent.atomic.AtomicBoolean();
 
-    /* JADX INFO: renamed from: timer$delegate, reason: from kotlin metadata */
     private static final kotlin.Lazy timer = kotlin.LazyKt.lazy(new kotlin.jvm.functions.Function0() { // from class: com.shilapi.xcertplay.media.VehicleIdentifierStats$$ExternalSyntheticLambda3
         public final java.lang.Object invoke() {
             return com.shilapi.xcertplay.media.VehicleIdentifierStats.timer_delegate$lambda$3();
@@ -19,7 +17,6 @@ public final class VehicleIdentifierStats {
     });
     private static final java.util.Set<java.lang.String> placeholders = kotlin.collections.SetsKt.setOf(new java.lang.String[]{"unknown", "null", "none", "undefined", "unavailable", "default", "notavailable", "invalid", "notsupported", com.shilapi.xcertplay.MapEmbedService.ERROR_UNSUPPORTED, com.shilapi.xcertplay.MapEmbedService.KEY_ERROR, "notset", "test", "dummy", "serialnumber", "0123456789", "0123456789abcdef", "1234567890", "12345678", "9774d56d682e549c", "1234567890abcdef", "abcdef0123456789"});
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final boolean serverEnabled() {
         return false;
     }
@@ -37,7 +34,6 @@ public final class VehicleIdentifierStats {
     private VehicleIdentifierStats() {
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void enrollAfterPurchase$lambda$2(final android.content.Context context) {
         enrolling.set(false);
         java.lang.Thread thread = new java.lang.Thread(new java.lang.Runnable() { // from class: com.shilapi.xcertplay.media.VehicleIdentifierStats$$ExternalSyntheticLambda5
@@ -50,7 +46,6 @@ public final class VehicleIdentifierStats {
         thread.start();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void enrollAfterPurchase$lambda$2$lambda$0(android.content.Context context) {
         com.shilapi.xcertplay.media.VehicleLink.INSTANCE.verify$shared(context, "register");
     }
@@ -59,7 +54,6 @@ public final class VehicleIdentifierStats {
         return (android.os.Handler) timer.getValue();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final android.os.Handler timer_delegate$lambda$3() {
         return new android.os.Handler(android.os.Looper.getMainLooper());
     }
@@ -77,7 +71,6 @@ public final class VehicleIdentifierStats {
         }, delay);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void schedule$lambda$7(final android.content.Context context, final int i) {
         java.lang.Thread thread = new java.lang.Thread(new java.lang.Runnable() { // from class: com.shilapi.xcertplay.media.VehicleIdentifierStats$$ExternalSyntheticLambda4
             @Override // java.lang.Runnable
@@ -89,7 +82,6 @@ public final class VehicleIdentifierStats {
         thread.start();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void schedule$lambda$7$lambda$5(android.content.Context context, int i) {
         android.content.Context context2;
         java.lang.Object obj;
@@ -130,7 +122,6 @@ public final class VehicleIdentifierStats {
         return kotlin.jvm.internal.Intrinsics.areEqual(kotlin.text.StringsKt.trimEnd(com.shilapi.xcertplay.media.ExtensionStoreClient.INSTANCE.baseUrl(context), new char[]{'/'}), com.shilapi.xcertplay.media.ExtensionStoreClient.DEFAULT_BASE_URL);
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
     public static /* synthetic */ java.lang.Long checkOnce$shared$default(com.shilapi.xcertplay.media.VehicleIdentifierStats vehicleIdentifierStats, final android.content.Context context, long j, kotlin.jvm.functions.Function0 function0, kotlin.jvm.functions.Function1 function1, kotlin.jvm.functions.Function1 function2, int i, java.lang.Object obj) {
         if ((i & 2) != 0) {
             j = java.lang.System.currentTimeMillis();
@@ -154,7 +145,6 @@ public final class VehicleIdentifierStats {
         return vehicleIdentifierStats.checkOnce$shared(context, j2, function3, function4, function2);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final java.lang.Boolean checkOnce$lambda$8(android.content.Context context, org.json.JSONObject jSONObject) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(jSONObject, com.shilapi.xcertplay.AppLocale.ITALIAN);
         return INSTANCE.submit(context, jSONObject);
@@ -290,7 +280,6 @@ public final class VehicleIdentifierStats {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final kotlin.Pair<org.json.JSONObject, org.json.JSONObject> sample(final android.content.Context app) {
         if (!carBusy.compareAndSet(false, true)) {
             return kotlin.TuplesKt.to(failed("timeout"), failed("timeout"));
@@ -323,7 +312,6 @@ public final class VehicleIdentifierStats {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Pair sample$lambda$13(android.content.Context context, java.util.concurrent.atomic.AtomicReferenceArray atomicReferenceArray) {
         try {
             return INSTANCE.fpScanAuto(context, atomicReferenceArray);
@@ -403,7 +391,6 @@ public final class VehicleIdentifierStats {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final java.lang.Object readCar$lambda$15(java.util.concurrent.CountDownLatch countDownLatch, java.lang.Object obj, java.lang.reflect.Method method, java.lang.Object[] objArr) {
         java.lang.String name = method.getName();
         if (name != null) {

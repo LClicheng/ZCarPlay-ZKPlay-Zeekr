@@ -30,12 +30,10 @@ import kotlin.jvm.internal.DefaultConstructorMarker;
 import kotlin.jvm.internal.Intrinsics;
 import kotlin.ranges.RangesKt;
 
-/* JADX INFO: compiled from: CinemaAudioPipeline.kt */
 @Metadata(d1 = {"\u0000\u0092\u0001\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u000e\n\u0002\u0010\u0002\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\t\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010 \n\u0002\u0018\u0002\n\u0002\b\u0017\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0010\u0007\n\u0002\b\u001f\n\u0002\u0010\u0012\n\u0002\b\n\n\u0002\u0018\u0002\n\u0002\b\b\b\u0000\u0018\u0000 w2\u00020\u0001:\u0001wB\u00ad\u0001\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\f\u0010\u0004\u001a\b\u0012\u0004\u0012\u00020\u00060\u0005\u0012\u0012\u0010\u0007\u001a\u000e\u0012\u0004\u0012\u00020\t\u0012\u0004\u0012\u00020\n0\b\u0012\u000e\b\u0002\u0010\u000b\u001a\b\u0012\u0004\u0012\u00020\f0\u0005\u0012\u000e\b\u0002\u0010\r\u001a\b\u0012\u0004\u0012\u00020\u000e0\u0005\u0012\u000e\b\u0002\u0010\u000f\u001a\b\u0012\u0004\u0012\u00020\u00060\u0005\u0012\u0014\b\u0002\u0010\u0010\u001a\u000e\u0012\u0004\u0012\u00020\u0006\u0012\u0004\u0012\u00020\n0\b\u0012\u000e\b\u0002\u0010\u0011\u001a\b\u0012\u0004\u0012\u00020\u00120\u0005\u0012\u0014\b\u0002\u0010\u0013\u001a\u000e\u0012\u0004\u0012\u00020\u0006\u0012\u0004\u0012\u00020\n0\b\u0012\u000e\b\u0002\u0010\u0014\u001a\b\u0012\u0004\u0012\u00020\u00150\u0005¢\u0006\u0004\b\u0016\u0010\u0017J\u0010\u0010F\u001a\u00020\u00062\u0006\u0010G\u001a\u00020\u000eH\u0002J\u0012\u0010H\u001a\u00020\u00062\b\b\u0002\u0010I\u001a\u00020\u0015H\u0002J \u0010J\u001a\u00020\u00062\u0006\u0010G\u001a\u00020\u000e2\u0006\u0010K\u001a\u00020\u00122\u0006\u0010I\u001a\u00020\u0015H\u0002J\u0015\u0010L\u001a\u00020\n2\u0006\u0010M\u001a\u00020\fH\u0000¢\u0006\u0002\bNJ\r\u0010O\u001a\u00020\u0006H\u0000¢\u0006\u0002\bPJ\u000e\u0010Q\u001a\u00020\n2\u0006\u0010R\u001a\u00020\fJ\u0006\u0010S\u001a\u00020\nJ\r\u0010T\u001a\u00020EH\u0000¢\u0006\u0002\bUJ\r\u0010V\u001a\u00020\u0006H\u0000¢\u0006\u0002\bWJ\b\u0010X\u001a\u00020\nH\u0002J\u0018\u0010Y\u001a\u00020\n2\u0006\u0010Z\u001a\u00020E2\u0006\u0010[\u001a\u00020\u0006H\u0002J\u001a\u0010\\\u001a\u00020\n2\u0006\u0010]\u001a\u00020\u00152\b\b\u0002\u0010^\u001a\u00020\u0006H\u0002J\b\u0010_\u001a\u00020\nH\u0002J\b\u0010`\u001a\u00020\nH\u0002J\u0017\u0010a\u001a\u00020\u00062\b\b\u0002\u0010I\u001a\u00020\u0015H\u0000¢\u0006\u0002\bbJ6\u0010c\u001a\u00020\n2\u0006\u0010d\u001a\u00020e2\u0006\u0010f\u001a\u00020\f2\u0006\u0010g\u001a\u00020\f2\u0006\u0010h\u001a\u00020\f2\u000e\b\u0002\u0010i\u001a\b\u0012\u0004\u0012\u00020\u00060\u0005J*\u0010j\u001a\u00020\n2\u0006\u0010h\u001a\u00020\f2\u0006\u0010k\u001a\u00020\u00062\u0006\u0010l\u001a\u00020\f2\b\b\u0002\u0010m\u001a\u00020\u0006H\u0002J\u001a\u0010n\u001a\u0004\u0018\u00010\u001f2\u0006\u0010h\u001a\u00020\f2\u0006\u0010o\u001a\u00020pH\u0002J\b\u0010q\u001a\u00020\nH\u0002J\u0006\u0010r\u001a\u00020\nJ\u0017\u0010s\u001a\u0004\u0018\u00010\f2\u0006\u0010t\u001a\u00020\u0006H\u0002¢\u0006\u0002\u0010uJ\b\u0010v\u001a\u00020\nH\u0002R\u000e\u0010\u0002\u001a\u00020\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\u0004\u001a\b\u0012\u0004\u0012\u00020\u00060\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010\u0007\u001a\u000e\u0012\u0004\u0012\u00020\t\u0012\u0004\u0012\u00020\n0\bX\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\u000b\u001a\b\u0012\u0004\u0012\u00020\f0\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\r\u001a\b\u0012\u0004\u0012\u00020\u000e0\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\u000f\u001a\b\u0012\u0004\u0012\u00020\u00060\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010\u0010\u001a\u000e\u0012\u0004\u0012\u00020\u0006\u0012\u0004\u0012\u00020\n0\bX\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\u0011\u001a\b\u0012\u0004\u0012\u00020\u00120\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010\u0013\u001a\u000e\u0012\u0004\u0012\u00020\u0006\u0012\u0004\u0012\u00020\n0\bX\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\u0014\u001a\b\u0012\u0004\u0012\u00020\u00150\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u001d\u0010\u0018\u001a\u0004\u0018\u00010\u00198BX\u0082\u0084\u0002¢\u0006\f\n\u0004\b\u001c\u0010\u001d\u001a\u0004\b\u001a\u0010\u001bR\u0010\u0010\u001e\u001a\u0004\u0018\u00010\u001fX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010 \u001a\u0004\u0018\u00010!X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\"\u001a\u0004\u0018\u00010#X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010$\u001a\u0004\u0018\u00010%X\u0082\u000e¢\u0006\u0002\n\u0000R\u0014\u0010&\u001a\b\u0012\u0004\u0012\u00020(0'X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010)\u001a\u00020\fX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010*\u001a\u00020\fX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010+\u001a\u00020\u0006X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010,\u001a\u00020\fX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010-\u001a\u00020\u0006X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010.\u001a\u00020\u0006X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010/\u001a\u00020\u0006X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00100\u001a\u00020\u0006X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00101\u001a\u00020\u0006X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00102\u001a\u00020\fX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00103\u001a\u00020\u0006X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00104\u001a\u00020\u0006X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00105\u001a\u00020\u0015X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00106\u001a\u00020\u0006X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00107\u001a\u00020\u0006X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00108\u001a\u00020\u0015X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00109\u001a\u00020\u0015X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010:\u001a\u00020\u0015X\u0082\u000e¢\u0006\u0002\n\u0000R\u001e\u0010<\u001a\u00020\f2\u0006\u0010;\u001a\u00020\f@BX\u0080\u000e¢\u0006\b\n\u0000\u001a\u0004\b=\u0010>R\u000e\u0010?\u001a\u00020@X\u0082\u0004¢\u0006\u0002\n\u0000R\u001e\u0010A\u001a\u00020\t2\u0006\u0010;\u001a\u00020\t@BX\u0086\u000e¢\u0006\b\n\u0000\u001a\u0004\bB\u0010CR\u000e\u0010D\u001a\u00020EX\u0082\u000e¢\u0006\u0002\n\u0000¨\u0006x"}, d2 = {"Lcom/zcplay/ext/cinema/CinemaAudioPipeline;", "", "context", "Landroid/content/Context;", "surroundEnabledProvider", "Lkotlin/Function0;", "", "onLog", "Lkotlin/Function1;", "", "", "audioFocusModeProvider", "", "systemAudioSnapshotProvider", "Lcom/zcplay/ext/cinema/CinemaSystemAudioSnapshot;", "surroundInstalledProvider", "onMuteStateChanged", "carPlayBridgeProvider", "Lcom/zcplay/ext/cinema/CarPlayAudioCoexistenceSnapshot;", "onExternalMediaActiveChanged", "nowMsProvider", "", "<init>", "(Landroid/content/Context;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function0;)V", "mainHandler", "Landroid/os/Handler;", "getMainHandler", "()Landroid/os/Handler;", "mainHandler$delegate", "Lkotlin/Lazy;", "track", "Landroid/media/AudioTrack;", "focusRequest", "Landroid/media/AudioFocusRequest;", "legacyFocusListener", "Landroid/media/AudioManager$OnAudioFocusChangeListener;", "upmixer", "Lcom/zcplay/plugin/sdk/PcmUpmixerSession;", "dspChain", "", "Lcom/zcplay/plugin/sdk/GenericPcmProcessor;", "activeSampleRate", "activeChannels", "activeSurroundFlag", "activeFocusMode", "interruptedByNavigation", "interruptedByTransient", "hadFocusLossDuringNav", "needsTrackRefreshAfterNavLoss", "permanentLossConfirmed", "recoveryAttempts", "focusHeld", "focusRegisteredWithSystem", "manualReclaimUntilMs", "lastNotifiedMuted", "mixModeNavWasActive", "lastMixNavProbeMs", "lastSeenCarPlayNavEndMs", "pendingMixRefreshAfterNavMs", "value", "systemAbandonCallCountForTest", "getSystemAbandonCallCountForTest$ext_airplay_cinema", "()I", "recoveryRunnable", "Ljava/lang/Runnable;", "activeChannelLabel", "getActiveChannelLabel", "()Ljava/lang/String;", "focusGain", "", "hasOtherExternalMediaActive", "snap", "isCarPlayAudioActiveNow", "nowMs", "isCarPlayOrExternalMediaBlocking", "bridge", "handleAudioFocusChange", "focusChange", "handleAudioFocusChange$ext_airplay_cinema", "pollNavigationRecoveryStep", "pollNavigationRecoveryStep$ext_airplay_cinema", "onFocusModeChanged", "newMode", "reclaimAudioFocusManually", "currentFocusGain", "currentFocusGain$ext_airplay_cinema", "isMutedByFocusLoss", "isMutedByFocusLoss$ext_airplay_cinema", "publishExternalMixActiveStateLocked", "setFocusGainLocked", "gain", "mutedByFocus", "scheduleRecoveryWatchdog", "delayMs", "resetCounter", "cancelRecoveryWatchdog", "runRecoveryPoll", "checkMixModeNavigationTransition", "checkMixModeNavigationTransition$ext_airplay_cinema", "writeStereoPcm16", "pcm", "", "offset", "length", "sampleRate", "current", "reconfigure", "wantSurround", "wantFocusMode", "isTrackRefreshOnly", "tryBuildAudioTrack", "spec", "Lcom/zcplay/plugin/sdk/SurroundLayoutSpec;", "releaseTrackAndDspOnly", "release", "requestMediaFocus", "reclaiming", "(Z)Ljava/lang/Integer;", "abandonMediaFocus", "Companion", AirPlayCinemaExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class CinemaAudioPipeline {
     private static final long CARPLAY_MUSIC_GRANT_GRACE_MS = 3500;
 
-    /* JADX INFO: renamed from: Companion, reason: from kotlin metadata */
     public static final Companion INSTANCE = new Companion(null);
     private static final long MANUAL_RECLAIM_GRACE_MS = 1500;
     public static final int MASK_5_1 = 252;
@@ -70,7 +68,6 @@ public final class CinemaAudioPipeline {
     private long lastSeenCarPlayNavEndMs;
     private AudioManager.OnAudioFocusChangeListener legacyFocusListener;
 
-    /* JADX INFO: renamed from: mainHandler$delegate, reason: from kotlin metadata */
     private final Lazy mainHandler;
     private long manualReclaimUntilMs;
     private boolean mixModeNavWasActive;
@@ -90,17 +87,14 @@ public final class CinemaAudioPipeline {
     private AudioTrack track;
     private PcmUpmixerSession upmixer;
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final int _init_$lambda$0() {
         return 1;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean writeStereoPcm16$lambda$23() {
         return true;
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
     public CinemaAudioPipeline(Context context, Function0<Boolean> function0, Function1<? super String, Unit> function1, Function0<Integer> function2, Function0<CinemaSystemAudioSnapshot> function3, Function0<Boolean> function4, Function1<? super Boolean, Unit> function5, Function0<CarPlayAudioCoexistenceSnapshot> function6, Function1<? super Boolean, Unit> function7, Function0<Long> function8) {
         Intrinsics.checkNotNullParameter(context, "context");
         Intrinsics.checkNotNullParameter(function0, "surroundEnabledProvider");
@@ -171,33 +165,27 @@ public final class CinemaAudioPipeline {
         } : function8);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final CinemaSystemAudioSnapshot _init_$lambda$1(Context context) {
         return INSTANCE.fpProbeSysSound(context);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean _init_$lambda$2() {
         return INSTANCE.fpVerifySpatialUpmixModInstalled();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit _init_$lambda$3(boolean z) {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final CarPlayAudioCoexistenceSnapshot _init_$lambda$4() {
         return CinemaCarPlayBridge.INSTANCE.fpScanSnapshot();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit _init_$lambda$5(boolean z) {
         CinemaCarPlayBridge.INSTANCE.fpAssignFlipSoundLive(z);
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: compiled from: CinemaAudioPipeline.kt */
     @Metadata(d1 = {"\u0000H\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\b\n\u0002\b\u0003\n\u0002\u0010\u0007\n\u0000\n\u0002\u0010\t\n\u0002\b\b\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\b\u0086\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0006\u0010\u0015\u001a\u00020\u0016J\u0006\u0010\u0017\u001a\u00020\u0018J\u0006\u0010\u0019\u001a\u00020\u0018J\u0006\u0010\u001a\u001a\u00020\u001bJ\u000e\u0010\u001c\u001a\u00020\u001d2\u0006\u0010\u001e\u001a\u00020\u001fR\u000e\u0010\u0004\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0007X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\u0007X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\t\u001a\u00020\u0007X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\n\u001a\u00020\u000bX\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\f\u001a\u00020\rX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u000e\u001a\u00020\rX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u000f\u001a\u00020\rX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0010\u001a\u00020\rX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0011\u001a\u00020\rX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0012\u001a\u00020\u0007X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0013\u001a\u00020\rX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0014\u001a\u00020\rX\u0082T¢\u0006\u0002\n\u0000¨\u0006 "}, d2 = {"Lcom/zcplay/ext/cinema/CinemaAudioPipeline$Companion;", "", "<init>", "()V", "SURROUND_UPMIX_EXTENSION_ID", "", "MASK_7_1_4", "", "MASK_5_1", "MASK_STEREO", "NAV_DUCK_GAIN", "", "NAV_RECOVERY_INITIAL_DELAY_MS", "", "NAV_RECOVERY_POLL_INTERVAL_MS", "NAV_END_SETTLE_MS", "CARPLAY_MUSIC_GRANT_GRACE_MS", "MANUAL_RECLAIM_GRACE_MS", "MAX_RECOVERY_ATTEMPTS", "MIX_NAV_CHECK_INTERVAL_MS", "MIX_NAV_REFRESH_SETTLE_MS", "isSurroundUpmixPluginInstalled", "", "layout714", "Lcom/zcplay/plugin/sdk/SurroundLayoutSpec;", "layout51", "defaultCinemaLevels", "Lcom/zcplay/plugin/sdk/SurroundLevelsSpec;", "probeSystemAudio", "Lcom/zcplay/ext/cinema/CinemaSystemAudioSnapshot;", "context", "Landroid/content/Context;", AirPlayCinemaExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final class Companion {
         public /* synthetic */ Companion(DefaultConstructorMarker defaultConstructorMarker) {
@@ -305,7 +293,6 @@ public final class CinemaAudioPipeline {
         return (Handler) this.mainHandler.getValue();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Handler mainHandler_delegate$lambda$8(CinemaAudioPipeline cinemaAudioPipeline) {
         Object obj;
         try {
@@ -319,7 +306,6 @@ public final class CinemaAudioPipeline {
         return (Handler) (Result.isFailure-impl(obj) ? null : obj);
     }
 
-    /* JADX INFO: renamed from: getSystemAbandonCallCountForTest$ext_airplay_cinema, reason: from getter */
     public final int getSystemAbandonCallCountForTest() {
         return this.systemAbandonCallCountForTest;
     }
@@ -328,7 +314,6 @@ public final class CinemaAudioPipeline {
         return this.activeChannelLabel;
     }
 
-    /* JADX WARN: Code duplicated, block: B:22:0x004b  */
     private final boolean fpHoldsOtherOuterMediaLive(CinemaSystemAudioSnapshot cinemaSystemAudioSnapshot) {
         int i;
         Object obj;
@@ -363,7 +348,6 @@ public final class CinemaAudioPipeline {
         return cinemaAudioPipeline.fpVerifyAutoStreamSoundLiveNow(j);
     }
 
-    /* JADX WARN: Code duplicated, block: B:16:0x0053  */
     private final boolean fpVerifyAutoStreamSoundLiveNow(long j) {
         Object obj;
         boolean z;
@@ -393,7 +377,6 @@ public final class CinemaAudioPipeline {
         return carPlayAudioCoexistenceSnapshot2.fpFetchAutoStreamMediaLive() || carPlayAudioCoexistenceSnapshot2.fpFetchAutoStreamNavLive() || carPlayAudioCoexistenceSnapshot2.fpFetchAutoStreamPrioritySpeechLive() || z;
     }
 
-    /* JADX WARN: Code duplicated, block: B:9:0x001d  */
     private final boolean fpVerifyAutoStreamOrOuterMediaBlocking(CinemaSystemAudioSnapshot cinemaSystemAudioSnapshot, CarPlayAudioCoexistenceSnapshot carPlayAudioCoexistenceSnapshot, long j) {
         boolean z;
         if (carPlayAudioCoexistenceSnapshot.fpFetchFinalAutoStreamTrackGrantedAtMs() > 0) {
@@ -513,7 +496,6 @@ public final class CinemaAudioPipeline {
         }
     }
 
-    /* JADX WARN: Code duplicated, block: B:83:0x015e A[Catch: all -> 0x01aa, TryCatch #0 {, blocks: (B:4:0x0005, B:6:0x0017, B:9:0x001f, B:11:0x0023, B:13:0x0027, B:16:0x002d, B:21:0x0056, B:24:0x0067, B:29:0x0087, B:32:0x009f, B:34:0x00a9, B:37:0x00b1, B:39:0x00b7, B:42:0x00bf, B:44:0x00c5, B:47:0x00eb, B:49:0x00f5, B:53:0x0104, B:55:0x0108, B:58:0x0112, B:60:0x0121, B:62:0x0125, B:75:0x014b, B:77:0x0151, B:83:0x015e, B:85:0x0165, B:80:0x0156, B:65:0x012c, B:67:0x0132, B:69:0x0136, B:84:0x0162, B:88:0x0189, B:90:0x018d, B:93:0x0197, B:95:0x019b, B:28:0x007d, B:20:0x004c, B:98:0x01a5, B:17:0x0039, B:25:0x006a), top: B:104:0x0005, inners: #1, #2 }] */
     public final synchronized boolean pollNavigationRecoveryStep$ext_airplay_cinema() {
         Object obj;
         Object obj2;
@@ -702,7 +684,6 @@ public final class CinemaAudioPipeline {
         }
     }
 
-    /* JADX INFO: renamed from: currentFocusGain$ext_airplay_cinema, reason: from getter */
     public final float getFocusGain() {
         return this.focusGain;
     }
@@ -711,7 +692,6 @@ public final class CinemaAudioPipeline {
         return this.focusGain <= 0.001f || this.permanentLossConfirmed;
     }
 
-    /* JADX WARN: Code duplicated, block: B:11:0x0021  */
     private final void fpPublishOuterMixLivePhaseLocked() {
         boolean z;
         if (this.track != null && !this.permanentLossConfirmed && this.focusGain > 0.001f) {
@@ -772,7 +752,6 @@ public final class CinemaAudioPipeline {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void fpRunRescueSample() {
         pollNavigationRecoveryStep$ext_airplay_cinema();
     }
@@ -846,7 +825,6 @@ public final class CinemaAudioPipeline {
         return false;
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
     public static /* synthetic */ void writeStereoPcm16$default(CinemaAudioPipeline cinemaAudioPipeline, byte[] bArr, int i, int i2, int i3, Function0 function0, int i4, Object obj) {
         if ((i4 & 16) != 0) {
             function0 = new Function0() { // from class: com.zcplay.ext.cinema.CinemaAudioPipeline$$ExternalSyntheticLambda2

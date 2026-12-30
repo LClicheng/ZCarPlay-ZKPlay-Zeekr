@@ -33,7 +33,6 @@ import kotlin.jvm.internal.DefaultConstructorMarker;
 import kotlin.jvm.internal.Intrinsics;
 import kotlin.text.StringsKt;
 
-/* JADX INFO: compiled from: PerformancePlugin.kt */
 @Metadata(d1 = {"\u0000\u009a\u0001\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010 \n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\b\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\u0018\u00002\u00020\u00012\u00020\u00022\u00020\u00032\u00020\u0004B\u0007¢\u0006\u0004\b\u0005\u0010\u0006J\u0018\u0010\u0013\u001a\u00020\u00142\u0006\u0010\u000f\u001a\u00020\u00102\u0006\u0010\u0015\u001a\u00020\u0016H\u0016J \u0010\u0017\u001a\b\u0012\u0004\u0012\u00020\u00190\u00182\u0006\u0010\u001a\u001a\u00020\u001b2\b\u0010\u001c\u001a\u0004\u0018\u00010\u001dH\u0016J\u0010\u0010\u001e\u001a\u00020\u00142\u0006\u0010\u001c\u001a\u00020\u001dH\u0002J\u0018\u0010\u001f\u001a\u00020 2\u0006\u0010!\u001a\u00020\"2\u0006\u0010#\u001a\u00020$H\u0016J\u001a\u0010%\u001a\u0004\u0018\u00010&2\u0006\u0010'\u001a\u00020\b2\u0006\u0010(\u001a\u00020)H\u0016J\b\u00100\u001a\u00020\u0014H\u0002J\u0018\u00101\u001a\u00020\u00142\u0006\u0010!\u001a\u00020\"2\u0006\u00102\u001a\u000203H\u0002J\u001a\u00104\u001a\u0004\u0018\u0001052\u0006\u00106\u001a\u00020\b2\u0006\u0010!\u001a\u00020\"H\u0016J\b\u00107\u001a\u00020\u0014H\u0016R\u0014\u0010\u0007\u001a\u00020\bX\u0096D¢\u0006\b\n\u0000\u001a\u0004\b\t\u0010\nR\u0014\u0010\u000b\u001a\u00020\fX\u0096\u0004¢\u0006\b\n\u0000\u001a\u0004\b\r\u0010\u000eR\u000e\u0010\u000f\u001a\u00020\u0010X\u0082.¢\u0006\u0002\n\u0000R\u0010\u0010\u0011\u001a\u0004\u0018\u00010\u0012X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010*\u001a\u0004\u0018\u00010+X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010,\u001a\u00020-X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010.\u001a\u00020/X\u0082\u0004¢\u0006\u0002\n\u0000¨\u00068"}, d2 = {"Lcom/zcplay/ext/performance/PerformancePlugin;", "Lcom/zcplay/plugin/sdk/ZkExtensionPlugin;", "Lcom/zcplay/plugin/sdk/PluginSettingsContributor;", "Lcom/zcplay/plugin/sdk/UiContainerHook;", "Lcom/zcplay/plugin/sdk/BackgroundTaskHook;", "<init>", "()V", "extensionId", "", "getExtensionId", "()Ljava/lang/String;", "meta", "Lcom/zcplay/plugin/sdk/PluginMeta;", "getMeta", "()Lcom/zcplay/plugin/sdk/PluginMeta;", "host", "Lcom/zcplay/plugin/sdk/PluginRuntimeHost;", "current", "Lcom/zcplay/ext/performance/Screen;", "onPluginAttach", "", "registry", "Lcom/zcplay/plugin/sdk/PluginRegistry;", "contributeSettings", "", "Lcom/zcplay/plugin/sdk/PluginSettingsItem;", "anchor", "Lcom/zcplay/plugin/sdk/PluginSettingsAnchor;", "context", "Landroid/content/Context;", "openPerformance", "createCarPlayOverlay", "Lcom/zcplay/plugin/sdk/CarPlayOverlayHandle;", "activity", "Landroid/app/Activity;", "darkMode", "", "createServiceDelegate", "Lcom/zcplay/shell/api/ServiceDelegate;", "action", "service", "Landroid/app/Service;", "preview", "Lcom/zcplay/ext/performance/Instrument;", "ui", "Landroid/os/Handler;", "endPreview", "Ljava/lang/Runnable;", "stopPreview", "previewDisplay", "id", "", "createActivityDelegate", "Lcom/zcplay/shell/api/ActivityDelegate;", "route", "onPluginDetach", "ext-performance"}, k = SoundProfile.ELECTRIC, mv = {SoundProfile.V8, SoundProfile.V8, SoundProfile.FLAT6}, xi = 48)
 public final class PerformancePlugin implements ZkExtensionPlugin, PluginSettingsContributor, UiContainerHook, BackgroundTaskHook {
     private volatile Screen current;
@@ -113,13 +112,11 @@ public final class PerformancePlugin implements ZkExtensionPlugin, PluginSetting
         }, 32, (DefaultConstructorMarker) null), actionItem});
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit contributeSettings$lambda$0(Context context, boolean z) {
         PerformancePrefs.INSTANCE.fpStoreTrayEnabled(context, z);
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit contributeSettings$lambda$1(Context context, PerformancePlugin performancePlugin, int i) {
         if (context instanceof Activity) {
             performancePlugin.fpPreviewPanel((Activity) context, i);
@@ -127,7 +124,6 @@ public final class PerformancePlugin implements ZkExtensionPlugin, PluginSetting
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit contributeSettings$lambda$2(PerformancePlugin performancePlugin, String str) {
         Intrinsics.checkNotNullParameter(str, "it");
         Screen screen = performancePlugin.current;
@@ -137,7 +133,6 @@ public final class PerformancePlugin implements ZkExtensionPlugin, PluginSetting
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void openPerformance(Context context) {
         PluginRuntimeHost pluginRuntimeHost;
         boolean zFpOpPerformanceChinese = PerformanceLanguageKt.fpOpPerformanceChinese(context);
@@ -168,7 +163,6 @@ public final class PerformancePlugin implements ZkExtensionPlugin, PluginSetting
         Toast.makeText(context, !zFpOpPerformanceChinese ? "Unable to open Performance" : "性能测试页面启动失败", 0).show();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit createCarPlayOverlay$lambda$3(PerformancePlugin performancePlugin, Activity activity) {
         performancePlugin.openPerformance(activity);
         return Unit.INSTANCE;
@@ -199,7 +193,6 @@ public final class PerformancePlugin implements ZkExtensionPlugin, PluginSetting
         return null;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void stopPreview() {
         this.ui.removeCallbacks(this.endPreview);
         Instrument instrument = this.preview;
@@ -232,13 +225,11 @@ public final class PerformancePlugin implements ZkExtensionPlugin, PluginSetting
         this.ui.postDelayed(this.endPreview, 3000L);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final View previewDisplay$lambda$5(int i, Context context) {
         Intrinsics.checkNotNullParameter(context, "ctx");
         return InstrumentReadoutKt.fpOpDashboardArea(context, new InstrumentReadout(context, i));
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit previewDisplay$lambda$7(boolean z) {
         return Unit.INSTANCE;
     }
@@ -338,7 +329,6 @@ public final class PerformancePlugin implements ZkExtensionPlugin, PluginSetting
         return screen3;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit createActivityDelegate$lambda$8(PerformancePlugin performancePlugin, Screen screen) {
         Intrinsics.checkNotNullParameter(screen, "it");
         if (performancePlugin.current == screen) {
@@ -358,7 +348,6 @@ public final class PerformancePlugin implements ZkExtensionPlugin, PluginSetting
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void onPluginDetach$lambda$10(PerformancePlugin performancePlugin, Screen screen) {
         performancePlugin.stopPreview();
         PerformanceRuntime.INSTANCE.detach();

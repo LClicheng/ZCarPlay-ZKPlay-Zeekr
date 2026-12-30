@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.location;
 
-/* JADX INFO: compiled from: AndroidCarPlayLocationProvider.kt */
 @kotlin.Metadata(d1 = {"\u0000\u0090\u0001\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\t\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010 \n\u0002\u0010\u000e\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\b\n\u0002\b\u0007\n\u0002\u0010\u0006\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\b\u0003\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\u0002\n\u0002\b\u0002\n\u0002\u0010\"\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0017*\u0002),\u0018\u0000 N2\u00020\u0001:\u0002MNB-\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\b\b\u0002\u0010\u0004\u001a\u00020\u0005\u0012\b\b\u0002\u0010\u0006\u001a\u00020\u0007\u0012\b\b\u0002\u0010\b\u001a\u00020\t¢\u0006\u0004\b\n\u0010\u000bJ\b\u00101\u001a\u00020\tH\u0017J\b\u00102\u001a\u000203H\u0003J\u0016\u00104\u001a\u0002032\f\u00105\u001a\b\u0012\u0004\u0012\u00020\u001906H\u0016J\b\u00107\u001a\u000208H\u0016J\u0010\u00109\u001a\u0002032\u0006\u0010:\u001a\u00020\u0013H\u0016J\b\u0010;\u001a\u000203H\u0016J\b\u0010<\u001a\u00020\tH\u0016J\u0010\u0010@\u001a\u0002032\u0006\u0010A\u001a\u00020!H\u0016J\u000f\u0010B\u001a\u0004\u0018\u00010!H\u0002¢\u0006\u0002\u0010CJ\n\u0010D\u001a\u0004\u0018\u00010\u0013H\u0016J\u001a\u0010E\u001a\u0002032\b\u0010F\u001a\u0004\u0018\u00010\u00162\u0006\u0010G\u001a\u00020\tH\u0002J\b\u0010H\u001a\u00020\u0013H\u0016J\u0010\u0010I\u001a\u00020\u00132\u0006\u0010J\u001a\u00020\u0019H\u0002J\n\u0010K\u001a\u0004\u0018\u00010\u0016H\u0002J\u0010\u0010L\u001a\u00020\u00052\u0006\u0010F\u001a\u00020\u0016H\u0002R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0007X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\tX\u0082\u0004¢\u0006\u0002\n\u0000R\u0016\u0010\f\u001a\n \u000e*\u0004\u0018\u00010\r0\rX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u000f\u001a\u00020\u0010X\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\u0011\u001a\b\u0012\u0004\u0012\u00020\u00130\u0012X\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010\u0014\u001a\u000e\u0012\u0004\u0012\u00020\u0013\u0012\u0004\u0012\u00020\u00160\u0015X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0017\u001a\u00020\tX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0018\u001a\u00020\u0019X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u001a\u001a\u00020\u0005X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u001b\u001a\u00020\tX\u0082\u000e¢\u0006\u0002\n\u0000R\u0012\u0010\u001c\u001a\u0004\u0018\u00010\u0005X\u0082\u000e¢\u0006\u0004\n\u0002\u0010\u001dR\u000e\u0010\u001e\u001a\u00020\u0013X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u001f\u001a\u0004\u0018\u00010\u0016X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010 \u001a\u00020!X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\"\u001a\u00020\u0005X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010#\u001a\u00020$X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010%\u001a\u00020\u0010X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010&\u001a\u00020'X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010(\u001a\u00020)X\u0082\u0004¢\u0006\u0004\n\u0002\u0010*R\u0010\u0010+\u001a\u00020,X\u0082\u0004¢\u0006\u0004\n\u0002\u0010-R\u000e\u0010.\u001a\u00020\tX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010/\u001a\u0004\u0018\u000100X\u0082\u000e¢\u0006\u0002\n\u0000R\u0014\u0010=\u001a\u00020\u00058VX\u0096\u0004¢\u0006\u0006\u001a\u0004\b>\u0010?¨\u0006O"}, d2 = {"Lcom/shilapi/xcertplay/location/AndroidCarPlayLocationProvider;", "Lcom/shilapi/xcertplay/transport/Iap2LocationProvider;", "context", "Landroid/content/Context;", "preferredLocationAgeMillis", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "sourceMode", "Lcom/shilapi/xcertplay/location/LocationSourceMode;", "holdWhenParked", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Landroid/content/Context;JLcom/shilapi/xcertplay/location/LocationSourceMode;Z)V", "locationManager", "Landroid/location/LocationManager;", "kotlin.jvm.PlatformType", "stateLock", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "preferredProviders", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "latestFixes", "Ljava/util/concurrent/ConcurrentHashMap;", "Landroid/location/Location;", "fixArrived", "satellitesUsed", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "satellitesAtMillis", "reportingRequested", "positionSentAtMillis", "Ljava/lang/Long;", "constellationsUsed", "lastSentFix", "wheelSpeedMetersPerSecond", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "wheelSpeedAtMillis", "parkedHold", "Lcom/shilapi/xcertplay/location/ParkedLocationHold;", "periodLock", "period", "Lcom/shilapi/xcertplay/location/AndroidCarPlayLocationProvider$Period;", "listener", "com/shilapi/xcertplay/location/AndroidCarPlayLocationProvider$listener$1", "Lcom/shilapi/xcertplay/location/AndroidCarPlayLocationProvider$listener$1;", "gnssStatusListener", "com/shilapi/xcertplay/location/AndroidCarPlayLocationProvider$gnssStatusListener$1", "Lcom/shilapi/xcertplay/location/AndroidCarPlayLocationProvider$gnssStatusListener$1;", "started", "updatesThread", "Landroid/os/HandlerThread;", "start", "seedLastKnownLocations", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "onRequested", "components", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "reportingSnapshot", "Lcom/shilapi/xcertplay/transport/LocationReportingSnapshot;", "onReportSent", "sentence", "stop", "hasNewFix", "newFixPollMillis", "getNewFixPollMillis", "()Ljava/lang/Long;", "onVehicleSpeed", "metersPerSecond", "recentWheelSpeed", "()Ljava/lang/Double;", "latestNmea", "recordSent", "fix", "held", "diagnostics", "constellationName", "type", "latestFix", "ageMillis", "Period", "Companion", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class AndroidCarPlayLocationProvider implements com.shilapi.xcertplay.transport.Iap2LocationProvider {
     private static final long DEFAULT_PREFERRED_LOCATION_AGE_MILLIS = 30000;
@@ -82,8 +81,6 @@ public final class AndroidCarPlayLocationProvider implements com.shilapi.xcertpl
         this(context, (i & 2) != 0 ? 30000L : j, (i & 4) != 0 ? com.shilapi.xcertplay.location.LocationSourceMode.SATELLITE_FIRST : locationSourceMode, (i & 8) != 0 ? true : z);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX INFO: compiled from: AndroidCarPlayLocationProvider.kt */
     @kotlin.Metadata(d1 = {"\u00004\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\u0010\u000e\n\u0002\u0010\b\n\u0002\b\r\n\u0002\u0010\t\n\u0002\b\u0005\n\u0002\u0010\u0007\n\u0002\b\u000e\n\u0002\u0010\u0006\n\u0002\b\u000e\b\u0002\u0018\u00002\u00020\u0001B\u0007¢\u0006\u0004\b\u0002\u0010\u0003R\u001d\u0010\u0004\u001a\u000e\u0012\u0004\u0012\u00020\u0006\u0012\u0004\u0012\u00020\u00070\u0005¢\u0006\b\n\u0000\u001a\u0004\b\b\u0010\tR\u001d\u0010\n\u001a\u000e\u0012\u0004\u0012\u00020\u0006\u0012\u0004\u0012\u00020\u00070\u0005¢\u0006\b\n\u0000\u001a\u0004\b\u000b\u0010\tR\u001a\u0010\f\u001a\u00020\u0007X\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b\r\u0010\u000e\"\u0004\b\u000f\u0010\u0010R\u001a\u0010\u0011\u001a\u00020\u0007X\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b\u0012\u0010\u000e\"\u0004\b\u0013\u0010\u0010R\u001a\u0010\u0014\u001a\u00020\u0015X\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b\u0016\u0010\u0017\"\u0004\b\u0018\u0010\u0019R\u001a\u0010\u001a\u001a\u00020\u001bX\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b\u001c\u0010\u001d\"\u0004\b\u001e\u0010\u001fR\u001a\u0010 \u001a\u00020\u0007X\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b!\u0010\u000e\"\u0004\b\"\u0010\u0010R\u001e\u0010#\u001a\u0004\u0018\u00010\u001bX\u0086\u000e¢\u0006\u0010\n\u0002\u0010(\u001a\u0004\b$\u0010%\"\u0004\b&\u0010'R\u001a\u0010)\u001a\u00020*X\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b+\u0010,\"\u0004\b-\u0010.R\u001a\u0010/\u001a\u00020*X\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b0\u0010,\"\u0004\b1\u0010.R\u001a\u00102\u001a\u00020*X\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b3\u0010,\"\u0004\b4\u0010.R\u001a\u00105\u001a\u00020*X\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b6\u0010,\"\u0004\b7\u0010.¨\u00068"}, d2 = {"Lcom/shilapi/xcertplay/location/AndroidCarPlayLocationProvider$Period;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "received", "Ljava/util/TreeMap;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "getReceived", "()Ljava/util/TreeMap;", "sent", "getSent", "withoutFix", "getWithoutFix", "()I", "setWithoutFix", "(I)V", "held", "getHeld", "setHeld", "maxAgeMillis", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "getMaxAgeMillis", "()J", "setMaxAgeMillis", "(J)V", "maxSpeedMetersPerSecond", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "getMaxSpeedMetersPerSecond", "()F", "setMaxSpeedMetersPerSecond", "(F)V", "clockCorrected", "getClockCorrected", "setClockCorrected", "accuracyMeters", "getAccuracyMeters", "()Ljava/lang/Float;", "setAccuracyMeters", "(Ljava/lang/Float;)V", "Ljava/lang/Float;", "minLatitude", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "getMinLatitude", "()D", "setMinLatitude", "(D)V", "maxLatitude", "getMaxLatitude", "setMaxLatitude", "minLongitude", "getMinLongitude", "setMinLongitude", "maxLongitude", "getMaxLongitude", "setMaxLongitude", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     static final class Period {
         private java.lang.Float accuracyMeters;
@@ -111,7 +108,6 @@ public final class AndroidCarPlayLocationProvider implements com.shilapi.xcertpl
             this.withoutFix = i;
         }
 
-        /* JADX INFO: renamed from: fpFetchWithoutFix, reason: from getter */
         public final int getWithoutFix() {
             return this.withoutFix;
         }
@@ -120,7 +116,6 @@ public final class AndroidCarPlayLocationProvider implements com.shilapi.xcertpl
             this.held = i;
         }
 
-        /* JADX INFO: renamed from: fpFetchHeld, reason: from getter */
         public final int getHeld() {
             return this.held;
         }
@@ -129,7 +124,6 @@ public final class AndroidCarPlayLocationProvider implements com.shilapi.xcertpl
             this.maxAgeMillis = j;
         }
 
-        /* JADX INFO: renamed from: fpFetchMaxAgeMs, reason: from getter */
         public final long getMaxAgeMillis() {
             return this.maxAgeMillis;
         }
@@ -138,7 +132,6 @@ public final class AndroidCarPlayLocationProvider implements com.shilapi.xcertpl
             this.maxSpeedMetersPerSecond = f;
         }
 
-        /* JADX INFO: renamed from: fpFetchMaxVelMetersPerSecond, reason: from getter */
         public final float getMaxSpeedMetersPerSecond() {
             return this.maxSpeedMetersPerSecond;
         }
@@ -147,7 +140,6 @@ public final class AndroidCarPlayLocationProvider implements com.shilapi.xcertpl
             this.clockCorrected = i;
         }
 
-        /* JADX INFO: renamed from: fpFetchClockCorrected, reason: from getter */
         public final int getClockCorrected() {
             return this.clockCorrected;
         }
@@ -156,7 +148,6 @@ public final class AndroidCarPlayLocationProvider implements com.shilapi.xcertpl
             this.accuracyMeters = f;
         }
 
-        /* JADX INFO: renamed from: fpFetchAccuracyMeters, reason: from getter */
         public final java.lang.Float getAccuracyMeters() {
             return this.accuracyMeters;
         }
@@ -165,7 +156,6 @@ public final class AndroidCarPlayLocationProvider implements com.shilapi.xcertpl
             this.minLatitude = d;
         }
 
-        /* JADX INFO: renamed from: fpFetchMinLatitude, reason: from getter */
         public final double getMinLatitude() {
             return this.minLatitude;
         }
@@ -174,7 +164,6 @@ public final class AndroidCarPlayLocationProvider implements com.shilapi.xcertpl
             this.maxLatitude = d;
         }
 
-        /* JADX INFO: renamed from: fpFetchMaxLatitude, reason: from getter */
         public final double getMaxLatitude() {
             return this.maxLatitude;
         }
@@ -183,7 +172,6 @@ public final class AndroidCarPlayLocationProvider implements com.shilapi.xcertpl
             this.minLongitude = d;
         }
 
-        /* JADX INFO: renamed from: fpFetchMinLongitude, reason: from getter */
         public final double getMinLongitude() {
             return this.minLongitude;
         }
@@ -192,7 +180,6 @@ public final class AndroidCarPlayLocationProvider implements com.shilapi.xcertpl
             this.maxLongitude = d;
         }
 
-        /* JADX INFO: renamed from: fpFetchMaxLongitude, reason: from getter */
         public final double getMaxLongitude() {
             return this.maxLongitude;
         }
@@ -259,7 +246,6 @@ public final class AndroidCarPlayLocationProvider implements com.shilapi.xcertpl
         this.reportingRequested = true;
     }
 
-    /* JADX WARN: Code duplicated, block: B:9:0x002a  */
     @Override // com.shilapi.xcertplay.transport.Iap2LocationProvider
     public com.shilapi.xcertplay.transport.LocationReportingSnapshot reportingSnapshot() {
         boolean z = this.reportingRequested;
@@ -338,13 +324,6 @@ public final class AndroidCarPlayLocationProvider implements com.shilapi.xcertpl
         return dValueOf;
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
-    /* JADX WARN: Code duplicated, block: B:63:0x0111  */
-    /* JADX WARN: Code duplicated, block: B:64:0x0112  */
-    /* JADX WARN: Code duplicated, block: B:66:0x0115 A[Catch: all -> 0x015c, TryCatch #0 {all -> 0x015c, blocks: (B:22:0x005f, B:24:0x0063, B:28:0x006f, B:30:0x0078, B:35:0x0091, B:37:0x0097, B:39:0x00a7, B:42:0x00ae, B:47:0x00bb, B:50:0x00c9, B:61:0x00fd, B:66:0x0115, B:68:0x0123, B:72:0x0152, B:51:0x00d0, B:53:0x00d6, B:58:0x00ee, B:29:0x0074, B:25:0x0068), top: B:77:0x005f }] */
-    /* JADX WARN: Code duplicated, block: B:67:0x0121  */
-    /* JADX WARN: Code duplicated, block: B:70:0x014d  */
-    /* JADX WARN: Code duplicated, block: B:71:0x0150  */
     @Override // com.shilapi.xcertplay.transport.Iap2LocationProvider
     public java.lang.String latestNmea() throws kotlin.NoWhenBranchMatchedException {
         com.shilapi.xcertplay.location.ParkedLocationHold.Anchor anchorUpdate;
@@ -510,12 +489,10 @@ public final class AndroidCarPlayLocationProvider implements com.shilapi.xcertpl
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final java.lang.Integer recordSent$lambda$17$lambda$15(kotlin.jvm.functions.Function2 function2, java.lang.Object obj, java.lang.Object obj2) {
         return (java.lang.Integer) function2.invoke(obj, obj2);
     }
 
-    /* JADX WARN: Code duplicated, block: B:8:0x003a  */
     @Override // com.shilapi.xcertplay.transport.Iap2LocationProvider
     public java.lang.String diagnostics() {
         java.lang.String str;
@@ -578,7 +555,6 @@ public final class AndroidCarPlayLocationProvider implements com.shilapi.xcertpl
         return str5;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final java.lang.String fpConstellationTag(int i) {
         switch (i) {
             case 1:
@@ -600,7 +576,6 @@ public final class AndroidCarPlayLocationProvider implements com.shilapi.xcertpl
         }
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     private final android.location.Location fpNewestFix() throws kotlin.NoWhenBranchMatchedException {
         java.util.List<java.lang.String> list = this.preferredProviders;
         java.util.ArrayList arrayList = new java.util.ArrayList();

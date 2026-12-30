@@ -6,11 +6,9 @@ import kotlin.Metadata;
 import kotlin.jvm.internal.DefaultConstructorMarker;
 import kotlin.jvm.internal.Intrinsics;
 
-/* JADX INFO: compiled from: CarDspModels.kt */
 @Metadata(d1 = {"\u0000B\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0014\n\u0000\n\u0002\u0010\u0007\n\u0000\n\u0002\u0010\b\n\u0002\b\b\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\bA\n\u0002\u0010\u000e\n\u0002\b\u0002\b\u0080\b\u0018\u0000 \\2\u00020\u0001:\u0001\\Bã\u0001\u0012\b\b\u0002\u0010\u0002\u001a\u00020\u0003\u0012\b\b\u0002\u0010\u0004\u001a\u00020\u0005\u0012\b\b\u0002\u0010\u0006\u001a\u00020\u0007\u0012\b\b\u0002\u0010\b\u001a\u00020\t\u0012\b\b\u0002\u0010\n\u001a\u00020\u000b\u0012\b\b\u0002\u0010\f\u001a\u00020\u000b\u0012\b\b\u0002\u0010\r\u001a\u00020\u000b\u0012\b\b\u0002\u0010\u000e\u001a\u00020\u000b\u0012\b\b\u0002\u0010\u000f\u001a\u00020\u000b\u0012\b\b\u0002\u0010\u0010\u001a\u00020\u000b\u0012\b\b\u0002\u0010\u0011\u001a\u00020\u000b\u0012\b\b\u0002\u0010\u0012\u001a\u00020\u000b\u0012\b\b\u0002\u0010\u0013\u001a\u00020\u0014\u0012\b\b\u0002\u0010\u0015\u001a\u00020\t\u0012\b\b\u0002\u0010\u0016\u001a\u00020\u000b\u0012\b\b\u0002\u0010\u0017\u001a\u00020\u000b\u0012\b\b\u0002\u0010\u0018\u001a\u00020\u0019\u0012\b\b\u0002\u0010\u001a\u001a\u00020\u0003\u0012\b\b\u0002\u0010\u001b\u001a\u00020\u0003\u0012\b\b\u0002\u0010\u001c\u001a\u00020\u0003\u0012\b\b\u0002\u0010\u001d\u001a\u00020\u000b\u0012\b\b\u0002\u0010\u001e\u001a\u00020\u0005¢\u0006\u0004\b\u001f\u0010 J\u0013\u0010@\u001a\u00020\u00032\b\u0010A\u001a\u0004\u0018\u00010\u0001H\u0096\u0002J\b\u0010B\u001a\u00020\u000bH\u0016J\t\u0010C\u001a\u00020\u0003HÆ\u0003J\t\u0010D\u001a\u00020\u0005HÆ\u0003J\t\u0010E\u001a\u00020\u0007HÆ\u0003J\t\u0010F\u001a\u00020\tHÆ\u0003J\t\u0010G\u001a\u00020\u000bHÆ\u0003J\t\u0010H\u001a\u00020\u000bHÆ\u0003J\t\u0010I\u001a\u00020\u000bHÆ\u0003J\t\u0010J\u001a\u00020\u000bHÆ\u0003J\t\u0010K\u001a\u00020\u000bHÆ\u0003J\t\u0010L\u001a\u00020\u000bHÆ\u0003J\t\u0010M\u001a\u00020\u000bHÆ\u0003J\t\u0010N\u001a\u00020\u000bHÆ\u0003J\t\u0010O\u001a\u00020\u0014HÆ\u0003J\t\u0010P\u001a\u00020\tHÆ\u0003J\t\u0010Q\u001a\u00020\u000bHÆ\u0003J\t\u0010R\u001a\u00020\u000bHÆ\u0003J\t\u0010S\u001a\u00020\u0019HÆ\u0003J\t\u0010T\u001a\u00020\u0003HÆ\u0003J\t\u0010U\u001a\u00020\u0003HÆ\u0003J\t\u0010V\u001a\u00020\u0003HÆ\u0003J\t\u0010W\u001a\u00020\u000bHÆ\u0003J\t\u0010X\u001a\u00020\u0005HÆ\u0003Jå\u0001\u0010Y\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u00052\b\b\u0002\u0010\u0006\u001a\u00020\u00072\b\b\u0002\u0010\b\u001a\u00020\t2\b\b\u0002\u0010\n\u001a\u00020\u000b2\b\b\u0002\u0010\f\u001a\u00020\u000b2\b\b\u0002\u0010\r\u001a\u00020\u000b2\b\b\u0002\u0010\u000e\u001a\u00020\u000b2\b\b\u0002\u0010\u000f\u001a\u00020\u000b2\b\b\u0002\u0010\u0010\u001a\u00020\u000b2\b\b\u0002\u0010\u0011\u001a\u00020\u000b2\b\b\u0002\u0010\u0012\u001a\u00020\u000b2\b\b\u0002\u0010\u0013\u001a\u00020\u00142\b\b\u0002\u0010\u0015\u001a\u00020\t2\b\b\u0002\u0010\u0016\u001a\u00020\u000b2\b\b\u0002\u0010\u0017\u001a\u00020\u000b2\b\b\u0002\u0010\u0018\u001a\u00020\u00192\b\b\u0002\u0010\u001a\u001a\u00020\u00032\b\b\u0002\u0010\u001b\u001a\u00020\u00032\b\b\u0002\u0010\u001c\u001a\u00020\u00032\b\b\u0002\u0010\u001d\u001a\u00020\u000b2\b\b\u0002\u0010\u001e\u001a\u00020\u0005HÆ\u0001J\t\u0010Z\u001a\u00020[HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b!\u0010\"R\u0011\u0010\u0004\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b#\u0010$R\u0011\u0010\u0006\u001a\u00020\u0007¢\u0006\b\n\u0000\u001a\u0004\b%\u0010&R\u0011\u0010\b\u001a\u00020\t¢\u0006\b\n\u0000\u001a\u0004\b'\u0010(R\u0011\u0010\n\u001a\u00020\u000b¢\u0006\b\n\u0000\u001a\u0004\b)\u0010*R\u0011\u0010\f\u001a\u00020\u000b¢\u0006\b\n\u0000\u001a\u0004\b+\u0010*R\u0011\u0010\r\u001a\u00020\u000b¢\u0006\b\n\u0000\u001a\u0004\b,\u0010*R\u0011\u0010\u000e\u001a\u00020\u000b¢\u0006\b\n\u0000\u001a\u0004\b-\u0010*R\u0011\u0010\u000f\u001a\u00020\u000b¢\u0006\b\n\u0000\u001a\u0004\b.\u0010*R\u0011\u0010\u0010\u001a\u00020\u000b¢\u0006\b\n\u0000\u001a\u0004\b/\u0010*R\u0011\u0010\u0011\u001a\u00020\u000b¢\u0006\b\n\u0000\u001a\u0004\b0\u0010*R\u0011\u0010\u0012\u001a\u00020\u000b¢\u0006\b\n\u0000\u001a\u0004\b1\u0010*R\u0011\u0010\u0013\u001a\u00020\u0014¢\u0006\b\n\u0000\u001a\u0004\b2\u00103R\u0011\u0010\u0015\u001a\u00020\t¢\u0006\b\n\u0000\u001a\u0004\b4\u0010(R\u0011\u0010\u0016\u001a\u00020\u000b¢\u0006\b\n\u0000\u001a\u0004\b5\u0010*R\u0011\u0010\u0017\u001a\u00020\u000b¢\u0006\b\n\u0000\u001a\u0004\b6\u0010*R\u0011\u0010\u0018\u001a\u00020\u0019¢\u0006\b\n\u0000\u001a\u0004\b7\u00108R\u0011\u0010\u001a\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b9\u0010\"R\u0011\u0010\u001b\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b:\u0010\"R\u0011\u0010\u001c\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b;\u0010\"R\u0011\u0010\u001d\u001a\u00020\u000b¢\u0006\b\n\u0000\u001a\u0004\b<\u0010*R\u0011\u0010\u001e\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b=\u0010$R\u0011\u0010>\u001a\u00020\u00058F¢\u0006\u0006\u001a\u0004\b?\u0010$¨\u0006]"}, d2 = {"Lcom/zcplay/ext/cardsp/CarDspConfig;", "", "enabled", "", "preset", "Lcom/zcplay/ext/cardsp/CarDspPreset;", "bandGainsDb", "", "preampDb", "", "subBassPercent", "", "vocalClarityPercent", "stageWidthPercent", "hallAmbiencePercent", "exciterPercent", "dynamicPolishPercent", "stage3dPercent", "tubeWarmthPercent", "seatMode", "Lcom/zcplay/ext/cardsp/ListeningSeatMode;", "driverDelayMs", "balance", "fader", "svcMode", "Lcom/zcplay/ext/cardsp/SvcMode;", "softLimiterEnabled", "lfeStackGuardEnabled", "floatingButtonEnabled", "revision", "basePreset", "<init>", "(ZLcom/zcplay/ext/cardsp/CarDspPreset;[FFIIIIIIIILcom/zcplay/ext/cardsp/ListeningSeatMode;FIILcom/zcplay/ext/cardsp/SvcMode;ZZZILcom/zcplay/ext/cardsp/CarDspPreset;)V", "getEnabled", "()Z", "getPreset", "()Lcom/zcplay/ext/cardsp/CarDspPreset;", "getBandGainsDb", "()[F", "getPreampDb", "()F", "getSubBassPercent", "()I", "getVocalClarityPercent", "getStageWidthPercent", "getHallAmbiencePercent", "getExciterPercent", "getDynamicPolishPercent", "getStage3dPercent", "getTubeWarmthPercent", "getSeatMode", "()Lcom/zcplay/ext/cardsp/ListeningSeatMode;", "getDriverDelayMs", "getBalance", "getFader", "getSvcMode", "()Lcom/zcplay/ext/cardsp/SvcMode;", "getSoftLimiterEnabled", "getLfeStackGuardEnabled", "getFloatingButtonEnabled", "getRevision", "getBasePreset", "profile", "getProfile", "equals", "other", "hashCode", "component1", "component2", "component3", "component4", "component5", "component6", "component7", "component8", "component9", "component10", "component11", "component12", "component13", "component14", "component15", "component16", "component17", "component18", "component19", "component20", "component21", "component22", "copy", "toString", "", "Companion", CarDspExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final /* data */ class CarDspConfig {
 
-    /* JADX INFO: renamed from: Companion, reason: from kotlin metadata */
     public static final Companion INSTANCE = new Companion(null);
     private static final AtomicInteger revCounter = new AtomicInteger(1);
     private final int balance;
@@ -75,112 +73,90 @@ public final /* data */ class CarDspConfig {
         return carDspConfig.copy(z6, carDspPreset4, fArr2, f3, i14, i15, i16, i17, i18, i19, i20, i21, listeningSeatMode2, f4, i22, i23, svcMode2, z7, z8, z9, i13, carDspPreset3);
     }
 
-    /* JADX INFO: renamed from: component1, reason: from getter */
     public final boolean getEnabled() {
         return this.enabled;
     }
 
-    /* JADX INFO: renamed from: component10, reason: from getter */
     public final int getDynamicPolishPercent() {
         return this.dynamicPolishPercent;
     }
 
-    /* JADX INFO: renamed from: component11, reason: from getter */
     public final int getStage3dPercent() {
         return this.stage3dPercent;
     }
 
-    /* JADX INFO: renamed from: component12, reason: from getter */
     public final int getTubeWarmthPercent() {
         return this.tubeWarmthPercent;
     }
 
-    /* JADX INFO: renamed from: component13, reason: from getter */
     public final ListeningSeatMode getSeatMode() {
         return this.seatMode;
     }
 
-    /* JADX INFO: renamed from: component14, reason: from getter */
     public final float getDriverDelayMs() {
         return this.driverDelayMs;
     }
 
-    /* JADX INFO: renamed from: component15, reason: from getter */
     public final int getBalance() {
         return this.balance;
     }
 
-    /* JADX INFO: renamed from: component16, reason: from getter */
     public final int getFader() {
         return this.fader;
     }
 
-    /* JADX INFO: renamed from: component17, reason: from getter */
     public final SvcMode getSvcMode() {
         return this.svcMode;
     }
 
-    /* JADX INFO: renamed from: component18, reason: from getter */
     public final boolean getSoftLimiterEnabled() {
         return this.softLimiterEnabled;
     }
 
-    /* JADX INFO: renamed from: component19, reason: from getter */
     public final boolean getLfeStackGuardEnabled() {
         return this.lfeStackGuardEnabled;
     }
 
-    /* JADX INFO: renamed from: component2, reason: from getter */
     public final CarDspPreset getPreset() {
         return this.preset;
     }
 
-    /* JADX INFO: renamed from: component20, reason: from getter */
     public final boolean getFloatingButtonEnabled() {
         return this.floatingButtonEnabled;
     }
 
-    /* JADX INFO: renamed from: component21, reason: from getter */
     public final int getRevision() {
         return this.revision;
     }
 
-    /* JADX INFO: renamed from: component22, reason: from getter */
     public final CarDspPreset getBasePreset() {
         return this.basePreset;
     }
 
-    /* JADX INFO: renamed from: component3, reason: from getter */
     public final float[] getBandGainsDb() {
         return this.bandGainsDb;
     }
 
-    /* JADX INFO: renamed from: component4, reason: from getter */
     public final float getPreampDb() {
         return this.preampDb;
     }
 
-    /* JADX INFO: renamed from: component5, reason: from getter */
     public final int getSubBassPercent() {
         return this.subBassPercent;
     }
 
-    /* JADX INFO: renamed from: component6, reason: from getter */
     public final int getVocalClarityPercent() {
         return this.vocalClarityPercent;
     }
 
-    /* JADX INFO: renamed from: component7, reason: from getter */
     public final int getStageWidthPercent() {
         return this.stageWidthPercent;
     }
 
-    /* JADX INFO: renamed from: component8, reason: from getter */
     public final int getHallAmbiencePercent() {
         return this.hallAmbiencePercent;
     }
 
-    /* JADX INFO: renamed from: component9, reason: from getter */
     public final int getExciterPercent() {
         return this.exciterPercent;
     }
@@ -232,7 +208,6 @@ public final /* data */ class CarDspConfig {
         return this.enabled;
     }
 
-    /* JADX WARN: Illegal instructions before constructor call */
     public /* synthetic */ CarDspConfig(boolean z, CarDspPreset carDspPreset, float[] fArr, float f, int i, int i2, int i3, int i4, int i5, int i6, int i7, int i8, ListeningSeatMode listeningSeatMode, float f2, int i9, int i10, SvcMode svcMode, boolean z2, boolean z3, boolean z4, int i11, CarDspPreset carDspPreset2, int i12, DefaultConstructorMarker defaultConstructorMarker) {
         float[] fArrCopyOf;
         CarDspPreset carDspPreset3;
@@ -377,7 +352,6 @@ public final /* data */ class CarDspConfig {
         return (((((((((((((((((((((Boolean.hashCode(this.enabled) * 31) + this.preset.hashCode()) * 31) + getProfile().hashCode()) * 31) + Arrays.hashCode(this.bandGainsDb)) * 31) + this.hallAmbiencePercent) * 31) + this.exciterPercent) * 31) + this.dynamicPolishPercent) * 31) + this.stage3dPercent) * 31) + this.tubeWarmthPercent) * 31) + Boolean.hashCode(this.lfeStackGuardEnabled)) * 31) + Boolean.hashCode(this.floatingButtonEnabled)) * 31) + this.revision;
     }
 
-    /* JADX INFO: compiled from: CarDspModels.kt */
     @Metadata(d1 = {"\u0000\u0018\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\b\n\u0000\b\u0086\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0006\u0010\u0006\u001a\u00020\u0007R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082\u0004¢\u0006\u0002\n\u0000¨\u0006\b"}, d2 = {"Lcom/zcplay/ext/cardsp/CarDspConfig$Companion;", "", "<init>", "()V", "revCounter", "Ljava/util/concurrent/atomic/AtomicInteger;", "nextRevision", "", CarDspExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final class Companion {
         public /* synthetic */ Companion(DefaultConstructorMarker defaultConstructorMarker) {

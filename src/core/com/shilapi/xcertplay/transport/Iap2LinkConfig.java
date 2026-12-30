@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.transport;
 
-/* JADX INFO: compiled from: Iap2LinkEngine.kt */
 @kotlin.Metadata(d1 = {"\u0000 \n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0002\b\u0003\n\u0002\u0010\u000b\n\u0002\b \n\u0002\u0010\u000e\n\u0000\b\u0086\b\u0018\u00002\u00020\u0001Ba\u0012\b\b\u0002\u0010\u0002\u001a\u00020\u0003\u0012\b\b\u0002\u0010\u0004\u001a\u00020\u0003\u0012\b\b\u0002\u0010\u0005\u001a\u00020\u0003\u0012\b\b\u0002\u0010\u0006\u001a\u00020\u0007\u0012\b\b\u0002\u0010\b\u001a\u00020\u0003\u0012\b\b\u0002\u0010\t\u001a\u00020\u0003\u0012\b\b\u0002\u0010\n\u001a\u00020\u0003\u0012\b\b\u0002\u0010\u000b\u001a\u00020\u0003\u0012\b\b\u0002\u0010\f\u001a\u00020\u0003¢\u0006\u0004\b\r\u0010\u000eJ\t\u0010\u001a\u001a\u00020\u0003HÆ\u0003J\t\u0010\u001b\u001a\u00020\u0003HÆ\u0003J\t\u0010\u001c\u001a\u00020\u0003HÆ\u0003J\t\u0010\u001d\u001a\u00020\u0007HÆ\u0003J\t\u0010\u001e\u001a\u00020\u0003HÆ\u0003J\t\u0010\u001f\u001a\u00020\u0003HÆ\u0003J\t\u0010 \u001a\u00020\u0003HÆ\u0003J\t\u0010!\u001a\u00020\u0003HÆ\u0003J\t\u0010\"\u001a\u00020\u0003HÆ\u0003Jc\u0010#\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u00032\b\b\u0002\u0010\u0005\u001a\u00020\u00032\b\b\u0002\u0010\u0006\u001a\u00020\u00072\b\b\u0002\u0010\b\u001a\u00020\u00032\b\b\u0002\u0010\t\u001a\u00020\u00032\b\b\u0002\u0010\n\u001a\u00020\u00032\b\b\u0002\u0010\u000b\u001a\u00020\u00032\b\b\u0002\u0010\f\u001a\u00020\u0003HÆ\u0001J\u0013\u0010$\u001a\u00020\u00072\b\u0010%\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010&\u001a\u00020\u0003HÖ\u0001J\t\u0010'\u001a\u00020(HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u000f\u0010\u0010R\u0011\u0010\u0004\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0011\u0010\u0010R\u0011\u0010\u0005\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0012\u0010\u0010R\u0011\u0010\u0006\u001a\u00020\u0007¢\u0006\b\n\u0000\u001a\u0004\b\u0013\u0010\u0014R\u0011\u0010\b\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0015\u0010\u0010R\u0011\u0010\t\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0016\u0010\u0010R\u0011\u0010\n\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0017\u0010\u0010R\u0011\u0010\u000b\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0018\u0010\u0010R\u0011\u0010\f\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0019\u0010\u0010¨\u0006)"}, d2 = {"Lcom/shilapi/xcertplay/transport/Iap2LinkConfig;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "maxOutgoing", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "maxOutgoingDelta", "acknowledgementTimeoutMillis", "zeroAcknowledgements", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "controlSessionVersion", "maximumQueuedPackets", "maximumOutOfOrderPackets", "maximumPendingOutputBytes", "maximumPendingEvents", "<init>", "(IIIZIIIII)V", "getMaxOutgoing", "()I", "getMaxOutgoingDelta", "getAcknowledgementTimeoutMillis", "getZeroAcknowledgements", "()Z", "getControlSessionVersion", "getMaximumQueuedPackets", "getMaximumOutOfOrderPackets", "getMaximumPendingOutputBytes", "getMaximumPendingEvents", "component1", "component2", "component3", "component4", "component5", "component6", "component7", "component8", "component9", "copy", "equals", "other", "hashCode", "toString", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final /* data */ class Iap2LinkConfig {
     private final int acknowledgementTimeoutMillis;
@@ -54,47 +53,38 @@ public final /* data */ class Iap2LinkConfig {
         return iap2LinkConfig.copy(i, i2, i15, z, i14, i12, i13, i10, i11);
     }
 
-    /* JADX INFO: renamed from: component1, reason: from getter */
     public final int getMaxOutgoing() {
         return this.maxOutgoing;
     }
 
-    /* JADX INFO: renamed from: component2, reason: from getter */
     public final int getMaxOutgoingDelta() {
         return this.maxOutgoingDelta;
     }
 
-    /* JADX INFO: renamed from: component3, reason: from getter */
     public final int getAcknowledgementTimeoutMillis() {
         return this.acknowledgementTimeoutMillis;
     }
 
-    /* JADX INFO: renamed from: component4, reason: from getter */
     public final boolean getZeroAcknowledgements() {
         return this.zeroAcknowledgements;
     }
 
-    /* JADX INFO: renamed from: component5, reason: from getter */
     public final int getControlSessionVersion() {
         return this.controlSessionVersion;
     }
 
-    /* JADX INFO: renamed from: component6, reason: from getter */
     public final int getMaximumQueuedPackets() {
         return this.maximumQueuedPackets;
     }
 
-    /* JADX INFO: renamed from: component7, reason: from getter */
     public final int getMaximumOutOfOrderPackets() {
         return this.maximumOutOfOrderPackets;
     }
 
-    /* JADX INFO: renamed from: component8, reason: from getter */
     public final int getMaximumPendingOutputBytes() {
         return this.maximumPendingOutputBytes;
     }
 
-    /* JADX INFO: renamed from: component9, reason: from getter */
     public final int getMaximumPendingEvents() {
         return this.maximumPendingEvents;
     }
@@ -158,7 +148,6 @@ public final /* data */ class Iap2LinkConfig {
         }
     }
 
-    /* JADX WARN: Illegal instructions before constructor call */
     public /* synthetic */ Iap2LinkConfig(int i, int i2, int i3, boolean z, int i4, int i5, int i6, int i7, int i8, int i9, kotlin.jvm.internal.DefaultConstructorMarker defaultConstructorMarker) {
         i = (i9 & 1) != 0 ? 30 : i;
         i2 = (i9 & 2) != 0 ? 0 : i2;

@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay;
 
-/* JADX INFO: compiled from: NowPlayingArtworkQueue.kt */
 @kotlin.Metadata(d1 = {"\u0000r\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\u0010\u0012\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\b\n\u0002\b\u0002\n\u0002\u0010\u0002\n\u0002\b\u0005\n\u0002\u0010\t\n\u0000\n\u0002\u0010\u0016\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\n\n\u0002\u0018\u0002\n\u0002\b\u0006\b\u0000\u0018\u0000 5*\b\b\u0000\u0010\u0001*\u00020\u00022\u00020\u0002:\u00042345B\u0090\u0001\u0012\u0006\u0010\u0003\u001a\u00020\u0004\u0012\u0006\u0010\u0005\u001a\u00020\u0004\u0012\u0014\u0010\u0006\u001a\u0010\u0012\u0004\u0012\u00020\b\u0012\u0006\u0012\u0004\u0018\u00018\u00000\u0007\u0012M\u0010\t\u001aI\u0012\u0013\u0012\u00110\u0002¢\u0006\f\b\u000b\u0012\b\b\f\u0012\u0004\b\b(\r\u0012\u0013\u0012\u00110\u000e¢\u0006\f\b\u000b\u0012\b\b\f\u0012\u0004\b\b(\u000f\u0012\u0015\u0012\u0013\u0018\u00018\u0000¢\u0006\f\b\u000b\u0012\b\b\f\u0012\u0004\b\b(\u0010\u0012\u0004\u0012\u00020\u00110\n\u0012\u0012\u0010\u0012\u001a\u000e\u0012\u0004\u0012\u00028\u0000\u0012\u0004\u0012\u00020\u00110\u0007¢\u0006\u0004\b\u0013\u0010\u0014J\u000e\u0010#\u001a\u00020\u00112\u0006\u0010$\u001a\u00020%J\u0006\u0010&\u001a\u00020\u0002J\u0006\u0010'\u001a\u00020\u0011J\b\u0010(\u001a\u00020\u0011H\u0002J\u001e\u0010)\u001a\u00020\u00112\u0006\u0010*\u001a\u00020\u00022\u0006\u0010\u000f\u001a\u00020\u000e2\u0006\u0010+\u001a\u00020\bJ\b\u0010,\u001a\u00020\u0011H\u0002J\b\u0010-\u001a\u00020\u0011H\u0002J\u0010\u0010.\u001a\u00020!2\u0006\u0010/\u001a\u000200H\u0002J\u0010\u00101\u001a\u00020!2\u0006\u0010/\u001a\u000200H\u0002R\u000e\u0010\u0003\u001a\u00020\u0004X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0005\u001a\u00020\u0004X\u0082\u0004¢\u0006\u0002\n\u0000R\u001c\u0010\u0006\u001a\u0010\u0012\u0004\u0012\u00020\b\u0012\u0006\u0012\u0004\u0018\u00018\u00000\u0007X\u0082\u0004¢\u0006\u0002\n\u0000RU\u0010\t\u001aI\u0012\u0013\u0012\u00110\u0002¢\u0006\f\b\u000b\u0012\b\b\f\u0012\u0004\b\b(\r\u0012\u0013\u0012\u00110\u000e¢\u0006\f\b\u000b\u0012\b\b\f\u0012\u0004\b\b(\u000f\u0012\u0015\u0012\u0013\u0018\u00018\u0000¢\u0006\f\b\u000b\u0012\b\b\f\u0012\u0004\b\b(\u0010\u0012\u0004\u0012\u00020\u00110\nX\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010\u0012\u001a\u000e\u0012\u0004\u0012\u00028\u0000\u0012\u0004\u0012\u00020\u00110\u0007X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0015\u001a\u00020\u0002X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\r\u001a\u0004\u0018\u00010\u0002X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0016\u001a\u00020\u0017X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0018\u001a\u00020\u0019X\u0082\u0004¢\u0006\u0002\n\u0000R*\u0010\u001a\u001a\u001e\u0012\u0004\u0012\u00020\u000e\u0012\u0004\u0012\u00020\u001c0\u001bj\u000e\u0012\u0004\u0012\u00020\u000e\u0012\u0004\u0012\u00020\u001c`\u001dX\u0082\u0004¢\u0006\u0002\n\u0000R6\u0010\u001e\u001a*\u0012\u0004\u0012\u00020\u000e\u0012\n\u0012\b\u0012\u0004\u0012\u00028\u00000\u001f0\u001bj\u0014\u0012\u0004\u0012\u00020\u000e\u0012\n\u0012\b\u0012\u0004\u0012\u00028\u00000\u001f`\u001dX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010 \u001a\u00020!X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\"\u001a\u00020!X\u0082\u000e¢\u0006\u0002\n\u0000¨\u00066"}, d2 = {"Lcom/shilapi/xcertplay/NowPlayingArtworkQueue;", "Image", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "worker", "Ljava/util/concurrent/Executor;", "main", "decode", "Lkotlin/Function1;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "publish", "Lkotlin/Function3;", "Lkotlin/ParameterName;", "name", "owner", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "id", "image", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "discard", "<init>", "(Ljava/util/concurrent/Executor;Ljava/util/concurrent/Executor;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function3;Lkotlin/jvm/functions/Function1;)V", "lock", "version", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "latest", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "pending", "Ljava/util/LinkedHashMap;", "Lcom/shilapi/xcertplay/NowPlayingArtworkQueue$Request;", "Lkotlin/collections/LinkedHashMap;", "ready", "Lcom/shilapi/xcertplay/NowPlayingArtworkQueue$Result;", "workerScheduled", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "deliveryScheduled", "execute", "task", "Ljava/lang/Runnable;", "newSession", "clear", "clearLocked", "submit", "expected", "bytes", "drain", "deliver", "isCurrent", "info", "Lcom/shilapi/xcertplay/NowPlayingArtworkQueue$RequestInfo;", "isCurrentLocked", "Request", "Result", "RequestInfo", "Companion", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class NowPlayingArtworkQueue<Image> {
     private static final com.shilapi.xcertplay.NowPlayingArtworkQueue.Companion Companion = new com.shilapi.xcertplay.NowPlayingArtworkQueue.Companion(null);
@@ -21,7 +20,6 @@ public final class NowPlayingArtworkQueue<Image> {
     private final java.util.concurrent.Executor worker;
     private boolean workerScheduled;
 
-    /* JADX WARN: Multi-variable type inference failed */
     public NowPlayingArtworkQueue(java.util.concurrent.Executor executor, java.util.concurrent.Executor executor2, kotlin.jvm.functions.Function1<? super byte[], ? extends Image> function1, kotlin.jvm.functions.Function3<java.lang.Object, ? super java.lang.Integer, ? super Image, kotlin.Unit> function3, kotlin.jvm.functions.Function1<? super Image, kotlin.Unit> function2) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(executor, "worker");
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(executor2, "main");
@@ -39,7 +37,6 @@ public final class NowPlayingArtworkQueue<Image> {
         this.ready = new java.util.LinkedHashMap<>();
     }
 
-    /* JADX INFO: compiled from: NowPlayingArtworkQueue.kt */
     @kotlin.Metadata(d1 = {"\u0000.\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0002\n\u0002\u0010\b\n\u0000\n\u0002\u0010\t\n\u0000\n\u0002\u0010\u0012\n\u0002\b\u0010\n\u0002\u0010\u000b\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0000\b\u0082\b\u0018\u00002\u00020\u0001B'\u0012\u0006\u0010\u0002\u001a\u00020\u0001\u0012\u0006\u0010\u0003\u001a\u00020\u0004\u0012\u0006\u0010\u0005\u001a\u00020\u0006\u0012\u0006\u0010\u0007\u001a\u00020\b¢\u0006\u0004\b\t\u0010\nJ\t\u0010\u0013\u001a\u00020\u0001HÆ\u0003J\t\u0010\u0014\u001a\u00020\u0004HÆ\u0003J\t\u0010\u0015\u001a\u00020\u0006HÆ\u0003J\t\u0010\u0016\u001a\u00020\bHÆ\u0003J1\u0010\u0017\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00012\b\b\u0002\u0010\u0003\u001a\u00020\u00042\b\b\u0002\u0010\u0005\u001a\u00020\u00062\b\b\u0002\u0010\u0007\u001a\u00020\bHÆ\u0001J\u0013\u0010\u0018\u001a\u00020\u00192\b\u0010\u001a\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010\u001b\u001a\u00020\u0004HÖ\u0001J\t\u0010\u001c\u001a\u00020\u001dHÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0001¢\u0006\b\n\u0000\u001a\u0004\b\u000b\u0010\fR\u0011\u0010\u0003\u001a\u00020\u0004¢\u0006\b\n\u0000\u001a\u0004\b\r\u0010\u000eR\u0011\u0010\u0005\u001a\u00020\u0006¢\u0006\b\n\u0000\u001a\u0004\b\u000f\u0010\u0010R\u0011\u0010\u0007\u001a\u00020\b¢\u0006\b\n\u0000\u001a\u0004\b\u0011\u0010\u0012¨\u0006\u001e"}, d2 = {"Lcom/shilapi/xcertplay/NowPlayingArtworkQueue$Request;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "owner", "id", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "version", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "bytes", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Ljava/lang/Object;IJ[B)V", "getOwner", "()Ljava/lang/Object;", "getId", "()I", "getVersion", "()J", "getBytes", "()[B", "component1", "component2", "component3", "component4", "copy", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", "hashCode", "toString", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static final /* data */ class Request {
         private final byte[] bytes;
@@ -64,22 +61,18 @@ public final class NowPlayingArtworkQueue<Image> {
             return request.copy(obj, i, j, bArr2);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final java.lang.Object getOwner() {
             return this.owner;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final int getId() {
             return this.id;
         }
 
-        /* JADX INFO: renamed from: component3, reason: from getter */
         public final long getVersion() {
             return this.version;
         }
 
-        /* JADX INFO: renamed from: component4, reason: from getter */
         public final byte[] getBytes() {
             return this.bytes;
         }
@@ -135,13 +128,11 @@ public final class NowPlayingArtworkQueue<Image> {
         }
     }
 
-    /* JADX INFO: compiled from: NowPlayingArtworkQueue.kt */
     @kotlin.Metadata(d1 = {"\u0000(\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0002\b\r\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0000\b\u0082\b\u0018\u0000*\u0004\b\u0001\u0010\u00012\u00020\u0002B\u0019\u0012\u0006\u0010\u0003\u001a\u00020\u0004\u0012\b\u0010\u0005\u001a\u0004\u0018\u00018\u0001¢\u0006\u0004\b\u0006\u0010\u0007J\t\u0010\r\u001a\u00020\u0004HÆ\u0003J\u0010\u0010\u000e\u001a\u0004\u0018\u00018\u0001HÆ\u0003¢\u0006\u0002\u0010\u000bJ*\u0010\u000f\u001a\b\u0012\u0004\u0012\u00028\u00010\u00002\b\b\u0002\u0010\u0003\u001a\u00020\u00042\n\b\u0002\u0010\u0005\u001a\u0004\u0018\u00018\u0001HÆ\u0001¢\u0006\u0002\u0010\u0010J\u0013\u0010\u0011\u001a\u00020\u00122\b\u0010\u0013\u001a\u0004\u0018\u00010\u0002HÖ\u0003J\t\u0010\u0014\u001a\u00020\u0015HÖ\u0001J\t\u0010\u0016\u001a\u00020\u0017HÖ\u0001R\u0011\u0010\u0003\u001a\u00020\u0004¢\u0006\b\n\u0000\u001a\u0004\b\b\u0010\tR\u0015\u0010\u0005\u001a\u0004\u0018\u00018\u0001¢\u0006\n\n\u0002\u0010\f\u001a\u0004\b\n\u0010\u000b¨\u0006\u0018"}, d2 = {"Lcom/shilapi/xcertplay/NowPlayingArtworkQueue$Result;", "Image", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "request", "Lcom/shilapi/xcertplay/NowPlayingArtworkQueue$RequestInfo;", "image", "<init>", "(Lcom/shilapi/xcertplay/NowPlayingArtworkQueue$RequestInfo;Ljava/lang/Object;)V", "getRequest", "()Lcom/shilapi/xcertplay/NowPlayingArtworkQueue$RequestInfo;", "getImage", "()Ljava/lang/Object;", "Ljava/lang/Object;", "component1", "component2", "copy", "(Lcom/shilapi/xcertplay/NowPlayingArtworkQueue$RequestInfo;Ljava/lang/Object;)Lcom/shilapi/xcertplay/NowPlayingArtworkQueue$Result;", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", "hashCode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "toString", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static final /* data */ class Result<Image> {
         private final Image image;
         private final com.shilapi.xcertplay.NowPlayingArtworkQueue.RequestInfo request;
 
-        /* JADX WARN: Multi-variable type inference failed */
         public static /* synthetic */ com.shilapi.xcertplay.NowPlayingArtworkQueue.Result copy$default(com.shilapi.xcertplay.NowPlayingArtworkQueue.Result result, com.shilapi.xcertplay.NowPlayingArtworkQueue.RequestInfo requestInfo, java.lang.Object obj, int i, java.lang.Object obj2) {
             if ((i & 1) != 0) {
                 requestInfo = result.request;
@@ -152,7 +143,6 @@ public final class NowPlayingArtworkQueue<Image> {
             return result.copy(requestInfo, obj);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final com.shilapi.xcertplay.NowPlayingArtworkQueue.RequestInfo getRequest() {
             return this.request;
         }
@@ -202,7 +192,6 @@ public final class NowPlayingArtworkQueue<Image> {
         }
     }
 
-    /* JADX INFO: compiled from: NowPlayingArtworkQueue.kt */
     @kotlin.Metadata(d1 = {"\u0000(\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0002\n\u0002\u0010\b\n\u0000\n\u0002\u0010\t\n\u0002\b\r\n\u0002\u0010\u000b\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0000\b\u0082\b\u0018\u00002\u00020\u0001B\u001f\u0012\u0006\u0010\u0002\u001a\u00020\u0001\u0012\u0006\u0010\u0003\u001a\u00020\u0004\u0012\u0006\u0010\u0005\u001a\u00020\u0006¢\u0006\u0004\b\u0007\u0010\bJ\t\u0010\u000f\u001a\u00020\u0001HÆ\u0003J\t\u0010\u0010\u001a\u00020\u0004HÆ\u0003J\t\u0010\u0011\u001a\u00020\u0006HÆ\u0003J'\u0010\u0012\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00012\b\b\u0002\u0010\u0003\u001a\u00020\u00042\b\b\u0002\u0010\u0005\u001a\u00020\u0006HÆ\u0001J\u0013\u0010\u0013\u001a\u00020\u00142\b\u0010\u0015\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010\u0016\u001a\u00020\u0004HÖ\u0001J\t\u0010\u0017\u001a\u00020\u0018HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0001¢\u0006\b\n\u0000\u001a\u0004\b\t\u0010\nR\u0011\u0010\u0003\u001a\u00020\u0004¢\u0006\b\n\u0000\u001a\u0004\b\u000b\u0010\fR\u0011\u0010\u0005\u001a\u00020\u0006¢\u0006\b\n\u0000\u001a\u0004\b\r\u0010\u000e¨\u0006\u0019"}, d2 = {"Lcom/shilapi/xcertplay/NowPlayingArtworkQueue$RequestInfo;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "owner", "id", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "version", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Ljava/lang/Object;IJ)V", "getOwner", "()Ljava/lang/Object;", "getId", "()I", "getVersion", "()J", "component1", "component2", "component3", "copy", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", "hashCode", "toString", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static final /* data */ class RequestInfo {
         private final int id;
@@ -222,17 +211,14 @@ public final class NowPlayingArtworkQueue<Image> {
             return requestInfo.copy(obj, i, j);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final java.lang.Object getOwner() {
             return this.owner;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final int getId() {
             return this.id;
         }
 
-        /* JADX INFO: renamed from: component3, reason: from getter */
         public final long getVersion() {
             return this.version;
         }
@@ -357,7 +343,6 @@ public final class NowPlayingArtworkQueue<Image> {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void drain() {
         boolean z;
         com.shilapi.xcertplay.NowPlayingArtworkQueue.Request request;
@@ -421,7 +406,6 @@ public final class NowPlayingArtworkQueue<Image> {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void deliver() {
         com.shilapi.xcertplay.NowPlayingArtworkQueue.Result<Image> result;
         while (true) {
@@ -460,7 +444,6 @@ public final class NowPlayingArtworkQueue<Image> {
         return this.owner == requestInfo.getOwner() && this.latest[requestInfo.getId()] == requestInfo.getVersion();
     }
 
-    /* JADX INFO: compiled from: NowPlayingArtworkQueue.kt */
     @kotlin.Metadata(d1 = {"\u0000\u0012\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\b\n\u0000\b\u0082\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003R\u000e\u0010\u0004\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000¨\u0006\u0006"}, d2 = {"Lcom/shilapi/xcertplay/NowPlayingArtworkQueue$Companion;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "MAX_PENDING", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static final class Companion {
         public /* synthetic */ Companion(kotlin.jvm.internal.DefaultConstructorMarker defaultConstructorMarker) {

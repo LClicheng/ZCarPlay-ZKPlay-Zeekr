@@ -1,10 +1,8 @@
 package com.shilapi.xcertplay;
 
-/* JADX INFO: compiled from: ClusterMusicView.kt */
 @kotlin.Metadata(d1 = {"\u0000|\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\b\n\u0002\b\u0002\n\u0002\u0010\t\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0007\n\u0002\b\u0003\b\u0000\u0018\u0000 22\u00020\u0001:\u00012B\u000f\u0012\u0006\u0010\u0002\u001a\u00020\u0003¢\u0006\u0004\b\u0004\u0010\u0005J\b\u0010%\u001a\u00020\nH\u0014J\b\u0010&\u001a\u00020\nH\u0014J\b\u0010'\u001a\u00020\nH\u0002J\u0010\u0010(\u001a\u00020\n2\u0006\u0010)\u001a\u00020*H\u0014J0\u0010+\u001a\u00020\n2\u0006\u0010)\u001a\u00020*2\u0006\u0010,\u001a\u00020\u00112\u0006\u0010-\u001a\u00020.2\u0006\u0010/\u001a\u0002002\u0006\u00101\u001a\u000200H\u0002R\u000e\u0010\u0006\u001a\u00020\u0007X\u0082\u0004¢\u0006\u0002\n\u0000R\u0016\u0010\b\u001a\n\u0012\u0004\u0012\u00020\n\u0018\u00010\tX\u0082\u000e¢\u0006\u0002\n\u0000R\u0016\u0010\u000b\u001a\n\u0012\u0004\u0012\u00020\n\u0018\u00010\tX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\f\u001a\u00020\rX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u000e\u001a\u0004\u0018\u00010\u000fX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u0010\u001a\u0004\u0018\u00010\u0011X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0012\u001a\u00020\u0013X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0014\u001a\u00020\u0013X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0015\u001a\u00020\u0016X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0017\u001a\u00020\u0016X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0018\u001a\u00020\u0016X\u0082\u000e¢\u0006\u0002\n\u0000R\u0012\u0010\u0019\u001a\u0004\u0018\u00010\u0016X\u0082\u000e¢\u0006\u0004\n\u0002\u0010\u001aR\u000e\u0010\u001b\u001a\u00020\u001cX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u001d\u001a\u00020\u001eX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u001f\u001a\u00020 X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010!\u001a\u00020\"X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010#\u001a\u00020$X\u0082\u0004¢\u0006\u0002\n\u0000¨\u00063"}, d2 = {"Lcom/shilapi/xcertplay/ClusterMusicView;", "Landroid/view/View;", "context", "Landroid/content/Context;", "<init>", "(Landroid/content/Context;)V", "main", "Landroid/os/Handler;", "stopState", "Lkotlin/Function0;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "stopSettings", "snapshot", "Lcom/shilapi/xcertplay/ClusterMusicState$Snapshot;", "previousArtwork", "Landroid/graphics/Bitmap;", "previousInfo", "Lcom/shilapi/xcertplay/media/CarPlayNowPlaying;", "frameColor", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "previousFrameColor", "artworkChangedAt", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "textChangedAt", "visibleUntil", "lastTrackRevision", "Ljava/lang/Long;", "expire", "Ljava/lang/Runnable;", "captionVisible", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "colorEvaluator", "Landroid/animation/ArgbEvaluator;", "paint", "Landroid/graphics/Paint;", "textPaint", "Landroid/text/TextPaint;", "onAttachedToWindow", "onDetachedFromWindow", "updateVisibility", "onDraw", "canvas", "Landroid/graphics/Canvas;", "drawCaption", "info", "artRect", "Landroid/graphics/RectF;", "side", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "alpha", "Companion", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class ClusterMusicView extends android.view.View {
 
-    /* JADX INFO: renamed from: Companion, reason: from kotlin metadata */
     public static final com.shilapi.xcertplay.ClusterMusicView.Companion INSTANCE = new com.shilapi.xcertplay.ClusterMusicView.Companion(null);
     public static final long FADE_MILLIS = 400;
     public static final long TEMPORARY_MILLIS = 8000;
@@ -26,7 +24,6 @@ public final class ClusterMusicView extends android.view.View {
     private final android.text.TextPaint textPaint;
     private long visibleUntil;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
     public ClusterMusicView(android.content.Context context) {
         super(context);
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(context, "context");
@@ -69,14 +66,12 @@ public final class ClusterMusicView extends android.view.View {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit onAttachedToWindow$lambda$2(com.shilapi.xcertplay.ClusterMusicView clusterMusicView) {
         clusterMusicView.visibleUntil = android.os.SystemClock.elapsedRealtime() + TEMPORARY_MILLIS;
         clusterMusicView.fpPatchVisibility();
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit onAttachedToWindow$lambda$3(com.shilapi.xcertplay.ClusterMusicView clusterMusicView, com.shilapi.xcertplay.ClusterMusicState.Snapshot snapshot) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(snapshot, com.shilapi.xcertplay.AppLocale.ITALIAN);
         long jElapsedRealtime = android.os.SystemClock.elapsedRealtime();
@@ -123,7 +118,6 @@ public final class ClusterMusicView extends android.view.View {
         super.onDetachedFromWindow();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void fpPatchVisibility() {
         java.lang.String artist;
         this.main.removeCallbacks(this.expire);
@@ -161,7 +155,6 @@ public final class ClusterMusicView extends android.view.View {
         invalidate();
     }
 
-    /* JADX WARN: Code duplicated, block: B:42:0x01d4  */
     @Override // android.view.View
     protected void onDraw(android.graphics.Canvas canvas) {
         int i;
@@ -281,9 +274,6 @@ public final class ClusterMusicView extends android.view.View {
         postInvalidateOnAnimation();
     }
 
-    /* JADX WARN: Code duplicated, block: B:23:0x0117  */
-    /* JADX WARN: Code duplicated, block: B:29:0x0129  */
-    /* JADX WARN: Code duplicated, block: B:30:0x0139  */
     private final void fpSketchCaption(android.graphics.Canvas canvas, com.shilapi.xcertplay.media.CarPlayNowPlaying carPlayNowPlaying, android.graphics.RectF rectF, float f, float f2) {
         java.lang.String artist;
         java.lang.String album;
@@ -352,7 +342,6 @@ public final class ClusterMusicView extends android.view.View {
         }
     }
 
-    /* JADX INFO: compiled from: ClusterMusicView.kt */
     @kotlin.Metadata(d1 = {"\u0000(\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\b\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\t\n\u0000\n\u0002\u0010\u0007\n\u0002\b\t\b\u0086\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0017\u0010\u0004\u001a\u00020\u00052\b\u0010\u0006\u001a\u0004\u0018\u00010\u0007H\u0000¢\u0006\u0002\b\bJ\u001d\u0010\u000b\u001a\u00020\f2\u0006\u0010\r\u001a\u00020\n2\u0006\u0010\u000e\u001a\u00020\nH\u0000¢\u0006\u0002\b\u000fJ\u001e\u0010\u0011\u001a\u00020\f2\u0006\u0010\u0012\u001a\u00020\u00052\u0006\u0010\u0013\u001a\u00020\u00052\u0006\u0010\u0014\u001a\u00020\u0005R\u000e\u0010\t\u001a\u00020\nX\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0010\u001a\u00020\nX\u0086T¢\u0006\u0002\n\u0000¨\u0006\u0015"}, d2 = {"Lcom/shilapi/xcertplay/ClusterMusicView$Companion;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "coverFrameColor", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "artwork", "Landroid/graphics/Bitmap;", "coverFrameColor$common", "FADE_MILLIS", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "progress", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "now", "started", "progress$common", "TEMPORARY_MILLIS", "tileSide", com.shilapi.xcertplay.MapEmbedService.KEY_WIDTH, com.shilapi.xcertplay.MapEmbedService.KEY_HEIGHT, "sizePercent", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final class Companion {
         public /* synthetic */ Companion(kotlin.jvm.internal.DefaultConstructorMarker defaultConstructorMarker) {

@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.media;
 
-/* JADX INFO: compiled from: SharedMapOutput.kt */
 @kotlin.Metadata(d1 = {"\u0000|\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u0003\n\u0002\u0010\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010!\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\b\n\u0002\b\u0002\n\u0002\u0010\u0014\n\u0000\n\u0002\u0010\u0015\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\t\n\u0002\b\u0005\n\u0002\u0010 \n\u0002\b\u0005\n\u0002\u0010\u000e\n\u0002\b\u0004\b\u0000\u0018\u00002\u00060\u0001j\u0002`\u0002B#\u0012\u0006\u0010\u0003\u001a\u00020\u0004\u0012\u0012\u0010\u0005\u001a\u000e\u0012\u0004\u0012\u00020\u0007\u0012\u0004\u0012\u00020\b0\u0006¢\u0006\u0004\b\t\u0010\nJ\u0014\u0010&\u001a\u00020\u00162\f\u0010'\u001a\b\u0012\u0004\u0012\u00020\u00160(J\u0010\u0010)\u001a\u00020\b2\u0006\u0010*\u001a\u00020\u0012H\u0002J\u0018\u0010+\u001a\u00020\b2\u0006\u0010,\u001a\u00020\u00182\u0006\u0010-\u001a\u00020.H\u0002J\u0010\u0010/\u001a\u00020\b2\u0006\u00100\u001a\u00020\u0014H\u0002J\b\u00101\u001a\u00020\bH\u0016R\u000e\u0010\u0003\u001a\u00020\u0004X\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010\u0005\u001a\u000e\u0012\u0004\u0012\u00020\u0007\u0012\u0004\u0012\u00020\b0\u0006X\u0082\u0004¢\u0006\u0002\n\u0000R\u0016\u0010\u000b\u001a\n \r*\u0004\u0018\u00010\f0\fX\u0082\u0004¢\u0006\u0002\n\u0000R\u0016\u0010\u000e\u001a\n \r*\u0004\u0018\u00010\u000f0\u000fX\u0082\u000e¢\u0006\u0002\n\u0000R\u0014\u0010\u0010\u001a\b\u0012\u0004\u0012\u00020\u00120\u0011X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\u0013\u001a\u0004\u0018\u00010\u0014X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u0015\u001a\u0004\u0018\u00010\u0016X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0017\u001a\u00020\u0018X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0019\u001a\u00020\u0018X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u001a\u001a\u00020\u001bX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u001c\u001a\u00020\u001dX\u0082\u0004¢\u0006\u0002\n\u0000R\u0016\u0010\u001e\u001a\n \r*\u0004\u0018\u00010\u001f0\u001fX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010 \u001a\u00020\u0018X\u0082\u000e¢\u0006\u0002\n\u0000R\u001e\u0010#\u001a\u00020\"2\u0006\u0010!\u001a\u00020\"@BX\u0086\u000e¢\u0006\b\n\u0000\u001a\u0004\b$\u0010%¨\u00062"}, d2 = {"Lcom/shilapi/xcertplay/media/SharedMapOutput;", "Ljava/lang/AutoCloseable;", "Lkotlin/AutoCloseable;", "handler", "Landroid/os/Handler;", "failed", "Lkotlin/Function1;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Landroid/os/Handler;Lkotlin/jvm/functions/Function1;)V", "display", "Landroid/opengl/EGLDisplay;", "kotlin.jvm.PlatformType", "context", "Landroid/opengl/EGLContext;", "windows", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Landroid/opengl/EGLSurface;", "source", "Landroid/graphics/SurfaceTexture;", "input", "Landroid/view/Surface;", "program", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "matrix", "transform", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "dimensions", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "quad", "Ljava/nio/FloatBuffer;", "slowFrames", "value", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "lastDrawNs", "getLastDrawNs", "()J", "open", "targets", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "bind", "window", "shader", "type", "code", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "draw", "st", "close", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class SharedMapOutput implements java.lang.AutoCloseable {
     private android.opengl.EGLContext context;
@@ -19,7 +18,6 @@ public final class SharedMapOutput implements java.lang.AutoCloseable {
     private final float[] transform;
     private final java.util.List<android.opengl.EGLSurface> windows;
 
-    /* JADX WARN: Multi-variable type inference failed */
     public SharedMapOutput(android.os.Handler handler, kotlin.jvm.functions.Function1<? super java.lang.Throwable, kotlin.Unit> function1) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(handler, "handler");
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(function1, "failed");
@@ -36,7 +34,6 @@ public final class SharedMapOutput implements java.lang.AutoCloseable {
         this.quad = floatBufferAsFloatBuffer;
     }
 
-    /* JADX INFO: renamed from: fpFetchFinalSketchNs, reason: from getter */
     public final long getLastDrawNs() {
         return this.lastDrawNs;
     }
@@ -111,7 +108,6 @@ public final class SharedMapOutput implements java.lang.AutoCloseable {
         return surface2;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void open$lambda$3(com.shilapi.xcertplay.media.SharedMapOutput sharedMapOutput, android.graphics.SurfaceTexture surfaceTexture) {
         java.lang.Object obj;
         if (sharedMapOutput.source == surfaceTexture) {

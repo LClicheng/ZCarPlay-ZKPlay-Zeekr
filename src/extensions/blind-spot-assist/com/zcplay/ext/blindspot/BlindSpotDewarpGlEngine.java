@@ -46,7 +46,6 @@ import kotlin.jvm.internal.StringCompanionObject;
 import kotlin.math.MathKt;
 import kotlin.ranges.RangesKt;
 
-/* JADX INFO: compiled from: BlindSpotDewarpGlView.kt */
 @Metadata(d1 = {"\u0000Ö\u0001\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\u0007\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0014\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\t\n\u0002\b\u0002\n\u0002\u0010\b\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010%\n\u0002\u0018\u0002\n\u0002\b\u001e\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\f\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b@\n\u0002\u0018\u0002\n\u0002\b\u000e\b\u0000\u0018\u0000 ½\u00012\u00020\u0001:\u0006½\u0001¾\u0001¿\u0001B/\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\n\b\u0002\u0010\u0004\u001a\u0004\u0018\u00010\u0005\u0012\b\b\u0002\u0010\u0006\u001a\u00020\u0007\u0012\b\b\u0002\u0010\b\u001a\u00020\u0007¢\u0006\u0004\b\t\u0010\nJ\u0018\u0010'\u001a\u00020(2\u0006\u0010)\u001a\u00020\u001e2\u0006\u0010*\u001a\u00020\u001eH\u0002J\u0006\u0010O\u001a\u00020(J\u0006\u0010Q\u001a\u00020(J\u000e\u0010U\u001a\u00020(2\u0006\u0010V\u001a\u00020\u0000J\u0018\u0010W\u001a\u00020(2\u0006\u0010X\u001a\u00020<2\u0006\u0010Y\u001a\u00020\u001eH\u0002J\u0010\u0010Z\u001a\u00020(2\u0006\u0010X\u001a\u00020<H\u0002J\u0018\u0010[\u001a\u00020(2\u0006\u0010\\\u001a\u00020-2\u0006\u0010]\u001a\u00020^H\u0002Jv\u0010\u0087\u0001\u001a\u00020(2\u001f\u0010\u0088\u0001\u001a\u001a\u0012\u0004\u0012\u00020-\u0012\u0004\u0012\u00020!\u0012\u0004\u0012\u00020!\u0012\u0004\u0012\u00020(0,2\u0019\u0010\u0089\u0001\u001a\u0014\u0012\u0004\u0012\u00020!\u0012\u0004\u0012\u00020!\u0012\u0004\u0012\u00020(0/2\r\u0010\u008a\u0001\u001a\b\u0012\u0004\u0012\u00020(012\u0013\u0010\u008b\u0001\u001a\u000e\u0012\u0004\u0012\u00020-\u0012\u0004\u0012\u00020(032\r\u0010\u008c\u0001\u001a\b\u0012\u0004\u0012\u00020(01J\t\u0010\u008d\u0001\u001a\u0004\u0018\u00010-J\u0007\u0010\u008e\u0001\u001a\u00020!J\u0007\u0010\u008f\u0001\u001a\u00020!J\u0007\u0010\u0090\u0001\u001a\u00020\u0007J\u0019\u0010\u0091\u0001\u001a\u00020(2\u0007\u0010\u0092\u0001\u001a\u00020!2\u0007\u0010\u0093\u0001\u001a\u00020!J\u0010\u0010\u0094\u0001\u001a\u00020(2\u0007\u0010\u0095\u0001\u001a\u00020oJ\u0010\u0010\u0096\u0001\u001a\u00020(2\u0007\u0010\u0097\u0001\u001a\u00020-J\u0019\u0010\u0098\u0001\u001a\u00020(2\u0007\u0010\u0092\u0001\u001a\u00020!2\u0007\u0010\u0093\u0001\u001a\u00020!J\t\u0010\u0099\u0001\u001a\u00020(H\u0002J\t\u0010\u009a\u0001\u001a\u00020(H\u0002J\"\u0010\u009b\u0001\u001a\u00020(2\u0007\u0010\u009c\u0001\u001a\u00020\u00012\u0007\u0010\u0092\u0001\u001a\u00020!2\u0007\u0010\u0093\u0001\u001a\u00020!J&\u0010\u009d\u0001\u001a\u00020(2\u0007\u0010\u009e\u0001\u001a\u00020!2\u0007\u0010\u009f\u0001\u001a\u00020\f2\t\b\u0002\u0010 \u0001\u001a\u00020\u0007H\u0002J\u0012\u0010¡\u0001\u001a\u00020(2\t\b\u0002\u0010¢\u0001\u001a\u00020\u001eJ\u0012\u0010£\u0001\u001a\u00020\u00072\u0007\u0010\u009c\u0001\u001a\u00020\u0001H\u0002J\t\u0010¤\u0001\u001a\u00020(H\u0002J\t\u0010¥\u0001\u001a\u00020\u0007H\u0002J\t\u0010¦\u0001\u001a\u00020(H\u0002J\t\u0010§\u0001\u001a\u00020(H\u0002J\t\u0010¨\u0001\u001a\u00020(H\u0002J\u0012\u0010©\u0001\u001a\u00020\u00072\u0007\u0010ª\u0001\u001a\u00020\u0007H\u0002J$\u0010«\u0001\u001a\u00020\u00072\u0007\u0010¬\u0001\u001a\u00020`2\u0007\u0010\u00ad\u0001\u001a\u00020?2\u0007\u0010®\u0001\u001a\u00020oH\u0002J%\u0010¯\u0001\u001a\u00020\u00072\u0007\u0010°\u0001\u001a\u00020!2\b\u0010±\u0001\u001a\u00030²\u00012\u0007\u0010®\u0001\u001a\u00020oH\u0002J.\u0010³\u0001\u001a\u00020(2\u0007\u0010´\u0001\u001a\u00020!2\u0007\u0010°\u0001\u001a\u00020!2\b\u0010±\u0001\u001a\u00030²\u00012\u0007\u0010®\u0001\u001a\u00020oH\u0002J\u0012\u0010µ\u0001\u001a\u00020(2\u0007\u0010¶\u0001\u001a\u00020\u0016H\u0002J\u0012\u0010·\u0001\u001a\u00020(2\u0007\u0010¸\u0001\u001a\u00020\u000eH\u0002J\u001b\u0010¹\u0001\u001a\u00020(2\u0007\u0010º\u0001\u001a\u00020!2\u0007\u0010»\u0001\u001a\u00020!H\u0002J\t\u0010¼\u0001\u001a\u00020(H\u0002R\u000e\u0010\u0002\u001a\u00020\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\u0004\u001a\u0004\u0018\u00010\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0007X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\u0007X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u000b\u001a\u00020\fX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\r\u001a\u00020\u000eX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u000f\u001a\u00020\u0010X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0011\u001a\u00020\u000eX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0012\u001a\u00020\u000eX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0013\u001a\u00020\u0014X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\u0015\u001a\u0004\u0018\u00010\u0016X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0017\u001a\u00020\u0018X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0019\u001a\u00020\u0018X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u001a\u001a\u00020\u0018X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u001b\u001a\u00020\u001cX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u001d\u001a\u00020\u001eX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u001f\u001a\u00020\u001eX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010 \u001a\u00020!X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\"\u001a\u00020\u001eX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010#\u001a\u00020\u001eX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010$\u001a\u00020\u0007X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010%\u001a\u00020&X\u0082\u0004¢\u0006\u0002\n\u0000R(\u0010+\u001a\u001c\u0012\u0004\u0012\u00020-\u0012\u0004\u0012\u00020!\u0012\u0004\u0012\u00020!\u0012\u0004\u0012\u00020(\u0018\u00010,X\u0082\u000e¢\u0006\u0002\n\u0000R\"\u0010.\u001a\u0016\u0012\u0004\u0012\u00020!\u0012\u0004\u0012\u00020!\u0012\u0004\u0012\u00020(\u0018\u00010/X\u0082\u000e¢\u0006\u0002\n\u0000R\u0016\u00100\u001a\n\u0012\u0004\u0012\u00020(\u0018\u000101X\u0082\u000e¢\u0006\u0002\n\u0000R\u001c\u00102\u001a\u0010\u0012\u0004\u0012\u00020-\u0012\u0004\u0012\u00020(\u0018\u000103X\u0082\u000e¢\u0006\u0002\n\u0000R\u0016\u00104\u001a\n\u0012\u0004\u0012\u00020(\u0018\u000101X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u00105\u001a\u0004\u0018\u000106X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u00107\u001a\u0004\u0018\u00010\fX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u00108\u001a\u0004\u0018\u000109X\u0082\u000e¢\u0006\u0002\n\u0000R\u0014\u0010:\u001a\b\u0012\u0004\u0012\u00020<0;X\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010=\u001a\u000e\u0012\u0004\u0012\u00020<\u0012\u0004\u0012\u00020?0>X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010@\u001a\u0004\u0018\u00010\u0000X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010A\u001a\u0004\u0018\u00010<X\u0082\u000e¢\u0006\u0002\n\u0000R(\u0010B\u001a\u0010\u0012\u0004\u0012\u00020-\u0012\u0004\u0012\u00020\u0007\u0018\u000103X\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\bC\u0010D\"\u0004\bE\u0010FR\"\u0010G\u001a\n\u0012\u0004\u0012\u00020(\u0018\u000101X\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\bH\u0010I\"\u0004\bJ\u0010KR\"\u0010L\u001a\n\u0012\u0004\u0012\u00020(\u0018\u000101X\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\bM\u0010I\"\u0004\bN\u0010KR\u000e\u0010P\u001a\u00020\u0007X\u0082\u000e¢\u0006\u0002\n\u0000R\"\u0010R\u001a\n\u0012\u0004\u0012\u00020(\u0018\u000101X\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\bS\u0010I\"\u0004\bT\u0010KR\u000e\u0010_\u001a\u00020`X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010a\u001a\u00020bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010c\u001a\u00020?X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010d\u001a\u00020!X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010e\u001a\u00020!X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010f\u001a\u00020!X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010g\u001a\u0004\u0018\u00010-X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010h\u001a\u00020\u0010X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010i\u001a\u00020\u0007X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010j\u001a\u00020!X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010k\u001a\u00020!X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010l\u001a\u00020!X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010m\u001a\u00020!X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010n\u001a\u00020oX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010p\u001a\u00020qX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010r\u001a\u00020\u0007X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010s\u001a\u00020!X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010t\u001a\u00020!X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010u\u001a\u00020!X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010v\u001a\u00020!X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010w\u001a\u00020!X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010x\u001a\u00020!X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010y\u001a\u00020!X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010z\u001a\u00020!X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010{\u001a\u00020!X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010|\u001a\u00020!X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010}\u001a\u00020!X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010~\u001a\u00020!X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u007f\u001a\u00020!X\u0082\u000e¢\u0006\u0002\n\u0000R\u000f\u0010\u0080\u0001\u001a\u00020!X\u0082\u000e¢\u0006\u0002\n\u0000R\u000f\u0010\u0081\u0001\u001a\u00020!X\u0082\u000e¢\u0006\u0002\n\u0000R\u000f\u0010\u0082\u0001\u001a\u00020!X\u0082\u000e¢\u0006\u0002\n\u0000R\u000f\u0010\u0083\u0001\u001a\u00020!X\u0082\u000e¢\u0006\u0002\n\u0000R\u000f\u0010\u0084\u0001\u001a\u00020!X\u0082\u000e¢\u0006\u0002\n\u0000R\u000f\u0010\u0085\u0001\u001a\u00020!X\u0082\u000e¢\u0006\u0002\n\u0000R\u000f\u0010\u0086\u0001\u001a\u00020!X\u0082\u000e¢\u0006\u0002\n\u0000¨\u0006À\u0001"}, d2 = {"Lcom/zcplay/ext/blindspot/BlindSpotDewarpGlEngine;", "", "density", "", "host", "Lcom/zcplay/plugin/sdk/PluginRuntimeHost;", "skipInitialClear", "", "directSurfaceCallback", "<init>", "(FLcom/zcplay/plugin/sdk/PluginRuntimeHost;ZZ)V", "mainHandler", "Landroid/os/Handler;", "quadBuffer", "Ljava/nio/FloatBuffer;", "meshScratch", "", "mainMeshBuffer", "pipMeshBuffer", "meshIndexBuffer", "Ljava/nio/ShortBuffer;", "cachedMeshKey", "Lcom/zcplay/ext/blindspot/BlindSpotDewarpGlEngine$MeshCacheKey;", "pendingCameraFrame", "Ljava/util/concurrent/atomic/AtomicBoolean;", "pendingSpecRedraw", "renderScheduled", "sessionSeq", "Ljava/util/concurrent/atomic/AtomicInteger;", "perfWindowStartMs", "", "perfLastFrameMs", "perfFrameCount", "", "perfMaxIntervalMs", "perfMaxDrawMs", "perfLoggedForSession", "renderTickRunnable", "Ljava/lang/Runnable;", "recordFramePerfLocked", "", "nowMs", "drawMs", "onCameraSurfaceReady", "Lkotlin/Function3;", "Landroid/graphics/SurfaceTexture;", "onViewportSizeChanged", "Lkotlin/Function2;", "onCameraSurfaceDestroyed", "Lkotlin/Function0;", "onFrameRendered", "Lkotlin/Function1;", "onGlUnavailable", "glThread", "Landroid/os/HandlerThread;", "glHandler", "config", "Landroid/opengl/EGLConfig;", "outputs", "Ljava/util/concurrent/CopyOnWriteArrayList;", "Lcom/zcplay/ext/blindspot/BlindSpotDewarpGlEngine$Output;", "windows", "", "Landroid/opengl/EGLSurface;", "source", "output", "acceptsInput", "getAcceptsInput", "()Lkotlin/jvm/functions/Function1;", "setAcceptsInput", "(Lkotlin/jvm/functions/Function1;)V", "onSharedFrame", "getOnSharedFrame", "()Lkotlin/jvm/functions/Function0;", "setOnSharedFrame", "(Lkotlin/jvm/functions/Function0;)V", "onSourceUnavailable", "getOnSourceUnavailable", "setOnSourceUnavailable", "hideUnavailableSource", "canShare", "stopSharing", "onSharedFailure", "getOnSharedFailure", "setOnSharedFailure", "follow", "producer", "removeOutput", "target", "timeoutMs", "destroyOutputLocked", "drawOutputsLocked", "input", "side", "Lcom/zcplay/ext/blindspot/BlindSpotSide;", "eglDisplay", "Landroid/opengl/EGLDisplay;", "eglContext", "Landroid/opengl/EGLContext;", "eglSurface", "passthroughProgram", "dewarpProgram", "cameraTexId", "cameraSurfaceTexture", "texMatrix", "glReady", "viewportW", "viewportH", "previewW", "previewH", "blindSpotSpec", "Lcom/zcplay/ext/blindspot/BlindSpotRenderSpec;", "lastGlVisualKey", "Lcom/zcplay/ext/blindspot/BlindSpotGlVisualKey;", "hasEverDrawnFrame", "ptPosLoc", "ptUvLoc", "ptTexMatrixLoc", "ptToneLoc", "dwToneLoc", "ptHudRadiusLoc", "ptViewSizeLoc", "ptDispSizeLoc", "ptRotationLoc", "ptFlipXLoc", "dwPosLoc", "dwScreenUvLoc", "dwImgUvLoc", "dwValidLoc", "dwTexMatrixLoc", "dwIsPipLoc", "dwPipHighlightLoc", "dwVpSizePxLoc", "dwCornerRadiusPxLoc", "dwBorderPxLoc", "setCallbacks", "onAvailable", "onSizeChanged", "onDestroyed", "onFrameUpdated", "onUnavailable", "currentCameraSurfaceTexture", "currentViewportWidth", "currentViewportHeight", "hasActiveSession", "setCameraFrameSize", "w", "h", "updateBlindSpotSpec", "spec", "renewCameraInput", "previous", "onViewportResized", "scheduleCoalescedRender", "requestRedraw", "startGlSession", "nativeWindow", "publishCameraInput", "seq", "handler", "initial", "stopGlSession", "awaitEglDetachMs", "initEglAndShaders", "initExternalCameraTexture", "ensurePassthroughProgramLocked", "resolvePassthroughUniformLocations", "resolveDewarpUniformLocations", "drawClearFrameLocked", "drawFrameLocked", "consumeNewFrame", "renderWindowLocked", "dpy", "surface", "bs", "drawRawInViewportLocked", "fullVh", "eff", "Lcom/zcplay/ext/blindspot/BlindSpotViewportRect;", "drawBlindSpotDewarpLocked", "fullVw", "rebuildDewarpMeshesLocked", "key", "bindMeshAndDraw", "vertexBuffer", "bindQuadAndDraw", "posLoc", "uvLoc", "releaseEglResources", "Companion", "MeshCacheKey", "Output", BlindSpotExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class BlindSpotDewarpGlEngine {
     private static final float BASE_DY_CENTER = 0.32f;
@@ -216,7 +215,6 @@ public final class BlindSpotDewarpGlEngine {
         this(f, (i & 2) != 0 ? null : pluginRuntimeHost, (i & 4) != 0 ? false : z, (i & 8) != 0 ? false : z2);
     }
 
-    /* JADX INFO: compiled from: BlindSpotDewarpGlView.kt */
     @Metadata(d1 = {"\u0000(\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0002\b\u0006\n\u0002\u0010\u000b\n\u0002\b\u0004\n\u0002\u0010\u0007\n\u0002\b\"\n\u0002\u0010\u000e\n\u0000\b\u0082\b\u0018\u00002\u00020\u0001Bg\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0003\u0012\u0006\u0010\u0005\u001a\u00020\u0003\u0012\u0006\u0010\u0006\u001a\u00020\u0003\u0012\u0006\u0010\u0007\u001a\u00020\u0003\u0012\u0006\u0010\b\u001a\u00020\u0003\u0012\u0006\u0010\t\u001a\u00020\n\u0012\u0006\u0010\u000b\u001a\u00020\n\u0012\u0006\u0010\f\u001a\u00020\u0003\u0012\u0006\u0010\r\u001a\u00020\n\u0012\u0006\u0010\u000e\u001a\u00020\u000f\u0012\u0006\u0010\u0010\u001a\u00020\u000f¢\u0006\u0004\b\u0011\u0010\u0012J\t\u0010!\u001a\u00020\u0003HÆ\u0003J\t\u0010\"\u001a\u00020\u0003HÆ\u0003J\t\u0010#\u001a\u00020\u0003HÆ\u0003J\t\u0010$\u001a\u00020\u0003HÆ\u0003J\t\u0010%\u001a\u00020\u0003HÆ\u0003J\t\u0010&\u001a\u00020\u0003HÆ\u0003J\t\u0010'\u001a\u00020\nHÆ\u0003J\t\u0010(\u001a\u00020\nHÆ\u0003J\t\u0010)\u001a\u00020\u0003HÆ\u0003J\t\u0010*\u001a\u00020\nHÆ\u0003J\t\u0010+\u001a\u00020\u000fHÆ\u0003J\t\u0010,\u001a\u00020\u000fHÆ\u0003J\u0081\u0001\u0010-\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u00032\b\b\u0002\u0010\u0005\u001a\u00020\u00032\b\b\u0002\u0010\u0006\u001a\u00020\u00032\b\b\u0002\u0010\u0007\u001a\u00020\u00032\b\b\u0002\u0010\b\u001a\u00020\u00032\b\b\u0002\u0010\t\u001a\u00020\n2\b\b\u0002\u0010\u000b\u001a\u00020\n2\b\b\u0002\u0010\f\u001a\u00020\u00032\b\b\u0002\u0010\r\u001a\u00020\n2\b\b\u0002\u0010\u000e\u001a\u00020\u000f2\b\b\u0002\u0010\u0010\u001a\u00020\u000fHÆ\u0001J\u0013\u0010.\u001a\u00020\n2\b\u0010/\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u00100\u001a\u00020\u0003HÖ\u0001J\t\u00101\u001a\u000202HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0013\u0010\u0014R\u0011\u0010\u0004\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0015\u0010\u0014R\u0011\u0010\u0005\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0016\u0010\u0014R\u0011\u0010\u0006\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0017\u0010\u0014R\u0011\u0010\u0007\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0018\u0010\u0014R\u0011\u0010\b\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0019\u0010\u0014R\u0011\u0010\t\u001a\u00020\n¢\u0006\b\n\u0000\u001a\u0004\b\t\u0010\u001aR\u0011\u0010\u000b\u001a\u00020\n¢\u0006\b\n\u0000\u001a\u0004\b\u001b\u0010\u001aR\u0011\u0010\f\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u001c\u0010\u0014R\u0011\u0010\r\u001a\u00020\n¢\u0006\b\n\u0000\u001a\u0004\b\u001d\u0010\u001aR\u0011\u0010\u000e\u001a\u00020\u000f¢\u0006\b\n\u0000\u001a\u0004\b\u001e\u0010\u001fR\u0011\u0010\u0010\u001a\u00020\u000f¢\u0006\b\n\u0000\u001a\u0004\b \u0010\u001f¨\u00063"}, d2 = {"Lcom/zcplay/ext/blindspot/BlindSpotDewarpGlEngine$MeshCacheKey;", "", "effW", "", "effH", "pipW", "pipH", "previewW", "previewH", "isRight", "", "effectivePipVisible", "sensorRot", "horizontalFlip", "zoom", "", "pitchDeg", "<init>", "(IIIIIIZZIZFF)V", "getEffW", "()I", "getEffH", "getPipW", "getPipH", "getPreviewW", "getPreviewH", "()Z", "getEffectivePipVisible", "getSensorRot", "getHorizontalFlip", "getZoom", "()F", "getPitchDeg", "component1", "component2", "component3", "component4", "component5", "component6", "component7", "component8", "component9", "component10", "component11", "component12", "copy", "equals", "other", "hashCode", "toString", "", BlindSpotExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static final /* data */ class MeshCacheKey {
         private final int effH;
@@ -280,62 +278,50 @@ public final class BlindSpotDewarpGlEngine {
             return meshCacheKey.copy(i, i2, i3, i4, i10, i11, z5, z6, i9, z4, f3, f4);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final int getEffW() {
             return this.effW;
         }
 
-        /* JADX INFO: renamed from: component10, reason: from getter */
         public final boolean getHorizontalFlip() {
             return this.horizontalFlip;
         }
 
-        /* JADX INFO: renamed from: component11, reason: from getter */
         public final float getZoom() {
             return this.zoom;
         }
 
-        /* JADX INFO: renamed from: component12, reason: from getter */
         public final float getPitchDeg() {
             return this.pitchDeg;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final int getEffH() {
             return this.effH;
         }
 
-        /* JADX INFO: renamed from: component3, reason: from getter */
         public final int getPipW() {
             return this.pipW;
         }
 
-        /* JADX INFO: renamed from: component4, reason: from getter */
         public final int getPipH() {
             return this.pipH;
         }
 
-        /* JADX INFO: renamed from: component5, reason: from getter */
         public final int getPreviewW() {
             return this.previewW;
         }
 
-        /* JADX INFO: renamed from: component6, reason: from getter */
         public final int getPreviewH() {
             return this.previewH;
         }
 
-        /* JADX INFO: renamed from: component7, reason: from getter */
         public final boolean getIsRight() {
             return this.isRight;
         }
 
-        /* JADX INFO: renamed from: component8, reason: from getter */
         public final boolean getEffectivePipVisible() {
             return this.effectivePipVisible;
         }
 
-        /* JADX INFO: renamed from: component9, reason: from getter */
         public final int getSensorRot() {
             return this.sensorRot;
         }
@@ -427,7 +413,6 @@ public final class BlindSpotDewarpGlEngine {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void renderTickRunnable$lambda$2(BlindSpotDewarpGlEngine blindSpotDewarpGlEngine) {
         SurfaceTexture surfaceTexture;
         blindSpotDewarpGlEngine.renderScheduled.set(false);
@@ -482,8 +467,6 @@ public final class BlindSpotDewarpGlEngine {
         BlindSpotDiagLog.INSTANCE.i(this.host, TAG, "GL perf(2s): " + str + "fps frames=" + this.perfFrameCount + " outputs=" + (this.windows.size() + 1) + " maxGap=" + this.perfMaxIntervalMs + "ms maxDraw=" + this.perfMaxDrawMs + "ms");
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX INFO: compiled from: BlindSpotDewarpGlView.kt */
     @Metadata(d1 = {"\u0000\"\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0002\b\b\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0010\u000b\n\u0002\b\u0005\b\u0002\u0018\u00002\u00020\u0001B\u0017\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0001¢\u0006\u0004\b\u0005\u0010\u0006R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0007\u0010\bR\u0011\u0010\u0004\u001a\u00020\u0001¢\u0006\b\n\u0000\u001a\u0004\b\t\u0010\nR\u001c\u0010\u000b\u001a\u0004\u0018\u00010\fX\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b\r\u0010\u000e\"\u0004\b\u000f\u0010\u0010R\u001a\u0010\u0011\u001a\u00020\u0012X\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b\u0013\u0010\u0014\"\u0004\b\u0015\u0010\u0016¨\u0006\u0017"}, d2 = {"Lcom/zcplay/ext/blindspot/BlindSpotDewarpGlEngine$Output;", "", "target", "Lcom/zcplay/ext/blindspot/BlindSpotDewarpGlEngine;", "window", "<init>", "(Lcom/zcplay/ext/blindspot/BlindSpotDewarpGlEngine;Ljava/lang/Object;)V", "getTarget", "()Lcom/zcplay/ext/blindspot/BlindSpotDewarpGlEngine;", "getWindow", "()Ljava/lang/Object;", "notified", "Landroid/graphics/SurfaceTexture;", "getNotified", "()Landroid/graphics/SurfaceTexture;", "setNotified", "(Landroid/graphics/SurfaceTexture;)V", "failed", "", "getFailed", "()Z", "setFailed", "(Z)V", BlindSpotExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = 48)
     static final class Output {
         private boolean failed;
@@ -510,12 +493,10 @@ public final class BlindSpotDewarpGlEngine {
             this.notified = surfaceTexture;
         }
 
-        /* JADX INFO: renamed from: fpFetchNotified, reason: from getter */
         public final SurfaceTexture getNotified() {
             return this.notified;
         }
 
-        /* JADX INFO: renamed from: fpFetchFailed, reason: from getter */
         public final boolean getFailed() {
             return this.failed;
         }
@@ -580,7 +561,6 @@ public final class BlindSpotDewarpGlEngine {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void stopSharing$lambda$4$lambda$3(Output output) {
         Function0<Unit> function0;
         if (output.getTarget().output != output || (function0 = output.getTarget().onSharedFailure) == null) {
@@ -630,7 +610,6 @@ public final class BlindSpotDewarpGlEngine {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void removeOutput$lambda$5(BlindSpotDewarpGlEngine blindSpotDewarpGlEngine, Output output, CountDownLatch countDownLatch) {
         try {
             blindSpotDewarpGlEngine.fpDestroyOutLocked(output);
@@ -758,7 +737,6 @@ public final class BlindSpotDewarpGlEngine {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void drawOutputsLocked$lambda$10(BlindSpotDewarpGlEngine blindSpotDewarpGlEngine, Output output) {
         Function0<Unit> function0;
         if (blindSpotDewarpGlEngine.output != output || (function0 = blindSpotDewarpGlEngine.onSharedFailure) == null) {
@@ -767,7 +745,6 @@ public final class BlindSpotDewarpGlEngine {
         function0.invoke();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void drawOutputsLocked$lambda$11(BlindSpotDewarpGlEngine blindSpotDewarpGlEngine, Output output, SurfaceTexture surfaceTexture, BlindSpotDewarpGlEngine blindSpotDewarpGlEngine2, BlindSpotSide blindSpotSide) {
         Function0<Unit> function0;
         if (blindSpotDewarpGlEngine.output == output && surfaceTexture == blindSpotDewarpGlEngine2.cameraSurfaceTexture && blindSpotDewarpGlEngine.blindSpotSpec.fpFetchLiveSide() == blindSpotSide) {
@@ -798,12 +775,10 @@ public final class BlindSpotDewarpGlEngine {
         return null;
     }
 
-    /* JADX INFO: renamed from: fpActiveViewportSpan, reason: from getter */
     public final int getViewportW() {
         return this.viewportW;
     }
 
-    /* JADX INFO: renamed from: fpActiveViewportTall, reason: from getter */
     public final int getViewportH() {
         return this.viewportH;
     }
@@ -850,7 +825,6 @@ public final class BlindSpotDewarpGlEngine {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void renewCameraInput$lambda$12(BlindSpotDewarpGlEngine blindSpotDewarpGlEngine, int i, SurfaceTexture surfaceTexture, Handler handler) {
         if (blindSpotDewarpGlEngine.glReady && i == blindSpotDewarpGlEngine.sessionSeq.get() && blindSpotDewarpGlEngine.cameraSurfaceTexture == surfaceTexture) {
             surfaceTexture.setOnFrameAvailableListener(null);
@@ -939,7 +913,6 @@ public final class BlindSpotDewarpGlEngine {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void startGlSession$lambda$15$lambda$14(BlindSpotDewarpGlEngine blindSpotDewarpGlEngine, Output output) {
         Function0<Unit> function0;
         if (blindSpotDewarpGlEngine.output != output || (function0 = blindSpotDewarpGlEngine.onSharedFailure) == null) {
@@ -948,7 +921,6 @@ public final class BlindSpotDewarpGlEngine {
         function0.invoke();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void startGlSession$lambda$18(final int i, final BlindSpotDewarpGlEngine blindSpotDewarpGlEngine, Object obj, Handler handler) {
         if (i != blindSpotDewarpGlEngine.sessionSeq.get()) {
             return;
@@ -966,7 +938,6 @@ public final class BlindSpotDewarpGlEngine {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void startGlSession$lambda$18$lambda$17(int i, BlindSpotDewarpGlEngine blindSpotDewarpGlEngine) {
         Function0<Unit> function0;
         if (i != blindSpotDewarpGlEngine.sessionSeq.get() || (function0 = blindSpotDewarpGlEngine.onGlUnavailable) == null) {
@@ -1011,7 +982,6 @@ public final class BlindSpotDewarpGlEngine {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void publishCameraInput$lambda$19(BlindSpotDewarpGlEngine blindSpotDewarpGlEngine, int i, SurfaceTexture surfaceTexture, SurfaceTexture surfaceTexture2) {
         if (blindSpotDewarpGlEngine.glReady && i == blindSpotDewarpGlEngine.sessionSeq.get() && blindSpotDewarpGlEngine.cameraSurfaceTexture == surfaceTexture) {
             blindSpotDewarpGlEngine.pendingCameraFrame.set(true);
@@ -1019,7 +989,6 @@ public final class BlindSpotDewarpGlEngine {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void publishCameraInput$lambda$20(BlindSpotDewarpGlEngine blindSpotDewarpGlEngine, int i, SurfaceTexture surfaceTexture) {
         Function3<? super SurfaceTexture, ? super Integer, ? super Integer, Unit> function3;
         if (blindSpotDewarpGlEngine.glReady && i == blindSpotDewarpGlEngine.sessionSeq.get() && blindSpotDewarpGlEngine.cameraSurfaceTexture == surfaceTexture && (function3 = blindSpotDewarpGlEngine.onCameraSurfaceReady) != null) {
@@ -1090,7 +1059,6 @@ public final class BlindSpotDewarpGlEngine {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void stopGlSession$lambda$23(BlindSpotDewarpGlEngine blindSpotDewarpGlEngine, CountDownLatch countDownLatch, HandlerThread handlerThread) {
         try {
             blindSpotDewarpGlEngine.fpDropEglResources();
@@ -1106,7 +1074,6 @@ public final class BlindSpotDewarpGlEngine {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void stopGlSession$lambda$26(BlindSpotDewarpGlEngine blindSpotDewarpGlEngine, HandlerThread handlerThread) {
         blindSpotDewarpGlEngine.fpDropEglResources();
         try {
@@ -1323,9 +1290,6 @@ public final class BlindSpotDewarpGlEngine {
         return true;
     }
 
-    /* JADX WARN: Type inference failed for: r14v1 */
-    /* JADX WARN: Type inference failed for: r14v2, types: [boolean, int] */
-    /* JADX WARN: Type inference failed for: r14v3 */
     private final void fpSketchSideZoneDewarpLocked(int i, int i2, BlindSpotViewportRect blindSpotViewportRect, BlindSpotRenderSpec blindSpotRenderSpec) {
         BlindSpotViewportRect blindSpotViewportRect2;
         BlindSpotPipRect blindSpotPipRectFpDeriveSideZonePipRect;

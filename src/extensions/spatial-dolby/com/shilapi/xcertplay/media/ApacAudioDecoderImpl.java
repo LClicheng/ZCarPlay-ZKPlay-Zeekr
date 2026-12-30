@@ -10,7 +10,6 @@ import kotlin.jvm.internal.DefaultConstructorMarker;
 import kotlin.jvm.internal.Intrinsics;
 import kotlin.ranges.RangesKt;
 
-/* JADX INFO: compiled from: ApacAudioDecoderImpl.kt */
 @Metadata(d1 = {"\u0000F\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u000e\n\u0002\u0010\u0002\n\u0002\b\u0003\n\u0002\u0010\t\n\u0000\n\u0002\u0010\u0012\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\b\n\u0002\b\f\n\u0002\u0010\u000b\n\u0002\b\u0006\n\u0002\u0018\u0002\n\u0002\b\t\b\u0000\u0018\u00002\u00020\u0001B\u001d\u0012\u0014\b\u0002\u0010\u0002\u001a\u000e\u0012\u0004\u0012\u00020\u0004\u0012\u0004\u0012\u00020\u00050\u0003¢\u0006\u0004\b\u0006\u0010\u0007J\u0010\u0010\u001f\u001a\u00020\u00052\u0006\u0010 \u001a\u00020\u0004H\u0002J\u0010\u0010!\u001a\u00020\u001d2\u0006\u0010\"\u001a\u00020\u000bH\u0016J:\u0010#\u001a\u0004\u0018\u00010$2\u0006\u0010\"\u001a\u00020\u000b2\u0006\u0010%\u001a\u00020\u000b2\u0006\u0010&\u001a\u00020\u00102\u0006\u0010'\u001a\u00020\u00102\u0006\u0010(\u001a\u00020\u00102\u0006\u0010)\u001a\u00020\u0010H\u0016J\b\u0010*\u001a\u00020\u0005H\u0016J\b\u0010+\u001a\u00020\u0005H\u0002J\b\u0010,\u001a\u00020\u0005H\u0016R\u001a\u0010\u0002\u001a\u000e\u0012\u0004\u0012\u00020\u0004\u0012\u0004\u0012\u00020\u00050\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\tX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\n\u001a\u0004\u0018\u00010\u000bX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\f\u001a\u0004\u0018\u00010\rX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u000e\u001a\u00020\u000bX\u0082\u000e¢\u0006\u0002\n\u0000R\u001e\u0010\u0011\u001a\u00020\u00102\u0006\u0010\u000f\u001a\u00020\u0010@RX\u0096\u000e¢\u0006\b\n\u0000\u001a\u0004\b\u0012\u0010\u0013R\u001e\u0010\u0014\u001a\u00020\u00102\u0006\u0010\u000f\u001a\u00020\u0010@RX\u0096\u000e¢\u0006\b\n\u0000\u001a\u0004\b\u0015\u0010\u0013R\u001e\u0010\u0016\u001a\u00020\u00102\u0006\u0010\u000f\u001a\u00020\u0010@RX\u0096\u000e¢\u0006\b\n\u0000\u001a\u0004\b\u0017\u0010\u0013R\u001e\u0010\u0018\u001a\u00020\u00102\u0006\u0010\u000f\u001a\u00020\u0010@RX\u0096\u000e¢\u0006\b\n\u0000\u001a\u0004\b\u0019\u0010\u0013R\u000e\u0010\u001a\u001a\u00020\u0010X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u001b\u001a\u00020\u0010X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u001c\u001a\u00020\u001dX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u001e\u001a\u0004\u0018\u00010\u0004X\u0082\u000e¢\u0006\u0002\n\u0000¨\u0006-"}, d2 = {"Lcom/shilapi/xcertplay/media/ApacAudioDecoderImpl;", "Lcom/zcplay/plugin/sdk/SpatialAudioDecoderSession;", "report", "Lkotlin/Function1;", "", "", "<init>", "(Lkotlin/jvm/functions/Function1;)V", "handle", "", "activeCookie", "", "mapper", "Lcom/shilapi/xcertplay/media/ApacChannelMapper;", "rawPcmScratch", "value", "", "sourceChannels", "getSourceChannels", "()I", "frameLength", "getFrameLength", "sampleRate", "getSampleRate", "layoutTag", "getLayoutTag", "initFailures", "decodeFailures", "mappedDecodeSupported", "", "reportedPath", "reportPath", "path", "configureIfNeeded", "cookie", "decode", "Lcom/zcplay/plugin/sdk/SpatialDecodedFrame;", "packet", "offset", "length", "trimStartFrames", "trimEndFrames", "reset", "destroyHandle", "close", "ext-spatial-dolby"}, k = ApacNative.EXPECTED_API_VERSION, mv = {2, 2, 0}, xi = 48)
 public final class ApacAudioDecoderImpl implements SpatialAudioDecoderSession {
     private byte[] activeCookie;
@@ -27,13 +26,11 @@ public final class ApacAudioDecoderImpl implements SpatialAudioDecoderSession {
     private int sampleRate;
     private int sourceChannels;
 
-    /* JADX WARN: Illegal instructions before constructor call */
     public ApacAudioDecoderImpl() {
         Function1 function1 = null;
         this(function1, 1, function1);
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
     public ApacAudioDecoderImpl(Function1<? super String, Unit> function1) {
         Intrinsics.checkNotNullParameter(function1, "report");
         this.report = function1;
@@ -51,7 +48,6 @@ public final class ApacAudioDecoderImpl implements SpatialAudioDecoderSession {
         } : function1);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit _init_$lambda$0(String str) {
         Intrinsics.checkNotNullParameter(str, "it");
         return Unit.INSTANCE;

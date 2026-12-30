@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay;
 
-/* JADX INFO: compiled from: CarPlayHostActivity.kt */
 @kotlin.Metadata(d1 = {"\u0000A\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0012\n\u0000\n\u0002\u0010\b\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\u000b\n\u0002\b\u0004*\u0001\u0000\b\n\u0018\u00002\u00020\u0001J \u0010\u0004\u001a\u00020\u00052\u0006\u0010\u0006\u001a\u00020\u00072\u0006\u0010\b\u001a\u00020\t2\u0006\u0010\n\u001a\u00020\u000bH\u0016J\u0018\u0010\f\u001a\u00020\u00052\u0006\u0010\u0006\u001a\u00020\u00072\u0006\u0010\r\u001a\u00020\u000eH\u0016J\u0010\u0010\u000f\u001a\u00020\u00052\u0006\u0010\u0006\u001a\u00020\u0007H\u0016J\u0010\u0010\u0010\u001a\u00020\u00052\u0006\u0010\u0006\u001a\u00020\u0007H\u0016J\u0010\u0010\u0011\u001a\u00020\u00052\u0006\u0010\u0006\u001a\u00020\u0007H\u0016J\u0010\u0010\u0012\u001a\u00020\u00052\u0006\u0010\u0013\u001a\u00020\u0014H\u0016J\u0010\u0010\u0019\u001a\u00020\u00052\u0006\u0010\u0013\u001a\u00020\u0014H\u0016R\u0010\u0010\u0002\u001a\u0004\u0018\u00010\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\u0015\u001a\u00020\u00168VX\u0096\u0004¢\u0006\u0006\u001a\u0004\b\u0017\u0010\u0018¨\u0006\u001a"}, d2 = {"com/shilapi/xcertplay/CarPlayHostActivity$createSessionListener$1", "Lcom/shilapi/xcertplay/airplay/AirPlaySessionListener;", "diagnosticLog", "Lcom/shilapi/xcertplay/SessionLogFile;", "onCornerMask", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "session", "Lcom/shilapi/xcertplay/airplay/AirPlaySession;", "png", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "displayWidth", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "onDeviceInfo", "info", "Lcom/shilapi/xcertplay/airplay/AirPlayDeviceInfo;", "onSessionActive", "onVideoFrameRendered", "onSessionEnded", "onTransportError", "message", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "wantsTrace", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "getWantsTrace", "()Z", "onDebugLog", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class CarPlayHostActivity$createSessionListener$1 implements com.shilapi.xcertplay.airplay.AirPlaySessionListener {
     final /* synthetic */ int $controllerGeneration;
@@ -57,7 +56,6 @@ public final class CarPlayHostActivity$createSessionListener$1 implements com.sh
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void onCornerMask$lambda$0(int i, com.shilapi.xcertplay.CarPlayHostActivity carPlayHostActivity, com.shilapi.xcertplay.airplay.AirPlaySession airPlaySession, byte[] bArr, int i2) {
         if (i == carPlayHostActivity.restartGeneration && !carPlayHostActivity.shuttingDown.get() && carPlayHostActivity.blackCornerRadiusDp == -1) {
             com.shilapi.xcertplay.airplay.AirPlaySession airPlaySession2 = carPlayHostActivity.activeAirPlaySession;
@@ -90,7 +88,6 @@ public final class CarPlayHostActivity$createSessionListener$1 implements com.sh
         final com.shilapi.xcertplay.CarPlayHostActivity carPlayHostActivity = this.this$0;
         final int i = this.$controllerGeneration;
         carPlayHostActivity.runOnUiThread(new java.lang.Runnable() { // from class: com.shilapi.xcertplay.CarPlayHostActivity$createSessionListener$1$$ExternalSyntheticLambda0
-            /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
             @Override // java.lang.Runnable
             public final void run() throws kotlin.NoWhenBranchMatchedException {
                 com.shilapi.xcertplay.CarPlayHostActivity$createSessionListener$1.onSessionActive$lambda$4(i, carPlayHostActivity, session);
@@ -98,9 +95,6 @@ public final class CarPlayHostActivity$createSessionListener$1 implements com.sh
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
-    /* JADX WARN: Multi-variable type inference failed */
     public static final void onSessionActive$lambda$4(int i, com.shilapi.xcertplay.CarPlayHostActivity carPlayHostActivity, com.shilapi.xcertplay.airplay.AirPlaySession airPlaySession) throws kotlin.NoWhenBranchMatchedException {
         com.shilapi.xcertplay.CarPlayHostActivity carPlayHostActivity2;
         android.view.Surface surface;
@@ -168,8 +162,6 @@ public final class CarPlayHostActivity$createSessionListener$1 implements com.sh
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX WARN: Multi-variable type inference failed */
     public static final void onVideoFrameRendered$lambda$6(final int i, final com.shilapi.xcertplay.CarPlayHostActivity carPlayHostActivity, final com.shilapi.xcertplay.airplay.AirPlaySession airPlaySession) {
         if (i == carPlayHostActivity.restartGeneration && carPlayHostActivity.activeAirPlaySession == airPlaySession && !carPlayHostActivity.shuttingDown.get()) {
             boolean zFpInitialSlice = carPlayHostActivity.startupRetryBudget.fpInitialSlice(airPlaySession, android.os.SystemClock.elapsedRealtime());
@@ -199,7 +191,6 @@ public final class CarPlayHostActivity$createSessionListener$1 implements com.sh
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void onVideoFrameRendered$lambda$6$lambda$5(int i, com.shilapi.xcertplay.CarPlayHostActivity carPlayHostActivity, com.shilapi.xcertplay.airplay.AirPlaySession airPlaySession) {
         if (i == carPlayHostActivity.restartGeneration && carPlayHostActivity.activeAirPlaySession == airPlaySession && !carPlayHostActivity.shuttingDown.get() && com.shilapi.xcertplay.CarPlayBackgroundSession.INSTANCE.isOwner(carPlayHostActivity) && carPlayHostActivity.startupRetryBudget.fpRewindIfStable(airPlaySession, android.os.SystemClock.elapsedRealtime())) {
             carPlayHostActivity.appendLog("wireless startup retry budget reset after stable video session");
@@ -219,8 +210,6 @@ public final class CarPlayHostActivity$createSessionListener$1 implements com.sh
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX WARN: Multi-variable type inference failed */
     public static final void onSessionEnded$lambda$8(com.shilapi.xcertplay.CarPlayHostActivity carPlayHostActivity, com.shilapi.xcertplay.airplay.AirPlaySession airPlaySession, int i) {
         com.shilapi.xcertplay.media.AndroidMediaSink androidMediaSink;
         com.shilapi.xcertplay.airplay.AirPlaySession airPlaySession2 = carPlayHostActivity.activeAirPlaySession;
@@ -275,8 +264,6 @@ public final class CarPlayHostActivity$createSessionListener$1 implements com.sh
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX WARN: Multi-variable type inference failed */
     public static final void onTransportError$lambda$9(int i, com.shilapi.xcertplay.CarPlayHostActivity carPlayHostActivity, java.lang.String str) {
         if (i != carPlayHostActivity.restartGeneration || carPlayHostActivity.startupRetryStopped) {
             return;
@@ -325,8 +312,6 @@ public final class CarPlayHostActivity$createSessionListener$1 implements com.sh
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX WARN: Multi-variable type inference failed */
     public static final void onDebugLog$lambda$10(int i, com.shilapi.xcertplay.CarPlayHostActivity carPlayHostActivity, java.lang.String str) {
         if (i != carPlayHostActivity.restartGeneration) {
             return;

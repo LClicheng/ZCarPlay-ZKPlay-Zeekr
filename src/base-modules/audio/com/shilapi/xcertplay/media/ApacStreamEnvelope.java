@@ -7,7 +7,6 @@ import kotlin.collections.ArraysKt;
 import kotlin.jvm.internal.Intrinsics;
 import kotlin.ranges.RangesKt;
 
-/* JADX INFO: compiled from: ApacStreamEnvelope.kt */
 @Metadata(d1 = {"\u0000R\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\b\n\u0002\b\u0006\n\u0002\u0010\u0005\n\u0002\b\u0005\n\u0002\u0010\u000b\n\u0002\b\u0007\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\u0012\n\u0002\b\u0002\n\u0002\u0010\t\n\u0002\b\u0004\n\u0002\u0010\u0007\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010$\n\u0002\b\u0005\bÀ\u0002\u0018\u00002\u00020\u0001:\u00010B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u000e\u0010\u0011\u001a\u00020\u00122\u0006\u0010\u0013\u001a\u00020\u0005J\u000e\u0010\u0014\u001a\u00020\u00052\u0006\u0010\u0013\u001a\u00020\u0005J\u000e\u0010\u0015\u001a\u00020\u00052\u0006\u0010\u0013\u001a\u00020\u0005J\u0016\u0010\u0016\u001a\u00020\u00052\u0006\u0010\u0017\u001a\u00020\u00052\u0006\u0010\u0018\u001a\u00020\u0005J\u000e\u0010\u0019\u001a\u00020\u001a2\u0006\u0010\u0013\u001a\u00020\u0005JP\u0010\u001b\u001a\u00020\u001c2\u0006\u0010\u001d\u001a\u00020\u00052\u0006\u0010\u001e\u001a\u00020\u001f2\u0006\u0010\u0013\u001a\u00020\u00052\u0006\u0010 \u001a\u00020\u00052\u0006\u0010!\u001a\u00020\u00052\u0006\u0010\"\u001a\u00020\u00052\u0006\u0010#\u001a\u00020$2\b\u0010%\u001a\u0004\u0018\u00010\u001c2\u0006\u0010&\u001a\u00020\u001cJ\u0010\u0010'\u001a\u0004\u0018\u00010(2\u0006\u0010)\u001a\u00020\u001cJ3\u0010*\u001a\u00020$2\u0012\u0010+\u001a\u000e\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020$0,2\b\u0010-\u001a\u0004\u0018\u00010\u00052\b\u0010.\u001a\u0004\u0018\u00010\u001c¢\u0006\u0002\u0010/R\u000e\u0010\u0004\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0007\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\t\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\n\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u000b\u001a\u00020\fX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\r\u001a\u00020\fX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u000e\u001a\u00020\fX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u000f\u001a\u00020\fX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0010\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000¨\u00061"}, d2 = {"Lcom/shilapi/xcertplay/media/ApacStreamEnvelope;", "", "<init>", "()V", "KIND_APAC", "", "KIND_AAC_LC", "KIND_LPCM_48K", "KIND_AAC_LC_44K", "KIND_AAC_LC_MONO_48K", "KIND_AAC_LC_MONO_44K", "MAGIC_0", "", "MAGIC_1", "MAGIC_2", "MAGIC_3", "HEADER_BYTES", "isAacKind", "", "kind", "aacSampleRate", "aacChannels", "aacKindFor", "sampleRate", "channels", "kindLabel", "", "packIntoRtp", "", "sequence", "timestamp", "", "formatIndex", "trimStartFrames", "trimEndFrames", "soundCheckGain", "", "cookie", "audio", "unpackFromRtp", "Lcom/shilapi/xcertplay/media/ApacStreamEnvelope$Unpacked;", "rtp", "computeSoundCheckGain", "setupTargets", "", "mediaKind", "loudnessBytes", "(Ljava/util/Map;Ljava/lang/Integer;[B)F", "Unpacked", "shared"}, k = 1, mv = {2, 2, 0}, xi = AudioRenderer.NAVIGATION_AUDIBLE_PEAK_MIN)
 public final class ApacStreamEnvelope {
     private static final int HEADER_BYTES = 16;
@@ -67,7 +66,6 @@ public final class ApacStreamEnvelope {
         return "AAC_LC";
     }
 
-    /* JADX INFO: compiled from: ApacStreamEnvelope.kt */
     @Metadata(d1 = {"\u0000 \n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0002\b\u0004\n\u0002\u0010\u0007\n\u0000\n\u0002\u0010\u0012\n\u0002\b\u0010\u0018\u00002\u00020\u0001BI\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0003\u0012\u0006\u0010\u0005\u001a\u00020\u0003\u0012\u0006\u0010\u0006\u001a\u00020\u0003\u0012\u0006\u0010\u0007\u001a\u00020\b\u0012\b\u0010\t\u001a\u0004\u0018\u00010\n\u0012\u0006\u0010\u000b\u001a\u00020\u0003\u0012\u0006\u0010\f\u001a\u00020\u0003¢\u0006\u0004\b\r\u0010\u000eR\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u000f\u0010\u0010R\u0011\u0010\u0004\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0011\u0010\u0010R\u0011\u0010\u0005\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0012\u0010\u0010R\u0011\u0010\u0006\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0013\u0010\u0010R\u0011\u0010\u0007\u001a\u00020\b¢\u0006\b\n\u0000\u001a\u0004\b\u0014\u0010\u0015R\u0013\u0010\t\u001a\u0004\u0018\u00010\n¢\u0006\b\n\u0000\u001a\u0004\b\u0016\u0010\u0017R\u0011\u0010\u000b\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0018\u0010\u0010R\u0011\u0010\f\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0019\u0010\u0010¨\u0006\u001a"}, d2 = {"Lcom/shilapi/xcertplay/media/ApacStreamEnvelope$Unpacked;", "", "kind", "", "formatIndex", "trimStartFrames", "trimEndFrames", "soundCheckGain", "", "cookie", "", "payloadOffset", "payloadLength", "<init>", "(IIIIF[BII)V", "getKind", "()I", "getFormatIndex", "getTrimStartFrames", "getTrimEndFrames", "getSoundCheckGain", "()F", "getCookie", "()[B", "getPayloadOffset", "getPayloadLength", "shared"}, k = 1, mv = {2, 2, 0}, xi = AudioRenderer.NAVIGATION_AUDIBLE_PEAK_MIN)
     public static final class Unpacked {
         private final byte[] cookie;
@@ -94,22 +92,18 @@ public final class ApacStreamEnvelope {
             return this.kind;
         }
 
-        /* JADX INFO: renamed from: fpFetchShapeSlot, reason: from getter */
         public final int getFormatIndex() {
             return this.formatIndex;
         }
 
-        /* JADX INFO: renamed from: fpFetchClipLaunchFrames, reason: from getter */
         public final int getTrimStartFrames() {
             return this.trimStartFrames;
         }
 
-        /* JADX INFO: renamed from: fpFetchClipEndFrames, reason: from getter */
         public final int getTrimEndFrames() {
             return this.trimEndFrames;
         }
 
-        /* JADX INFO: renamed from: fpFetchSoundAuditGain, reason: from getter */
         public final float getSoundCheckGain() {
             return this.soundCheckGain;
         }
@@ -118,12 +112,10 @@ public final class ApacStreamEnvelope {
             return this.cookie;
         }
 
-        /* JADX INFO: renamed from: fpFetchPayloadOffset, reason: from getter */
         public final int getPayloadOffset() {
             return this.payloadOffset;
         }
 
-        /* JADX INFO: renamed from: fpFetchPayloadLength, reason: from getter */
         public final int getPayloadLength() {
             return this.payloadLength;
         }

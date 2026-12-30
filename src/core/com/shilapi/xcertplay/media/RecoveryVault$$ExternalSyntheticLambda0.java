@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.media;
 
-/* JADX INFO: compiled from: D8$$SyntheticClass */
 public final /* synthetic */ class RecoveryVault$$ExternalSyntheticLambda0 implements java.lang.Runnable {
     public final /* synthetic */ boolean f$0;
     public final /* synthetic */ java.util.Map f$1;

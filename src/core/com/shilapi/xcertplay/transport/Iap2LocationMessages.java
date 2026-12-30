@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.transport;
 
-/* JADX INFO: compiled from: Iap2LocationClient.kt */
 @kotlin.Metadata(d1 = {"\u0000,\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\b\n\u0002\b\u0004\n\u0002\u0010\"\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010 \n\u0002\u0010\u000e\n\u0002\b\u0005\bÆ\u0002\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0014\u0010\t\u001a\b\u0012\u0004\u0012\u00020\u00050\n2\u0006\u0010\u000b\u001a\u00020\fJ\u001b\u0010\r\u001a\b\u0012\u0004\u0012\u00020\u000f0\u000e2\u0006\u0010\u0010\u001a\u00020\u000fH\u0000¢\u0006\u0002\b\u0011J\u000e\u0010\u0012\u001a\u00020\f2\u0006\u0010\u0013\u001a\u00020\u000fR\u000e\u0010\u0004\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0007\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000¨\u0006\u0014"}, d2 = {"Lcom/shilapi/xcertplay/transport/Iap2LocationMessages;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "START_LOCATION_INFORMATION", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "LOCATION_INFORMATION", "STOP_LOCATION_INFORMATION", "VEHICLE_SPEED_DATA", "requestedComponents", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "frame", "Lcom/shilapi/xcertplay/iap2/wire/Iap2Frame;", "sentences", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "nmea", "sentences$shared", "locationInformation", "nmeaSentence", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class Iap2LocationMessages {
     public static final com.shilapi.xcertplay.transport.Iap2LocationMessages INSTANCE = new com.shilapi.xcertplay.transport.Iap2LocationMessages();
@@ -36,7 +35,6 @@ public final class Iap2LocationMessages {
         return (java.util.Set) obj;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean sentences$lambda$2(java.lang.String str) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, com.shilapi.xcertplay.AppLocale.ITALIAN);
         return !kotlin.text.StringsKt.isBlank(str);

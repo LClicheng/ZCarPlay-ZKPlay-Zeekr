@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.transport;
 
-/* JADX INFO: compiled from: Iap2VehicleStatus.kt */
 @kotlin.Metadata(d1 = {"\u0000>\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\b\n\u0002\b\u0003\n\u0002\u0010\t\n\u0002\b\u0002\n\u0002\u0010\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\bÆ\u0002\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u001a\u0010\u000b\u001a\u00020\f*\u00020\r2\u0006\u0010\u000e\u001a\u00020\u000f2\u0006\u0010\u0010\u001a\u00020\u0011J\u000e\u0010\u0012\u001a\u00020\u00132\u0006\u0010\u0014\u001a\u00020\u0015R\u000e\u0010\u0004\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0007\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\tX\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\n\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000¨\u0006\u0016"}, d2 = {"Lcom/shilapi/xcertplay/transport/Iap2VehicleStatus;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "START_VEHICLE_STATUS_UPDATES", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "VEHICLE_STATUS_UPDATE", "STOP_VEHICLE_STATUS_UPDATES", "UPDATE_INTERVAL_MILLIS", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "ENGINE_TYPE_ELECTRIC", "electricVehicleComponents", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Lcom/shilapi/xcertplay/iap2/body/Iap2BodyBuilder;", "name", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "connectors", "Lcom/shilapi/xcertplay/transport/EvChargingConnectors;", "update", "Lcom/shilapi/xcertplay/iap2/wire/Iap2Frame;", "status", "Lcom/shilapi/xcertplay/transport/VehicleStatusSnapshot;", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class Iap2VehicleStatus {
     private static final int ENGINE_TYPE_ELECTRIC = 2;
@@ -29,7 +28,6 @@ public final class Iap2VehicleStatus {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit electricVehicleComponents$lambda$0(java.lang.String str, com.shilapi.xcertplay.transport.EvChargingConnectors evChargingConnectors, com.shilapi.xcertplay.iap2.body.Iap2BodyBuilder iap2BodyBuilder) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(iap2BodyBuilder, "$this$group");
         iap2BodyBuilder.u16(0, 3);
@@ -43,7 +41,6 @@ public final class Iap2VehicleStatus {
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit electricVehicleComponents$lambda$1(java.lang.String str, com.shilapi.xcertplay.iap2.body.Iap2BodyBuilder iap2BodyBuilder) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(iap2BodyBuilder, "$this$group");
         iap2BodyBuilder.u16(0, 4);

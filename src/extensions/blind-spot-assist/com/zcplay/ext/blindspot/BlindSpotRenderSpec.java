@@ -4,7 +4,6 @@ import kotlin.Metadata;
 import kotlin.jvm.internal.DefaultConstructorMarker;
 import kotlin.jvm.internal.Intrinsics;
 
-/* JADX INFO: compiled from: BlindSpotDewarpGlView.kt */
 @Metadata(d1 = {"\u0000<\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0002\b\u0004\n\u0002\u0010\u0007\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b'\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0000\b\u0080\b\u0018\u00002\u00020\u0001Bu\u0012\b\b\u0002\u0010\u0002\u001a\u00020\u0003\u0012\b\b\u0002\u0010\u0004\u001a\u00020\u0005\u0012\b\b\u0002\u0010\u0006\u001a\u00020\u0005\u0012\b\b\u0002\u0010\u0007\u001a\u00020\u0005\u0012\b\b\u0002\u0010\b\u001a\u00020\u0005\u0012\b\b\u0002\u0010\t\u001a\u00020\n\u0012\b\b\u0002\u0010\u000b\u001a\u00020\u0005\u0012\b\b\u0002\u0010\f\u001a\u00020\r\u0012\b\b\u0002\u0010\u000e\u001a\u00020\u0005\u0012\b\b\u0002\u0010\u000f\u001a\u00020\u0005\u0012\b\b\u0002\u0010\u0010\u001a\u00020\u0011¢\u0006\u0004\b\u0012\u0010\u0013J\t\u0010*\u001a\u00020\u0003HÆ\u0003J\t\u0010+\u001a\u00020\u0005HÆ\u0003J\t\u0010,\u001a\u00020\u0005HÆ\u0003J\t\u0010-\u001a\u00020\u0005HÆ\u0003J\t\u0010.\u001a\u00020\u0005HÆ\u0003J\t\u0010/\u001a\u00020\nHÆ\u0003J\t\u00100\u001a\u00020\u0005HÆ\u0003J\t\u00101\u001a\u00020\rHÆ\u0003J\t\u00102\u001a\u00020\u0005HÆ\u0003J\t\u00103\u001a\u00020\u0005HÆ\u0003J\t\u00104\u001a\u00020\u0011HÆ\u0003Jw\u00105\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u00052\b\b\u0002\u0010\u0006\u001a\u00020\u00052\b\b\u0002\u0010\u0007\u001a\u00020\u00052\b\b\u0002\u0010\b\u001a\u00020\u00052\b\b\u0002\u0010\t\u001a\u00020\n2\b\b\u0002\u0010\u000b\u001a\u00020\u00052\b\b\u0002\u0010\f\u001a\u00020\r2\b\b\u0002\u0010\u000e\u001a\u00020\u00052\b\b\u0002\u0010\u000f\u001a\u00020\u00052\b\b\u0002\u0010\u0010\u001a\u00020\u0011HÆ\u0001J\u0013\u00106\u001a\u00020\u00052\b\u00107\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u00108\u001a\u000209HÖ\u0001J\t\u0010:\u001a\u00020;HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0014\u0010\u0015R\u0011\u0010\u0004\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\u0016\u0010\u0017R\u0011\u0010\u0006\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\u0018\u0010\u0017R\u0011\u0010\u0007\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\u0019\u0010\u0017R\u0011\u0010\b\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\u001a\u0010\u0017R\u0011\u0010\t\u001a\u00020\n¢\u0006\b\n\u0000\u001a\u0004\b\u001b\u0010\u001cR\u0011\u0010\u000b\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\u001d\u0010\u0017R\u0011\u0010\f\u001a\u00020\r¢\u0006\b\n\u0000\u001a\u0004\b\u001e\u0010\u001fR\u0011\u0010\u000e\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b \u0010\u0017R\u0011\u0010\u000f\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b!\u0010\u0017R\u0011\u0010\u0010\u001a\u00020\u0011¢\u0006\b\n\u0000\u001a\u0004\b\"\u0010#R\u0011\u0010$\u001a\u00020\u00118F¢\u0006\u0006\u001a\u0004\b%\u0010#R\u0011\u0010&\u001a\u00020\u00058F¢\u0006\u0006\u001a\u0004\b&\u0010\u0017R\u0011\u0010'\u001a\u00020\u00058F¢\u0006\u0006\u001a\u0004\b'\u0010\u0017R\u0011\u0010(\u001a\u00020\u00058F¢\u0006\u0006\u001a\u0004\b)\u0010\u0017¨\u0006<"}, d2 = {"Lcom/zcplay/ext/blindspot/BlindSpotRenderSpec;", "", "activeSide", "Lcom/zcplay/ext/blindspot/BlindSpotSide;", "fisheyeDewarpEnabled", "", "showLowSpeedPip", "showCameraLabels", "clusterCenterFit169", "speedKmh", "", "speedKnown", "calibration", "Lcom/zcplay/ext/blindspot/BlindSpotSideCalibration;", "pipDragHighlight", "hudProjection", "hudTone", "Lcom/zcplay/ext/blindspot/HudTone;", "<init>", "(Lcom/zcplay/ext/blindspot/BlindSpotSide;ZZZZFZLcom/zcplay/ext/blindspot/BlindSpotSideCalibration;ZZLcom/zcplay/ext/blindspot/HudTone;)V", "getActiveSide", "()Lcom/zcplay/ext/blindspot/BlindSpotSide;", "getFisheyeDewarpEnabled", "()Z", "getShowLowSpeedPip", "getShowCameraLabels", "getClusterCenterFit169", "getSpeedKmh", "()F", "getSpeedKnown", "getCalibration", "()Lcom/zcplay/ext/blindspot/BlindSpotSideCalibration;", "getPipDragHighlight", "getHudProjection", "getHudTone", "()Lcom/zcplay/ext/blindspot/HudTone;", "outputTone", "getOutputTone", "isBlindSpotActive", "isRightSide", "effectivePipVisible", "getEffectivePipVisible", "component1", "component2", "component3", "component4", "component5", "component6", "component7", "component8", "component9", "component10", "component11", "copy", "equals", "other", "hashCode", "", "toString", "", BlindSpotExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final /* data */ class BlindSpotRenderSpec {
     private final BlindSpotSide activeSide;
@@ -68,57 +67,46 @@ public final /* data */ class BlindSpotRenderSpec {
         return blindSpotRenderSpec.copy(blindSpotSide, z, z12, z3, z11, f2, z10, blindSpotSideCalibration2, z9, z8, hudTone2);
     }
 
-    /* JADX INFO: renamed from: component1, reason: from getter */
     public final BlindSpotSide getActiveSide() {
         return this.activeSide;
     }
 
-    /* JADX INFO: renamed from: component10, reason: from getter */
     public final boolean getHudProjection() {
         return this.hudProjection;
     }
 
-    /* JADX INFO: renamed from: component11, reason: from getter */
     public final HudTone getHudTone() {
         return this.hudTone;
     }
 
-    /* JADX INFO: renamed from: component2, reason: from getter */
     public final boolean getFisheyeDewarpEnabled() {
         return this.fisheyeDewarpEnabled;
     }
 
-    /* JADX INFO: renamed from: component3, reason: from getter */
     public final boolean getShowLowSpeedPip() {
         return this.showLowSpeedPip;
     }
 
-    /* JADX INFO: renamed from: component4, reason: from getter */
     public final boolean getShowCameraLabels() {
         return this.showCameraLabels;
     }
 
-    /* JADX INFO: renamed from: component5, reason: from getter */
     public final boolean getClusterCenterFit169() {
         return this.clusterCenterFit169;
     }
 
-    /* JADX INFO: renamed from: component6, reason: from getter */
     public final float getSpeedKmh() {
         return this.speedKmh;
     }
 
-    /* JADX INFO: renamed from: component7, reason: from getter */
     public final boolean getSpeedKnown() {
         return this.speedKnown;
     }
 
-    /* JADX INFO: renamed from: component8, reason: from getter */
     public final BlindSpotSideCalibration getCalibration() {
         return this.calibration;
     }
 
-    /* JADX INFO: renamed from: component9, reason: from getter */
     public final boolean getPipDragHighlight() {
         return this.pipDragHighlight;
     }

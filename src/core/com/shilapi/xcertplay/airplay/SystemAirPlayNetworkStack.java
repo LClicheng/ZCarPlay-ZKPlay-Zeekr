@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.airplay;
 
-/* JADX INFO: compiled from: AirPlayNetworkStack.kt */
 @kotlin.Metadata(d1 = {"\u0000.\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\b\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\u000b\n\u0000\bÂ\u0002\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\"\u0010\u0004\u001a\u00020\u00052\b\u0010\u0006\u001a\u0004\u0018\u00010\u00072\u0006\u0010\b\u001a\u00020\t2\u0006\u0010\n\u001a\u00020\tH\u0016J\u001a\u0010\u000b\u001a\u00020\f2\b\u0010\u0006\u001a\u0004\u0018\u00010\u00072\u0006\u0010\b\u001a\u00020\tH\u0016J\"\u0010\r\u001a\u00020\f2\b\u0010\u0006\u001a\u0004\u0018\u00010\u00072\u0006\u0010\b\u001a\u00020\t2\u0006\u0010\u000e\u001a\u00020\u000fH\u0002¨\u0006\u0010"}, d2 = {"Lcom/shilapi/xcertplay/airplay/SystemAirPlayNetworkStack;", "Lcom/shilapi/xcertplay/airplay/AirPlayNetworkStack;", "<init>", "()V", "openServerSocket", "Ljava/net/ServerSocket;", "bindAddress", "Ljava/net/InetAddress;", "port", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "backlog", "openDatagramSocket", "Ljava/net/DatagramSocket;", "bindDatagramSocket", "reuseAddress", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 final class SystemAirPlayNetworkStack implements com.shilapi.xcertplay.airplay.AirPlayNetworkStack {
     public static final com.shilapi.xcertplay.airplay.SystemAirPlayNetworkStack INSTANCE = new com.shilapi.xcertplay.airplay.SystemAirPlayNetworkStack();
@@ -46,7 +45,6 @@ final class SystemAirPlayNetworkStack implements com.shilapi.xcertplay.airplay.A
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final java.net.DatagramSocket openDatagramSocket$lambda$1(java.net.InetAddress inetAddress) {
         return INSTANCE.fpWireDatagramPipe(inetAddress, 0, false);
     }

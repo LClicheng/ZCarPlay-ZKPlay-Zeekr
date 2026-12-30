@@ -42,12 +42,10 @@ import kotlin.jvm.internal.Intrinsics;
 import kotlin.math.MathKt;
 import kotlin.ranges.RangesKt;
 
-/* JADX INFO: compiled from: EngineSoundPlayer.kt */
 @Metadata(d1 = {"\u0000\u0092\u0001\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u000e\n\u0002\u0010\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\b\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0006\n\u0002\b\u0007\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010 \n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0010\t\n\u0000\n\u0002\u0010\u000b\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0018\n\u0002\u0010\u0012\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0012\b\u0000\u0018\u0000 `2\u00020\u0001:\u0001`B3\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\n\b\u0002\u0010\u0004\u001a\u0004\u0018\u00010\u0005\u0012\u0016\b\u0002\u0010\u0006\u001a\u0010\u0012\u0004\u0012\u00020\b\u0012\u0004\u0012\u00020\t\u0018\u00010\u0007¢\u0006\u0004\b\n\u0010\u000bJ\u001e\u00108\u001a\u00020\t2\u0006\u00109\u001a\u00020\u00132\u0006\u0010:\u001a\u00020\u00132\u0006\u0010;\u001a\u00020\u0016J\u000e\u0010<\u001a\u00020\t2\u0006\u0010=\u001a\u00020\u0018J'\u0010>\u001a\u00020\t2\u0006\u0010?\u001a\u00020,2\b\u0010@\u001a\u0004\u0018\u00010\u001a2\b\u0010A\u001a\u0004\u0018\u00010\u001a¢\u0006\u0002\u0010BJ\u0006\u0010C\u001a\u00020\tJ\u0006\u0010D\u001a\u00020.J\u0006\u0010E\u001a\u00020\tJ\u0006\u0010F\u001a\u00020\tJ\b\u0010G\u001a\u00020\tH\u0002J \u0010H\u001a\u00020.2\u0006\u0010I\u001a\u00020\"2\u0006\u0010J\u001a\u00020K2\u0006\u0010L\u001a\u00020\u0013H\u0002J\b\u0010M\u001a\u00020.H\u0002J\u0016\u0010N\u001a\u0010\u0012\u0004\u0012\u00020\u0013\u0012\u0004\u0012\u00020.\u0018\u00010OH\u0002J\u0010\u0010P\u001a\u00020\u00132\u0006\u0010Q\u001a\u00020\u0013H\u0002J\b\u0010R\u001a\u00020\tH\u0002J\u0010\u0010S\u001a\u00020.2\u0006\u0010I\u001a\u00020\"H\u0002J\u0018\u0010T\u001a\u00020.2\u0006\u0010U\u001a\u00020\u00132\u0006\u0010V\u001a\u00020.H\u0002J\u0012\u0010W\u001a\u00020\t2\b\b\u0002\u0010X\u001a\u00020.H\u0002J\u0010\u0010Y\u001a\u00020\t2\u0006\u0010Z\u001a\u00020\bH\u0002J\b\u0010[\u001a\u00020\tH\u0002J\u001c\u0010\\\u001a\u000e\u0012\u0004\u0012\u00020\u001a\u0012\u0004\u0012\u00020.0O2\u0006\u0010]\u001a\u00020,H\u0002J\u0010\u0010^\u001a\u00020\t2\u0006\u0010_\u001a\u00020\bH\u0002R\u000e\u0010\u0002\u001a\u00020\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\u0004\u001a\u0004\u0018\u00010\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u001c\u0010\u0006\u001a\u0010\u0012\u0004\u0012\u00020\b\u0012\u0004\u0012\u00020\t\u0018\u00010\u0007X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\f\u001a\u00020\rX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u000e\u001a\u00020\u000fX\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\u0010\u001a\u0004\u0018\u00010\u0011X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0012\u001a\u00020\u0013X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0014\u001a\u00020\u0013X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0015\u001a\u00020\u0016X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u0017\u001a\u0004\u0018\u00010\u0018X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0019\u001a\u00020\u001aX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u001b\u001a\u00020\rX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u001c\u001a\u00020\rX\u0082\u0004¢\u0006\u0002\n\u0000R\u001e\u0010\u001e\u001a\u00020\b2\u0006\u0010\u001d\u001a\u00020\b@BX\u0086\u000e¢\u0006\b\n\u0000\u001a\u0004\b\u001f\u0010 R\u0010\u0010!\u001a\u0004\u0018\u00010\"X\u0082\u000e¢\u0006\u0002\n\u0000R\u0014\u0010#\u001a\b\u0012\u0004\u0012\u00020%0$X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010&\u001a\u0004\u0018\u00010'X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010(\u001a\u00020\u0013X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010)\u001a\u00020\u0013X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010*\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010+\u001a\u00020,X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010-\u001a\u00020.X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010/\u001a\u00020,X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00100\u001a\u00020.X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u00101\u001a\u0004\u0018\u000102X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u00103\u001a\u0004\u0018\u000102X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u00104\u001a\u0004\u0018\u000102X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00105\u001a\u00020.X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00106\u001a\u00020,X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00107\u001a\u00020,X\u0082\u000e¢\u0006\u0002\n\u0000¨\u0006a"}, d2 = {"Lcom/zcplay/ext/performance/EngineSoundPlayer;", "", "appContext", "Landroid/content/Context;", "host", "Lcom/zcplay/plugin/sdk/PluginRuntimeHost;", "onChannelLabelChanged", "Lkotlin/Function1;", "", "", "<init>", "(Landroid/content/Context;Lcom/zcplay/plugin/sdk/PluginRuntimeHost;Lkotlin/jvm/functions/Function1;)V", "running", "Ljava/util/concurrent/atomic/AtomicBoolean;", "synth", "Lcom/zcplay/ext/performance/EngineSynthCore;", "workerThread", "Ljava/lang/Thread;", "desiredProfile", "", "desiredVolume", "desiredMode", "Lcom/zcplay/ext/performance/DriveMode;", "latest", "Lcom/zcplay/ext/performance/DriveSnapshot;", "duck", "", "refresh", "configurationChanged", "value", "activeChannelLabel", "getActiveChannelLabel", "()Ljava/lang/String;", "track", "Landroid/media/AudioTrack;", "dspChain", "", "Lcom/zcplay/plugin/sdk/GenericPcmProcessor;", "upmixer", "Lcom/zcplay/plugin/sdk/PcmUpmixerSession;", "activeMask", "activeChannels", "routeKey", "lastRouteCheck", "", "forceStereo", "", "lastStats", "bridgeResolved", "fPriorityVoice", "Ljava/lang/reflect/Field;", "fNavActive", "fLastNavEnded", "navWasActive", "lastSeenNavEndMs", "pendingNavRefreshAtMs", "updateSettings", "profile", "volumePercent", "mode", "updateDriveSignal", "signal", "updatePedals", "time", "throttle", "brake", "(JLjava/lang/Double;Ljava/lang/Double;)V", "pluginsChanged", "isRunning", "start", "stop", "audioLoop", "writeBlock", "t", "pcm", "", "length", "openInitialRoute", "discoverPreferredOutputLayout", "Lkotlin/Pair;", "devicePriority", "type", "recordCurrentRouteKey", "checkRoute", "open", "mask", "compatibility", "releaseOutput", "notify", "setChannelLabel", "label", "resolveBridgeFields", "pollAudioCoexistence", "nowMs", "log", "msg", "Companion", "ext-performance"}, k = SoundProfile.ELECTRIC, mv = {SoundProfile.V8, SoundProfile.V8, SoundProfile.FLAT6}, xi = 48)
 public final class EngineSoundPlayer {
     private static final int BLOCK_FRAMES = 480;
 
-    /* JADX INFO: renamed from: Companion, reason: from kotlin metadata */
     public static final Companion INSTANCE = new Companion(null);
     private static final long MIX_NAV_REFRESH_SETTLE_MS = 300;
     private static final double NAV_DUCK_GAIN = 0.25d;
@@ -85,7 +83,6 @@ public final class EngineSoundPlayer {
     private PcmUpmixerSession upmixer;
     private Thread workerThread;
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final int fpNodePriority(int i) {
         if (i == 2) {
             return 2;
@@ -102,7 +99,6 @@ public final class EngineSoundPlayer {
         return (i == 9 || i == 10) ? 3 : 99;
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
     public EngineSoundPlayer(Context context, PluginRuntimeHost pluginRuntimeHost, Function1<? super String, Unit> function1) {
         Intrinsics.checkNotNullParameter(context, "appContext");
         this.appContext = context;
@@ -126,7 +122,6 @@ public final class EngineSoundPlayer {
         this(context, (i & 2) != 0 ? null : pluginRuntimeHost, (i & 4) != 0 ? null : function1);
     }
 
-    /* JADX INFO: compiled from: EngineSoundPlayer.kt */
     @Metadata(d1 = {"\u0000.\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\b\n\u0002\b\u0002\n\u0002\u0010\u0006\n\u0000\n\u0002\u0010\t\n\u0002\b\u0002\n\u0002\u0010\u000b\n\u0000\b\u0086\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0006\u0010\u000e\u001a\u00020\u000fR\u000e\u0010\u0004\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0007X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\u0007X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\t\u001a\u00020\nX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u000b\u001a\u00020\fX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\r\u001a\u00020\fX\u0082T¢\u0006\u0002\n\u0000¨\u0006\u0010"}, d2 = {"Lcom/zcplay/ext/performance/EngineSoundPlayer$Companion;", "", "<init>", "()V", "TAG", "", "SAMPLE_RATE", "", "BLOCK_FRAMES", "NAV_DUCK_GAIN", "", "MIX_NAV_REFRESH_SETTLE_MS", "", "ROUTE_CHECK_INTERVAL_MS", "isSurroundUpmixInstalled", "", "ext-performance"}, k = SoundProfile.ELECTRIC, mv = {SoundProfile.V8, SoundProfile.V8, SoundProfile.FLAT6}, xi = 48)
     public static final class Companion {
         public /* synthetic */ Companion(DefaultConstructorMarker defaultConstructorMarker) {
@@ -215,62 +210,12 @@ public final class EngineSoundPlayer {
         this.latest = null;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Thread audioLoop$lambda$3(Runnable runnable) {
         Thread thread = new Thread(runnable, "zkperf-coexistence");
         thread.setDaemon(true);
         return thread;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX WARN: Code duplicated, block: B:100:0x01d3 A[Catch: Exception -> 0x039c, InterruptedException -> 0x039e, all -> 0x03cf, TryCatch #10 {all -> 0x03cf, blocks: (B:79:0x0167, B:83:0x017e, B:89:0x0198, B:93:0x01b1, B:95:0x01c4, B:98:0x01cd, B:107:0x01e2, B:124:0x0239, B:127:0x0242, B:129:0x024a, B:138:0x0278, B:143:0x0294, B:145:0x029a, B:147:0x02a2, B:149:0x02a8, B:151:0x02ac, B:153:0x02b1, B:154:0x02b6, B:156:0x02c0, B:158:0x02c8, B:162:0x02d8, B:163:0x02e1, B:142:0x0291, B:115:0x0215, B:118:0x0221, B:120:0x0231, B:168:0x0353, B:170:0x0357, B:114:0x020b, B:100:0x01d3, B:92:0x01ad, B:54:0x0101, B:58:0x0110, B:62:0x0118, B:65:0x0124, B:68:0x0134, B:72:0x0147, B:74:0x014d, B:199:0x03ac, B:174:0x036e, B:179:0x037a, B:180:0x037d, B:182:0x0383, B:184:0x0387, B:185:0x038a), top: B:230:0x000c }] */
-    /* JADX WARN: Code duplicated, block: B:106:0x01e0  */
-    /* JADX WARN: Code duplicated, block: B:109:0x01f2  */
-    /* JADX WARN: Code duplicated, block: B:117:0x0220  */
-    /* JADX WARN: Code duplicated, block: B:126:0x0241  */
-    /* JADX WARN: Code duplicated, block: B:129:0x024a A[Catch: Exception -> 0x039c, InterruptedException -> 0x039e, all -> 0x03cf, TRY_LEAVE, TryCatch #10 {all -> 0x03cf, blocks: (B:79:0x0167, B:83:0x017e, B:89:0x0198, B:93:0x01b1, B:95:0x01c4, B:98:0x01cd, B:107:0x01e2, B:124:0x0239, B:127:0x0242, B:129:0x024a, B:138:0x0278, B:143:0x0294, B:145:0x029a, B:147:0x02a2, B:149:0x02a8, B:151:0x02ac, B:153:0x02b1, B:154:0x02b6, B:156:0x02c0, B:158:0x02c8, B:162:0x02d8, B:163:0x02e1, B:142:0x0291, B:115:0x0215, B:118:0x0221, B:120:0x0231, B:168:0x0353, B:170:0x0357, B:114:0x020b, B:100:0x01d3, B:92:0x01ad, B:54:0x0101, B:58:0x0110, B:62:0x0118, B:65:0x0124, B:68:0x0134, B:72:0x0147, B:74:0x014d, B:199:0x03ac, B:174:0x036e, B:179:0x037a, B:180:0x037d, B:182:0x0383, B:184:0x0387, B:185:0x038a), top: B:230:0x000c }] */
-    /* JADX WARN: Code duplicated, block: B:141:0x028c  */
-    /* JADX WARN: Code duplicated, block: B:145:0x029a A[Catch: Exception -> 0x039c, InterruptedException -> 0x039e, all -> 0x03cf, TryCatch #10 {all -> 0x03cf, blocks: (B:79:0x0167, B:83:0x017e, B:89:0x0198, B:93:0x01b1, B:95:0x01c4, B:98:0x01cd, B:107:0x01e2, B:124:0x0239, B:127:0x0242, B:129:0x024a, B:138:0x0278, B:143:0x0294, B:145:0x029a, B:147:0x02a2, B:149:0x02a8, B:151:0x02ac, B:153:0x02b1, B:154:0x02b6, B:156:0x02c0, B:158:0x02c8, B:162:0x02d8, B:163:0x02e1, B:142:0x0291, B:115:0x0215, B:118:0x0221, B:120:0x0231, B:168:0x0353, B:170:0x0357, B:114:0x020b, B:100:0x01d3, B:92:0x01ad, B:54:0x0101, B:58:0x0110, B:62:0x0118, B:65:0x0124, B:68:0x0134, B:72:0x0147, B:74:0x014d, B:199:0x03ac, B:174:0x036e, B:179:0x037a, B:180:0x037d, B:182:0x0383, B:184:0x0387, B:185:0x038a), top: B:230:0x000c }] */
-    /* JADX WARN: Code duplicated, block: B:147:0x02a2 A[Catch: Exception -> 0x039c, InterruptedException -> 0x039e, all -> 0x03cf, TRY_LEAVE, TryCatch #10 {all -> 0x03cf, blocks: (B:79:0x0167, B:83:0x017e, B:89:0x0198, B:93:0x01b1, B:95:0x01c4, B:98:0x01cd, B:107:0x01e2, B:124:0x0239, B:127:0x0242, B:129:0x024a, B:138:0x0278, B:143:0x0294, B:145:0x029a, B:147:0x02a2, B:149:0x02a8, B:151:0x02ac, B:153:0x02b1, B:154:0x02b6, B:156:0x02c0, B:158:0x02c8, B:162:0x02d8, B:163:0x02e1, B:142:0x0291, B:115:0x0215, B:118:0x0221, B:120:0x0231, B:168:0x0353, B:170:0x0357, B:114:0x020b, B:100:0x01d3, B:92:0x01ad, B:54:0x0101, B:58:0x0110, B:62:0x0118, B:65:0x0124, B:68:0x0134, B:72:0x0147, B:74:0x014d, B:199:0x03ac, B:174:0x036e, B:179:0x037a, B:180:0x037d, B:182:0x0383, B:184:0x0387, B:185:0x038a), top: B:230:0x000c }] */
-    /* JADX WARN: Code duplicated, block: B:154:0x02b6 A[Catch: Exception -> 0x039c, InterruptedException -> 0x039e, all -> 0x03cf, TryCatch #10 {all -> 0x03cf, blocks: (B:79:0x0167, B:83:0x017e, B:89:0x0198, B:93:0x01b1, B:95:0x01c4, B:98:0x01cd, B:107:0x01e2, B:124:0x0239, B:127:0x0242, B:129:0x024a, B:138:0x0278, B:143:0x0294, B:145:0x029a, B:147:0x02a2, B:149:0x02a8, B:151:0x02ac, B:153:0x02b1, B:154:0x02b6, B:156:0x02c0, B:158:0x02c8, B:162:0x02d8, B:163:0x02e1, B:142:0x0291, B:115:0x0215, B:118:0x0221, B:120:0x0231, B:168:0x0353, B:170:0x0357, B:114:0x020b, B:100:0x01d3, B:92:0x01ad, B:54:0x0101, B:58:0x0110, B:62:0x0118, B:65:0x0124, B:68:0x0134, B:72:0x0147, B:74:0x014d, B:199:0x03ac, B:174:0x036e, B:179:0x037a, B:180:0x037d, B:182:0x0383, B:184:0x0387, B:185:0x038a), top: B:230:0x000c }] */
-    /* JADX WARN: Code duplicated, block: B:156:0x02c0 A[Catch: Exception -> 0x039c, InterruptedException -> 0x039e, all -> 0x03cf, TryCatch #10 {all -> 0x03cf, blocks: (B:79:0x0167, B:83:0x017e, B:89:0x0198, B:93:0x01b1, B:95:0x01c4, B:98:0x01cd, B:107:0x01e2, B:124:0x0239, B:127:0x0242, B:129:0x024a, B:138:0x0278, B:143:0x0294, B:145:0x029a, B:147:0x02a2, B:149:0x02a8, B:151:0x02ac, B:153:0x02b1, B:154:0x02b6, B:156:0x02c0, B:158:0x02c8, B:162:0x02d8, B:163:0x02e1, B:142:0x0291, B:115:0x0215, B:118:0x0221, B:120:0x0231, B:168:0x0353, B:170:0x0357, B:114:0x020b, B:100:0x01d3, B:92:0x01ad, B:54:0x0101, B:58:0x0110, B:62:0x0118, B:65:0x0124, B:68:0x0134, B:72:0x0147, B:74:0x014d, B:199:0x03ac, B:174:0x036e, B:179:0x037a, B:180:0x037d, B:182:0x0383, B:184:0x0387, B:185:0x038a), top: B:230:0x000c }] */
-    /* JADX WARN: Code duplicated, block: B:158:0x02c8 A[Catch: Exception -> 0x039c, InterruptedException -> 0x039e, all -> 0x03cf, TryCatch #10 {all -> 0x03cf, blocks: (B:79:0x0167, B:83:0x017e, B:89:0x0198, B:93:0x01b1, B:95:0x01c4, B:98:0x01cd, B:107:0x01e2, B:124:0x0239, B:127:0x0242, B:129:0x024a, B:138:0x0278, B:143:0x0294, B:145:0x029a, B:147:0x02a2, B:149:0x02a8, B:151:0x02ac, B:153:0x02b1, B:154:0x02b6, B:156:0x02c0, B:158:0x02c8, B:162:0x02d8, B:163:0x02e1, B:142:0x0291, B:115:0x0215, B:118:0x0221, B:120:0x0231, B:168:0x0353, B:170:0x0357, B:114:0x020b, B:100:0x01d3, B:92:0x01ad, B:54:0x0101, B:58:0x0110, B:62:0x0118, B:65:0x0124, B:68:0x0134, B:72:0x0147, B:74:0x014d, B:199:0x03ac, B:174:0x036e, B:179:0x037a, B:180:0x037d, B:182:0x0383, B:184:0x0387, B:185:0x038a), top: B:230:0x000c }] */
-    /* JADX WARN: Code duplicated, block: B:159:0x02d3  */
-    /* JADX WARN: Code duplicated, block: B:173:0x036a  */
-    /* JADX WARN: Code duplicated, block: B:176:0x0374  */
-    /* JADX WARN: Code duplicated, block: B:177:0x0376  */
-    /* JADX WARN: Code duplicated, block: B:182:0x0383 A[Catch: InterruptedException -> 0x0397, Exception -> 0x039c, all -> 0x03cf, TRY_LEAVE, TryCatch #10 {all -> 0x03cf, blocks: (B:79:0x0167, B:83:0x017e, B:89:0x0198, B:93:0x01b1, B:95:0x01c4, B:98:0x01cd, B:107:0x01e2, B:124:0x0239, B:127:0x0242, B:129:0x024a, B:138:0x0278, B:143:0x0294, B:145:0x029a, B:147:0x02a2, B:149:0x02a8, B:151:0x02ac, B:153:0x02b1, B:154:0x02b6, B:156:0x02c0, B:158:0x02c8, B:162:0x02d8, B:163:0x02e1, B:142:0x0291, B:115:0x0215, B:118:0x0221, B:120:0x0231, B:168:0x0353, B:170:0x0357, B:114:0x020b, B:100:0x01d3, B:92:0x01ad, B:54:0x0101, B:58:0x0110, B:62:0x0118, B:65:0x0124, B:68:0x0134, B:72:0x0147, B:74:0x014d, B:199:0x03ac, B:174:0x036e, B:179:0x037a, B:180:0x037d, B:182:0x0383, B:184:0x0387, B:185:0x038a), top: B:230:0x000c }] */
-    /* JADX WARN: Code duplicated, block: B:228:0x01f7 A[EXC_TOP_SPLITTER, SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:231:0x00b3 A[EXC_TOP_SPLITTER, SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:244:0x03c8 A[EDGE_INSN: B:244:0x03c8->B:200:0x03c8 BREAK  A[LOOP:0: B:14:0x0083->B:187:0x0394], SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:24:0x00a5  */
-    /* JADX WARN: Code duplicated, block: B:25:0x00ab A[Catch: all -> 0x03a5, Exception -> 0x03a9, InterruptedException -> 0x03df, TRY_LEAVE, TryCatch #5 {InterruptedException -> 0x03df, blocks: (B:3:0x000c, B:8:0x004b, B:13:0x0073, B:14:0x0083, B:16:0x008b, B:18:0x0093, B:20:0x0099, B:21:0x009f, B:22:0x00a1, B:25:0x00ab, B:29:0x00b6, B:12:0x006a, B:7:0x0042), top: B:222:0x000c }] */
-    /* JADX WARN: Code duplicated, block: B:32:0x00be A[Catch: InterruptedException -> 0x0367, all -> 0x03a5, Exception -> 0x03a9, TRY_ENTER, TryCatch #11 {InterruptedException -> 0x0367, blocks: (B:27:0x00b3, B:32:0x00be, B:34:0x00c8, B:36:0x00d0, B:38:0x00d4, B:43:0x00df), top: B:231:0x00b3 }] */
-    /* JADX WARN: Code duplicated, block: B:34:0x00c8 A[Catch: InterruptedException -> 0x0367, all -> 0x03a5, Exception -> 0x03a9, TryCatch #11 {InterruptedException -> 0x0367, blocks: (B:27:0x00b3, B:32:0x00be, B:34:0x00c8, B:36:0x00d0, B:38:0x00d4, B:43:0x00df), top: B:231:0x00b3 }] */
-    /* JADX WARN: Code duplicated, block: B:41:0x00dc  */
-    /* JADX WARN: Code duplicated, block: B:43:0x00df A[Catch: InterruptedException -> 0x0367, all -> 0x03a5, Exception -> 0x03a9, TRY_LEAVE, TryCatch #11 {InterruptedException -> 0x0367, blocks: (B:27:0x00b3, B:32:0x00be, B:34:0x00c8, B:36:0x00d0, B:38:0x00d4, B:43:0x00df), top: B:231:0x00b3 }] */
-    /* JADX WARN: Code duplicated, block: B:45:0x00e8  */
-    /* JADX WARN: Code duplicated, block: B:46:0x00ec  */
-    /* JADX WARN: Code duplicated, block: B:53:0x00ff A[DONT_INVERT] */
-    /* JADX WARN: Code duplicated, block: B:54:0x0101 A[Catch: Exception -> 0x039c, InterruptedException -> 0x039e, all -> 0x03cf, TRY_ENTER, TryCatch #10 {all -> 0x03cf, blocks: (B:79:0x0167, B:83:0x017e, B:89:0x0198, B:93:0x01b1, B:95:0x01c4, B:98:0x01cd, B:107:0x01e2, B:124:0x0239, B:127:0x0242, B:129:0x024a, B:138:0x0278, B:143:0x0294, B:145:0x029a, B:147:0x02a2, B:149:0x02a8, B:151:0x02ac, B:153:0x02b1, B:154:0x02b6, B:156:0x02c0, B:158:0x02c8, B:162:0x02d8, B:163:0x02e1, B:142:0x0291, B:115:0x0215, B:118:0x0221, B:120:0x0231, B:168:0x0353, B:170:0x0357, B:114:0x020b, B:100:0x01d3, B:92:0x01ad, B:54:0x0101, B:58:0x0110, B:62:0x0118, B:65:0x0124, B:68:0x0134, B:72:0x0147, B:74:0x014d, B:199:0x03ac, B:174:0x036e, B:179:0x037a, B:180:0x037d, B:182:0x0383, B:184:0x0387, B:185:0x038a), top: B:230:0x000c }] */
-    /* JADX WARN: Code duplicated, block: B:56:0x010e  */
-    /* JADX WARN: Code duplicated, block: B:57:0x010f  */
-    /* JADX WARN: Code duplicated, block: B:60:0x0116  */
-    /* JADX WARN: Code duplicated, block: B:61:0x0117  */
-    /* JADX WARN: Code duplicated, block: B:63:0x0121  */
-    /* JADX WARN: Code duplicated, block: B:65:0x0124 A[Catch: Exception -> 0x039c, InterruptedException -> 0x039e, all -> 0x03cf, TryCatch #10 {all -> 0x03cf, blocks: (B:79:0x0167, B:83:0x017e, B:89:0x0198, B:93:0x01b1, B:95:0x01c4, B:98:0x01cd, B:107:0x01e2, B:124:0x0239, B:127:0x0242, B:129:0x024a, B:138:0x0278, B:143:0x0294, B:145:0x029a, B:147:0x02a2, B:149:0x02a8, B:151:0x02ac, B:153:0x02b1, B:154:0x02b6, B:156:0x02c0, B:158:0x02c8, B:162:0x02d8, B:163:0x02e1, B:142:0x0291, B:115:0x0215, B:118:0x0221, B:120:0x0231, B:168:0x0353, B:170:0x0357, B:114:0x020b, B:100:0x01d3, B:92:0x01ad, B:54:0x0101, B:58:0x0110, B:62:0x0118, B:65:0x0124, B:68:0x0134, B:72:0x0147, B:74:0x014d, B:199:0x03ac, B:174:0x036e, B:179:0x037a, B:180:0x037d, B:182:0x0383, B:184:0x0387, B:185:0x038a), top: B:230:0x000c }] */
-    /* JADX WARN: Code duplicated, block: B:66:0x0130  */
-    /* JADX WARN: Code duplicated, block: B:68:0x0134 A[Catch: Exception -> 0x039c, InterruptedException -> 0x039e, all -> 0x03cf, TryCatch #10 {all -> 0x03cf, blocks: (B:79:0x0167, B:83:0x017e, B:89:0x0198, B:93:0x01b1, B:95:0x01c4, B:98:0x01cd, B:107:0x01e2, B:124:0x0239, B:127:0x0242, B:129:0x024a, B:138:0x0278, B:143:0x0294, B:145:0x029a, B:147:0x02a2, B:149:0x02a8, B:151:0x02ac, B:153:0x02b1, B:154:0x02b6, B:156:0x02c0, B:158:0x02c8, B:162:0x02d8, B:163:0x02e1, B:142:0x0291, B:115:0x0215, B:118:0x0221, B:120:0x0231, B:168:0x0353, B:170:0x0357, B:114:0x020b, B:100:0x01d3, B:92:0x01ad, B:54:0x0101, B:58:0x0110, B:62:0x0118, B:65:0x0124, B:68:0x0134, B:72:0x0147, B:74:0x014d, B:199:0x03ac, B:174:0x036e, B:179:0x037a, B:180:0x037d, B:182:0x0383, B:184:0x0387, B:185:0x038a), top: B:230:0x000c }] */
-    /* JADX WARN: Code duplicated, block: B:69:0x0141  */
-    /* JADX WARN: Code duplicated, block: B:71:0x0145 A[ADDED_TO_REGION] */
-    /* JADX WARN: Code duplicated, block: B:77:0x0160  */
-    /* JADX WARN: Code duplicated, block: B:81:0x0173  */
-    /* JADX WARN: Code duplicated, block: B:82:0x0179  */
-    /* JADX WARN: Code duplicated, block: B:88:0x0196  */
-    /* JADX WARN: Code duplicated, block: B:91:0x01aa  */
-    /* JADX WARN: Code duplicated, block: B:92:0x01ad A[Catch: Exception -> 0x039c, InterruptedException -> 0x039e, all -> 0x03cf, TryCatch #10 {all -> 0x03cf, blocks: (B:79:0x0167, B:83:0x017e, B:89:0x0198, B:93:0x01b1, B:95:0x01c4, B:98:0x01cd, B:107:0x01e2, B:124:0x0239, B:127:0x0242, B:129:0x024a, B:138:0x0278, B:143:0x0294, B:145:0x029a, B:147:0x02a2, B:149:0x02a8, B:151:0x02ac, B:153:0x02b1, B:154:0x02b6, B:156:0x02c0, B:158:0x02c8, B:162:0x02d8, B:163:0x02e1, B:142:0x0291, B:115:0x0215, B:118:0x0221, B:120:0x0231, B:168:0x0353, B:170:0x0357, B:114:0x020b, B:100:0x01d3, B:92:0x01ad, B:54:0x0101, B:58:0x0110, B:62:0x0118, B:65:0x0124, B:68:0x0134, B:72:0x0147, B:74:0x014d, B:199:0x03ac, B:174:0x036e, B:179:0x037a, B:180:0x037d, B:182:0x0383, B:184:0x0387, B:185:0x038a), top: B:230:0x000c }] */
-    /* JADX WARN: Code duplicated, block: B:95:0x01c4 A[Catch: Exception -> 0x039c, InterruptedException -> 0x039e, all -> 0x03cf, TryCatch #10 {all -> 0x03cf, blocks: (B:79:0x0167, B:83:0x017e, B:89:0x0198, B:93:0x01b1, B:95:0x01c4, B:98:0x01cd, B:107:0x01e2, B:124:0x0239, B:127:0x0242, B:129:0x024a, B:138:0x0278, B:143:0x0294, B:145:0x029a, B:147:0x02a2, B:149:0x02a8, B:151:0x02ac, B:153:0x02b1, B:154:0x02b6, B:156:0x02c0, B:158:0x02c8, B:162:0x02d8, B:163:0x02e1, B:142:0x0291, B:115:0x0215, B:118:0x0221, B:120:0x0231, B:168:0x0353, B:170:0x0357, B:114:0x020b, B:100:0x01d3, B:92:0x01ad, B:54:0x0101, B:58:0x0110, B:62:0x0118, B:65:0x0124, B:68:0x0134, B:72:0x0147, B:74:0x014d, B:199:0x03ac, B:174:0x036e, B:179:0x037a, B:180:0x037d, B:182:0x0383, B:184:0x0387, B:185:0x038a), top: B:230:0x000c }] */
-    /* JADX WARN: Code duplicated, block: B:96:0x01c9  */
     public final void fpSoundLoop() throws Throwable {
         int i;
         Object obj;
@@ -981,7 +926,6 @@ public final class EngineSoundPlayer {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void audioLoop$lambda$6(EngineSoundPlayer engineSoundPlayer) {
         if (engineSoundPlayer.running.get()) {
             try {
@@ -1064,7 +1008,6 @@ public final class EngineSoundPlayer {
             return null;
         }
         for (AudioDeviceInfo audioDeviceInfo : ArraysKt.sortedWith(audioDeviceInfoArr, new Comparator() { // from class: com.zcplay.ext.performance.EngineSoundPlayer$discoverPreferredOutputLayout$$inlined$sortedBy$1
-            /* JADX WARN: Multi-variable type inference failed */
             @Override // java.util.Comparator
             public final int compare(T t, T t2) {
                 return ComparisonsKt.compareValues(Integer.valueOf(this.this$0.fpNodePriority(((AudioDeviceInfo) t).getType())), Integer.valueOf(this.this$0.fpNodePriority(((AudioDeviceInfo) t2).getType())));
@@ -1493,10 +1436,6 @@ public final class EngineSoundPlayer {
         }
     }
 
-    /* JADX WARN: Code duplicated, block: B:142:0x01d1  */
-    /* JADX WARN: Code duplicated, block: B:143:0x01d4 A[DONT_INVERT] */
-    /* JADX WARN: Code duplicated, block: B:144:0x01d6  */
-    /* JADX WARN: Code duplicated, block: B:145:0x01d9  */
     private final Pair<Double, Boolean> fpSampleSoundCoexistence(long j) {
         Object obj;
         Object obj2;

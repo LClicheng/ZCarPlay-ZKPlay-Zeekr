@@ -10,7 +10,6 @@ import kotlin.jvm.internal.Intrinsics;
 import kotlin.ranges.IntProgression;
 import kotlin.ranges.RangesKt;
 
-/* JADX INFO: compiled from: RaceEngine.kt */
 @Metadata(d1 = {"\u0000\u0094\u0001\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0006\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0002\b\b\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0007\n\u0002\u0010\b\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0019\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0014\n\u0002\u0010\u0002\n\u0002\b\u0013\n\u0002\u0010 \n\u0002\b\b\b\u0000\u0018\u0000 \u0089\u00012\u00020\u0001:\u0002\u0089\u0001B\u000f\u0012\u0006\u0010\u0002\u001a\u00020\u0003¢\u0006\u0004\b\u0004\u0010\u0005J\u000e\u0010m\u001a\u00020n2\u0006\u0010o\u001a\u00020\rJ\u0006\u0010p\u001a\u00020nJ\u0010\u0010q\u001a\u00020n2\u0006\u0010r\u001a\u00020\u0017H\u0002J(\u0010s\u001a\u00020n2\u0006\u0010t\u001a\u00020\u00192\u0006\u0010u\u001a\u00020\u00192\u0006\u0010r\u001a\u00020\u00172\u0006\u0010v\u001a\u00020\u0019H\u0002J2\u0010w\u001a\u00020n2\u0006\u0010t\u001a\u00020\u00192\u0006\u0010u\u001a\u00020\u00192\u0006\u0010r\u001a\u00020\u00172\u0006\u0010v\u001a\u00020\u00192\b\b\u0002\u0010x\u001a\u00020\u001fH\u0002J\u0018\u0010y\u001a\u00020n2\u0006\u0010r\u001a\u00020\u00172\u0006\u0010z\u001a\u00020\u0019H\u0002J\u0010\u0010{\u001a\u00020n2\u0006\u0010|\u001a\u00020(H\u0002J(\u0010}\u001a\u00020(2\u0006\u0010r\u001a\u00020\u00172\u0006\u0010~\u001a\u00020\u00192\u0006\u0010z\u001a\u00020\u00192\u0006\u0010\u007f\u001a\u00020\u0019H\u0002J\u0011\u0010\u0080\u0001\u001a\u00020n2\u0006\u0010|\u001a\u00020(H\u0002J2\u0010\u0081\u0001\u001a\t\u0012\u0004\u0012\u00020(0\u0082\u00012\u0007\u0010\u0083\u0001\u001a\u00020(2\u000e\u0010\u0084\u0001\u001a\t\u0012\u0004\u0012\u00020(0\u0082\u00012\u0007\u0010\u0085\u0001\u001a\u00020\u001fH\u0002J\u0011\u0010\u0086\u0001\u001a\u00020n2\u0006\u0010|\u001a\u00020(H\u0002J\u0007\u0010\u0087\u0001\u001a\u00020nJ\u000f\u0010\u0088\u0001\u001a\u00020n2\u0006\u0010r\u001a\u00020\u0017R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0006\u0010\u0007R\u001e\u0010\n\u001a\u00020\t2\u0006\u0010\b\u001a\u00020\t@BX\u0086\u000e¢\u0006\b\n\u0000\u001a\u0004\b\u000b\u0010\fR\u001e\u0010\u000e\u001a\u00020\r2\u0006\u0010\b\u001a\u00020\r@BX\u0086\u000e¢\u0006\b\n\u0000\u001a\u0004\b\u000f\u0010\u0010R\u000e\u0010\u0011\u001a\u00020\u0012X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\u0013\u001a\u0004\u0018\u00010\u0014X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\u0015\u001a\u0004\u0018\u00010\u0014X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\u0016\u001a\u0004\u0018\u00010\u0017X\u0082\u000e¢\u0006\u0002\n\u0000R\u0012\u0010\u0018\u001a\u0004\u0018\u00010\u0019X\u0082\u000e¢\u0006\u0004\n\u0002\u0010\u001aR\u0012\u0010\u001b\u001a\u0004\u0018\u00010\u0019X\u0082\u000e¢\u0006\u0004\n\u0002\u0010\u001aR\u001c\u0010\u001c\u001a\u0010\u0012\u0004\u0012\u00020\u0019\u0012\u0004\u0012\u00020\u0019\u0018\u00010\u001dX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u001e\u001a\u00020\u001fX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010 \u001a\u00020\u0019X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010!\u001a\u00020\u0019X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\"\u001a\u00020\u0019X\u0082\u000e¢\u0006\u0002\n\u0000R\u0012\u0010#\u001a\u0004\u0018\u00010\u0019X\u0082\u000e¢\u0006\u0004\n\u0002\u0010\u001aR\u000e\u0010$\u001a\u00020\u0019X\u0082\u000e¢\u0006\u0002\n\u0000R\u0012\u0010%\u001a\u0004\u0018\u00010\u0019X\u0082\u000e¢\u0006\u0004\n\u0002\u0010\u001aR\u0012\u0010&\u001a\u0004\u0018\u00010\u0019X\u0082\u000e¢\u0006\u0004\n\u0002\u0010\u001aR\u0010\u0010'\u001a\u0004\u0018\u00010(X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010)\u001a\u0004\u0018\u00010\u0017X\u0082\u000e¢\u0006\u0002\n\u0000R\u0012\u0010*\u001a\u0004\u0018\u00010\u0019X\u0082\u000e¢\u0006\u0004\n\u0002\u0010\u001aR\u0010\u0010+\u001a\u0004\u0018\u00010,X\u0082\u000e¢\u0006\u0002\n\u0000R\u0012\u0010-\u001a\u0004\u0018\u00010\u0019X\u0082\u000e¢\u0006\u0004\n\u0002\u0010\u001aR\u000e\u0010.\u001a\u00020\u0019X\u0082\u000e¢\u0006\u0002\n\u0000R\u001c\u0010/\u001a\u0010\u0012\u0004\u0012\u00020\u0019\u0012\u0004\u0012\u00020\u0019\u0018\u00010\u001dX\u0082\u000e¢\u0006\u0002\n\u0000R\u0012\u00100\u001a\u0004\u0018\u00010\u0019X\u0082\u000e¢\u0006\u0004\n\u0002\u0010\u001aR\u000e\u00101\u001a\u00020\u0019X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00102\u001a\u00020\u0019X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00103\u001a\u000204X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u00105\u001a\u0004\u0018\u00010,X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00106\u001a\u00020\u0019X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00107\u001a\u00020\u001fX\u0082\u000e¢\u0006\u0002\n\u0000R\"\u00109\u001a\u0004\u0018\u0001082\b\u0010\b\u001a\u0004\u0018\u000108@BX\u0086\u000e¢\u0006\b\n\u0000\u001a\u0004\b:\u0010;R\"\u0010<\u001a\u0004\u0018\u0001082\b\u0010\b\u001a\u0004\u0018\u000108@BX\u0086\u000e¢\u0006\b\n\u0000\u001a\u0004\b=\u0010;R\u001e\u0010>\u001a\u0002042\u0006\u0010\b\u001a\u000204@BX\u0086\u000e¢\u0006\b\n\u0000\u001a\u0004\b?\u0010@R\u001e\u0010A\u001a\u0002042\u0006\u0010\b\u001a\u000204@BX\u0086\u000e¢\u0006\b\n\u0000\u001a\u0004\bB\u0010@R\u001e\u0010C\u001a\u00020\u00192\u0006\u0010\b\u001a\u00020\u0019@BX\u0086\u000e¢\u0006\b\n\u0000\u001a\u0004\bD\u0010ER\u001e\u0010F\u001a\u00020\u001f2\u0006\u0010\b\u001a\u00020\u001f@BX\u0086\u000e¢\u0006\b\n\u0000\u001a\u0004\bG\u0010HR\u001e\u0010I\u001a\u00020\u00192\u0006\u0010\b\u001a\u00020\u0019@BX\u0086\u000e¢\u0006\b\n\u0000\u001a\u0004\bJ\u0010ER$\u0010K\u001a\u0004\u0018\u00010\u00192\b\u0010\b\u001a\u0004\u0018\u00010\u0019@BX\u0086\u000e¢\u0006\n\n\u0002\u0010\u001a\u001a\u0004\bL\u0010MR$\u0010N\u001a\u0004\u0018\u00010\u00192\b\u0010\b\u001a\u0004\u0018\u00010\u0019@BX\u0086\u000e¢\u0006\n\n\u0002\u0010\u001a\u001a\u0004\bO\u0010MR$\u0010P\u001a\u0004\u0018\u00010\u00192\b\u0010\b\u001a\u0004\u0018\u00010\u0019@BX\u0086\u000e¢\u0006\n\n\u0002\u0010\u001a\u001a\u0004\bQ\u0010MR\u001e\u0010S\u001a\u00020R2\u0006\u0010\b\u001a\u00020R@BX\u0086\u000e¢\u0006\b\n\u0000\u001a\u0004\bT\u0010UR!\u0010V\u001a\u0012\u0012\u0004\u0012\u00020X0Wj\b\u0012\u0004\u0012\u00020X`Y¢\u0006\b\n\u0000\u001a\u0004\bZ\u0010[R!\u0010\\\u001a\u0012\u0012\u0004\u0012\u00020(0Wj\b\u0012\u0004\u0012\u00020(`Y¢\u0006\b\n\u0000\u001a\u0004\b]\u0010[R!\u0010^\u001a\u0012\u0012\u0004\u0012\u00020(0Wj\b\u0012\u0004\u0012\u00020(`Y¢\u0006\b\n\u0000\u001a\u0004\b_\u0010[R\"\u0010`\u001a\u0004\u0018\u00010(2\b\u0010\b\u001a\u0004\u0018\u00010(@BX\u0086\u000e¢\u0006\b\n\u0000\u001a\u0004\ba\u0010bR\u0011\u0010c\u001a\u00020\u001f8F¢\u0006\u0006\u001a\u0004\bd\u0010HR\u0011\u0010e\u001a\u00020\u00198F¢\u0006\u0006\u001a\u0004\bf\u0010ER\u0013\u0010g\u001a\u0004\u0018\u00010\u00198F¢\u0006\u0006\u001a\u0004\bh\u0010MR\u0013\u0010i\u001a\u0004\u0018\u00010\u00198F¢\u0006\u0006\u001a\u0004\bj\u0010MR\u0011\u0010k\u001a\u0002048F¢\u0006\u0006\u001a\u0004\bl\u0010@¨\u0006\u008a\u0001"}, d2 = {"Lcom/zcplay/ext/performance/RaceEngine;", "", "target", "Lcom/zcplay/ext/performance/Target;", "<init>", "(Lcom/zcplay/ext/performance/Target;)V", "getTarget", "()Lcom/zcplay/ext/performance/Target;", "value", "Lcom/zcplay/ext/performance/Phase;", "phase", "getPhase", "()Lcom/zcplay/ext/performance/Phase;", "", "reason", "getReason", "()Ljava/lang/String;", "gate", "Lcom/zcplay/ext/performance/LapGate;", "stageStartDetector", "Lcom/zcplay/ext/performance/LineCrossingDetector;", "stageFinishDetector", "last", "Lcom/zcplay/ext/performance/Reading;", "armedAt", "", "Ljava/lang/Double;", "stillSince", "launchOrigin", "Lkotlin/Pair;", "rolloutPending", "", "rolloutOriginPath", "started", "origin", "altitude", "path", "pedalAt", "pedalSpeed", "zero", "Lcom/zcplay/ext/performance/Point;", "previousG", "estimate", "oldHeading", "Lcom/zcplay/ext/performance/Fix;", "gpsLateral", "gpsAt", "anchor", "slope", "lastChange", "oldAt", "consecutiveJumpCount", "", "lastGoodFix", "lastValidBearing", "manualStartLineRequested", "Lcom/zcplay/ext/performance/GateLine;", "capturedStartGate", "getCapturedStartGate", "()Lcom/zcplay/ext/performance/GateLine;", "capturedFinishGate", "getCapturedFinishGate", "count", "getCount", "()I", "changes", "getChanges", "maxGap", "getMaxGap", "()D", "slowSource", "getSlowSource", "()Z", "maxSpeedMps", "getMaxSpeedMps", "peakAccelG", "getPeakAccelG", "()Ljava/lang/Double;", "peakBrakeG", "getPeakBrakeG", "peakLatG", "getPeakLatG", "Lcom/zcplay/ext/performance/GearState;", "currentGear", "getCurrentGear", "()Lcom/zcplay/ext/performance/GearState;", "completedLaps", "Ljava/util/ArrayList;", "Lcom/zcplay/ext/performance/CompletedLap;", "Lkotlin/collections/ArrayList;", "getCompletedLaps", "()Ljava/util/ArrayList;", "samples", "getSamples", "splits", "getSplits", "point", "getPoint", "()Lcom/zcplay/ext/performance/Point;", "terminal", "getTerminal", "hz", "getHz", "bestLapSec", "getBestLapSec", "lastLapSec", "getLastLapSec", "currentLapNumber", "getCurrentLapNumber", "fail", "", "msg", "requestManualStartLine", "estimateLateral", "r", "resetRunMetrics", "t", "distance", "speed", "start", "withRollout", "resetBrakeToReady", "v", "updatePeaks", "p", "makePoint", "time", "dist", "record", "buildQuarterSplits", "", "endPoint", "traceSamples", "byDistance", "complete", "manualFinish", "feed", "Companion", "ext-performance"}, k = SoundProfile.ELECTRIC, mv = {SoundProfile.V8, SoundProfile.V8, SoundProfile.FLAT6}, xi = 48)
 public final class RaceEngine {
     public static final double LAP_GPS_LOSS_TIMEOUT_SEC = 10.0d;
@@ -66,7 +65,6 @@ public final class RaceEngine {
     private final Target target;
     private Point zero;
 
-    /* JADX INFO: compiled from: RaceEngine.kt */
     @Metadata(k = 3, mv = {SoundProfile.V8, SoundProfile.V8, SoundProfile.FLAT6}, xi = 48)
     public static final /* synthetic */ class WhenMappings {
         public static final /* synthetic */ int[] $EnumSwitchMapping$0;
@@ -134,12 +132,10 @@ public final class RaceEngine {
         return this.reason;
     }
 
-    /* JADX INFO: renamed from: fpFetchCapturedLaunchGate, reason: from getter */
     public final GateLine getCapturedStartGate() {
         return this.capturedStartGate;
     }
 
-    /* JADX INFO: renamed from: fpFetchCapturedFinishGate, reason: from getter */
     public final GateLine getCapturedFinishGate() {
         return this.capturedFinishGate;
     }
@@ -148,42 +144,34 @@ public final class RaceEngine {
         return this.count;
     }
 
-    /* JADX INFO: renamed from: fpFetchChanges, reason: from getter */
     public final int getChanges() {
         return this.changes;
     }
 
-    /* JADX INFO: renamed from: fpFetchMaxGap, reason: from getter */
     public final double getMaxGap() {
         return this.maxGap;
     }
 
-    /* JADX INFO: renamed from: fpFetchSlowOrigin, reason: from getter */
     public final boolean getSlowSource() {
         return this.slowSource;
     }
 
-    /* JADX INFO: renamed from: fpFetchMaxVelMps, reason: from getter */
     public final double getMaxSpeedMps() {
         return this.maxSpeedMps;
     }
 
-    /* JADX INFO: renamed from: fpFetchPeakAccelG, reason: from getter */
     public final Double getPeakAccelG() {
         return this.peakAccelG;
     }
 
-    /* JADX INFO: renamed from: fpFetchPeakBrakeG, reason: from getter */
     public final Double getPeakBrakeG() {
         return this.peakBrakeG;
     }
 
-    /* JADX INFO: renamed from: fpFetchPeakLatG, reason: from getter */
     public final Double getPeakLatG() {
         return this.peakLatG;
     }
 
-    /* JADX INFO: renamed from: fpFetchActiveShift, reason: from getter */
     public final GearState getCurrentGear() {
         return this.currentGear;
     }
@@ -272,8 +260,6 @@ public final class RaceEngine {
         this.manualStartLineRequested = true;
     }
 
-    /* JADX WARN: Code duplicated, block: B:15:0x003a  */
-    /* JADX WARN: Code duplicated, block: B:32:0x00c0  */
     private final void fpOpEstimateLateral(Reading reading) {
         Double dValueOf;
         Fix fixFpFetchFix = reading.fpFetchFix();
@@ -571,45 +557,6 @@ public final class RaceEngine {
         this.phase = Phase.DONE;
     }
 
-    /* JADX WARN: Code duplicated, block: B:107:0x0240  */
-    /* JADX WARN: Code duplicated, block: B:118:0x0287  */
-    /* JADX WARN: Code duplicated, block: B:121:0x028c  */
-    /* JADX WARN: Code duplicated, block: B:168:0x038d  */
-    /* JADX WARN: Code duplicated, block: B:282:0x0688  */
-    /* JADX WARN: Code duplicated, block: B:360:0x0834  */
-    /* JADX WARN: Code duplicated, block: B:361:0x0837  */
-    /* JADX WARN: Code duplicated, block: B:365:0x0847  */
-    /* JADX WARN: Code duplicated, block: B:372:0x085d  */
-    /* JADX WARN: Code duplicated, block: B:375:0x08be  */
-    /* JADX WARN: Code duplicated, block: B:378:0x08d0  */
-    /* JADX WARN: Code duplicated, block: B:380:0x08e5 A[LOOP:3: B:376:0x08c7->B:380:0x08e5, LOOP_END] */
-    /* JADX WARN: Code duplicated, block: B:383:0x095d  */
-    /* JADX WARN: Code duplicated, block: B:461:0x0aba  */
-    /* JADX WARN: Code duplicated, block: B:463:0x0ac3  */
-    /* JADX WARN: Code duplicated, block: B:465:0x0ad8  */
-    /* JADX WARN: Code duplicated, block: B:466:0x0adb  */
-    /* JADX WARN: Code duplicated, block: B:469:0x0aed  */
-    /* JADX WARN: Code duplicated, block: B:474:0x0b2d A[LOOP:4: B:423:0x0a06->B:474:0x0b2d, LOOP_END] */
-    /* JADX WARN: Code duplicated, block: B:487:0x0857 A[SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:491:0x08ed A[SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:495:0x0b29 A[SYNTHETIC] */
-    /* JADX WARN: Multi-variable type inference failed */
-    /*  JADX ERROR: JadxRuntimeException in pass: IfRegionVisitor
-        jadx.core.utils.exceptions.JadxRuntimeException: Can't remove SSA var: r7v19 kotlin.Pair<java.lang.Double, java.lang.Double>, still in use, count: 2, list:
-          (r7v19 kotlin.Pair<java.lang.Double, java.lang.Double>) from 0x0830: PHI (r7 I:??) = (r7v12 kotlin.Pair<java.lang.Double, java.lang.Double>), (r7v19 kotlin.Pair<java.lang.Double, java.lang.Double>) binds: [B:357:0x082f, B:485:0x0830] A[DONT_GENERATE, DONT_INLINE]
-          (r7v19 kotlin.Pair<java.lang.Double, java.lang.Double>) from 0x0824: CHECK_CAST (com.zcplay.ext.performance.Point) (r7v19 kotlin.Pair<java.lang.Double, java.lang.Double>)
-        	at jadx.core.utils.InsnRemover.removeSsaVar(InsnRemover.java:164)
-        	at jadx.core.utils.InsnRemover.unbindResult(InsnRemover.java:129)
-        	at jadx.core.utils.InsnRemover.unbindInsn(InsnRemover.java:93)
-        	at jadx.core.dex.visitors.regions.TernaryMod.makeTernaryInsn(TernaryMod.java:132)
-        	at jadx.core.dex.visitors.regions.TernaryMod.processRegion(TernaryMod.java:67)
-        	at jadx.core.dex.visitors.regions.TernaryMod.enterRegion(TernaryMod.java:50)
-        	at jadx.core.dex.visitors.regions.DepthRegionTraversal.traverseInternal(DepthRegionTraversal.java:96)
-        	at jadx.core.dex.visitors.regions.DepthRegionTraversal.traverse(DepthRegionTraversal.java:27)
-        	at jadx.core.dex.visitors.regions.TernaryMod.process(TernaryMod.java:36)
-        	at jadx.core.dex.visitors.regions.IfRegionVisitor.process(IfRegionVisitor.java:44)
-        	at jadx.core.dex.visitors.regions.IfRegionVisitor.visit(IfRegionVisitor.java:30)
-        */
     public final void feed(com.zcplay.ext.performance.Reading r60) {
         /*
             Method dump skipped, instruction units count: 2932

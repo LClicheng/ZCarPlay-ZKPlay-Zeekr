@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.network;
 
-/* JADX INFO: compiled from: AirPlayPortSelector.kt */
 @kotlin.Metadata(d1 = {"\u0000J\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010 \n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u001c\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\n\n\u0002\u0010\u0003\n\u0000\bÆ\u0002\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003JN\u0010\b\u001a\b\u0012\u0004\u0012\u00020\n0\t2\f\u0010\u000b\u001a\b\u0012\u0004\u0012\u00020\f0\t2\u0006\u0010\r\u001a\u00020\u000e2\u000e\b\u0002\u0010\u000f\u001a\b\u0012\u0004\u0012\u00020\u000e0\u00102\u001a\b\u0002\u0010\u0011\u001a\u0014\u0012\u0004\u0012\u00020\u000e\u0012\u0004\u0012\u00020\u000e\u0012\u0004\u0012\u00020\u00130\u0012J`\u0010\u0014\u001a\u00020\n2\u0006\u0010\u0015\u001a\u00020\f2\u0006\u0010\r\u001a\u00020\u000e2\u000e\b\u0002\u0010\u000f\u001a\b\u0012\u0004\u0012\u00020\u000e0\u001028\b\u0002\u0010\u0011\u001a2\u0012\u0013\u0012\u00110\u000e¢\u0006\f\b\u0016\u0012\b\b\u0017\u0012\u0004\b\b(\u0018\u0012\u0013\u0012\u00110\u000e¢\u0006\f\b\u0016\u0012\b\b\u0017\u0012\u0004\b\b(\u0019\u0012\u0004\u0012\u00020\u00130\u0012J\u001a\u0010\u001a\u001a\u0004\u0018\u00010\n2\u0006\u0010\u0015\u001a\u00020\f2\u0006\u0010\u001b\u001a\u00020\u000eH\u0002J\u0018\u0010\u001c\u001a\u00020\n2\u0006\u0010\u0015\u001a\u00020\f2\u0006\u0010\u001b\u001a\u00020\u000eH\u0002J2\u0010\u001d\u001a\u00020\n2\u0006\u0010\u001e\u001a\u00020\n2\u0006\u0010\r\u001a\u00020\u000e2\u0018\u0010\u0011\u001a\u0014\u0012\u0004\u0012\u00020\u000e\u0012\u0004\u0012\u00020\u000e\u0012\u0004\u0012\u00020\u00130\u0012H\u0002J\u0018\u0010\u001f\u001a\u00020\u00132\u0006\u0010\u001e\u001a\u00020\n2\u0006\u0010 \u001a\u00020!H\u0002R\u0011\u0010\u0004\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\u0006\u0010\u0007¨\u0006\""}, d2 = {"Lcom/shilapi/xcertplay/network/AirPlayPortSelector;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "FALLBACK_PORTS", "Lkotlin/ranges/IntRange;", "getFALLBACK_PORTS", "()Lkotlin/ranges/IntRange;", "bindAll", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Ljava/net/ServerSocket;", "addresses", "Ljava/net/InetAddress;", "preferredPort", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "fallbackPorts", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "onFallback", "Lkotlin/Function2;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "bind", "address", "Lkotlin/ParameterName;", "name", "busyPort", "boundPort", "tryBind", "port", "bindPort", "reportFallback", "server", "closeAfterFailure", com.shilapi.xcertplay.MapEmbedService.KEY_ERROR, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class AirPlayPortSelector {
     public static final com.shilapi.xcertplay.network.AirPlayPortSelector INSTANCE = new com.shilapi.xcertplay.network.AirPlayPortSelector();
@@ -13,7 +12,6 @@ public final class AirPlayPortSelector {
         return FALLBACK_PORTS;
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
     public static /* synthetic */ java.util.List bindAll$default(com.shilapi.xcertplay.network.AirPlayPortSelector airPlayPortSelector, java.util.List list, int i, java.lang.Iterable iterable, kotlin.jvm.functions.Function2 function2, int i2, java.lang.Object obj) {
         if ((i2 & 4) != 0) {
             iterable = (java.lang.Iterable) FALLBACK_PORTS;
@@ -28,7 +26,6 @@ public final class AirPlayPortSelector {
         return airPlayPortSelector.fpWireEvery(list, i, iterable, function2);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit bindAll$lambda$0(int i, int i2) {
         return kotlin.Unit.INSTANCE;
     }
@@ -87,7 +84,6 @@ public final class AirPlayPortSelector {
         throw new java.net.BindException("No common AirPlay port available for the selected interface addresses");
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
     public static /* synthetic */ java.net.ServerSocket bind$default(com.shilapi.xcertplay.network.AirPlayPortSelector airPlayPortSelector, java.net.InetAddress inetAddress, int i, java.lang.Iterable iterable, kotlin.jvm.functions.Function2 function2, int i2, java.lang.Object obj) {
         if ((i2 & 4) != 0) {
             iterable = (java.lang.Iterable) FALLBACK_PORTS;
@@ -102,7 +98,6 @@ public final class AirPlayPortSelector {
         return airPlayPortSelector.bind(inetAddress, i, iterable, function2);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit bind$lambda$6(int i, int i2) {
         return kotlin.Unit.INSTANCE;
     }

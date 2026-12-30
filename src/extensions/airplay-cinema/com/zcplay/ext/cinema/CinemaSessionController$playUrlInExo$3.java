@@ -16,7 +16,6 @@ import kotlin.jvm.internal.Intrinsics;
 import kotlin.jvm.internal.Ref;
 import kotlin.ranges.RangesKt;
 
-/* JADX INFO: compiled from: CinemaSessionController.kt */
 @Metadata(d1 = {"\u0000/\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\b\n\u0002\b\u0002\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000*\u0001\u0000\b\n\u0018\u00002\u00020\u0001J\u0010\u0010\u0002\u001a\u00020\u00032\u0006\u0010\u0004\u001a\u00020\u0005H\u0016J\b\u0010\u0006\u001a\u00020\u0003H\u0016J\u0010\u0010\u0007\u001a\u00020\u00032\u0006\u0010\b\u001a\u00020\tH\u0016J\u0010\u0010\n\u001a\u00020\u00032\u0006\u0010\u000b\u001a\u00020\fH\u0016J\u0010\u0010\r\u001a\u00020\u00032\u0006\u0010\u000e\u001a\u00020\u000fH\u0016¨\u0006\u0010"}, d2 = {"com/zcplay/ext/cinema/CinemaSessionController$playUrlInExo$3", "Landroidx/media3/common/Player$Listener;", "onVideoSizeChanged", "", "videoSize", "Landroidx/media3/common/VideoSize;", "onRenderedFirstFrame", "onPlaybackStateChanged", "playbackState", "", "onIsPlayingChanged", "isPlaying", "", "onPlayerError", "error", "Landroidx/media3/common/PlaybackException;", AirPlayCinemaExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class CinemaSessionController$playUrlInExo$3 implements Player.Listener {
     final /* synthetic */ boolean $autoPlay;
@@ -34,7 +33,6 @@ public final class CinemaSessionController$playUrlInExo$3 implements Player.List
     final /* synthetic */ String $title;
     final /* synthetic */ String $url;
 
-    /* JADX WARN: Multi-variable type inference failed */
     CinemaSessionController$playUrlInExo$3(ExoPlayer exoPlayer, CinemaMode cinemaMode, Function1<? super String, Unit> function1, boolean z, boolean z2, Ref.ObjectRef<Integer> objectRef, boolean z3, String str, String str2, long j, boolean z4, Map<String, String> map, Ref.ObjectRef<Uri> objectRef2, Ref.ObjectRef<Integer> objectRef3) {
         this.$player = exoPlayer;
         this.$mode = cinemaMode;
@@ -63,7 +61,6 @@ public final class CinemaSessionController$playUrlInExo$3 implements Player.List
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final CinemaUiState onVideoSizeChanged$lambda$0(VideoSize videoSize, CinemaUiState cinemaUiState) {
         Intrinsics.checkNotNullParameter(cinemaUiState, "it");
         return CinemaUiState.copy$default(cinemaUiState, false, null, null, null, null, null, null, 0L, 0, 0, videoSize.width, videoSize.height, 0, null, false, false, 0L, 0L, 0.0f, false, false, false, null, 0, 0, null, null, false, null, false, null, null, null, null, null, null, -3073, 15, null);
@@ -84,7 +81,6 @@ public final class CinemaSessionController$playUrlInExo$3 implements Player.List
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final CinemaUiState onRenderedFirstFrame$lambda$2(CinemaUiState cinemaUiState) {
         Intrinsics.checkNotNullParameter(cinemaUiState, "it");
         return CinemaUiState.copy$default(cinemaUiState, false, null, null, null, null, null, null, 0L, 0, 0, 0, 0, 0, null, false, false, 0L, 0L, 0.0f, false, false, false, null, 0, 0, null, null, false, null, false, null, null, null, "", null, null, -1, 13, null);
@@ -139,7 +135,6 @@ public final class CinemaSessionController$playUrlInExo$3 implements Player.List
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final CinemaUiState onPlaybackStateChanged$lambda$4(ExoPlayer exoPlayer, long j, boolean z, String str, CinemaUiState cinemaUiState) {
         Intrinsics.checkNotNullParameter(cinemaUiState, "it");
         return CinemaUiState.copy$default(cinemaUiState, false, null, null, null, null, null, null, 0L, 0, 0, 0, 0, 0, null, false, exoPlayer.isPlaying(), 0L, j, CinemaSessionController.requestedPlaybackSpeed, z, false, false, null, 0, 0, null, null, false, null, false, null, null, null, str, null, null, -950273, 13, null);
@@ -160,13 +155,11 @@ public final class CinemaSessionController$playUrlInExo$3 implements Player.List
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final CinemaUiState onIsPlayingChanged$lambda$5(boolean z, CinemaUiState cinemaUiState) {
         Intrinsics.checkNotNullParameter(cinemaUiState, "it");
         return CinemaUiState.copy$default(cinemaUiState, false, null, null, null, null, null, null, 0L, 0, 0, 0, 0, 0, null, false, z, 0L, 0L, 0.0f, false, false, false, null, 0, 0, null, null, false, null, false, null, null, null, null, null, null, -32769, 15, null);
     }
 
-    /* JADX WARN: Code duplicated, block: B:17:0x007c  */
     public void onPlayerError(final PlaybackException error) {
         Intrinsics.checkNotNullParameter(error, "error");
         if (CinemaSessionController.exoPlayer != this.$player) {
@@ -243,25 +236,21 @@ public final class CinemaSessionController$playUrlInExo$3 implements Player.List
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final CinemaUiState onPlayerError$lambda$8(CinemaHttpFailure cinemaHttpFailure, CinemaUiState cinemaUiState) {
         Intrinsics.checkNotNullParameter(cinemaUiState, "it");
         return CinemaUiState.copy$default(cinemaUiState, false, null, null, null, null, null, null, 0L, 0, 0, 0, 0, 0, null, false, false, 0L, 0L, 0.0f, false, false, false, null, 0, 0, null, null, false, null, false, null, null, null, cinemaHttpFailure.userMessage(), null, null, -32769, 13, null);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final CinemaUiState onPlayerError$lambda$9(CinemaUiState cinemaUiState) {
         Intrinsics.checkNotNullParameter(cinemaUiState, "it");
         return CinemaUiState.copy$default(cinemaUiState, false, null, null, null, null, null, null, 0L, 0, 0, 0, 0, 0, null, false, false, 0L, 0L, 0.0f, false, false, false, null, 0, 0, null, null, false, null, false, null, null, null, CinemaSessionController.INSTANCE.fpFetchUseChinese() ? "切换原声 2.0 通道重试中..." : "Retrying in stereo…", null, null, -1, 13, null);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final CinemaUiState onPlayerError$lambda$10(CinemaUiState cinemaUiState) {
         Intrinsics.checkNotNullParameter(cinemaUiState, "it");
         return CinemaUiState.copy$default(cinemaUiState, false, null, null, null, null, null, null, 0L, 0, 0, 0, 0, 0, null, false, false, 0L, 0L, 0.0f, false, false, false, null, 0, 0, null, null, false, null, false, null, null, null, CinemaSessionController.INSTANCE.fpFetchUseChinese() ? "尝试 HLS 流媒体模式重连..." : "Reconnecting via HLS…", null, null, -1, 13, null);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final CinemaUiState onPlayerError$lambda$12(CinemaMode cinemaMode, PlaybackException playbackException, CinemaUiState cinemaUiState) {
         String str;
         Intrinsics.checkNotNullParameter(cinemaUiState, "it");

@@ -1,13 +1,11 @@
 package com.shilapi.xcertplay.transport;
 
-/* JADX INFO: compiled from: Iap2WirelessControlClient.kt */
 @kotlin.Metadata(d1 = {"\u0000j\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u000b\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\t\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\u000e\n\u0002\b\u0002\u0018\u0000 &2\u00020\u0001:\u0001&B\u0017\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005¢\u0006\u0004\b\u0006\u0010\u0007Jª\u0001\u0010\u000e\u001a\u00020\u000f2\u0006\u0010\u0010\u001a\u00020\u00112\u0006\u0010\u0012\u001a\u00020\u00132\b\b\u0002\u0010\u0014\u001a\u00020\u00152\n\b\u0002\u0010\u0016\u001a\u0004\u0018\u00010\u00172\n\b\u0002\u0010\u0018\u001a\u0004\u0018\u00010\u00192\u000e\b\u0002\u0010\u001a\u001a\b\u0012\u0004\u0012\u00020\u001c0\u001b2\u000e\b\u0002\u0010\u001d\u001a\b\u0012\u0004\u0012\u00020\u001c0\u001b2\u0014\b\u0002\u0010\u001e\u001a\u000e\u0012\u0004\u0012\u00020 \u0012\u0004\u0012\u00020\u001c0\u001f2\u0014\b\u0002\u0010!\u001a\u000e\u0012\u0004\u0012\u00020\"\u0012\u0004\u0012\u00020\u001c0\u001f2\u000e\b\u0002\u0010#\u001a\b\u0012\u0004\u0012\u00020\t0\u001b2\u0014\b\u0002\u0010$\u001a\u000e\u0012\u0004\u0012\u00020%\u0012\u0004\u0012\u00020\u001c0\u001fR\u000e\u0010\u0002\u001a\u00020\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010\b\u001a\u00020\tX\u0080\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b\n\u0010\u000b\"\u0004\b\f\u0010\r¨\u0006'"}, d2 = {"Lcom/shilapi/xcertplay/transport/Iap2WirelessControlClient;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "session", "Lcom/shilapi/xcertplay/iap2/session/Iap2Session;", "mfi", "Lcom/shilapi/xcertplay/mfi/Iap2MfiAuthenticationClient;", "<init>", "(Lcom/shilapi/xcertplay/iap2/session/Iap2Session;Lcom/shilapi/xcertplay/mfi/Iap2MfiAuthenticationClient;)V", "runtimeTunnel", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "getRuntimeTunnel$shared", "()Z", "setRuntimeTunnel$shared", "(Z)V", "run", "Lcom/shilapi/xcertplay/transport/Iap2WirelessControlResult;", "identification", "Lcom/shilapi/xcertplay/transport/Iap2IdentificationConfig;", "endpoint", "Lcom/shilapi/xcertplay/transport/Iap2WirelessCarPlayEndpoint;", "timeoutMillis", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "locationProvider", "Lcom/shilapi/xcertplay/transport/Iap2LocationProvider;", "vehicleStatusProvider", "Lcom/shilapi/xcertplay/transport/VehicleStatusProvider;", "onReady", "Lkotlin/Function0;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "beforeStartSession", "onStartSessionSent", "Lkotlin/Function1;", "Lcom/shilapi/xcertplay/transport/Iap2StartSessionSent;", "onIncoming", "Lcom/shilapi/xcertplay/iap2/wire/Iap2Frame;", "keepAliveAfterDeadline", "onProgress", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Companion", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class Iap2WirelessControlClient {
     private static final int ACCESSORY_WIFI_CONFIGURATION = 22275;
     private static final int CARPLAY_AVAILABILITY = 17152;
     private static final int CARPLAY_START_SESSION = 17153;
 
-    /* JADX INFO: renamed from: Companion, reason: from kotlin metadata */
     public static final com.shilapi.xcertplay.transport.Iap2WirelessControlClient.Companion INSTANCE = new com.shilapi.xcertplay.transport.Iap2WirelessControlClient.Companion(null);
     private static final long DEFAULT_TIMEOUT_MILLIS = 60000;
     private static final int DEVICE_TRANSPORT_IDENTIFIER_NOTIFICATION = 19982;
@@ -21,7 +19,6 @@ public final class Iap2WirelessControlClient {
     private boolean runtimeTunnel;
     private final com.shilapi.xcertplay.iap2.session.Iap2Session session;
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean run$lambda$4() {
         return false;
     }
@@ -33,7 +30,6 @@ public final class Iap2WirelessControlClient {
         this.mfi = iap2MfiAuthenticationClient;
     }
 
-    /* JADX INFO: renamed from: getRuntimeTunnel$shared, reason: from getter */
     public final boolean getRuntimeTunnel() {
         return this.runtimeTunnel;
     }
@@ -42,19 +38,16 @@ public final class Iap2WirelessControlClient {
         this.runtimeTunnel = z;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit run$lambda$2(com.shilapi.xcertplay.transport.Iap2StartSessionSent iap2StartSessionSent) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(iap2StartSessionSent, com.shilapi.xcertplay.AppLocale.ITALIAN);
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit run$lambda$3(com.shilapi.xcertplay.iap2.wire.Iap2Frame iap2Frame) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(iap2Frame, com.shilapi.xcertplay.AppLocale.ITALIAN);
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit run$lambda$5(java.lang.String str) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, com.shilapi.xcertplay.AppLocale.ITALIAN);
         return kotlin.Unit.INSTANCE;
@@ -251,19 +244,15 @@ public final class Iap2WirelessControlClient {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void run$sendControl(com.shilapi.xcertplay.transport.Iap2WirelessControlClient iap2WirelessControlClient, com.shilapi.xcertplay.transport.WirelessControlDeadline wirelessControlDeadline, kotlin.jvm.functions.Function0<java.lang.Boolean> function0, com.shilapi.xcertplay.iap2.wire.Iap2Frame iap2Frame) {
         iap2WirelessControlClient.session.send(iap2Frame, wirelessControlDeadline.fpOpRequireRemaining(function0));
     }
 
-    /* JADX INFO: renamed from: com.shilapi.xcertplay.transport.Iap2WirelessControlClient$run$9, reason: invalid class name */
-    /* JADX INFO: compiled from: Iap2WirelessControlClient.kt */
     @kotlin.Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
     static final /* synthetic */ class AnonymousClass9 extends kotlin.jvm.internal.FunctionReferenceImpl implements kotlin.jvm.functions.Function1<com.shilapi.xcertplay.iap2.wire.Iap2Frame, kotlin.Unit> {
         final /* synthetic */ com.shilapi.xcertplay.transport.WirelessControlDeadline $deadline;
         final /* synthetic */ kotlin.jvm.functions.Function0<java.lang.Boolean> $keepAliveAfterDeadline;
 
-        /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
         AnonymousClass9(com.shilapi.xcertplay.transport.WirelessControlDeadline wirelessControlDeadline, kotlin.jvm.functions.Function0<java.lang.Boolean> function0) {
             super(1, kotlin.jvm.internal.Intrinsics.Kotlin.class, "sendControl", "run$sendControl(Lcom/shilapi/xcertplay/transport/Iap2WirelessControlClient;Lcom/shilapi/xcertplay/transport/WirelessControlDeadline;Lkotlin/jvm/functions/Function0;Lcom/shilapi/xcertplay/iap2/wire/Iap2Frame;)V", 0);
             this.$deadline = wirelessControlDeadline;
@@ -281,14 +270,11 @@ public final class Iap2WirelessControlClient {
         }
     }
 
-    /* JADX INFO: renamed from: com.shilapi.xcertplay.transport.Iap2WirelessControlClient$run$10, reason: invalid class name */
-    /* JADX INFO: compiled from: Iap2WirelessControlClient.kt */
     @kotlin.Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
     static final /* synthetic */ class AnonymousClass10 extends kotlin.jvm.internal.FunctionReferenceImpl implements kotlin.jvm.functions.Function1<com.shilapi.xcertplay.iap2.wire.Iap2Frame, kotlin.Unit> {
         final /* synthetic */ com.shilapi.xcertplay.transport.WirelessControlDeadline $deadline;
         final /* synthetic */ kotlin.jvm.functions.Function0<java.lang.Boolean> $keepAliveAfterDeadline;
 
-        /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
         AnonymousClass10(com.shilapi.xcertplay.transport.WirelessControlDeadline wirelessControlDeadline, kotlin.jvm.functions.Function0<java.lang.Boolean> function0) {
             super(1, kotlin.jvm.internal.Intrinsics.Kotlin.class, "sendControl", "run$sendControl(Lcom/shilapi/xcertplay/transport/Iap2WirelessControlClient;Lcom/shilapi/xcertplay/transport/WirelessControlDeadline;Lkotlin/jvm/functions/Function0;Lcom/shilapi/xcertplay/iap2/wire/Iap2Frame;)V", 0);
             this.$deadline = wirelessControlDeadline;
@@ -306,14 +292,11 @@ public final class Iap2WirelessControlClient {
         }
     }
 
-    /* JADX INFO: renamed from: com.shilapi.xcertplay.transport.Iap2WirelessControlClient$run$11, reason: invalid class name */
-    /* JADX INFO: compiled from: Iap2WirelessControlClient.kt */
     @kotlin.Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
     static final /* synthetic */ class AnonymousClass11 extends kotlin.jvm.internal.FunctionReferenceImpl implements kotlin.jvm.functions.Function1<com.shilapi.xcertplay.iap2.wire.Iap2Frame, kotlin.Unit> {
         final /* synthetic */ com.shilapi.xcertplay.transport.WirelessControlDeadline $deadline;
         final /* synthetic */ kotlin.jvm.functions.Function0<java.lang.Boolean> $keepAliveAfterDeadline;
 
-        /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
         AnonymousClass11(com.shilapi.xcertplay.transport.WirelessControlDeadline wirelessControlDeadline, kotlin.jvm.functions.Function0<java.lang.Boolean> function0) {
             super(1, kotlin.jvm.internal.Intrinsics.Kotlin.class, "sendControl", "run$sendControl(Lcom/shilapi/xcertplay/transport/Iap2WirelessControlClient;Lcom/shilapi/xcertplay/transport/WirelessControlDeadline;Lkotlin/jvm/functions/Function0;Lcom/shilapi/xcertplay/iap2/wire/Iap2Frame;)V", 0);
             this.$deadline = wirelessControlDeadline;
@@ -331,14 +314,11 @@ public final class Iap2WirelessControlClient {
         }
     }
 
-    /* JADX INFO: renamed from: com.shilapi.xcertplay.transport.Iap2WirelessControlClient$run$12, reason: invalid class name */
-    /* JADX INFO: compiled from: Iap2WirelessControlClient.kt */
     @kotlin.Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
     static final /* synthetic */ class AnonymousClass12 extends kotlin.jvm.internal.FunctionReferenceImpl implements kotlin.jvm.functions.Function1<com.shilapi.xcertplay.iap2.wire.Iap2Frame, kotlin.Unit> {
         final /* synthetic */ com.shilapi.xcertplay.transport.WirelessControlDeadline $deadline;
         final /* synthetic */ kotlin.jvm.functions.Function0<java.lang.Boolean> $keepAliveAfterDeadline;
 
-        /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
         AnonymousClass12(com.shilapi.xcertplay.transport.WirelessControlDeadline wirelessControlDeadline, kotlin.jvm.functions.Function0<java.lang.Boolean> function0) {
             super(1, kotlin.jvm.internal.Intrinsics.Kotlin.class, "sendControl", "run$sendControl(Lcom/shilapi/xcertplay/transport/Iap2WirelessControlClient;Lcom/shilapi/xcertplay/transport/WirelessControlDeadline;Lkotlin/jvm/functions/Function0;Lcom/shilapi/xcertplay/iap2/wire/Iap2Frame;)V", 0);
             this.$deadline = wirelessControlDeadline;
@@ -356,14 +336,11 @@ public final class Iap2WirelessControlClient {
         }
     }
 
-    /* JADX INFO: renamed from: com.shilapi.xcertplay.transport.Iap2WirelessControlClient$run$13, reason: invalid class name */
-    /* JADX INFO: compiled from: Iap2WirelessControlClient.kt */
     @kotlin.Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
     static final /* synthetic */ class AnonymousClass13 extends kotlin.jvm.internal.FunctionReferenceImpl implements kotlin.jvm.functions.Function1<com.shilapi.xcertplay.iap2.wire.Iap2Frame, kotlin.Unit> {
         final /* synthetic */ com.shilapi.xcertplay.transport.WirelessControlDeadline $deadline;
         final /* synthetic */ kotlin.jvm.functions.Function0<java.lang.Boolean> $keepAliveAfterDeadline;
 
-        /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
         AnonymousClass13(com.shilapi.xcertplay.transport.WirelessControlDeadline wirelessControlDeadline, kotlin.jvm.functions.Function0<java.lang.Boolean> function0) {
             super(1, kotlin.jvm.internal.Intrinsics.Kotlin.class, "sendControl", "run$sendControl(Lcom/shilapi/xcertplay/transport/Iap2WirelessControlClient;Lcom/shilapi/xcertplay/transport/WirelessControlDeadline;Lkotlin/jvm/functions/Function0;Lcom/shilapi/xcertplay/iap2/wire/Iap2Frame;)V", 0);
             this.$deadline = wirelessControlDeadline;
@@ -381,7 +358,6 @@ public final class Iap2WirelessControlClient {
         }
     }
 
-    /* JADX INFO: compiled from: Iap2WirelessControlClient.kt */
     @kotlin.Metadata(d1 = {"\u0000:\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\b\n\u0002\b\u0006\n\u0002\u0010\t\n\u0002\b\u0005\n\u0002\u0010\u000e\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\b\u0086\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0015\u0010\u0011\u001a\u00020\u00122\u0006\u0010\u0013\u001a\u00020\u0014H\u0000¢\u0006\u0002\b\u0015J\u000e\u0010\u0016\u001a\u00020\u00142\u0006\u0010\u0017\u001a\u00020\u0018J\u000e\u0010\u0019\u001a\u00020\u00142\u0006\u0010\u0017\u001a\u00020\u0018J\u0018\u0010\u001a\u001a\u00020\u001b2\u0006\u0010\u001c\u001a\u00020\u001b2\u0006\u0010\u001d\u001a\u00020\u001bH\u0002R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0007\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\t\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\n\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u000b\u001a\u00020\fX\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\r\u001a\u00020\fX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u000e\u001a\u00020\fX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u000f\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0010\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000¨\u0006\u001e"}, d2 = {"Lcom/shilapi/xcertplay/transport/Iap2WirelessControlClient$Companion;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "REQUEST_ACCESSORY_WIFI_CONFIGURATION", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "ACCESSORY_WIFI_CONFIGURATION", "CARPLAY_AVAILABILITY", "CARPLAY_START_SESSION", "WIRELESS_CARPLAY_UPDATE", "DEVICE_TRANSPORT_IDENTIFIER_NOTIFICATION", "NO_TIMEOUT_MILLIS", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "DEFAULT_TIMEOUT_MILLIS", "MAX_TIMEOUT_MILLIS", "MAX_PRE_TRANSPORT_WIFI_CONFIGURATION_SENDS", "MAX_POST_TRANSPORT_WIFI_CONFIGURATION_SENDS", "carPlayAvailabilityDiagnostic", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "frame", "Lcom/shilapi/xcertplay/iap2/wire/Iap2Frame;", "carPlayAvailabilityDiagnostic$shared", "accessoryWiFiConfiguration", "endpoint", "Lcom/shilapi/xcertplay/transport/Iap2WirelessCarPlayEndpoint;", "carPlayStartSession", "later", "Lcom/shilapi/xcertplay/transport/Iap2WirelessControlStage;", "current", "next", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final class Companion {
         public /* synthetic */ Companion(kotlin.jvm.internal.DefaultConstructorMarker defaultConstructorMarker) {
@@ -429,7 +405,6 @@ public final class Iap2WirelessControlClient {
             return iap2CarPlayMessages.startSession(iap2WirelessCarPlayEndpoint.getAirPlayPort(), iap2WirelessCarPlayEndpoint.getPublicKey(), iap2WirelessCarPlayEndpoint.getSourceVersion(), (920 & 8) != 0 ? kotlin.collections.CollectionsKt.emptyList() : null, (920 & 16) != 0 ? null : null, (920 & 32) != 0 ? null : iap2WirelessSessionParameters, (920 & 64) != 0 ? null : iap2WirelessCarPlayEndpoint.getDeviceIdentifier(), (920 & 128) != 0 ? null : null, (920 & com.shilapi.xcertplay.transport.Ntb16Codec.MAX_ENTRIES_PER_BLOCK) != 0 ? null : null, (920 & com.shilapi.xcertplay.IphoneCornerMask.MAX_SIDE) != 0 ? null : null);
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public final com.shilapi.xcertplay.transport.Iap2WirelessControlStage fpOpLater(com.shilapi.xcertplay.transport.Iap2WirelessControlStage iap2WirelessControlStage, com.shilapi.xcertplay.transport.Iap2WirelessControlStage iap2WirelessControlStage2) {
             return iap2WirelessControlStage.ordinal() >= iap2WirelessControlStage2.ordinal() ? iap2WirelessControlStage : iap2WirelessControlStage2;
         }

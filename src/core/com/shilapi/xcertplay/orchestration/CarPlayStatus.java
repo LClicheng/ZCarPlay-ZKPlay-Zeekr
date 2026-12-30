@@ -1,13 +1,11 @@
 package com.shilapi.xcertplay.orchestration;
 
-/* JADX INFO: compiled from: CarPlayController.kt */
 @kotlin.Metadata(d1 = {"\u0000n\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u001a\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\b6\u0018\u00002\u00020\u0001:\u0018\u0004\u0005\u0006\u0007\b\t\n\u000b\f\r\u000e\u000f\u0010\u0011\u0012\u0013\u0014\u0015\u0016\u0017\u0018\u0019\u001a\u001bB\t\b\u0004¢\u0006\u0004\b\u0002\u0010\u0003\u0082\u0001\u0018\u001c\u001d\u001e\u001f !\"#$%&'()*+,-./0123¨\u00064"}, d2 = {"Lcom/shilapi/xcertplay/orchestration/CarPlayStatus;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "DiscoveringMfi", "WaitingForMfi", "RequestingMfiPermission", "MfiReady", "StartingHotspot", "HotspotReady", "WaitingForPairedIphone", "ConnectingBluetooth", "RunningWireless", "WirelessActive", "WirelessActiveFallback", "DiscoveringIphone", "WaitingForIphone", "IphoneNotListed", "RequestingIphonePermission", "WaitingForReenumeration", "SelectingConfiguration", "OpeningDataPaths", "Pairing", "ConnectingControl", "AttachingNetwork", "RunningControl", "ControlEnded", "Failed", "Lcom/shilapi/xcertplay/orchestration/CarPlayStatus$AttachingNetwork;", "Lcom/shilapi/xcertplay/orchestration/CarPlayStatus$ConnectingBluetooth;", "Lcom/shilapi/xcertplay/orchestration/CarPlayStatus$ConnectingControl;", "Lcom/shilapi/xcertplay/orchestration/CarPlayStatus$ControlEnded;", "Lcom/shilapi/xcertplay/orchestration/CarPlayStatus$DiscoveringIphone;", "Lcom/shilapi/xcertplay/orchestration/CarPlayStatus$DiscoveringMfi;", "Lcom/shilapi/xcertplay/orchestration/CarPlayStatus$Failed;", "Lcom/shilapi/xcertplay/orchestration/CarPlayStatus$HotspotReady;", "Lcom/shilapi/xcertplay/orchestration/CarPlayStatus$IphoneNotListed;", "Lcom/shilapi/xcertplay/orchestration/CarPlayStatus$MfiReady;", "Lcom/shilapi/xcertplay/orchestration/CarPlayStatus$OpeningDataPaths;", "Lcom/shilapi/xcertplay/orchestration/CarPlayStatus$Pairing;", "Lcom/shilapi/xcertplay/orchestration/CarPlayStatus$RequestingIphonePermission;", "Lcom/shilapi/xcertplay/orchestration/CarPlayStatus$RequestingMfiPermission;", "Lcom/shilapi/xcertplay/orchestration/CarPlayStatus$RunningControl;", "Lcom/shilapi/xcertplay/orchestration/CarPlayStatus$RunningWireless;", "Lcom/shilapi/xcertplay/orchestration/CarPlayStatus$SelectingConfiguration;", "Lcom/shilapi/xcertplay/orchestration/CarPlayStatus$StartingHotspot;", "Lcom/shilapi/xcertplay/orchestration/CarPlayStatus$WaitingForIphone;", "Lcom/shilapi/xcertplay/orchestration/CarPlayStatus$WaitingForMfi;", "Lcom/shilapi/xcertplay/orchestration/CarPlayStatus$WaitingForPairedIphone;", "Lcom/shilapi/xcertplay/orchestration/CarPlayStatus$WaitingForReenumeration;", "Lcom/shilapi/xcertplay/orchestration/CarPlayStatus$WirelessActive;", "Lcom/shilapi/xcertplay/orchestration/CarPlayStatus$WirelessActiveFallback;", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public abstract class CarPlayStatus {
     public /* synthetic */ CarPlayStatus(kotlin.jvm.internal.DefaultConstructorMarker defaultConstructorMarker) {
         this();
     }
 
-    /* JADX INFO: compiled from: CarPlayController.kt */
     @kotlin.Metadata(d1 = {"\u0000$\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0000\bÆ\n\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0013\u0010\u0004\u001a\u00020\u00052\b\u0010\u0006\u001a\u0004\u0018\u00010\u0007HÖ\u0003J\t\u0010\b\u001a\u00020\tHÖ\u0001J\t\u0010\n\u001a\u00020\u000bHÖ\u0001¨\u0006\f"}, d2 = {"Lcom/shilapi/xcertplay/orchestration/CarPlayStatus$DiscoveringMfi;", "Lcom/shilapi/xcertplay/orchestration/CarPlayStatus;", "<init>", "()V", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "hashCode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "toString", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final /* data */ class DiscoveringMfi extends com.shilapi.xcertplay.orchestration.CarPlayStatus {
         public static final com.shilapi.xcertplay.orchestration.CarPlayStatus.DiscoveringMfi INSTANCE = new com.shilapi.xcertplay.orchestration.CarPlayStatus.DiscoveringMfi();
@@ -38,7 +36,6 @@ public abstract class CarPlayStatus {
     private CarPlayStatus() {
     }
 
-    /* JADX INFO: compiled from: CarPlayController.kt */
     @kotlin.Metadata(d1 = {"\u0000$\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0000\bÆ\n\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0013\u0010\u0004\u001a\u00020\u00052\b\u0010\u0006\u001a\u0004\u0018\u00010\u0007HÖ\u0003J\t\u0010\b\u001a\u00020\tHÖ\u0001J\t\u0010\n\u001a\u00020\u000bHÖ\u0001¨\u0006\f"}, d2 = {"Lcom/shilapi/xcertplay/orchestration/CarPlayStatus$WaitingForMfi;", "Lcom/shilapi/xcertplay/orchestration/CarPlayStatus;", "<init>", "()V", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "hashCode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "toString", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final /* data */ class WaitingForMfi extends com.shilapi.xcertplay.orchestration.CarPlayStatus {
         public static final com.shilapi.xcertplay.orchestration.CarPlayStatus.WaitingForMfi INSTANCE = new com.shilapi.xcertplay.orchestration.CarPlayStatus.WaitingForMfi();
@@ -66,7 +63,6 @@ public abstract class CarPlayStatus {
         }
     }
 
-    /* JADX INFO: compiled from: CarPlayController.kt */
     @kotlin.Metadata(d1 = {"\u0000$\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0000\bÆ\n\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0013\u0010\u0004\u001a\u00020\u00052\b\u0010\u0006\u001a\u0004\u0018\u00010\u0007HÖ\u0003J\t\u0010\b\u001a\u00020\tHÖ\u0001J\t\u0010\n\u001a\u00020\u000bHÖ\u0001¨\u0006\f"}, d2 = {"Lcom/shilapi/xcertplay/orchestration/CarPlayStatus$RequestingMfiPermission;", "Lcom/shilapi/xcertplay/orchestration/CarPlayStatus;", "<init>", "()V", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "hashCode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "toString", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final /* data */ class RequestingMfiPermission extends com.shilapi.xcertplay.orchestration.CarPlayStatus {
         public static final com.shilapi.xcertplay.orchestration.CarPlayStatus.RequestingMfiPermission INSTANCE = new com.shilapi.xcertplay.orchestration.CarPlayStatus.RequestingMfiPermission();
@@ -94,7 +90,6 @@ public abstract class CarPlayStatus {
         }
     }
 
-    /* JADX INFO: compiled from: CarPlayController.kt */
     @kotlin.Metadata(d1 = {"\u0000$\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0000\bÆ\n\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0013\u0010\u0004\u001a\u00020\u00052\b\u0010\u0006\u001a\u0004\u0018\u00010\u0007HÖ\u0003J\t\u0010\b\u001a\u00020\tHÖ\u0001J\t\u0010\n\u001a\u00020\u000bHÖ\u0001¨\u0006\f"}, d2 = {"Lcom/shilapi/xcertplay/orchestration/CarPlayStatus$MfiReady;", "Lcom/shilapi/xcertplay/orchestration/CarPlayStatus;", "<init>", "()V", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "hashCode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "toString", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final /* data */ class MfiReady extends com.shilapi.xcertplay.orchestration.CarPlayStatus {
         public static final com.shilapi.xcertplay.orchestration.CarPlayStatus.MfiReady INSTANCE = new com.shilapi.xcertplay.orchestration.CarPlayStatus.MfiReady();
@@ -122,7 +117,6 @@ public abstract class CarPlayStatus {
         }
     }
 
-    /* JADX INFO: compiled from: CarPlayController.kt */
     @kotlin.Metadata(d1 = {"\u0000$\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0000\bÆ\n\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0013\u0010\u0004\u001a\u00020\u00052\b\u0010\u0006\u001a\u0004\u0018\u00010\u0007HÖ\u0003J\t\u0010\b\u001a\u00020\tHÖ\u0001J\t\u0010\n\u001a\u00020\u000bHÖ\u0001¨\u0006\f"}, d2 = {"Lcom/shilapi/xcertplay/orchestration/CarPlayStatus$StartingHotspot;", "Lcom/shilapi/xcertplay/orchestration/CarPlayStatus;", "<init>", "()V", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "hashCode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "toString", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final /* data */ class StartingHotspot extends com.shilapi.xcertplay.orchestration.CarPlayStatus {
         public static final com.shilapi.xcertplay.orchestration.CarPlayStatus.StartingHotspot INSTANCE = new com.shilapi.xcertplay.orchestration.CarPlayStatus.StartingHotspot();
@@ -150,7 +144,6 @@ public abstract class CarPlayStatus {
         }
     }
 
-    /* JADX INFO: compiled from: CarPlayController.kt */
     @kotlin.Metadata(d1 = {"\u0000(\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0002\b\u0002\n\u0002\u0010\b\n\u0002\b\u0015\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\u0000\n\u0002\b\u0003\b\u0086\b\u0018\u00002\u00020\u0001B7\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0003\u0012\u0006\u0010\u0005\u001a\u00020\u0006\u0012\u0006\u0010\u0007\u001a\u00020\u0003\u0012\u0006\u0010\b\u001a\u00020\u0003\u0012\u0006\u0010\t\u001a\u00020\u0003¢\u0006\u0004\b\n\u0010\u000bJ\t\u0010\u0014\u001a\u00020\u0003HÆ\u0003J\t\u0010\u0015\u001a\u00020\u0003HÆ\u0003J\t\u0010\u0016\u001a\u00020\u0006HÆ\u0003J\t\u0010\u0017\u001a\u00020\u0003HÆ\u0003J\t\u0010\u0018\u001a\u00020\u0003HÆ\u0003J\t\u0010\u0019\u001a\u00020\u0003HÆ\u0003JE\u0010\u001a\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u00032\b\b\u0002\u0010\u0005\u001a\u00020\u00062\b\b\u0002\u0010\u0007\u001a\u00020\u00032\b\b\u0002\u0010\b\u001a\u00020\u00032\b\b\u0002\u0010\t\u001a\u00020\u0003HÆ\u0001J\u0013\u0010\u001b\u001a\u00020\u001c2\b\u0010\u001d\u001a\u0004\u0018\u00010\u001eHÖ\u0003J\t\u0010\u001f\u001a\u00020\u0006HÖ\u0001J\t\u0010 \u001a\u00020\u0003HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\f\u0010\rR\u0011\u0010\u0004\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u000e\u0010\rR\u0011\u0010\u0005\u001a\u00020\u0006¢\u0006\b\n\u0000\u001a\u0004\b\u000f\u0010\u0010R\u0011\u0010\u0007\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0011\u0010\rR\u0011\u0010\b\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0012\u0010\rR\u0011\u0010\t\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0013\u0010\r¨\u0006!"}, d2 = {"Lcom/shilapi/xcertplay/orchestration/CarPlayStatus$HotspotReady;", "Lcom/shilapi/xcertplay/orchestration/CarPlayStatus;", "ssid", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "band", "channel", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "bssid", "address", "backend", "<init>", "(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)V", "getSsid", "()Ljava/lang/String;", "getBand", "getChannel", "()I", "getBssid", "getAddress", "getBackend", "component1", "component2", "component3", "component4", "component5", "component6", "copy", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "hashCode", "toString", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final /* data */ class HotspotReady extends com.shilapi.xcertplay.orchestration.CarPlayStatus {
         private final java.lang.String address;
@@ -184,32 +177,26 @@ public abstract class CarPlayStatus {
             return hotspotReady.copy(str, str2, i, str3, str6, str7);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final java.lang.String getSsid() {
             return this.ssid;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final java.lang.String getBand() {
             return this.band;
         }
 
-        /* JADX INFO: renamed from: component3, reason: from getter */
         public final int getChannel() {
             return this.channel;
         }
 
-        /* JADX INFO: renamed from: component4, reason: from getter */
         public final java.lang.String getBssid() {
             return this.bssid;
         }
 
-        /* JADX INFO: renamed from: component5, reason: from getter */
         public final java.lang.String getAddress() {
             return this.address;
         }
 
-        /* JADX INFO: renamed from: component6, reason: from getter */
         public final java.lang.String getBackend() {
             return this.backend;
         }
@@ -266,7 +253,6 @@ public abstract class CarPlayStatus {
             return this.backend;
         }
 
-        /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
         public HotspotReady(java.lang.String str, java.lang.String str2, int i, java.lang.String str3, java.lang.String str4, java.lang.String str5) {
             super(null);
             kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, "ssid");
@@ -283,7 +269,6 @@ public abstract class CarPlayStatus {
         }
     }
 
-    /* JADX INFO: compiled from: CarPlayController.kt */
     @kotlin.Metadata(d1 = {"\u0000$\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0000\bÆ\n\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0013\u0010\u0004\u001a\u00020\u00052\b\u0010\u0006\u001a\u0004\u0018\u00010\u0007HÖ\u0003J\t\u0010\b\u001a\u00020\tHÖ\u0001J\t\u0010\n\u001a\u00020\u000bHÖ\u0001¨\u0006\f"}, d2 = {"Lcom/shilapi/xcertplay/orchestration/CarPlayStatus$WaitingForPairedIphone;", "Lcom/shilapi/xcertplay/orchestration/CarPlayStatus;", "<init>", "()V", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "hashCode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "toString", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final /* data */ class WaitingForPairedIphone extends com.shilapi.xcertplay.orchestration.CarPlayStatus {
         public static final com.shilapi.xcertplay.orchestration.CarPlayStatus.WaitingForPairedIphone INSTANCE = new com.shilapi.xcertplay.orchestration.CarPlayStatus.WaitingForPairedIphone();
@@ -311,7 +296,6 @@ public abstract class CarPlayStatus {
         }
     }
 
-    /* JADX INFO: compiled from: CarPlayController.kt */
     @kotlin.Metadata(d1 = {"\u0000$\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0000\bÆ\n\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0013\u0010\u0004\u001a\u00020\u00052\b\u0010\u0006\u001a\u0004\u0018\u00010\u0007HÖ\u0003J\t\u0010\b\u001a\u00020\tHÖ\u0001J\t\u0010\n\u001a\u00020\u000bHÖ\u0001¨\u0006\f"}, d2 = {"Lcom/shilapi/xcertplay/orchestration/CarPlayStatus$ConnectingBluetooth;", "Lcom/shilapi/xcertplay/orchestration/CarPlayStatus;", "<init>", "()V", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "hashCode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "toString", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final /* data */ class ConnectingBluetooth extends com.shilapi.xcertplay.orchestration.CarPlayStatus {
         public static final com.shilapi.xcertplay.orchestration.CarPlayStatus.ConnectingBluetooth INSTANCE = new com.shilapi.xcertplay.orchestration.CarPlayStatus.ConnectingBluetooth();
@@ -339,7 +323,6 @@ public abstract class CarPlayStatus {
         }
     }
 
-    /* JADX INFO: compiled from: CarPlayController.kt */
     @kotlin.Metadata(d1 = {"\u0000$\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0000\bÆ\n\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0013\u0010\u0004\u001a\u00020\u00052\b\u0010\u0006\u001a\u0004\u0018\u00010\u0007HÖ\u0003J\t\u0010\b\u001a\u00020\tHÖ\u0001J\t\u0010\n\u001a\u00020\u000bHÖ\u0001¨\u0006\f"}, d2 = {"Lcom/shilapi/xcertplay/orchestration/CarPlayStatus$RunningWireless;", "Lcom/shilapi/xcertplay/orchestration/CarPlayStatus;", "<init>", "()V", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "hashCode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "toString", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final /* data */ class RunningWireless extends com.shilapi.xcertplay.orchestration.CarPlayStatus {
         public static final com.shilapi.xcertplay.orchestration.CarPlayStatus.RunningWireless INSTANCE = new com.shilapi.xcertplay.orchestration.CarPlayStatus.RunningWireless();
@@ -367,7 +350,6 @@ public abstract class CarPlayStatus {
         }
     }
 
-    /* JADX INFO: compiled from: CarPlayController.kt */
     @kotlin.Metadata(d1 = {"\u0000$\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0000\bÆ\n\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0013\u0010\u0004\u001a\u00020\u00052\b\u0010\u0006\u001a\u0004\u0018\u00010\u0007HÖ\u0003J\t\u0010\b\u001a\u00020\tHÖ\u0001J\t\u0010\n\u001a\u00020\u000bHÖ\u0001¨\u0006\f"}, d2 = {"Lcom/shilapi/xcertplay/orchestration/CarPlayStatus$WirelessActive;", "Lcom/shilapi/xcertplay/orchestration/CarPlayStatus;", "<init>", "()V", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "hashCode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "toString", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final /* data */ class WirelessActive extends com.shilapi.xcertplay.orchestration.CarPlayStatus {
         public static final com.shilapi.xcertplay.orchestration.CarPlayStatus.WirelessActive INSTANCE = new com.shilapi.xcertplay.orchestration.CarPlayStatus.WirelessActive();
@@ -395,7 +377,6 @@ public abstract class CarPlayStatus {
         }
     }
 
-    /* JADX INFO: compiled from: CarPlayController.kt */
     @kotlin.Metadata(d1 = {"\u0000$\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0000\bÆ\n\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0013\u0010\u0004\u001a\u00020\u00052\b\u0010\u0006\u001a\u0004\u0018\u00010\u0007HÖ\u0003J\t\u0010\b\u001a\u00020\tHÖ\u0001J\t\u0010\n\u001a\u00020\u000bHÖ\u0001¨\u0006\f"}, d2 = {"Lcom/shilapi/xcertplay/orchestration/CarPlayStatus$WirelessActiveFallback;", "Lcom/shilapi/xcertplay/orchestration/CarPlayStatus;", "<init>", "()V", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "hashCode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "toString", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final /* data */ class WirelessActiveFallback extends com.shilapi.xcertplay.orchestration.CarPlayStatus {
         public static final com.shilapi.xcertplay.orchestration.CarPlayStatus.WirelessActiveFallback INSTANCE = new com.shilapi.xcertplay.orchestration.CarPlayStatus.WirelessActiveFallback();
@@ -423,7 +404,6 @@ public abstract class CarPlayStatus {
         }
     }
 
-    /* JADX INFO: compiled from: CarPlayController.kt */
     @kotlin.Metadata(d1 = {"\u0000$\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0000\bÆ\n\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0013\u0010\u0004\u001a\u00020\u00052\b\u0010\u0006\u001a\u0004\u0018\u00010\u0007HÖ\u0003J\t\u0010\b\u001a\u00020\tHÖ\u0001J\t\u0010\n\u001a\u00020\u000bHÖ\u0001¨\u0006\f"}, d2 = {"Lcom/shilapi/xcertplay/orchestration/CarPlayStatus$DiscoveringIphone;", "Lcom/shilapi/xcertplay/orchestration/CarPlayStatus;", "<init>", "()V", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "hashCode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "toString", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final /* data */ class DiscoveringIphone extends com.shilapi.xcertplay.orchestration.CarPlayStatus {
         public static final com.shilapi.xcertplay.orchestration.CarPlayStatus.DiscoveringIphone INSTANCE = new com.shilapi.xcertplay.orchestration.CarPlayStatus.DiscoveringIphone();
@@ -451,7 +431,6 @@ public abstract class CarPlayStatus {
         }
     }
 
-    /* JADX INFO: compiled from: CarPlayController.kt */
     @kotlin.Metadata(d1 = {"\u0000$\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0000\bÆ\n\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0013\u0010\u0004\u001a\u00020\u00052\b\u0010\u0006\u001a\u0004\u0018\u00010\u0007HÖ\u0003J\t\u0010\b\u001a\u00020\tHÖ\u0001J\t\u0010\n\u001a\u00020\u000bHÖ\u0001¨\u0006\f"}, d2 = {"Lcom/shilapi/xcertplay/orchestration/CarPlayStatus$WaitingForIphone;", "Lcom/shilapi/xcertplay/orchestration/CarPlayStatus;", "<init>", "()V", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "hashCode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "toString", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final /* data */ class WaitingForIphone extends com.shilapi.xcertplay.orchestration.CarPlayStatus {
         public static final com.shilapi.xcertplay.orchestration.CarPlayStatus.WaitingForIphone INSTANCE = new com.shilapi.xcertplay.orchestration.CarPlayStatus.WaitingForIphone();
@@ -479,7 +458,6 @@ public abstract class CarPlayStatus {
         }
     }
 
-    /* JADX INFO: compiled from: CarPlayController.kt */
     @kotlin.Metadata(d1 = {"\u0000$\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0002\b\b\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0000\b\u0086\b\u0018\u00002\u00020\u0001B\u000f\u0012\u0006\u0010\u0002\u001a\u00020\u0003¢\u0006\u0004\b\u0004\u0010\u0005J\t\u0010\b\u001a\u00020\u0003HÆ\u0003J\u0013\u0010\t\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u0003HÆ\u0001J\u0013\u0010\n\u001a\u00020\u00032\b\u0010\u000b\u001a\u0004\u0018\u00010\fHÖ\u0003J\t\u0010\r\u001a\u00020\u000eHÖ\u0001J\t\u0010\u000f\u001a\u00020\u0010HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0006\u0010\u0007¨\u0006\u0011"}, d2 = {"Lcom/shilapi/xcertplay/orchestration/CarPlayStatus$IphoneNotListed;", "Lcom/shilapi/xcertplay/orchestration/CarPlayStatus;", "nonHubDeviceListed", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Z)V", "getNonHubDeviceListed", "()Z", "component1", "copy", "equals", "other", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "hashCode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "toString", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final /* data */ class IphoneNotListed extends com.shilapi.xcertplay.orchestration.CarPlayStatus {
         private final boolean nonHubDeviceListed;
@@ -491,7 +469,6 @@ public abstract class CarPlayStatus {
             return iphoneNotListed.copy(z);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final boolean getNonHubDeviceListed() {
             return this.nonHubDeviceListed;
         }
@@ -525,7 +502,6 @@ public abstract class CarPlayStatus {
         }
     }
 
-    /* JADX INFO: compiled from: CarPlayController.kt */
     @kotlin.Metadata(d1 = {"\u0000$\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0000\bÆ\n\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0013\u0010\u0004\u001a\u00020\u00052\b\u0010\u0006\u001a\u0004\u0018\u00010\u0007HÖ\u0003J\t\u0010\b\u001a\u00020\tHÖ\u0001J\t\u0010\n\u001a\u00020\u000bHÖ\u0001¨\u0006\f"}, d2 = {"Lcom/shilapi/xcertplay/orchestration/CarPlayStatus$RequestingIphonePermission;", "Lcom/shilapi/xcertplay/orchestration/CarPlayStatus;", "<init>", "()V", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "hashCode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "toString", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final /* data */ class RequestingIphonePermission extends com.shilapi.xcertplay.orchestration.CarPlayStatus {
         public static final com.shilapi.xcertplay.orchestration.CarPlayStatus.RequestingIphonePermission INSTANCE = new com.shilapi.xcertplay.orchestration.CarPlayStatus.RequestingIphonePermission();
@@ -553,7 +529,6 @@ public abstract class CarPlayStatus {
         }
     }
 
-    /* JADX INFO: compiled from: CarPlayController.kt */
     @kotlin.Metadata(d1 = {"\u0000$\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0000\bÆ\n\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0013\u0010\u0004\u001a\u00020\u00052\b\u0010\u0006\u001a\u0004\u0018\u00010\u0007HÖ\u0003J\t\u0010\b\u001a\u00020\tHÖ\u0001J\t\u0010\n\u001a\u00020\u000bHÖ\u0001¨\u0006\f"}, d2 = {"Lcom/shilapi/xcertplay/orchestration/CarPlayStatus$WaitingForReenumeration;", "Lcom/shilapi/xcertplay/orchestration/CarPlayStatus;", "<init>", "()V", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "hashCode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "toString", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final /* data */ class WaitingForReenumeration extends com.shilapi.xcertplay.orchestration.CarPlayStatus {
         public static final com.shilapi.xcertplay.orchestration.CarPlayStatus.WaitingForReenumeration INSTANCE = new com.shilapi.xcertplay.orchestration.CarPlayStatus.WaitingForReenumeration();
@@ -581,7 +556,6 @@ public abstract class CarPlayStatus {
         }
     }
 
-    /* JADX INFO: compiled from: CarPlayController.kt */
     @kotlin.Metadata(d1 = {"\u0000$\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0000\bÆ\n\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0013\u0010\u0004\u001a\u00020\u00052\b\u0010\u0006\u001a\u0004\u0018\u00010\u0007HÖ\u0003J\t\u0010\b\u001a\u00020\tHÖ\u0001J\t\u0010\n\u001a\u00020\u000bHÖ\u0001¨\u0006\f"}, d2 = {"Lcom/shilapi/xcertplay/orchestration/CarPlayStatus$SelectingConfiguration;", "Lcom/shilapi/xcertplay/orchestration/CarPlayStatus;", "<init>", "()V", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "hashCode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "toString", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final /* data */ class SelectingConfiguration extends com.shilapi.xcertplay.orchestration.CarPlayStatus {
         public static final com.shilapi.xcertplay.orchestration.CarPlayStatus.SelectingConfiguration INSTANCE = new com.shilapi.xcertplay.orchestration.CarPlayStatus.SelectingConfiguration();
@@ -609,7 +583,6 @@ public abstract class CarPlayStatus {
         }
     }
 
-    /* JADX INFO: compiled from: CarPlayController.kt */
     @kotlin.Metadata(d1 = {"\u0000$\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0000\bÆ\n\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0013\u0010\u0004\u001a\u00020\u00052\b\u0010\u0006\u001a\u0004\u0018\u00010\u0007HÖ\u0003J\t\u0010\b\u001a\u00020\tHÖ\u0001J\t\u0010\n\u001a\u00020\u000bHÖ\u0001¨\u0006\f"}, d2 = {"Lcom/shilapi/xcertplay/orchestration/CarPlayStatus$OpeningDataPaths;", "Lcom/shilapi/xcertplay/orchestration/CarPlayStatus;", "<init>", "()V", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "hashCode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "toString", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final /* data */ class OpeningDataPaths extends com.shilapi.xcertplay.orchestration.CarPlayStatus {
         public static final com.shilapi.xcertplay.orchestration.CarPlayStatus.OpeningDataPaths INSTANCE = new com.shilapi.xcertplay.orchestration.CarPlayStatus.OpeningDataPaths();
@@ -637,7 +610,6 @@ public abstract class CarPlayStatus {
         }
     }
 
-    /* JADX INFO: compiled from: CarPlayController.kt */
     @kotlin.Metadata(d1 = {"\u0000$\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0000\bÆ\n\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0013\u0010\u0004\u001a\u00020\u00052\b\u0010\u0006\u001a\u0004\u0018\u00010\u0007HÖ\u0003J\t\u0010\b\u001a\u00020\tHÖ\u0001J\t\u0010\n\u001a\u00020\u000bHÖ\u0001¨\u0006\f"}, d2 = {"Lcom/shilapi/xcertplay/orchestration/CarPlayStatus$Pairing;", "Lcom/shilapi/xcertplay/orchestration/CarPlayStatus;", "<init>", "()V", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "hashCode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "toString", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final /* data */ class Pairing extends com.shilapi.xcertplay.orchestration.CarPlayStatus {
         public static final com.shilapi.xcertplay.orchestration.CarPlayStatus.Pairing INSTANCE = new com.shilapi.xcertplay.orchestration.CarPlayStatus.Pairing();
@@ -665,7 +637,6 @@ public abstract class CarPlayStatus {
         }
     }
 
-    /* JADX INFO: compiled from: CarPlayController.kt */
     @kotlin.Metadata(d1 = {"\u0000$\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0000\bÆ\n\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0013\u0010\u0004\u001a\u00020\u00052\b\u0010\u0006\u001a\u0004\u0018\u00010\u0007HÖ\u0003J\t\u0010\b\u001a\u00020\tHÖ\u0001J\t\u0010\n\u001a\u00020\u000bHÖ\u0001¨\u0006\f"}, d2 = {"Lcom/shilapi/xcertplay/orchestration/CarPlayStatus$ConnectingControl;", "Lcom/shilapi/xcertplay/orchestration/CarPlayStatus;", "<init>", "()V", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "hashCode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "toString", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final /* data */ class ConnectingControl extends com.shilapi.xcertplay.orchestration.CarPlayStatus {
         public static final com.shilapi.xcertplay.orchestration.CarPlayStatus.ConnectingControl INSTANCE = new com.shilapi.xcertplay.orchestration.CarPlayStatus.ConnectingControl();
@@ -693,7 +664,6 @@ public abstract class CarPlayStatus {
         }
     }
 
-    /* JADX INFO: compiled from: CarPlayController.kt */
     @kotlin.Metadata(d1 = {"\u0000$\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0000\bÆ\n\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0013\u0010\u0004\u001a\u00020\u00052\b\u0010\u0006\u001a\u0004\u0018\u00010\u0007HÖ\u0003J\t\u0010\b\u001a\u00020\tHÖ\u0001J\t\u0010\n\u001a\u00020\u000bHÖ\u0001¨\u0006\f"}, d2 = {"Lcom/shilapi/xcertplay/orchestration/CarPlayStatus$AttachingNetwork;", "Lcom/shilapi/xcertplay/orchestration/CarPlayStatus;", "<init>", "()V", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "hashCode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "toString", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final /* data */ class AttachingNetwork extends com.shilapi.xcertplay.orchestration.CarPlayStatus {
         public static final com.shilapi.xcertplay.orchestration.CarPlayStatus.AttachingNetwork INSTANCE = new com.shilapi.xcertplay.orchestration.CarPlayStatus.AttachingNetwork();
@@ -721,7 +691,6 @@ public abstract class CarPlayStatus {
         }
     }
 
-    /* JADX INFO: compiled from: CarPlayController.kt */
     @kotlin.Metadata(d1 = {"\u0000$\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0000\bÆ\n\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0013\u0010\u0004\u001a\u00020\u00052\b\u0010\u0006\u001a\u0004\u0018\u00010\u0007HÖ\u0003J\t\u0010\b\u001a\u00020\tHÖ\u0001J\t\u0010\n\u001a\u00020\u000bHÖ\u0001¨\u0006\f"}, d2 = {"Lcom/shilapi/xcertplay/orchestration/CarPlayStatus$RunningControl;", "Lcom/shilapi/xcertplay/orchestration/CarPlayStatus;", "<init>", "()V", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "hashCode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "toString", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final /* data */ class RunningControl extends com.shilapi.xcertplay.orchestration.CarPlayStatus {
         public static final com.shilapi.xcertplay.orchestration.CarPlayStatus.RunningControl INSTANCE = new com.shilapi.xcertplay.orchestration.CarPlayStatus.RunningControl();
@@ -749,7 +718,6 @@ public abstract class CarPlayStatus {
         }
     }
 
-    /* JADX INFO: compiled from: CarPlayController.kt */
     @kotlin.Metadata(d1 = {"\u0000$\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0000\bÆ\n\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0013\u0010\u0004\u001a\u00020\u00052\b\u0010\u0006\u001a\u0004\u0018\u00010\u0007HÖ\u0003J\t\u0010\b\u001a\u00020\tHÖ\u0001J\t\u0010\n\u001a\u00020\u000bHÖ\u0001¨\u0006\f"}, d2 = {"Lcom/shilapi/xcertplay/orchestration/CarPlayStatus$ControlEnded;", "Lcom/shilapi/xcertplay/orchestration/CarPlayStatus;", "<init>", "()V", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "hashCode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "toString", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final /* data */ class ControlEnded extends com.shilapi.xcertplay.orchestration.CarPlayStatus {
         public static final com.shilapi.xcertplay.orchestration.CarPlayStatus.ControlEnded INSTANCE = new com.shilapi.xcertplay.orchestration.CarPlayStatus.ControlEnded();
@@ -777,7 +745,6 @@ public abstract class CarPlayStatus {
         }
     }
 
-    /* JADX INFO: compiled from: CarPlayController.kt */
     @kotlin.Metadata(d1 = {"\u00002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0011\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0002\b\u0002\b\u0086\b\u0018\u00002\u00020\u0001B1\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\b\b\u0002\u0010\u0004\u001a\u00020\u0005\u0012\n\b\u0002\u0010\u0006\u001a\u0004\u0018\u00010\u0007\u0012\n\b\u0002\u0010\b\u001a\u0004\u0018\u00010\t¢\u0006\u0004\b\n\u0010\u000bJ\t\u0010\u0014\u001a\u00020\u0003HÆ\u0003J\t\u0010\u0015\u001a\u00020\u0005HÆ\u0003J\u000b\u0010\u0016\u001a\u0004\u0018\u00010\u0007HÆ\u0003J\u000b\u0010\u0017\u001a\u0004\u0018\u00010\tHÆ\u0003J5\u0010\u0018\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u00052\n\b\u0002\u0010\u0006\u001a\u0004\u0018\u00010\u00072\n\b\u0002\u0010\b\u001a\u0004\u0018\u00010\tHÆ\u0001J\u0013\u0010\u0019\u001a\u00020\u00052\b\u0010\u001a\u001a\u0004\u0018\u00010\u001bHÖ\u0003J\t\u0010\u001c\u001a\u00020\u001dHÖ\u0001J\t\u0010\u001e\u001a\u00020\u0003HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\f\u0010\rR\u0011\u0010\u0004\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\u000e\u0010\u000fR\u0013\u0010\u0006\u001a\u0004\u0018\u00010\u0007¢\u0006\b\n\u0000\u001a\u0004\b\u0010\u0010\u0011R\u0013\u0010\b\u001a\u0004\u0018\u00010\t¢\u0006\b\n\u0000\u001a\u0004\b\u0012\u0010\u0013¨\u0006\u001f"}, d2 = {"Lcom/shilapi/xcertplay/orchestration/CarPlayStatus$Failed;", "Lcom/shilapi/xcertplay/orchestration/CarPlayStatus;", "message", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "wifiResetRequired", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "startupFailure", "Lcom/shilapi/xcertplay/network/WirelessStartupFailure;", "knownCause", "Lcom/shilapi/xcertplay/orchestration/ConnectionFailureCause;", "<init>", "(Ljava/lang/String;ZLcom/shilapi/xcertplay/network/WirelessStartupFailure;Lcom/shilapi/xcertplay/orchestration/ConnectionFailureCause;)V", "getMessage", "()Ljava/lang/String;", "getWifiResetRequired", "()Z", "getStartupFailure", "()Lcom/shilapi/xcertplay/network/WirelessStartupFailure;", "getKnownCause", "()Lcom/shilapi/xcertplay/orchestration/ConnectionFailureCause;", "component1", "component2", "component3", "component4", "copy", "equals", "other", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "hashCode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "toString", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final /* data */ class Failed extends com.shilapi.xcertplay.orchestration.CarPlayStatus {
         private final com.shilapi.xcertplay.orchestration.ConnectionFailureCause knownCause;
@@ -801,22 +768,18 @@ public abstract class CarPlayStatus {
             return failed.copy(str, z, wirelessStartupFailure, connectionFailureCause);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final java.lang.String getMessage() {
             return this.message;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final boolean getWifiResetRequired() {
             return this.wifiResetRequired;
         }
 
-        /* JADX INFO: renamed from: component3, reason: from getter */
         public final com.shilapi.xcertplay.network.WirelessStartupFailure getStartupFailure() {
             return this.startupFailure;
         }
 
-        /* JADX INFO: renamed from: component4, reason: from getter */
         public final com.shilapi.xcertplay.orchestration.ConnectionFailureCause getKnownCause() {
             return this.knownCause;
         }
@@ -861,7 +824,6 @@ public abstract class CarPlayStatus {
             return this.message;
         }
 
-        /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
         public Failed(java.lang.String str, boolean z, com.shilapi.xcertplay.network.WirelessStartupFailure wirelessStartupFailure, com.shilapi.xcertplay.orchestration.ConnectionFailureCause connectionFailureCause) {
             super(null);
             kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, "message");

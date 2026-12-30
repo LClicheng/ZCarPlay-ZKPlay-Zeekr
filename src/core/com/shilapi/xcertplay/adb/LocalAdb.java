@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.adb;
 
-/* JADX INFO: compiled from: LocalAdb.kt */
 @kotlin.Metadata(d1 = {"\u0000b\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\b\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0002\b\u0004\n\u0002\u0010\u0012\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0002\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0002\b\u0006\u0018\u0000 *2\u00020\u0001:\u0003()*B#\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\b\b\u0002\u0010\u0004\u001a\u00020\u0005\u0012\b\b\u0002\u0010\u0006\u001a\u00020\u0007¢\u0006\u0004\b\b\u0010\tJ\u000e\u0010\u0013\u001a\u00020\u00142\u0006\u0010\u0015\u001a\u00020\u0016J\u0010\u0010\u0017\u001a\u0004\u0018\u00010\u00052\u0006\u0010\u0018\u001a\u00020\u0005J\u0018\u0010\u0017\u001a\u0004\u0018\u00010\u00052\u0006\u0010\u0018\u001a\u00020\u00052\u0006\u0010\u0019\u001a\u00020\u0007J\"\u0010\u0017\u001a\u0004\u0018\u00010\u00052\u0006\u0010\u0018\u001a\u00020\u00052\u0006\u0010\u0019\u001a\u00020\u00072\b\u0010\u001a\u001a\u0004\u0018\u00010\u001bJ\u0010\u0010\u001c\u001a\u0004\u0018\u00010\u001d2\u0006\u0010\u0018\u001a\u00020\u0005J\b\u0010\u001e\u001a\u00020\u001fH\u0016J\u0006\u0010 \u001a\u00020\u001fJ\u0010\u0010!\u001a\u00020\u00142\u0006\u0010\u0015\u001a\u00020\u0016H\u0002J\b\u0010\"\u001a\u00020\u0014H\u0002J\u0010\u0010#\u001a\u00020\u001f2\u0006\u0010$\u001a\u00020%H\u0002J\b\u0010&\u001a\u00020%H\u0002J\b\u0010'\u001a\u00020\u001fH\u0002R\u000e\u0010\u0002\u001a\u00020\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0007X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\n\u001a\u0004\u0018\u00010\u000bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\f\u001a\u00020\rX\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\u000e\u001a\u0004\u0018\u00010\u000fX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u0010\u001a\u0004\u0018\u00010\u0011X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0012\u001a\u00020\u0007X\u0082\u000e¢\u0006\u0002\n\u0000¨\u0006+"}, d2 = {"Lcom/shilapi/xcertplay/adb/LocalAdb;", "Ljava/io/Closeable;", "key", "Ljava/security/KeyPair;", "host", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "port", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Ljava/security/KeyPair;Ljava/lang/String;I)V", "socket", "Ljava/net/Socket;", com.shilapi.xcertplay.network.WifiScanPauseSession.CANCELLED, "Ljava/util/concurrent/atomic/AtomicBoolean;", "input", "Ljava/io/InputStream;", "output", "Ljava/io/OutputStream;", "nextStreamId", "connect", "Lcom/shilapi/xcertplay/adb/LocalAdb$Access;", "mayAsk", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "shell", "command", "readTimeoutMillis", "stdin", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "openShell", "Lcom/shilapi/xcertplay/adb/LocalAdb$InteractiveShell;", "close", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "cancelPendingOperations", "handshake", "awaitApproval", "send", "packet", "Lcom/shilapi/xcertplay/adb/AdbPacket;", "receive", "closeQuietly", "Access", "InteractiveShell", "Companion", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class LocalAdb implements java.io.Closeable {
     public static final int APPROVAL_RECHECK_MS = 1000;
@@ -18,7 +17,6 @@ public final class LocalAdb implements java.io.Closeable {
     private final int port;
     private volatile java.net.Socket socket;
 
-    /* JADX INFO: compiled from: LocalAdb.kt */
     @kotlin.Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0010\u0010\n\u0002\b\u0007\b\u0086\u0081\u0002\u0018\u00002\b\u0012\u0004\u0012\u00020\u00000\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003j\u0002\b\u0004j\u0002\b\u0005j\u0002\b\u0006j\u0002\b\u0007¨\u0006\b"}, d2 = {"Lcom/shilapi/xcertplay/adb/LocalAdb$Access;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Ljava/lang/String;I)V", "READY", "NOT_APPROVED", "UNREACHABLE", "UNSUPPORTED", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public enum Access {
         READY,
@@ -48,43 +46,8 @@ public final class LocalAdb implements java.io.Closeable {
     }
 
     public final synchronized com.shilapi.xcertplay.adb.LocalAdb.Access connect(boolean mayAsk) {
-        com.shilapi.xcertplay.adb.LocalAdb.Access accessFpOpHandshake;
-        if (this.cancelled.get()) {
-            return com.shilapi.xcertplay.adb.LocalAdb.Access.UNREACHABLE;
-        }
-        java.net.Socket socket = this.socket;
-        if (socket != null && !socket.isClosed()) {
-            return com.shilapi.xcertplay.adb.LocalAdb.Access.READY;
-        }
-        try {
-            java.net.InetSocketAddress inetSocketAddress = new java.net.InetSocketAddress(this.host, this.port);
-            int i = (kotlin.jvm.internal.Intrinsics.areEqual(this.host, "127.0.0.1") || kotlin.jvm.internal.Intrinsics.areEqual(this.host, "::1") || kotlin.text.StringsKt.equals(this.host, "localhost", true)) ? 300 : 2000;
-            java.net.Socket socket2 = new java.net.Socket();
-            this.socket = socket2;
-            if (this.cancelled.get()) {
-                throw new java.io.IOException("ADB operation cancelled");
-            }
-            socket2.connect(inetSocketAddress, i);
-            socket2.setSoTimeout(READ_TIMEOUT_MS);
-            socket2.setTcpNoDelay(true);
-            this.socket = socket2;
-            this.input = new java.io.BufferedInputStream(socket2.getInputStream());
-            this.output = socket2.getOutputStream();
-            byte[] bytes = "host::\u0000".getBytes(kotlin.text.Charsets.UTF_8);
-            kotlin.jvm.internal.Intrinsics.checkNotNullExpressionValue(bytes, "getBytes(...)");
-            send(new com.shilapi.xcertplay.adb.AdbPacket(com.shilapi.xcertplay.adb.AdbPacket.CNXN, com.shilapi.xcertplay.adb.AdbPacket.VERSION, 262144, bytes));
-            accessFpOpHandshake = fpOpHandshake(mayAsk);
-            if (accessFpOpHandshake != com.shilapi.xcertplay.adb.LocalAdb.Access.READY) {
-                closeQuietly();
-            }
-            return accessFpOpHandshake;
-        } catch (java.net.SocketTimeoutException unused) {
-            closeQuietly();
-            accessFpOpHandshake = mayAsk ? com.shilapi.xcertplay.adb.LocalAdb.Access.NOT_APPROVED : com.shilapi.xcertplay.adb.LocalAdb.Access.UNREACHABLE;
-        } catch (java.io.IOException unused2) {
-            closeQuietly();
-            accessFpOpHandshake = com.shilapi.xcertplay.adb.LocalAdb.Access.UNREACHABLE;
-        }
+        // v1.0.10: 全局禁用本地 ADB 端口探测，直接返回 UNREACHABLE，不发起任何 Socket 连接。
+        return com.shilapi.xcertplay.adb.LocalAdb.Access.UNREACHABLE;
     }
 
     public final java.lang.String shell(java.lang.String command) {
@@ -189,7 +152,6 @@ public final class LocalAdb implements java.io.Closeable {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit openShell$lambda$4(com.shilapi.xcertplay.adb.LocalAdb localAdb, int i) throws java.net.SocketException {
         java.net.Socket socket = localAdb.socket;
         if (socket != null) {
@@ -198,7 +160,6 @@ public final class LocalAdb implements java.io.Closeable {
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: compiled from: LocalAdb.kt */
     @kotlin.Metadata(d1 = {"\u00006\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\b\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\u000e\n\u0002\b\u0005\u0018\u0000 \u00162\u00020\u0001:\u0001\u0016B]\b\u0000\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0003\u0012\u0012\u0010\u0005\u001a\u000e\u0012\u0004\u0012\u00020\u0007\u0012\u0004\u0012\u00020\b0\u0006\u0012\f\u0010\t\u001a\b\u0012\u0004\u0012\u00020\u00070\n\u0012\u0012\u0010\u000b\u001a\u000e\u0012\u0004\u0012\u00020\u0003\u0012\u0004\u0012\u00020\b0\u0006\u0012\f\u0010\f\u001a\b\u0012\u0004\u0012\u00020\b0\n¢\u0006\u0004\b\r\u0010\u000eJ\u001a\u0010\u0011\u001a\u0004\u0018\u00010\u00122\u0006\u0010\u0013\u001a\u00020\u00122\b\b\u0002\u0010\u0014\u001a\u00020\u0003J\b\u0010\u0015\u001a\u00020\bH\u0016R\u000e\u0010\u0002\u001a\u00020\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0004\u001a\u00020\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010\u0005\u001a\u000e\u0012\u0004\u0012\u00020\u0007\u0012\u0004\u0012\u00020\b0\u0006X\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\t\u001a\b\u0012\u0004\u0012\u00020\u00070\nX\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010\u000b\u001a\u000e\u0012\u0004\u0012\u00020\u0003\u0012\u0004\u0012\u00020\b0\u0006X\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\f\u001a\b\u0012\u0004\u0012\u00020\b0\nX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u000f\u001a\u00020\u0010X\u0082\u000e¢\u0006\u0002\n\u0000¨\u0006\u0017"}, d2 = {"Lcom/shilapi/xcertplay/adb/LocalAdb$InteractiveShell;", "Ljava/io/Closeable;", "local", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "remote", "sendPacket", "Lkotlin/Function1;", "Lcom/shilapi/xcertplay/adb/AdbPacket;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "readPacket", "Lkotlin/Function0;", "setTimeout", "closeConnection", "<init>", "(IILkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function0;)V", "closed", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "exchangeBounded", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "request", "timeoutMillis", "close", "Companion", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final class InteractiveShell implements java.io.Closeable {
         private static final com.shilapi.xcertplay.adb.LocalAdb.InteractiveShell.Companion Companion = new com.shilapi.xcertplay.adb.LocalAdb.InteractiveShell.Companion(null);
@@ -216,7 +177,6 @@ public final class LocalAdb implements java.io.Closeable {
         private final kotlin.jvm.functions.Function1<com.shilapi.xcertplay.adb.AdbPacket, kotlin.Unit> sendPacket;
         private final kotlin.jvm.functions.Function1<java.lang.Integer, kotlin.Unit> setTimeout;
 
-        /* JADX WARN: Multi-variable type inference failed */
         public InteractiveShell(int i, int i2, kotlin.jvm.functions.Function1<? super com.shilapi.xcertplay.adb.AdbPacket, kotlin.Unit> function1, kotlin.jvm.functions.Function0<com.shilapi.xcertplay.adb.AdbPacket> function0, kotlin.jvm.functions.Function1<? super java.lang.Integer, kotlin.Unit> function2, kotlin.jvm.functions.Function0<kotlin.Unit> function3) {
             kotlin.jvm.internal.Intrinsics.checkNotNullParameter(function1, "sendPacket");
             kotlin.jvm.internal.Intrinsics.checkNotNullParameter(function0, "readPacket");
@@ -230,7 +190,6 @@ public final class LocalAdb implements java.io.Closeable {
             this.closeConnection = function3;
         }
 
-        /* JADX INFO: compiled from: LocalAdb.kt */
         @kotlin.Metadata(d1 = {"\u0000\u0014\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0004\b\u0082\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003R\u0019\u0010\u0004\u001a\n \u0006*\u0004\u0018\u00010\u00050\u0005¢\u0006\b\n\u0000\u001a\u0004\b\u0007\u0010\b¨\u0006\t"}, d2 = {"Lcom/shilapi/xcertplay/adb/LocalAdb$InteractiveShell$Companion;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "deadlines", "Ljava/util/concurrent/ScheduledExecutorService;", "kotlin.jvm.PlatformType", "getDeadlines", "()Ljava/util/concurrent/ScheduledExecutorService;", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
         private static final class Companion {
             public /* synthetic */ Companion(kotlin.jvm.internal.DefaultConstructorMarker defaultConstructorMarker) {
@@ -245,7 +204,6 @@ public final class LocalAdb implements java.io.Closeable {
             }
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final java.lang.Thread deadlines$lambda$3(java.lang.Runnable runnable) {
             java.lang.Thread thread = new java.lang.Thread(runnable, "diplay-adb-stream-deadline");
             thread.setDaemon(true);
@@ -346,7 +304,6 @@ public final class LocalAdb implements java.io.Closeable {
             return null;
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final void exchangeBounded$lambda$0(com.shilapi.xcertplay.adb.LocalAdb.InteractiveShell interactiveShell) {
             interactiveShell.closed = true;
             interactiveShell.closeConnection.invoke();
@@ -485,7 +442,6 @@ public final class LocalAdb implements java.io.Closeable {
         return access2;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void send(com.shilapi.xcertplay.adb.AdbPacket packet) throws java.io.IOException {
         java.io.OutputStream outputStream = this.output;
         if (outputStream == null) {
@@ -495,7 +451,6 @@ public final class LocalAdb implements java.io.Closeable {
         outputStream.flush();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final com.shilapi.xcertplay.adb.AdbPacket receive() throws java.io.IOException {
         com.shilapi.xcertplay.adb.AdbPacket.Companion companion = com.shilapi.xcertplay.adb.AdbPacket.INSTANCE;
         java.io.InputStream inputStream = this.input;
@@ -505,7 +460,6 @@ public final class LocalAdb implements java.io.Closeable {
         throw new java.io.IOException("not connected");
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void closeQuietly() {
         kotlin.Unit unit;
         try {

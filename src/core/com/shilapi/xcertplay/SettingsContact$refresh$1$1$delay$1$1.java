@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay;
 
-/* JADX INFO: compiled from: SettingsContact.kt */
 @kotlin.Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
 final /* synthetic */ class SettingsContact$refresh$1$1$delay$1$1 extends kotlin.jvm.internal.FunctionReferenceImpl implements kotlin.jvm.functions.Function1<com.shilapi.xcertplay.ContactCard, kotlin.Unit> {
     SettingsContact$refresh$1$1$delay$1$1(java.lang.Object obj) {

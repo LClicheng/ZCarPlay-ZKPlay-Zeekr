@@ -1,10 +1,8 @@
 package com.shilapi.xcertplay.network;
 
-/* JADX INFO: compiled from: LwipNcmBridge.kt */
 @kotlin.Metadata(d1 = {"\u0000j\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0012\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u0003\n\u0002\u0010\u0002\n\u0002\b\b\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\t\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0010\b\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\f\n\u0002\u0010\u000e\n\u0002\b\u0005\b\u0000\u0018\u0000 82\u00020\u0001:\u00018B=\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\u0006\u0010\u0006\u001a\u00020\u0007\u0012\b\b\u0002\u0010\b\u001a\u00020\t\u0012\u0012\u0010\n\u001a\u000e\u0012\u0004\u0012\u00020\f\u0012\u0004\u0012\u00020\r0\u000b¢\u0006\u0004\b\u000e\u0010\u000fJ\u0006\u0010*\u001a\u00020\rJ\u0006\u0010-\u001a\u00020\rJ\b\u0010.\u001a\u00020\rH\u0016J\b\u0010/\u001a\u00020\rH\u0002J\b\u00100\u001a\u00020\rH\u0002J\u0010\u00101\u001a\u00020\r2\u0006\u00102\u001a\u00020\u001eH\u0002J\f\u00103\u001a\u000204*\u00020\u0005H\u0002J\f\u00105\u001a\u000204*\u00020\u0005H\u0002J\u0014\u00106\u001a\u00020$*\u00020\u00052\u0006\u00107\u001a\u00020$H\u0002R\u000e\u0010\u0002\u001a\u00020\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u0011\u0010\u0006\u001a\u00020\u0007¢\u0006\b\n\u0000\u001a\u0004\b\u0010\u0010\u0011R\u0014\u0010\b\u001a\u00020\tX\u0080\u0004¢\u0006\b\n\u0000\u001a\u0004\b\u0012\u0010\u0013R\u001a\u0010\n\u001a\u000e\u0012\u0004\u0012\u00020\f\u0012\u0004\u0012\u00020\r0\u000bX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0014\u001a\u00020\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0015\u001a\u00020\u0016X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0017\u001a\u00020\u0016X\u0082\u0004¢\u0006\u0002\n\u0000R\u001e\u0010\u001a\u001a\u00020\u00192\u0006\u0010\u0018\u001a\u00020\u0019@BX\u0080\u000e¢\u0006\b\n\u0000\u001a\u0004\b\u001b\u0010\u001cR\u0010\u0010\u001d\u001a\u0004\u0018\u00010\u001eX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u001f\u001a\u0004\u0018\u00010\u001eX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010 \u001a\u00020!X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\"\u001a\u00020!X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010#\u001a\u00020$X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010%\u001a\u00020$X\u0082\u000e¢\u0006\u0002\n\u0000R\u0011\u0010&\u001a\u00020'¢\u0006\b\n\u0000\u001a\u0004\b(\u0010)R\u0011\u0010+\u001a\u00020!8F¢\u0006\u0006\u001a\u0004\b+\u0010,¨\u00069"}, d2 = {"Lcom/shilapi/xcertplay/network/LwipNcmBridge;", "Ljava/io/Closeable;", "pipe", "Lcom/shilapi/xcertplay/network/EthernetFramePipe;", "hostMac", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "linkLocalAddress", "Ljava/net/Inet6Address;", "backend", "Lcom/shilapi/xcertplay/network/LwipBackend;", "onError", "Lkotlin/Function1;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Lcom/shilapi/xcertplay/network/EthernetFramePipe;[BLjava/net/Inet6Address;Lcom/shilapi/xcertplay/network/LwipBackend;Lkotlin/jvm/functions/Function1;)V", "getLinkLocalAddress", "()Ljava/net/Inet6Address;", "getBackend$shared", "()Lcom/shilapi/xcertplay/network/LwipBackend;", "mac", "running", "Ljava/util/concurrent/atomic/AtomicBoolean;", "closed", "value", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "handle", "getHandle$shared", "()J", "rxThread", "Ljava/lang/Thread;", "txThread", "loggedInbound", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "loggedOutbound", "inboundLogBudget", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "outboundLogBudget", "networkStack", "Lcom/shilapi/xcertplay/airplay/AirPlayNetworkStack;", "getNetworkStack", "()Lcom/shilapi/xcertplay/airplay/AirPlayNetworkStack;", "start", "isOpen", "()Z", "sendUnsolicitedNeighborAdvertisement", "close", "runNcmToLwip", "runLwipToNcm", "joinQuietly", "thread", "macString", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "ethernetSummary", "u16", "offset", "Companion", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class LwipNcmBridge implements java.io.Closeable {
 
-    /* JADX INFO: renamed from: Companion, reason: from kotlin metadata */
     public static final com.shilapi.xcertplay.network.LwipNcmBridge.Companion INSTANCE = new com.shilapi.xcertplay.network.LwipNcmBridge.Companion(null);
     public static final int ETHERNET_HEADER_BYTES = 14;
     private static final long JOIN_TIMEOUT_MILLIS = 2000;
@@ -29,7 +27,6 @@ public final class LwipNcmBridge implements java.io.Closeable {
     private java.lang.Thread rxThread;
     private java.lang.Thread txThread;
 
-    /* JADX WARN: Multi-variable type inference failed */
     public LwipNcmBridge(com.shilapi.xcertplay.network.EthernetFramePipe ethernetFramePipe, byte[] bArr, java.net.Inet6Address inet6Address, com.shilapi.xcertplay.network.LwipBackend lwipBackend, kotlin.jvm.functions.Function1<? super java.lang.Throwable, kotlin.Unit> function1) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(ethernetFramePipe, "pipe");
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(bArr, "hostMac");
@@ -56,7 +53,6 @@ public final class LwipNcmBridge implements java.io.Closeable {
         }
     }
 
-    /* JADX INFO: renamed from: fpFetchLinkNativeAddr, reason: from getter */
     public final java.net.Inet6Address getLinkLocalAddress() {
         return this.linkLocalAddress;
     }
@@ -65,12 +61,10 @@ public final class LwipNcmBridge implements java.io.Closeable {
         this(ethernetFramePipe, bArr, inet6Address, (i & 8) != 0 ? com.shilapi.xcertplay.network.LwipNcmNative.INSTANCE : lwipNcmNative, function1);
     }
 
-    /* JADX INFO: renamed from: getBackend$shared, reason: from getter */
     public final com.shilapi.xcertplay.network.LwipBackend getBackend() {
         return this.backend;
     }
 
-    /* JADX INFO: renamed from: getHandle$shared, reason: from getter */
     public final long getHandle() {
         return this.handle;
     }
@@ -195,7 +189,6 @@ public final class LwipNcmBridge implements java.io.Closeable {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void fpOpRunNcmToLwip() {
         try {
             kotlin.Result.Companion companion = kotlin.Result.Companion;
@@ -252,7 +245,6 @@ public final class LwipNcmBridge implements java.io.Closeable {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean runNcmToLwip$lambda$12(com.shilapi.xcertplay.network.LwipNcmBridge lwipNcmBridge, byte[] bArr, int[] iArr, int i) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(bArr, "block");
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(iArr, "offsets");
@@ -260,7 +252,6 @@ public final class LwipNcmBridge implements java.io.Closeable {
         return lwipNcmBridge.running.get() && j != 0 && com.shilapi.xcertplay.network.LwipNcmNative.INSTANCE.fpInBatch(j, bArr, iArr, i);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void fpOpRunLwipToNcm() {
         int iPollTxEthernet;
         try {
@@ -330,7 +321,6 @@ public final class LwipNcmBridge implements java.io.Closeable {
         }, 30, (java.lang.Object) null);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final java.lang.CharSequence macString$lambda$14(byte b) {
         java.lang.String str = java.lang.String.format("%02x", java.util.Arrays.copyOf(new java.lang.Object[]{java.lang.Integer.valueOf(b & 255)}, 1));
         kotlin.jvm.internal.Intrinsics.checkNotNullExpressionValue(str, "format(...)");
@@ -388,7 +378,6 @@ public final class LwipNcmBridge implements java.io.Closeable {
         return (bArr[i + 1] & 255) | ((bArr[i] & 255) << 8);
     }
 
-    /* JADX INFO: compiled from: LwipNcmBridge.kt */
     @kotlin.Metadata(d1 = {"\u00002\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\b\n\u0002\b\u0002\n\u0002\u0010\t\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\u0012\n\u0002\b\t\b\u0086\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u000e\u0010\u000e\u001a\u00020\u000f2\u0006\u0010\u0010\u001a\u00020\u0005J\u001d\u0010\u0011\u001a\u00020\u00122\u0006\u0010\u0013\u001a\u00020\u00122\u0006\u0010\u0014\u001a\u00020\u0012H\u0000¢\u0006\u0002\b\u0015J(\u0010\u0016\u001a\u00020\u00072\u0006\u0010\u0017\u001a\u00020\u00122\u0006\u0010\u0018\u001a\u00020\u00072\u0006\u0010\u0019\u001a\u00020\u00072\u0006\u0010\u001a\u001a\u00020\u0007H\u0002R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0007X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\u0007X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\t\u001a\u00020\nX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u000b\u001a\u00020\u0007X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\f\u001a\u00020\u0007X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\r\u001a\u00020\nX\u0082T¢\u0006\u0002\n\u0000¨\u0006\u001b"}, d2 = {"Lcom/shilapi/xcertplay/network/LwipNcmBridge$Companion;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "TAG", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "ETHERNET_HEADER_BYTES", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "MAX_ETHERNET_FRAME_BYTES", "READ_TIMEOUT_MILLIS", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "WRITE_TIMEOUT_MILLIS", "POLL_WAIT_MILLIS", "JOIN_TIMEOUT_MILLIS", "parseLinkLocalIpv6", "Ljava/net/Inet6Address;", "linkLocal", "buildUnsolicitedNeighborAdvertisement", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "hostMac", "ipv6LinkLocal", "buildUnsolicitedNeighborAdvertisement$shared", "icmpv6Checksum", "frame", "ipv6Offset", "icmpOffset", "icmpLength", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final class Companion {
         public /* synthetic */ Companion(kotlin.jvm.internal.DefaultConstructorMarker defaultConstructorMarker) {

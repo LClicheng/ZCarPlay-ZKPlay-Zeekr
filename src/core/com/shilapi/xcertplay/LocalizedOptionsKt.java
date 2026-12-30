@@ -1,10 +1,8 @@
 package com.shilapi.xcertplay;
 
-/* JADX INFO: compiled from: LocalizedOptions.kt */
 @kotlin.Metadata(d1 = {"\u0000,\n\u0000\n\u0002\u0010\u000e\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010 \n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\b\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\u001a\u0014\u0010\u0000\u001a\u00020\u0001*\u00020\u00022\u0006\u0010\u0003\u001a\u00020\u0004H\u0000\u001a\u001e\u0010\u0005\u001a\b\u0012\u0004\u0012\u00020\u00070\u00062\u0006\u0010\u0003\u001a\u00020\u00042\u0006\u0010\b\u001a\u00020\tH\u0000\u001a\u0014\u0010\u0000\u001a\u00020\u0001*\u00020\n2\u0006\u0010\u0003\u001a\u00020\u0004H\u0000\u001a\f\u0010\u000b\u001a\u00020\t*\u00020\fH\u0000¨\u0006\r"}, d2 = {"localizedLabel", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Lcom/shilapi/xcertplay/airplay/CarPlaySize;", "context", "Landroid/content/Context;", "carPlaySizeChoices", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Lcom/shilapi/xcertplay/CarPlaySizeChoice;", "savedMillimeters", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Lcom/shilapi/xcertplay/transport/EvChargingConnectors;", "messageResource", "Lcom/shilapi/xcertplay/orchestration/ManualHotspotValidation$Error;", "common"}, k = 2, mv = {2, 2, 0}, xi = 48)
 public final class LocalizedOptionsKt {
 
-    /* JADX INFO: compiled from: LocalizedOptions.kt */
     @kotlin.Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
     public static final /* synthetic */ class WhenMappings {
         public static final /* synthetic */ int[] $EnumSwitchMapping$0;
@@ -61,7 +59,6 @@ public final class LocalizedOptionsKt {
         }
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     public static final java.lang.String fpLocalizedCaption(com.shilapi.xcertplay.airplay.CarPlaySize carPlaySize, android.content.Context context) throws kotlin.NoWhenBranchMatchedException {
         int i;
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(carPlaySize, "<this>");
@@ -117,7 +114,6 @@ public final class LocalizedOptionsKt {
         return kotlin.collections.CollectionsKt.plus(arrayList2, carPlaySizeChoiceCarPlaySizeChoices$named);
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     public static final java.lang.String fpLocalizedCaptionCore(com.shilapi.xcertplay.transport.EvChargingConnectors evChargingConnectors, android.content.Context context) throws kotlin.NoWhenBranchMatchedException {
         int i;
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(evChargingConnectors, "<this>");
@@ -138,7 +134,6 @@ public final class LocalizedOptionsKt {
         return string;
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     public static final int fpPacketResource(com.shilapi.xcertplay.orchestration.ManualHotspotValidation.Error error) throws kotlin.NoWhenBranchMatchedException {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(error, "<this>");
         int i = com.shilapi.xcertplay.LocalizedOptionsKt.WhenMappings.$EnumSwitchMapping$2[error.ordinal()];

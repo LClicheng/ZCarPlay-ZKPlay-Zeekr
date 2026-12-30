@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.airplay;
 
-/* JADX INFO: compiled from: BplistCodec.kt */
 @kotlin.Metadata(d1 = {"\u0000X\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\u0012\n\u0002\b\u0006\n\u0002\u0010\u0016\n\u0000\n\u0002\u0010\b\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\u000e\n\u0002\b\u0002\n\u0002\u0010\t\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0010\u0015\n\u0002\b\u0003\n\u0002\u0010\u0002\n\u0002\b\u0006\n\u0002\u0010\u0006\n\u0002\b\f\bÆ\u0002\u0018\u00002\u00020\u0001:\u00043456B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0010\u0010\u0006\u001a\u0004\u0018\u00010\u00012\u0006\u0010\u0007\u001a\u00020\u0005J\u0010\u0010\b\u001a\u00020\u00052\b\u0010\t\u001a\u0004\u0018\u00010\u0001J:\u0010\n\u001a\u0004\u0018\u00010\u00012\u0006\u0010\u0007\u001a\u00020\u00052\u0006\u0010\u000b\u001a\u00020\f2\u0006\u0010\r\u001a\u00020\u000e2\u0006\u0010\u000f\u001a\u00020\u000e2\u0006\u0010\u0010\u001a\u00020\u000e2\u0006\u0010\u0011\u001a\u00020\u0012H\u0002J\u0010\u0010\u0013\u001a\u00020\u00052\u0006\u0010\u0014\u001a\u00020\u0015H\u0002J\u0010\u0010\u0016\u001a\u00020\u00052\u0006\u0010\u0017\u001a\u00020\u0018H\u0002J\u0010\u0010\u0019\u001a\u00020\u00052\u0006\u0010\u0017\u001a\u00020\u001aH\u0002J\u0018\u0010\u001b\u001a\u00020\u00052\u0006\u0010\u001c\u001a\u00020\u000e2\u0006\u0010\u001d\u001a\u00020\u000eH\u0002J\u0018\u0010\u001e\u001a\u00020\u00052\u0006\u0010\u001f\u001a\u00020 2\u0006\u0010\r\u001a\u00020\u000eH\u0002J\u0018\u0010!\u001a\u00020\u00052\u0006\u0010\u0014\u001a\u00020\u00182\u0006\u0010\"\u001a\u00020\u000eH\u0002J(\u0010#\u001a\u00020$2\u0006\u0010%\u001a\u00020\u00052\u0006\u0010&\u001a\u00020\u000e2\u0006\u0010\u0014\u001a\u00020\u00182\u0006\u0010\"\u001a\u00020\u000eH\u0002J \u0010'\u001a\u00020\u000e2\u0006\u0010\u0007\u001a\u00020\u00052\u0006\u0010&\u001a\u00020\u00182\u0006\u0010\"\u001a\u00020\u000eH\u0002J\u0018\u0010(\u001a\u00020$2\u0006\u0010\u0011\u001a\u00020\u00122\u0006\u0010\"\u001a\u00020\u0018H\u0002J \u0010)\u001a\u00020\u00182\u0006\u0010\u0007\u001a\u00020\u00052\u0006\u0010&\u001a\u00020\u00182\u0006\u0010\"\u001a\u00020\u000eH\u0002R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010*\u001a\u00020+X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010,\u001a\u00020\u000eX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010-\u001a\u00020\u0018X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010.\u001a\u00020\u0018X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010/\u001a\u00020\u0018X\u0082T¢\u0006\u0002\n\u0000R\u000e\u00100\u001a\u00020\u0018X\u0082T¢\u0006\u0002\n\u0000R\u000e\u00101\u001a\u00020\u0018X\u0082T¢\u0006\u0002\n\u0000R\u000e\u00102\u001a\u00020\u000eX\u0082T¢\u0006\u0002\n\u0000¨\u00067"}, d2 = {"Lcom/shilapi/xcertplay/airplay/BplistCodec;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "magic", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "decode", "bytes", "encode", "root", "readObject", "offsets", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "refSize", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "index", "depth", "limits", "Lcom/shilapi/xcertplay/airplay/BplistCodec$Limits;", "encodeString", "value", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "encodeInt", "number", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "encodeUnsignedInt", "Ljava/math/BigInteger;", "marker", "type", "count", "refBytes", "refs", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "bigEndian", "size", "writeBigEndian", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "target", "offset", "readReference", "charge", "readBigEndianLong", "APPLE_EPOCH_SECONDS", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "MAX_DEPTH", "WORK_PER_BYTE", "WORK_BASE", "MAX_READS", "MAX_PAYLOAD_BYTES", "SMALL_PAYLOAD_BYTES", "INITIAL_CAPACITY", "Limits", "Node", "Leaf", "Container", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class BplistCodec {
     private static final double APPLE_EPOCH_SECONDS = 9.783072E8d;
@@ -69,7 +68,6 @@ public final class BplistCodec {
         return readObject(bytes, jArr, i3, (int) jFpScanBigEndianLong2, 0, new com.shilapi.xcertplay.airplay.BplistCodec.Limits(java.lang.Math.min(length3, MAX_READS), java.lang.Math.min(length3, 4194304L)));
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     public final byte[] encode(java.lang.Object root) throws kotlin.NoWhenBranchMatchedException {
         int i;
         byte[] bArrPlus;
@@ -202,7 +200,6 @@ public final class BplistCodec {
         throw new java.lang.IllegalArgumentException("bplist: unsupported value " + obj);
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
     private final java.lang.Object readObject(byte[] bytes, long[] offsets, int refSize, int index, int depth, com.shilapi.xcertplay.airplay.BplistCodec.Limits limits) {
         java.lang.Boolean bool;
         java.io.Serializable serializableValueOf;
@@ -482,7 +479,6 @@ public final class BplistCodec {
         return j2;
     }
 
-    /* JADX INFO: compiled from: BplistCodec.kt */
     @kotlin.Metadata(d1 = {"\u0000\u0012\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\t\n\u0002\b\n\b\u0002\u0018\u00002\u00020\u0001B\u0017\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0003¢\u0006\u0004\b\u0005\u0010\u0006R\u001a\u0010\u0002\u001a\u00020\u0003X\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b\u0007\u0010\b\"\u0004\b\t\u0010\nR\u001a\u0010\u0004\u001a\u00020\u0003X\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b\u000b\u0010\b\"\u0004\b\f\u0010\n¨\u0006\r"}, d2 = {"Lcom/shilapi/xcertplay/airplay/BplistCodec$Limits;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "reads", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "payload", "<init>", "(JJ)V", "getReads", "()J", "setReads", "(J)V", "getPayload", "setPayload", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static final class Limits {
         private long payload;
@@ -497,7 +493,6 @@ public final class BplistCodec {
             this.reads = j;
         }
 
-        /* JADX INFO: renamed from: fpFetchReads, reason: from getter */
         public final long getReads() {
             return this.reads;
         }
@@ -511,7 +506,6 @@ public final class BplistCodec {
         }
     }
 
-    /* JADX INFO: compiled from: BplistCodec.kt */
     @kotlin.Metadata(d1 = {"\u0000\u0016\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\b2\u0018\u00002\u00020\u0001B\t\b\u0004¢\u0006\u0004\b\u0002\u0010\u0003\u0082\u0001\u0002\u0004\u0005¨\u0006\u0006"}, d2 = {"Lcom/shilapi/xcertplay/airplay/BplistCodec$Node;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "Lcom/shilapi/xcertplay/airplay/BplistCodec$Container;", "Lcom/shilapi/xcertplay/airplay/BplistCodec$Leaf;", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static abstract class Node {
         public /* synthetic */ Node(kotlin.jvm.internal.DefaultConstructorMarker defaultConstructorMarker) {
@@ -522,12 +516,10 @@ public final class BplistCodec {
         }
     }
 
-    /* JADX INFO: compiled from: BplistCodec.kt */
     @kotlin.Metadata(d1 = {"\u0000\u0012\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0012\n\u0002\b\u0005\b\u0002\u0018\u00002\u00020\u0001B\u000f\u0012\u0006\u0010\u0002\u001a\u00020\u0003¢\u0006\u0004\b\u0004\u0010\u0005R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0006\u0010\u0007¨\u0006\b"}, d2 = {"Lcom/shilapi/xcertplay/airplay/BplistCodec$Leaf;", "Lcom/shilapi/xcertplay/airplay/BplistCodec$Node;", "body", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "([B)V", "getBody", "()[B", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static final class Leaf extends com.shilapi.xcertplay.airplay.BplistCodec.Node {
         private final byte[] body;
 
-        /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
         public Leaf(byte[] bArr) {
             super(null);
             kotlin.jvm.internal.Intrinsics.checkNotNullParameter(bArr, "body");
@@ -539,13 +531,11 @@ public final class BplistCodec {
         }
     }
 
-    /* JADX INFO: compiled from: BplistCodec.kt */
     @kotlin.Metadata(d1 = {"\u0000\u0018\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0012\n\u0000\n\u0002\u0010\u0015\n\u0002\b\u0007\b\u0002\u0018\u00002\u00020\u0001B\u0017\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005¢\u0006\u0004\b\u0006\u0010\u0007R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\b\u0010\tR\u0011\u0010\u0004\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\n\u0010\u000b¨\u0006\f"}, d2 = {"Lcom/shilapi/xcertplay/airplay/BplistCodec$Container;", "Lcom/shilapi/xcertplay/airplay/BplistCodec$Node;", "head", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "refs", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "([B[I)V", "getHead", "()[B", "getRefs", "()[I", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static final class Container extends com.shilapi.xcertplay.airplay.BplistCodec.Node {
         private final byte[] head;
         private final int[] refs;
 
-        /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
         public Container(byte[] bArr, int[] iArr) {
             super(null);
             kotlin.jvm.internal.Intrinsics.checkNotNullParameter(bArr, "head");
@@ -554,7 +544,6 @@ public final class BplistCodec {
             this.refs = iArr;
         }
 
-        /* JADX INFO: renamed from: fpFetchRefs, reason: from getter */
         public final int[] getRefs() {
             return this.refs;
         }

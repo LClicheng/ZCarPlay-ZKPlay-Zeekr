@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.network;
 
-/* JADX INFO: compiled from: P2pConfigurationMemory.kt */
 @kotlin.Metadata(d1 = {"\u00004\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\b\n\u0002\b\u0006\b\u0000\u0018\u00002\u00020\u0001:\u0001\u0015B\u000f\u0012\u0006\u0010\u0002\u001a\u00020\u0003¢\u0006\u0004\b\u0004\u0010\u0005J\b\u0010\t\u001a\u0004\u0018\u00010\nJ%\u0010\u000b\u001a\u00020\f2\u0006\u0010\r\u001a\u00020\u000e2\u0006\u0010\u000f\u001a\u00020\u00102\b\u0010\u0011\u001a\u0004\u0018\u00010\u0010¢\u0006\u0002\u0010\u0012J\u000e\u0010\u0013\u001a\u00020\f2\u0006\u0010\u0014\u001a\u00020\nR\u0016\u0010\u0006\u001a\n \b*\u0004\u0018\u00010\u00070\u0007X\u0082\u0004¢\u0006\u0002\n\u0000¨\u0006\u0016"}, d2 = {"Lcom/shilapi/xcertplay/network/P2pConfigurationMemory;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "context", "Landroid/content/Context;", "<init>", "(Landroid/content/Context;)V", "prefs", "Landroid/content/SharedPreferences;", "kotlin.jvm.PlatformType", "read", "Lcom/shilapi/xcertplay/network/P2pConfigurationMemory$Record;", "remember", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "request", "Lcom/shilapi/xcertplay/network/P2pCreationRequest;", "actualMHz", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "stationMHz", "(Lcom/shilapi/xcertplay/network/P2pCreationRequest;ILjava/lang/Integer;)Z", "forget", "record", "Record", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class P2pConfigurationMemory {
     private final android.content.SharedPreferences prefs;
@@ -10,7 +9,6 @@ public final class P2pConfigurationMemory {
         this.prefs = context.getSharedPreferences("carplay_wifi_p2p_success", 0);
     }
 
-    /* JADX INFO: compiled from: P2pConfigurationMemory.kt */
     @kotlin.Metadata(d1 = {"\u0000&\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\b\n\u0002\b\u000f\n\u0002\u0010\u000b\n\u0002\b\u0004\b\u0086\b\u0018\u00002\u00020\u0001B!\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\b\u0010\u0006\u001a\u0004\u0018\u00010\u0007¢\u0006\u0004\b\b\u0010\tJ\t\u0010\u0011\u001a\u00020\u0003HÆ\u0003J\t\u0010\u0012\u001a\u00020\u0005HÆ\u0003J\u0010\u0010\u0013\u001a\u0004\u0018\u00010\u0007HÆ\u0003¢\u0006\u0002\u0010\u000fJ.\u0010\u0014\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u00052\n\b\u0002\u0010\u0006\u001a\u0004\u0018\u00010\u0007HÆ\u0001¢\u0006\u0002\u0010\u0015J\u0013\u0010\u0016\u001a\u00020\u00172\b\u0010\u0018\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010\u0019\u001a\u00020\u0007HÖ\u0001J\t\u0010\u001a\u001a\u00020\u0003HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\n\u0010\u000bR\u0011\u0010\u0004\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\f\u0010\rR\u0015\u0010\u0006\u001a\u0004\u0018\u00010\u0007¢\u0006\n\n\u0002\u0010\u0010\u001a\u0004\b\u000e\u0010\u000f¨\u0006\u001b"}, d2 = {"Lcom/shilapi/xcertplay/network/P2pConfigurationMemory$Record;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "encoded", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "request", "Lcom/shilapi/xcertplay/network/P2pCreationRequest;", "stationMHz", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Ljava/lang/String;Lcom/shilapi/xcertplay/network/P2pCreationRequest;Ljava/lang/Integer;)V", "getEncoded", "()Ljava/lang/String;", "getRequest", "()Lcom/shilapi/xcertplay/network/P2pCreationRequest;", "getStationMHz", "()Ljava/lang/Integer;", "Ljava/lang/Integer;", "component1", "component2", "component3", "copy", "(Ljava/lang/String;Lcom/shilapi/xcertplay/network/P2pCreationRequest;Ljava/lang/Integer;)Lcom/shilapi/xcertplay/network/P2pConfigurationMemory$Record;", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", "hashCode", "toString", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final /* data */ class Record {
         private final java.lang.String encoded;
@@ -30,17 +28,14 @@ public final class P2pConfigurationMemory {
             return record.copy(str, p2pCreationRequest, num);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final java.lang.String getEncoded() {
             return this.encoded;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final com.shilapi.xcertplay.network.P2pCreationRequest getRequest() {
             return this.request;
         }
 
-        /* JADX INFO: renamed from: component3, reason: from getter */
         public final java.lang.Integer getStationMHz() {
             return this.stationMHz;
         }

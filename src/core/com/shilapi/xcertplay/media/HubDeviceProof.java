@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.media;
 
-/* JADX INFO: compiled from: HubDeviceProof.kt */
 @kotlin.Metadata(d1 = {"\u0000l\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\b\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0006\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0010\u0012\n\u0002\b\n\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\b\u0010\bÀ\u0002\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0010\u0010\u001f\u001a\u00020\u00052\u0006\u0010 \u001a\u00020\u0017H\u0002J\u000e\u0010!\u001a\u00020\"2\u0006\u0010#\u001a\u00020$J\u0015\u0010%\u001a\u00020&2\u0006\u0010'\u001a\u00020\u0005H\u0000¢\u0006\u0002\b(J\u001e\u0010)\u001a\u00020*2\u0006\u0010+\u001a\u00020,2\u0006\u0010#\u001a\u00020$2\u0006\u0010-\u001a\u00020\u0017J7\u0010.\u001a\u00020\u00172\u0006\u0010+\u001a\u00020,2\u0006\u0010#\u001a\u00020$2\u0018\u0010/\u001a\u0014\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u001700H\u0000¢\u0006\u0002\b1J\u000e\u00103\u001a\u00020\u00052\u0006\u00104\u001a\u000205J\u0006\u00106\u001a\u00020\u0005J\u0010\u00108\u001a\u00020\u00052\u0006\u00104\u001a\u000205H\u0002J\u0010\u0010;\u001a\u00020&2\u0006\u0010'\u001a\u00020\u0005H\u0002J\u0010\u0010<\u001a\u0004\u0018\u00010\u00052\u0006\u00104\u001a\u000205J\u001e\u0010=\u001a\u00020&2\u0006\u00104\u001a\u0002052\u0006\u0010>\u001a\u00020\u00052\u0006\u0010'\u001a\u00020\u0005J \u0010?\u001a\u00020&2\u0006\u00104\u001a\u0002052\u0006\u0010>\u001a\u00020\u00052\u0006\u0010'\u001a\u00020\u0005H\u0002J \u0010@\u001a\u00020&2\u0006\u00104\u001a\u0002052\u0006\u0010>\u001a\u00020\u00052\u0006\u0010'\u001a\u00020\u0005H\u0002J \u0010A\u001a\u00020*2\u0006\u00104\u001a\u0002052\u0006\u0010>\u001a\u00020\u00052\u0006\u0010B\u001a\u00020&H\u0002J\u0018\u0010C\u001a\u0004\u0018\u00010&2\u0006\u00104\u001a\u0002052\u0006\u0010>\u001a\u00020\u0005J\u0016\u0010D\u001a\u00020*2\u0006\u00104\u001a\u0002052\u0006\u0010B\u001a\u00020&J\u0016\u0010E\u001a\u00020*2\u0006\u00104\u001a\u0002052\u0006\u0010F\u001a\u00020&J \u0010G\u001a\u0004\u0018\u00010&2\u0006\u00104\u001a\u0002052\u0006\u0010>\u001a\u00020\u00052\u0006\u0010H\u001a\u00020\u0005J\u0016\u0010I\u001a\u00020\"2\u0006\u00104\u001a\u0002052\u0006\u0010>\u001a\u00020\u0005R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0007X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\t\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R#\u0010\n\u001a\n \f*\u0004\u0018\u00010\u000b0\u000b8BX\u0082\u0084\u0002¢\u0006\f\n\u0004\b\u000f\u0010\u0010\u001a\u0004\b\r\u0010\u000eR\u001b\u0010\u0011\u001a\u00020\u00128BX\u0082\u0084\u0002¢\u0006\f\n\u0004\b\u0015\u0010\u0010\u001a\u0004\b\u0013\u0010\u0014R#\u0010\u0016\u001a\n \f*\u0004\u0018\u00010\u00170\u00178BX\u0082\u0084\u0002¢\u0006\f\n\u0004\b\u001a\u0010\u0010\u001a\u0004\b\u0018\u0010\u0019R\u001b\u0010\u001b\u001a\u00020\u00058BX\u0082\u0084\u0002¢\u0006\f\n\u0004\b\u001e\u0010\u0010\u001a\u0004\b\u001c\u0010\u001dR\u0010\u00102\u001a\u0004\u0018\u00010\u0005X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u00107\u001a\u0004\u0018\u00010\u0005X\u0082\u000e¢\u0006\u0002\n\u0000R\u001a\u00109\u001a\u000e\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020&0:X\u0082\u0004¢\u0006\u0002\n\u0000¨\u0006J"}, d2 = {"Lcom/shilapi/xcertplay/media/HubDeviceProof;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "alias", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "flags", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "ledger", "serverKey", "signingKey", "Ljava/security/PublicKey;", "kotlin.jvm.PlatformType", "getSigningKey", "()Ljava/security/PublicKey;", "signingKey$delegate", "Lkotlin/Lazy;", "localKey", "Ljava/security/KeyStore$PrivateKeyEntry;", "getLocalKey", "()Ljava/security/KeyStore$PrivateKeyEntry;", "localKey$delegate", "publicBytes", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "getPublicBytes", "()[B", "publicBytes$delegate", "keyId", "getKeyId", "()Ljava/lang/String;", "keyId$delegate", "digest", "bytes", "official", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "uri", "Ljava/net/URI;", "vehicleKey", "Lorg/json/JSONObject;", "token", "vehicleKey$shared", "authenticate", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "conn", "Ljava/net/HttpURLConnection;", "body", "authenticatedBody", "make", "Lkotlin/Function2;", "authenticatedBody$shared", "reportedModel", "vehicleModel", "app", "Landroid/content/Context;", "cpu", "currentDevice", "device", "verified", "Landroid/util/LruCache;", "claims", "previousSignedDevice", "checkedTrial", "id", "checked", "checkedOfflineUpdate", "rememberOfflineUpdate", "obj", "offlineUpdateGrant", "acceptTicket", "rememberRelease", "item", "verifiedGrant", "sha", "permits", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class HubDeviceProof {
     private static final java.lang.String alias = "zcplay_hub_device_v1";
@@ -11,28 +10,24 @@ public final class HubDeviceProof {
     private static final java.lang.String serverKey = "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEp6GjdzgpFzBFDiFZu01XGmPSAnhvBOtNy0tmXGk4ZYpCocHLX1zQ7ANZRiCKyfwrBqj+ExxncSJG3qHeBNg17Q==";
     public static final com.shilapi.xcertplay.media.HubDeviceProof INSTANCE = new com.shilapi.xcertplay.media.HubDeviceProof();
 
-    /* JADX INFO: renamed from: signingKey$delegate, reason: from kotlin metadata */
     private static final kotlin.Lazy signingKey = kotlin.LazyKt.lazy(new kotlin.jvm.functions.Function0() { // from class: com.shilapi.xcertplay.media.HubDeviceProof$$ExternalSyntheticLambda5
         public final java.lang.Object invoke() {
             return com.shilapi.xcertplay.media.HubDeviceProof.signingKey_delegate$lambda$0();
         }
     });
 
-    /* JADX INFO: renamed from: localKey$delegate, reason: from kotlin metadata */
     private static final kotlin.Lazy localKey = kotlin.LazyKt.lazy(new kotlin.jvm.functions.Function0() { // from class: com.shilapi.xcertplay.media.HubDeviceProof$$ExternalSyntheticLambda6
         public final java.lang.Object invoke() {
             return com.shilapi.xcertplay.media.HubDeviceProof.localKey_delegate$lambda$3();
         }
     });
 
-    /* JADX INFO: renamed from: publicBytes$delegate, reason: from kotlin metadata */
     private static final kotlin.Lazy publicBytes = kotlin.LazyKt.lazy(new kotlin.jvm.functions.Function0() { // from class: com.shilapi.xcertplay.media.HubDeviceProof$$ExternalSyntheticLambda7
         public final java.lang.Object invoke() {
             return com.shilapi.xcertplay.media.HubDeviceProof.publicBytes_delegate$lambda$4();
         }
     });
 
-    /* JADX INFO: renamed from: keyId$delegate, reason: from kotlin metadata */
     private static final kotlin.Lazy keyId = kotlin.LazyKt.lazy(new kotlin.jvm.functions.Function0() { // from class: com.shilapi.xcertplay.media.HubDeviceProof$$ExternalSyntheticLambda8
         public final java.lang.Object invoke() {
             return com.shilapi.xcertplay.media.HubDeviceProof.keyId_delegate$lambda$5();
@@ -40,7 +35,6 @@ public final class HubDeviceProof {
     });
     private static final android.util.LruCache<java.lang.String, org.json.JSONObject> verified = new android.util.LruCache<>(32);
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final byte[] authenticate$lambda$7(byte[] bArr, java.lang.String str, java.lang.String str2) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, "<unused var>");
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str2, "<unused var>");
@@ -54,7 +48,6 @@ public final class HubDeviceProof {
         return (java.security.PublicKey) signingKey.getValue();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final java.security.PublicKey signingKey_delegate$lambda$0() {
         return java.security.KeyFactory.getInstance("EC").generatePublic(new java.security.spec.X509EncodedKeySpec(android.util.Base64.decode(serverKey, 0)));
     }
@@ -63,7 +56,6 @@ public final class HubDeviceProof {
         return (java.security.KeyStore.PrivateKeyEntry) localKey.getValue();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final java.security.KeyStore.PrivateKeyEntry localKey_delegate$lambda$3() throws java.security.NoSuchAlgorithmException, java.io.IOException, java.security.KeyStoreException, java.security.cert.CertificateException, java.security.NoSuchProviderException, java.security.InvalidAlgorithmParameterException, java.security.UnrecoverableEntryException {
         java.security.KeyStore keyStore = java.security.KeyStore.getInstance("AndroidKeyStore");
         keyStore.load(null);
@@ -81,7 +73,6 @@ public final class HubDeviceProof {
         return (byte[]) publicBytes.getValue();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final byte[] publicBytes_delegate$lambda$4() {
         return INSTANCE.fpFetchNativeTok().getCertificate().getPublicKey().getEncoded();
     }
@@ -90,7 +81,6 @@ public final class HubDeviceProof {
         return (java.lang.String) keyId.getValue();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final java.lang.String keyId_delegate$lambda$5() {
         com.shilapi.xcertplay.media.HubDeviceProof hubDeviceProof = INSTANCE;
         byte[] bArrFpFetchPublicBytes = hubDeviceProof.fpFetchPublicBytes();
@@ -145,7 +135,6 @@ public final class HubDeviceProof {
         });
     }
 
-    /* JADX WARN: Code duplicated, block: B:8:0x004b  */
     public final byte[] authenticatedBody$shared(java.net.HttpURLConnection conn, java.net.URI uri, kotlin.jvm.functions.Function2<? super java.lang.String, ? super java.lang.String, byte[]> make) throws java.security.NoSuchAlgorithmException, java.security.SignatureException, java.security.InvalidKeyException {
         java.lang.String str;
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(conn, "conn");
@@ -287,7 +276,6 @@ public final class HubDeviceProof {
             kotlin.Result.Companion companion = kotlin.Result.Companion;
             com.shilapi.xcertplay.media.HubDeviceProof hubDeviceProof = this;
             kotlin.sequences.Sequence sequenceFilter = kotlin.sequences.SequencesKt.filter(kotlin.collections.CollectionsKt.asSequence(context.getSharedPreferences(ledger, 0).getAll().values()), new kotlin.jvm.functions.Function1<java.lang.Object, java.lang.Boolean>() { // from class: com.shilapi.xcertplay.media.HubDeviceProof$previousSignedDevice$lambda$24$$inlined$filterIsInstance$1
-                /* JADX INFO: renamed from: invoke, reason: merged with bridge method [inline-methods] */
                 public final java.lang.Boolean m574invoke(java.lang.Object obj2) {
                     return java.lang.Boolean.valueOf(obj2 instanceof java.lang.String);
                 }
@@ -324,13 +312,11 @@ public final class HubDeviceProof {
         return (java.lang.String) obj;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean previousSignedDevice$lambda$24$lambda$18(java.lang.String str) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, com.shilapi.xcertplay.AppLocale.ITALIAN);
         return str.length() > 0;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final org.json.JSONObject previousSignedDevice$lambda$24$lambda$20(com.shilapi.xcertplay.media.HubDeviceProof hubDeviceProof, java.lang.String str) {
         java.lang.Object obj;
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, com.shilapi.xcertplay.AppLocale.ITALIAN);
@@ -347,19 +333,16 @@ public final class HubDeviceProof {
         return (org.json.JSONObject) obj;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean previousSignedDevice$lambda$24$lambda$21(com.shilapi.xcertplay.media.HubDeviceProof hubDeviceProof, org.json.JSONObject jSONObject) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(jSONObject, com.shilapi.xcertplay.AppLocale.ITALIAN);
         return jSONObject.optInt("v") == 1 && kotlin.jvm.internal.Intrinsics.areEqual(jSONObject.optString("key"), hubDeviceProof.getKeyId());
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final java.lang.String previousSignedDevice$lambda$24$lambda$22(org.json.JSONObject jSONObject) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(jSONObject, com.shilapi.xcertplay.AppLocale.ITALIAN);
         return jSONObject.optString("device");
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean previousSignedDevice$lambda$24$lambda$23(java.lang.String str) {
         kotlin.jvm.internal.Intrinsics.checkNotNull(str);
         return new kotlin.text.Regex("[0-9a-f]{32}").matches(str);
@@ -382,12 +365,6 @@ public final class HubDeviceProof {
         return jSONObjectFpOpClaims;
     }
 
-    /* JADX WARN: Can't fix incorrect switch cases order, some code will duplicate */
-    /* JADX WARN: Code restructure failed: missing block: B:23:0x0071, code lost:
-    
-        if (r0.equals(com.shilapi.xcertplay.media.ExtensionDeviceBinding.POLICY_STANDARD) != false) goto L45;
-     */
-    /* JADX WARN: Failed to restore switch over string. Please report as a decompilation issue */
     /*
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
@@ -414,12 +391,10 @@ public final class HubDeviceProof {
         return jSONObjectFpOpClaims;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final java.lang.String checkedOfflineUpdate$lambda$25(android.content.Context context) {
         return com.shilapi.xcertplay.media.ExtensionDeviceBinding.INSTANCE.fpActiveClientRev(context);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final java.lang.String checkedOfflineUpdate$lambda$26(android.content.Context context) {
         return com.shilapi.xcertplay.media.ExtensionDeviceBinding.INSTANCE.fpDeployUid(context);
     }

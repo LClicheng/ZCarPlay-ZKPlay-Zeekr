@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay;
 
-/* JADX INFO: compiled from: ZeekrCastHotspotLauncher.kt */
 @kotlin.Metadata(d1 = {"\u0000<\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0002\b\u0005\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010 \n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\bÀ\u0002\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u000e\u0010\n\u001a\u00020\u000b2\u0006\u0010\f\u001a\u00020\rJ\u001e\u0010\u000e\u001a\b\u0012\u0004\u0012\u00020\u00100\u000f2\u0006\u0010\f\u001a\u00020\r2\b\b\u0002\u0010\u0011\u001a\u00020\u000bJ4\u0010\u0012\u001a\u00020\u000b2\u0006\u0010\f\u001a\u00020\r2\u0014\b\u0002\u0010\u0013\u001a\u000e\u0012\u0004\u0012\u00020\u0010\u0012\u0004\u0012\u00020\u00150\u00142\u000e\b\u0002\u0010\u0016\u001a\b\u0012\u0004\u0012\u00020\u00150\u0017R\u000e\u0010\u0004\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0007\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\t\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000¨\u0006\u0018"}, d2 = {"Lcom/shilapi/xcertplay/ZeekrCastHotspotLauncher;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "PACKAGE_NAME", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "MAIN_ACTIVITY", "PSD_MAIN_ACTIVITY", "CHOOSE_ACTIVITY", "AOSP_TETHER_SETTINGS_ACTION", "isZeekrCastInstalled", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "context", "Landroid/content/Context;", "candidateIntents", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Landroid/content/Intent;", "zeekrInstalled", "open", "start", "Lkotlin/Function1;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "onAllFailed", "Lkotlin/Function0;", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class ZeekrCastHotspotLauncher {
     public static final java.lang.String AOSP_TETHER_SETTINGS_ACTION = "com.android.settings.WIFI_TETHER_SETTINGS";
@@ -94,8 +93,6 @@ public final class ZeekrCastHotspotLauncher {
         return intent;
     }
 
-    /* JADX INFO: renamed from: com.shilapi.xcertplay.ZeekrCastHotspotLauncher$open$1, reason: invalid class name */
-    /* JADX INFO: compiled from: ZeekrCastHotspotLauncher.kt */
     @kotlin.Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
     static final /* synthetic */ class AnonymousClass1 extends kotlin.jvm.internal.FunctionReferenceImpl implements kotlin.jvm.functions.Function1<android.content.Intent, kotlin.Unit> {
         AnonymousClass1(java.lang.Object obj) {
@@ -112,7 +109,6 @@ public final class ZeekrCastHotspotLauncher {
         }
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
     public static /* synthetic */ boolean open$default(com.shilapi.xcertplay.ZeekrCastHotspotLauncher zeekrCastHotspotLauncher, android.content.Context context, kotlin.jvm.functions.Function1 function1, kotlin.jvm.functions.Function0 function0, int i, java.lang.Object obj) {
         if ((i & 2) != 0) {
             function1 = new com.shilapi.xcertplay.ZeekrCastHotspotLauncher.AnonymousClass1(context);

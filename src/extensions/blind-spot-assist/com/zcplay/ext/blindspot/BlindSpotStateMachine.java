@@ -8,7 +8,6 @@ import kotlin.jvm.internal.DefaultConstructorMarker;
 import kotlin.jvm.internal.Intrinsics;
 import kotlin.ranges.RangesKt;
 
-/* JADX INFO: compiled from: BlindSpotSignalMonitor.kt */
 @Metadata(d1 = {"\u0000P\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u0007\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\t\n\u0002\b\u0002\n\u0002\u0010\u000b\n\u0002\b\t\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\b\n\u0002\u0010\b\n\u0002\b\u0004\n\u0002\u0010\u0002\n\u0002\b\u000b\b\u0000\u0018\u0000 42\u00020\u0001:\u00014B\u0011\u0012\b\b\u0002\u0010\u0002\u001a\u00020\u0003¢\u0006\u0004\b\u0004\u0010\u0005J\b\u0010\u0006\u001a\u00020\u0007H\u0002J\b\u0010\b\u001a\u00020\u0007H\u0002J\u0010\u0010\u001b\u001a\u00020\u001c2\b\b\u0002\u0010\u001d\u001a\u00020\fJ\u0016\u0010\u001e\u001a\u00020\u001c2\u0006\u0010\u001f\u001a\u00020\u00032\u0006\u0010\u001d\u001a\u00020\fJ \u0010 \u001a\u00020\u001c2\u0006\u0010!\u001a\u00020\u00072\u0006\u0010\u001d\u001a\u00020\f2\b\b\u0002\u0010\"\u001a\u00020\u0019J\u001e\u0010#\u001a\u00020\u001c2\u0006\u0010$\u001a\u00020%2\u0006\u0010&\u001a\u00020%2\u0006\u0010\u001d\u001a\u00020\fJ\u000e\u0010'\u001a\u00020\u001c2\u0006\u0010\u001d\u001a\u00020\fJ\u0010\u0010(\u001a\u00020\u001c2\b\b\u0002\u0010\u001d\u001a\u00020\fJ \u0010)\u001a\u00020*2\u0006\u0010+\u001a\u00020\n2\u0006\u0010,\u001a\u00020\u000f2\u0006\u0010\u001d\u001a\u00020\fH\u0002J\"\u0010-\u001a\u00020*2\u0006\u0010+\u001a\u00020\n2\u0006\u0010\u001d\u001a\u00020\f2\b\b\u0002\u0010.\u001a\u00020\fH\u0002J\u0010\u0010/\u001a\u00020\u000f2\u0006\u0010+\u001a\u00020\nH\u0002J\b\u00100\u001a\u00020\fH\u0002J\b\u00101\u001a\u00020*H\u0002J\b\u00102\u001a\u00020*H\u0002J\b\u00103\u001a\u00020*H\u0002R\u000e\u0010\u0002\u001a\u00020\u0003X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\t\u001a\u00020\nX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u000b\u001a\u00020\fX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\r\u001a\u00020\fX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u000e\u001a\u00020\u000fX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0010\u001a\u00020\fX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0011\u001a\u00020\nX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0012\u001a\u00020\fX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0013\u001a\u00020\fX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0014\u001a\u00020\fX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0015\u001a\u00020\fX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0016\u001a\u00020\u0007X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0017\u001a\u00020\u000fX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0018\u001a\u00020\u0019X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u001a\u001a\u00020\u000fX\u0082\u000e¢\u0006\u0002\n\u0000¨\u00065"}, d2 = {"Lcom/zcplay/ext/blindspot/BlindSpotStateMachine;", "", "config", "Lcom/zcplay/ext/blindspot/BlindSpotStateConfig;", "<init>", "(Lcom/zcplay/ext/blindspot/BlindSpotStateConfig;)V", "effectivePipEnterKmh", "", "effectivePipExitKmh", "activeSide", "Lcom/zcplay/ext/blindspot/BlindSpotSide;", "turnSignalAtMs", "", "lastPulseAtMs", "currentLampOn", "", "holdDeadlineMs", "pendingSide", "pendingCommitAtMs", "lastLeftOnMs", "lastRightOnMs", "hazardSuppressedUntilMs", "speedKmh", "speedKnown", "speedSource", "Lcom/zcplay/ext/blindspot/BlindSpotSpeedSource;", "lowSpeedPipLatched", "currentState", "Lcom/zcplay/ext/blindspot/BlindSpotLiveState;", "nowMs", "updateConfig", "newConfig", "onSpeedChanged", "rawSpeedKmh", "source", "onUnityFunctionValueChanged", "funcId", "", "value", "onTick", "reset", "handleTurnSignal", "", "side", "on", "activateSideImmediately", "signalAt", "isCameraConfigured", "computeNextTickAtMs", "clearPendingOnly", "clearActiveOnly", "clearActiveAndPending", "Companion", BlindSpotExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class BlindSpotStateMachine {
     public static final int FUNC_LEFT_TURN = 553980160;
@@ -37,7 +36,6 @@ public final class BlindSpotStateMachine {
     private BlindSpotSpeedSource speedSource;
     private long turnSignalAtMs;
 
-    /* JADX INFO: compiled from: BlindSpotSignalMonitor.kt */
     @Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
     public static final /* synthetic */ class WhenMappings {
         public static final /* synthetic */ int[] $EnumSwitchMapping$0;
@@ -60,7 +58,6 @@ public final class BlindSpotStateMachine {
         }
     }
 
-    /* JADX WARN: Illegal instructions before constructor call */
     public BlindSpotStateMachine() {
         BlindSpotStateConfig blindSpotStateConfig = null;
         this(blindSpotStateConfig, 1, blindSpotStateConfig);
@@ -173,7 +170,6 @@ public final class BlindSpotStateMachine {
         return fpActivePhase(nowMs);
     }
 
-    /* JADX WARN: Code duplicated, block: B:13:0x002f  */
     public final BlindSpotLiveState onTick(long nowMs) {
         BlindSpotStateMachine blindSpotStateMachine;
         long j;
@@ -298,7 +294,6 @@ public final class BlindSpotStateMachine {
         this.holdDeadlineMs = j + Math.max(jCoerceIn + 6000, STEADY_ON_SAFETY_CAP_MS);
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     private final boolean fpVerifyLensConfigured(BlindSpotSide blindSpotSide) throws NoWhenBranchMatchedException {
         int i = WhenMappings.$EnumSwitchMapping$0[blindSpotSide.ordinal()];
         if (i == 1) {

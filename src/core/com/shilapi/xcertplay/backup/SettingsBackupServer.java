@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.backup;
 
-/* JADX INFO: compiled from: SettingsBackupServer.kt */
 @kotlin.Metadata(d1 = {"\u0000~\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\u0012\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010#\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\u000e\n\u0002\b\u0002\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000b\n\u0002\b\t\n\u0002\u0010\u0002\n\u0002\b\u0017\n\u0002\u0018\u0002\n\u0002\b\u0006\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010$\n\u0002\b\u0007\u0018\u0000 Q2\u00020\u0001:\u0001QBO\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\f\u0010\u0004\u001a\b\u0012\u0004\u0012\u00020\u00030\u0005\u0012\u0012\u0010\u0006\u001a\u000e\u0012\u0004\u0012\u00020\u0003\u0012\u0004\u0012\u00020\b0\u0007\u0012\u0010\b\u0002\u0010\t\u001a\n\u0012\u0004\u0012\u00020\u0003\u0018\u00010\u0005\u0012\n\b\u0002\u0010\n\u001a\u0004\u0018\u00010\u0003¢\u0006\u0004\b\u000b\u0010\fJ\u0012\u0010<\u001a\u0004\u0018\u00010\u000e2\u0006\u0010=\u001a\u00020\u001bH\u0002J\b\u0010>\u001a\u0004\u0018\u00010?J\u0006\u0010@\u001a\u00020'J\b\u0010A\u001a\u00020'H\u0002J\u0010\u0010B\u001a\u00020'2\u0006\u0010C\u001a\u00020\u0015H\u0002J\u0010\u0010D\u001a\u00020'2\u0006\u0010C\u001a\u00020\u0015H\u0002J\u0012\u0010E\u001a\u0004\u0018\u00010F2\u0006\u0010G\u001a\u00020HH\u0002J.\u0010I\u001a \u0012\u0004\u0012\u00020\u001b\u0012\u0010\u0012\u000e\u0012\u0004\u0012\u00020\u0018\u0012\u0004\u0012\u00020\u00180K\u0012\u0004\u0012\u00020\u00030J2\u0006\u0010L\u001a\u00020FH\u0002J.\u0010M\u001a \u0012\u0004\u0012\u00020\u001b\u0012\u0010\u0012\u000e\u0012\u0004\u0012\u00020\u0018\u0012\u0004\u0012\u00020\u00180K\u0012\u0004\u0012\u00020\u00030J2\u0006\u0010N\u001a\u00020\u0003H\u0002J&\u0010O\u001a \u0012\u0004\u0012\u00020\u001b\u0012\u0010\u0012\u000e\u0012\u0004\u0012\u00020\u0018\u0012\u0004\u0012\u00020\u00180K\u0012\u0004\u0012\u00020\u00030JH\u0002J&\u0010P\u001a \u0012\u0004\u0012\u00020\u001b\u0012\u0010\u0012\u000e\u0012\u0004\u0012\u00020\u0018\u0012\u0004\u0012\u00020\u00180K\u0012\u0004\u0012\u00020\u00030JH\u0002R\u000e\u0010\u0002\u001a\u00020\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\u0004\u001a\b\u0012\u0004\u0012\u00020\u00030\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010\u0006\u001a\u000e\u0012\u0004\u0012\u00020\u0003\u0012\u0004\u0012\u00020\b0\u0007X\u0082\u0004¢\u0006\u0002\n\u0000R\u0016\u0010\t\u001a\n\u0012\u0004\u0012\u00020\u0003\u0018\u00010\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\n\u001a\u0004\u0018\u00010\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\r\u001a\u0004\u0018\u00010\u000eX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u000f\u001a\u0004\u0018\u00010\u0010X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u0011\u001a\u0004\u0018\u00010\u0012X\u0082\u000e¢\u0006\u0002\n\u0000R\u0014\u0010\u0013\u001a\b\u0012\u0004\u0012\u00020\u00150\u0014X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0016\u001a\u00020\u0001X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0017\u001a\u00020\u0018X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0019\u001a\u00020\u0018X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u001a\u001a\u00020\u001bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u001c\u001a\u00020\u001dX\u0082\u000e¢\u0006\u0002\n\u0000R\u001a\u0010\u001e\u001a\u00020\u0018X\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b\u001f\u0010 \"\u0004\b!\u0010\"R\u0011\u0010#\u001a\u00020\u001d8F¢\u0006\u0006\u001a\u0004\b$\u0010%R\"\u0010&\u001a\n\u0012\u0004\u0012\u00020'\u0018\u00010\u0005X\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b(\u0010)\"\u0004\b*\u0010+R(\u0010,\u001a\u0010\u0012\u0004\u0012\u00020\b\u0012\u0004\u0012\u00020'\u0018\u00010\u0007X\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b-\u0010.\"\u0004\b/\u00100R\"\u00101\u001a\n\u0012\u0004\u0012\u00020'\u0018\u00010\u0005X\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b2\u0010)\"\u0004\b3\u0010+R\u001a\u00104\u001a\u00020\u001bX\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b5\u00106\"\u0004\b7\u00108R\u001a\u00109\u001a\u00020\u001bX\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b:\u00106\"\u0004\b;\u00108¨\u0006R"}, d2 = {"Lcom/shilapi/xcertplay/backup/SettingsBackupServer;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "page", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "export", "Lkotlin/Function0;", "import", "Lkotlin/Function1;", "Lcom/shilapi/xcertplay/backup/SettingsImportOutcome;", "report", "codePage", "<init>", "([BLkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function0;[B)V", "server", "Ljava/net/ServerSocket;", "thread", "Ljava/lang/Thread;", "connections", "Ljava/util/concurrent/ExecutorService;", "open", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Ljava/net/Socket;", "answering", "token", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "code", "wrongCodes", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "closed", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "landing", "getLanding", "()Ljava/lang/String;", "setLanding", "(Ljava/lang/String;)V", "codeEntryOpen", "getCodeEntryOpen", "()Z", "onCodeEntryClosed", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "getOnCodeEntryClosed", "()Lkotlin/jvm/functions/Function0;", "setOnCodeEntryClosed", "(Lkotlin/jvm/functions/Function0;)V", "onImported", "getOnImported", "()Lkotlin/jvm/functions/Function1;", "setOnImported", "(Lkotlin/jvm/functions/Function1;)V", "onIdle", "getOnIdle", "setOnIdle", "idleTimeoutMillis", "getIdleTimeoutMillis", "()I", "setIdleTimeoutMillis", "(I)V", "typedPort", "getTypedPort", "setTypedPort", "listen", "port", "start", "Lcom/shilapi/xcertplay/backup/SettingsBackupEndpoint;", "stop", "loop", "handle", "socket", "serve", "readRequest", "Lcom/shilapi/xcertplay/airplay/RtspMessage$Request;", "input", "Ljava/io/InputStream;", "respond", "Lkotlin/Triple;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "request", "checkCode", "body", "failed", "notFound", "Companion", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class SettingsBackupServer {
     private static final int ACCEPT_POLL_MILLIS = 250;
@@ -8,7 +7,6 @@ public final class SettingsBackupServer {
     public static final int CODE_DIGITS = 6;
     private static final int CODE_SPACE = 1000000;
 
-    /* JADX INFO: renamed from: Companion, reason: from kotlin metadata */
     public static final com.shilapi.xcertplay.backup.SettingsBackupServer.Companion INSTANCE = new com.shilapi.xcertplay.backup.SettingsBackupServer.Companion(null);
     public static final java.lang.String EXPORT_FILE = "zcarplay-settings.json";
     public static final int IDLE_TIMEOUT_MILLIS = 600000;
@@ -40,7 +38,6 @@ public final class SettingsBackupServer {
     private int typedPort;
     private volatile int wrongCodes;
 
-    /* JADX WARN: Multi-variable type inference failed */
     public SettingsBackupServer(byte[] bArr, kotlin.jvm.functions.Function0<byte[]> function0, kotlin.jvm.functions.Function1<? super byte[], com.shilapi.xcertplay.backup.SettingsImportOutcome> function1, kotlin.jvm.functions.Function0<byte[]> function2, byte[] bArr2) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(bArr, "page");
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(function0, "export");
@@ -71,7 +68,6 @@ public final class SettingsBackupServer {
         this.landing = str;
     }
 
-    /* JADX INFO: renamed from: fpFetchLanding, reason: from getter */
     public final java.lang.String getLanding() {
         return this.landing;
     }
@@ -108,7 +104,6 @@ public final class SettingsBackupServer {
         this.idleTimeoutMillis = i;
     }
 
-    /* JADX INFO: renamed from: fpFetchIdleDeadlineMs, reason: from getter */
     public final int getIdleTimeoutMillis() {
         return this.idleTimeoutMillis;
     }
@@ -117,7 +112,6 @@ public final class SettingsBackupServer {
         this.typedPort = i;
     }
 
-    /* JADX INFO: renamed from: fpFetchTypedEp, reason: from getter */
     public final int getTypedPort() {
         return this.typedPort;
     }
@@ -183,14 +177,12 @@ public final class SettingsBackupServer {
         return new com.shilapi.xcertplay.backup.SettingsBackupEndpoint(localPort, str2, str);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final java.lang.CharSequence start$lambda$2(byte b) {
         java.lang.String str = java.lang.String.format("%02x", java.util.Arrays.copyOf(new java.lang.Object[]{java.lang.Byte.valueOf(b)}, 1));
         kotlin.jvm.internal.Intrinsics.checkNotNullExpressionValue(str, "format(...)");
         return str;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final java.lang.Thread start$lambda$4(java.lang.Runnable runnable) {
         java.lang.Thread thread = new java.lang.Thread(runnable, "settings-backup-connection");
         thread.setDaemon(true);
@@ -248,7 +240,6 @@ public final class SettingsBackupServer {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void loop() throws java.io.IOException {
         long jNanoTime = java.lang.System.nanoTime();
         while (!this.closed) {
@@ -302,7 +293,6 @@ public final class SettingsBackupServer {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void handle(java.net.Socket socket) {
         this.open.add(socket);
         if (this.closed) {
@@ -491,7 +481,6 @@ public final class SettingsBackupServer {
         return new kotlin.Triple<>(404, mapMapOf, bytes);
     }
 
-    /* JADX INFO: compiled from: SettingsBackupServer.kt */
     @kotlin.Metadata(d1 = {"\u00004\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\b\n\u0002\b\u0005\n\u0002\u0010\u000e\n\u0002\b\u0006\n\u0002\u0010\u0005\n\u0002\b\u0002\n\u0002\u0010 \n\u0002\b\u0005\n\u0002\u0010\u000b\n\u0002\b\u0003\b\u0086\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0018\u0010\u0014\u001a\b\u0012\u0004\u0012\u00020\u000b0\u00152\n\b\u0002\u0010\u0016\u001a\u0004\u0018\u00010\u000bJ\u001f\u0010\u0017\u001a\u00020\u00052\u0006\u0010\u0018\u001a\u00020\u000b2\b\u0010\u0016\u001a\u0004\u0018\u00010\u000bH\u0000¢\u0006\u0002\b\u0019J\u0016\u0010\u001a\u001a\u00020\u001b2\u0006\u0010\u001c\u001a\u00020\u000b2\u0006\u0010\u001d\u001a\u00020\u000bR\u000e\u0010\u0004\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0007\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\t\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\n\u001a\u00020\u000bX\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\f\u001a\u00020\u000bX\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\r\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u000e\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u000f\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0010\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0011\u001a\u00020\u0012X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0013\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000¨\u0006\u001e"}, d2 = {"Lcom/shilapi/xcertplay/backup/SettingsBackupServer$Companion;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "BACKLOG", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "MAX_CONNECTIONS", "IDLE_TIMEOUT_MILLIS", "ACCEPT_POLL_MILLIS", "MAX_REQUEST", "EXPORT_FILE", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "REPORT_FILE", "CODE_DIGITS", "CODE_SPACE", "MAX_WRONG_CODES", "MAX_TYPED_BYTES", "TLS_HANDSHAKE", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "TYPED_PORT", "addressCandidates", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "preferredPrefix", "rank", "name", "rank$common", "tokenMatches", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "expected", "provided", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final class Companion {
         public /* synthetic */ Companion(kotlin.jvm.internal.DefaultConstructorMarker defaultConstructorMarker) {
@@ -558,12 +547,10 @@ public final class SettingsBackupServer {
             return (java.util.List) obj;
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final boolean addressCandidates$lambda$8$lambda$0(java.net.NetworkInterface networkInterface) {
             return (!networkInterface.isUp() || networkInterface.isLoopback() || networkInterface.isVirtual()) ? false : true;
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final kotlin.sequences.Sequence addressCandidates$lambda$8$lambda$2(final java.net.NetworkInterface networkInterface) {
             java.util.Enumeration<java.net.InetAddress> inetAddresses = networkInterface.getInetAddresses();
             kotlin.jvm.internal.Intrinsics.checkNotNullExpressionValue(inetAddresses, "getInetAddresses(...)");
@@ -576,7 +563,6 @@ public final class SettingsBackupServer {
             });
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final boolean addressCandidates$lambda$8$lambda$3(kotlin.Pair pair) {
             kotlin.jvm.internal.Intrinsics.checkNotNullParameter(pair, "<destruct>");
             java.net.InetAddress inetAddress = (java.net.InetAddress) pair.component2();
@@ -587,7 +573,6 @@ public final class SettingsBackupServer {
             return (inet4Address.isLoopbackAddress() || inet4Address.isLinkLocalAddress()) ? false : true;
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final kotlin.Pair addressCandidates$lambda$8$lambda$4(com.shilapi.xcertplay.backup.SettingsBackupServer.Companion companion, java.lang.String str, kotlin.Pair pair) {
             kotlin.jvm.internal.Intrinsics.checkNotNullParameter(pair, "<destruct>");
             java.net.NetworkInterface networkInterface = (java.net.NetworkInterface) pair.component1();
@@ -599,13 +584,11 @@ public final class SettingsBackupServer {
             return kotlin.TuplesKt.to(numValueOf, ((java.net.Inet4Address) inetAddress).getHostAddress());
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final boolean addressCandidates$lambda$8$lambda$5(kotlin.Pair pair) {
             kotlin.jvm.internal.Intrinsics.checkNotNullParameter(pair, com.shilapi.xcertplay.AppLocale.ITALIAN);
             return pair.getSecond() != null;
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final java.lang.String addressCandidates$lambda$8$lambda$7(kotlin.Pair pair) {
             kotlin.jvm.internal.Intrinsics.checkNotNullParameter(pair, com.shilapi.xcertplay.AppLocale.ITALIAN);
             java.lang.Object second = pair.getSecond();

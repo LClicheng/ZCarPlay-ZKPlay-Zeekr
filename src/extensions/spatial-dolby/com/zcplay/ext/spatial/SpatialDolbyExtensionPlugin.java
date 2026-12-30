@@ -25,7 +25,6 @@ import kotlin.jvm.functions.Function1;
 import kotlin.jvm.internal.DefaultConstructorMarker;
 import kotlin.jvm.internal.Intrinsics;
 
-/* JADX INFO: compiled from: SpatialDolbyExtensionPlugin.kt */
 @Metadata(d1 = {"\u0000d\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0002\b\u0003\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\u0012\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0004\u0018\u0000 &2\u00020\u00012\u00020\u0002:\u0001&B\u0007¢\u0006\u0004\b\u0003\u0010\u0004J\u0018\u0010\u0011\u001a\u00020\u00122\u0006\u0010\u0013\u001a\u00020\u00142\u0006\u0010\u0015\u001a\u00020\u0016H\u0016J\u0010\u0010\u0017\u001a\u00020\u00182\u0006\u0010\u0019\u001a\u00020\u001aH\u0016J\u0017\u0010\u001b\u001a\u0004\u0018\u00010\u000e2\u0006\u0010\u001c\u001a\u00020\u001dH\u0016¢\u0006\u0002\u0010\u001eJ0\u0010\u001f\u001a\u0004\u0018\u00010 2\u0006\u0010\u0019\u001a\u00020\u001a2\b\u0010!\u001a\u0004\u0018\u00010\n2\u0012\u0010\"\u001a\u000e\u0012\u0004\u0012\u00020\n\u0012\u0004\u0012\u00020\u00120#H\u0016J&\u0010$\u001a\u00020\u000e2\b\u0010%\u001a\u0004\u0018\u00010\n2\u0012\u0010\"\u001a\u000e\u0012\u0004\u0012\u00020\n\u0012\u0004\u0012\u00020\u00120#H\u0002R\u0014\u0010\u0005\u001a\u00020\u0006X\u0096\u0004¢\u0006\b\n\u0000\u001a\u0004\b\u0007\u0010\bR\u0014\u0010\t\u001a\u00020\nX\u0096D¢\u0006\b\n\u0000\u001a\u0004\b\u000b\u0010\fR\u000e\u0010\r\u001a\u00020\u000eX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u000f\u001a\u0004\u0018\u00010\u0010X\u0082\u000e¢\u0006\u0002\n\u0000¨\u0006'"}, d2 = {"Lcom/zcplay/ext/spatial/SpatialDolbyExtensionPlugin;", "Lcom/zcplay/plugin/sdk/ZkExtensionPlugin;", "Lcom/zcplay/plugin/sdk/AudioPipelineHook;", "<init>", "()V", "meta", "Lcom/zcplay/plugin/sdk/PluginMeta;", "getMeta", "()Lcom/zcplay/plugin/sdk/PluginMeta;", "extensionId", "", "getExtensionId", "()Ljava/lang/String;", "nativeLoaded", "", "nativeDir", "Ljava/io/File;", "onPluginAttach", "", "host", "Lcom/zcplay/plugin/sdk/PluginRuntimeHost;", "registry", "Lcom/zcplay/plugin/sdk/PluginRegistry;", "advertiseAudioCapabilities", "Lcom/zcplay/plugin/sdk/AudioCapabilityOverlay;", "context", "Landroid/content/Context;", "inspectDolbyJocMetadata", "accessUnit", "", "([B)Ljava/lang/Boolean;", "createSpatialDecoder", "Lcom/zcplay/plugin/sdk/SpatialAudioDecoderSession;", "nativeLibDir", "onLog", "Lkotlin/Function1;", "ensureNativeLoaded", "dirPath", "Companion", "ext-spatial-dolby"}, k = ApacNative.EXPECTED_API_VERSION, mv = {2, 2, 0}, xi = 48)
 public final class SpatialDolbyExtensionPlugin implements ZkExtensionPlugin, AudioPipelineHook {
     public static final String EXTENSION_ID = "spatial_audio_dolby";
@@ -68,14 +67,12 @@ public final class SpatialDolbyExtensionPlugin implements ZkExtensionPlugin, Aud
         registry.registerAudioHook(this);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit onPluginAttach$lambda$0(PluginRuntimeHost pluginRuntimeHost, String str) {
         Intrinsics.checkNotNullParameter(str, "msg");
         pluginRuntimeHost.log("ZCarPlay-SpatialDolby", str);
         return Unit.INSTANCE;
     }
 
-    /* JADX WARN: Code duplicated, block: B:12:0x0023  */
     public AudioCapabilityOverlay advertiseAudioCapabilities(Context context) {
         boolean z;
         Intrinsics.checkNotNullParameter(context, "context");
@@ -96,7 +93,6 @@ public final class SpatialDolbyExtensionPlugin implements ZkExtensionPlugin, Aud
         return new AudioCapabilityOverlay(true, true, z, (List) null, 8, (DefaultConstructorMarker) null);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit advertiseAudioCapabilities$lambda$1(String str) {
         Intrinsics.checkNotNullParameter(str, "it");
         return Unit.INSTANCE;

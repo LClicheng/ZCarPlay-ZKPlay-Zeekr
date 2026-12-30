@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.network;
 
-/* JADX INFO: compiled from: PlatformTetheringStart.kt */
 @kotlin.Metadata(d1 = {"\u0000`\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010 \n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u000e\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010!\n\u0002\b\u0003\n\u0002\u0010\u0011\n\u0002\b\u0006\n\u0002\u0010\u0003\n\u0002\b\u0004\bÀ\u0002\u0018\u00002\u00020\u0001:\u0001(B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0010\u0010\u0007\u001a\u00020\b2\b\b\u0002\u0010\t\u001a\u00020\nJ*\u0010\u000b\u001a\u00020\f2\u0006\u0010\r\u001a\u00020\u000e2\u0006\u0010\u000f\u001a\u00020\u00102\u0012\u0010\u0011\u001a\u000e\u0012\u0004\u0012\u00020\u0013\u0012\u0004\u0012\u00020\f0\u0012Ji\u0010\u0014\u001a\u00020\b2\u0006\u0010\u0015\u001a\u00020\u00012\u0010\u0010\u0016\u001a\f\u0012\b\u0012\u0006\u0012\u0002\b\u00030\u00170\u00052\f\u0010\u0004\u001a\b\u0012\u0004\u0012\u00020\u00060\u00052\b\u0010\u000f\u001a\u0004\u0018\u00010\u00012\u0006\u0010\u0018\u001a\u00020\u00132\f\u0010\u0019\u001a\b\u0012\u0004\u0012\u00020\u00130\u001a2\u0012\u0010\u0011\u001a\u000e\u0012\u0004\u0012\u00020\u0013\u0012\u0004\u0012\u00020\f0\u0012H\u0000¢\u0006\u0002\b\u001bJ \u0010\u001c\u001a\u0004\u0018\u00010\u00012\u0006\u0010\r\u001a\u00020\u000e2\f\u0010\u0019\u001a\b\u0012\u0004\u0012\u00020\u00130\u001aH\u0002J\b\u0010\"\u001a\u00020\bH\u0002J\u0015\u0010#\u001a\u00020\u00132\u0006\u0010$\u001a\u00020%H\u0000¢\u0006\u0002\b&R\u0014\u0010\u0004\u001a\b\u0012\u0004\u0012\u00020\u00060\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u001c\u0010\u001d\u001a\b\u0012\u0004\u0012\u00020\u00130\u001eX\u0080\u0004¢\u0006\n\n\u0002\u0010!\u001a\u0004\b\u001f\u0010 R\u000e\u0010'\u001a\u00020\nX\u0082T¢\u0006\u0002\n\u0000¨\u0006)"}, d2 = {"Lcom/shilapi/xcertplay/network/PlatformTetheringStart;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "candidates", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Lcom/shilapi/xcertplay/network/PlatformTetheringStart$Candidate;", "supported", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "sdk", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "start", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "context", "Landroid/content/Context;", "receiver", "Landroid/os/ResultReceiver;", "log", "Lkotlin/Function1;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "invoke", "service", "owners", "Ljava/lang/Class;", "packageName", "failures", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "invoke$shared", "connectivityService", "HIDDEN_API_EXEMPTIONS", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "getHIDDEN_API_EXEMPTIONS$shared", "()[Ljava/lang/String;", "[Ljava/lang/String;", "exemptHiddenApis", "describe", com.shilapi.xcertplay.MapEmbedService.KEY_ERROR, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "describe$shared", "TETHERING_WIFI", "Candidate", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class PlatformTetheringStart {
     private static final java.lang.String[] HIDDEN_API_EXEMPTIONS;
@@ -12,13 +11,11 @@ public final class PlatformTetheringStart {
         return 26 <= sdk && sdk < 30;
     }
 
-    /* JADX INFO: compiled from: PlatformTetheringStart.kt */
     @kotlin.Metadata(d1 = {"\u0000(\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\u0011\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\u000e\n\u0002\b\t\u0018\u00002\u00020\u0001B[\u0012\u0010\u0010\u0002\u001a\f\u0012\b\u0012\u0006\u0012\u0002\b\u00030\u00040\u0003\u0012@\u0010\u0005\u001a<\u0012\u0015\u0012\u0013\u0018\u00010\u0001¢\u0006\f\b\u0007\u0012\b\b\b\u0012\u0004\b\b(\t\u0012\u0013\u0012\u00110\n¢\u0006\f\b\u0007\u0012\b\b\b\u0012\u0004\b\b(\u000b\u0012\f\u0012\n\u0012\u0006\u0012\u0004\u0018\u00010\u00010\u00030\u0006¢\u0006\u0004\b\f\u0010\rR\u001d\u0010\u0002\u001a\f\u0012\b\u0012\u0006\u0012\u0002\b\u00030\u00040\u0003¢\u0006\n\n\u0002\u0010\u0010\u001a\u0004\b\u000e\u0010\u000fRK\u0010\u0005\u001a<\u0012\u0015\u0012\u0013\u0018\u00010\u0001¢\u0006\f\b\u0007\u0012\b\b\b\u0012\u0004\b\b(\t\u0012\u0013\u0012\u00110\n¢\u0006\f\b\u0007\u0012\b\b\b\u0012\u0004\b\b(\u000b\u0012\f\u0012\n\u0012\u0006\u0012\u0004\u0018\u00010\u00010\u00030\u0006¢\u0006\b\n\u0000\u001a\u0004\b\u0011\u0010\u0012¨\u0006\u0013"}, d2 = {"Lcom/shilapi/xcertplay/network/PlatformTetheringStart$Candidate;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "types", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Ljava/lang/Class;", "arguments", "Lkotlin/Function2;", "Lkotlin/ParameterName;", "name", "receiver", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "packageName", "<init>", "([Ljava/lang/Class;Lkotlin/jvm/functions/Function2;)V", "getTypes", "()[Ljava/lang/Class;", "[Ljava/lang/Class;", "getArguments", "()Lkotlin/jvm/functions/Function2;", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final class Candidate {
         private final kotlin.jvm.functions.Function2<java.lang.Object, java.lang.String, java.lang.Object[]> arguments;
         private final java.lang.Class<?>[] types;
 
-        /* JADX WARN: Multi-variable type inference failed */
         public Candidate(java.lang.Class<?>[] clsArr, kotlin.jvm.functions.Function2<java.lang.Object, ? super java.lang.String, java.lang.Object[]> function2) {
             kotlin.jvm.internal.Intrinsics.checkNotNullParameter(clsArr, "types");
             kotlin.jvm.internal.Intrinsics.checkNotNullParameter(function2, "arguments");
@@ -59,13 +56,11 @@ public final class PlatformTetheringStart {
         HIDDEN_API_EXEMPTIONS = new java.lang.String[]{"Landroid/net/IConnectivityManager", "Landroid/net/ConnectivityManager;->mService", "Landroid/os/ServiceManager;"};
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final java.lang.Object[] candidates$lambda$0(java.lang.Object obj, java.lang.String str) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, "packageName");
         return new java.lang.Object[]{0, obj, false, str};
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final java.lang.Object[] candidates$lambda$1(java.lang.Object obj, java.lang.String str) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, "<unused var>");
         return new java.lang.Object[]{0, obj, false};
@@ -98,7 +93,6 @@ public final class PlatformTetheringStart {
         throw new java.lang.NoSuchMethodException("startTethering unavailable: " + kotlin.collections.CollectionsKt.joinToString$default(arrayList2, "; ", (java.lang.CharSequence) null, (java.lang.CharSequence) null, 0, (java.lang.CharSequence) null, (kotlin.jvm.functions.Function1) null, 62, (java.lang.Object) null));
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
     private static final boolean start$attempt(android.content.Context context, java.util.List<java.lang.String> list, android.os.ResultReceiver resultReceiver, kotlin.jvm.functions.Function1<? super java.lang.String, kotlin.Unit> function1) {
         java.lang.Object obj;
         java.lang.Object objFpConnectivitySvc = INSTANCE.fpConnectivitySvc(context, list);
@@ -203,10 +197,6 @@ public final class PlatformTetheringStart {
         }
     }
 
-    /* JADX WARN: Code duplicated, block: B:18:0x00ae  */
-    /* JADX WARN: Code duplicated, block: B:22:0x00ce  */
-    /* JADX WARN: Code duplicated, block: B:28:? A[RETURN, SYNTHETIC] */
-    /* JADX WARN: Instruction removed from duplicated block: B:18:0x00ae, please report this as an issue */
     private final java.lang.Object fpConnectivitySvc(android.content.Context context, java.util.List<java.lang.String> list) {
         java.lang.Object obj;
         java.lang.Throwable th;
@@ -285,7 +275,6 @@ public final class PlatformTetheringStart {
         return ((java.lang.Boolean) obj).booleanValue();
     }
 
-    /* JADX WARN: Code duplicated, block: B:14:0x0041  */
     public final java.lang.String describe$shared(java.lang.Throwable error) {
         java.lang.Throwable cause;
         java.lang.String str;

@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.network;
 
-/* JADX INFO: compiled from: CarHotspotStatus.kt */
 @kotlin.Metadata(d1 = {"\u0000:\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0002\b\u0003\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0006\n\u0002\u0010\b\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\bÆ\u0002\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0015\u0010\b\u001a\u0004\u0018\u00010\t2\u0006\u0010\n\u001a\u00020\u000b¢\u0006\u0002\u0010\fJ\u001a\u0010\r\u001a\u00020\t2\u0006\u0010\n\u001a\u00020\u000b2\n\b\u0002\u0010\u000e\u001a\u0004\u0018\u00010\u0005J\u001a\u0010\u000f\u001a\u00020\t2\u0006\u0010\n\u001a\u00020\u000b2\n\b\u0002\u0010\u000e\u001a\u0004\u0018\u00010\u0005J\u001b\u0010\u0010\u001a\u0004\u0018\u00010\t2\b\u0010\u0011\u001a\u0004\u0018\u00010\u0012H\u0000¢\u0006\u0004\b\u0013\u0010\u0014JA\u0010\u0015\u001a\u0004\u0018\u00010\t2\u000e\u0010\u0011\u001a\n\u0012\u0006\u0012\u0004\u0018\u00010\u00120\u00162\u000e\u0010\u0017\u001a\n\u0012\u0006\u0012\u0004\u0018\u00010\t0\u00162\u000e\u0010\u0018\u001a\n\u0012\u0006\u0012\u0004\u0018\u00010\u00190\u0016H\u0000¢\u0006\u0004\b\u001a\u0010\u001bR\u000e\u0010\u0004\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0007\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000¨\u0006\u001c"}, d2 = {"Lcom/shilapi/xcertplay/network/CarHotspotStatus;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "ACTION_WIFI_AP_STATE_CHANGED", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "EXTRA_WIFI_AP_STATE", "EXTRA_WIFI_AP_MODE", "isEnabled", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "context", "Landroid/content/Context;", "(Landroid/content/Context;)Ljava/lang/Boolean;", "hasUsableIp", "configuredInterface", "hasExistingWifiIp", "stateEnabled", "state", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "stateEnabled$shared", "(Ljava/lang/Integer;)Ljava/lang/Boolean;", "read", "Lkotlin/Function0;", "enabled", "sticky", "Landroid/content/Intent;", "read$shared", "(Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;)Ljava/lang/Boolean;", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class CarHotspotStatus {
     private static final java.lang.String ACTION_WIFI_AP_STATE_CHANGED = "android.net.wifi.WIFI_AP_STATE_CHANGED";
@@ -30,7 +29,6 @@ public final class CarHotspotStatus {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final java.lang.Integer isEnabled$lambda$1(android.net.wifi.WifiManager wifiManager) throws java.lang.IllegalAccessException, java.lang.reflect.InvocationTargetException {
         if (wifiManager != null) {
             java.lang.Object objInvoke = android.net.wifi.WifiManager.class.getMethod("getWifiApState", null).invoke(wifiManager, null);
@@ -41,7 +39,6 @@ public final class CarHotspotStatus {
         return null;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final java.lang.Boolean isEnabled$lambda$3(android.net.wifi.WifiManager wifiManager) throws java.lang.IllegalAccessException, java.lang.reflect.InvocationTargetException {
         if (wifiManager != null) {
             java.lang.Object objInvoke = android.net.wifi.WifiManager.class.getMethod("isWifiApEnabled", null).invoke(wifiManager, null);
@@ -52,7 +49,6 @@ public final class CarHotspotStatus {
         return null;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final android.content.Intent isEnabled$lambda$4(android.content.Context context) {
         return context.registerReceiver(null, new android.content.IntentFilter(ACTION_WIFI_AP_STATE_CHANGED));
     }
@@ -99,7 +95,6 @@ public final class CarHotspotStatus {
         return ((java.lang.Boolean) obj).booleanValue();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit hasUsableIp$lambda$7$lambda$6$lambda$5(java.lang.String str) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, com.shilapi.xcertplay.AppLocale.ITALIAN);
         return kotlin.Unit.INSTANCE;
@@ -112,7 +107,6 @@ public final class CarHotspotStatus {
         return carHotspotStatus.fpHoldsExistingWlanIp(context, str);
     }
 
-    /* JADX WARN: Code duplicated, block: B:15:0x003a  */
     public final boolean fpHoldsExistingWlanIp(android.content.Context context, java.lang.String str) {
         java.lang.Object obj;
         java.lang.String string;

@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.iap2.message;
 
-/* JADX INFO: compiled from: Iap2LaneGuidance.kt */
 @kotlin.Metadata(d1 = {"\u0000,\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\b\n\u0002\b\u0005\n\u0002\u0010 \n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0012\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\bÆ\u0002\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0014\u0010\n\u001a\b\u0012\u0004\u0012\u00020\f0\u000b2\u0006\u0010\r\u001a\u00020\u000eJ\f\u0010\u000f\u001a\u00020\u0005*\u00020\u0010H\u0002J\f\u0010\u0011\u001a\u00020\u0005*\u00020\u0010H\u0002J\f\u0010\u0012\u001a\u00020\u0005*\u00020\u0010H\u0002R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0007\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\t\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000¨\u0006\u0013"}, d2 = {"Lcom/shilapi/xcertplay/iap2/message/Iap2LaneGuidance;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "LANE_INFORMATION", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "FIELD_INDEX", "FIELD_STATUS", "FIELD_ANGLE", "FIELD_ANGLE_HIGHLIGHT", "parse", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Lcom/shilapi/xcertplay/iap2/message/LaneGuidanceLane;", "payload", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "u16", "Lcom/shilapi/xcertplay/iap2/wire/Iap2Parameter;", "u8", "s16", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class Iap2LaneGuidance {
     private static final int FIELD_ANGLE = 2;
@@ -64,7 +63,6 @@ public final class Iap2LaneGuidance {
             }
         }
         return kotlin.collections.CollectionsKt.sortedWith(arrayList, new java.util.Comparator() { // from class: com.shilapi.xcertplay.iap2.message.Iap2LaneGuidance$parse$$inlined$sortedBy$1
-            /* JADX WARN: Multi-variable type inference failed */
             @Override // java.util.Comparator
             public final int compare(T t, T t2) {
                 return kotlin.comparisons.ComparisonsKt.compareValues(java.lang.Integer.valueOf(((com.shilapi.xcertplay.iap2.message.LaneGuidanceLane) t).getIndex()), java.lang.Integer.valueOf(((com.shilapi.xcertplay.iap2.message.LaneGuidanceLane) t2).getIndex()));

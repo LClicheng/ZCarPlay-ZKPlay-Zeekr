@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay;
 
-/* JADX INFO: compiled from: DiPlayActivity.kt */
 @kotlin.Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
 final /* synthetic */ class DiPlayActivity$apacPluginContentPicker$1 implements androidx.activity.result.ActivityResultCallback, kotlin.jvm.internal.FunctionAdapter {
     final /* synthetic */ com.shilapi.xcertplay.DiPlayActivity $tmp0;
@@ -24,7 +23,6 @@ final /* synthetic */ class DiPlayActivity$apacPluginContentPicker$1 implements 
         return getFunctionDelegate().hashCode();
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     public final void onActivityResult(java.util.List<? extends android.net.Uri> list) throws kotlin.NoWhenBranchMatchedException, java.io.IOException {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(list, "p0");
         this.$tmp0.previewLocalExtensions(list);

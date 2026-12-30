@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay;
 
-/* JADX INFO: compiled from: CarPlayFloatingFolderCoordinator.kt */
 @kotlin.Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
 final /* synthetic */ class CarPlayFloatingFolderCoordinator$createFolderButtonView$btn$1 extends kotlin.jvm.internal.FunctionReferenceImpl implements kotlin.jvm.functions.Function1<java.lang.Float, java.lang.Float> {
     CarPlayFloatingFolderCoordinator$createFolderButtonView$btn$1(java.lang.Object obj) {

@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.orchestration;
 
-/* JADX INFO: compiled from: CarPlayController.kt */
 @kotlin.Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
 final /* synthetic */ class CarPlayController$usbAdbGranter$1 extends kotlin.jvm.internal.FunctionReferenceImpl implements kotlin.jvm.functions.Function2<android.content.Context, android.hardware.usb.UsbDevice, com.shilapi.xcertplay.transport.IphoneUsbAdbGrant.Result> {
     CarPlayController$usbAdbGranter$1(java.lang.Object obj) {

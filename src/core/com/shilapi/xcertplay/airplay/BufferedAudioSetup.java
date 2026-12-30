@@ -1,11 +1,9 @@
 package com.shilapi.xcertplay.airplay;
 
-/* JADX INFO: compiled from: BufferedAudioSetup.kt */
 @kotlin.Metadata(d1 = {"\u00006\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010$\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010 \n\u0002\u0010\b\n\u0000\n\u0002\u0010\u0007\n\u0002\b\u0003\n\u0002\u0010\t\n\u0002\b\u0006\bÀ\u0002\u0018\u00002\u00020\u0001:\u0003\u0014\u0015\u0016B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J*\u0010\u0004\u001a\u00020\u00052\u0014\u0010\u0006\u001a\u0010\u0012\u0004\u0012\u00020\b\u0012\u0006\u0012\u0004\u0018\u00010\u00010\u00072\f\u0010\t\u001a\b\u0012\u0004\u0012\u00020\u000b0\nJ\u001e\u0010\f\u001a\u000e\u0012\u0004\u0012\u00020\u000b\u0012\u0004\u0012\u00020\r0\u00072\b\u0010\u000e\u001a\u0004\u0018\u00010\u0001H\u0002J\u001c\u0010\u000f\u001a\u00020\b2\u0014\u0010\u0006\u001a\u0010\u0012\u0004\u0012\u00020\b\u0012\u0006\u0012\u0004\u0018\u00010\u00010\u0007J\u0017\u0010\u0010\u001a\u0004\u0018\u00010\u00112\u0006\u0010\u0012\u001a\u00020\u0001H\u0002¢\u0006\u0002\u0010\u0013¨\u0006\u0017"}, d2 = {"Lcom/shilapi/xcertplay/airplay/BufferedAudioSetup;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "parse", "Lcom/shilapi/xcertplay/airplay/BufferedAudioSetup$Selection;", "stream", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "offered", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "parseSoundCheckTargets", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "raw", "diagnostic", "exactInteger", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "value", "(Ljava/lang/Object;)Ljava/lang/Long;", "Transport", "Selection", "Rejected", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class BufferedAudioSetup {
     public static final com.shilapi.xcertplay.airplay.BufferedAudioSetup INSTANCE = new com.shilapi.xcertplay.airplay.BufferedAudioSetup();
 
-    /* JADX INFO: compiled from: BufferedAudioSetup.kt */
     @kotlin.Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0010\u0010\n\u0002\b\u0006\b\u0086\u0081\u0002\u0018\u00002\b\u0012\u0004\u0012\u00020\u00000\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003j\u0002\b\u0004j\u0002\b\u0005j\u0002\b\u0006¨\u0006\u0007"}, d2 = {"Lcom/shilapi/xcertplay/airplay/BufferedAudioSetup$Transport;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Ljava/lang/String;I)V", "LEGACY_RTP", "ENHANCED_APAP", "DETECT", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public enum Transport {
         LEGACY_RTP,
@@ -22,7 +20,6 @@ public final class BufferedAudioSetup {
     private BufferedAudioSetup() {
     }
 
-    /* JADX INFO: compiled from: BufferedAudioSetup.kt */
     @kotlin.Metadata(d1 = {"\u00008\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\b\n\u0002\b\u0002\n\u0002\u0010$\n\u0002\u0010\u0007\n\u0002\b\u0015\n\u0002\u0010\u000b\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0000\b\u0086\b\u0018\u00002\u00020\u0001B?\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\b\u0010\u0006\u001a\u0004\u0018\u00010\u0007\u0012\u0006\u0010\b\u001a\u00020\u0007\u0012\u0014\b\u0002\u0010\t\u001a\u000e\u0012\u0004\u0012\u00020\u0007\u0012\u0004\u0012\u00020\u000b0\n¢\u0006\u0004\b\f\u0010\rJ\t\u0010\u0019\u001a\u00020\u0003HÆ\u0003J\t\u0010\u001a\u001a\u00020\u0005HÆ\u0003J\u0010\u0010\u001b\u001a\u0004\u0018\u00010\u0007HÆ\u0003¢\u0006\u0002\u0010\u0013J\t\u0010\u001c\u001a\u00020\u0007HÆ\u0003J\u0015\u0010\u001d\u001a\u000e\u0012\u0004\u0012\u00020\u0007\u0012\u0004\u0012\u00020\u000b0\nHÆ\u0003JN\u0010\u001e\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u00052\n\b\u0002\u0010\u0006\u001a\u0004\u0018\u00010\u00072\b\b\u0002\u0010\b\u001a\u00020\u00072\u0014\b\u0002\u0010\t\u001a\u000e\u0012\u0004\u0012\u00020\u0007\u0012\u0004\u0012\u00020\u000b0\nHÆ\u0001¢\u0006\u0002\u0010\u001fJ\u0013\u0010 \u001a\u00020!2\b\u0010\"\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010#\u001a\u00020\u0007HÖ\u0001J\t\u0010$\u001a\u00020%HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u000e\u0010\u000fR\u0011\u0010\u0004\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\u0010\u0010\u0011R\u0015\u0010\u0006\u001a\u0004\u0018\u00010\u0007¢\u0006\n\n\u0002\u0010\u0014\u001a\u0004\b\u0012\u0010\u0013R\u0011\u0010\b\u001a\u00020\u0007¢\u0006\b\n\u0000\u001a\u0004\b\u0015\u0010\u0016R\u001d\u0010\t\u001a\u000e\u0012\u0004\u0012\u00020\u0007\u0012\u0004\u0012\u00020\u000b0\n¢\u0006\b\n\u0000\u001a\u0004\b\u0017\u0010\u0018¨\u0006&"}, d2 = {"Lcom/shilapi/xcertplay/airplay/BufferedAudioSetup$Selection;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "format", "Lcom/shilapi/xcertplay/airplay/AudioFormat;", "transport", "Lcom/shilapi/xcertplay/airplay/BufferedAudioSetup$Transport;", "index", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "samples", "soundCheckTargets", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Lcom/shilapi/xcertplay/airplay/AudioFormat;Lcom/shilapi/xcertplay/airplay/BufferedAudioSetup$Transport;Ljava/lang/Integer;ILjava/util/Map;)V", "getFormat", "()Lcom/shilapi/xcertplay/airplay/AudioFormat;", "getTransport", "()Lcom/shilapi/xcertplay/airplay/BufferedAudioSetup$Transport;", "getIndex", "()Ljava/lang/Integer;", "Ljava/lang/Integer;", "getSamples", "()I", "getSoundCheckTargets", "()Ljava/util/Map;", "component1", "component2", "component3", "component4", "component5", "copy", "(Lcom/shilapi/xcertplay/airplay/AudioFormat;Lcom/shilapi/xcertplay/airplay/BufferedAudioSetup$Transport;Ljava/lang/Integer;ILjava/util/Map;)Lcom/shilapi/xcertplay/airplay/BufferedAudioSetup$Selection;", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", "hashCode", "toString", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final /* data */ class Selection {
         private final com.shilapi.xcertplay.airplay.AudioFormat format;
@@ -31,7 +28,6 @@ public final class BufferedAudioSetup {
         private final java.util.Map<java.lang.Integer, java.lang.Float> soundCheckTargets;
         private final com.shilapi.xcertplay.airplay.BufferedAudioSetup.Transport transport;
 
-        /* JADX WARN: Multi-variable type inference failed */
         public static /* synthetic */ com.shilapi.xcertplay.airplay.BufferedAudioSetup.Selection copy$default(com.shilapi.xcertplay.airplay.BufferedAudioSetup.Selection selection, com.shilapi.xcertplay.airplay.AudioFormat audioFormat, com.shilapi.xcertplay.airplay.BufferedAudioSetup.Transport transport, java.lang.Integer num, int i, java.util.Map map, int i2, java.lang.Object obj) {
             if ((i2 & 1) != 0) {
                 audioFormat = selection.format;
@@ -53,22 +49,18 @@ public final class BufferedAudioSetup {
             return selection.copy(audioFormat, transport, num2, i, map2);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final com.shilapi.xcertplay.airplay.AudioFormat getFormat() {
             return this.format;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final com.shilapi.xcertplay.airplay.BufferedAudioSetup.Transport getTransport() {
             return this.transport;
         }
 
-        /* JADX INFO: renamed from: component3, reason: from getter */
         public final java.lang.Integer getIndex() {
             return this.index;
         }
 
-        /* JADX INFO: renamed from: component4, reason: from getter */
         public final int getSamples() {
             return this.samples;
         }
@@ -141,12 +133,10 @@ public final class BufferedAudioSetup {
         }
     }
 
-    /* JADX INFO: compiled from: BufferedAudioSetup.kt */
     @kotlin.Metadata(d1 = {"\u0000\u0016\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0002\b\u0005\u0018\u00002\u00060\u0001j\u0002`\u0002B\u000f\u0012\u0006\u0010\u0003\u001a\u00020\u0004¢\u0006\u0004\b\u0005\u0010\u0006R\u0011\u0010\u0003\u001a\u00020\u0004¢\u0006\b\n\u0000\u001a\u0004\b\u0007\u0010\b¨\u0006\t"}, d2 = {"Lcom/shilapi/xcertplay/airplay/BufferedAudioSetup$Rejected;", "Ljava/lang/IllegalArgumentException;", "Lkotlin/IllegalArgumentException;", "reason", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Ljava/lang/String;)V", "getReason", "()Ljava/lang/String;", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final class Rejected extends java.lang.IllegalArgumentException {
         private final java.lang.String reason;
 
-        /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
         public Rejected(java.lang.String str) {
             super(str);
             kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, "reason");
@@ -162,7 +152,6 @@ public final class BufferedAudioSetup {
         throw new com.shilapi.xcertplay.airplay.BufferedAudioSetup.Rejected(str);
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.KotlinNothingValueException */
     private static final java.lang.Long parse$integer(java.util.Map<java.lang.String, ? extends java.lang.Object> map, java.lang.String str) throws kotlin.KotlinNothingValueException {
         java.lang.Object obj = map.get(str);
         if (obj == null) {
@@ -177,7 +166,6 @@ public final class BufferedAudioSetup {
         throw new kotlin.KotlinNothingValueException();
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.KotlinNothingValueException */
     private static final java.lang.Boolean parse$flag(java.util.Map<java.lang.String, ? extends java.lang.Object> map, java.lang.String str) throws kotlin.KotlinNothingValueException {
         boolean z;
         java.lang.Object obj = map.get(str);
@@ -200,8 +188,6 @@ public final class BufferedAudioSetup {
         return java.lang.Boolean.valueOf(z);
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.KotlinNothingValueException */
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     public final com.shilapi.xcertplay.airplay.BufferedAudioSetup.Selection parse(java.util.Map<java.lang.String, ? extends java.lang.Object> stream, java.util.List<java.lang.Integer> offered) throws kotlin.NoWhenBranchMatchedException, kotlin.KotlinNothingValueException {
         com.shilapi.xcertplay.airplay.BufferedAudioSetup.Transport transport;
         com.shilapi.xcertplay.airplay.BufferedAudioSetup.Transport transport2;
@@ -388,7 +374,6 @@ public final class BufferedAudioSetup {
         }, 30, (java.lang.Object) null);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final java.lang.CharSequence diagnostic$lambda$1(java.util.Map map, java.lang.String str) {
         java.lang.String strTake;
         java.lang.String simpleName;

@@ -1,18 +1,14 @@
 package com.shilapi.xcertplay;
 
-/* JADX INFO: compiled from: CarPlayLyrics.kt */
 @kotlin.Metadata(d1 = {"\u00000\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\t\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\u0002\n\u0002\b\u0004\b\u0000\u0018\u0000 \u00112\u00020\u0001:\u0002\u0010\u0011B\u001f\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u000e\b\u0002\u0010\u0004\u001a\b\u0012\u0004\u0012\u00020\u00060\u0005¢\u0006\u0004\b\u0007\u0010\bJ\u0010\u0010\t\u001a\u0004\u0018\u00010\n2\u0006\u0010\u000b\u001a\u00020\fJ\u0018\u0010\r\u001a\u00020\u000e2\u0006\u0010\u000b\u001a\u00020\f2\b\u0010\u000f\u001a\u0004\u0018\u00010\fR\u000e\u0010\u0002\u001a\u00020\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\u0004\u001a\b\u0012\u0004\u0012\u00020\u00060\u0005X\u0082\u0004¢\u0006\u0002\n\u0000¨\u0006\u0012"}, d2 = {"Lcom/shilapi/xcertplay/LyricCache;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "directory", "Ljava/io/File;", "now", "Lkotlin/Function0;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Ljava/io/File;Lkotlin/jvm/functions/Function0;)V", "read", "Lcom/shilapi/xcertplay/LyricCache$Entry;", "key", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "write", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "lrc", "Entry", "Companion", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class LyricCache {
 
-    /* JADX INFO: renamed from: Companion, reason: from kotlin metadata */
     public static final com.shilapi.xcertplay.LyricCache.Companion INSTANCE = new com.shilapi.xcertplay.LyricCache.Companion(null);
     public static final int MAX_FILES = 200;
     public static final long MISSING_MILLIS = 600000;
     private final java.io.File directory;
     private final kotlin.jvm.functions.Function0<java.lang.Long> now;
 
-    /* JADX INFO: renamed from: com.shilapi.xcertplay.LyricCache$1, reason: invalid class name */
-    /* JADX INFO: compiled from: CarPlayLyrics.kt */
     @kotlin.Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
     static final /* synthetic */ class AnonymousClass1 extends kotlin.jvm.internal.FunctionReferenceImpl implements kotlin.jvm.functions.Function0<java.lang.Long> {
         public static final com.shilapi.xcertplay.LyricCache.AnonymousClass1 INSTANCE = new com.shilapi.xcertplay.LyricCache.AnonymousClass1();
@@ -21,17 +17,14 @@ public final class LyricCache {
             super(0, java.lang.System.class, "currentTimeMillis", "currentTimeMillis()J", 0);
         }
 
-        /* JADX INFO: renamed from: invoke, reason: merged with bridge method [inline-methods] */
         public final java.lang.Long m441invoke() {
             return java.lang.Long.valueOf(java.lang.System.currentTimeMillis());
         }
     }
 
-    /* JADX INFO: compiled from: CarPlayLyrics.kt */
     @kotlin.Metadata(d1 = {"\u0000\u0016\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\bv\u0018\u00002\u00020\u0001:\u0002\u0002\u0003\u0082\u0001\u0002\u0004\u0005¨\u0006\u0006À\u0006\u0003"}, d2 = {"Lcom/shilapi/xcertplay/LyricCache$Entry;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Found", "Missing", "Lcom/shilapi/xcertplay/LyricCache$Entry$Found;", "Lcom/shilapi/xcertplay/LyricCache$Entry$Missing;", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public interface Entry {
 
-        /* JADX INFO: compiled from: CarPlayLyrics.kt */
         @kotlin.Metadata(d1 = {"\u0000&\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0002\b\u0007\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0002\b\u0002\b\u0086\b\u0018\u00002\u00020\u0001B\u000f\u0012\u0006\u0010\u0002\u001a\u00020\u0003¢\u0006\u0004\b\u0004\u0010\u0005J\t\u0010\b\u001a\u00020\u0003HÆ\u0003J\u0013\u0010\t\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u0003HÆ\u0001J\u0013\u0010\n\u001a\u00020\u000b2\b\u0010\f\u001a\u0004\u0018\u00010\rHÖ\u0003J\t\u0010\u000e\u001a\u00020\u000fHÖ\u0001J\t\u0010\u0010\u001a\u00020\u0003HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0006\u0010\u0007¨\u0006\u0011"}, d2 = {"Lcom/shilapi/xcertplay/LyricCache$Entry$Found;", "Lcom/shilapi/xcertplay/LyricCache$Entry;", "lrc", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Ljava/lang/String;)V", "getLrc", "()Ljava/lang/String;", "component1", "copy", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "hashCode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "toString", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
         public static final /* data */ class Found implements com.shilapi.xcertplay.LyricCache.Entry {
             private final java.lang.String lrc;
@@ -43,7 +36,6 @@ public final class LyricCache {
                 return found.copy(str);
             }
 
-            /* JADX INFO: renamed from: component1, reason: from getter */
             public final java.lang.String getLrc() {
                 return this.lrc;
             }
@@ -78,7 +70,6 @@ public final class LyricCache {
             }
         }
 
-        /* JADX INFO: compiled from: CarPlayLyrics.kt */
         @kotlin.Metadata(d1 = {"\u0000$\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0000\bÆ\n\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0013\u0010\u0004\u001a\u00020\u00052\b\u0010\u0006\u001a\u0004\u0018\u00010\u0007HÖ\u0003J\t\u0010\b\u001a\u00020\tHÖ\u0001J\t\u0010\n\u001a\u00020\u000bHÖ\u0001¨\u0006\f"}, d2 = {"Lcom/shilapi/xcertplay/LyricCache$Entry$Missing;", "Lcom/shilapi/xcertplay/LyricCache$Entry;", "<init>", "()V", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "hashCode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "toString", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
         public static final /* data */ class Missing implements com.shilapi.xcertplay.LyricCache.Entry {
             public static final com.shilapi.xcertplay.LyricCache.Entry.Missing INSTANCE = new com.shilapi.xcertplay.LyricCache.Entry.Missing();
@@ -166,7 +157,6 @@ public final class LyricCache {
             kotlin.io.FilesKt.writeText$default(file, lrc, (java.nio.charset.Charset) null, 2, (java.lang.Object) null);
             java.io.File[] fileArrListFiles = this.directory.listFiles();
             if (fileArrListFiles != null && (listSortedWith = kotlin.collections.ArraysKt.sortedWith(fileArrListFiles, new java.util.Comparator() { // from class: com.shilapi.xcertplay.LyricCache$write$lambda$3$$inlined$sortedByDescending$1
-                /* JADX WARN: Multi-variable type inference failed */
                 @Override // java.util.Comparator
                 public final int compare(T t, T t2) {
                     return kotlin.comparisons.ComparisonsKt.compareValues(java.lang.Long.valueOf(((java.io.File) t2).lastModified()), java.lang.Long.valueOf(((java.io.File) t).lastModified()));
@@ -185,7 +175,6 @@ public final class LyricCache {
         }
     }
 
-    /* JADX INFO: compiled from: CarPlayLyrics.kt */
     @kotlin.Metadata(d1 = {"\u0000 \n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\b\n\u0000\n\u0002\u0010\t\n\u0000\n\u0002\u0010\u000e\n\u0002\b\u0005\b\u0086\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J'\u0010\b\u001a\u00020\t2\u0006\u0010\n\u001a\u00020\t2\u0006\u0010\u000b\u001a\u00020\t2\n\b\u0002\u0010\f\u001a\u0004\u0018\u00010\u0007¢\u0006\u0002\u0010\rR\u000e\u0010\u0004\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0007X\u0086T¢\u0006\u0002\n\u0000¨\u0006\u000e"}, d2 = {"Lcom/shilapi/xcertplay/LyricCache$Companion;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "MAX_FILES", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "MISSING_MILLIS", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "key", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "title", "artist", "durationMillis", "(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Long;)Ljava/lang/String;", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final class Companion {
         public /* synthetic */ Companion(kotlin.jvm.internal.DefaultConstructorMarker defaultConstructorMarker) {
@@ -236,7 +225,6 @@ public final class LyricCache {
             }, 30, (java.lang.Object) null) + ".lrc";
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final java.lang.CharSequence key$lambda$2(byte b) {
             java.lang.String str = java.lang.String.format("%02x", java.util.Arrays.copyOf(new java.lang.Object[]{java.lang.Integer.valueOf(b & 255)}, 1));
             kotlin.jvm.internal.Intrinsics.checkNotNullExpressionValue(str, "format(...)");

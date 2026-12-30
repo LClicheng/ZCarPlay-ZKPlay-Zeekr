@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.orchestration;
 
-/* JADX INFO: compiled from: CarPlayController.kt */
 @kotlin.Metadata(d1 = {"\u0000O\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0002\b\u0003\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\u0012\n\u0000\n\u0002\u0010\b\n\u0002\b\u0004\n\u0002\u0010\u000e\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\t\n\u0002\u0010$\n\u0002\u0010\u0000\n\u0002\b\u0006*\u0001\u0000\b\n\u0018\u00002\u00020\u0001J\u0010\u0010\u0006\u001a\u00020\u00072\u0006\u0010\b\u001a\u00020\tH\u0016J \u0010\n\u001a\u00020\u00072\u0006\u0010\b\u001a\u00020\t2\u0006\u0010\u000b\u001a\u00020\f2\u0006\u0010\r\u001a\u00020\u000eH\u0016J\u0010\u0010\u000f\u001a\u00020\u00072\u0006\u0010\b\u001a\u00020\tH\u0016J\u0010\u0010\u0010\u001a\u00020\u00072\u0006\u0010\b\u001a\u00020\tH\u0016J\u0010\u0010\u0011\u001a\u00020\u00072\u0006\u0010\u0012\u001a\u00020\u0013H\u0016J\u0018\u0010\u0014\u001a\u00020\u00072\u0006\u0010\b\u001a\u00020\t2\u0006\u0010\u0015\u001a\u00020\u0016H\u0016J\u0010\u0010\u0017\u001a\u00020\u00072\u0006\u0010\b\u001a\u00020\tH\u0016J.\u0010\u0018\u001a\u00020\u00072\u0006\u0010\b\u001a\u00020\t2\u0006\u0010\u0019\u001a\u00020\u001a2\u0014\u0010\u0012\u001a\u0010\u0012\u0004\u0012\u00020\u0013\u0012\u0006\u0012\u0004\u0018\u00010\u001c0\u001bH\u0016J\u0010\u0010\u001d\u001a\u00020\u00072\u0006\u0010\b\u001a\u00020\tH\u0016J.\u0010\u001e\u001a\u00020\u00072\u0006\u0010\b\u001a\u00020\t2\u0006\u0010\u001f\u001a\u00020\u00132\u0014\u0010 \u001a\u0010\u0012\u0004\u0012\u00020\u0013\u0012\u0006\u0012\u0004\u0018\u00010\u001c0\u001bH\u0016J\u0010\u0010!\u001a\u00020\u00072\u0006\u0010\u0012\u001a\u00020\u0013H\u0016R\u0014\u0010\u0002\u001a\u00020\u00038VX\u0096\u0004¢\u0006\u0006\u001a\u0004\b\u0004\u0010\u0005¨\u0006\""}, d2 = {"com/shilapi/xcertplay/orchestration/CarPlayController$sessionListener$1", "Lcom/shilapi/xcertplay/airplay/AirPlaySessionListener;", "wantsTrace", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "getWantsTrace", "()Z", "onVideoFrameRendered", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "session", "Lcom/shilapi/xcertplay/airplay/AirPlaySession;", "onCornerMask", "png", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "displayWidth", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "onSessionActive", "onSessionEnded", "onTransportError", "message", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "onDeviceInfo", "info", "Lcom/shilapi/xcertplay/airplay/AirPlayDeviceInfo;", "onHostUiRequested", "onRemoteControlMessage", "streamId", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "onVideoPlaybackUiRequested", "onCommand", "type", "params", "onDebugLog", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class CarPlayController$sessionListener$1 implements com.shilapi.xcertplay.airplay.AirPlaySessionListener {
     final /* synthetic */ com.shilapi.xcertplay.orchestration.CarPlayController this$0;
@@ -49,16 +48,6 @@ public final class CarPlayController$sessionListener$1 implements com.shilapi.xc
         }
     }
 
-    /* JADX WARN: Type inference fix 'apply assigned field type' failed
-    java.lang.UnsupportedOperationException: ArgType.getObject(), call class: class jadx.core.dex.instructions.args.ArgType$PrimitiveArg
-    	at jadx.core.dex.instructions.args.ArgType.getObject(ArgType.java:596)
-    	at jadx.core.dex.attributes.nodes.ClassTypeVarsAttr.getTypeVarsMapFor(ClassTypeVarsAttr.java:35)
-    	at jadx.core.dex.nodes.utils.TypeUtils.replaceClassGenerics(TypeUtils.java:177)
-    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.insertExplicitUseCast(FixTypesVisitor.java:397)
-    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.tryFieldTypeWithNewCasts(FixTypesVisitor.java:359)
-    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.applyFieldType(FixTypesVisitor.java:309)
-    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.visit(FixTypesVisitor.java:94)
-     */
     @Override // com.shilapi.xcertplay.airplay.AirPlaySessionListener
     public void onSessionActive(final com.shilapi.xcertplay.airplay.AirPlaySession session) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(session, "session");
@@ -134,14 +123,12 @@ public final class CarPlayController$sessionListener$1 implements com.shilapi.xc
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit onSessionActive$lambda$1(com.shilapi.xcertplay.orchestration.CarPlayController carPlayController, java.lang.String str) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, com.shilapi.xcertplay.AppLocale.ITALIAN);
         carPlayController.debugLog(str);
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean onSessionActive$lambda$2(com.shilapi.xcertplay.orchestration.CarPlayController carPlayController, com.shilapi.xcertplay.airplay.AirPlaySession airPlaySession) {
         return (carPlayController.closed || carPlayController.activeSession != airPlaySession || airPlaySession.isClosed$shared()) ? false : true;
     }
@@ -219,7 +206,6 @@ public final class CarPlayController$sessionListener$1 implements com.shilapi.xc
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit onSessionEnded$lambda$5(com.shilapi.xcertplay.orchestration.CarPlayController carPlayController, java.lang.String str) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, com.shilapi.xcertplay.AppLocale.ITALIAN);
         carPlayController.debugLog(str);

@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay;
 
-/* JADX INFO: compiled from: SettingsContact.kt */
 @kotlin.Metadata(d1 = {"\u00004\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\b\n\u0002\b\u0003\n\u0002\u0010\u0007\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0002\n\u0002\b\u0005\b\u0000\u0018\u00002\u00020\u0001B\u001f\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\u0006\u0010\u0006\u001a\u00020\u0007¢\u0006\u0004\b\b\u0010\tJ\u0010\u0010\u000f\u001a\u00020\u00102\b\u0010\u0011\u001a\u0004\u0018\u00010\u000eJ\u0018\u0010\u0012\u001a\u00020\u00102\u0006\u0010\u0013\u001a\u00020\u00072\u0006\u0010\u0014\u001a\u00020\u0007H\u0014R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\n\u001a\u00020\u000bX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\f\u001a\u00020\u000bX\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\r\u001a\u0004\u0018\u00010\u000eX\u0082\u000e¢\u0006\u0002\n\u0000¨\u0006\u0015"}, d2 = {"Lcom/shilapi/xcertplay/ContactLabel;", "Landroid/widget/TextView;", "context", "Landroid/content/Context;", "footer", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "tint", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Landroid/content/Context;ZI)V", "normal", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "minimum", "data", "Lcom/shilapi/xcertplay/ContactCard;", "show", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "card", "onMeasure", "widthMeasureSpec", "heightMeasureSpec", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class ContactLabel extends android.widget.TextView {
     private com.shilapi.xcertplay.ContactCard data;
@@ -8,7 +7,6 @@ public final class ContactLabel extends android.widget.TextView {
     private final float minimum;
     private final float normal;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
     public ContactLabel(final android.content.Context context, boolean z, int i) {
         super(context);
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(context, "context");
@@ -35,7 +33,6 @@ public final class ContactLabel extends android.widget.TextView {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void _init_$lambda$3(final com.shilapi.xcertplay.ContactLabel contactLabel, final android.content.Context context, android.view.View view) {
         final java.lang.String address;
         com.shilapi.xcertplay.ContactCard contactCard = contactLabel.data;
@@ -74,7 +71,6 @@ public final class ContactLabel extends android.widget.TextView {
         }
     }
 
-    /* JADX WARN: Code duplicated, block: B:34:0x007e  */
     public final void show(com.shilapi.xcertplay.ContactCard card) {
         com.shilapi.xcertplay.ContactIcon contactIcon;
         java.lang.String path;

@@ -26,7 +26,6 @@ import kotlin.jvm.functions.Function1;
 import kotlin.jvm.internal.Intrinsics;
 import kotlin.ranges.RangesKt;
 
-/* JADX INFO: compiled from: CinemaPanel.kt */
 @Metadata(d1 = {"\u0000(\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\u0010\u0002\n\u0002\b\u0002\u001a\u0010\u0010\u0000\u001a\u00020\u00012\u0006\u0010\u0002\u001a\u00020\u0003H\u0000\u001a8\u0010\u0004\u001a\u0004\u0018\u00010\u00052\u0006\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0006\u001a\u00020\u00072\b\b\u0002\u0010\b\u001a\u00020\u00072\u0010\b\u0002\u0010\t\u001a\n\u0012\u0004\u0012\u00020\u000b\u0018\u00010\nH\u0000\u001a.\u0010\f\u001a\u0004\u0018\u00010\u00052\u0006\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0006\u001a\u00020\u00072\u0010\b\u0002\u0010\t\u001a\n\u0012\u0004\u0012\u00020\u000b\u0018\u00010\nH\u0000¨\u0006\r"}, d2 = {"cinemaWindowBounds", "Landroid/graphics/Rect;", "activity", "Landroid/app/Activity;", "showCinemaDisplayPicker", "Lcom/zcplay/ext/cinema/CinemaPanel;", "night", "", "mainInFloatingWindow", "onDismiss", "Lkotlin/Function0;", "", "showCinemaSpeedPicker", AirPlayCinemaExtensionPlugin.MODULE_ID}, k = 2, mv = {2, 2, 0}, xi = 48)
 public final class CinemaPanelKt {
     public static final Rect fpTheaterViewportBounds(Activity activity) {
@@ -62,7 +61,6 @@ public final class CinemaPanelKt {
         Intrinsics.checkNotNullParameter(activity, "activity");
         Activity activity2 = activity;
         final List listSortedWith = CollectionsKt.sortedWith(CinemaSessionController.INSTANCE.fpCatalogDisplays(activity2), new Comparator() { // from class: com.zcplay.ext.cinema.CinemaPanelKt$showCinemaDisplayPicker$$inlined$sortedBy$1
-            /* JADX WARN: Multi-variable type inference failed */
             @Override // java.util.Comparator
             public final int compare(T t, T t2) {
                 return ComparisonsKt.compareValues(Integer.valueOf(((CinemaDisplayChoice) t).getDisplayId()), Integer.valueOf(((CinemaDisplayChoice) t2).getDisplayId()));
@@ -91,7 +89,6 @@ public final class CinemaPanelKt {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit showCinemaDisplayPicker$lambda$3(List list, Activity activity, boolean z, int i) {
         if (!CinemaSessionController.INSTANCE.fpSelectPlaybackPanel(((CinemaDisplayChoice) list.get(i)).getDisplayId(), activity, z)) {
             Activity activity2 = activity;
@@ -221,20 +218,17 @@ public final class CinemaPanelKt {
         return cinemaPanel.show(function0);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void showCinemaSpeedPicker$lambda$8$lambda$6(List list, CinemaPanel cinemaPanel, AdapterView adapterView, View view, int i, long j) {
         CinemaSessionController.setPlaybackSpeed$default(CinemaSessionController.INSTANCE, ((Number) list.get(i)).floatValue(), false, 2, null);
         cinemaPanel.dismiss();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit showCinemaSpeedPicker$lambda$9(CinemaPanel cinemaPanel) {
         CinemaSessionController.INSTANCE.fpRewindPlaybackVel();
         cinemaPanel.dismiss();
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit showCinemaSpeedPicker$lambda$10(CinemaPanel cinemaPanel) {
         cinemaPanel.dismiss();
         return Unit.INSTANCE;

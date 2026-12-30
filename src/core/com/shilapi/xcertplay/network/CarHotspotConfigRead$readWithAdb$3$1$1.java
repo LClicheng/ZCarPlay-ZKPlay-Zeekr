@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.network;
 
-/* JADX INFO: compiled from: CarHotspotConfigRead.kt */
 @kotlin.Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
 final /* synthetic */ class CarHotspotConfigRead$readWithAdb$3$1$1 extends kotlin.jvm.internal.FunctionReferenceImpl implements kotlin.jvm.functions.Function2<java.lang.String, java.lang.Integer, java.lang.String> {
     CarHotspotConfigRead$readWithAdb$3$1$1(java.lang.Object obj) {

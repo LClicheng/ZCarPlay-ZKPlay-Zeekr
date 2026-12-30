@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.airplay;
 
-/* JADX INFO: compiled from: VideoInCar.kt */
 @kotlin.Metadata(d1 = {"\u0000h\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0002\b\u0003\n\u0002\u0010\"\n\u0002\b\u0003\n\u0002\u0010\b\n\u0002\b\u0003\n\u0002\u0010\u000b\n\u0002\b\u0005\n\u0002\u0010 \n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0006\n\u0002\u0010\t\n\u0000\n\u0002\u0010$\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0007\n\u0002\u0018\u0002\n\u0002\b\t\n\u0002\u0010\u0006\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\b\bÆ\u0002\u0018\u00002\u00020\u0001:\u0002?@B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0018\u0010\u001b\u001a\u00020\u00112\u0006\u0010\u001c\u001a\u00020\u00052\b\b\u0002\u0010\u001d\u001a\u00020\u0011J\u000e\u0010\u001e\u001a\u00020\u00052\u0006\u0010\u001f\u001a\u00020 J$\u0010!\u001a\u0010\u0012\u0004\u0012\u00020\u0005\u0012\u0006\u0012\u0004\u0018\u00010\u00010\"2\u0006\u0010\u001f\u001a\u00020 2\u0006\u0010\u0010\u001a\u00020\u0011J(\u0010#\u001a\u0004\u0018\u00010$2\u0014\u0010%\u001a\u0010\u0012\u0004\u0012\u00020\u0005\u0012\u0006\u0012\u0004\u0018\u00010\u00010\"2\b\b\u0002\u0010\u001d\u001a\u00020\u0011J#\u0010&\u001a\u0004\u0018\u00010\r2\u0014\u0010%\u001a\u0010\u0012\u0004\u0012\u00020\u0005\u0012\u0006\u0012\u0004\u0018\u00010\u00010\"¢\u0006\u0002\u0010'J2\u0010(\u001a\u0010\u0012\u0004\u0012\u00020\u0005\u0012\u0006\u0012\u0004\u0018\u00010\u00010\"2\b\u0010)\u001a\u0004\u0018\u00010\u00012\b\u0010*\u001a\u0004\u0018\u00010\u00012\b\u0010+\u001a\u0004\u0018\u00010,J\u001e\u0010-\u001a\u0010\u0012\u0004\u0012\u00020\u0005\u0012\u0006\u0012\u0004\u0018\u00010\u00010\"2\b\u0010)\u001a\u0004\u0018\u00010\u0001J2\u0010.\u001a\u0010\u0012\u0004\u0012\u00020\u0005\u0012\u0006\u0012\u0004\u0018\u00010\u00010\"2\b\u0010)\u001a\u0004\u0018\u00010\u00012\b\u0010/\u001a\u0004\u0018\u00010\u00012\b\u0010+\u001a\u0004\u0018\u00010,J&\u00100\u001a\u0010\u0012\u0004\u0012\u00020\u0005\u0012\u0006\u0012\u0004\u0018\u00010\u00010\"2\b\u0010*\u001a\u0004\u0018\u00010\u00012\u0006\u00101\u001a\u00020\rJ&\u00102\u001a\u0010\u0012\u0004\u0012\u00020\u0005\u0012\u0006\u0012\u0004\u0018\u00010\u00010\"2\u0006\u00103\u001a\u00020\u00112\b\u0010*\u001a\u0004\u0018\u00010\u0001J\u001c\u00104\u001a\u0010\u0012\u0004\u0012\u00020\u0005\u0012\u0006\u0012\u0004\u0018\u00010\u00010\"2\u0006\u00105\u001a\u000206JP\u00107\u001a:\u0012\u0004\u0012\u00020\u0005\u0012\u0012\u0012\u0010\u0012\u0004\u0012\u00020\u0005\u0012\u0006\u0012\u0004\u0018\u00010\u00010\"08j\u001c\u0012\u0004\u0012\u00020\u0005\u0012\u0012\u0012\u0010\u0012\u0004\u0012\u00020\u0005\u0012\u0006\u0012\u0004\u0018\u00010\u00010\"`92\u0006\u0010:\u001a\u0002062\u0006\u0010;\u001a\u000206H\u0002J(\u0010<\u001a\u0010\u0012\u0004\u0012\u00020\u0005\u0012\u0006\u0012\u0004\u0018\u00010\u00010\"*\u0010\u0012\u0004\u0012\u00020\u0005\u0012\u0006\u0012\u0004\u0018\u00010\u00010\"H\u0002J\u001f\u00105\u001a\u0004\u0018\u0001062\u000e\u0010=\u001a\n\u0012\u0002\b\u0003\u0012\u0002\b\u00030\"H\u0002¢\u0006\u0002\u0010>R\u000e\u0010\u0004\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0007\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u0017\u0010\b\u001a\b\u0012\u0004\u0012\u00020\u00050\t¢\u0006\b\n\u0000\u001a\u0004\b\n\u0010\u000bR\u000e\u0010\f\u001a\u00020\rX\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u000e\u001a\u00020\rX\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u000f\u001a\u00020\rX\u0086T¢\u0006\u0002\n\u0000R\u001a\u0010\u0010\u001a\u00020\u0011X\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b\u0012\u0010\u0013\"\u0004\b\u0014\u0010\u0015R\u0014\u0010\u0016\u001a\b\u0012\u0004\u0012\u00020\r0\u0017X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0018\u001a\u00020\u0019X\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\u001a\u001a\b\u0012\u0004\u0012\u00020\u00050\tX\u0082\u0004¢\u0006\u0002\n\u0000¨\u0006A"}, d2 = {"Lcom/shilapi/xcertplay/airplay/VideoInCar;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "FEATURE", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "UI_URL", "SETTINGS_CHANNEL_UUID", "REMOTE_CONTROL_UUIDS", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "getREMOTE_CONTROL_UUIDS", "()Ljava/util/Set;", "ERROR_NETWORK", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "ERROR_DECODER", "ERROR_INCOMPATIBLE_ASSET", "allowed", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "getAllowed", "()Z", "setAllowed", "(Z)V", "ADDITIONAL_FEATURE_BITS", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "APP_SCHEME", "Lkotlin/text/Regex;", "NOT_APP_SCHEMES", "isPlayableUrl", "url", "iphoneLoadsAppSchemes", "featuresEx", "legacyFeatures", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "info", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "parseItem", "Lcom/shilapi/xcertplay/airplay/VideoInCar$Item;", "message", "seekMillis", "(Ljava/util/Map;)Ljava/lang/Integer;", "playbackInfoResponse", "messageId", "itemUuid", "state", "Lcom/shilapi/xcertplay/airplay/VideoInCar$PlayerState;", "seekResponse", "propertyResponse", "key", "errorNotification", "code", "playbackStateNotification", "playing", "cmTime", "seconds", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "range", "Ljava/util/LinkedHashMap;", "Lkotlin/collections/LinkedHashMap;", "start", "duration", "withoutNulls", "time", "(Ljava/util/Map;)Ljava/lang/Double;", "Item", "PlayerState", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class VideoInCar {
     public static final int ERROR_DECODER = -12911;
@@ -72,7 +71,6 @@ public final class VideoInCar {
         return kotlin.collections.MapsKt.linkedMapOf(new kotlin.Pair[]{kotlin.TuplesKt.to("videoPlaybackAllowed", java.lang.Boolean.valueOf(allowed2)), kotlin.TuplesKt.to("featuresEx", featuresEx(legacyFeatures)), kotlin.TuplesKt.to("playbackCapabilities", kotlin.collections.MapsKt.linkedMapOf(new kotlin.Pair[]{kotlin.TuplesKt.to("supportsOfflineHLS", false), kotlin.TuplesKt.to("supportsAirPlayVideoWithSharePlay", false), kotlin.TuplesKt.to("supportsInterstitials", false), kotlin.TuplesKt.to("supportsIntegratedTimeline", false), kotlin.TuplesKt.to("supportsAVMetrics", false), kotlin.TuplesKt.to("supportsUIForAudioOnlyContent", true), kotlin.TuplesKt.to("supportsFPSSecureStop", false)}))});
     }
 
-    /* JADX INFO: compiled from: VideoInCar.kt */
     @kotlin.Metadata(d1 = {"\u0000\"\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0002\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\b\n\u0002\b\r\n\u0002\u0010\u000b\n\u0002\b\u0004\b\u0086\b\u0018\u00002\u00020\u0001B!\u0012\b\u0010\u0002\u001a\u0004\u0018\u00010\u0001\u0012\u0006\u0010\u0003\u001a\u00020\u0004\u0012\u0006\u0010\u0005\u001a\u00020\u0006¢\u0006\u0004\b\u0007\u0010\bJ\u000b\u0010\u000f\u001a\u0004\u0018\u00010\u0001HÆ\u0003J\t\u0010\u0010\u001a\u00020\u0004HÆ\u0003J\t\u0010\u0011\u001a\u00020\u0006HÆ\u0003J)\u0010\u0012\u001a\u00020\u00002\n\b\u0002\u0010\u0002\u001a\u0004\u0018\u00010\u00012\b\b\u0002\u0010\u0003\u001a\u00020\u00042\b\b\u0002\u0010\u0005\u001a\u00020\u0006HÆ\u0001J\u0013\u0010\u0013\u001a\u00020\u00142\b\u0010\u0015\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010\u0016\u001a\u00020\u0006HÖ\u0001J\t\u0010\u0017\u001a\u00020\u0004HÖ\u0001R\u0013\u0010\u0002\u001a\u0004\u0018\u00010\u0001¢\u0006\b\n\u0000\u001a\u0004\b\t\u0010\nR\u0011\u0010\u0003\u001a\u00020\u0004¢\u0006\b\n\u0000\u001a\u0004\b\u000b\u0010\fR\u0011\u0010\u0005\u001a\u00020\u0006¢\u0006\b\n\u0000\u001a\u0004\b\r\u0010\u000e¨\u0006\u0018"}, d2 = {"Lcom/shilapi/xcertplay/airplay/VideoInCar$Item;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "uuid", "url", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "startMillis", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Ljava/lang/Object;Ljava/lang/String;I)V", "getUuid", "()Ljava/lang/Object;", "getUrl", "()Ljava/lang/String;", "getStartMillis", "()I", "component1", "component2", "component3", "copy", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", "hashCode", "toString", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final /* data */ class Item {
         private final int startMillis;
@@ -92,17 +90,14 @@ public final class VideoInCar {
             return item.copy(obj, str, i);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final java.lang.Object getUuid() {
             return this.uuid;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final java.lang.String getUrl() {
             return this.url;
         }
 
-        /* JADX INFO: renamed from: component3, reason: from getter */
         public final int getStartMillis() {
             return this.startMillis;
         }
@@ -197,7 +192,6 @@ public final class VideoInCar {
         return java.lang.Integer.valueOf((int) kotlin.ranges.RangesKt.coerceIn((long) (dFpOpSeconds.doubleValue() * ((double) 1000)), 0L, 2147483647L));
     }
 
-    /* JADX INFO: compiled from: VideoInCar.kt */
     @kotlin.Metadata(d1 = {"\u0000&\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0010\u0006\n\u0002\b\u0014\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0000\b\u0086\b\u0018\u00002\u00020\u0001B/\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0003\u0012\u0006\u0010\u0005\u001a\u00020\u0006\u0012\u0006\u0010\u0007\u001a\u00020\u0006\u0012\u0006\u0010\b\u001a\u00020\u0006¢\u0006\u0004\b\t\u0010\nJ\t\u0010\u0012\u001a\u00020\u0003HÆ\u0003J\t\u0010\u0013\u001a\u00020\u0003HÆ\u0003J\t\u0010\u0014\u001a\u00020\u0006HÆ\u0003J\t\u0010\u0015\u001a\u00020\u0006HÆ\u0003J\t\u0010\u0016\u001a\u00020\u0006HÆ\u0003J;\u0010\u0017\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u00032\b\b\u0002\u0010\u0005\u001a\u00020\u00062\b\b\u0002\u0010\u0007\u001a\u00020\u00062\b\b\u0002\u0010\b\u001a\u00020\u0006HÆ\u0001J\u0013\u0010\u0018\u001a\u00020\u00032\b\u0010\u0019\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010\u001a\u001a\u00020\u001bHÖ\u0001J\t\u0010\u001c\u001a\u00020\u001dHÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u000b\u0010\fR\u0011\u0010\u0004\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\r\u0010\fR\u0011\u0010\u0005\u001a\u00020\u0006¢\u0006\b\n\u0000\u001a\u0004\b\u000e\u0010\u000fR\u0011\u0010\u0007\u001a\u00020\u0006¢\u0006\b\n\u0000\u001a\u0004\b\u0010\u0010\u000fR\u0011\u0010\b\u001a\u00020\u0006¢\u0006\b\n\u0000\u001a\u0004\b\u0011\u0010\u000f¨\u0006\u001e"}, d2 = {"Lcom/shilapi/xcertplay/airplay/VideoInCar$PlayerState;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "prepared", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "playing", "positionSeconds", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "durationSeconds", "bufferedSeconds", "<init>", "(ZZDDD)V", "getPrepared", "()Z", "getPlaying", "getPositionSeconds", "()D", "getDurationSeconds", "getBufferedSeconds", "component1", "component2", "component3", "component4", "component5", "copy", "equals", "other", "hashCode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "toString", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final /* data */ class PlayerState {
         private final double bufferedSeconds;
@@ -227,27 +221,22 @@ public final class VideoInCar {
             return playerState.copy(z, z2, d, d5, d4);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final boolean getPrepared() {
             return this.prepared;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final boolean getPlaying() {
             return this.playing;
         }
 
-        /* JADX INFO: renamed from: component3, reason: from getter */
         public final double getPositionSeconds() {
             return this.positionSeconds;
         }
 
-        /* JADX INFO: renamed from: component4, reason: from getter */
         public final double getDurationSeconds() {
             return this.durationSeconds;
         }
 
-        /* JADX INFO: renamed from: component5, reason: from getter */
         public final double getBufferedSeconds() {
             return this.bufferedSeconds;
         }
@@ -339,7 +328,6 @@ public final class VideoInCar {
         return fpOpWithoutNulls(kotlin.collections.MapsKt.linkedMapOf(new kotlin.Pair[]{kotlin.TuplesKt.to("type", "seek"), kotlin.TuplesKt.to("kind", "response"), kotlin.TuplesKt.to("messageID", obj)}));
     }
 
-    /* JADX WARN: Code duplicated, block: B:22:0x005e  */
     public final java.util.Map<java.lang.String, java.lang.Object> fpPropertyResp(java.lang.Object obj, java.lang.Object obj2, com.shilapi.xcertplay.airplay.VideoInCar.PlayerState playerState) {
         java.lang.Object objListOf;
         boolean z = playerState != null && playerState.fpFetchPrepared();

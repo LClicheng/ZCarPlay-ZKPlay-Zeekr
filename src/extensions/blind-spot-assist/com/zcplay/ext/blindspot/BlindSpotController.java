@@ -60,7 +60,6 @@ import kotlin.ranges.RangesKt;
 import kotlin.text.CharsKt;
 import kotlin.text.StringsKt;
 
-/* JADX INFO: compiled from: BlindSpotController.kt */
 @Metadata(d1 = {"\u0000í\u0001\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0002\b\u0002\n\u0002\u0010\t\n\u0002\b\u0006\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010!\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u000b\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\b\u0003\n\u0002\u0010\u0002\n\u0002\b\u000b\n\u0002\u0018\u0002\n\u0002\b\b\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\f\n\u0002\u0018\u0002\n\u0002\b\u0007\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010 \n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b0*\u0001P\bÀ\u0002\u0018\u00002\u00020\u0001:\b²\u0001³\u0001´\u0001µ\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u000e\u0010R\u001a\u00020S2\u0006\u0010T\u001a\u00020\u0016J\u0006\u0010U\u001a\u00020SJ\u0010\u0010V\u001a\u00020'2\u0006\u0010W\u001a\u00020\u0013H\u0002J\u000e\u0010X\u001a\u00020S2\u0006\u0010W\u001a\u00020\u0013J\u000e\u0010Y\u001a\u00020S2\u0006\u0010T\u001a\u00020\u001eJ\u001f\u0010Z\u001a\u00020S2\u0006\u0010T\u001a\u00020\u001e2\n\b\u0002\u0010[\u001a\u0004\u0018\u00010'¢\u0006\u0002\u0010\\J\u000e\u0010]\u001a\u00020S2\u0006\u0010T\u001a\u00020\u001eJ\u000e\u0010^\u001a\u00020_2\u0006\u0010`\u001a\u00020HJ\u0006\u0010a\u001a\u00020'J\u0010\u0010b\u001a\u00020S2\b\b\u0002\u0010c\u001a\u00020'J\b\u0010d\u001a\u00020SH\u0002J\u0006\u0010e\u001a\u00020SJ\u0018\u0010f\u001a\u00020'2\u0010\b\u0002\u0010g\u001a\n\u0012\u0004\u0012\u00020S\u0018\u00010hJ\u0006\u0010i\u001a\u00020SJ\u0016\u0010j\u001a\u00020S2\u0006\u0010k\u001a\u00020l2\u0006\u0010m\u001a\u00020\u001cJ\u0018\u0010n\u001a\u00020S2\u0006\u0010k\u001a\u00020l2\b\b\u0002\u0010o\u001a\u00020'J\u001a\u0010p\u001a\u00020S2\u0006\u0010q\u001a\u00020-2\b\b\u0002\u0010r\u001a\u00020'H\u0002J\u0010\u0010s\u001a\u00020S2\u0006\u0010t\u001a\u00020!H\u0002JF\u0010u\u001a\u00020S2\u0006\u0010v\u001a\u00020l2\u0006\u0010T\u001a\u00020\u00162\u0006\u0010w\u001a\u00020\u00052\u0006\u0010x\u001a\u00020y2\b\b\u0002\u0010z\u001a\u00020'2\b\b\u0002\u0010{\u001a\u00020'2\b\b\u0002\u0010|\u001a\u00020\bH\u0002J\u0012\u0010}\u001a\u00020S2\b\b\u0002\u0010[\u001a\u00020'H\u0002JV\u0010~\u001a\u00020'2\u0006\u0010m\u001a\u00020\u001c2\u0006\u0010w\u001a\u00020\u00052\u0006\u0010x\u001a\u00020y2\b\u0010\u007f\u001a\u0004\u0018\u00010\u00132\b\b\u0002\u0010z\u001a\u00020'2\b\b\u0002\u0010{\u001a\u00020'2\b\b\u0002\u0010|\u001a\u00020\b2\f\b\u0002\u0010\u0080\u0001\u001a\u0005\u0018\u00010\u0081\u0001H\u0002J\u001a\u0010\u0082\u0001\u001a\t\u0012\u0004\u0012\u00020\u00130\u0083\u00012\b\u0010\u007f\u001a\u0004\u0018\u00010\u0013H\u0002J\u000b\u0010\u0084\u0001\u001a\u0004\u0018\u00010\u0013H\u0002J \u0010\u0085\u0001\u001a\u0011\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020y\u0018\u00010\u0086\u00012\u0006\u0010k\u001a\u00020lH\u0002J\t\u0010\u0087\u0001\u001a\u00020'H\u0002J\u0014\u0010\u0088\u0001\u001a\u00020S2\t\b\u0002\u0010\u0089\u0001\u001a\u00020'H\u0002J\u001a\u0010\u008a\u0001\u001a\u00020S2\u0006\u0010t\u001a\u00020!2\u0007\u0010\u008b\u0001\u001a\u00020\u0005H\u0002J\u0014\u0010\u008c\u0001\u001a\u00020S2\t\b\u0002\u0010\u0089\u0001\u001a\u00020'H\u0002J\u001c\u0010\u008d\u0001\u001a\u00020'2\u0011\b\u0002\u0010\u008e\u0001\u001a\n\u0012\u0004\u0012\u00020S\u0018\u00010hH\u0002J\u001b\u0010\u008f\u0001\u001a\u00020'2\u0007\u0010\u0090\u0001\u001a\u00020\u00012\u0007\u0010\u008e\u0001\u001a\u00020CH\u0002J\u001b\u0010\u0091\u0001\u001a\u00020'2\u0007\u0010\u0090\u0001\u001a\u00020\u00012\u0007\u0010\u0092\u0001\u001a\u00020CH\u0002J\t\u0010\u0093\u0001\u001a\u00020SH\u0002J\u0014\u0010\u0094\u0001\u001a\u00020S2\t\b\u0002\u0010\u0095\u0001\u001a\u00020'H\u0002J\t\u0010\u0097\u0001\u001a\u00020SH\u0002J\u0011\u0010\u0098\u0001\u001a\u00020S2\u0006\u0010v\u001a\u00020lH\u0002J\t\u0010\u0099\u0001\u001a\u00020SH\u0002J\u0018\u0010\u009a\u0001\u001a\t\u0012\u0004\u0012\u00020\u001c0\u0083\u00012\u0006\u0010v\u001a\u00020lH\u0002J\t\u0010\u009b\u0001\u001a\u00020'H\u0002J\u0011\u0010\u009c\u0001\u001a\u00020'2\u0006\u0010v\u001a\u00020lH\u0002J\u001a\u0010\u009d\u0001\u001a\u00020S2\u0006\u0010T\u001a\u00020\u00162\u0007\u0010\u008b\u0001\u001a\u00020\u0005H\u0002J\u0012\u0010£\u0001\u001a\u00020S2\u0007\u0010¤\u0001\u001a\u00020\bH\u0002J\t\u0010¥\u0001\u001a\u00020SH\u0002J\u001a\u0010¦\u0001\u001a\u00020S2\u0006\u0010T\u001a\u00020\u00162\u0007\u0010\u008b\u0001\u001a\u00020\u0005H\u0002J\u0014\u0010§\u0001\u001a\u00020S2\t\b\u0002\u0010\u008b\u0001\u001a\u00020\u0005H\u0002J\t\u0010¨\u0001\u001a\u00020SH\u0002J\t\u0010©\u0001\u001a\u00020SH\u0002J\t\u0010ª\u0001\u001a\u00020SH\u0002J\t\u0010«\u0001\u001a\u00020SH\u0002J\u0018\u0010¬\u0001\u001a\u0004\u0018\u00010\u00132\u000b\b\u0002\u0010\u00ad\u0001\u001a\u0004\u0018\u00010\u0013H\u0002J\u0016\u0010®\u0001\u001a\u0004\u0018\u00010\u00132\t\u0010\u00ad\u0001\u001a\u0004\u0018\u00010\u0013H\u0002J\u0011\u0010¯\u0001\u001a\u00020'2\u0006\u0010k\u001a\u00020lH\u0002J\u0012\u0010°\u0001\u001a\u00020S2\u0007\u0010±\u0001\u001a\u00020\u0005H\u0002R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0007\u001a\u00020\bX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\t\u001a\u00020\bX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\n\u001a\u00020\bX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u000b\u001a\u00020\bX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\f\u001a\u00020\bX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\r\u001a\u00020\bX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u000e\u001a\u00020\u000fX\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010\u0010\u001a\u000e\u0012\n\u0012\b\u0012\u0004\u0012\u00020\u00130\u00120\u0011X\u0082\u0004¢\u0006\u0002\n\u0000R\u0016\u0010\u0014\u001a\n\u0012\u0004\u0012\u00020\u0013\u0018\u00010\u0012X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u0015\u001a\u0004\u0018\u00010\u0016X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u0017\u001a\u0004\u0018\u00010\u0018X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u0019\u001a\u0004\u0018\u00010\u001aX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u001b\u001a\u00020\u001cX\u0082\u000e¢\u0006\u0002\n\u0000R\u0016\u0010\u001d\u001a\n\u0012\u0004\u0012\u00020\u001e\u0018\u00010\u0012X\u0082\u000e¢\u0006\u0002\n\u0000R*\u0010\u001f\u001a\u001e\u0012\u0004\u0012\u00020\u001c\u0012\u0004\u0012\u00020!0 j\u000e\u0012\u0004\u0012\u00020\u001c\u0012\u0004\u0012\u00020!`\"X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010#\u001a\u0004\u0018\u00010!X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010$\u001a\u00020\u001cX\u0082\u000e¢\u0006\u0002\n\u0000R\u0016\u0010%\u001a\n\u0012\u0004\u0012\u00020\u0013\u0018\u00010\u0012X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010&\u001a\u00020'X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010(\u001a\u0004\u0018\u00010)X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010*\u001a\u0004\u0018\u00010+X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010,\u001a\u00020-X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010.\u001a\u00020/X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00100\u001a\u00020'X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00101\u001a\u00020/X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00102\u001a\u000203X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u00104\u001a\u00020'X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00105\u001a\u00020'X\u0082\u000e¢\u0006\u0002\n\u0000R\u0016\u00106\u001a\n\u0012\u0004\u0012\u000207\u0018\u00010\u0012X\u0082\u000e¢\u0006\u0002\n\u0000R(\u00109\u001a\u0004\u0018\u0001072\b\u00108\u001a\u0004\u0018\u0001078B@BX\u0082\u000e¢\u0006\f\u001a\u0004\b:\u0010;\"\u0004\b<\u0010=R\u000e\u0010>\u001a\u00020'X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010?\u001a\u00020'X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010@\u001a\u00020'X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010A\u001a\u00020\u001cX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010B\u001a\u0004\u0018\u00010CX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010D\u001a\u0004\u0018\u00010CX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010E\u001a\u0004\u0018\u00010CX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010F\u001a\u0004\u0018\u00010CX\u0082\u000e¢\u0006\u0002\n\u0000R\u0016\u0010G\u001a\n\u0012\u0004\u0012\u00020H\u0018\u00010\u0012X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010I\u001a\u00020'X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010J\u001a\u00020'X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010K\u001a\u0004\u0018\u00010\u0001X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010L\u001a\u0004\u0018\u00010MX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010N\u001a\u00020'X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010O\u001a\u00020PX\u0082\u0004¢\u0006\u0004\n\u0002\u0010QR\u000f\u0010\u0096\u0001\u001a\u00020CX\u0082\u0004¢\u0006\u0002\n\u0000R\u000f\u0010\u009e\u0001\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000f\u0010\u009f\u0001\u001a\u00020'X\u0082\u000e¢\u0006\u0002\n\u0000R\u000f\u0010 \u0001\u001a\u00020'X\u0082\u000e¢\u0006\u0002\n\u0000R\u000f\u0010¡\u0001\u001a\u00020\u001cX\u0082\u000e¢\u0006\u0002\n\u0000R\u000f\u0010¢\u0001\u001a\u00020CX\u0082\u0004¢\u0006\u0002\n\u0000¨\u0006¶\u0001"}, d2 = {"Lcom/zcplay/ext/blindspot/BlindSpotController;", "", "<init>", "()V", "TAG", "", "ACTION_KEEP_ALIVE", "CONFIG_REFRESH_DEBOUNCE_MS", "", "MIRROR_YIELD_SETTLE_MS", "MIRROR_HANDOFF_OPEN_FALLBACK_MS", "MIRROR_FIRST_FRAME_TIMEOUT_MS", "LEGACY_MIRROR_COVER_DISMISS_MS", "MIRROR_RESTORE_DELAY_MS", "mainHandler", "Landroid/os/Handler;", "liveHostActivities", "", "Ljava/lang/ref/WeakReference;", "Landroid/app/Activity;", "resumedHostActivityRef", "runtimeHost", "Lcom/zcplay/plugin/sdk/PluginRuntimeHost;", "appCallbacksRegistered", "Landroid/app/Application;", "signalMonitor", "Lcom/zcplay/ext/blindspot/BlindSpotSignalMonitor;", "monitorGeneration", "", "mainDisplayHostRef", "Lcom/zcplay/ext/blindspot/BlindSpotController$MainDisplayOverlayHost;", "followers", "Ljava/util/LinkedHashMap;", "Lcom/zcplay/ext/blindspot/BlindSpotController$BlindSpotPresentation;", "Lkotlin/collections/LinkedHashMap;", "activePresentation", "activePresentationDisplayId", "activePresentationOwnerRef", "activePresentationOverlayBacked", "", "displayListener", "Landroid/hardware/display/DisplayManager$DisplayListener;", "registeredDisplayManager", "Landroid/hardware/display/DisplayManager;", "latestState", "Lcom/zcplay/ext/blindspot/BlindSpotLiveState;", "lastAppliedSide", "Lcom/zcplay/ext/blindspot/BlindSpotSide;", "lastAppliedPip", "abortedSide", "turnRetry", "Lcom/zcplay/ext/blindspot/BlindSpotTurnRetry;", "retryOnCameraReady", "calibrationActive", "hudEditorRef", "Lcom/zcplay/ext/blindspot/BlindSpotHudCalibrationDialog;", "value", "hudEditor", "getHudEditor", "()Lcom/zcplay/ext/blindspot/BlindSpotHudCalibrationDialog;", "setHudEditor", "(Lcom/zcplay/ext/blindspot/BlindSpotHudCalibrationDialog;)V", "yieldedStreamingMirror", "mirrorWindowKeptAlive", "exitingToMirrorInProgress", "handoffGen", "pendingConfigRefreshRunnable", "Ljava/lang/Runnable;", "pendingOpenAfterYieldRunnable", "pendingMirrorRestoreRunnable", "pendingExitDismissRunnable", "activeKeepAliveServiceRef", "Landroid/app/Service;", "keepAliveDelegateAlive", "keepAliveHasCameraType", "hostServiceCompanionObj", "hostServiceIsRunningMethod", "Ljava/lang/reflect/Method;", "hostServiceLookupDone", "lifecycleCallbacks", "com/zcplay/ext/blindspot/BlindSpotController$lifecycleCallbacks$1", "Lcom/zcplay/ext/blindspot/BlindSpotController$lifecycleCallbacks$1;", "attach", "", "host", "detach", "isSecondaryMirrorActivity", "activity", "rememberHostActivity", "registerMainDisplayHost", "onMainWindowHidden", "transientFailure", "(Lcom/zcplay/ext/blindspot/BlindSpotController$MainDisplayOverlayHost;Ljava/lang/Boolean;)V", "unregisterMainDisplayHost", "createServiceDelegate", "Lcom/zcplay/shell/api/ServiceDelegate;", "service", "isSignalChannelConnected", "refreshConfig", "immediate", "refreshConfigImmediate", "syncActiveTargetNow", "suspendForCalibration", "onCameraReady", "Lkotlin/Function0;", "resumeAfterCalibration", "openHudCalibration", "context", "Landroid/content/Context;", "displayId", "openCalibrationDialog", "initialRight", "applyLiveStateOnMain", "state", "forceFullSync", "beginSeamlessExitBackToStreamingMirror", "pres", "showOnTargetDisplay", "app", "cameraId", "spec", "Lcom/zcplay/ext/blindspot/BlindSpotRenderSpec;", "deferCameraOpen", "mirrorHandoffInFlight", "triggerAtMs", "releaseUnroutableTurn", "showPresentationOnDisplay", "preferredActivity", "source", "Lcom/zcplay/ext/blindspot/BlindSpotDewarpGlEngine;", "collectCandidateHostActivities", "", "queryMirrorHostActivity", "resolveCurrentCameraAndSpec", "Lkotlin/Pair;", "isAnyOutputActive", "stopAllActiveOutputs", "suppressDimRelease", "handlePresentationBlankAbort", "reason", "dismissPresentationOnly", "yieldStreamingMirrorLegacyIfRunning", "onReleased", "trySuspendMirrorKeepWindow", "sm", "tryResumeMirrorKeepWindow", "onFirstFrameReady", "scheduleMirrorRestoreIfNeeded", "restoreYieldedStreamingMirrorNowIfNeeded", "force", "targetRefresh", "scheduleTargetRefresh", "registerDisplayWatcher", "unregisterDisplayWatcher", "currentTargets", "isPluginHostServiceRunningForBlindSpot", "isKeepAliveCameraFgsReady", "syncKeepAliveServicePolicy", "nextRequestMs", "pendingStart", "checkingService", "serviceRetries", "checkService", "scheduleServiceCheck", "delay", "cancelServiceCheck", "ensureKeepAliveServiceIfNeeded", "stopKeepAliveServiceIfNeeded", "cancelPendingTasks", "cancelPendingOpenAfterYield", "cancelPendingMirrorRestore", "cancelPendingExitDismiss", "pickLiveHostActivity", "excluding", "findLiveActivityViaActivityThread", "hasOverlayPermission", "log", "msg", "MainDisplayOverlayHost", "BlindSpotPresentation", "BlindSpotClusterDimHelper", "BlindSpotServiceDelegate", BlindSpotExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class BlindSpotController {
     public static final String ACTION_KEEP_ALIVE = "com.zcplay.ext.blindspot.KEEP_ALIVE";
@@ -127,7 +126,6 @@ public final class BlindSpotController {
         }
     };
 
-    /* JADX INFO: compiled from: BlindSpotController.kt */
     @Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
     public static final /* synthetic */ class WhenMappings {
         public static final /* synthetic */ int[] $EnumSwitchMapping$0;
@@ -150,14 +148,12 @@ public final class BlindSpotController {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void restoreYieldedStreamingMirrorNowIfNeeded$lambda$72() {
     }
 
     private BlindSpotController() {
     }
 
-    /* JADX INFO: compiled from: BlindSpotController.kt */
     @Metadata(d1 = {"\u0000*\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\u000b\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0002\n\u0000\b`\u0018\u00002\u00020\u0001J\b\u0010\u0002\u001a\u00020\u0003H&J\b\u0010\u0004\u001a\u00020\u0003H&J$\u0010\u0005\u001a\u00020\u00032\u0006\u0010\u0006\u001a\u00020\u00072\u0006\u0010\b\u001a\u00020\t2\n\b\u0002\u0010\n\u001a\u0004\u0018\u00010\u000bH&J\b\u0010\f\u001a\u00020\rH&¨\u0006\u000eÀ\u0006\u0003"}, d2 = {"Lcom/zcplay/ext/blindspot/BlindSpotController$MainDisplayOverlayHost;", "", "isReadyForBlindSpot", "", "isFloatingWindowShowing", "showOrUpdateBlindSpot", "cameraId", "", "spec", "Lcom/zcplay/ext/blindspot/BlindSpotRenderSpec;", "source", "Lcom/zcplay/ext/blindspot/BlindSpotDewarpGlEngine;", "collapseBlindSpotFloatingWindow", "", BlindSpotExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = 48)
     public interface MainDisplayOverlayHost {
         void collapseBlindSpotFloatingWindow();
@@ -168,7 +164,6 @@ public final class BlindSpotController {
 
         boolean showOrUpdateBlindSpot(String cameraId, BlindSpotRenderSpec spec, BlindSpotDewarpGlEngine source);
 
-        /* JADX INFO: compiled from: BlindSpotController.kt */
         @Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
         public static final class DefaultImpls {
         }
@@ -184,7 +179,6 @@ public final class BlindSpotController {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final BlindSpotHudCalibrationDialog fpFetchHudEditor() {
         WeakReference<BlindSpotHudCalibrationDialog> weakReference = hudEditorRef;
         if (weakReference != null) {
@@ -220,7 +214,6 @@ public final class BlindSpotController {
             Result.constructor-impl(ResultKt.createFailure(th));
         }
         mainHandler.post(new Runnable() { // from class: com.zcplay.ext.blindspot.BlindSpotController$$ExternalSyntheticLambda26
-            /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
             @Override // java.lang.Runnable
             public final void run() throws NoWhenBranchMatchedException {
                 BlindSpotController.attach$lambda$2();
@@ -228,8 +221,6 @@ public final class BlindSpotController {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     public static final void attach$lambda$2() throws NoWhenBranchMatchedException {
         INSTANCE.fpSyncSpecImmediate();
     }
@@ -258,7 +249,6 @@ public final class BlindSpotController {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void detach$lambda$5() {
         BlindSpotController blindSpotController = INSTANCE;
         BlindSpotHudCalibrationDialog blindSpotHudCalibrationDialogFpFetchHudEditor = blindSpotController.fpFetchHudEditor();
@@ -289,7 +279,6 @@ public final class BlindSpotController {
         runtimeHost = null;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final boolean fpVerifySubFlipActivity(Activity activity) {
         String simpleName = activity.getClass().getSimpleName();
         Intrinsics.checkNotNullExpressionValue(simpleName, "getSimpleName(...)");
@@ -310,7 +299,6 @@ public final class BlindSpotController {
         list.add(new WeakReference<>(activity));
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean rememberHostActivity$lambda$6(Activity activity, WeakReference weakReference) {
         Intrinsics.checkNotNullParameter(weakReference, "it");
         Activity activity2 = (Activity) weakReference.get();
@@ -372,7 +360,6 @@ public final class BlindSpotController {
         pendingConfigRefreshRunnable = null;
         if (z) {
             mainHandler.post(new Runnable() { // from class: com.zcplay.ext.blindspot.BlindSpotController$$ExternalSyntheticLambda20
-                /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
                 @Override // java.lang.Runnable
                 public final void run() throws NoWhenBranchMatchedException {
                     BlindSpotController.refreshConfig$lambda$7();
@@ -381,7 +368,6 @@ public final class BlindSpotController {
             return;
         }
         Runnable runnable2 = new Runnable() { // from class: com.zcplay.ext.blindspot.BlindSpotController$$ExternalSyntheticLambda21
-            /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
             @Override // java.lang.Runnable
             public final void run() throws NoWhenBranchMatchedException {
                 BlindSpotController.refreshConfig$lambda$8();
@@ -391,22 +377,16 @@ public final class BlindSpotController {
         mainHandler.postDelayed(runnable2, CONFIG_REFRESH_DEBOUNCE_MS);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     public static final void refreshConfig$lambda$7() throws NoWhenBranchMatchedException {
         INSTANCE.fpSyncSpecImmediate();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     public static final void refreshConfig$lambda$8() throws NoWhenBranchMatchedException {
         BlindSpotController blindSpotController = INSTANCE;
         pendingConfigRefreshRunnable = null;
         blindSpotController.fpSyncSpecImmediate();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     public final void fpSyncSpecImmediate() throws NoWhenBranchMatchedException {
         PluginRuntimeHost pluginRuntimeHost = runtimeHost;
         if (pluginRuntimeHost == null) {
@@ -457,8 +437,6 @@ public final class BlindSpotController {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     public static final Unit refreshConfigImmediate$lambda$9(int i, BlindSpotLiveState blindSpotLiveState) throws NoWhenBranchMatchedException {
         Intrinsics.checkNotNullParameter(blindSpotLiveState, "state");
         if (i != monitorGeneration || signalMonitor == null || calibrationActive) {
@@ -480,7 +458,6 @@ public final class BlindSpotController {
 
     public final void fpReconcileLiveDestNow() {
         mainHandler.post(new Runnable() { // from class: com.zcplay.ext.blindspot.BlindSpotController$$ExternalSyntheticLambda1
-            /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
             @Override // java.lang.Runnable
             public final void run() throws NoWhenBranchMatchedException {
                 BlindSpotController.syncActiveTargetNow$lambda$11();
@@ -488,8 +465,6 @@ public final class BlindSpotController {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     public static final void syncActiveTargetNow$lambda$11() throws NoWhenBranchMatchedException {
         PluginRuntimeHost pluginRuntimeHost = runtimeHost;
         if (pluginRuntimeHost != null) {
@@ -501,7 +476,6 @@ public final class BlindSpotController {
         INSTANCE.fpCommitLivePhaseOnMain(latestState, true);
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
     public static /* synthetic */ boolean suspendForCalibration$default(BlindSpotController blindSpotController, Function0 function0, int i, Object obj) {
         if ((i & 1) != 0) {
             function0 = null;
@@ -557,7 +531,6 @@ public final class BlindSpotController {
         return zFpVerifyAnyOutLive || zFpYieldStreamingFlipLegacyIfRunning;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void suspendForCalibration$notifyReadyOnce(Ref.BooleanRef booleanRef, Function0<Unit> function0) {
         if (booleanRef.element) {
             return;
@@ -568,7 +541,6 @@ public final class BlindSpotController {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit suspendForCalibration$lambda$13(Ref.BooleanRef booleanRef, Function0 function0) {
         suspendForCalibration$notifyReadyOnce(booleanRef, function0);
         return Unit.INSTANCE;
@@ -580,8 +552,6 @@ public final class BlindSpotController {
         scheduleMirrorRestoreIfNeeded();
     }
 
-    /* JADX WARN: Code duplicated, block: B:20:0x002d  */
-    /* JADX WARN: Code duplicated, block: B:59:? A[RETURN, SYNTHETIC] */
     public final void fpEnterHudCalibration(Context context, int i) throws Exception {
         Intrinsics.checkNotNullParameter(context, "context");
         if (calibrationActive || fpFetchHudEditor() != null) {
@@ -640,7 +610,6 @@ public final class BlindSpotController {
         Toast.makeText(activity2, BlindSpotLanguageKt.fpSideZoneChinese(activity2) ? "HUD 已断开" : "HUD disconnected", 0).show();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit openHudCalibration$lambda$16(BlindSpotHudCalibrationDialog blindSpotHudCalibrationDialog) {
         Intrinsics.checkNotNullParameter(blindSpotHudCalibrationDialog, "closed");
         BlindSpotController blindSpotController = INSTANCE;
@@ -651,7 +620,6 @@ public final class BlindSpotController {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit openHudCalibration$lambda$18(final BlindSpotHudCalibrationDialog blindSpotHudCalibrationDialog) {
         mainHandler.post(new Runnable() { // from class: com.zcplay.ext.blindspot.BlindSpotController$$ExternalSyntheticLambda11
             @Override // java.lang.Runnable
@@ -662,7 +630,6 @@ public final class BlindSpotController {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void openHudCalibration$lambda$18$lambda$17(BlindSpotHudCalibrationDialog blindSpotHudCalibrationDialog) {
         if (INSTANCE.fpFetchHudEditor() == blindSpotHudCalibrationDialog) {
             blindSpotHudCalibrationDialog.fpLaunchProjection();
@@ -676,8 +643,6 @@ public final class BlindSpotController {
         blindSpotController.fpEnterCalibrationModal(context, z);
     }
 
-    /* JADX WARN: Code duplicated, block: B:19:0x002b  */
-    /* JADX WARN: Code duplicated, block: B:26:? A[RETURN, SYNTHETIC] */
     public final void fpEnterCalibrationModal(Context context, boolean z) {
         Intrinsics.checkNotNullParameter(context, "context");
         if (calibrationActive || fpFetchHudEditor() != null) {
@@ -704,7 +669,6 @@ public final class BlindSpotController {
         BlindSpotCalibrationDialog.INSTANCE.show(activityPickLiveHostActivity$default, runtimeHost, z);
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     static /* synthetic */ void applyLiveStateOnMain$default(BlindSpotController blindSpotController, BlindSpotLiveState blindSpotLiveState, boolean z, int i, Object obj) throws NoWhenBranchMatchedException {
         if ((i & 2) != 0) {
             z = false;
@@ -712,8 +676,6 @@ public final class BlindSpotController {
         blindSpotController.fpCommitLivePhaseOnMain(blindSpotLiveState, z);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     public final void fpCommitLivePhaseOnMain(BlindSpotLiveState blindSpotLiveState, boolean z) throws NoWhenBranchMatchedException {
         final PluginRuntimeHost pluginRuntimeHost;
         Object obj;
@@ -868,7 +830,6 @@ public final class BlindSpotController {
                         mirrorWindowKeptAlive = true;
                         log("Seamless handoff enter: cam=" + str2 + " mirror=" + str4 + " parallelOpen=" + z5);
                         Runnable runnable = new Runnable() { // from class: com.zcplay.ext.blindspot.BlindSpotController$$ExternalSyntheticLambda5
-                            /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
                             @Override // java.lang.Runnable
                             public final void run() throws NoWhenBranchMatchedException {
                                 BlindSpotController.applyLiveStateOnMain$onMirrorCameraReleased(booleanRef, i, str2, jLongValue, applicationContext, pluginRuntimeHost, true);
@@ -896,7 +857,6 @@ public final class BlindSpotController {
                     log("Yielded active streaming mirror (legacy stop) for blind-spot camera");
                     final long j = jLongValue;
                     Runnable runnable2 = new Runnable() { // from class: com.zcplay.ext.blindspot.BlindSpotController$$ExternalSyntheticLambda6
-                        /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
                         @Override // java.lang.Runnable
                         public final void run() throws NoWhenBranchMatchedException {
                             BlindSpotController.applyLiveStateOnMain$onMirrorCameraReleased$default(booleanRef, i, str2, j, applicationContext, pluginRuntimeHost, false, 64, null);
@@ -911,14 +871,10 @@ public final class BlindSpotController {
         showOnTargetDisplay$default(this, applicationContext, pluginRuntimeHost, str2, blindSpotRenderSpec2, false, false, jLongValue, 48, null);
     }
 
-    /* JADX INFO: Access modifiers changed from: package-private */
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     public static /* synthetic */ void applyLiveStateOnMain$onMirrorCameraReleased$default(Ref.BooleanRef booleanRef, int i, String str, long j, Context context, PluginRuntimeHost pluginRuntimeHost, boolean z, int i2, Object obj) throws NoWhenBranchMatchedException {
         applyLiveStateOnMain$onMirrorCameraReleased(booleanRef, i, str, j, context, pluginRuntimeHost, (i2 & 64) != 0 ? false : z);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     public static final void applyLiveStateOnMain$onMirrorCameraReleased(Ref.BooleanRef booleanRef, int i, String str, long j, Context context, PluginRuntimeHost pluginRuntimeHost, boolean z) throws NoWhenBranchMatchedException {
         if (booleanRef.element || i != handoffGen) {
             return;
@@ -942,10 +898,8 @@ public final class BlindSpotController {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void applyLiveStateOnMain$lambda$28(final Ref.BooleanRef booleanRef, final int i, final String str, final long j, final Context context, final PluginRuntimeHost pluginRuntimeHost) {
         mainHandler.post(new Runnable() { // from class: com.zcplay.ext.blindspot.BlindSpotController$$ExternalSyntheticLambda7
-            /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
             @Override // java.lang.Runnable
             public final void run() throws NoWhenBranchMatchedException {
                 BlindSpotController.applyLiveStateOnMain$onMirrorCameraReleased$default(booleanRef, i, str, j, context, pluginRuntimeHost, false, 64, null);
@@ -980,7 +934,6 @@ public final class BlindSpotController {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void beginSeamlessExitBackToStreamingMirror$onBlindSpotCameraReleased(Ref.BooleanRef booleanRef, final int i) {
         Object obj;
         if (booleanRef.element) {
@@ -1051,7 +1004,6 @@ public final class BlindSpotController {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void beginSeamlessExitBackToStreamingMirror$onBlindSpotCameraReleased$finishDismiss(Ref.BooleanRef booleanRef, int i, boolean z) {
         if (booleanRef.element || i != handoffGen) {
             return;
@@ -1063,13 +1015,11 @@ public final class BlindSpotController {
         blindSpotController.fpOpDismissPresentationOnly(z);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void beginSeamlessExitBackToStreamingMirror$onBlindSpotCameraReleased$lambda$33(Ref.BooleanRef booleanRef, int i) {
         INSTANCE.log("Seamless handoff exit: first-frame safety timeout reached; dismissing blind-spot overlay");
         beginSeamlessExitBackToStreamingMirror$onBlindSpotCameraReleased$finishDismiss(booleanRef, i, true);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void beginSeamlessExitBackToStreamingMirror$onBlindSpotCameraReleased$lambda$34(Ref.BooleanRef booleanRef, Ref.BooleanRef booleanRef2, int i) {
         if (booleanRef.element && !booleanRef2.element && i == handoffGen) {
             INSTANCE.log("Seamless handoff exit: mirror live first frame ready; dismissing blind-spot overlay");
@@ -1077,7 +1027,6 @@ public final class BlindSpotController {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit beginSeamlessExitBackToStreamingMirror$lambda$38(Ref.BooleanRef booleanRef, int i) {
         beginSeamlessExitBackToStreamingMirror$onBlindSpotCameraReleased(booleanRef, i);
         return Unit.INSTANCE;
@@ -1221,7 +1170,6 @@ public final class BlindSpotController {
         fpRecoverYieldedStreamingFlipNowIfNeeded(true);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void releaseUnroutableTurn$lambda$43(int i) {
         if (i != handoffGen || calibrationActive) {
             return;
@@ -1231,7 +1179,6 @@ public final class BlindSpotController {
         blindSpotController.fpRecoverYieldedStreamingFlipNowIfNeeded(true);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit releaseUnroutableTurn$lambda$44(Runnable runnable) {
         runnable.run();
         return Unit.INSTANCE;
@@ -1461,7 +1408,6 @@ public final class BlindSpotController {
         return ((Boolean) obj3).booleanValue();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit showPresentationOnDisplay$attempt$lambda$48(BlindSpotDewarpGlEngine blindSpotDewarpGlEngine, BlindSpotPresentation blindSpotPresentation, int i, String str) {
         Intrinsics.checkNotNullParameter(str, "reason");
         if (blindSpotDewarpGlEngine == null) {
@@ -1477,7 +1423,6 @@ public final class BlindSpotController {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void showPresentationOnDisplay$attempt$lambda$49(BlindSpotPresentation blindSpotPresentation, int i, DialogInterface dialogInterface) {
         if (activePresentation == blindSpotPresentation) {
             BlindSpotController blindSpotController = INSTANCE;
@@ -1536,7 +1481,6 @@ public final class BlindSpotController {
         arrayList.add(activity);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean collectCandidateHostActivities$lambda$56(WeakReference weakReference) {
         Intrinsics.checkNotNullParameter(weakReference, "it");
         Activity activity = (Activity) weakReference.get();
@@ -1565,7 +1509,6 @@ public final class BlindSpotController {
         return (Activity) (Result.isFailure-impl(obj) ? null : obj);
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     private final Pair<String, BlindSpotRenderSpec> fpLocateActiveLensAndSpec(Context context) throws NoWhenBranchMatchedException {
         BlindSpotLiveState blindSpotLiveState = latestState;
         int i = WhenMappings.$EnumSwitchMapping$0[blindSpotLiveState.fpFetchLiveSide().ordinal()];
@@ -1610,7 +1553,6 @@ public final class BlindSpotController {
         mainDisplayOverlayHost.collapseBlindSpotFloatingWindow();
     }
 
-    /* JADX WARN: Code duplicated, block: B:10:0x001e  */
     private final void fpProcessPresentationBlankAbort(BlindSpotPresentation blindSpotPresentation, String str) {
         boolean z;
         if (activePresentation != blindSpotPresentation) {
@@ -1639,7 +1581,6 @@ public final class BlindSpotController {
         blindSpotController.fpOpDismissPresentationOnly(z);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void fpOpDismissPresentationOnly(boolean z) {
         WeakReference<MainDisplayOverlayHost> weakReference;
         MainDisplayOverlayHost mainDisplayOverlayHost;
@@ -1679,7 +1620,6 @@ public final class BlindSpotController {
         }
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
     static /* synthetic */ boolean yieldStreamingMirrorLegacyIfRunning$default(BlindSpotController blindSpotController, Function0 function0, int i, Object obj) {
         if ((i & 1) != 0) {
             function0 = null;
@@ -1758,7 +1698,6 @@ public final class BlindSpotController {
         return true;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void yieldStreamingMirrorLegacyIfRunning$lambda$65(Ref.BooleanRef booleanRef, Function0 function0) {
         if (booleanRef.element) {
             return;
@@ -1769,7 +1708,6 @@ public final class BlindSpotController {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void yieldStreamingMirrorLegacyIfRunning$lambda$66(Runnable runnable, Ref.BooleanRef booleanRef, Function0 function0) {
         mainHandler.removeCallbacks(runnable);
         if (booleanRef.element) {
@@ -1833,7 +1771,6 @@ public final class BlindSpotController {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void scheduleMirrorRestoreIfNeeded$lambda$70() {
         BlindSpotController blindSpotController = INSTANCE;
         pendingMirrorRestoreRunnable = null;
@@ -1896,7 +1833,6 @@ public final class BlindSpotController {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void targetRefresh$lambda$74() {
         if (calibrationActive || runtimeHost == null) {
             return;
@@ -1904,7 +1840,6 @@ public final class BlindSpotController {
         INSTANCE.fpReconcileLiveDestNow();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void fpQueueDestSync() {
         Handler handler = mainHandler;
         Runnable runnable = targetRefresh;
@@ -2055,7 +1990,6 @@ public final class BlindSpotController {
         return keepAliveDelegateAlive;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final boolean fpVerifyKeepAliveLensFgsPrimed(Context context) {
         WeakReference<Service> weakReference;
         Service service;
@@ -2085,7 +2019,6 @@ public final class BlindSpotController {
         return false;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void fpReconcileKeepAliveSvcPolicy(PluginRuntimeHost pluginRuntimeHost, String str) {
         Context applicationContext = pluginRuntimeHost.getApplicationContext();
         Object obj = null;
@@ -2119,7 +2052,6 @@ public final class BlindSpotController {
         fpHaltKeepAliveSvcIfNeeded(str);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void checkService$lambda$84() {
         BlindSpotController blindSpotController = INSTANCE;
         checkingService = false;
@@ -2139,7 +2071,6 @@ public final class BlindSpotController {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void fpQueueSvcAudit(long j) {
         if (checkingService) {
             return;
@@ -2148,7 +2079,6 @@ public final class BlindSpotController {
         mainHandler.postDelayed(checkService, j);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void fpAbortSvcAudit() {
         mainHandler.removeCallbacks(checkService);
         checkingService = false;
@@ -2206,7 +2136,6 @@ public final class BlindSpotController {
         blindSpotController.fpHaltKeepAliveSvcIfNeeded(str);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void fpHaltKeepAliveSvcIfNeeded(String str) {
         Object obj;
         fpAbortSvcAudit();
@@ -2319,7 +2248,6 @@ public final class BlindSpotController {
         return activityFpLookupLiveActivityViaActivityWorker;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean pickLiveHostActivity$lambda$92(WeakReference weakReference) {
         Intrinsics.checkNotNullParameter(weakReference, "it");
         Activity activity = (Activity) weakReference.get();
@@ -2404,12 +2332,10 @@ public final class BlindSpotController {
         return ((Boolean) obj).booleanValue();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void log(String msg) {
         BlindSpotDiagLog.INSTANCE.i(runtimeHost, TAG, msg);
     }
 
-    /* JADX INFO: compiled from: BlindSpotController.kt */
     @Metadata(d1 = {"\u0000\u0094\u0001\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\t\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u000b\n\u0002\u0018\u0002\n\u0002\b\u0006\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0010\u0007\n\u0002\b\u0007\b\u0000\u0018\u00002\u00020\u0001B\u0091\u0001\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0003\u0012\u0006\u0010\u0005\u001a\u00020\u0006\u0012\b\u0010\u0007\u001a\u0004\u0018\u00010\b\u0012\u0006\u0010\t\u001a\u00020\n\u0012\u0006\u0010\u000b\u001a\u00020\f\u0012\u0006\u0010\r\u001a\u00020\u000e\u0012\b\b\u0002\u0010\u000f\u001a\u00020\n\u0012\b\b\u0002\u0010\u0010\u001a\u00020\n\u0012\b\b\u0002\u0010\u0011\u001a\u00020\u0012\u0012\n\b\u0002\u0010\u0013\u001a\u0004\u0018\u00010\u0014\u0012\u0018\b\u0002\u0010\u0015\u001a\u0012\u0012\u0006\u0012\u0004\u0018\u00010\f\u0012\u0004\u0012\u00020\u0017\u0018\u00010\u0016\u0012\n\b\u0002\u0010\u0018\u001a\u0004\u0018\u00010\u0019¢\u0006\u0004\b\u001a\u0010\u001bJ\u0010\u0010*\u001a\u00020\u000e2\u0006\u0010+\u001a\u00020\u000eH\u0002J\u0012\u00101\u001a\u00020\u00172\b\u00102\u001a\u0004\u0018\u000103H\u0014J\b\u00104\u001a\u00020\u0017H\u0014J\b\u00105\u001a\u00020\u0017H\u0014J\u0016\u00106\u001a\u00020\u00172\u0006\u00107\u001a\u00020\f2\u0006\u0010+\u001a\u00020\u000eJ\u000e\u00108\u001a\u00020\u00172\u0006\u00109\u001a\u00020:J\u000e\u0010;\u001a\u00020\u00172\u0006\u0010<\u001a\u00020\u0014J\"\u0010=\u001a\u00020\u00172\u0006\u0010>\u001a\u00020?2\u0012\u0010@\u001a\u000e\u0012\u0004\u0012\u00020\n\u0012\u0004\u0012\u00020\u00170\u0016J\u000e\u0010A\u001a\u00020\u00172\u0006\u0010B\u001a\u00020\nJ\u0014\u0010C\u001a\u00020\u00172\f\u0010D\u001a\b\u0012\u0004\u0012\u00020\u00170EJ\u000e\u0010F\u001a\u00020\u00172\u0006\u0010G\u001a\u00020\nJ\u0006\u0010H\u001a\u00020\u0017J\u0016\u0010I\u001a\u00020\u00172\u0006\u0010J\u001a\u00020K2\u0006\u0010L\u001a\u00020\nJ\u0014\u0010M\u001a\u00020\u00172\f\u0010N\u001a\b\u0012\u0004\u0012\u00020\u00170EJ\u000e\u0010O\u001a\u00020\u00172\u0006\u0010P\u001a\u00020\nJ\b\u0010Q\u001a\u00020\u0017H\u0016R\u000e\u0010\u0004\u001a\u00020\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\u0007\u001a\u0004\u0018\u00010\bX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\t\u001a\u00020\nX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u000b\u001a\u00020\fX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\r\u001a\u00020\u000eX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u000f\u001a\u00020\nX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0010\u001a\u00020\nX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0011\u001a\u00020\u0012X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\u0013\u001a\u0004\u0018\u00010\u0014X\u0082\u0004¢\u0006\u0002\n\u0000R\u001e\u0010\u0015\u001a\u0012\u0012\u0006\u0012\u0004\u0018\u00010\f\u0012\u0004\u0012\u00020\u0017\u0018\u00010\u0016X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\u0018\u001a\u0004\u0018\u00010\u0019X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\u001c\u001a\u0004\u0018\u00010\u001dX\u0082\u000e¢\u0006\u0002\n\u0000R\u0013\u0010\u001e\u001a\u0004\u0018\u00010\u00198F¢\u0006\u0006\u001a\u0004\b\u001f\u0010 R\u000e\u0010!\u001a\u00020\fX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\"\u001a\u00020#X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010$\u001a\u0004\u0018\u00010%X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010&\u001a\u0004\u0018\u00010'X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010(\u001a\u00020\nX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010)\u001a\u00020\nX\u0082\u0004¢\u0006\u0002\n\u0000R(\u0010,\u001a\u0010\u0012\u0004\u0012\u00020\f\u0012\u0004\u0012\u00020\u0017\u0018\u00010\u0016X\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b-\u0010.\"\u0004\b/\u00100¨\u0006R"}, d2 = {"Lcom/zcplay/ext/blindspot/BlindSpotController$BlindSpotPresentation;", "Landroid/app/Presentation;", "context", "Landroid/content/Context;", "appContext", "display", "Landroid/view/Display;", "host", "Lcom/zcplay/plugin/sdk/PluginRuntimeHost;", "overlayWindow", "", "initialCameraId", "", "initialSpec", "Lcom/zcplay/ext/blindspot/BlindSpotRenderSpec;", "initialDeferCameraOpen", "initialMirrorHandoffInFlight", "triggerAtMs", "", "draftFrame", "Lcom/zcplay/ext/blindspot/BlindSpotViewportRect;", "previewStatus", "Lkotlin/Function1;", "", "sharedSource", "Lcom/zcplay/ext/blindspot/BlindSpotDewarpGlEngine;", "<init>", "(Landroid/content/Context;Landroid/content/Context;Landroid/view/Display;Lcom/zcplay/plugin/sdk/PluginRuntimeHost;ZLjava/lang/String;Lcom/zcplay/ext/blindspot/BlindSpotRenderSpec;ZZJLcom/zcplay/ext/blindspot/BlindSpotViewportRect;Lkotlin/jvm/functions/Function1;Lcom/zcplay/ext/blindspot/BlindSpotDewarpGlEngine;)V", "stageView", "Lcom/zcplay/ext/blindspot/BlindSpotStageView;", "renderer", "getRenderer", "()Lcom/zcplay/ext/blindspot/BlindSpotDewarpGlEngine;", "lens", "sharedDeadline", "Ljava/lang/Runnable;", "hudLayout", "Lcom/zcplay/ext/blindspot/BlindSpotHudProjectionLayout;", "cameraController", "Lcom/zcplay/ext/blindspot/BlindSpotCameraController;", "claimedDimProjection", "hudProjection", "forDisplay", "spec", "onBlankWindowAbort", "getOnBlankWindowAbort", "()Lkotlin/jvm/functions/Function1;", "setOnBlankWindowAbort", "(Lkotlin/jvm/functions/Function1;)V", "onCreate", "savedInstanceState", "Landroid/os/Bundle;", "onStart", "onStop", "startOrUpdate", "cameraId", "previewTone", "tone", "Lcom/zcplay/ext/blindspot/HudTone;", "previewBounds", "rect", "previewImage", "target", "Landroid/graphics/Bitmap;", "ready", "previewPlaceholder", "visible", "stopPreview", "released", "Lkotlin/Function0;", "prepareMirrorHandoff", "defer", "notifyMirrorCameraReleased", "updateHudSpeedOnly", "speedKmh", "", "speedKnown", "pauseCameraForHandoff", "onReleased", "dismissWithOptions", "suppressDimRelease", "dismiss", BlindSpotExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final class BlindSpotPresentation extends Presentation {
         private final Context appContext;
@@ -2436,8 +2362,6 @@ public final class BlindSpotController {
             this(context, context2, display, pluginRuntimeHost, z, str, blindSpotRenderSpec, (i & 128) != 0 ? false : z2, (i & 256) != 0 ? false : z3, (i & 512) != 0 ? SystemClock.elapsedRealtime() : j, (i & 1024) != 0 ? null : blindSpotViewportRect, (i & 2048) != 0 ? null : function1, (i & 4096) != 0 ? null : blindSpotDewarpGlEngine);
         }
 
-        /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-        /* JADX WARN: Multi-variable type inference failed */
         public BlindSpotPresentation(Context context, Context context2, Display display, PluginRuntimeHost pluginRuntimeHost, boolean z, String str, BlindSpotRenderSpec blindSpotRenderSpec, boolean z2, boolean z3, long j, BlindSpotViewportRect blindSpotViewportRect, Function1<? super String, Unit> function1, BlindSpotDewarpGlEngine blindSpotDewarpGlEngine) {
             Object obj;
             super(context, display);
@@ -2488,7 +2412,6 @@ public final class BlindSpotController {
             return null;
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final void sharedDeadline$lambda$0(BlindSpotPresentation blindSpotPresentation) {
             Function1<? super String, Unit> function1;
             if (!blindSpotPresentation.isShowing() || blindSpotPresentation.sharedSource == null || (function1 = blindSpotPresentation.onBlankWindowAbort) == null) {
@@ -2589,7 +2512,6 @@ public final class BlindSpotController {
             blindSpotCameraController.attach();
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final Unit onCreate$lambda$4(BlindSpotPresentation blindSpotPresentation, BlindSpotViewportRect blindSpotViewportRect) {
             Intrinsics.checkNotNullParameter(blindSpotViewportRect, "rect");
             if (blindSpotPresentation.draftFrame == null) {
@@ -2601,7 +2523,6 @@ public final class BlindSpotController {
             return Unit.INSTANCE;
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final Unit onCreate$lambda$7(BlindSpotPresentation blindSpotPresentation) {
             Function1<? super String, Unit> function1 = blindSpotPresentation.onBlankWindowAbort;
             if (function1 != null) {
@@ -2610,14 +2531,12 @@ public final class BlindSpotController {
             return Unit.INSTANCE;
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final Unit onCreate$lambda$8(BlindSpotPresentation blindSpotPresentation, BlindSpotStageView blindSpotStageView) {
             BlindSpotController.mainHandler.removeCallbacks(blindSpotPresentation.sharedDeadline);
             blindSpotStageView.revealCameraFrame();
             return Unit.INSTANCE;
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final Unit onCreate$lambda$10(BlindSpotPresentation blindSpotPresentation) {
             Function1<? super String, Unit> function1 = blindSpotPresentation.onBlankWindowAbort;
             if (function1 != null) {
@@ -2626,7 +2545,6 @@ public final class BlindSpotController {
             return Unit.INSTANCE;
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final Unit onCreate$lambda$11(BlindSpotPresentation blindSpotPresentation) {
             Function1<? super String, Unit> function1 = blindSpotPresentation.onBlankWindowAbort;
             if (function1 != null) {
@@ -2635,7 +2553,6 @@ public final class BlindSpotController {
             return Unit.INSTANCE;
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final Unit onCreate$lambda$9(BlindSpotPresentation blindSpotPresentation) {
             Function1<? super String, Unit> function1 = blindSpotPresentation.onBlankWindowAbort;
             if (function1 != null) {
@@ -2657,7 +2574,6 @@ public final class BlindSpotController {
             }
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final Unit onStart$lambda$12(String str) {
             Intrinsics.checkNotNullParameter(str, "msg");
             BlindSpotController.INSTANCE.log(str);
@@ -2677,7 +2593,6 @@ public final class BlindSpotController {
             super.onStop();
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final Unit onStop$lambda$13(String str) {
             Intrinsics.checkNotNullParameter(str, "msg");
             BlindSpotController.INSTANCE.log(str);
@@ -2837,7 +2752,6 @@ public final class BlindSpotController {
             super.dismiss();
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final Unit dismiss$lambda$17(String str) {
             Intrinsics.checkNotNullParameter(str, "msg");
             BlindSpotController.INSTANCE.log(str);
@@ -2845,7 +2759,6 @@ public final class BlindSpotController {
         }
     }
 
-    /* JADX INFO: compiled from: BlindSpotController.kt */
     @Metadata(d1 = {"\u00002\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0002\b\u0002\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\u0010\u0002\n\u0000\bÂ\u0002\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u000e\u0010\t\u001a\u00020\n2\u0006\u0010\u000b\u001a\u00020\fJ\"\u0010\r\u001a\u00020\n2\u0006\u0010\u000e\u001a\u00020\n2\u0012\u0010\u000f\u001a\u000e\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u00110\u0010R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0007\u001a\u00020\bX\u0082T¢\u0006\u0002\n\u0000¨\u0006\u0012"}, d2 = {"Lcom/zcplay/ext/blindspot/BlindSpotController$BlindSpotClusterDimHelper;", "", "<init>", "()V", "SERVICE_NAME", "", "DESCRIPTOR", "TXN_NOTIFY_PROJECT_SCREEN_SWITCH", "", "shouldToggleDimSwitch", "", "display", "Landroid/view/Display;", "setProjectScreenSwitch", "on", "onLog", "Lkotlin/Function1;", "", BlindSpotExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static final class BlindSpotClusterDimHelper {
         private static final String DESCRIPTOR = "ecarx.dimprotocol.custom.service.IDimNaviService";
@@ -2921,8 +2834,6 @@ public final class BlindSpotController {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX INFO: compiled from: BlindSpotController.kt */
     @Metadata(d1 = {"\u0000(\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\b\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u0002\n\u0002\b\u0003\b\u0002\u0018\u0000 \u000f2\u00020\u0001:\u0001\u000fB\u000f\u0012\u0006\u0010\u0002\u001a\u00020\u0003¢\u0006\u0004\b\u0004\u0010\u0005J\"\u0010\u0006\u001a\u00020\u00072\b\u0010\b\u001a\u0004\u0018\u00010\t2\u0006\u0010\n\u001a\u00020\u00072\u0006\u0010\u000b\u001a\u00020\u0007H\u0016J\b\u0010\f\u001a\u00020\rH\u0016J\b\u0010\u000e\u001a\u00020\rH\u0002R\u000e\u0010\u0002\u001a\u00020\u0003X\u0082\u0004¢\u0006\u0002\n\u0000¨\u0006\u0010"}, d2 = {"Lcom/zcplay/ext/blindspot/BlindSpotController$BlindSpotServiceDelegate;", "Lcom/zcplay/shell/api/ServiceDelegate;", "service", "Landroid/app/Service;", "<init>", "(Landroid/app/Service;)V", "onStartCommand", "", "intent", "Landroid/content/Intent;", "flags", "startId", "onDestroy", "", "promoteForeground", "Companion", BlindSpotExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = 48)
     static final class BlindSpotServiceDelegate implements ServiceDelegate {
         private static final String CHANNEL_ID = "zcplay_blind_spot_fg";
@@ -2955,7 +2866,6 @@ public final class BlindSpotController {
             BlindSpotController.pendingStart = false;
             promoteForeground();
             BlindSpotController.mainHandler.post(new Runnable() { // from class: com.zcplay.ext.blindspot.BlindSpotController$BlindSpotServiceDelegate$$ExternalSyntheticLambda0
-                /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
                 @Override // java.lang.Runnable
                 public final void run() throws NoWhenBranchMatchedException {
                     BlindSpotController.BlindSpotServiceDelegate.onStartCommand$lambda$2(this.f$0);
@@ -2964,8 +2874,6 @@ public final class BlindSpotController {
             return 2;
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
-        /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
         public static final void onStartCommand$lambda$2(BlindSpotServiceDelegate blindSpotServiceDelegate) throws NoWhenBranchMatchedException {
             WeakReference weakReference = BlindSpotController.activeKeepAliveServiceRef;
             if ((weakReference != null ? (Service) weakReference.get() : null) != blindSpotServiceDelegate.service || BlindSpotController.calibrationActive) {
@@ -3021,7 +2929,6 @@ public final class BlindSpotController {
             BlindSpotController.INSTANCE.fpQueueSvcAudit(550L);
         }
 
-        /* JADX WARN: Code duplicated, block: B:22:0x0066  */
         private final void promoteForeground() {
             Object obj;
             int iIntValue;

@@ -17,11 +17,9 @@ import kotlin.math.MathKt;
 import kotlin.ranges.RangesKt;
 import kotlin.text.StringsKt;
 
-/* JADX INFO: compiled from: CinemaUiViews.kt */
 @Metadata(d1 = {"\u0000@\n\u0000\n\u0002\u0010\b\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0006\n\u0002\u0010\u0007\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\u0002\n\u0002\u0018\u0002\n\u0000\u001a\u0010\u0010\u0000\u001a\u00020\u00012\u0006\u0010\u0002\u001a\u00020\u0001H\u0000\u001a<\u0010\u0003\u001a\u000e\u0012\u0004\u0012\u00020\u0001\u0012\u0004\u0012\u00020\u00010\u00042\u0006\u0010\u0005\u001a\u00020\u00012\u0006\u0010\u0006\u001a\u00020\u00012\u0006\u0010\u0007\u001a\u00020\u00012\u0006\u0010\b\u001a\u00020\u00012\u0006\u0010\t\u001a\u00020\u0001H\u0000\u001a,\u0010\n\u001a\u000e\u0012\u0004\u0012\u00020\u000b\u0012\u0004\u0012\u00020\u000b0\u00042\u0006\u0010\f\u001a\u00020\u00012\u0006\u0010\r\u001a\u00020\u00012\u0006\u0010\u0007\u001a\u00020\u0001H\u0000\u001a8\u0010\u000e\u001a\u00020\u000f2\u0006\u0010\f\u001a\u00020\u00012\u0006\u0010\r\u001a\u00020\u00012\u0006\u0010\u0005\u001a\u00020\u00012\u0006\u0010\u0006\u001a\u00020\u00012\u0006\u0010\u0007\u001a\u00020\u00012\u0006\u0010\u0010\u001a\u00020\u0011H\u0000\u001a\u0016\u0010\u0012\u001a\u00020\u0013*\u00020\u00142\b\b\u0002\u0010\u0015\u001a\u00020\u0016H\u0000\u001a\f\u0010\u0017\u001a\u00020\u0018*\u00020\u0019H\u0000¨\u0006\u001a"}, d2 = {"normalizeCinemaRotationDegrees", "", "degrees", "computeRotatedAspectSize", "Lkotlin/Pair;", "videoW", "videoH", "rotationDegrees", "availW", "availH", "computeRotatedTexturePostScale", "", "viewW", "viewH", "computeTextureTransformSpec", "Lcom/zcplay/ext/cinema/TextureTransformSpec;", "scaleMode", "Lcom/zcplay/ext/cinema/CinemaVideoScaleMode;", "mirrorConnectionLabel", "", "Lcom/zcplay/ext/cinema/CinemaUiState;", "chinese", "", "enableMirrorDiagnostics", "", "Landroid/widget/TextView;", AirPlayCinemaExtensionPlugin.MODULE_ID}, k = 2, mv = {2, 2, 0}, xi = 48)
 public final class CinemaUiViewsKt {
 
-    /* JADX INFO: compiled from: CinemaUiViews.kt */
     @Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
     public static final /* synthetic */ class WhenMappings {
         public static final /* synthetic */ int[] $EnumSwitchMapping$0;
@@ -74,9 +72,6 @@ public final class CinemaUiViewsKt {
         return TuplesKt.to(Float.valueOf(1.0f), Float.valueOf(1.0f));
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
-    /* JADX WARN: Code duplicated, block: B:27:0x0052  */
-    /* JADX WARN: Code duplicated, block: B:28:0x0057  */
     public static final TextureTransformSpec fpDeriveTextureTransformSpec(int i, int i2, int i3, int i4, int i5, CinemaVideoScaleMode cinemaVideoScaleMode) throws NoWhenBranchMatchedException {
         float f;
         float f2;
@@ -151,7 +146,6 @@ public final class CinemaUiViewsKt {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void enableMirrorDiagnostics$lambda$1(TextView textView, View view) {
         CinemaUiState uiState = CinemaSessionController.INSTANCE.getUiState();
         String loadDetail$ext_airplay_cinema = uiState.fpFetchFlipLibrary() == MirrorLibraryState.READY ? "" : FairPlayNative.INSTANCE.getLoadDetail$ext_airplay_cinema();

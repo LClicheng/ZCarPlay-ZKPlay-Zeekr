@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay;
 
-/* JADX INFO: compiled from: FpsCounterOverlay.kt */
 @kotlin.Metadata(d1 = {"\u0000M\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0007\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\b\u0003\n\u0002\u0010\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0002*\u0001\u0014\b\u0000\u0018\u0000 \u001c2\u00020\u0001:\u0001\u001cB'\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\u000e\u0010\u0006\u001a\n\u0012\u0006\u0012\u0004\u0018\u00010\b0\u0007¢\u0006\u0004\b\t\u0010\nJ\u0006\u0010\u0016\u001a\u00020\u0017J\u0006\u0010\u0018\u001a\u00020\u0017J\u0012\u0010\u0019\u001a\u00020\u00172\b\u0010\u001a\u001a\u0004\u0018\u00010\u001bH\u0002R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u0016\u0010\u0006\u001a\n\u0012\u0006\u0012\u0004\u0018\u00010\b0\u0007X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u000b\u001a\u00020\fX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\r\u001a\u00020\u000eX\u0082\u0004¢\u0006\u0002\n\u0000R\u0011\u0010\u000f\u001a\u00020\u0010¢\u0006\b\n\u0000\u001a\u0004\b\u0011\u0010\u0012R\u0010\u0010\u0013\u001a\u00020\u0014X\u0082\u0004¢\u0006\u0004\n\u0002\u0010\u0015¨\u0006\u001d"}, d2 = {"Lcom/shilapi/xcertplay/FpsCounterOverlay;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "context", "Landroid/content/Context;", "handler", "Landroid/os/Handler;", "counters", "Lkotlin/Function0;", "Lcom/shilapi/xcertplay/media/LiveVideoCounters;", "<init>", "(Landroid/content/Context;Landroid/os/Handler;Lkotlin/jvm/functions/Function0;)V", "meter", "Lcom/shilapi/xcertplay/media/LiveVideoMeter;", "density", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "view", "Landroid/widget/TextView;", "getView", "()Landroid/widget/TextView;", "tick", "com/shilapi/xcertplay/FpsCounterOverlay$tick$1", "Lcom/shilapi/xcertplay/FpsCounterOverlay$tick$1;", "start", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "stop", "show", "reading", "Lcom/shilapi/xcertplay/media/LiveVideoReading;", "Companion", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class FpsCounterOverlay {
     private static final com.shilapi.xcertplay.FpsCounterOverlay.Companion Companion = new com.shilapi.xcertplay.FpsCounterOverlay.Companion(null);
@@ -14,7 +13,6 @@ public final class FpsCounterOverlay {
     private final com.shilapi.xcertplay.FpsCounterOverlay$tick$1 tick;
     private final android.widget.TextView view;
 
-    /* JADX WARN: Type inference failed for: r3v13, types: [com.shilapi.xcertplay.FpsCounterOverlay$tick$1] */
     public FpsCounterOverlay(android.content.Context context, android.os.Handler handler, kotlin.jvm.functions.Function0<com.shilapi.xcertplay.media.LiveVideoCounters> function0) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(context, "context");
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(handler, "handler");
@@ -67,7 +65,6 @@ public final class FpsCounterOverlay {
         this.view.setVisibility(8);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void show(com.shilapi.xcertplay.media.LiveVideoReading reading) {
         android.content.Context context = this.view.getContext();
         if (reading == null) {
@@ -81,7 +78,6 @@ public final class FpsCounterOverlay {
         }
     }
 
-    /* JADX INFO: compiled from: FpsCounterOverlay.kt */
     @kotlin.Metadata(d1 = {"\u0000\u0012\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\t\n\u0000\b\u0082\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003R\u000e\u0010\u0004\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000¨\u0006\u0006"}, d2 = {"Lcom/shilapi/xcertplay/FpsCounterOverlay$Companion;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "INTERVAL_MS", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static final class Companion {
         public /* synthetic */ Companion(kotlin.jvm.internal.DefaultConstructorMarker defaultConstructorMarker) {

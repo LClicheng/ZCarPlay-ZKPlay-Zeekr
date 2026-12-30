@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.network;
 
-/* JADX INFO: compiled from: CarPlayBonjour.kt */
 @kotlin.Metadata(d1 = {"\u0000×\u0001\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0010\u0002\n\u0000\n\u0002\u0010 \n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\u0000\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010!\n\u0002\u0018\u0002\n\u0000\n\u0002\b\u0003\n\u0002\b\u0003\n\u0002\b\u000f\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\b\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0006\n\u0002\u0010\u0012\n\u0002\b\u0003*\u0003CFI\u0018\u0000 i2\u00020\u0001:\u0001iB[\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\u0006\u0010\u0006\u001a\u00020\u0007\u0012\n\b\u0002\u0010\b\u001a\u0004\u0018\u00010\t\u0012\b\b\u0002\u0010\n\u001a\u00020\u000b\u0012\u0014\b\u0002\u0010\f\u001a\u000e\u0012\u0004\u0012\u00020\u000e\u0012\u0004\u0012\u00020\u000f0\r\u0012\u000e\b\u0002\u0010\u0010\u001a\b\u0012\u0004\u0012\u00020\u00120\u0011¢\u0006\u0004\b\u0013\u0010\u0014J\u0006\u00103\u001a\u00020\tJ\u0006\u0010K\u001a\u00020\u000fJ\b\u0010L\u001a\u00020\u000fH\u0016J\b\u0010M\u001a\u00020\u000fH\u0002J\n\u0010N\u001a\u0004\u0018\u00010\u0012H\u0002J\b\u0010O\u001a\u00020\u000fH\u0002J\u0010\u0010P\u001a\u00020\u000f2\u0006\u0010Q\u001a\u00020\u001dH\u0002J\u0012\u0010R\u001a\u0004\u0018\u00010\u001d2\u0006\u0010Q\u001a\u00020\u001dH\u0002J\u0012\u0010S\u001a\u0004\u0018\u00010\u00122\u0006\u0010T\u001a\u00020\u001dH\u0002J\u0010\u0010U\u001a\u00020\u00122\u0006\u0010V\u001a\u00020\u0012H\u0002J\u001a\u0010W\u001a\u0004\u0018\u00010X2\u0006\u0010Y\u001a\u00020 2\u0006\u0010V\u001a\u00020\u0012H\u0002J \u0010Z\u001a\u00020\t2\u0006\u0010V\u001a\u00020\u00122\u0006\u0010[\u001a\u00020\\2\u0006\u0010]\u001a\u00020\\H\u0002J\u0012\u0010^\u001a\u0004\u0018\u00010\t2\u0006\u0010_\u001a\u00020`H\u0002J\u0012\u0010a\u001a\u0004\u0018\u00010\u00122\u0006\u0010b\u001a\u00020\u0012H\u0002J\u0010\u0010c\u001a\u00020\u000f2\u0006\u0010d\u001a\u00020\u000eH\u0002J\u0010\u0010e\u001a\u00020\t2\u0006\u0010f\u001a\u00020gH\u0002J\u0010\u0010h\u001a\u00020\u000f2\u0006\u0010;\u001a\u00020<H\u0002R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0007X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\b\u001a\u0004\u0018\u00010\tX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\n\u001a\u00020\u000bX\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010\f\u001a\u000e\u0012\u0004\u0012\u00020\u000e\u0012\u0004\u0012\u00020\u000f0\rX\u0082\u0004¢\u0006\u0002\n\u0000R\u001b\u0010\u0015\u001a\u00020\u00168BX\u0082\u0084\u0002¢\u0006\f\n\u0004\b\u0019\u0010\u001a\u001a\u0004\b\u0017\u0010\u0018R\u0014\u0010\u001b\u001a\b\u0012\u0004\u0012\u00020\u001d0\u001cX\u0082\u0004¢\u0006\u0002\n\u0000R \u0010\u001e\u001a\u0014\u0012\u0010\u0012\u000e\u0012\u0004\u0012\u00020 \u0012\u0004\u0012\u00020\u00120\u001f0\u001cX\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010!\u001a\b\u0012\u0004\u0012\u00020\"0\u001cX\u0082\u0004¢\u0006\u0002\n\u0000RN\u0010#\u001aB\u0012\f\u0012\n %*\u0004\u0018\u00010\t0\t\u0012\f\u0012\n %*\u0004\u0018\u00010\u000b0\u000b %* \u0012\f\u0012\n %*\u0004\u0018\u00010\t0\t\u0012\f\u0012\n %*\u0004\u0018\u00010\u000b0\u000b\u0018\u00010$0$X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010&\u001a\u00020'X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010(\u001a\u0004\u0018\u00010\u0012X\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010)\u001a\b\u0012\u0004\u0012\u00020\u00120\u0011X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010*\u001a\u00020\tX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010+\u001a\u00020,X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010-\u001a\u00020,X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010.\u001a\u00020,X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010/\u001a\u00020,X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u00100\u001a\u00020,X\u0082\u0004¢\u0006\u0002\n\u0000R\u001c\u00101\u001a\u0010\u0012\f\u0012\n %*\u0004\u0018\u00010\t0\t02X\u0082\u0004¢\u0006\u0002\n\u0000R\u001e\u00104\u001a\u0012 %*\b\u0018\u000105R\u00020605R\u000206X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u00107\u001a\u00020\u000bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00108\u001a\u00020\u000bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00109\u001a\u00020\u000bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010:\u001a\u00020\u000bX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010;\u001a\u0004\u0018\u00010<X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010=\u001a\u0004\u0018\u00010>X\u0082\u000e¢\u0006\u0002\n\u0000R\u0014\u0010?\u001a\b\u0012\u0004\u0012\u00020A0@X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010B\u001a\u00020CX\u0082\u0004¢\u0006\u0004\n\u0002\u0010DR\u0010\u0010E\u001a\u00020FX\u0082\u0004¢\u0006\u0004\n\u0002\u0010GR\u0010\u0010H\u001a\u00020IX\u0082\u0004¢\u0006\u0004\n\u0002\u0010J¨\u0006j"}, d2 = {"Lcom/shilapi/xcertplay/network/CarPlayBonjour;", "Ljava/io/Closeable;", "context", "Landroid/content/Context;", "config", "Lcom/shilapi/xcertplay/airplay/AirPlayConfig;", "identity", "Lcom/shilapi/xcertplay/airplay/AirPlayIdentity;", "advertisedHost", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "useInterfaceMdns", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "onEvent", "Lkotlin/Function1;", "Lcom/shilapi/xcertplay/network/CarPlayBonjourEvent;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "additionalAddresses", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Ljava/net/InetAddress;", "<init>", "(Landroid/content/Context;Lcom/shilapi/xcertplay/airplay/AirPlayConfig;Lcom/shilapi/xcertplay/airplay/AirPlayIdentity;Ljava/lang/String;ZLkotlin/jvm/functions/Function1;Ljava/util/List;)V", "nsdManager", "Landroid/net/nsd/NsdManager;", "getNsdManager", "()Landroid/net/nsd/NsdManager;", "nsdManager$delegate", "Lkotlin/Lazy;", "services", "Ljava/util/concurrent/LinkedBlockingQueue;", "Landroid/net/nsd/NsdServiceInfo;", "interfaceServices", "Lkotlin/Pair;", "Lcom/shilapi/xcertplay/network/CarPlayBonjourEndpoint;", "discoveryEvents", "Lcom/shilapi/xcertplay/network/CarPlayBonjourEvent$Discovery;", "seenServices", "Ljava/util/concurrent/ConcurrentHashMap$KeySetView;", "kotlin.jvm.PlatformType", "lifecycleLock", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "localAdvertisedAddress", "advertisedAddresses", "publishedFamilies", "addedCount", "Ljava/util/concurrent/atomic/AtomicInteger;", "resolvedCount", "addressMismatchCount", "probeCount", "successfulProbeCount", "lastProbe", "Ljava/util/concurrent/atomic/AtomicReference;", "diagnosticSnapshot", "multicastLock", "Landroid/net/wifi/WifiManager$MulticastLock;", "Landroid/net/wifi/WifiManager;", "started", "closed", "registrationRequested", "discoveryRequested", "worker", "Ljava/lang/Thread;", "activeSocket", "Ljava/net/Socket;", "interfaceMdns", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Ljavax/jmdns/JmDNS;", "interfaceListener", "com/shilapi/xcertplay/network/CarPlayBonjour$interfaceListener$1", "Lcom/shilapi/xcertplay/network/CarPlayBonjour$interfaceListener$1;", "registrationListener", "com/shilapi/xcertplay/network/CarPlayBonjour$registrationListener$1", "Lcom/shilapi/xcertplay/network/CarPlayBonjour$registrationListener$1;", "discoveryListener", "com/shilapi/xcertplay/network/CarPlayBonjour$discoveryListener$1", "Lcom/shilapi/xcertplay/network/CarPlayBonjour$discoveryListener$1;", "start", "close", "registerAirPlay", "advertisedHostAddress", "runWorker", "handleService", "service", "resolveWithRetry", "preferredAddress", "serviceInfo", "applyLocalScope", "address", "probe", "Lcom/shilapi/xcertplay/network/CarPlayBonjourEvent$Probed;", "endpoint", "probeOnce", "port", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "attempt", "readStatusLine", "input", "Ljava/io/InputStream;", "sourceAddressFor", "target", "emit", "event", "decodeTxtValue", "value", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "joinWorker", "Companion", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class CarPlayBonjour implements java.io.Closeable {
 
@@ -71,7 +70,6 @@ public final class CarPlayBonjour implements java.io.Closeable {
     private final java.net.InetAddress localAdvertisedAddress;
     private final android.net.wifi.WifiManager.MulticastLock multicastLock;
 
-    /* JADX INFO: renamed from: nsdManager$delegate, reason: from kotlin metadata */
     private final kotlin.Lazy nsdManager;
     private final kotlin.jvm.functions.Function1<com.shilapi.xcertplay.network.CarPlayBonjourEvent, kotlin.Unit> onEvent;
     private final java.util.concurrent.atomic.AtomicInteger probeCount;
@@ -86,7 +84,6 @@ public final class CarPlayBonjour implements java.io.Closeable {
     private final boolean useInterfaceMdns;
     private volatile java.lang.Thread worker;
 
-    /* JADX INFO: compiled from: CarPlayBonjour.kt */
     @kotlin.Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
     public static final /* synthetic */ class WhenMappings {
         public static final /* synthetic */ int[] $EnumSwitchMapping$0;
@@ -105,10 +102,6 @@ public final class CarPlayBonjour implements java.io.Closeable {
         }
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
-    /* JADX WARN: Type inference failed for: r2v7, types: [com.shilapi.xcertplay.network.CarPlayBonjour$interfaceListener$1] */
-    /* JADX WARN: Type inference failed for: r2v8, types: [com.shilapi.xcertplay.network.CarPlayBonjour$registrationListener$1] */
-    /* JADX WARN: Type inference failed for: r2v9, types: [com.shilapi.xcertplay.network.CarPlayBonjour$discoveryListener$1] */
     public CarPlayBonjour(final android.content.Context context, com.shilapi.xcertplay.airplay.AirPlayConfig airPlayConfig, com.shilapi.xcertplay.airplay.AirPlayIdentity airPlayIdentity, java.lang.String str, boolean z, kotlin.jvm.functions.Function1<? super com.shilapi.xcertplay.network.CarPlayBonjourEvent, kotlin.Unit> function1, java.util.List<? extends java.net.InetAddress> list) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(context, "context");
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(airPlayConfig, "config");
@@ -311,7 +304,6 @@ public final class CarPlayBonjour implements java.io.Closeable {
         } : function1, (i & 64) != 0 ? kotlin.collections.CollectionsKt.emptyList() : list);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit _init_$lambda$0(com.shilapi.xcertplay.network.CarPlayBonjourEvent carPlayBonjourEvent) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(carPlayBonjourEvent, com.shilapi.xcertplay.AppLocale.ITALIAN);
         return kotlin.Unit.INSTANCE;
@@ -321,7 +313,6 @@ public final class CarPlayBonjour implements java.io.Closeable {
         return (android.net.nsd.NsdManager) this.nsdManager.getValue();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final android.net.nsd.NsdManager nsdManager_delegate$lambda$1(android.content.Context context) throws java.io.IOException {
         android.content.Context applicationContext = context.getApplicationContext();
         if (applicationContext != null) {
@@ -345,12 +336,6 @@ public final class CarPlayBonjour implements java.io.Closeable {
         return "bonjourAdded=" + i + " bonjourResolved=" + i2 + " bonjourAddressMismatch=" + i3 + " connectProbes=" + i4 + " connectProbe2xx=" + i5 + " lastProbe=" + ((java.lang.Object) str) + " mdnsFamilies=" + this.publishedFamilies;
     }
 
-    /* JADX WARN: Code duplicated, block: B:109:? A[Catch: all -> 0x021f, SYNTHETIC, TryCatch #4 {, blocks: (B:4:0x0007, B:6:0x000b, B:11:0x0012, B:13:0x0015, B:15:0x001e, B:17:0x0022, B:18:0x004f, B:20:0x0055, B:22:0x005f, B:24:0x007b, B:23:0x0073, B:25:0x008a, B:27:0x0092, B:28:0x009a, B:30:0x00a0, B:44:0x0127, B:49:0x0166, B:50:0x017a, B:31:0x00aa, B:32:0x00c9, B:34:0x00cf, B:36:0x00d7, B:37:0x00da, B:38:0x0103, B:39:0x010b, B:41:0x0111, B:42:0x011b, B:45:0x0145, B:46:0x0146, B:47:0x0151, B:48:0x0152, B:55:0x0180, B:57:0x0186, B:61:0x019c, B:62:0x01a5, B:64:0x01a9, B:68:0x01bf, B:69:0x01c8, B:71:0x01cc, B:72:0x01cf, B:73:0x01da, B:75:0x01e0, B:79:0x01f2, B:80:0x01fc, B:82:0x020d, B:83:0x0212, B:84:0x0213, B:85:0x021e, B:76:0x01e6, B:58:0x0188, B:65:0x01ab), top: B:96:0x0007, inners: #0, #1, #2, #3 }] */
-    /* JADX WARN: Code duplicated, block: B:64:0x01a9 A[Catch: all -> 0x021f, TRY_LEAVE, TryCatch #4 {, blocks: (B:4:0x0007, B:6:0x000b, B:11:0x0012, B:13:0x0015, B:15:0x001e, B:17:0x0022, B:18:0x004f, B:20:0x0055, B:22:0x005f, B:24:0x007b, B:23:0x0073, B:25:0x008a, B:27:0x0092, B:28:0x009a, B:30:0x00a0, B:44:0x0127, B:49:0x0166, B:50:0x017a, B:31:0x00aa, B:32:0x00c9, B:34:0x00cf, B:36:0x00d7, B:37:0x00da, B:38:0x0103, B:39:0x010b, B:41:0x0111, B:42:0x011b, B:45:0x0145, B:46:0x0146, B:47:0x0151, B:48:0x0152, B:55:0x0180, B:57:0x0186, B:61:0x019c, B:62:0x01a5, B:64:0x01a9, B:68:0x01bf, B:69:0x01c8, B:71:0x01cc, B:72:0x01cf, B:73:0x01da, B:75:0x01e0, B:79:0x01f2, B:80:0x01fc, B:82:0x020d, B:83:0x0212, B:84:0x0213, B:85:0x021e, B:76:0x01e6, B:58:0x0188, B:65:0x01ab), top: B:96:0x0007, inners: #0, #1, #2, #3 }] */
-    /* JADX WARN: Code duplicated, block: B:69:0x01c8 A[Catch: all -> 0x021f, TryCatch #4 {, blocks: (B:4:0x0007, B:6:0x000b, B:11:0x0012, B:13:0x0015, B:15:0x001e, B:17:0x0022, B:18:0x004f, B:20:0x0055, B:22:0x005f, B:24:0x007b, B:23:0x0073, B:25:0x008a, B:27:0x0092, B:28:0x009a, B:30:0x00a0, B:44:0x0127, B:49:0x0166, B:50:0x017a, B:31:0x00aa, B:32:0x00c9, B:34:0x00cf, B:36:0x00d7, B:37:0x00da, B:38:0x0103, B:39:0x010b, B:41:0x0111, B:42:0x011b, B:45:0x0145, B:46:0x0146, B:47:0x0151, B:48:0x0152, B:55:0x0180, B:57:0x0186, B:61:0x019c, B:62:0x01a5, B:64:0x01a9, B:68:0x01bf, B:69:0x01c8, B:71:0x01cc, B:72:0x01cf, B:73:0x01da, B:75:0x01e0, B:79:0x01f2, B:80:0x01fc, B:82:0x020d, B:83:0x0212, B:84:0x0213, B:85:0x021e, B:76:0x01e6, B:58:0x0188, B:65:0x01ab), top: B:96:0x0007, inners: #0, #1, #2, #3 }] */
-    /* JADX WARN: Code duplicated, block: B:71:0x01cc A[Catch: all -> 0x021f, TryCatch #4 {, blocks: (B:4:0x0007, B:6:0x000b, B:11:0x0012, B:13:0x0015, B:15:0x001e, B:17:0x0022, B:18:0x004f, B:20:0x0055, B:22:0x005f, B:24:0x007b, B:23:0x0073, B:25:0x008a, B:27:0x0092, B:28:0x009a, B:30:0x00a0, B:44:0x0127, B:49:0x0166, B:50:0x017a, B:31:0x00aa, B:32:0x00c9, B:34:0x00cf, B:36:0x00d7, B:37:0x00da, B:38:0x0103, B:39:0x010b, B:41:0x0111, B:42:0x011b, B:45:0x0145, B:46:0x0146, B:47:0x0151, B:48:0x0152, B:55:0x0180, B:57:0x0186, B:61:0x019c, B:62:0x01a5, B:64:0x01a9, B:68:0x01bf, B:69:0x01c8, B:71:0x01cc, B:72:0x01cf, B:73:0x01da, B:75:0x01e0, B:79:0x01f2, B:80:0x01fc, B:82:0x020d, B:83:0x0212, B:84:0x0213, B:85:0x021e, B:76:0x01e6, B:58:0x0188, B:65:0x01ab), top: B:96:0x0007, inners: #0, #1, #2, #3 }] */
-    /* JADX WARN: Code duplicated, block: B:75:0x01e0 A[Catch: all -> 0x021f, TRY_LEAVE, TryCatch #4 {, blocks: (B:4:0x0007, B:6:0x000b, B:11:0x0012, B:13:0x0015, B:15:0x001e, B:17:0x0022, B:18:0x004f, B:20:0x0055, B:22:0x005f, B:24:0x007b, B:23:0x0073, B:25:0x008a, B:27:0x0092, B:28:0x009a, B:30:0x00a0, B:44:0x0127, B:49:0x0166, B:50:0x017a, B:31:0x00aa, B:32:0x00c9, B:34:0x00cf, B:36:0x00d7, B:37:0x00da, B:38:0x0103, B:39:0x010b, B:41:0x0111, B:42:0x011b, B:45:0x0145, B:46:0x0146, B:47:0x0151, B:48:0x0152, B:55:0x0180, B:57:0x0186, B:61:0x019c, B:62:0x01a5, B:64:0x01a9, B:68:0x01bf, B:69:0x01c8, B:71:0x01cc, B:72:0x01cf, B:73:0x01da, B:75:0x01e0, B:79:0x01f2, B:80:0x01fc, B:82:0x020d, B:83:0x0212, B:84:0x0213, B:85:0x021e, B:76:0x01e6, B:58:0x0188, B:65:0x01ab), top: B:96:0x0007, inners: #0, #1, #2, #3 }] */
-    /* JADX WARN: Code duplicated, block: B:82:0x020d A[Catch: all -> 0x021f, TryCatch #4 {, blocks: (B:4:0x0007, B:6:0x000b, B:11:0x0012, B:13:0x0015, B:15:0x001e, B:17:0x0022, B:18:0x004f, B:20:0x0055, B:22:0x005f, B:24:0x007b, B:23:0x0073, B:25:0x008a, B:27:0x0092, B:28:0x009a, B:30:0x00a0, B:44:0x0127, B:49:0x0166, B:50:0x017a, B:31:0x00aa, B:32:0x00c9, B:34:0x00cf, B:36:0x00d7, B:37:0x00da, B:38:0x0103, B:39:0x010b, B:41:0x0111, B:42:0x011b, B:45:0x0145, B:46:0x0146, B:47:0x0151, B:48:0x0152, B:55:0x0180, B:57:0x0186, B:61:0x019c, B:62:0x01a5, B:64:0x01a9, B:68:0x01bf, B:69:0x01c8, B:71:0x01cc, B:72:0x01cf, B:73:0x01da, B:75:0x01e0, B:79:0x01f2, B:80:0x01fc, B:82:0x020d, B:83:0x0212, B:84:0x0213, B:85:0x021e, B:76:0x01e6, B:58:0x0188, B:65:0x01ab), top: B:96:0x0007, inners: #0, #1, #2, #3 }] */
     public final void start() {
         java.lang.Thread thread;
         java.net.Inet6Address byAddress;
@@ -426,7 +411,6 @@ public final class CarPlayBonjour implements java.io.Closeable {
                     this.discoveryRequested = true;
                 }
                 java.lang.Thread thread3 = new java.lang.Thread(new java.lang.Runnable() { // from class: com.shilapi.xcertplay.network.CarPlayBonjour$$ExternalSyntheticLambda5
-                    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
                     @Override // java.lang.Runnable
                     public final void run() throws kotlin.NoWhenBranchMatchedException {
                         this.f$0.runWorker();
@@ -549,7 +533,6 @@ public final class CarPlayBonjour implements java.io.Closeable {
         jmDNS.registerService(javax.jmdns.ServiceInfo.create("_airplay._tcp.local.", carPlayBonjour.config.getDeviceName(), carPlayBonjour.config.getPort(), 0, 0, map));
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void start$lambda$16$lambda$7$lambda$5(javax.jmdns.JmDNS jmDNS, java.lang.Exception[] excArr, int i, com.shilapi.xcertplay.network.CarPlayBonjour carPlayBonjour, java.util.Map map) {
         try {
             start$lambda$16$registerOne(carPlayBonjour, map, jmDNS);
@@ -558,27 +541,11 @@ public final class CarPlayBonjour implements java.io.Closeable {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final java.lang.CharSequence start$lambda$16$lambda$10(java.net.InetAddress inetAddress) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(inetAddress, com.shilapi.xcertplay.AppLocale.ITALIAN);
         return inetAddress instanceof java.net.Inet4Address ? com.shilapi.xcertplay.network.HotspotAddressPolicy.FAMILY_IPV4 : com.shilapi.xcertplay.network.HotspotAddressPolicy.FAMILY_IPV6;
     }
 
-    /* JADX WARN: Code duplicated, block: B:18:0x0037 A[Catch: all -> 0x0158, TRY_LEAVE, TryCatch #1 {, blocks: (B:4:0x0003, B:9:0x000a, B:11:0x0011, B:15:0x002a, B:16:0x0033, B:18:0x0037, B:22:0x0050, B:23:0x0059, B:29:0x0077, B:30:0x007a, B:32:0x00a3, B:33:0x00a6, B:35:0x00ae, B:36:0x00b3, B:28:0x006d, B:12:0x0013, B:25:0x005d, B:19:0x0039), top: B:64:0x0003, inners: #2, #3, #4 }] */
-    /* JADX WARN: Code duplicated, block: B:23:0x0059 A[Catch: all -> 0x0158, TRY_LEAVE, TryCatch #1 {, blocks: (B:4:0x0003, B:9:0x000a, B:11:0x0011, B:15:0x002a, B:16:0x0033, B:18:0x0037, B:22:0x0050, B:23:0x0059, B:29:0x0077, B:30:0x007a, B:32:0x00a3, B:33:0x00a6, B:35:0x00ae, B:36:0x00b3, B:28:0x006d, B:12:0x0013, B:25:0x005d, B:19:0x0039), top: B:64:0x0003, inners: #2, #3, #4 }] */
-    /* JADX WARN: Code duplicated, block: B:30:0x007a A[Catch: all -> 0x0158, TryCatch #1 {, blocks: (B:4:0x0003, B:9:0x000a, B:11:0x0011, B:15:0x002a, B:16:0x0033, B:18:0x0037, B:22:0x0050, B:23:0x0059, B:29:0x0077, B:30:0x007a, B:32:0x00a3, B:33:0x00a6, B:35:0x00ae, B:36:0x00b3, B:28:0x006d, B:12:0x0013, B:25:0x005d, B:19:0x0039), top: B:64:0x0003, inners: #2, #3, #4 }] */
-    /* JADX WARN: Code duplicated, block: B:32:0x00a3 A[Catch: all -> 0x0158, TryCatch #1 {, blocks: (B:4:0x0003, B:9:0x000a, B:11:0x0011, B:15:0x002a, B:16:0x0033, B:18:0x0037, B:22:0x0050, B:23:0x0059, B:29:0x0077, B:30:0x007a, B:32:0x00a3, B:33:0x00a6, B:35:0x00ae, B:36:0x00b3, B:28:0x006d, B:12:0x0013, B:25:0x005d, B:19:0x0039), top: B:64:0x0003, inners: #2, #3, #4 }] */
-    /* JADX WARN: Code duplicated, block: B:35:0x00ae A[Catch: all -> 0x0158, TryCatch #1 {, blocks: (B:4:0x0003, B:9:0x000a, B:11:0x0011, B:15:0x002a, B:16:0x0033, B:18:0x0037, B:22:0x0050, B:23:0x0059, B:29:0x0077, B:30:0x007a, B:32:0x00a3, B:33:0x00a6, B:35:0x00ae, B:36:0x00b3, B:28:0x006d, B:12:0x0013, B:25:0x005d, B:19:0x0039), top: B:64:0x0003, inners: #2, #3, #4 }] */
-    /* JADX WARN: Code duplicated, block: B:40:0x00bf  */
-    /* JADX WARN: Code duplicated, block: B:43:0x00d8  */
-    /* JADX WARN: Code duplicated, block: B:45:0x00e0  */
-    /* JADX WARN: Code duplicated, block: B:50:0x0121  */
-    /* JADX WARN: Code duplicated, block: B:57:0x0154  */
-    /* JADX WARN: Code duplicated, block: B:62:0x0139 A[EXC_TOP_SPLITTER, SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:68:0x005d A[EXC_TOP_SPLITTER, SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:74:0x00e3 A[SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:76:0x0152 A[EDGE_INSN: B:76:0x0152->B:56:0x0152 BREAK  A[LOOP:1: B:48:0x011b->B:77:0x011b], SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:80:? A[RETURN, SYNTHETIC] */
     @Override // java.io.Closeable, java.lang.AutoCloseable
     public void close() {
         java.net.Socket socket;
@@ -1102,7 +1069,6 @@ public final class CarPlayBonjour implements java.io.Closeable {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void close$lambda$25$lambda$23(com.shilapi.xcertplay.network.CarPlayBonjour carPlayBonjour, javax.jmdns.JmDNS jmDNS) {
         try {
             kotlin.Result.Companion companion = kotlin.Result.Companion;
@@ -1154,8 +1120,6 @@ public final class CarPlayBonjour implements java.io.Closeable {
         return null;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     public final void runWorker() throws kotlin.NoWhenBranchMatchedException {
         while (!this.closed) {
             if (this.useInterfaceMdns) {
@@ -1207,7 +1171,6 @@ public final class CarPlayBonjour implements java.io.Closeable {
         }
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     private final void fpProcessSvc(android.net.nsd.NsdServiceInfo nsdServiceInfo) throws kotlin.NoWhenBranchMatchedException, java.lang.InterruptedException {
         java.net.InetAddress inetAddressFpPreferredAddr;
         int port;
@@ -1347,7 +1310,6 @@ public final class CarPlayBonjour implements java.io.Closeable {
         return inetAddress4 == null ? (java.net.InetAddress) kotlin.collections.CollectionsKt.firstOrNull(listListOfNotNull) : inetAddress4;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final java.net.InetAddress fpCommitNativeScope(java.net.InetAddress inetAddress) {
         java.lang.Object next;
         java.util.List<java.net.InetAddress> list = this.advertisedAddresses;
@@ -1380,10 +1342,6 @@ public final class CarPlayBonjour implements java.io.Closeable {
         return inetAddress;
     }
 
-    /* JADX WARN: Code duplicated, block: B:16:0x002d  */
-    /* JADX WARN: Code duplicated, block: B:26:0x002c A[SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:27:0x0031 A[SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:29:0x0003 A[SYNTHETIC] */
     private final com.shilapi.xcertplay.network.CarPlayBonjourEvent.Probed probe(com.shilapi.xcertplay.network.CarPlayBonjourEndpoint endpoint, java.net.InetAddress address) throws java.lang.InterruptedException {
         int i = 0;
         java.io.IOException e = null;
@@ -1537,7 +1495,6 @@ public final class CarPlayBonjour implements java.io.Closeable {
         return (java.net.InetAddress) next;
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     private final void emit(com.shilapi.xcertplay.network.CarPlayBonjourEvent event) throws kotlin.NoWhenBranchMatchedException {
         java.lang.Object obj;
         kotlin.text.MatchResult matchResultFind$default;
@@ -1614,7 +1571,6 @@ public final class CarPlayBonjour implements java.io.Closeable {
         }
     }
 
-    /* JADX INFO: compiled from: CarPlayBonjour.kt */
     @kotlin.Metadata(d1 = {"\u0000\"\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0002\b\u0004\n\u0002\u0010\t\n\u0000\n\u0002\u0010\b\n\u0002\b\u000b\b\u0082\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003R\u000e\u0010\u0004\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0007\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\t\u001a\u00020\nX\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u000b\u001a\u00020\fX\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\r\u001a\u00020\nX\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u000e\u001a\u00020\nX\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u000f\u001a\u00020\fX\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0010\u001a\u00020\nX\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0011\u001a\u00020\fX\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0012\u001a\u00020\fX\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0013\u001a\u00020\fX\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0014\u001a\u00020\nX\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0015\u001a\u00020\nX\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0016\u001a\u00020\fX\u0086T¢\u0006\u0002\n\u0000¨\u0006\u0017"}, d2 = {"Lcom/shilapi/xcertplay/network/CarPlayBonjour$Companion;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "TAG", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "WORKER_NAME", "AIRPLAY_SERVICE_TYPE", "CARPLAY_CONTROL_SERVICE_TYPE", "WORKER_POLL_MILLIS", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "RESOLVE_ATTEMPTS", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "RESOLVE_TIMEOUT_MILLIS", "RESOLVE_RETRY_DELAY_MILLIS", "MAX_PROBE_ATTEMPTS", "PROBE_RETRY_DELAY_MILLIS", "CONNECT_TIMEOUT_MILLIS", "READ_TIMEOUT_MILLIS", "MAX_STATUS_LINE_BYTES", "JOIN_TIMEOUT_MILLIS", "MDNS_CLOSE_JOIN_BUDGET_MILLIS", "FAILURE_NONE", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static final class Companion {
         public /* synthetic */ Companion(kotlin.jvm.internal.DefaultConstructorMarker defaultConstructorMarker) {

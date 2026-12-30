@@ -1,5 +1,21 @@
 # Changelog
 
+## v1.0.10 (`versionCode = 10010`)
+
+### 紧急热修复与架构精简：修复 v1.0.9 对话框 `VerifyError`、全面移除 ADB 探测及主程序悬浮窗
+- **修复 `AuroraDialogBuilder.fpMakeDialogButton()` 字节码寄存器冲突（`zcplay-core 1325`）**：
+  - 修复 v1.0.9 补齐 `TextUtils.TruncateAt.END` 省略保护时在字节码层面误复用 `v1`（该寄存器后续被 `aput` 数组下标、`fpDp(context, 1)` 与 `Math.max(1, stroke)` 作为整型常量 `1` 使用）导致的 Android ART 类校验失败（`java.lang.VerifyError: [0x4A] Invalid reg type for array index` / `NoClassDefFoundError`），彻底消除所有对话框弹窗（选择 iPhone、填写热点密码、流媒体翻转选择等）触发闪退的问题；
+  - 改用空闲寄存器 `v2` 传递 `TruncateAt.END`，保持 `v1=1` 与其余方法寄存器流完全一致。
+- **全面停止本地 ADB 探测并隐藏设置页全部 ADB 按钮**：
+  - `LocalAdb.connect(boolean)` 直接短路返回 `UNREACHABLE`，不再对 `127.0.0.1:5555` 等端口发起任何 Socket 探测；`AdbClusterRouter.enabled(Context)` 直接短路返回 `false`；
+  - 隐藏设置页所有基于 ADB 的按钮与入口：USB 免弹窗一键 ADB 授权（`fpBusSmartConfirmControls`）、方向盘按键服务「开启方向盘按键服务 · ADB」按钮（2 处）、BYD 热点 ADB 自动化分支（`fpApAutomationPrefs`）、车机热点 ADB 配置写入与自动加入控件（`CarHotspotConfigWrite` / `HotspotJoinControls`），以及开机自启开关中的 ADB 检查触发（`allSettingsSections$lambda$372$lambda$368`）。
+- **移除主程序桌面悬浮窗，保留内置扩展浮窗并优化授权引导**：
+  - 停用并隐藏主程序桌面悬浮地图卡片（`CenterMapOverlay` 及设置页 `center_map_card` / `follows_dashboard` / `auto_hide` 开关）与主程序桌面悬浮球（`LauncherBubble` 及设置页 `LAUNCHER_BUBBLE` 分组）；
+  - 完整保留转向补盲、流媒体后视镜、车外喊话、车况面板、AirPlay 影院、性能测试等内置扩展浮窗能力；
+  - 更新 APK 中英文资源文案及 `ext-airplay-cinema`（`10207`）、`ext-performance`（`10105`）中的悬浮窗/无障碍未授权提示，统一引导用户前往车友群或小红书查找授权方式，不再提示开启 ADB。
+- **全量字节码静态验证门禁**：
+  - 对安装包内全部 17 个 DEX（3 个主壳 DEX + 4 个底包模块 DEX + 10 个内置扩展 DEX，共 137,676 个方法）执行寄存器类型流静态校验，全部 0 错误通过；全量 15 项 ECDSA 模块/底包签名与内部文件 SHA-256 校验、APK v3 签名校验及既有 `SplitScreenLayoutTests`（135 项断言）与 `AnalyticsPolicyTests`（118 项断言）全部通过。
+
 ## v1.0.9 (`versionCode = 10009`)
 
 ### 极氪 8295 全屏 / 三分之二屏 / 三分之一屏实时分屏适配与缩放修复

@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay;
 
-/* JADX INFO: compiled from: CarPlayScreen.kt */
 @kotlin.Metadata(d1 = {"\u0000@\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0010\u0002\n\u0002\b\u0003\bÀ\u0002\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0016\u0010\t\u001a\n\u0012\u0006\b\u0001\u0012\u00020\b0\n2\u0006\u0010\u000b\u001a\u00020\fJ\u000e\u0010\r\u001a\u00020\u000e2\u0006\u0010\u000b\u001a\u00020\fJ\b\u0010\u000f\u001a\u0004\u0018\u00010\bJ\u0018\u0010\u0010\u001a\n\u0012\u0006\b\u0001\u0012\u00020\b0\n2\u0006\u0010\u000b\u001a\u00020\fH\u0002J\u000e\u0010\u0011\u001a\u00020\u00122\u0006\u0010\u0013\u001a\u00020\bJ\u000e\u0010\u0014\u001a\u00020\u00152\u0006\u0010\u0013\u001a\u00020\bJ\u000e\u0010\u0016\u001a\u00020\u00122\u0006\u0010\u000b\u001a\u00020\fJ\u000e\u0010\u0017\u001a\u00020\u00052\u0006\u0010\u000b\u001a\u00020\fR\u000e\u0010\u0004\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u0016\u0010\u0006\u001a\n\u0012\u0004\u0012\u00020\b\u0018\u00010\u0007X\u0082\u000e¢\u0006\u0002\n\u0000¨\u0006\u0018"}, d2 = {"Lcom/shilapi/xcertplay/CarPlayScreen;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "TAG", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "open", "Ljava/lang/ref/WeakReference;", "Lcom/shilapi/xcertplay/CarPlayHostActivity;", "target", "Ljava/lang/Class;", "context", "Landroid/content/Context;", "intent", "Landroid/content/Intent;", "current", "preferred", "forwarded", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "screen", "destroyed", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "closeIfElsewhere", "report", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class CarPlayScreen {
     public static final com.shilapi.xcertplay.CarPlayScreen INSTANCE = new com.shilapi.xcertplay.CarPlayScreen();
@@ -35,7 +34,6 @@ public final class CarPlayScreen {
         return com.shilapi.xcertplay.AirPlayPersistence.INSTANCE.fpPullAutoStreamSameJob(context) ? com.shilapi.xcertplay.SameTaskCarPlayHostActivity.class : com.shilapi.xcertplay.CarPlayHostActivity.class;
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
     public final boolean forwarded(com.shilapi.xcertplay.CarPlayHostActivity screen) {
         java.lang.Class<?> clsFpOpPreferred;
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(screen, "screen");

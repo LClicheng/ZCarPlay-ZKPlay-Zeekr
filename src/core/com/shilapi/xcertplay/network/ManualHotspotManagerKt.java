@@ -1,12 +1,10 @@
 package com.shilapi.xcertplay.network;
 
-/* JADX INFO: compiled from: ManualHotspotManager.kt */
 @kotlin.Metadata(d1 = {"\u00004\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010 \n\u0000\n\u0002\u0010\u000b\n\u0002\b\u0002\u001a\u0010\u0010\u0000\u001a\u00020\u00012\u0006\u0010\u0002\u001a\u00020\u0003H\u0002\u001a\f\u0010\u0004\u001a\u00020\u0005*\u00020\u0006H\u0002\u001a\u0014\u0010\t\u001a\u0004\u0018\u00010\n2\b\u0010\u000b\u001a\u0004\u0018\u00010\fH\u0000\u001a\u000e\u0010\r\u001a\b\u0012\u0004\u0012\u00020\n0\u000eH\u0000\u001a\u0012\u0010\u000f\u001a\u00020\u00102\b\u0010\u0011\u001a\u0004\u0018\u00010\u0003H\u0002\"\u000e\u0010\u0007\u001a\u00020\u0003X\u0080T¢\u0006\u0002\n\u0000\"\u000e\u0010\b\u001a\u00020\u0003X\u0080T¢\u0006\u0002\n\u0000¨\u0006\u0012"}, d2 = {"detailsDiffer", "Lcom/shilapi/xcertplay/network/WirelessStartupException;", "message", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "toIap2Security", "Lcom/shilapi/xcertplay/transport/Iap2WirelessSecurity;", "Lcom/shilapi/xcertplay/orchestration/ManualHotspotSecurity;", "ZCPLAY_PREFS", "ZCPLAY_KEY_HOTSPOT_IP", "zcplayManualHotspotIp", "Ljava/net/InetAddress;", "context", "Landroid/content/Context;", "zcplayAllLocalIpv4", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "isCandidateHotspotInterfaceName", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "name", "shared"}, k = 2, mv = {2, 2, 0}, xi = 48)
 public final class ManualHotspotManagerKt {
     public static final java.lang.String ZCPLAY_KEY_HOTSPOT_IP = "manual_hotspot_ip";
     public static final java.lang.String ZCPLAY_PREFS = "zcplay";
 
-    /* JADX INFO: compiled from: ManualHotspotManager.kt */
     @kotlin.Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
     public static final /* synthetic */ class WhenMappings {
         public static final /* synthetic */ int[] $EnumSwitchMapping$0;
@@ -33,13 +31,10 @@ public final class ManualHotspotManagerKt {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final com.shilapi.xcertplay.network.WirelessStartupException fpInfoDiffer(java.lang.String str) {
         return new com.shilapi.xcertplay.network.WirelessStartupException(com.shilapi.xcertplay.network.WirelessStartupFailure.HOTSPOT_CONFIGURATION, str, com.shilapi.xcertplay.orchestration.ConnectionFailureCause.CAR_HOTSPOT_DETAILS_DIFFER);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     public static final com.shilapi.xcertplay.transport.Iap2WirelessSecurity fpOpToIap2Security(com.shilapi.xcertplay.orchestration.ManualHotspotSecurity manualHotspotSecurity) throws kotlin.NoWhenBranchMatchedException {
         int i = com.shilapi.xcertplay.network.ManualHotspotManagerKt.WhenMappings.$EnumSwitchMapping$0[manualHotspotSecurity.ordinal()];
         if (i == 1) {
@@ -122,7 +117,6 @@ public final class ManualHotspotManagerKt {
         return (java.util.List) obj;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean zcplayAllLocalIpv4$lambda$7$lambda$4(java.net.NetworkInterface networkInterface) {
         java.lang.Object obj;
         try {
@@ -138,14 +132,12 @@ public final class ManualHotspotManagerKt {
         return ((java.lang.Boolean) obj).booleanValue() && fpVerifyCandidateApInterfaceTag(networkInterface.getName());
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.sequences.Sequence zcplayAllLocalIpv4$lambda$7$lambda$5(java.net.NetworkInterface networkInterface) {
         java.util.ArrayList list = java.util.Collections.list(networkInterface.getInetAddresses());
         kotlin.jvm.internal.Intrinsics.checkNotNullExpressionValue(list, "list(...)");
         return kotlin.collections.CollectionsKt.asSequence(list);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean zcplayAllLocalIpv4$lambda$7$lambda$6(java.net.InetAddress inetAddress) {
         if (!(inetAddress instanceof java.net.Inet4Address)) {
             return false;

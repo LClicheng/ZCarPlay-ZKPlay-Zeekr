@@ -8,7 +8,6 @@ import kotlin.collections.CollectionsKt;
 import kotlin.jvm.internal.Intrinsics;
 import kotlin.text.StringsKt;
 
-/* JADX INFO: compiled from: VideoDecoder.kt */
 @Metadata(d1 = {"\u0000.\n\u0000\n\u0002\u0010\b\n\u0002\b\u0006\n\u0002\u0010\u000e\n\u0002\b\u0002\n\u0002\u0010 \n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\b\u0007\n\u0002\u0018\u0002\n\u0002\b\u0003\u001a\u0018\u0010\u0002\u001a\u00020\u00012\u0006\u0010\u0003\u001a\u00020\u00012\u0006\u0010\u0004\u001a\u00020\u0001H\u0000\u001a\"\u0010\u0005\u001a\u00020\u00012\u0006\u0010\u0006\u001a\u00020\u00012\b\u0010\u0007\u001a\u0004\u0018\u00010\b2\u0006\u0010\t\u001a\u00020\u0001H\u0000\u001a6\u0010\n\u001a\b\u0012\u0004\u0012\u00020\f0\u000b2\u0006\u0010\r\u001a\u00020\u00012\b\u0010\u000e\u001a\u0004\u0018\u00010\b2\n\b\u0002\u0010\u000f\u001a\u0004\u0018\u00010\b2\b\b\u0002\u0010\u0010\u001a\u00020\u0011H\u0000\u001a\u001a\u0010\u0012\u001a\u00020\u00012\u0006\u0010\u0013\u001a\u00020\u00012\b\u0010\u0014\u001a\u0004\u0018\u00010\fH\u0000\u001a\u0016\u0010\u0015\u001a\b\u0012\u0004\u0012\u00020\b0\u000b2\u0006\u0010\u0016\u001a\u00020\bH\u0000\u001a\u0018\u0010\u0017\u001a\u0004\u0018\u00010\b2\f\u0010\u0018\u001a\b\u0012\u0004\u0012\u00020\u00190\u000bH\u0000\u001a\u001e\u0010\u001a\u001a\u0004\u0018\u00010\b2\b\u0010\u0013\u001a\u0004\u0018\u00010\b2\b\u0010\u0014\u001a\u0004\u0018\u00010\fH\u0000\"\u000e\u0010\u0000\u001a\u00020\u0001X\u0080T¢\u0006\u0002\n\u0000\"\u000e\u0010\u001b\u001a\u00020\bX\u0080T¢\u0006\u0002\n\u0000¨\u0006\u001c"}, d2 = {"MAIN_SCREEN_TYPE", "", "videoInputHint", "width", "height", "videoOperatingRate", "type", "statsLabel", "", "frameRate", "videoDecoderAttempts", "", "Lcom/shilapi/xcertplay/media/DecoderAttempt;", "operatingRate", "softwareDecoder", "lowLatencyDecoder", "maximumMtkMode", "Lcom/shilapi/xcertplay/media/MtkDecoderMode;", "nextOperatingRate", "requested", "used", "vendorLowLatencyKeys", "codecName", "lowLatencyDecoderName", "candidates", "Lcom/shilapi/xcertplay/media/DecoderCandidate;", "nextLowLatencyDecoder", "PICTURE_ORDER_PARAMETER", "shared"}, k = 2, mv = {2, 2, 0}, xi = 48)
 public final class VideoDecoderKt {
     public static final int MAIN_SCREEN_TYPE = 110;
@@ -44,7 +43,6 @@ public final class VideoDecoderKt {
         return fpVisualUnpackerAttempts(i, str, str2, mtkDecoderMode);
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     public static final List<DecoderAttempt> fpVisualUnpackerAttempts(int i, String str, String str2, MtkDecoderMode mtkDecoderMode) throws NoWhenBranchMatchedException {
         int i2;
         String str3;

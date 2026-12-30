@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.airplay;
 
-/* JADX INFO: compiled from: AirPlayTcpAccepted.kt */
 @kotlin.Metadata(d1 = {"\u0000&\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\u0010\u0002\n\u0000\u001a\u0018\u0010\u0000\u001a\u00020\u00012\u0006\u0010\u0002\u001a\u00020\u00032\u0006\u0010\u0004\u001a\u00020\u0003H\u0000\u001a,\u0010\u0005\u001a\u00020\u0006*\u00020\u00072\u0006\u0010\b\u001a\u00020\u00032\u0016\b\u0002\u0010\t\u001a\u0010\u0012\u0006\u0012\u0004\u0018\u00010\u0003\u0012\u0004\u0012\u00020\u000b0\nH\u0000¨\u0006\f"}, d2 = {"isInternalAirPlayPeer", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "peer", "Ljava/net/InetAddress;", "local", "acceptFrom", "Ljava/net/Socket;", "Ljava/net/ServerSocket;", "expected", "onRejected", "Lkotlin/Function1;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "shared"}, k = 2, mv = {2, 2, 0}, xi = 48)
 public final class AirPlayTcpAcceptedKt {
     public static final boolean fpVerifyInnerAirStreamPeer(java.net.InetAddress inetAddress, java.net.InetAddress inetAddress2) {
@@ -34,7 +33,6 @@ public final class AirPlayTcpAcceptedKt {
         return fpOpAcceptFrom(serverSocket, inetAddress, function1);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit acceptFrom$lambda$1(java.net.InetAddress inetAddress) {
         return kotlin.Unit.INSTANCE;
     }

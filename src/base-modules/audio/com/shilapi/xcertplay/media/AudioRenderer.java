@@ -62,7 +62,6 @@ import kotlin.jvm.internal.Ref;
 import kotlin.ranges.RangesKt;
 import kotlin.text.Charsets;
 
-/* JADX INFO: compiled from: AudioRenderer.kt */
 @Metadata(d1 = {"\u0000Ø\u0003\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0010\b\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\u0010\u000e\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\t\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0012\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\n\n\u0002\u0018\u0002\n\u0002\b\n\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0010\u0000\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\b\u0012\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\b\u0006\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0002\b\t\n\u0002\u0018\u0002\n\u0002\b\u0012\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\b\t\n\u0002\u0018\u0002\n\u0002\b\n\n\u0002\u0018\u0002\n\u0002\b\u0006\n\u0002\u0018\u0002\n\u0002\b\u0017\n\u0002\u0018\u0002\n\u0002\b\u0013\n\u0002\u0018\u0002\n\u0002\b\u0006\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u000e\n\u0002\u0018\u0002\n\u0002\b\u000e\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0002\b\b\n\u0002\u0018\u0002\n\u0002\b\r\n\u0002\u0018\u0002\n\u0002\b\f\n\u0002\u0018\u0002\n\u0002\b \n\u0002\u0010\u0006\n\u0002\b\u0007\n\u0002\u0010\u0003\n\u0002\b\t\b\u0000\u0018\u0000 £\u00032\u00020\u0001:\u0006¡\u0003¢\u0003£\u0003BÝ\u0001\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\u0006\u0010\u0006\u001a\u00020\u0005\u0012\u0006\u0010\u0007\u001a\u00020\b\u0012\u0006\u0010\t\u001a\u00020\b\u0012\u0006\u0010\n\u001a\u00020\u000b\u0012\u0006\u0010\f\u001a\u00020\b\u0012\u0006\u0010\r\u001a\u00020\b\u0012\u0012\u0010\u000e\u001a\u000e\u0012\u0004\u0012\u00020\u0010\u0012\u0004\u0012\u00020\u00110\u000f\u0012\u000e\b\u0002\u0010\u0012\u001a\b\u0012\u0004\u0012\u00020\u00110\u0013\u0012\u000e\b\u0002\u0010\u0014\u001a\b\u0012\u0004\u0012\u00020\u00110\u0013\u0012\u000e\b\u0002\u0010\u0015\u001a\b\u0012\u0004\u0012\u00020\u00110\u0013\u0012\u0014\b\u0002\u0010\u0016\u001a\u000e\u0012\u0004\u0012\u00020\u0017\u0012\u0004\u0012\u00020\u00110\u000f\u0012\u000e\b\u0002\u0010\u0018\u001a\b\u0012\u0004\u0012\u00020\u00110\u0013\u0012\b\b\u0002\u0010\u0019\u001a\u00020\u0005\u0012\n\b\u0002\u0010\u001a\u001a\u0004\u0018\u00010\u001b\u0012\b\b\u0002\u0010\u001c\u001a\u00020\u0005\u0012\n\b\u0002\u0010\u001d\u001a\u0004\u0018\u00010\u001e¢\u0006\u0004\b\u001f\u0010 J\u0007\u0010\u0093\u0001\u001a\u00020\u0017J\u0013\u0010º\u0001\u001a\u00020\u00112\b\u0010\u0087\u0001\u001a\u00030\u0088\u0001H\u0002J\u0013\u0010»\u0001\u001a\u00020\u00112\b\u0010\u0087\u0001\u001a\u00030\u0088\u0001H\u0002J\u0015\u0010ô\u0001\u001a\u00020\u00112\n\u0010õ\u0001\u001a\u0005\u0018\u00010ö\u0001H\u0002J\u0007\u0010\u008f\u0002\u001a\u00020\u0011J\u0019\u0010\u0090\u0002\u001a\u00020\u00112\u0007\u0010\u0091\u0002\u001a\u00020<2\u0007\u0010\u0092\u0002\u001a\u00020\bJ\t\u0010\u0093\u0002\u001a\u00020\u0011H\u0016J\u0016\u0010\u0094\u0002\u001a\u00020\u00052\r\u0010à\u0001\u001a\b\u0012\u0004\u0012\u00020\u00110\u0013J\u0007\u0010\u0095\u0002\u001a\u00020\u0011J\u0007\u0010\u0096\u0002\u001a\u00020\u0011J)\u0010\u0097\u0002\u001a\u00020\u00112\u0007\u0010\u0098\u0002\u001a\u00020v2\u0007\u0010\u0099\u0002\u001a\u00020\u00052\u0006\u0010w\u001a\u00020x2\u0006\u0010y\u001a\u00020xJ\u0011\u0010\u009a\u0002\u001a\u00020\u00112\b\u0010\u009b\u0002\u001a\u00030\u0083\u0001J\t\u0010\u009c\u0002\u001a\u00020\u0011H\u0002J\u0012\u0010\u009d\u0002\u001a\u00020\u00112\u0007\u0010\u009e\u0002\u001a\u00020\u0010H\u0002J\t\u0010\u009f\u0002\u001a\u00020\u0011H\u0002J\u0013\u0010 \u0002\u001a\u00020\u00112\b\u0010¡\u0002\u001a\u00030¢\u0002H\u0002J\u001c\u0010£\u0002\u001a\u00030¢\u00022\u0007\u0010¤\u0002\u001a\u00020\u00102\u0007\u0010¥\u0002\u001a\u00020\u0005H\u0002J\u0012\u0010¦\u0002\u001a\u00020\u00112\u0007\u0010¤\u0002\u001a\u00020\u0010H\u0002J+\u0010§\u0002\u001a\u0005\u0018\u00010\u0086\u00012\r\u0010¨\u0002\u001a\b0©\u0002j\u0003`ª\u00022\u000e\u0010«\u0002\u001a\t\u0012\u0005\u0012\u00030¢\u00020\u0013H\u0002J\u0010\u0010¬\u0002\u001a\u00020\u00112\u0007\u0010\u00ad\u0002\u001a\u00020\u0005J\u0011\u0010®\u0002\u001a\u00020\u00112\b\u0010¯\u0002\u001a\u00030«\u0001J\u0010\u0010°\u0002\u001a\u00020\u00112\u0007\u0010\u00ad\u0002\u001a\u00020\u0005J\u0010\u0010±\u0002\u001a\u00020\u00112\u0007\u0010\u00ad\u0002\u001a\u00020\u0005J\u0014\u0010²\u0002\u001a\u00020\u00112\t\u0010³\u0002\u001a\u0004\u0018\u00010}H\u0002J\u0014\u0010´\u0002\u001a\u00020\u00112\t\u0010³\u0002\u001a\u0004\u0018\u00010}H\u0002J\t\u0010µ\u0002\u001a\u00020\u0011H\u0002J\t\u0010¶\u0002\u001a\u00020\u0011H\u0002J\t\u0010·\u0002\u001a\u00020\u0011H\u0002J\u0014\u0010¸\u0002\u001a\u00030¹\u00022\b\u0010º\u0002\u001a\u00030Â\u0001H\u0002J\u001d\u0010»\u0002\u001a\u00020\u00112\b\u0010º\u0002\u001a\u00030Â\u00012\b\u0010¼\u0002\u001a\u00030¹\u0002H\u0002J\u0012\u0010½\u0002\u001a\u00020\b2\u0007\u0010¾\u0002\u001a\u00020eH\u0002J\u0010\u0010¿\u0002\u001a\u00020\u00112\u0007\u0010À\u0002\u001a\u00020\bJ\t\u0010Á\u0002\u001a\u00020\u0011H\u0002J$\u0010Â\u0002\u001a\u00020\u00112\u0007\u0010Ã\u0002\u001a\u00020<2\u0007\u0010Ä\u0002\u001a\u00020\b2\u0007\u0010Å\u0002\u001a\u00020\bH\u0002J\u001c\u0010Æ\u0002\u001a\u00020c2\b\u0010Ç\u0002\u001a\u00030È\u00022\u0007\u0010É\u0002\u001a\u00020\bH\u0002J\n\u0010Ê\u0002\u001a\u00030È\u0002H\u0002J\u0013\u0010Æ\u0002\u001a\u00020c2\b\u0010Ç\u0002\u001a\u00030È\u0002H\u0002J\t\u0010Ë\u0002\u001a\u00020\u0011H\u0002J\t\u0010Ì\u0002\u001a\u00020\u0011H\u0002J&\u0010Í\u0002\u001a\r Ï\u0002*\u0005\u0018\u00010Î\u00020Î\u00022\u0007\u0010Ð\u0002\u001a\u00020\b2\u0007\u0010Ñ\u0002\u001a\u00020\bH\u0002J\t\u0010Ò\u0002\u001a\u00020\bH\u0002J\t\u0010Ó\u0002\u001a\u00020<H\u0002J\u0012\u0010Ô\u0002\u001a\u00020\b2\u0007\u0010¾\u0002\u001a\u00020eH\u0002J\u0013\u0010Õ\u0002\u001a\u00020\b2\b\u0010Ö\u0002\u001a\u00030×\u0002H\u0002J\t\u0010Ø\u0002\u001a\u00020<H\u0002J\t\u0010Ù\u0002\u001a\u00020<H\u0002J\t\u0010Ú\u0002\u001a\u00020<H\u0002J\u0012\u0010Û\u0002\u001a\u00020\u00112\u0007\u0010Ü\u0002\u001a\u00020JH\u0002J\u0014\u0010Ý\u0002\u001a\u0004\u0018\u0001002\u0007\u0010Þ\u0002\u001a\u00020\bH\u0002J\"\u0010ß\u0002\u001a\u0005\u0018\u00010\u0086\u00012\t\b\u0002\u0010à\u0002\u001a\u00020\b2\t\b\u0002\u0010á\u0002\u001a\u00020\bH\u0002J\u001b\u0010â\u0002\u001a\u00020\u00112\u0007\u0010\u0091\u0002\u001a\u00020<2\u0007\u0010ã\u0002\u001a\u00020\u0017H\u0002J\u0013\u0010ä\u0002\u001a\u00020\u00112\b\u0010¡\u0002\u001a\u00030å\u0002H\u0002J\t\u0010æ\u0002\u001a\u00020\u0011H\u0002J\u0013\u0010ç\u0002\u001a\u00020\u00112\b\u0010¡\u0002\u001a\u00030å\u0002H\u0002J&\u0010è\u0002\u001a\u00020\u00112\u0007\u0010é\u0002\u001a\u00020<2\u0007\u0010ê\u0002\u001a\u00020\u00102\t\b\u0002\u0010ë\u0002\u001a\u00020\u0005H\u0002J\u0013\u0010ì\u0002\u001a\u00020\u00112\b\u0010í\u0002\u001a\u00030\u0086\u0001H\u0002J.\u0010î\u0002\u001a\u00020\u00112\u0007\u0010ï\u0002\u001a\u00020<2\u0007\u0010Ä\u0002\u001a\u00020\b2\u0007\u0010ð\u0002\u001a\u00020\b2\b\u0010ñ\u0002\u001a\u00030ò\u0002H\u0002J\u0012\u0010ó\u0002\u001a\u00020\u00172\u0007\u0010\u0092\u0002\u001a\u00020\bH\u0002J\u001b\u0010ô\u0002\u001a\u00020\u00112\u0007\u0010õ\u0002\u001a\u00020<2\u0007\u0010ö\u0002\u001a\u00020\u0017H\u0002J\u0013\u0010÷\u0002\u001a\u00020\u00112\b\u0010ø\u0002\u001a\u00030\u0086\u0001H\u0002J\u001c\u0010ù\u0002\u001a\u00020\u00052\b\u0010ø\u0002\u001a\u00030\u0086\u00012\u0007\u0010Ü\u0002\u001a\u00020JH\u0002J\u0012\u0010ú\u0002\u001a\u00020\u00112\u0007\u0010û\u0002\u001a\u00020\u0017H\u0002JA\u0010ü\u0002\u001a\u00020\u00112\t\u0010ý\u0002\u001a\u0004\u0018\u00010<2\u0007\u0010þ\u0002\u001a\u00020\b2\u0007\u0010õ\u0002\u001a\u00020<2\u0007\u0010ÿ\u0002\u001a\u00020\b2\u0007\u0010\u0080\u0003\u001a\u00020\b2\u0007\u0010ö\u0002\u001a\u00020\u0017H\u0002J\u0013\u0010\u0081\u0003\u001a\u00020\u00112\b\u0010\u0085\u0001\u001a\u00030\u0086\u0001H\u0002J3\u0010\u0082\u0003\u001a\u00020\u00112\u0007\u0010Ã\u0002\u001a\u00020<2\t\b\u0002\u0010Ä\u0002\u001a\u00020\b2\t\b\u0002\u0010Å\u0002\u001a\u00020\b2\t\b\u0002\u0010\u0083\u0003\u001a\u00020\u0005H\u0002J\u0013\u0010\u0084\u0003\u001a\u00020\u00052\b\u0010\u0085\u0003\u001a\u00030\u0088\u0001H\u0002J.\u0010\u0086\u0003\u001a\u00020\b2\b\u0010\u0087\u0001\u001a\u00030\u0088\u00012\u0007\u0010Ã\u0002\u001a\u00020<2\u0007\u0010Ä\u0002\u001a\u00020\b2\u0007\u0010Å\u0002\u001a\u00020\bH\u0002J\u0013\u0010\u0087\u0003\u001a\u00020\u00112\b\u0010\u0087\u0001\u001a\u00030\u0088\u0001H\u0002J\u0013\u0010\u0088\u0003\u001a\u00020\u00112\b\u0010\u0087\u0001\u001a\u00030\u0088\u0001H\u0002J\u000b\u0010\u0089\u0003\u001a\u0004\u0018\u000102H\u0002J\t\u0010\u008a\u0003\u001a\u00020\u0011H\u0002J\u0012\u0010\u008b\u0003\u001a\u00020\u00052\u0007\u0010\u008c\u0003\u001a\u00020\u0017H\u0002J\u0013\u0010\u008d\u0003\u001a\u00020\u00112\b\u0010\u0087\u0001\u001a\u00030\u0088\u0001H\u0002J-\u0010\u008e\u0003\u001a\u00020\u00052\u0007\u0010Ã\u0002\u001a\u00020<2\u0007\u0010Ä\u0002\u001a\u00020\b2\u0007\u0010Å\u0002\u001a\u00020\b2\u0007\u0010\u008f\u0003\u001a\u00020\bH\u0002J\u0015\u0010\u0090\u0003\u001a\u00020\u00112\n\u0010õ\u0001\u001a\u0005\u0018\u00010ö\u0001H\u0002J\u0013\u0010\u0091\u0003\u001a\u00020\u00112\b\u0010\u0087\u0001\u001a\u00030\u0088\u0001H\u0002J\u001c\u0010\u0092\u0003\u001a\u00030\u0093\u00032\u0007\u0010\u0094\u0003\u001a\u00020\u00172\u0007\u0010\u0095\u0003\u001a\u00020\u0017H\u0002J\t\u0010\u0096\u0003\u001a\u00020\u0011H\u0002J\u0014\u0010\u0097\u0003\u001a\u00020\u00112\t\b\u0002\u0010\u0098\u0003\u001a\u00020\u0005H\u0002J\u0013\u0010\u0099\u0003\u001a\u00020\u00112\b\u0010\u009a\u0003\u001a\u00030\u009b\u0003H\u0002J$\u0010\u009c\u0003\u001a\u00020\u00112\u0007\u0010Ã\u0002\u001a\u00020<2\u0007\u0010Ä\u0002\u001a\u00020\b2\u0007\u0010Å\u0002\u001a\u00020\bH\u0002J-\u0010\u009d\u0003\u001a\u00020\u00112\u0007\u0010\u009e\u0003\u001a\u00020<2\u0007\u0010Ä\u0002\u001a\u00020\b2\u0007\u0010Å\u0002\u001a\u00020\b2\u0007\u0010\u009f\u0003\u001a\u00020<H\u0002J\t\u0010 \u0003\u001a\u00020\u0011H\u0002R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b!\u0010\"R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0007\u001a\u00020\bX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\t\u001a\u00020\bX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\n\u001a\u00020\u000bX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\f\u001a\u00020\bX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\r\u001a\u00020\bX\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010\u000e\u001a\u000e\u0012\u0004\u0012\u00020\u0010\u0012\u0004\u0012\u00020\u00110\u000fX\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\u0012\u001a\b\u0012\u0004\u0012\u00020\u00110\u0013X\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\u0014\u001a\b\u0012\u0004\u0012\u00020\u00110\u0013X\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\u0015\u001a\b\u0012\u0004\u0012\u00020\u00110\u0013X\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010\u0016\u001a\u000e\u0012\u0004\u0012\u00020\u0017\u0012\u0004\u0012\u00020\u00110\u000fX\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\u0018\u001a\b\u0012\u0004\u0012\u00020\u00110\u0013X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0019\u001a\u00020\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\u001a\u001a\u0004\u0018\u00010\u001bX\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\u001d\u001a\u0004\u0018\u00010\u001eX\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010#\u001a\u0004\u0018\u00010$X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010%\u001a\u0004\u0018\u00010&X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010'\u001a\u00020(X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010)\u001a\u00020*X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010+\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010,\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010-\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010.\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010/\u001a\u0004\u0018\u000100X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u00101\u001a\u0004\u0018\u000102X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00103\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000R \u00104\u001a\u0014\u0012\u0010\u0012\u000e\u0012\u0004\u0012\u00020\b\u0012\u0004\u0012\u00020\b0605X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u00107\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00108\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00109\u001a\u00020:X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010;\u001a\u00020<X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010=\u001a\u0004\u0018\u00010\u0003X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010>\u001a\u0004\u0018\u00010?X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010@\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010A\u001a\u00020\u0017X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010B\u001a\u00020\u0017X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010C\u001a\u00020\u0017X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010D\u001a\u00020\u0017X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010E\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010F\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010G\u001a\u00020\u0017X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010H\u001a\u00020\u0017X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010I\u001a\u0004\u0018\u00010JX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010K\u001a\u00020\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010L\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010M\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010N\u001a\u0004\u0018\u000100X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010O\u001a\u0004\u0018\u00010?X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010P\u001a\u0004\u0018\u00010?X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010Q\u001a\u00020\u0005X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010R\u001a\u00020\u0005X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010S\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010T\u001a\u0004\u0018\u00010UX\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010V\u001a\u0004\u0018\u00010UX\u0082\u0004¢\u0006\u0002\n\u0000R\u001c\u0010W\u001a\u0004\u0018\u00010XX\u0080\u000e¢\u0006\u000e\n\u0000\u001a\u0004\bY\u0010Z\"\u0004\b[\u0010\\R\u000e\u0010]\u001a\u00020^X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010_\u001a\u00020\u0005X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010`\u001a\u00020\u0005X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u001c\u001a\u0004\u0018\u00010aX\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010b\u001a\u0004\u0018\u00010cX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010d\u001a\u0004\u0018\u00010eX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010f\u001a\u00020\u0005X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010g\u001a\u00020\u0017X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010h\u001a\u00020\u0005X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010i\u001a\u00020\u0005X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010j\u001a\u00020kX\u0082\u0004¢\u0006\u0002\n\u0000R\u0012\u0010l\u001a\u0004\u0018\u00010\bX\u0082\u000e¢\u0006\u0004\n\u0002\u0010mR\u0014\u0010n\u001a\b\u0012\u0004\u0012\u00020J0oX\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010p\u001a\u0004\u0018\u00010qX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010r\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010s\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010t\u001a\u00020\u0005X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010u\u001a\u0004\u0018\u00010vX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010w\u001a\u00020xX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010y\u001a\u00020xX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010z\u001a\u00020\u0005X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010{\u001a\u00020\u0005X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010|\u001a\u00020}X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010~\u001a\u00020\u0017X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u007f\u001a\u00020\u0017X\u0082\u000e¢\u0006\u0002\n\u0000R\u000f\u0010\u0080\u0001\u001a\u00020\u0017X\u0082\u000e¢\u0006\u0002\n\u0000R\u0017\u0010\u0081\u0001\u001a\n\u0012\u0004\u0012\u00020\u0011\u0018\u00010\u0013X\u0082\u000e¢\u0006\u0002\n\u0000R\u0012\u0010\u0082\u0001\u001a\u0005\u0018\u00010\u0083\u0001X\u0082\u000e¢\u0006\u0002\n\u0000R\u000f\u0010\u0084\u0001\u001a\u00020\u0017X\u0082\u0004¢\u0006\u0002\n\u0000R\u0012\u0010\u0085\u0001\u001a\u0005\u0018\u00010\u0086\u0001X\u0082\u000e¢\u0006\u0002\n\u0000R\u0012\u0010\u0087\u0001\u001a\u0005\u0018\u00010\u0088\u0001X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u0089\u0001\u001a\u00030\u008a\u0001X\u0082\u0004¢\u0006\u0002\n\u0000R\u000f\u0010\u008b\u0001\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u0013\u0010\u008c\u0001\u001a\u0004\u0018\u00010\bX\u0082\u000e¢\u0006\u0004\n\u0002\u0010mR\u000f\u0010\u008d\u0001\u001a\u00020<X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u008e\u0001\u001a\u00030\u008f\u0001X\u0082\u0004¢\u0006\u0002\n\u0000R\u000f\u0010\u0090\u0001\u001a\u00020<X\u0082\u0004¢\u0006\u0002\n\u0000R\u000f\u0010\u0091\u0001\u001a\u00020\u0005X\u0082\u000e¢\u0006\u0002\n\u0000R\u000f\u0010\u0092\u0001\u001a\u00020\u0017X\u0082\u000e¢\u0006\u0002\n\u0000R\u000f\u0010\u0094\u0001\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000f\u0010\u0095\u0001\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000f\u0010\u0096\u0001\u001a\u00020\u0005X\u0082\u000e¢\u0006\u0002\n\u0000R\u000f\u0010\u0097\u0001\u001a\u00020\u0005X\u0082\u000e¢\u0006\u0002\n\u0000R\u000f\u0010\u0098\u0001\u001a\u00020\u0005X\u0082\u000e¢\u0006\u0002\n\u0000R\u000f\u0010\u0099\u0001\u001a\u00020\u0005X\u0082\u000e¢\u0006\u0002\n\u0000R\u000f\u0010\u009a\u0001\u001a\u00020\u0005X\u0082\u000e¢\u0006\u0002\n\u0000R\u000f\u0010\u009b\u0001\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000f\u0010\u009c\u0001\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000f\u0010\u009d\u0001\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000f\u0010\u009e\u0001\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000f\u0010\u009f\u0001\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000f\u0010 \u0001\u001a\u00020\u0005X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010¡\u0001\u001a\u00030¢\u0001X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010£\u0001\u001a\u00030¢\u0001X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010¤\u0001\u001a\u00030¢\u0001X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010¥\u0001\u001a\u00030¦\u0001X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010§\u0001\u001a\u00030¦\u0001X\u0082\u0004¢\u0006\u0002\n\u0000R\u000f\u0010¨\u0001\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000f\u0010©\u0001\u001a\u00020\u0005X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010ª\u0001\u001a\u00030«\u0001X\u0082\u000e¢\u0006\u0002\n\u0000R\u000f\u0010¬\u0001\u001a\u00020\u0005X\u0082\u000e¢\u0006\u0002\n\u0000R\u000f\u0010\u00ad\u0001\u001a\u00020\u0005X\u0082\u000e¢\u0006\u0002\n\u0000R\u0011\u0010®\u0001\u001a\u0004\u0018\u00010}X\u0082\u000e¢\u0006\u0002\n\u0000R\u0014\u0010¯\u0001\u001a\u0004\u0018\u00010\u0005X\u0082\u000e¢\u0006\u0005\n\u0003\u0010°\u0001R\u0012\u0010±\u0001\u001a\u0005\u0018\u00010²\u0001X\u0082\u000e¢\u0006\u0002\n\u0000R\u0011\u0010³\u0001\u001a\u0004\u0018\u00010}X\u0082\u000e¢\u0006\u0002\n\u0000R\u0014\u0010´\u0001\u001a\u0004\u0018\u00010\u0005X\u0082\u000e¢\u0006\u0005\n\u0003\u0010°\u0001R\u0012\u0010µ\u0001\u001a\u0005\u0018\u00010²\u0001X\u0082\u000e¢\u0006\u0002\n\u0000R\u000f\u0010¶\u0001\u001a\u00020\u0005X\u0082\u000e¢\u0006\u0002\n\u0000R\u0012\u0010·\u0001\u001a\u0005\u0018\u00010¸\u0001X\u0082\u000e¢\u0006\u0002\n\u0000R\u0012\u0010¹\u0001\u001a\u0005\u0018\u00010¸\u0001X\u0082\u000e¢\u0006\u0002\n\u0000R\u0011\u0010¼\u0001\u001a\u0004\u0018\u000102X\u0082\u000e¢\u0006\u0002\n\u0000R\u0011\u0010½\u0001\u001a\u0004\u0018\u00010?X\u0082\u0004¢\u0006\u0002\n\u0000R\u000f\u0010¾\u0001\u001a\u00020\u0017X\u0082\u000e¢\u0006\u0002\n\u0000R\u000f\u0010¿\u0001\u001a\u00020\u0005X\u0082\u000e¢\u0006\u0002\n\u0000R\u000f\u0010À\u0001\u001a\u00020\u0005X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010Á\u0001\u001a\u00030Â\u0001X\u0082\u000e¢\u0006\u0002\n\u0000R\u0017\u0010Ã\u0001\u001a\u00020\b8BX\u0082\u0004¢\u0006\b\u001a\u0006\bÄ\u0001\u0010Å\u0001R\u000f\u0010Æ\u0001\u001a\u00020\u0017X\u0082\u000e¢\u0006\u0002\n\u0000R\u000f\u0010Ç\u0001\u001a\u00020\u0017X\u0082\u000e¢\u0006\u0002\n\u0000R\u000f\u0010È\u0001\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u0013\u0010É\u0001\u001a\u0004\u0018\u00010\bX\u0082\u000e¢\u0006\u0004\n\u0002\u0010mR\u000f\u0010Ê\u0001\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000f\u0010Ë\u0001\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u0014\u0010Ì\u0001\u001a\u0004\u0018\u00010\u0017X\u0082\u000e¢\u0006\u0005\n\u0003\u0010Í\u0001R\u000f\u0010Î\u0001\u001a\u00020\u0017X\u0082\u000e¢\u0006\u0002\n\u0000R\u000f\u0010Ï\u0001\u001a\u00020\u0017X\u0082\u000e¢\u0006\u0002\n\u0000R\u000f\u0010Ð\u0001\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000f\u0010Ñ\u0001\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000f\u0010Ò\u0001\u001a\u00020\u0017X\u0082\u000e¢\u0006\u0002\n\u0000R\u000f\u0010Ó\u0001\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010Ô\u0001\u001a\u00030Õ\u0001X\u0082\u000e¢\u0006\u0002\n\u0000R\u000f\u0010Ö\u0001\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000f\u0010×\u0001\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000f\u0010Ø\u0001\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u0012\u0010Ù\u0001\u001a\u0005\u0018\u00010Ú\u0001X\u0082\u000e¢\u0006\u0002\n\u0000R'\u0010Û\u0001\u001a\n\u0012\u0004\u0012\u00020\u0011\u0018\u00010\u0013X\u0086\u000e¢\u0006\u0012\n\u0000\u001a\u0006\bÜ\u0001\u0010Ý\u0001\"\u0006\bÞ\u0001\u0010ß\u0001R'\u0010à\u0001\u001a\n\u0012\u0004\u0012\u00020\u0011\u0018\u00010\u0013X\u0086\u000e¢\u0006\u0012\n\u0000\u001a\u0006\bá\u0001\u0010Ý\u0001\"\u0006\bâ\u0001\u0010ß\u0001R4\u0010ã\u0001\u001a\u0017\u0012\u0004\u0012\u00020\u0017\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u0011\u0018\u00010ä\u0001X\u0086\u000e¢\u0006\u0012\n\u0000\u001a\u0006\bå\u0001\u0010æ\u0001\"\u0006\bç\u0001\u0010è\u0001R-\u0010é\u0001\u001a\u0010\u0012\u0004\u0012\u00020\u0010\u0012\u0004\u0012\u00020\u0011\u0018\u00010\u000fX\u0086\u000e¢\u0006\u0012\n\u0000\u001a\u0006\bê\u0001\u0010ë\u0001\"\u0006\bì\u0001\u0010í\u0001R\u0012\u0010î\u0001\u001a\u0005\u0018\u00010ï\u0001X\u0082\u000e¢\u0006\u0002\n\u0000R\u000f\u0010ð\u0001\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000f\u0010ñ\u0001\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000f\u0010ò\u0001\u001a\u00020\u0010X\u0082\u000e¢\u0006\u0002\n\u0000R\u000f\u0010ó\u0001\u001a\u00020\u0010X\u0082\u000e¢\u0006\u0002\n\u0000R\u000f\u0010÷\u0001\u001a\u00020\u0017X\u0082\u000e¢\u0006\u0002\n\u0000R\u000f\u0010ø\u0001\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u0017\u0010ù\u0001\u001a\u00020\u00058@X\u0080\u0004¢\u0006\b\u001a\u0006\bú\u0001\u0010û\u0001R\"\u0010ý\u0001\u001a\u00020\u00172\u0007\u0010ü\u0001\u001a\u00020\u0017@BX\u0080\u000e¢\u0006\n\n\u0000\u001a\u0006\bþ\u0001\u0010ÿ\u0001R\u000f\u0010\u0080\u0002\u001a\u00020\u0017X\u0082\u000e¢\u0006\u0002\n\u0000R\u000f\u0010\u0081\u0002\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000f\u0010\u0082\u0002\u001a\u00020\u0017X\u0082\u000e¢\u0006\u0002\n\u0000R\u000f\u0010\u0083\u0002\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000f\u0010\u0084\u0002\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000f\u0010\u0085\u0002\u001a\u00020\u0017X\u0082\u000e¢\u0006\u0002\n\u0000R\u000f\u0010\u0086\u0002\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000f\u0010\u0087\u0002\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000f\u0010\u0088\u0002\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000f\u0010\u0089\u0002\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000f\u0010\u008a\u0002\u001a\u00020\u0010X\u0082\u000e¢\u0006\u0002\n\u0000R\u0011\u0010\u008b\u0002\u001a\u0004\u0018\u00010\u0010X\u0082\u000e¢\u0006\u0002\n\u0000R\u000f\u0010\u008c\u0002\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u008d\u0002\u001a\u00030\u008e\u0002X\u0082\u0004¢\u0006\u0002\n\u0000¨\u0006¤\u0003"}, d2 = {"Lcom/shilapi/xcertplay/media/AudioRenderer;", "Ljava/io/Closeable;", "format", "Lcom/shilapi/xcertplay/airplay/AudioFormat;", "advancedAudioChannelMapping", "", "audioFocusEnabled", "mediaChannel", "", "navigationChannel", "audioFocusCoordinator", "Lcom/shilapi/xcertplay/media/AudioFocusCoordinator;", "navigationStreamType", "mediaBufferMillis", "report", "Lkotlin/Function1;", "", "", "onFirstMediaPcm", "Lkotlin/Function0;", "onNavigationAudioData", "onNavigationPlaybackStarted", "onNavigationPlaybackProgress", "", "onNavigationPlaybackEnded", "speakerphoneCall", "echoReference", "Lcom/shilapi/xcertplay/media/EchoReference;", "voiceFilter", "appContext", "Landroid/content/Context;", "<init>", "(Lcom/shilapi/xcertplay/airplay/AudioFormat;ZZIILcom/shilapi/xcertplay/media/AudioFocusCoordinator;IILkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function0;ZLcom/shilapi/xcertplay/media/EchoReference;ZLandroid/content/Context;)V", "getFormat", "()Lcom/shilapi/xcertplay/airplay/AudioFormat;", "softwareOpusDecoder", "Lcom/shilapi/xcertplay/media/SoftwareOpusDecoder;", "apacDecoder", "Lcom/zcplay/plugin/sdk/SpatialAudioDecoderSession;", "apacRetry", "Lcom/shilapi/xcertplay/media/ApacDecodeRetry;", "apacSoundCheck", "Lcom/shilapi/xcertplay/media/SoundCheckGainProcessor;", "apacActiveKind", "lastApacExpansionMask", "lastApacExpansionRoute", "apacCachedRemixerSourceMask", "apacCachedRemixer", "Lcom/shilapi/xcertplay/media/PcmChannelRemixer;", "apacStereoUpmixer", "Lcom/zcplay/plugin/sdk/PcmUpmixerSession;", "apacStereoUpmixLimit", "apacAacTrimQueue", "Ljava/util/ArrayDeque;", "Lkotlin/Pair;", "apacAacSampleRate", "apacAacChannels", "apacResampler441To48", "Lcom/shilapi/xcertplay/media/StereoResampler441To48;", "apacMonoExpandBuf", "", "apacLiveFormat", "apacSignal", "Lcom/shilapi/xcertplay/media/PcmSignalMeter;", "apacDecodeCalls", "apacDecodeNanos", "apacDecodeMaxNanos", "codecOpNanos", "codecOpMaxNanos", "codecWindowOutputs", "upmixCalls", "upmixNanos", "upmixMaxNanos", "pendingAacPacket", "Lcom/shilapi/xcertplay/media/AudioRenderer$AudioPacket;", "decodedGeometryRequired", "pcmChannels", "pcmChannelMask", "channelRemixer", "dolbySignal", "multichannelPcmSignal", "dolbyInputSyncVerified", "dolbyJocVerified", "dolbyInputFailures", "echoPlayoutClock", "Lcom/shilapi/xcertplay/media/EchoPlayoutClock;", "farEndPlayoutClock", "farEndPlayoutWindow", "Lcom/shilapi/xcertplay/media/FarEndPlayoutWindow;", "getFarEndPlayoutWindow$shared", "()Lcom/shilapi/xcertplay/media/FarEndPlayoutWindow;", "setFarEndPlayoutWindow$shared", "(Lcom/shilapi/xcertplay/media/FarEndPlayoutWindow;)V", "echoTimestamp", "Landroid/media/AudioTimestamp;", "echoClockReported", "echoHardwareClockReported", "Lcom/shilapi/xcertplay/media/VoiceFilter;", "trackAttributes", "Landroid/media/AudioAttributes;", "mappedChannel", "Lcom/shilapi/xcertplay/media/AudioChannel;", "navigationFocusPlayback", "lastNavigationAudibleFrame", "navigationHasAudiblePcm", "lastNavigationBlockAudible", "navigationPlaybackToken", "Lcom/shilapi/xcertplay/media/NavigationPlaybackTracker$Token;", "actualLegacyStreamType", "Ljava/lang/Integer;", "queue", "Ljava/util/concurrent/LinkedBlockingQueue;", "mediaLagGuard", "Lcom/shilapi/xcertplay/media/MediaPacketLagGuard;", "newestRtpSample", "lagRecoveryReports", "nonBlockingMusicWrites", "mediaBusLayouts", "Lcom/shilapi/xcertplay/media/MediaBusLayouts;", "upmixOutput", "Lcom/shilapi/xcertplay/media/MusicOutputSelection;", "dolbyOutput", "running", "started", "startLock", "", "assistantFinishDeadlineNs", "mediaSpeechSilenceDeadlineNs", "lastMediaSpeechAudibleFrame", "assistantFinishCallback", "lifecycleLock", "Ljava/util/concurrent/locks/ReentrantLock;", "generation", "codec", "Landroid/media/MediaCodec;", "track", "Landroid/media/AudioTrack;", "mainHandler", "Landroid/os/Handler;", "navigationAttenuationDb", "appliedNavigationAttenuationDb", "pcm", "codecBufferInfo", "Landroid/media/MediaCodec$BufferInfo;", "adtsHeader", "playbackStarted", "estimatedOutputLatencyMs", "estimatedOutputLatencyMillis", "prebufferBytes", "startThresholdBytes", "fadeApplied", "droppedPacketsLogged", "firstAacPayloadLogged", "firstOpusInvalidPacketLogged", "firstInputQueuedLogged", "inputQueued", "inputDropped", "invalidOpusPackets", "decoderUnavailablePackets", "outputBuffers", "firstPcmLogged", "packetsReceived", "Ljava/util/concurrent/atomic/AtomicInteger;", "packetsDropped", "packetsDroppedTotal", "lastArrivalNs", "Ljava/util/concurrent/atomic/AtomicLong;", "maxArrivalGapMs", "frameBytes", "requestedMusicSurround", "requestedMusicSurroundLevels", "Lcom/shilapi/xcertplay/media/MusicSurroundLevels;", "requestedMusicSurroundSoftLimiter", "requestedMusicSurroundCleanBass", "lastSoftLimiterTarget", "lastSoftLimiterApplied", "Ljava/lang/Boolean;", "cachedSoftLimiterMethod", "Ljava/lang/reflect/Method;", "lastCleanBassTarget", "lastCleanBassApplied", "cachedCleanBassMethod", "musicSurroundEnabled", "preMixInsert", "Lcom/shilapi/xcertplay/media/MusicPcmInsert;", "postMixInsert", "bindMusicInserts", "closeMusicTrack", "musicSurround", "assistantSignal", "nextMediaRoutedSpeechStatusNs", "assistantVoiceLogged", "assistantUsesVoiceCommunicationOutput", "outputLayout", "Lcom/shilapi/xcertplay/media/MusicSurroundLayout;", "prebufferWriteBytes", "getPrebufferWriteBytes", "()I", "totalWrittenFrames", "writtenFramesThisWindow", "writeErrorsThisWindow", "lastWriteErrorCode", "zeroWritesThisWindow", "partialWritesThisWindow", "lastPlaybackHeadFrames", "Ljava/lang/Long;", "maxWriteMs", "statsWindowStartNs", "statsLastUnderruns", "trimLastUnderruns", "lastTrimRecoveryReportNs", "bytesPerSecond", "bufferProgress", "Lcom/shilapi/xcertplay/media/AudioBufferProgress;", "underrunsAtPlaybackStart", "headAtPlaybackStart", "droppedAtLastTrim", "clockTrim", "Lcom/shilapi/xcertplay/media/MediaClockTrim;", "onRoutedToEarpiece", "getOnRoutedToEarpiece", "()Lkotlin/jvm/functions/Function0;", "setOnRoutedToEarpiece", "(Lkotlin/jvm/functions/Function0;)V", "onReleased", "getOnReleased", "setOnReleased", "onNavigationPlaybackProgressAudible", "Lkotlin/Function2;", "getOnNavigationPlaybackProgressAudible", "()Lkotlin/jvm/functions/Function2;", "setOnNavigationPlaybackProgressAudible", "(Lkotlin/jvm/functions/Function2;)V", "onTrackReleasing", "getOnTrackReleasing", "()Lkotlin/jvm/functions/Function1;", "setOnTrackReleasing", "(Lkotlin/jvm/functions/Function1;)V", "routingListener", "Landroid/media/AudioRouting$OnRoutingChangedListener;", "cachedRouteType", "cachedRouteId", "cachedRouteChannelCounts", "cachedRouteChannelMasks", "updateCachedRoute", "device", "Landroid/media/AudioDeviceInfo;", "lastPcmWriteNs", "rebufferCount", "acceptingPackets", "getAcceptingPackets$shared", "()Z", "value", "stoppedNs", "getStoppedNs$shared", "()J", "recoveredAtNs", "deadTrackRecoveries", "lastDeadTrackRecoveryNs", "softUnderrunCount", "softUnderrunsInWindow", "softUnderrunWindowStartNs", "softUnderrunReportCount", "rebufferPauseReportCount", "rebufferRecoverReportCount", "queueFullReportCount", "diagnosticStage", "lastDecoderOutputMetadata", "decoderOutputReports", "thread", "Ljava/lang/Thread;", "start", "submit", "rtp", "sample", "close", "finishAssistant", "shortenMediaSpeechDrain", "routeAssistantToVoiceCommunication", "configureMusicOutput", "layouts", "nonBlockingWrites", "configureLifecycleLock", "lock", "ensureRunning", "lifecycle", "event", "run", "configureNativeMediaOutput", "decoded", "Landroid/media/MediaFormat;", "buildAudioCodecFormat", "mime", "realtimePriority", "configureCodec", "createSoftwareAacFallbackCodec", "cause", "Ljava/lang/Exception;", "Lkotlin/Exception;", "formatBuilder", "configureMusicSurround", "enabled", "configureMusicSurroundLevels", "levels", "configureMusicSurroundSoftLimiter", "configureMusicSurroundCleanBass", "syncSoftLimiter", "mixer", "syncCleanBassControl", "applyMusicSurroundChange", "resetMediaPlaybackState", "createTrack", "prepareTrack", "Lcom/shilapi/xcertplay/media/AudioRenderer$PreparedTrack;", "layout", "installTrack", "ready", "channelOverride", "channel", "setNavigationAttenuationDb", "db", "applyNavigationAttenuation", "attenuateNavigation", "data", "offset", "length", "audioAttributesFor", "selection", "Lcom/shilapi/xcertplay/media/AudioChannelSelection;", "streamOverride", "mappedSelection", "requestAudioFocus", "abandonAudioFocus", "pcmFormat", "Landroid/media/AudioFormat;", "kotlin.jvm.PlatformType", "encoding", "channelMask", "streamType", "aacAudioSpecificConfig", "usageFor", "contentTypeFor", "contentType", "Lcom/shilapi/xcertplay/media/AudioContentType;", "opusHead", "opusCodecDelay", "opusSeekPreRoll", "handle", "packet", "remixerForApacMask", "sourceMask", "ensureApacStereoAacCodec", "sampleRate", "channels", "handleApacStreamPacket", "timestampUs", "writeApacFrame", "Lcom/zcplay/plugin/sdk/SpatialDecodedFrame;", "resetApacMixers", "expandApacOutput", "recordApacFailure", "cookie", "reason", "packetError", "drainApacStereoAacCodec", "aacCodec", "writeApacStereoPcm", "src", "bytes", "liveCodec", "Lcom/shilapi/xcertplay/airplay/AudioCodecKind;", "sampleTimestampUs", "feedCodec", "payload", "presentationTimeUs", "pumpAacPipeline", "activeCodec", "tryQueueAacPacketNonBlocking", "recordCodecOp", "elapsedNs", "feedCodecWithPrefix", "prefix", "prefixLength", "payloadOffset", "payloadLength", "drainCodec", "writePcm", "alreadyMatchedToTrack", "recoverDeadTrack", "dead", "writeTrackPcm", "startPlayback", "observeMediaBus", "apacStereoUpmixerForRoute", "primeMediaBus", "assistantOutputFinished", "now", "reportNavigationPlayback", "pcmHasAudibleSignal", "threshold", "checkCallRoute", "trimClock", "queuedFrameNsSince", "", "sinceNs", "nowNs", "maintainPlaybackBuffer", "logStatsIfDue", "force", "reportFailure", "error", "", "applyFadeIn", "byteSwapS16Into", "source", "target", "release", "AudioPacket", "PreparedTrack", "Companion", "shared"}, k = 1, mv = {2, 2, 0}, xi = AudioRenderer.NAVIGATION_AUDIBLE_PEAK_MIN)
 public final class AudioRenderer implements Closeable {
 
@@ -353,7 +352,6 @@ public final class AudioRenderer implements Closeable {
     private static final AtomicLong NEXT_GENERATION = new AtomicLong();
     private static final String[] SOFTWARE_AAC_DECODERS = {"c2.android.aac.decoder", "OMX.google.aac.decoder"};
 
-    /* JADX INFO: compiled from: AudioRenderer.kt */
     @Metadata(k = 3, mv = {2, 2, 0}, xi = AudioRenderer.NAVIGATION_AUDIBLE_PEAK_MIN)
     public static final /* synthetic */ class WhenMappings {
         public static final /* synthetic */ int[] $EnumSwitchMapping$0;
@@ -437,10 +435,6 @@ public final class AudioRenderer implements Closeable {
         }
     }
 
-    /* JADX WARN: Code duplicated, block: B:22:0x00fe A[PHI: r4
-      0x00fe: PHI (r4v62 java.lang.Integer) = (r4v14 java.lang.Integer), (r4v18 java.lang.Integer) binds: [B:21:0x00fc, B:27:0x0117] A[DONT_GENERATE, DONT_INLINE]] */
-    /* JADX WARN: Code duplicated, block: B:74:0x020e  */
-    /* JADX WARN: Multi-variable type inference failed */
     public AudioRenderer(AudioFormat audioFormat, boolean z, boolean z2, int i, int i2, AudioFocusCoordinator audioFocusCoordinator, int i3, int i4, Function1<? super String, Unit> function1, Function0<Unit> function0, Function0<Unit> function2, Function0<Unit> function3, Function1<? super Long, Unit> function4, Function0<Unit> function5, boolean z3, EchoReference echoReference, boolean z4, Context context) {
         int iIntValue;
         MediaPacketLagGuard mediaPacketLagGuardFpForSpeech;
@@ -581,13 +575,10 @@ public final class AudioRenderer implements Closeable {
         } : function5, (i5 & 16384) != 0 ? false : z3, (32768 & i5) != 0 ? null : echoReference, (65536 & i5) != 0 ? false : z4, (i5 & 131072) != 0 ? null : context);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit _init_$lambda$3(long j) {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX INFO: compiled from: AudioRenderer.kt */
     @Metadata(d1 = {"\u0000,\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\u0012\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\t\n\u0002\b\r\n\u0002\u0010\u000b\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0000\b\u0082\b\u0018\u00002\u00020\u0001B\u001f\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\u0006\u0010\u0006\u001a\u00020\u0007¢\u0006\u0004\b\b\u0010\tJ\t\u0010\u0010\u001a\u00020\u0003HÆ\u0003J\t\u0010\u0011\u001a\u00020\u0005HÆ\u0003J\t\u0010\u0012\u001a\u00020\u0007HÆ\u0003J'\u0010\u0013\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u00052\b\b\u0002\u0010\u0006\u001a\u00020\u0007HÆ\u0001J\u0013\u0010\u0014\u001a\u00020\u00152\b\u0010\u0016\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010\u0017\u001a\u00020\u0005HÖ\u0001J\t\u0010\u0018\u001a\u00020\u0019HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\n\u0010\u000bR\u0011\u0010\u0004\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\f\u0010\rR\u0011\u0010\u0006\u001a\u00020\u0007¢\u0006\b\n\u0000\u001a\u0004\b\u000e\u0010\u000f¨\u0006\u001a"}, d2 = {"Lcom/shilapi/xcertplay/media/AudioRenderer$AudioPacket;", "", "rtp", "", "sample", "", "arrivedNs", "", "<init>", "([BIJ)V", "getRtp", "()[B", "getSample", "()I", "getArrivedNs", "()J", "component1", "component2", "component3", "copy", "equals", "", "other", "hashCode", "toString", "", "shared"}, k = 1, mv = {2, 2, 0}, xi = AudioRenderer.NAVIGATION_AUDIBLE_PEAK_MIN)
     static final /* data */ class AudioPacket {
         private final long arrivedNs;
@@ -607,17 +598,14 @@ public final class AudioRenderer implements Closeable {
             return audioPacket.copy(bArr, i, j);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final byte[] getRtp() {
             return this.rtp;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final int getSample() {
             return this.sample;
         }
 
-        /* JADX INFO: renamed from: component3, reason: from getter */
         public final long getArrivedNs() {
             return this.arrivedNs;
         }
@@ -666,7 +654,6 @@ public final class AudioRenderer implements Closeable {
         }
     }
 
-    /* JADX INFO: renamed from: getFarEndPlayoutWindow$shared, reason: from getter */
     public final FarEndPlayoutWindow getFarEndPlayoutWindow() {
         return this.farEndPlayoutWindow;
     }
@@ -720,17 +707,14 @@ public final class AudioRenderer implements Closeable {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final List bindMusicInserts$lambda$8(Context context, int i, int i2) {
         return PluginRegistry.INSTANCE.createMusicPreMixProcessors(context, i, i2);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final List bindMusicInserts$lambda$9(Context context, int i, int i2) {
         return PluginRegistry.INSTANCE.createGenericPcmProcessors(context, i, i2);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit bindMusicInserts$lambda$12$lambda$11(MusicPcmInsert musicPcmInsert, AudioRenderer audioRenderer, String str) {
         Intrinsics.checkNotNullParameter(str, "msg");
         try {
@@ -813,12 +797,10 @@ public final class AudioRenderer implements Closeable {
         this.cachedRouteChannelMasks = strJoinToString$default2.length() != 0 ? strJoinToString$default2 : "unknown";
     }
 
-    /* JADX INFO: renamed from: getAcceptingPackets$shared, reason: from getter */
     public final boolean getRunning() {
         return this.running;
     }
 
-    /* JADX INFO: renamed from: getStoppedNs$shared, reason: from getter */
     public final long getStoppedNs() {
         return this.stoppedNs;
     }
@@ -980,30 +962,6 @@ public final class AudioRenderer implements Closeable {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX WARN: Can't fix incorrect switch cases order, some code will duplicate */
-    /* JADX WARN: Code duplicated, block: B:179:0x0332 A[ORIG_RETURN, RETURN] */
-    /* JADX WARN: Code duplicated, block: B:211:0x039a A[DONT_GENERATE] */
-    /* JADX WARN: Code duplicated, block: B:214:0x03a6 A[Catch: all -> 0x03af, DONT_GENERATE, TryCatch #11 {all -> 0x03af, blocks: (B:212:0x03a0, B:214:0x03a6, B:215:0x03ab), top: B:253:0x03a0 }] */
-    /* JADX WARN: Code duplicated, block: B:220:0x03bb A[DONT_GENERATE] */
-    /* JADX WARN: Code duplicated, block: B:251:0x036b A[EXC_TOP_SPLITTER, SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:277:0x018c A[EXC_TOP_SPLITTER, SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:285:0x017b A[ADDED_TO_REGION, REMOVE, SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:294:? A[SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:32:0x0112 A[Catch: LinkageError -> 0x0220, Exception -> 0x0222, InterruptedException -> 0x02d6, all -> 0x0366, TryCatch #5 {all -> 0x0366, blocks: (B:13:0x0030, B:22:0x00d9, B:23:0x00e7, B:24:0x00ea, B:96:0x021c, B:97:0x021f, B:25:0x00ee, B:26:0x00f4, B:27:0x00fa, B:28:0x0100, B:29:0x0106, B:30:0x010b, B:32:0x0112, B:33:0x011c, B:35:0x0120, B:37:0x0131, B:40:0x0137, B:50:0x0165, B:52:0x0175, B:54:0x017b, B:41:0x013b, B:43:0x0149, B:44:0x014c, B:46:0x0154, B:48:0x015e, B:49:0x0162, B:106:0x022b, B:108:0x022f, B:109:0x0235, B:112:0x0238, B:114:0x023c, B:156:0x02d6, B:21:0x00d0), top: B:246:0x0020 }] */
-    /* JADX WARN: Code duplicated, block: B:35:0x0120 A[Catch: LinkageError -> 0x0220, Exception -> 0x0222, InterruptedException -> 0x02d6, all -> 0x0366, TryCatch #5 {all -> 0x0366, blocks: (B:13:0x0030, B:22:0x00d9, B:23:0x00e7, B:24:0x00ea, B:96:0x021c, B:97:0x021f, B:25:0x00ee, B:26:0x00f4, B:27:0x00fa, B:28:0x0100, B:29:0x0106, B:30:0x010b, B:32:0x0112, B:33:0x011c, B:35:0x0120, B:37:0x0131, B:40:0x0137, B:50:0x0165, B:52:0x0175, B:54:0x017b, B:41:0x013b, B:43:0x0149, B:44:0x014c, B:46:0x0154, B:48:0x015e, B:49:0x0162, B:106:0x022b, B:108:0x022f, B:109:0x0235, B:112:0x0238, B:114:0x023c, B:156:0x02d6, B:21:0x00d0), top: B:246:0x0020 }] */
-    /* JADX WARN: Code duplicated, block: B:37:0x0131 A[Catch: LinkageError -> 0x0220, Exception -> 0x0222, InterruptedException -> 0x02d6, all -> 0x0366, TryCatch #5 {all -> 0x0366, blocks: (B:13:0x0030, B:22:0x00d9, B:23:0x00e7, B:24:0x00ea, B:96:0x021c, B:97:0x021f, B:25:0x00ee, B:26:0x00f4, B:27:0x00fa, B:28:0x0100, B:29:0x0106, B:30:0x010b, B:32:0x0112, B:33:0x011c, B:35:0x0120, B:37:0x0131, B:40:0x0137, B:50:0x0165, B:52:0x0175, B:54:0x017b, B:41:0x013b, B:43:0x0149, B:44:0x014c, B:46:0x0154, B:48:0x015e, B:49:0x0162, B:106:0x022b, B:108:0x022f, B:109:0x0235, B:112:0x0238, B:114:0x023c, B:156:0x02d6, B:21:0x00d0), top: B:246:0x0020 }] */
-    /* JADX WARN: Code duplicated, block: B:38:0x0134  */
-    /* JADX WARN: Code duplicated, block: B:40:0x0137 A[Catch: LinkageError -> 0x0220, Exception -> 0x0222, InterruptedException -> 0x02d6, all -> 0x0366, TryCatch #5 {all -> 0x0366, blocks: (B:13:0x0030, B:22:0x00d9, B:23:0x00e7, B:24:0x00ea, B:96:0x021c, B:97:0x021f, B:25:0x00ee, B:26:0x00f4, B:27:0x00fa, B:28:0x0100, B:29:0x0106, B:30:0x010b, B:32:0x0112, B:33:0x011c, B:35:0x0120, B:37:0x0131, B:40:0x0137, B:50:0x0165, B:52:0x0175, B:54:0x017b, B:41:0x013b, B:43:0x0149, B:44:0x014c, B:46:0x0154, B:48:0x015e, B:49:0x0162, B:106:0x022b, B:108:0x022f, B:109:0x0235, B:112:0x0238, B:114:0x023c, B:156:0x02d6, B:21:0x00d0), top: B:246:0x0020 }] */
-    /* JADX WARN: Code duplicated, block: B:41:0x013b A[Catch: LinkageError -> 0x0220, Exception -> 0x0222, InterruptedException -> 0x02d6, all -> 0x0366, TryCatch #5 {all -> 0x0366, blocks: (B:13:0x0030, B:22:0x00d9, B:23:0x00e7, B:24:0x00ea, B:96:0x021c, B:97:0x021f, B:25:0x00ee, B:26:0x00f4, B:27:0x00fa, B:28:0x0100, B:29:0x0106, B:30:0x010b, B:32:0x0112, B:33:0x011c, B:35:0x0120, B:37:0x0131, B:40:0x0137, B:50:0x0165, B:52:0x0175, B:54:0x017b, B:41:0x013b, B:43:0x0149, B:44:0x014c, B:46:0x0154, B:48:0x015e, B:49:0x0162, B:106:0x022b, B:108:0x022f, B:109:0x0235, B:112:0x0238, B:114:0x023c, B:156:0x02d6, B:21:0x00d0), top: B:246:0x0020 }] */
-    /* JADX WARN: Code duplicated, block: B:43:0x0149 A[Catch: LinkageError -> 0x0220, Exception -> 0x0222, InterruptedException -> 0x02d6, all -> 0x0366, TryCatch #5 {all -> 0x0366, blocks: (B:13:0x0030, B:22:0x00d9, B:23:0x00e7, B:24:0x00ea, B:96:0x021c, B:97:0x021f, B:25:0x00ee, B:26:0x00f4, B:27:0x00fa, B:28:0x0100, B:29:0x0106, B:30:0x010b, B:32:0x0112, B:33:0x011c, B:35:0x0120, B:37:0x0131, B:40:0x0137, B:50:0x0165, B:52:0x0175, B:54:0x017b, B:41:0x013b, B:43:0x0149, B:44:0x014c, B:46:0x0154, B:48:0x015e, B:49:0x0162, B:106:0x022b, B:108:0x022f, B:109:0x0235, B:112:0x0238, B:114:0x023c, B:156:0x02d6, B:21:0x00d0), top: B:246:0x0020 }] */
-    /* JADX WARN: Code duplicated, block: B:46:0x0154 A[Catch: LinkageError -> 0x0220, Exception -> 0x0222, InterruptedException -> 0x02d6, all -> 0x0366, TryCatch #5 {all -> 0x0366, blocks: (B:13:0x0030, B:22:0x00d9, B:23:0x00e7, B:24:0x00ea, B:96:0x021c, B:97:0x021f, B:25:0x00ee, B:26:0x00f4, B:27:0x00fa, B:28:0x0100, B:29:0x0106, B:30:0x010b, B:32:0x0112, B:33:0x011c, B:35:0x0120, B:37:0x0131, B:40:0x0137, B:50:0x0165, B:52:0x0175, B:54:0x017b, B:41:0x013b, B:43:0x0149, B:44:0x014c, B:46:0x0154, B:48:0x015e, B:49:0x0162, B:106:0x022b, B:108:0x022f, B:109:0x0235, B:112:0x0238, B:114:0x023c, B:156:0x02d6, B:21:0x00d0), top: B:246:0x0020 }] */
-    /* JADX WARN: Code duplicated, block: B:48:0x015e A[Catch: LinkageError -> 0x0220, Exception -> 0x0222, InterruptedException -> 0x02d6, all -> 0x0366, TryCatch #5 {all -> 0x0366, blocks: (B:13:0x0030, B:22:0x00d9, B:23:0x00e7, B:24:0x00ea, B:96:0x021c, B:97:0x021f, B:25:0x00ee, B:26:0x00f4, B:27:0x00fa, B:28:0x0100, B:29:0x0106, B:30:0x010b, B:32:0x0112, B:33:0x011c, B:35:0x0120, B:37:0x0131, B:40:0x0137, B:50:0x0165, B:52:0x0175, B:54:0x017b, B:41:0x013b, B:43:0x0149, B:44:0x014c, B:46:0x0154, B:48:0x015e, B:49:0x0162, B:106:0x022b, B:108:0x022f, B:109:0x0235, B:112:0x0238, B:114:0x023c, B:156:0x02d6, B:21:0x00d0), top: B:246:0x0020 }] */
-    /* JADX WARN: Code duplicated, block: B:49:0x0162 A[Catch: LinkageError -> 0x0220, Exception -> 0x0222, InterruptedException -> 0x02d6, all -> 0x0366, TryCatch #5 {all -> 0x0366, blocks: (B:13:0x0030, B:22:0x00d9, B:23:0x00e7, B:24:0x00ea, B:96:0x021c, B:97:0x021f, B:25:0x00ee, B:26:0x00f4, B:27:0x00fa, B:28:0x0100, B:29:0x0106, B:30:0x010b, B:32:0x0112, B:33:0x011c, B:35:0x0120, B:37:0x0131, B:40:0x0137, B:50:0x0165, B:52:0x0175, B:54:0x017b, B:41:0x013b, B:43:0x0149, B:44:0x014c, B:46:0x0154, B:48:0x015e, B:49:0x0162, B:106:0x022b, B:108:0x022f, B:109:0x0235, B:112:0x0238, B:114:0x023c, B:156:0x02d6, B:21:0x00d0), top: B:246:0x0020 }] */
-    /* JADX WARN: Code duplicated, block: B:52:0x0175 A[Catch: LinkageError -> 0x0220, Exception -> 0x0222, InterruptedException -> 0x02d6, all -> 0x0366, TryCatch #5 {all -> 0x0366, blocks: (B:13:0x0030, B:22:0x00d9, B:23:0x00e7, B:24:0x00ea, B:96:0x021c, B:97:0x021f, B:25:0x00ee, B:26:0x00f4, B:27:0x00fa, B:28:0x0100, B:29:0x0106, B:30:0x010b, B:32:0x0112, B:33:0x011c, B:35:0x0120, B:37:0x0131, B:40:0x0137, B:50:0x0165, B:52:0x0175, B:54:0x017b, B:41:0x013b, B:43:0x0149, B:44:0x014c, B:46:0x0154, B:48:0x015e, B:49:0x0162, B:106:0x022b, B:108:0x022f, B:109:0x0235, B:112:0x0238, B:114:0x023c, B:156:0x02d6, B:21:0x00d0), top: B:246:0x0020 }] */
-    /* JADX WARN: Code duplicated, block: B:67:0x01be  */
-    /* JADX WARN: Code duplicated, block: B:70:0x01cd A[Catch: all -> 0x01d8, TryCatch #27 {all -> 0x01d8, blocks: (B:68:0x01c4, B:70:0x01cd, B:72:0x01d4), top: B:275:0x01c4 }] */
-    /* JADX WARN: Code duplicated, block: B:71:0x01d3  */
     public final void run() throws Throwable {
         Throwable th;
         boolean z;
@@ -1906,7 +1864,6 @@ public final class AudioRenderer implements Closeable {
         this.codec = mediaCodec;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final MediaCodec configureCodec$lambda$42(AudioRenderer audioRenderer, String str) throws InterruptedException {
         Object obj;
         Object next;
@@ -1938,7 +1895,6 @@ public final class AudioRenderer implements Closeable {
         return MediaCodec.createDecoderByType(str);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit configureCodec$lambda$44(AudioRenderer audioRenderer, String str, MediaCodec mediaCodec) throws InterruptedException {
         Intrinsics.checkNotNullParameter(mediaCodec, "it");
         audioRenderer.fpGuardRunning();
@@ -1961,7 +1917,6 @@ public final class AudioRenderer implements Closeable {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit configureCodec$lambda$45(AudioRenderer audioRenderer, MediaCodec mediaCodec) throws InterruptedException {
         Intrinsics.checkNotNullParameter(mediaCodec, "it");
         audioRenderer.fpGuardRunning();
@@ -1970,21 +1925,18 @@ public final class AudioRenderer implements Closeable {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit configureCodec$lambda$46(MediaCodec mediaCodec) {
         Intrinsics.checkNotNullParameter(mediaCodec, "it");
         mediaCodec.release();
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit configureCodec$lambda$49(Throwable th) {
         Intrinsics.checkNotNullParameter(th, "it");
         DiagnosticLog.w("xcertplay-usb", "software Opus packet decode failed", th);
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final MediaFormat configureCodec$lambda$50(AudioRenderer audioRenderer, String str) {
         return audioRenderer.fpComposeSoundCodecShape(str, false);
     }
@@ -2038,13 +1990,11 @@ public final class AudioRenderer implements Closeable {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final MediaCodec createSoftwareAacFallbackCodec$lambda$51(AudioRenderer audioRenderer, String str) throws InterruptedException {
         audioRenderer.fpGuardRunning();
         return MediaCodec.createByCodecName(str);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit createSoftwareAacFallbackCodec$lambda$52(AudioRenderer audioRenderer, Function0 function0, MediaCodec mediaCodec) throws InterruptedException {
         Intrinsics.checkNotNullParameter(mediaCodec, "it");
         audioRenderer.fpGuardRunning();
@@ -2052,7 +2002,6 @@ public final class AudioRenderer implements Closeable {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit createSoftwareAacFallbackCodec$lambda$53(AudioRenderer audioRenderer, MediaCodec mediaCodec) throws InterruptedException {
         Intrinsics.checkNotNullParameter(mediaCodec, "it");
         audioRenderer.fpGuardRunning();
@@ -2060,7 +2009,6 @@ public final class AudioRenderer implements Closeable {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit createSoftwareAacFallbackCodec$lambda$54(MediaCodec mediaCodec) {
         Intrinsics.checkNotNullParameter(mediaCodec, "it");
         mediaCodec.release();
@@ -2164,7 +2112,6 @@ public final class AudioRenderer implements Closeable {
         }
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     private final void fpCommitTrackSpatialChange() throws Exception {
         AudioTrack audioTrack;
         Object obj;
@@ -2310,37 +2257,6 @@ public final class AudioRenderer implements Closeable {
         this.trimLastUnderruns = 0;
     }
 
-    /* JADX WARN: Code duplicated, block: B:142:0x0317  */
-    /* JADX WARN: Code duplicated, block: B:146:0x031e A[Catch: all -> 0x053d, TryCatch #20 {all -> 0x053d, blocks: (B:137:0x02ec, B:139:0x030b, B:144:0x031a, B:146:0x031e, B:148:0x0325, B:151:0x032a, B:152:0x0348, B:153:0x0349), top: B:324:0x02ec }] */
-    /* JADX WARN: Code duplicated, block: B:164:0x037d A[Catch: all -> 0x03c5, TryCatch #3 {all -> 0x03c5, blocks: (B:162:0x0371, B:164:0x037d), top: B:290:0x0371 }] */
-    /* JADX WARN: Code duplicated, block: B:166:0x0383  */
-    /* JADX WARN: Code duplicated, block: B:192:0x03e8  */
-    /* JADX WARN: Code duplicated, block: B:194:0x03f6  */
-    /* JADX WARN: Code duplicated, block: B:195:0x03f8 A[DONT_INVERT] */
-    /* JADX WARN: Code duplicated, block: B:198:0x0402 A[Catch: all -> 0x0416, TryCatch #15 {all -> 0x0416, blocks: (B:196:0x03fa, B:198:0x0402, B:200:0x040a), top: B:314:0x03fa }] */
-    /* JADX WARN: Code duplicated, block: B:200:0x040a A[Catch: all -> 0x0416, TRY_LEAVE, TryCatch #15 {all -> 0x0416, blocks: (B:196:0x03fa, B:198:0x0402, B:200:0x040a), top: B:314:0x03fa }] */
-    /* JADX WARN: Code duplicated, block: B:205:0x041e  */
-    /* JADX WARN: Code duplicated, block: B:210:0x0441  */
-    /* JADX WARN: Code duplicated, block: B:211:0x0444  */
-    /* JADX WARN: Code duplicated, block: B:214:0x0460  */
-    /* JADX WARN: Code duplicated, block: B:215:0x0462  */
-    /* JADX WARN: Code duplicated, block: B:227:0x04ca  */
-    /* JADX WARN: Code duplicated, block: B:256:0x0560  */
-    /* JADX WARN: Code duplicated, block: B:258:0x0564  */
-    /* JADX WARN: Code duplicated, block: B:266:0x0586  */
-    /* JADX WARN: Code duplicated, block: B:268:0x058a  */
-    /* JADX WARN: Code duplicated, block: B:270:0x0596  */
-    /* JADX WARN: Code duplicated, block: B:274:0x05a1  */
-    /* JADX WARN: Code duplicated, block: B:298:0x04d0 A[EXC_TOP_SPLITTER, SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:302:0x0358 A[EXC_TOP_SPLITTER, SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:314:0x03fa A[EXC_TOP_SPLITTER, SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:320:0x042e A[EXC_TOP_SPLITTER, SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:343:0x05a0 A[SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:344:0x05a0 A[SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:345:0x05a0 A[SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:348:0x0538 A[SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:351:0x0606 A[SYNTHETIC] */
-    /* JADX WARN: Instruction removed from duplicated block: B:205:0x041e, please report this as an issue */
     private final void fpSpawnTrack() throws Throwable {
         ArrayList arrayListCandidates;
         ArrayList arrayList;
@@ -2441,7 +2357,6 @@ public final class AudioRenderer implements Closeable {
                 }
             }
             arrayListCandidates = CollectionsKt.sortedWith(arrayList9, new Comparator() { // from class: com.shilapi.xcertplay.media.AudioRenderer$createTrack$$inlined$sortedByDescending$1
-                /* JADX WARN: Multi-variable type inference failed */
                 @Override // java.util.Comparator
                 public final int compare(T t, T t2) {
                     return ComparisonsKt.compareValues(Integer.valueOf(((MusicSurroundLayout) t2).getChannels()), Integer.valueOf(((MusicSurroundLayout) t).getChannels()));
@@ -2449,7 +2364,6 @@ public final class AudioRenderer implements Closeable {
             });
         } else if (z6) {
             arrayListCandidates = CollectionsKt.sortedWith(arrayListCandidates, new Comparator() { // from class: com.shilapi.xcertplay.media.AudioRenderer$createTrack$$inlined$sortedByDescending$2
-                /* JADX WARN: Multi-variable type inference failed */
                 @Override // java.util.Comparator
                 public final int compare(T t, T t2) {
                     return ComparisonsKt.compareValues(Integer.valueOf(((MusicSurroundLayout) t2).getChannels()), Integer.valueOf(((MusicSurroundLayout) t).getChannels()));
@@ -4359,7 +4273,6 @@ public final class AudioRenderer implements Closeable {
         throw new IllegalStateException("No playable PCM output layout");
     }
 
-    /* JADX INFO: compiled from: AudioRenderer.kt */
     @Metadata(d1 = {"\u00002\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0002\b\u0003\n\u0002\u0010\u000b\n\u0002\b\u0015\b\u0002\u0018\u00002\u00020\u0001BQ\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\u0006\u0010\u0006\u001a\u00020\u0007\u0012\b\u0010\b\u001a\u0004\u0018\u00010\t\u0012\u0006\u0010\n\u001a\u00020\u000b\u0012\u0006\u0010\f\u001a\u00020\t\u0012\u0006\u0010\r\u001a\u00020\t\u0012\u0006\u0010\u000e\u001a\u00020\u000f\u0012\u0006\u0010\u0010\u001a\u00020\u000f¢\u0006\u0004\b\u0011\u0010\u0012R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0013\u0010\u0014R\u0011\u0010\u0004\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\u0015\u0010\u0016R\u0011\u0010\u0006\u001a\u00020\u0007¢\u0006\b\n\u0000\u001a\u0004\b\u0017\u0010\u0018R\u0015\u0010\b\u001a\u0004\u0018\u00010\t¢\u0006\n\n\u0002\u0010\u001b\u001a\u0004\b\u0019\u0010\u001aR\u0011\u0010\n\u001a\u00020\u000b¢\u0006\b\n\u0000\u001a\u0004\b\u001c\u0010\u001dR\u0011\u0010\f\u001a\u00020\t¢\u0006\b\n\u0000\u001a\u0004\b\u001e\u0010\u001fR\u0011\u0010\r\u001a\u00020\t¢\u0006\b\n\u0000\u001a\u0004\b \u0010\u001fR\u0011\u0010\u000e\u001a\u00020\u000f¢\u0006\b\n\u0000\u001a\u0004\b!\u0010\"R\u0011\u0010\u0010\u001a\u00020\u000f¢\u0006\b\n\u0000\u001a\u0004\b#\u0010\"¨\u0006$"}, d2 = {"Lcom/shilapi/xcertplay/media/AudioRenderer$PreparedTrack;", "", "track", "Landroid/media/AudioTrack;", "selection", "Lcom/shilapi/xcertplay/media/AudioChannelSelection;", "attributes", "Landroid/media/AudioAttributes;", "legacyStream", "", "routeLabel", "", "startBytes", "capacityBytes", "bufferedApac", "", "realtimeCompressedMedia", "<init>", "(Landroid/media/AudioTrack;Lcom/shilapi/xcertplay/media/AudioChannelSelection;Landroid/media/AudioAttributes;Ljava/lang/Integer;Ljava/lang/String;IIZZ)V", "getTrack", "()Landroid/media/AudioTrack;", "getSelection", "()Lcom/shilapi/xcertplay/media/AudioChannelSelection;", "getAttributes", "()Landroid/media/AudioAttributes;", "getLegacyStream", "()Ljava/lang/Integer;", "Ljava/lang/Integer;", "getRouteLabel", "()Ljava/lang/String;", "getStartBytes", "()I", "getCapacityBytes", "getBufferedApac", "()Z", "getRealtimeCompressedMedia", "shared"}, k = 1, mv = {2, 2, 0}, xi = AudioRenderer.NAVIGATION_AUDIBLE_PEAK_MIN)
     private static final class PreparedTrack {
         private final AudioAttributes attributes;
@@ -4400,48 +4313,31 @@ public final class AudioRenderer implements Closeable {
             return this.attributes;
         }
 
-        /* JADX INFO: renamed from: fpFetchLegacyStream, reason: from getter */
         public final Integer getLegacyStream() {
             return this.legacyStream;
         }
 
-        /* JADX INFO: renamed from: fpFetchCourseCaption, reason: from getter */
         public final String getRouteLabel() {
             return this.routeLabel;
         }
 
-        /* JADX INFO: renamed from: fpFetchLaunchBytes, reason: from getter */
         public final int getStartBytes() {
             return this.startBytes;
         }
 
-        /* JADX INFO: renamed from: fpFetchCapacityBytes, reason: from getter */
         public final int getCapacityBytes() {
             return this.capacityBytes;
         }
 
-        /* JADX INFO: renamed from: fpFetchBufferedApac, reason: from getter */
         public final boolean getBufferedApac() {
             return this.bufferedApac;
         }
 
-        /* JADX INFO: renamed from: fpFetchRealtimeCompressedMedia, reason: from getter */
         public final boolean getRealtimeCompressedMedia() {
             return this.realtimeCompressedMedia;
         }
     }
 
-    /* JADX WARN: Code duplicated, block: B:51:0x012d  */
-    /* JADX WARN: Code duplicated, block: B:53:0x0137  */
-    /* JADX WARN: Code duplicated, block: B:54:0x013a  */
-    /* JADX WARN: Code duplicated, block: B:56:0x0142  */
-    /* JADX WARN: Code duplicated, block: B:57:0x0145  */
-    /* JADX WARN: Code duplicated, block: B:59:0x015e  */
-    /* JADX WARN: Code duplicated, block: B:62:0x01af A[Catch: all -> 0x01f9, TryCatch #1 {all -> 0x01f9, blocks: (B:60:0x01a5, B:62:0x01af, B:64:0x01b9, B:66:0x01e1, B:67:0x01ec, B:68:0x01ed, B:69:0x01f8), top: B:86:0x01a5 }] */
-    /* JADX WARN: Code duplicated, block: B:64:0x01b9 A[Catch: all -> 0x01f9, TryCatch #1 {all -> 0x01f9, blocks: (B:60:0x01a5, B:62:0x01af, B:64:0x01b9, B:66:0x01e1, B:67:0x01ec, B:68:0x01ed, B:69:0x01f8), top: B:86:0x01a5 }] */
-    /* JADX WARN: Code duplicated, block: B:66:0x01e1 A[Catch: all -> 0x01f9, TryCatch #1 {all -> 0x01f9, blocks: (B:60:0x01a5, B:62:0x01af, B:64:0x01b9, B:66:0x01e1, B:67:0x01ec, B:68:0x01ed, B:69:0x01f8), top: B:86:0x01a5 }] */
-    /* JADX WARN: Code duplicated, block: B:68:0x01ed A[Catch: all -> 0x01f9, TryCatch #1 {all -> 0x01f9, blocks: (B:60:0x01a5, B:62:0x01af, B:64:0x01b9, B:66:0x01e1, B:67:0x01ec, B:68:0x01ed, B:69:0x01f8), top: B:86:0x01a5 }] */
-    /* JADX WARN: Instruction removed from duplicated block: B:59:0x015e, please report this as an issue */
     private final PreparedTrack fpStageTrack(MusicSurroundLayout musicSurroundLayout) throws InterruptedException {
         int i;
         final MediaAudioBuffer.Plan plan;
@@ -4657,25 +4553,21 @@ public final class AudioRenderer implements Closeable {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final AudioTrack prepareTrack$lambda$93(int i, AudioRenderer audioRenderer, int i2, int i3, MediaAudioBuffer.Plan plan) {
         return new AudioTrack(i, audioRenderer.format.getSampleRate(), i2, i3, plan.fpFetchTrackRingBytes(), 1);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean prepareTrack$lambda$94(AudioTrack audioTrack) {
         Intrinsics.checkNotNullParameter(audioTrack, "it");
         return audioTrack.getState() == 1;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit prepareTrack$lambda$95(AudioTrack audioTrack) {
         Intrinsics.checkNotNullParameter(audioTrack, "it");
         audioTrack.release();
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final AudioTrack prepareTrack$lambda$96(AudioRenderer audioRenderer, Ref.ObjectRef objectRef, int i, Ref.ObjectRef objectRef2, Ref.ObjectRef objectRef3, AudioChannelSelection audioChannelSelection, MediaAudioBuffer.Plan plan, MediaAudioBuffer.Plan plan2, int i2, int i3, int i4) {
         audioRenderer.diagnosticStage = "track-fallback-build";
         objectRef.element = "streamType=" + i + "(fallback=usage)";
@@ -4685,26 +4577,6 @@ public final class AudioRenderer implements Closeable {
         return prepareTrack$buildUsageTrackWithHeapFallback(plan, plan2, i2, objectRef3, audioRenderer, i3, i4);
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
-    /* JADX WARN: Code duplicated, block: B:104:0x030c  */
-    /* JADX WARN: Code duplicated, block: B:107:0x040a  */
-    /* JADX WARN: Code duplicated, block: B:108:0x040d  */
-    /* JADX WARN: Code duplicated, block: B:111:0x0417  */
-    /* JADX WARN: Code duplicated, block: B:114:0x042d  */
-    /* JADX WARN: Code duplicated, block: B:115:0x0430  */
-    /* JADX WARN: Code duplicated, block: B:66:0x01fb  */
-    /* JADX WARN: Code duplicated, block: B:68:0x0201  */
-    /* JADX WARN: Code duplicated, block: B:70:0x0207  */
-    /* JADX WARN: Code duplicated, block: B:79:0x0242  */
-    /* JADX WARN: Code duplicated, block: B:80:0x024f  */
-    /* JADX WARN: Code duplicated, block: B:83:0x0259  */
-    /* JADX WARN: Code duplicated, block: B:84:0x0277  */
-    /* JADX WARN: Code duplicated, block: B:88:0x028e A[Catch: all -> 0x02e8, TryCatch #6 {all -> 0x02e8, blocks: (B:86:0x027b, B:88:0x028e, B:90:0x0299, B:92:0x029d, B:94:0x02a8, B:98:0x02b3), top: B:130:0x027b }] */
-    /* JADX WARN: Code duplicated, block: B:89:0x0297  */
-    /* JADX WARN: Code duplicated, block: B:92:0x029d A[Catch: all -> 0x02e8, TryCatch #6 {all -> 0x02e8, blocks: (B:86:0x027b, B:88:0x028e, B:90:0x0299, B:92:0x029d, B:94:0x02a8, B:98:0x02b3), top: B:130:0x027b }] */
-    /* JADX WARN: Code duplicated, block: B:93:0x02a6  */
-    /* JADX WARN: Code duplicated, block: B:96:0x02ae  */
-    /* JADX WARN: Code duplicated, block: B:97:0x02b1  */
     private final void fpDeployTrack(MusicSurroundLayout musicSurroundLayout, PreparedTrack preparedTrack) throws NoWhenBranchMatchedException {
         Object obj;
         AudioChannelSelection audioChannelSelection;
@@ -5029,7 +4901,6 @@ public final class AudioRenderer implements Closeable {
         DiagnosticLog.i("xcertplay-usb", "audio route type=" + payloadType4 + " audioType=" + audioType6 + " mode=" + audioChannelMappingMode + " channel=" + channel2 + " usage=" + numValueOf4 + " contentType=" + iFpContentKindFor2 + " streamOverride=" + i + " focus=" + str2);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void installTrack$lambda$101(AudioRenderer audioRenderer, AudioRouting audioRouting) {
         AudioDeviceInfo routedDevice = audioRouting.getRoutedDevice();
         audioRenderer.fpPatchCachedCourse(routedDevice);
@@ -5153,7 +5024,6 @@ public final class AudioRenderer implements Closeable {
         return MediaCodecSupport.INSTANCE.aacAudioSpecificConfig(this.format.getSampleRate(), this.format.getChannels());
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     private final int fpOpUsageFor(AudioChannel audioChannel) throws NoWhenBranchMatchedException {
         int i = WhenMappings.$EnumSwitchMapping$1[audioChannel.ordinal()];
         if (i == 1) {
@@ -5171,7 +5041,6 @@ public final class AudioRenderer implements Closeable {
         throw new NoWhenBranchMatchedException();
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     private final int fpContentKindFor(AudioContentType audioContentType) throws NoWhenBranchMatchedException {
         int i = WhenMappings.$EnumSwitchMapping$2[audioContentType.ordinal()];
         if (i == 1) {
@@ -5211,7 +5080,6 @@ public final class AudioRenderer implements Closeable {
         return bArrArray;
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     private final void handle(AudioPacket packet) throws Exception {
         if (this.queue.isEmpty()) {
             this.droppedPacketsLogged = false;
@@ -5448,12 +5316,10 @@ public final class AudioRenderer implements Closeable {
         return mediaFormat;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final MediaCodec ensureApacStereoAacCodec$lambda$121() {
         return MediaCodec.createDecoderByType("audio/mp4a-latm");
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit ensureApacStereoAacCodec$lambda$123(AudioRenderer audioRenderer, int i, int i2, byte[] bArr, MediaCodec mediaCodec) throws InterruptedException {
         Intrinsics.checkNotNullParameter(mediaCodec, "it");
         audioRenderer.fpGuardRunning();
@@ -5475,7 +5341,6 @@ public final class AudioRenderer implements Closeable {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit ensureApacStereoAacCodec$lambda$124(AudioRenderer audioRenderer, MediaCodec mediaCodec) throws InterruptedException {
         Intrinsics.checkNotNullParameter(mediaCodec, "it");
         audioRenderer.fpGuardRunning();
@@ -5483,14 +5348,12 @@ public final class AudioRenderer implements Closeable {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit ensureApacStereoAacCodec$lambda$125(MediaCodec mediaCodec) {
         Intrinsics.checkNotNullParameter(mediaCodec, "it");
         mediaCodec.release();
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final MediaFormat ensureApacStereoAacCodec$lambda$128(int i, int i2, byte[] bArr) {
         return ensureApacStereoAacCodec$apacStereoFormat(i, i2, bArr, false);
     }
@@ -5675,18 +5538,15 @@ public final class AudioRenderer implements Closeable {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit handleApacStreamPacket$lambda$135(AudioRenderer audioRenderer, MediaCodec mediaCodec) throws Exception {
         audioRenderer.fpOpDrainApacStereoAacCodec(mediaCodec);
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final int handleApacStreamPacket$lambda$136(MediaCodec mediaCodec) {
         return mediaCodec.dequeueInputBuffer(1500L);
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     private final void fpEmitApacSlice(SpatialDecodedFrame spatialDecodedFrame) throws Exception {
         AudioTrack audioTrack;
         if (spatialDecodedFrame.getLength() <= 0) {
@@ -5727,7 +5587,6 @@ public final class AudioRenderer implements Closeable {
         this.apacCachedRemixer = null;
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     private final void fpExpandApacOut(SpatialDecodedFrame spatialDecodedFrame) throws NoWhenBranchMatchedException, InterruptedException {
         Object obj;
         Unit unit;
@@ -5868,7 +5727,6 @@ public final class AudioRenderer implements Closeable {
         }
     }
 
-    /* JADX WARN: Code duplicated, block: B:23:0x004b  */
     private final void fpOpDrainApacStereoAacCodec(MediaCodec mediaCodec) throws Exception {
         int iDequeueOutputBuffer;
         boolean z;
@@ -5957,7 +5815,6 @@ public final class AudioRenderer implements Closeable {
         }
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     private final void fpEmitApacStereoPcm(byte[] bArr, int i, int i2, AudioCodecKind audioCodecKind) throws Exception {
         AudioTrack audioTrack;
         if (i2 <= 0) {
@@ -6137,13 +5994,11 @@ public final class AudioRenderer implements Closeable {
         fpOpDrainCodec(mediaCodec);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit feedCodecWithPrefix$lambda$154(AudioRenderer audioRenderer, MediaCodec mediaCodec) throws Exception {
         audioRenderer.fpOpDrainCodec(mediaCodec);
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final int feedCodecWithPrefix$lambda$155(MediaCodec mediaCodec, AudioRenderer audioRenderer) {
         long jNanoTime = System.nanoTime();
         int iDequeueInputBuffer = mediaCodec.dequeueInputBuffer(1500L);
@@ -6151,7 +6006,6 @@ public final class AudioRenderer implements Closeable {
         return iDequeueInputBuffer;
     }
 
-    /* JADX WARN: Code duplicated, block: B:42:0x014c  */
     private final void fpOpDrainCodec(MediaCodec mediaCodec) throws Exception {
         this.diagnosticStage = "decoder-output";
         MediaCodec.BufferInfo bufferInfo = this.codecBufferInfo;
@@ -6246,39 +6100,6 @@ public final class AudioRenderer implements Closeable {
         audioRenderer.fpEmitPcm(bArr, i, i2, z);
     }
 
-    /* JADX WARN: Code duplicated, block: B:101:0x01bf  */
-    /* JADX WARN: Code duplicated, block: B:104:0x01c5  */
-    /* JADX WARN: Code duplicated, block: B:105:0x01d4  */
-    /* JADX WARN: Code duplicated, block: B:108:0x01d9  */
-    /* JADX WARN: Code duplicated, block: B:109:0x01dc  */
-    /* JADX WARN: Code duplicated, block: B:112:0x01e0  */
-    /* JADX WARN: Code duplicated, block: B:77:0x0161  */
-    /* JADX WARN: Code duplicated, block: B:78:0x0164  */
-    /* JADX WARN: Code duplicated, block: B:80:0x0167  */
-    /* JADX WARN: Code duplicated, block: B:81:0x016a  */
-    /* JADX WARN: Code duplicated, block: B:83:0x016d  */
-    /* JADX WARN: Code duplicated, block: B:84:0x0177 A[DONT_INVERT] */
-    /* JADX WARN: Code duplicated, block: B:85:0x0179  */
-    /* JADX WARN: Code duplicated, block: B:87:0x019a  */
-    /* JADX WARN: Code duplicated, block: B:89:0x019f  */
-    /* JADX WARN: Code duplicated, block: B:95:0x01b0 A[DONT_INVERT] */
-    /* JADX WARN: Code duplicated, block: B:96:0x01b2  */
-    /*  JADX ERROR: JadxRuntimeException in pass: RegionMakerVisitor
-        jadx.core.utils.exceptions.JadxRuntimeException: Not found exit edge by exit block: B:114:0x01ee
-        	at jadx.core.dex.visitors.regions.maker.LoopRegionMaker.checkLoopExits(LoopRegionMaker.java:272)
-        	at jadx.core.dex.visitors.regions.maker.LoopRegionMaker.makeLoopRegion(LoopRegionMaker.java:237)
-        	at jadx.core.dex.visitors.regions.maker.LoopRegionMaker.process(LoopRegionMaker.java:80)
-        	at jadx.core.dex.visitors.regions.maker.RegionMaker.traverse(RegionMaker.java:92)
-        	at jadx.core.dex.visitors.regions.maker.RegionMaker.makeRegion(RegionMaker.java:69)
-        	at jadx.core.dex.visitors.regions.maker.IfRegionMaker.process(IfRegionMaker.java:117)
-        	at jadx.core.dex.visitors.regions.maker.RegionMaker.traverse(RegionMaker.java:109)
-        	at jadx.core.dex.visitors.regions.maker.RegionMaker.makeRegion(RegionMaker.java:69)
-        	at jadx.core.dex.visitors.regions.maker.IfRegionMaker.process(IfRegionMaker.java:117)
-        	at jadx.core.dex.visitors.regions.maker.RegionMaker.traverse(RegionMaker.java:109)
-        	at jadx.core.dex.visitors.regions.maker.RegionMaker.makeRegion(RegionMaker.java:69)
-        	at jadx.core.dex.visitors.regions.maker.RegionMaker.makeMthRegion(RegionMaker.java:49)
-        	at jadx.core.dex.visitors.regions.RegionMakerVisitor.visit(RegionMakerVisitor.java:25)
-        */
     private final void fpEmitPcm(byte[] r35, int r36, int r37, boolean r38) throws java.lang.Exception {
         /*
             Method dump skipped, instruction units count: 1301
@@ -6443,7 +6264,6 @@ public final class AudioRenderer implements Closeable {
         }
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     private final PcmUpmixerSession fpApacStereoUpmixerForCourse() throws NoWhenBranchMatchedException {
         int channels;
         Object next;
@@ -6769,7 +6589,6 @@ public final class AudioRenderer implements Closeable {
         audioRenderer.fpTraceStatsIfDue(z);
     }
 
-    /* JADX WARN: Code duplicated, block: B:178:0x067a  */
     private final void fpTraceStatsIfDue(boolean z) {
         Long lValueOf;
         String strName;
@@ -7330,9 +7149,6 @@ public final class AudioRenderer implements Closeable {
         }
     }
 
-    /* JADX WARN: Code duplicated, block: B:41:0x009e A[Catch: all -> 0x00b6, TRY_LEAVE, TryCatch #4 {, blocks: (B:4:0x0002, B:6:0x000d, B:7:0x0010, B:9:0x0016, B:10:0x0019, B:12:0x002f, B:13:0x0032, B:15:0x0038, B:17:0x003e, B:19:0x0044, B:29:0x006a, B:35:0x008b, B:36:0x008e, B:37:0x0090, B:38:0x0093, B:39:0x0096, B:41:0x009e, B:42:0x00a3, B:34:0x0081, B:28:0x0061, B:43:0x00a6, B:45:0x00ac, B:16:0x003b, B:31:0x0071, B:21:0x004a, B:23:0x0053, B:25:0x005c), top: B:64:0x0002, inners: #0, #1 }] */
-    /* JADX WARN: Code duplicated, block: B:45:0x00ac A[Catch: all -> 0x00b6, TRY_LEAVE, TryCatch #4 {, blocks: (B:4:0x0002, B:6:0x000d, B:7:0x0010, B:9:0x0016, B:10:0x0019, B:12:0x002f, B:13:0x0032, B:15:0x0038, B:17:0x003e, B:19:0x0044, B:29:0x006a, B:35:0x008b, B:36:0x008e, B:37:0x0090, B:38:0x0093, B:39:0x0096, B:41:0x009e, B:42:0x00a3, B:34:0x0081, B:28:0x0061, B:43:0x00a6, B:45:0x00ac, B:16:0x003b, B:31:0x0071, B:21:0x004a, B:23:0x0053, B:25:0x005c), top: B:64:0x0002, inners: #0, #1 }] */
-    /* JADX WARN: Code duplicated, block: B:56:0x0071 A[EXC_TOP_SPLITTER, SYNTHETIC] */
     private final synchronized void release() {
         Unit unit;
         AudioRouting.OnRoutingChangedListener onRoutingChangedListener;
@@ -7448,7 +7264,6 @@ public final class AudioRenderer implements Closeable {
         throw th;
     }
 
-    /* JADX INFO: compiled from: AudioRenderer.kt */
     @Metadata(d1 = {"\u00008\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\"\n\u0002\u0010\b\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0002\b\u0002\n\u0002\u0010\t\n\u0002\b\u0017\n\u0002\u0010\u0011\n\u0002\b\u000e\b\u0082\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003R\u0017\u0010\u0004\u001a\b\u0012\u0004\u0012\u00020\u00060\u0005¢\u0006\b\n\u0000\u001a\u0004\b\u0007\u0010\bR\u0011\u0010\t\u001a\u00020\n¢\u0006\b\n\u0000\u001a\u0004\b\u000b\u0010\fR\u000e\u0010\r\u001a\u00020\u000eX\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u000f\u001a\u00020\u0006X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0010\u001a\u00020\u0011X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0012\u001a\u00020\u0011X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0013\u001a\u00020\u0011X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0014\u001a\u00020\u0006X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0015\u001a\u00020\u0011X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0016\u001a\u00020\u0011X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0017\u001a\u00020\u0011X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0018\u001a\u00020\u0006X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0019\u001a\u00020\u0006X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u001a\u001a\u00020\u0006X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u001b\u001a\u00020\u0011X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u001c\u001a\u00020\u0011X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u001d\u001a\u00020\u0011X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u001e\u001a\u00020\u0011X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u001f\u001a\u00020\u0011X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010 \u001a\u00020\u0006X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010!\u001a\u00020\u0006X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\"\u001a\u00020\u000eX\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010#\u001a\u00020\u0011X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010$\u001a\u00020\u0006X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010%\u001a\u00020\u0006X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010&\u001a\u00020\u0006X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010'\u001a\u00020\u0011X\u0086T¢\u0006\u0002\n\u0000R\u0019\u0010(\u001a\b\u0012\u0004\u0012\u00020\u000e0)¢\u0006\n\n\u0002\u0010,\u001a\u0004\b*\u0010+R\u000e\u0010-\u001a\u00020\u0006X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010.\u001a\u00020\u0011X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010/\u001a\u00020\u0011X\u0086T¢\u0006\u0002\n\u0000R\u000e\u00100\u001a\u00020\u0011X\u0086T¢\u0006\u0002\n\u0000R\u000e\u00101\u001a\u00020\u0011X\u0086T¢\u0006\u0002\n\u0000R\u000e\u00102\u001a\u00020\u0011X\u0086T¢\u0006\u0002\n\u0000R\u000e\u00103\u001a\u00020\u0006X\u0086T¢\u0006\u0002\n\u0000R\u000e\u00104\u001a\u00020\u0011X\u0086T¢\u0006\u0002\n\u0000R\u000e\u00105\u001a\u00020\u0011X\u0086T¢\u0006\u0002\n\u0000R\u000e\u00106\u001a\u00020\u0011X\u0086T¢\u0006\u0002\n\u0000¨\u00067"}, d2 = {"Lcom/shilapi/xcertplay/media/AudioRenderer$Companion;", "", "<init>", "()V", "MAIN_MEDIA_STREAMS", "", "", "getMAIN_MEDIA_STREAMS", "()Ljava/util/Set;", "NEXT_GENERATION", "Ljava/util/concurrent/atomic/AtomicLong;", "getNEXT_GENERATION", "()Ljava/util/concurrent/atomic/AtomicLong;", "TAG", "", "AAC_OBJECT_TYPE_LC", "OPUS_CODEC_DELAY_NANOS", "", "OPUS_SEEK_PRE_ROLL_NANOS", "INPUT_TIMEOUT_US", "AAC_PIPELINE_BATCH", "AUDIO_INPUT_WAIT_NS", "AUDIO_POLL_MILLIS", "BUFFER_TAIL_WAIT_NS", "ASSISTANT_START_MS", "ASSISTANT_VOICE_PEAK_MIN", "NAVIGATION_AUDIBLE_PEAK_MIN", "ASSISTANT_WRITE_WAIT_NS", "MUSIC_WRITE_WAIT_NS", "ASSISTANT_DRAIN_TIMEOUT_NS", "ASSISTANT_DECODER_TAIL_NS", "MEDIA_SPEECH_HANDOFF_TAIL_NS", "MAX_QUEUED_PACKETS", "PREBUFFER_WRITE_CHUNK_BYTES", "STATS_TAG", "STATS_WINDOW_NS", "DECODED_BUFFER_LOG_INTERVAL", "MAX_REBUFFER_REPORTS", "MAX_DEAD_TRACK_RECOVERIES", "DEAD_TRACK_RECOVERY_COOLDOWN_NS", "SOFTWARE_AAC_DECODERS", "", "getSOFTWARE_AAC_DECODERS", "()[Ljava/lang/String;", "[Ljava/lang/String;", "SOFT_UNDERRUN_LIMIT", "MEDIA_MIN_FIFO_MS", "REALTIME_BURST_MIN_START_MS", "REALTIME_BURST_MIN_FIFO_MS", "REALTIME_BURST_MIN_TARGET_MS", "SOFT_UNDERRUN_WINDOW_NS", "MAX_QUEUE_FULL_REPORTS", "REALTIME_HAL_LATENCY_MS", "BUFFERED_HAL_LATENCY_MS", "MAX_MEDIA_LATENCY_MS", "shared"}, k = 1, mv = {2, 2, 0}, xi = AudioRenderer.NAVIGATION_AUDIBLE_PEAK_MIN)
     private static final class Companion {
         public /* synthetic */ Companion(DefaultConstructorMarker defaultConstructorMarker) {

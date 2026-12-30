@@ -10,7 +10,6 @@ import kotlin.jvm.internal.Intrinsics;
 import org.bouncycastle.i18n.ErrorBundle;
 import org.bouncycastle.i18n.MessageBundle;
 
-/* JADX INFO: compiled from: PluginSettingsContract.kt */
 @Metadata(d1 = {"\u0000.\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0002\b\t\n\u0002\u0010\b\n\u0002\b\u0006\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\b6\u0018\u00002\u00020\u0001:\u0004\u0012\u0013\u0014\u0015B\t\b\u0004¢\u0006\u0004\b\u0002\u0010\u0003R\u0012\u0010\u0004\u001a\u00020\u0005X¦\u0004¢\u0006\u0006\u001a\u0004\b\u0006\u0010\u0007R\u0012\u0010\b\u001a\u00020\u0005X¦\u0004¢\u0006\u0006\u001a\u0004\b\t\u0010\u0007R\u0012\u0010\n\u001a\u00020\u0005X¦\u0004¢\u0006\u0006\u001a\u0004\b\u000b\u0010\u0007R\u0012\u0010\f\u001a\u00020\u0005X¦\u0004¢\u0006\u0006\u001a\u0004\b\r\u0010\u0007R\u0012\u0010\u000e\u001a\u00020\u000fX¦\u0004¢\u0006\u0006\u001a\u0004\b\u0010\u0010\u0011\u0082\u0001\u0004\u0016\u0017\u0018\u0019¨\u0006\u001a"}, d2 = {"Lcom/zcplay/plugin/sdk/PluginSettingsItem;", "", "<init>", "()V", "extensionId", "", "getExtensionId", "()Ljava/lang/String;", "key", "getKey", MessageBundle.TITLE_ENTRY, "getTitle", ErrorBundle.SUMMARY_ENTRY, "getSummary", "order", "", "getOrder", "()I", "ToggleItem", "SingleChoiceItem", "SliderItem", "ActionItem", "Lcom/zcplay/plugin/sdk/PluginSettingsItem$ActionItem;", "Lcom/zcplay/plugin/sdk/PluginSettingsItem$SingleChoiceItem;", "Lcom/zcplay/plugin/sdk/PluginSettingsItem$SliderItem;", "Lcom/zcplay/plugin/sdk/PluginSettingsItem$ToggleItem;", "plugin-sdk"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public abstract class PluginSettingsItem {
     public /* synthetic */ PluginSettingsItem(DefaultConstructorMarker defaultConstructorMarker) {
@@ -30,7 +29,6 @@ public abstract class PluginSettingsItem {
     private PluginSettingsItem() {
     }
 
-    /* JADX INFO: compiled from: PluginSettingsContract.kt */
     @Metadata(d1 = {"\u00004\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0002\b\u0004\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0010\b\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u0002\n\u0002\b\u0019\n\u0002\u0010\u0000\n\u0002\b\u0003\b\u0086\b\u0018\u00002\u00020\u0001BY\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0003\u0012\u0006\u0010\u0005\u001a\u00020\u0003\u0012\b\b\u0002\u0010\u0006\u001a\u00020\u0003\u0012\u0006\u0010\u0007\u001a\u00020\b\u0012\b\b\u0002\u0010\t\u001a\u00020\b\u0012\b\b\u0002\u0010\n\u001a\u00020\u000b\u0012\u0012\u0010\f\u001a\u000e\u0012\u0004\u0012\u00020\b\u0012\u0004\u0012\u00020\u000e0\r¢\u0006\u0004\b\u000f\u0010\u0010J\t\u0010\u001d\u001a\u00020\u0003HÆ\u0003J\t\u0010\u001e\u001a\u00020\u0003HÆ\u0003J\t\u0010\u001f\u001a\u00020\u0003HÆ\u0003J\t\u0010 \u001a\u00020\u0003HÆ\u0003J\t\u0010!\u001a\u00020\bHÆ\u0003J\t\u0010\"\u001a\u00020\bHÆ\u0003J\t\u0010#\u001a\u00020\u000bHÆ\u0003J\u0015\u0010$\u001a\u000e\u0012\u0004\u0012\u00020\b\u0012\u0004\u0012\u00020\u000e0\rHÆ\u0003Je\u0010%\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u00032\b\b\u0002\u0010\u0005\u001a\u00020\u00032\b\b\u0002\u0010\u0006\u001a\u00020\u00032\b\b\u0002\u0010\u0007\u001a\u00020\b2\b\b\u0002\u0010\t\u001a\u00020\b2\b\b\u0002\u0010\n\u001a\u00020\u000b2\u0014\b\u0002\u0010\f\u001a\u000e\u0012\u0004\u0012\u00020\b\u0012\u0004\u0012\u00020\u000e0\rHÆ\u0001J\u0013\u0010&\u001a\u00020\b2\b\u0010'\u001a\u0004\u0018\u00010(HÖ\u0003J\t\u0010)\u001a\u00020\u000bHÖ\u0001J\t\u0010*\u001a\u00020\u0003HÖ\u0001R\u0014\u0010\u0002\u001a\u00020\u0003X\u0096\u0004¢\u0006\b\n\u0000\u001a\u0004\b\u0011\u0010\u0012R\u0014\u0010\u0004\u001a\u00020\u0003X\u0096\u0004¢\u0006\b\n\u0000\u001a\u0004\b\u0013\u0010\u0012R\u0014\u0010\u0005\u001a\u00020\u0003X\u0096\u0004¢\u0006\b\n\u0000\u001a\u0004\b\u0014\u0010\u0012R\u0014\u0010\u0006\u001a\u00020\u0003X\u0096\u0004¢\u0006\b\n\u0000\u001a\u0004\b\u0015\u0010\u0012R\u0011\u0010\u0007\u001a\u00020\b¢\u0006\b\n\u0000\u001a\u0004\b\u0016\u0010\u0017R\u0011\u0010\t\u001a\u00020\b¢\u0006\b\n\u0000\u001a\u0004\b\u0018\u0010\u0017R\u0014\u0010\n\u001a\u00020\u000bX\u0096\u0004¢\u0006\b\n\u0000\u001a\u0004\b\u0019\u0010\u001aR\u001d\u0010\f\u001a\u000e\u0012\u0004\u0012\u00020\b\u0012\u0004\u0012\u00020\u000e0\r¢\u0006\b\n\u0000\u001a\u0004\b\u001b\u0010\u001c¨\u0006+"}, d2 = {"Lcom/zcplay/plugin/sdk/PluginSettingsItem$ToggleItem;", "Lcom/zcplay/plugin/sdk/PluginSettingsItem;", "extensionId", "", "key", MessageBundle.TITLE_ENTRY, ErrorBundle.SUMMARY_ENTRY, "checked", "", "enabled", "order", "", "onChanged", "Lkotlin/Function1;", "", "<init>", "(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ZZILkotlin/jvm/functions/Function1;)V", "getExtensionId", "()Ljava/lang/String;", "getKey", "getTitle", "getSummary", "getChecked", "()Z", "getEnabled", "getOrder", "()I", "getOnChanged", "()Lkotlin/jvm/functions/Function1;", "component1", "component2", "component3", "component4", "component5", "component6", "component7", "component8", "copy", "equals", "other", "", "hashCode", "toString", "plugin-sdk"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final /* data */ class ToggleItem extends PluginSettingsItem {
         private final boolean checked;
@@ -42,7 +40,6 @@ public abstract class PluginSettingsItem {
         private final String summary;
         private final String title;
 
-        /* JADX WARN: Multi-variable type inference failed */
         public static /* synthetic */ ToggleItem copy$default(ToggleItem toggleItem, String str, String str2, String str3, String str4, boolean z, boolean z2, int i, Function1 function1, int i2, Object obj) {
             if ((i2 & 1) != 0) {
                 str = toggleItem.extensionId;
@@ -75,37 +72,30 @@ public abstract class PluginSettingsItem {
             return toggleItem.copy(str, str2, str3, str4, z3, z4, i3, function2);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final String getExtensionId() {
             return this.extensionId;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final String getKey() {
             return this.key;
         }
 
-        /* JADX INFO: renamed from: component3, reason: from getter */
         public final String getTitle() {
             return this.title;
         }
 
-        /* JADX INFO: renamed from: component4, reason: from getter */
         public final String getSummary() {
             return this.summary;
         }
 
-        /* JADX INFO: renamed from: component5, reason: from getter */
         public final boolean getChecked() {
             return this.checked;
         }
 
-        /* JADX INFO: renamed from: component6, reason: from getter */
         public final boolean getEnabled() {
             return this.enabled;
         }
 
-        /* JADX INFO: renamed from: component7, reason: from getter */
         public final int getOrder() {
             return this.order;
         }
@@ -183,8 +173,6 @@ public abstract class PluginSettingsItem {
             return this.onChanged;
         }
 
-        /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-        /* JADX WARN: Multi-variable type inference failed */
         public ToggleItem(String extensionId, String key, String title, String summary, boolean z, boolean z2, int i, Function1<? super Boolean, Unit> onChanged) {
             super(null);
             Intrinsics.checkNotNullParameter(extensionId, "extensionId");
@@ -203,7 +191,6 @@ public abstract class PluginSettingsItem {
         }
     }
 
-    /* JADX INFO: compiled from: PluginSettingsContract.kt */
     @Metadata(d1 = {"\u0000>\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0002\b\u0004\n\u0002\u0010 \n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u0002\n\u0002\b\u001c\n\u0002\u0010\u0000\n\u0002\b\u0003\b\u0086\b\u0018\u00002\u00020\u0001Bg\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0003\u0012\u0006\u0010\u0005\u001a\u00020\u0003\u0012\b\b\u0002\u0010\u0006\u001a\u00020\u0003\u0012\f\u0010\u0007\u001a\b\u0012\u0004\u0012\u00020\t0\b\u0012\u0006\u0010\n\u001a\u00020\u0003\u0012\b\b\u0002\u0010\u000b\u001a\u00020\f\u0012\b\b\u0002\u0010\r\u001a\u00020\u000e\u0012\u0012\u0010\u000f\u001a\u000e\u0012\u0004\u0012\u00020\u0003\u0012\u0004\u0012\u00020\u00110\u0010¢\u0006\u0004\b\u0012\u0010\u0013J\t\u0010\"\u001a\u00020\u0003HÆ\u0003J\t\u0010#\u001a\u00020\u0003HÆ\u0003J\t\u0010$\u001a\u00020\u0003HÆ\u0003J\t\u0010%\u001a\u00020\u0003HÆ\u0003J\u000f\u0010&\u001a\b\u0012\u0004\u0012\u00020\t0\bHÆ\u0003J\t\u0010'\u001a\u00020\u0003HÆ\u0003J\t\u0010(\u001a\u00020\fHÆ\u0003J\t\u0010)\u001a\u00020\u000eHÆ\u0003J\u0015\u0010*\u001a\u000e\u0012\u0004\u0012\u00020\u0003\u0012\u0004\u0012\u00020\u00110\u0010HÆ\u0003Ju\u0010+\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u00032\b\b\u0002\u0010\u0005\u001a\u00020\u00032\b\b\u0002\u0010\u0006\u001a\u00020\u00032\u000e\b\u0002\u0010\u0007\u001a\b\u0012\u0004\u0012\u00020\t0\b2\b\b\u0002\u0010\n\u001a\u00020\u00032\b\b\u0002\u0010\u000b\u001a\u00020\f2\b\b\u0002\u0010\r\u001a\u00020\u000e2\u0014\b\u0002\u0010\u000f\u001a\u000e\u0012\u0004\u0012\u00020\u0003\u0012\u0004\u0012\u00020\u00110\u0010HÆ\u0001J\u0013\u0010,\u001a\u00020\f2\b\u0010-\u001a\u0004\u0018\u00010.HÖ\u0003J\t\u0010/\u001a\u00020\u000eHÖ\u0001J\t\u00100\u001a\u00020\u0003HÖ\u0001R\u0014\u0010\u0002\u001a\u00020\u0003X\u0096\u0004¢\u0006\b\n\u0000\u001a\u0004\b\u0014\u0010\u0015R\u0014\u0010\u0004\u001a\u00020\u0003X\u0096\u0004¢\u0006\b\n\u0000\u001a\u0004\b\u0016\u0010\u0015R\u0014\u0010\u0005\u001a\u00020\u0003X\u0096\u0004¢\u0006\b\n\u0000\u001a\u0004\b\u0017\u0010\u0015R\u0014\u0010\u0006\u001a\u00020\u0003X\u0096\u0004¢\u0006\b\n\u0000\u001a\u0004\b\u0018\u0010\u0015R\u0017\u0010\u0007\u001a\b\u0012\u0004\u0012\u00020\t0\b¢\u0006\b\n\u0000\u001a\u0004\b\u0019\u0010\u001aR\u0011\u0010\n\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u001b\u0010\u0015R\u0011\u0010\u000b\u001a\u00020\f¢\u0006\b\n\u0000\u001a\u0004\b\u001c\u0010\u001dR\u0014\u0010\r\u001a\u00020\u000eX\u0096\u0004¢\u0006\b\n\u0000\u001a\u0004\b\u001e\u0010\u001fR\u001d\u0010\u000f\u001a\u000e\u0012\u0004\u0012\u00020\u0003\u0012\u0004\u0012\u00020\u00110\u0010¢\u0006\b\n\u0000\u001a\u0004\b \u0010!¨\u00061"}, d2 = {"Lcom/zcplay/plugin/sdk/PluginSettingsItem$SingleChoiceItem;", "Lcom/zcplay/plugin/sdk/PluginSettingsItem;", "extensionId", "", "key", MessageBundle.TITLE_ENTRY, ErrorBundle.SUMMARY_ENTRY, "options", "", "Lcom/zcplay/plugin/sdk/PluginChoiceOption;", "selectedValue", "enabled", "", "order", "", "onSelected", "Lkotlin/Function1;", "", "<init>", "(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/util/List;Ljava/lang/String;ZILkotlin/jvm/functions/Function1;)V", "getExtensionId", "()Ljava/lang/String;", "getKey", "getTitle", "getSummary", "getOptions", "()Ljava/util/List;", "getSelectedValue", "getEnabled", "()Z", "getOrder", "()I", "getOnSelected", "()Lkotlin/jvm/functions/Function1;", "component1", "component2", "component3", "component4", "component5", "component6", "component7", "component8", "component9", "copy", "equals", "other", "", "hashCode", "toString", "plugin-sdk"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final /* data */ class SingleChoiceItem extends PluginSettingsItem {
         private final boolean enabled;
@@ -216,7 +203,6 @@ public abstract class PluginSettingsItem {
         private final String summary;
         private final String title;
 
-        /* JADX WARN: Multi-variable type inference failed */
         public static /* synthetic */ SingleChoiceItem copy$default(SingleChoiceItem singleChoiceItem, String str, String str2, String str3, String str4, List list, String str5, boolean z, int i, Function1 function1, int i2, Object obj) {
             if ((i2 & 1) != 0) {
                 str = singleChoiceItem.extensionId;
@@ -254,22 +240,18 @@ public abstract class PluginSettingsItem {
             return singleChoiceItem.copy(str, str2, str7, str4, list2, str6, z2, i3, function2);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final String getExtensionId() {
             return this.extensionId;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final String getKey() {
             return this.key;
         }
 
-        /* JADX INFO: renamed from: component3, reason: from getter */
         public final String getTitle() {
             return this.title;
         }
 
-        /* JADX INFO: renamed from: component4, reason: from getter */
         public final String getSummary() {
             return this.summary;
         }
@@ -278,17 +260,14 @@ public abstract class PluginSettingsItem {
             return this.options;
         }
 
-        /* JADX INFO: renamed from: component6, reason: from getter */
         public final String getSelectedValue() {
             return this.selectedValue;
         }
 
-        /* JADX INFO: renamed from: component7, reason: from getter */
         public final boolean getEnabled() {
             return this.enabled;
         }
 
-        /* JADX INFO: renamed from: component8, reason: from getter */
         public final int getOrder() {
             return this.order;
         }
@@ -372,8 +351,6 @@ public abstract class PluginSettingsItem {
             return this.onSelected;
         }
 
-        /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-        /* JADX WARN: Multi-variable type inference failed */
         public SingleChoiceItem(String extensionId, String key, String title, String summary, List<PluginChoiceOption> options, String selectedValue, boolean z, int i, Function1<? super String, Unit> onSelected) {
             super(null);
             Intrinsics.checkNotNullParameter(extensionId, "extensionId");
@@ -395,7 +372,6 @@ public abstract class PluginSettingsItem {
         }
     }
 
-    /* JADX INFO: compiled from: PluginSettingsContract.kt */
     @Metadata(d1 = {"\u00006\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0002\b\u0004\n\u0002\u0010\b\n\u0002\b\u0004\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\u0010\u0002\n\u0002\b\u001f\n\u0002\u0010\u0000\n\u0002\b\u0003\b\u0086\b\u0018\u00002\u00020\u0001Bs\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0003\u0012\u0006\u0010\u0005\u001a\u00020\u0003\u0012\b\b\u0002\u0010\u0006\u001a\u00020\u0003\u0012\u0006\u0010\u0007\u001a\u00020\b\u0012\u0006\u0010\t\u001a\u00020\b\u0012\u0006\u0010\n\u001a\u00020\b\u0012\b\b\u0002\u0010\u000b\u001a\u00020\u0003\u0012\b\b\u0002\u0010\f\u001a\u00020\r\u0012\b\b\u0002\u0010\u000e\u001a\u00020\b\u0012\u0012\u0010\u000f\u001a\u000e\u0012\u0004\u0012\u00020\b\u0012\u0004\u0012\u00020\u00110\u0010¢\u0006\u0004\b\u0012\u0010\u0013J\t\u0010#\u001a\u00020\u0003HÆ\u0003J\t\u0010$\u001a\u00020\u0003HÆ\u0003J\t\u0010%\u001a\u00020\u0003HÆ\u0003J\t\u0010&\u001a\u00020\u0003HÆ\u0003J\t\u0010'\u001a\u00020\bHÆ\u0003J\t\u0010(\u001a\u00020\bHÆ\u0003J\t\u0010)\u001a\u00020\bHÆ\u0003J\t\u0010*\u001a\u00020\u0003HÆ\u0003J\t\u0010+\u001a\u00020\rHÆ\u0003J\t\u0010,\u001a\u00020\bHÆ\u0003J\u0015\u0010-\u001a\u000e\u0012\u0004\u0012\u00020\b\u0012\u0004\u0012\u00020\u00110\u0010HÆ\u0003J\u0083\u0001\u0010.\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u00032\b\b\u0002\u0010\u0005\u001a\u00020\u00032\b\b\u0002\u0010\u0006\u001a\u00020\u00032\b\b\u0002\u0010\u0007\u001a\u00020\b2\b\b\u0002\u0010\t\u001a\u00020\b2\b\b\u0002\u0010\n\u001a\u00020\b2\b\b\u0002\u0010\u000b\u001a\u00020\u00032\b\b\u0002\u0010\f\u001a\u00020\r2\b\b\u0002\u0010\u000e\u001a\u00020\b2\u0014\b\u0002\u0010\u000f\u001a\u000e\u0012\u0004\u0012\u00020\b\u0012\u0004\u0012\u00020\u00110\u0010HÆ\u0001J\u0013\u0010/\u001a\u00020\r2\b\u00100\u001a\u0004\u0018\u000101HÖ\u0003J\t\u00102\u001a\u00020\bHÖ\u0001J\t\u00103\u001a\u00020\u0003HÖ\u0001R\u0014\u0010\u0002\u001a\u00020\u0003X\u0096\u0004¢\u0006\b\n\u0000\u001a\u0004\b\u0014\u0010\u0015R\u0014\u0010\u0004\u001a\u00020\u0003X\u0096\u0004¢\u0006\b\n\u0000\u001a\u0004\b\u0016\u0010\u0015R\u0014\u0010\u0005\u001a\u00020\u0003X\u0096\u0004¢\u0006\b\n\u0000\u001a\u0004\b\u0017\u0010\u0015R\u0014\u0010\u0006\u001a\u00020\u0003X\u0096\u0004¢\u0006\b\n\u0000\u001a\u0004\b\u0018\u0010\u0015R\u0011\u0010\u0007\u001a\u00020\b¢\u0006\b\n\u0000\u001a\u0004\b\u0019\u0010\u001aR\u0011\u0010\t\u001a\u00020\b¢\u0006\b\n\u0000\u001a\u0004\b\u001b\u0010\u001aR\u0011\u0010\n\u001a\u00020\b¢\u0006\b\n\u0000\u001a\u0004\b\u001c\u0010\u001aR\u0011\u0010\u000b\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u001d\u0010\u0015R\u0011\u0010\f\u001a\u00020\r¢\u0006\b\n\u0000\u001a\u0004\b\u001e\u0010\u001fR\u0014\u0010\u000e\u001a\u00020\bX\u0096\u0004¢\u0006\b\n\u0000\u001a\u0004\b \u0010\u001aR\u001d\u0010\u000f\u001a\u000e\u0012\u0004\u0012\u00020\b\u0012\u0004\u0012\u00020\u00110\u0010¢\u0006\b\n\u0000\u001a\u0004\b!\u0010\"¨\u00064"}, d2 = {"Lcom/zcplay/plugin/sdk/PluginSettingsItem$SliderItem;", "Lcom/zcplay/plugin/sdk/PluginSettingsItem;", "extensionId", "", "key", MessageBundle.TITLE_ENTRY, ErrorBundle.SUMMARY_ENTRY, "min", "", "max", "value", "unitSuffix", "enabled", "", "order", "onChanged", "Lkotlin/Function1;", "", "<init>", "(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;IIILjava/lang/String;ZILkotlin/jvm/functions/Function1;)V", "getExtensionId", "()Ljava/lang/String;", "getKey", "getTitle", "getSummary", "getMin", "()I", "getMax", "getValue", "getUnitSuffix", "getEnabled", "()Z", "getOrder", "getOnChanged", "()Lkotlin/jvm/functions/Function1;", "component1", "component2", "component3", "component4", "component5", "component6", "component7", "component8", "component9", "component10", "component11", "copy", "equals", "other", "", "hashCode", "toString", "plugin-sdk"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final /* data */ class SliderItem extends PluginSettingsItem {
         private final boolean enabled;
@@ -410,7 +386,6 @@ public abstract class PluginSettingsItem {
         private final String unitSuffix;
         private final int value;
 
-        /* JADX WARN: Multi-variable type inference failed */
         public static /* synthetic */ SliderItem copy$default(SliderItem sliderItem, String str, String str2, String str3, String str4, int i, int i2, int i3, String str5, boolean z, int i4, Function1 function1, int i5, Object obj) {
             if ((i5 & 1) != 0) {
                 str = sliderItem.extensionId;
@@ -456,12 +431,10 @@ public abstract class PluginSettingsItem {
             return sliderItem.copy(str, str2, str7, str4, i9, i7, i8, str6, z2, i6, function2);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final String getExtensionId() {
             return this.extensionId;
         }
 
-        /* JADX INFO: renamed from: component10, reason: from getter */
         public final int getOrder() {
             return this.order;
         }
@@ -470,42 +443,34 @@ public abstract class PluginSettingsItem {
             return this.onChanged;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final String getKey() {
             return this.key;
         }
 
-        /* JADX INFO: renamed from: component3, reason: from getter */
         public final String getTitle() {
             return this.title;
         }
 
-        /* JADX INFO: renamed from: component4, reason: from getter */
         public final String getSummary() {
             return this.summary;
         }
 
-        /* JADX INFO: renamed from: component5, reason: from getter */
         public final int getMin() {
             return this.min;
         }
 
-        /* JADX INFO: renamed from: component6, reason: from getter */
         public final int getMax() {
             return this.max;
         }
 
-        /* JADX INFO: renamed from: component7, reason: from getter */
         public final int getValue() {
             return this.value;
         }
 
-        /* JADX INFO: renamed from: component8, reason: from getter */
         public final String getUnitSuffix() {
             return this.unitSuffix;
         }
 
-        /* JADX INFO: renamed from: component9, reason: from getter */
         public final boolean getEnabled() {
             return this.enabled;
         }
@@ -592,8 +557,6 @@ public abstract class PluginSettingsItem {
             return this.onChanged;
         }
 
-        /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-        /* JADX WARN: Multi-variable type inference failed */
         public SliderItem(String extensionId, String key, String title, String summary, int i, int i2, int i3, String unitSuffix, boolean z, int i4, Function1<? super Integer, Unit> onChanged) {
             super(null);
             Intrinsics.checkNotNullParameter(extensionId, "extensionId");
@@ -616,7 +579,6 @@ public abstract class PluginSettingsItem {
         }
     }
 
-    /* JADX INFO: compiled from: PluginSettingsContract.kt */
     @Metadata(d1 = {"\u00006\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0002\b\u0005\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0010\u0002\n\u0002\b\u0019\n\u0002\u0010\u0000\n\u0002\b\u0003\b\u0086\b\u0018\u00002\u00020\u0001B[\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0003\u0012\u0006\u0010\u0005\u001a\u00020\u0003\u0012\b\b\u0002\u0010\u0006\u001a\u00020\u0003\u0012\b\b\u0002\u0010\u0007\u001a\u00020\u0003\u0012\b\b\u0002\u0010\b\u001a\u00020\t\u0012\b\b\u0002\u0010\n\u001a\u00020\u000b\u0012\u0012\u0010\f\u001a\u000e\u0012\u0004\u0012\u00020\u000e\u0012\u0004\u0012\u00020\u000f0\r¢\u0006\u0004\b\u0010\u0010\u0011J\t\u0010\u001e\u001a\u00020\u0003HÆ\u0003J\t\u0010\u001f\u001a\u00020\u0003HÆ\u0003J\t\u0010 \u001a\u00020\u0003HÆ\u0003J\t\u0010!\u001a\u00020\u0003HÆ\u0003J\t\u0010\"\u001a\u00020\u0003HÆ\u0003J\t\u0010#\u001a\u00020\tHÆ\u0003J\t\u0010$\u001a\u00020\u000bHÆ\u0003J\u0015\u0010%\u001a\u000e\u0012\u0004\u0012\u00020\u000e\u0012\u0004\u0012\u00020\u000f0\rHÆ\u0003Je\u0010&\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u00032\b\b\u0002\u0010\u0005\u001a\u00020\u00032\b\b\u0002\u0010\u0006\u001a\u00020\u00032\b\b\u0002\u0010\u0007\u001a\u00020\u00032\b\b\u0002\u0010\b\u001a\u00020\t2\b\b\u0002\u0010\n\u001a\u00020\u000b2\u0014\b\u0002\u0010\f\u001a\u000e\u0012\u0004\u0012\u00020\u000e\u0012\u0004\u0012\u00020\u000f0\rHÆ\u0001J\u0013\u0010'\u001a\u00020\t2\b\u0010(\u001a\u0004\u0018\u00010)HÖ\u0003J\t\u0010*\u001a\u00020\u000bHÖ\u0001J\t\u0010+\u001a\u00020\u0003HÖ\u0001R\u0014\u0010\u0002\u001a\u00020\u0003X\u0096\u0004¢\u0006\b\n\u0000\u001a\u0004\b\u0012\u0010\u0013R\u0014\u0010\u0004\u001a\u00020\u0003X\u0096\u0004¢\u0006\b\n\u0000\u001a\u0004\b\u0014\u0010\u0013R\u0014\u0010\u0005\u001a\u00020\u0003X\u0096\u0004¢\u0006\b\n\u0000\u001a\u0004\b\u0015\u0010\u0013R\u0014\u0010\u0006\u001a\u00020\u0003X\u0096\u0004¢\u0006\b\n\u0000\u001a\u0004\b\u0016\u0010\u0013R\u0011\u0010\u0007\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0017\u0010\u0013R\u0011\u0010\b\u001a\u00020\t¢\u0006\b\n\u0000\u001a\u0004\b\u0018\u0010\u0019R\u0014\u0010\n\u001a\u00020\u000bX\u0096\u0004¢\u0006\b\n\u0000\u001a\u0004\b\u001a\u0010\u001bR\u001d\u0010\f\u001a\u000e\u0012\u0004\u0012\u00020\u000e\u0012\u0004\u0012\u00020\u000f0\r¢\u0006\b\n\u0000\u001a\u0004\b\u001c\u0010\u001d¨\u0006,"}, d2 = {"Lcom/zcplay/plugin/sdk/PluginSettingsItem$ActionItem;", "Lcom/zcplay/plugin/sdk/PluginSettingsItem;", "extensionId", "", "key", MessageBundle.TITLE_ENTRY, ErrorBundle.SUMMARY_ENTRY, "badgeText", "enabled", "", "order", "", "onClick", "Lkotlin/Function1;", "Landroid/content/Context;", "", "<init>", "(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ZILkotlin/jvm/functions/Function1;)V", "getExtensionId", "()Ljava/lang/String;", "getKey", "getTitle", "getSummary", "getBadgeText", "getEnabled", "()Z", "getOrder", "()I", "getOnClick", "()Lkotlin/jvm/functions/Function1;", "component1", "component2", "component3", "component4", "component5", "component6", "component7", "component8", "copy", "equals", "other", "", "hashCode", "toString", "plugin-sdk"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final /* data */ class ActionItem extends PluginSettingsItem {
         private final String badgeText;
@@ -628,7 +590,6 @@ public abstract class PluginSettingsItem {
         private final String summary;
         private final String title;
 
-        /* JADX WARN: Multi-variable type inference failed */
         public static /* synthetic */ ActionItem copy$default(ActionItem actionItem, String str, String str2, String str3, String str4, String str5, boolean z, int i, Function1 function1, int i2, Object obj) {
             if ((i2 & 1) != 0) {
                 str = actionItem.extensionId;
@@ -661,37 +622,30 @@ public abstract class PluginSettingsItem {
             return actionItem.copy(str, str2, str3, str4, str6, z2, i3, function2);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final String getExtensionId() {
             return this.extensionId;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final String getKey() {
             return this.key;
         }
 
-        /* JADX INFO: renamed from: component3, reason: from getter */
         public final String getTitle() {
             return this.title;
         }
 
-        /* JADX INFO: renamed from: component4, reason: from getter */
         public final String getSummary() {
             return this.summary;
         }
 
-        /* JADX INFO: renamed from: component5, reason: from getter */
         public final String getBadgeText() {
             return this.badgeText;
         }
 
-        /* JADX INFO: renamed from: component6, reason: from getter */
         public final boolean getEnabled() {
             return this.enabled;
         }
 
-        /* JADX INFO: renamed from: component7, reason: from getter */
         public final int getOrder() {
             return this.order;
         }
@@ -770,8 +724,6 @@ public abstract class PluginSettingsItem {
             return this.onClick;
         }
 
-        /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-        /* JADX WARN: Multi-variable type inference failed */
         public ActionItem(String extensionId, String key, String title, String summary, String badgeText, boolean z, int i, Function1<? super Context, Unit> onClick) {
             super(null);
             Intrinsics.checkNotNullParameter(extensionId, "extensionId");

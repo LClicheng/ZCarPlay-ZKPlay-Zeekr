@@ -1,10 +1,8 @@
 package com.shilapi.xcertplay;
 
-/* JADX INFO: compiled from: DiPlayPalette.kt */
 @kotlin.Metadata(d1 = {"\u0000\"\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0002\b\u0012\n\u0002\u0010\u000b\n\u0002\bG\n\u0002\u0010\u000e\n\u0002\b\u0002\b\u0080\b\u0018\u0000 _2\u00020\u0001:\u0001_Bß\u0001\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0003\u0012\u0006\u0010\u0005\u001a\u00020\u0003\u0012\u0006\u0010\u0006\u001a\u00020\u0003\u0012\u0006\u0010\u0007\u001a\u00020\u0003\u0012\u0006\u0010\b\u001a\u00020\u0003\u0012\u0006\u0010\t\u001a\u00020\u0003\u0012\u0006\u0010\n\u001a\u00020\u0003\u0012\u0006\u0010\u000b\u001a\u00020\u0003\u0012\u0006\u0010\f\u001a\u00020\u0003\u0012\u0006\u0010\r\u001a\u00020\u0003\u0012\u0006\u0010\u000e\u001a\u00020\u0003\u0012\u0006\u0010\u000f\u001a\u00020\u0003\u0012\u0006\u0010\u0010\u001a\u00020\u0003\u0012\u0006\u0010\u0011\u001a\u00020\u0003\u0012\u0006\u0010\u0012\u001a\u00020\u0003\u0012\u0006\u0010\u0013\u001a\u00020\u0003\u0012\u0006\u0010\u0014\u001a\u00020\u0003\u0012\u0006\u0010\u0015\u001a\u00020\u0016\u0012\u0006\u0010\u0017\u001a\u00020\u0003\u0012\u0006\u0010\u0018\u001a\u00020\u0003\u0012\u0006\u0010\u0019\u001a\u00020\u0003\u0012\u0006\u0010\u001a\u001a\u00020\u0003\u0012\u0006\u0010\u001b\u001a\u00020\u0003\u0012\u0006\u0010\u001c\u001a\u00020\u0003\u0012\u0006\u0010\u001d\u001a\u00020\u0003\u0012\u0006\u0010\u001e\u001a\u00020\u0003¢\u0006\u0004\b\u001f\u0010 J\t\u0010>\u001a\u00020\u0003HÆ\u0003J\t\u0010?\u001a\u00020\u0003HÆ\u0003J\t\u0010@\u001a\u00020\u0003HÆ\u0003J\t\u0010A\u001a\u00020\u0003HÆ\u0003J\t\u0010B\u001a\u00020\u0003HÆ\u0003J\t\u0010C\u001a\u00020\u0003HÆ\u0003J\t\u0010D\u001a\u00020\u0003HÆ\u0003J\t\u0010E\u001a\u00020\u0003HÆ\u0003J\t\u0010F\u001a\u00020\u0003HÆ\u0003J\t\u0010G\u001a\u00020\u0003HÆ\u0003J\t\u0010H\u001a\u00020\u0003HÆ\u0003J\t\u0010I\u001a\u00020\u0003HÆ\u0003J\t\u0010J\u001a\u00020\u0003HÆ\u0003J\t\u0010K\u001a\u00020\u0003HÆ\u0003J\t\u0010L\u001a\u00020\u0003HÆ\u0003J\t\u0010M\u001a\u00020\u0003HÆ\u0003J\t\u0010N\u001a\u00020\u0003HÆ\u0003J\t\u0010O\u001a\u00020\u0003HÆ\u0003J\t\u0010P\u001a\u00020\u0016HÆ\u0003J\t\u0010Q\u001a\u00020\u0003HÆ\u0003J\t\u0010R\u001a\u00020\u0003HÆ\u0003J\t\u0010S\u001a\u00020\u0003HÆ\u0003J\t\u0010T\u001a\u00020\u0003HÆ\u0003J\t\u0010U\u001a\u00020\u0003HÆ\u0003J\t\u0010V\u001a\u00020\u0003HÆ\u0003J\t\u0010W\u001a\u00020\u0003HÆ\u0003J\t\u0010X\u001a\u00020\u0003HÆ\u0003J\u0097\u0002\u0010Y\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u00032\b\b\u0002\u0010\u0005\u001a\u00020\u00032\b\b\u0002\u0010\u0006\u001a\u00020\u00032\b\b\u0002\u0010\u0007\u001a\u00020\u00032\b\b\u0002\u0010\b\u001a\u00020\u00032\b\b\u0002\u0010\t\u001a\u00020\u00032\b\b\u0002\u0010\n\u001a\u00020\u00032\b\b\u0002\u0010\u000b\u001a\u00020\u00032\b\b\u0002\u0010\f\u001a\u00020\u00032\b\b\u0002\u0010\r\u001a\u00020\u00032\b\b\u0002\u0010\u000e\u001a\u00020\u00032\b\b\u0002\u0010\u000f\u001a\u00020\u00032\b\b\u0002\u0010\u0010\u001a\u00020\u00032\b\b\u0002\u0010\u0011\u001a\u00020\u00032\b\b\u0002\u0010\u0012\u001a\u00020\u00032\b\b\u0002\u0010\u0013\u001a\u00020\u00032\b\b\u0002\u0010\u0014\u001a\u00020\u00032\b\b\u0002\u0010\u0015\u001a\u00020\u00162\b\b\u0002\u0010\u0017\u001a\u00020\u00032\b\b\u0002\u0010\u0018\u001a\u00020\u00032\b\b\u0002\u0010\u0019\u001a\u00020\u00032\b\b\u0002\u0010\u001a\u001a\u00020\u00032\b\b\u0002\u0010\u001b\u001a\u00020\u00032\b\b\u0002\u0010\u001c\u001a\u00020\u00032\b\b\u0002\u0010\u001d\u001a\u00020\u00032\b\b\u0002\u0010\u001e\u001a\u00020\u0003HÆ\u0001J\u0013\u0010Z\u001a\u00020\u00162\b\u0010[\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010\\\u001a\u00020\u0003HÖ\u0001J\t\u0010]\u001a\u00020^HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b!\u0010\"R\u0011\u0010\u0004\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b#\u0010\"R\u0011\u0010\u0005\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b$\u0010\"R\u0011\u0010\u0006\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b%\u0010\"R\u0011\u0010\u0007\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b&\u0010\"R\u0011\u0010\b\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b'\u0010\"R\u0011\u0010\t\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b(\u0010\"R\u0011\u0010\n\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b)\u0010\"R\u0011\u0010\u000b\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b*\u0010\"R\u0011\u0010\f\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b+\u0010\"R\u0011\u0010\r\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b,\u0010\"R\u0011\u0010\u000e\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b-\u0010\"R\u0011\u0010\u000f\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b.\u0010\"R\u0011\u0010\u0010\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b/\u0010\"R\u0011\u0010\u0011\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b0\u0010\"R\u0011\u0010\u0012\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b1\u0010\"R\u0011\u0010\u0013\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b2\u0010\"R\u0011\u0010\u0014\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b3\u0010\"R\u0011\u0010\u0015\u001a\u00020\u0016¢\u0006\b\n\u0000\u001a\u0004\b4\u00105R\u0011\u0010\u0017\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b6\u0010\"R\u0011\u0010\u0018\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b7\u0010\"R\u0011\u0010\u0019\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b8\u0010\"R\u0011\u0010\u001a\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b9\u0010\"R\u0011\u0010\u001b\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b:\u0010\"R\u0011\u0010\u001c\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b;\u0010\"R\u0011\u0010\u001d\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b<\u0010\"R\u0011\u0010\u001e\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b=\u0010\"¨\u0006`"}, d2 = {"Lcom/shilapi/xcertplay/DiPlayPalette;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "background", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "surface", "button", "outline", "railSelected", "railSelectedOutline", "primaryText", "secondaryText", "accent", "onAccent", "accentTrack", "trackOff", "warning", "success", "danger", "ripple", "focusRing", "systemBar", "systemBarIconsAreDark", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "overlayBackground", "overlayPrimaryText", "overlaySecondaryText", "overlayAccent", "overlayOnAccent", "overlayAccentTrack", "overlayTrackOff", "overlayDanger", "<init>", "(IIIIIIIIIIIIIIIIIIZIIIIIIII)V", "getBackground", "()I", "getSurface", "getButton", "getOutline", "getRailSelected", "getRailSelectedOutline", "getPrimaryText", "getSecondaryText", "getAccent", "getOnAccent", "getAccentTrack", "getTrackOff", "getWarning", "getSuccess", "getDanger", "getRipple", "getFocusRing", "getSystemBar", "getSystemBarIconsAreDark", "()Z", "getOverlayBackground", "getOverlayPrimaryText", "getOverlaySecondaryText", "getOverlayAccent", "getOverlayOnAccent", "getOverlayAccentTrack", "getOverlayTrackOff", "getOverlayDanger", "component1", "component2", "component3", "component4", "component5", "component6", "component7", "component8", "component9", "component10", "component11", "component12", "component13", "component14", "component15", "component16", "component17", "component18", "component19", "component20", "component21", "component22", "component23", "component24", "component25", "component26", "component27", "copy", "equals", "other", "hashCode", "toString", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Companion", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final /* data */ class DiPlayPalette {
 
-    /* JADX INFO: renamed from: Companion, reason: from kotlin metadata */
     public static final com.shilapi.xcertplay.DiPlayPalette.Companion INSTANCE = new com.shilapi.xcertplay.DiPlayPalette.Companion(null);
     private static final com.shilapi.xcertplay.DiPlayPalette DARK = new com.shilapi.xcertplay.DiPlayPalette(com.freeplay.theme.AuroraThemeEngine.DARK_CANVAS, com.freeplay.theme.AuroraThemeEngine.DARK_SURFACE, -15195856, -14405564, -15521492, -14123662, com.freeplay.theme.AuroraThemeEngine.DARK_TEXT_PRIMARY, com.freeplay.theme.AuroraThemeEngine.DARK_TEXT_SECONDARY, com.freeplay.theme.AuroraThemeEngine.DARK_ACCENT, com.freeplay.theme.AuroraThemeEngine.DARK_ON_ACCENT, -14694738, -14405566, -673969, -13315175, -495247, 876144838, com.freeplay.theme.AuroraThemeEngine.DARK_ACCENT, com.freeplay.theme.AuroraThemeEngine.DARK_CANVAS, false, -16250095, -1, -6311740, com.freeplay.theme.AuroraThemeEngine.DARK_ACCENT, com.freeplay.theme.AuroraThemeEngine.DARK_ON_ACCENT, -14694738, -14405566, -495247);
     private static final com.shilapi.xcertplay.DiPlayPalette LIGHT = new com.shilapi.xcertplay.DiPlayPalette(com.freeplay.theme.AuroraThemeEngine.LIGHT_CANVAS, com.freeplay.theme.AuroraThemeEngine.LIGHT_SURFACE, -1511435, -3418655, -1, -6695218, com.freeplay.theme.AuroraThemeEngine.LIGHT_TEXT_PRIMARY, com.freeplay.theme.AuroraThemeEngine.LIGHT_TEXT_SECONDARY, com.freeplay.theme.AuroraThemeEngine.LIGHT_ACCENT, -1, -15419226, -3418655, -4959479, -16484265, -2349530, 772641928, com.freeplay.theme.AuroraThemeEngine.LIGHT_ACCENT, com.freeplay.theme.AuroraThemeEngine.LIGHT_CANVAS, true, -722693, com.freeplay.theme.AuroraThemeEngine.LIGHT_TEXT_PRIMARY, com.freeplay.theme.AuroraThemeEngine.LIGHT_TEXT_SECONDARY, com.freeplay.theme.AuroraThemeEngine.LIGHT_ACCENT, -1, -15419226, -3418655, -2349530);
@@ -76,137 +74,110 @@ public final /* data */ class DiPlayPalette {
         return diPlayPalette.copy(i44, i31, i32, i33, i34, i35, i36, i37, i38, i39, i40, i41, i42, i43, i45, i46, i47, i48, z2, i49, i50, i51, i52, i53, i54, i29, i28);
     }
 
-    /* JADX INFO: renamed from: component1, reason: from getter */
     public final int getBackground() {
         return this.background;
     }
 
-    /* JADX INFO: renamed from: component10, reason: from getter */
     public final int getOnAccent() {
         return this.onAccent;
     }
 
-    /* JADX INFO: renamed from: component11, reason: from getter */
     public final int getAccentTrack() {
         return this.accentTrack;
     }
 
-    /* JADX INFO: renamed from: component12, reason: from getter */
     public final int getTrackOff() {
         return this.trackOff;
     }
 
-    /* JADX INFO: renamed from: component13, reason: from getter */
     public final int getWarning() {
         return this.warning;
     }
 
-    /* JADX INFO: renamed from: component14, reason: from getter */
     public final int getSuccess() {
         return this.success;
     }
 
-    /* JADX INFO: renamed from: component15, reason: from getter */
     public final int getDanger() {
         return this.danger;
     }
 
-    /* JADX INFO: renamed from: component16, reason: from getter */
     public final int getRipple() {
         return this.ripple;
     }
 
-    /* JADX INFO: renamed from: component17, reason: from getter */
     public final int getFocusRing() {
         return this.focusRing;
     }
 
-    /* JADX INFO: renamed from: component18, reason: from getter */
     public final int getSystemBar() {
         return this.systemBar;
     }
 
-    /* JADX INFO: renamed from: component19, reason: from getter */
     public final boolean getSystemBarIconsAreDark() {
         return this.systemBarIconsAreDark;
     }
 
-    /* JADX INFO: renamed from: component2, reason: from getter */
     public final int getSurface() {
         return this.surface;
     }
 
-    /* JADX INFO: renamed from: component20, reason: from getter */
     public final int getOverlayBackground() {
         return this.overlayBackground;
     }
 
-    /* JADX INFO: renamed from: component21, reason: from getter */
     public final int getOverlayPrimaryText() {
         return this.overlayPrimaryText;
     }
 
-    /* JADX INFO: renamed from: component22, reason: from getter */
     public final int getOverlaySecondaryText() {
         return this.overlaySecondaryText;
     }
 
-    /* JADX INFO: renamed from: component23, reason: from getter */
     public final int getOverlayAccent() {
         return this.overlayAccent;
     }
 
-    /* JADX INFO: renamed from: component24, reason: from getter */
     public final int getOverlayOnAccent() {
         return this.overlayOnAccent;
     }
 
-    /* JADX INFO: renamed from: component25, reason: from getter */
     public final int getOverlayAccentTrack() {
         return this.overlayAccentTrack;
     }
 
-    /* JADX INFO: renamed from: component26, reason: from getter */
     public final int getOverlayTrackOff() {
         return this.overlayTrackOff;
     }
 
-    /* JADX INFO: renamed from: component27, reason: from getter */
     public final int getOverlayDanger() {
         return this.overlayDanger;
     }
 
-    /* JADX INFO: renamed from: component3, reason: from getter */
     public final int getButton() {
         return this.button;
     }
 
-    /* JADX INFO: renamed from: component4, reason: from getter */
     public final int getOutline() {
         return this.outline;
     }
 
-    /* JADX INFO: renamed from: component5, reason: from getter */
     public final int getRailSelected() {
         return this.railSelected;
     }
 
-    /* JADX INFO: renamed from: component6, reason: from getter */
     public final int getRailSelectedOutline() {
         return this.railSelectedOutline;
     }
 
-    /* JADX INFO: renamed from: component7, reason: from getter */
     public final int getPrimaryText() {
         return this.primaryText;
     }
 
-    /* JADX INFO: renamed from: component8, reason: from getter */
     public final int getSecondaryText() {
         return this.secondaryText;
     }
 
-    /* JADX INFO: renamed from: component9, reason: from getter */
     public final int getAccent() {
         return this.accent;
     }
@@ -372,7 +343,6 @@ public final /* data */ class DiPlayPalette {
         return this.overlayDanger;
     }
 
-    /* JADX INFO: compiled from: DiPlayPalette.kt */
     @kotlin.Metadata(d1 = {"\u0000\u001a\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0002\b\u0006\b\u0086\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u000e\u0010\u0004\u001a\u00020\u00052\u0006\u0010\u0006\u001a\u00020\u0007R\u0011\u0010\b\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\t\u0010\nR\u0011\u0010\u000b\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\f\u0010\n¨\u0006\r"}, d2 = {"Lcom/shilapi/xcertplay/DiPlayPalette$Companion;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "of", "Lcom/shilapi/xcertplay/DiPlayPalette;", "night", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "DARK", "getDARK", "()Lcom/shilapi/xcertplay/DiPlayPalette;", "LIGHT", "getLIGHT", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final class Companion {
         public /* synthetic */ Companion(kotlin.jvm.internal.DefaultConstructorMarker defaultConstructorMarker) {

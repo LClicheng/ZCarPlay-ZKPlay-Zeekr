@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.airplay;
 
-/* JADX INFO: compiled from: D8$$SyntheticClass */
 public final /* synthetic */ class CarPlayMediaEngineKt$$ExternalSyntheticBackport0 {
     public static /* synthetic */ long m(long j, long j2) {
         if (j2 < 0) {

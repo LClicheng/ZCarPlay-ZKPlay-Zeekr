@@ -1,12 +1,10 @@
 package com.shilapi.xcertplay.network;
 
-/* JADX INFO: compiled from: HotspotJoinCapability.kt */
 @kotlin.Metadata(d1 = {"\u0000*\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\t\n\u0002\b\u0002\n\u0002\u0010\u000e\n\u0002\b\u0003\bÀ\u0002\u0018\u00002\u00020\u0001:\u0002\u000e\u000fB\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0010\u0010\u0004\u001a\u0004\u0018\u00010\u00052\u0006\u0010\u0006\u001a\u00020\u0001J!\u0010\u0004\u001a\u0004\u0018\u00010\u00052\u0006\u0010\u0007\u001a\u00020\b2\b\b\u0002\u0010\t\u001a\u00020\nH\u0000¢\u0006\u0002\b\u000bR\u000e\u0010\f\u001a\u00020\rX\u0082T¢\u0006\u0002\n\u0000¨\u0006\u0010"}, d2 = {"Lcom/shilapi/xcertplay/network/HotspotJoinCapability;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "read", "Lcom/shilapi/xcertplay/network/HotspotJoinCapability$Snapshot;", "wifi", "registration", "Lcom/shilapi/xcertplay/network/HotspotJoinCapability$Registration;", "timeoutMillis", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "read$shared", "DESCRIPTOR", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Snapshot", "Registration", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class HotspotJoinCapability {
     private static final java.lang.String DESCRIPTOR = "android.net.wifi.ISoftApCallback";
     public static final com.shilapi.xcertplay.network.HotspotJoinCapability INSTANCE = new com.shilapi.xcertplay.network.HotspotJoinCapability();
 
-    /* JADX INFO: compiled from: HotspotJoinCapability.kt */
     @kotlin.Metadata(d1 = {"\u0000\u0018\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\b`\u0018\u00002\u00020\u0001J\u0010\u0010\u0002\u001a\u00020\u00032\u0006\u0010\u0004\u001a\u00020\u0005H&J\u0010\u0010\u0006\u001a\u00020\u00032\u0006\u0010\u0004\u001a\u00020\u0005H&¨\u0006\u0007À\u0006\u0003"}, d2 = {"Lcom/shilapi/xcertplay/network/HotspotJoinCapability$Registration;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "register", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "callback", "Landroid/os/IInterface;", "unregister", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public interface Registration {
         void register(android.os.IInterface callback);
@@ -14,7 +12,6 @@ public final class HotspotJoinCapability {
         void unregister(android.os.IInterface callback);
     }
 
-    /* JADX INFO: compiled from: HotspotJoinCapability.kt */
     @kotlin.Metadata(d1 = {"\u0000\u001c\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\"\n\u0002\u0010\b\n\u0002\b\u0005\u0018\u00002\u00020\u0001B\u001d\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\f\u0010\u0004\u001a\b\u0012\u0004\u0012\u00020\u00060\u0005¢\u0006\u0004\b\u0007\u0010\bJ\u000e\u0010\t\u001a\u00020\u00032\u0006\u0010\n\u001a\u00020\u0006R\u000e\u0010\u0002\u001a\u00020\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\u0004\u001a\b\u0012\u0004\u0012\u00020\u00060\u0005X\u0082\u0004¢\u0006\u0002\n\u0000¨\u0006\u000b"}, d2 = {"Lcom/shilapi/xcertplay/network/HotspotJoinCapability$Snapshot;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "fiveGhz", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "channels", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(ZLjava/util/Set;)V", "allows", "channel", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final class Snapshot {
         private final java.util.Set<java.lang.Integer> channels;
@@ -77,8 +74,6 @@ public final class HotspotJoinCapability {
         return hotspotJoinCapability.read$shared(registration, j);
     }
 
-    /* JADX WARN: Not initialized variable reg: 6, insn: 0x010a: MOVE (r15 I:??[OBJECT, ARRAY]) = (r6 I:??[OBJECT, ARRAY]), block:B:46:0x0109 */
-    /* JADX WARN: Type inference failed for: r5v8, types: [com.shilapi.xcertplay.network.HotspotJoinCapability$read$binder$1] */
     public final com.shilapi.xcertplay.network.HotspotJoinCapability.Snapshot read$shared(com.shilapi.xcertplay.network.HotspotJoinCapability.Registration registration, long timeoutMillis) throws java.lang.Throwable {
         java.lang.Throwable th;
         android.os.IInterface iInterface;
@@ -234,9 +229,6 @@ public final class HotspotJoinCapability {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX WARN: Can't fix incorrect switch cases order, some code will duplicate */
-    /* JADX WARN: Failed to restore switch over string. Please report as a decompilation issue */
     public static final java.lang.Object read$lambda$1(com.shilapi.xcertplay.network.HotspotJoinCapability$read$binder$1 hotspotJoinCapability$read$binder$1, java.lang.Object obj, java.lang.reflect.Method method, java.lang.Object[] objArr) {
         java.lang.String name = method.getName();
         if (name != null) {

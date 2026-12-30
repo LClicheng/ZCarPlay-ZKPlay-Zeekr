@@ -65,11 +65,9 @@ import kotlin.text.CharsKt;
 import kotlin.text.Regex;
 import kotlin.text.StringsKt;
 
-/* JADX INFO: compiled from: ZeekrMediaCenterAdapter.kt */
 @Metadata(d1 = {"\u0000å\u0001\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\u0010\u0002\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0002\b\u0007\n\u0002\u0018\u0002\n\u0002\b\u0006\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\t\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u000b\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0006\n\u0002\u0018\u0002\n\u0000\n\u0002\b\u0003\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\t\n\u0002\b2\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\u0003\n\u0002\b\u0007*\u0003VYf\b\u0000\u0018\u0000 §\u00012\u00060\u0001j\u0002`\u0002:\b¤\u0001¥\u0001¦\u0001§\u0001BK\u0012\u0006\u0010\u0003\u001a\u00020\u0004\u0012\b\b\u0002\u0010\u0005\u001a\u00020\u0006\u0012\b\b\u0002\u0010\u0007\u001a\u00020\b\u0012\b\b\u0002\u0010\t\u001a\u00020\n\u0012\b\b\u0002\u0010\u000b\u001a\u00020\u0006\u0012\u0012\u0010\f\u001a\u000e\u0012\u0004\u0012\u00020\b\u0012\u0004\u0012\u00020\u000e0\r¢\u0006\u0004\b\u000f\u0010\u0010J\u0006\u0010i\u001a\u00020\u000eJ\b\u0010j\u001a\u00020\u000eH\u0002J.\u0010n\u001a\u00020\u001d2\u0006\u0010o\u001a\u00020\b2\u0006\u0010p\u001a\u00020'2\n\b\u0002\u0010q\u001a\u0004\u0018\u00010!2\b\b\u0002\u0010r\u001a\u00020\bH\u0002J\u0010\u0010s\u001a\u00020\u000e2\u0006\u0010t\u001a\u00020!H\u0002J\u0018\u0010u\u001a\u00020\u000e2\u0006\u0010v\u001a\u00020!2\u0006\u0010w\u001a\u00020'H\u0002J\u0018\u0010x\u001a\u00020\u000e2\u0006\u0010y\u001a\u00020!2\u0006\u0010v\u001a\u00020!H\u0002J\b\u0010z\u001a\u00020\u000eH\u0002JH\u0010{\u001a\u00020\u000e2\u0006\u0010|\u001a\u00020'2\u0006\u0010}\u001a\u00020'2\u0006\u0010~\u001a\u00020'2\b\u0010\u007f\u001a\u0004\u0018\u00010H2\u000b\b\u0002\u0010\u0080\u0001\u001a\u0004\u0018\u00010'2\u000b\b\u0002\u0010\u0081\u0001\u001a\u0004\u0018\u000108¢\u0006\u0003\u0010\u0082\u0001J\u0010\u0010\u0083\u0001\u001a\u00020\u000e2\u0007\u0010\u0084\u0001\u001a\u00020\u001dJ%\u0010\u0085\u0001\u001a\u0004\u0018\u0001082\t\u0010\u0080\u0001\u001a\u0004\u0018\u00010'2\u0007\u0010\u0081\u0001\u001a\u000208H\u0002¢\u0006\u0003\u0010\u0086\u0001J&\u0010\u0087\u0001\u001a\u00020\u000e2\u0007\u0010\u0088\u0001\u001a\u00020'2\u0007\u0010\u0089\u0001\u001a\u00020'2\u000b\b\u0002\u0010\u0080\u0001\u001a\u0004\u0018\u00010'J\u0007\u0010\u008a\u0001\u001a\u00020\u000eJ+\u0010\u008d\u0001\u001a\u00020\u000e2\u0007\u0010\u008e\u0001\u001a\u00020'2\u0019\b\u0002\u0010\u008f\u0001\u001a\u0012\u0012\u0006\u0012\u0004\u0018\u00010'\u0012\u0004\u0012\u00020\u000e\u0018\u00010\rJ\t\u0010\u0090\u0001\u001a\u00020\u000eH\u0002J\u0012\u0010\u0091\u0001\u001a\u00020M2\u0007\u0010\u0092\u0001\u001a\u00020HH\u0002J\u001b\u0010\u0093\u0001\u001a\u00020\u000e2\u0007\u0010\u0094\u0001\u001a\u00020\b2\u0007\u0010\u0095\u0001\u001a\u00020\bH\u0002J\t\u0010\u0096\u0001\u001a\u00020\u000eH\u0002J\u0013\u0010\u0097\u0001\u001a\f \u0012*\u0005\u0018\u00010\u0098\u00010\u0098\u0001H\u0002J(\u0010\u0099\u0001\u001a\u00020\u000e2\u0007\u0010\u0094\u0001\u001a\u00020\b2\u0014\u0010\u009a\u0001\u001a\u000f\u0012\u0005\u0012\u00030\u009b\u0001\u0012\u0004\u0012\u00020\u000e0\rH\u0002J\u0019\u0010\u009c\u0001\u001a\u00020\u000e2\u000e\u0010\u009d\u0001\u001a\t\u0012\u0004\u0012\u00020\u000e0\u009e\u0001H\u0002J\"\u0010\u009f\u0001\u001a\u00020\u000e2\t\b\u0002\u0010\u008e\u0001\u001a\u00020'2\f\b\u0002\u0010 \u0001\u001a\u0005\u0018\u00010¡\u0001H\u0002J\t\u0010¢\u0001\u001a\u00020\u000eH\u0002J\t\u0010£\u0001\u001a\u00020\u000eH\u0016R\u000e\u0010\u0005\u001a\u00020\u0006X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0007\u001a\u00020\bX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\t\u001a\u00020\nX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u000b\u001a\u00020\u0006X\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010\f\u001a\u000e\u0012\u0004\u0012\u00020\b\u0012\u0004\u0012\u00020\u000e0\rX\u0082\u0004¢\u0006\u0002\n\u0000R\u0016\u0010\u0011\u001a\n \u0012*\u0004\u0018\u00010\u00040\u0004X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0013\u001a\u00020\u0014X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0015\u001a\u00020\u0016X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0017\u001a\u00020\u0016X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0018\u001a\u00020\u0016X\u0082\u0004¢\u0006\u0002\n\u0000R\u0016\u0010\u0019\u001a\n\u0012\u0006\u0012\u0004\u0018\u00010\u001b0\u001aX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u001c\u001a\u00020\u001dX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u001e\u001a\u00020\u001fX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010 \u001a\u0004\u0018\u00010!X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\"\u001a\u0004\u0018\u00010#X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010$\u001a\u0004\u0018\u00010#X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010%\u001a\u0004\u0018\u00010\u001fX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010&\u001a\u0004\u0018\u00010'X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010(\u001a\u0004\u0018\u00010!X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010)\u001a\u0004\u0018\u00010!X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010*\u001a\u0004\u0018\u00010!X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010+\u001a\u0004\u0018\u00010!X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010,\u001a\u0004\u0018\u00010!X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010-\u001a\u00020\u0016X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010.\u001a\u00020/X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u00100\u001a\u00020'X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00101\u001a\u00020\u001dX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00102\u001a\u00020\u001dX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00103\u001a\u00020\u001dX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00104\u001a\u00020\u001dX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00105\u001a\u000206X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u00107\u001a\u000208X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u00109\u001a\u0004\u0018\u00010'X\u0082\u000e¢\u0006\u0002\n\u0000R\u001c\u0010:\u001a\u0010\u0012\f\u0012\n \u0012*\u0004\u0018\u00010;0;0\u001aX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010<\u001a\u00020\u0016X\u0082\u0004¢\u0006\u0002\n\u0000R\u001d\u0010=\u001a\u0004\u0018\u00010'8BX\u0082\u0084\u0002¢\u0006\f\n\u0004\b@\u0010A\u001a\u0004\b>\u0010?R\u000e\u0010B\u001a\u00020\u0016X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010C\u001a\u00020\u0016X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010D\u001a\u0004\u0018\u00010'X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010E\u001a\u000208X\u0082\u000e¢\u0006\u0002\n\u0000R\u0016\u0010F\u001a\n\u0012\u0004\u0012\u00020H\u0018\u00010GX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010I\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010J\u001a\u0004\u0018\u00010KX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010L\u001a\u0004\u0018\u00010MX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010N\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u001b\u0010O\u001a\u00020K8BX\u0082\u0084\u0002¢\u0006\f\n\u0004\bR\u0010A\u001a\u0004\bP\u0010QR\u000e\u0010S\u001a\u00020TX\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010U\u001a\u00020VX\u0082\u0004¢\u0006\u0004\n\u0002\u0010WR\u0010\u0010X\u001a\u00020YX\u0082\u0004¢\u0006\u0004\n\u0002\u0010ZR\u000e\u0010[\u001a\u00020\\X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010]\u001a\u00020\\X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010^\u001a\u00020\\X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010_\u001a\u00020\u0016X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010`\u001a\u00020\u001dX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010a\u001a\u00020\u001dX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010b\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010c\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010d\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010e\u001a\u00020fX\u0082\u0004¢\u0006\u0004\n\u0002\u0010gR\u000e\u0010h\u001a\u00020/X\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010k\u001a\u00020\\X\u0080\u0004¢\u0006\b\n\u0000\u001a\u0004\bl\u0010mR\u0014\u0010\u008b\u0001\u001a\u00020\u001d8F¢\u0006\b\u001a\u0006\b\u008b\u0001\u0010\u008c\u0001¨\u0006¨\u0001"}, d2 = {"Lcom/shilapi/xcertplay/ZeekrMediaCenterAdapter;", "Ljava/lang/AutoCloseable;", "Lkotlin/AutoCloseable;", "context", "Landroid/content/Context;", "executor", "Ljava/util/concurrent/Executor;", "sourceType", "", "positionClock", "Lcom/shilapi/xcertplay/PlaybackPositionClock;", "partExecutor", "command", "Lkotlin/Function1;", "", "<init>", "(Landroid/content/Context;Ljava/util/concurrent/Executor;ILcom/shilapi/xcertplay/PlaybackPositionClock;Ljava/util/concurrent/Executor;Lkotlin/jvm/functions/Function1;)V", "app", "kotlin.jvm.PlatformType", "main", "Landroid/os/Handler;", "disabled", "Ljava/util/concurrent/atomic/AtomicBoolean;", "closed", "queued", "pending", "Ljava/util/concurrent/atomic/AtomicReference;", "Lcom/shilapi/xcertplay/ZeekrMediaCenterAdapter$Cover;", "playing", "", "track", "Lcom/shilapi/xcertplay/ZeekrMediaCenterProtocol$Track;", "info", "Landroid/os/IBinder;", "playbackInfo", "Lcom/shilapi/xcertplay/ZeekrMediaCenterAdapter$PlaybackInfo;", "publishedTrack", "publishedSnapshot", "publishedUuid", "", "api", "token", "supportBinder", "mediaPart", "widget", "publicationCheckQueued", "publicationCheck", "Ljava/lang/Runnable;", "phase", "bound", "registrationRequested", "clientConfigured", "wheelReceiverRegistered", "playRevision", "Ljava/util/concurrent/atomic/AtomicLong;", "requestedPlayRevision", "", "lastOwnerState", "lyrics", "Lcom/shilapi/xcertplay/ZeekrMediaCenterAdapter$Lyrics;", "lyricPending", "appIcon", "getAppIcon", "()Ljava/lang/String;", "appIcon$delegate", "Lkotlin/Lazy;", "pngRead", "drawableRead", "currentMediaId", "coverVersion", "coverBitmap", "Ljava/lang/ref/WeakReference;", "Landroid/graphics/Bitmap;", "coverGeneration", "coverFile", "Ljava/io/File;", "coverUri", "Landroid/net/Uri;", "infoPublishes", "directory", "getDirectory", "()Ljava/io/File;", "directory$delegate", "death", "Landroid/os/IBinder$DeathRecipient;", "wheelReceiver", "com/shilapi/xcertplay/ZeekrMediaCenterAdapter$wheelReceiver$1", "Lcom/shilapi/xcertplay/ZeekrMediaCenterAdapter$wheelReceiver$1;", "connection", "com/shilapi/xcertplay/ZeekrMediaCenterAdapter$connection$1", "Lcom/shilapi/xcertplay/ZeekrMediaCenterAdapter$connection$1;", "apiCallback", "Lcom/shilapi/xcertplay/SafeZeekrBinder;", "partCallback", "widgetCallback", "progressQueued", "progressRefused", "widgetProgressRefused", "widgetProgressPushes", "progressPushes", "ticks", "progressTick", "com/shilapi/xcertplay/ZeekrMediaCenterAdapter$progressTick$1", "Lcom/shilapi/xcertplay/ZeekrMediaCenterAdapter$progressTick$1;", "postPublishProgress", "scheduleProgress", "pushProgress", "client", "getClient$common", "()Lcom/shilapi/xcertplay/SafeZeekrBinder;", "enqueueControl", "index", "source", "completion", "transaction", "registerClient", "service", "configureClient", "current", "path", "registerMediaPart", "support", "schedulePublicationCheck", "updateTrack", "title", "artist", "album", "artwork", "mediaId", "durationMillis", "(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Landroid/graphics/Bitmap;Ljava/lang/String;Ljava/lang/Long;)V", "setPlayingState", "isPlaying", "positionMillis", "(Ljava/lang/String;J)Ljava/lang/Long;", "updateLyric", "line", "lrc", "refresh", "isAvailable", "()Z", "recordFocusOwner", "reason", "result", "scheduleUpdate", "prepareCover", "original", "recordIconRead", "code", "uid", "publish", "launchIntent", "Landroid/app/PendingIntent;", "transact", "write", "Landroid/os/Parcel;", "submit", "action", "Lkotlin/Function0;", "fail", "error", "", "cleanup", "close", "Cover", "Lyrics", "PlaybackInfo", "Companion", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class ZeekrMediaCenterAdapter implements AutoCloseable {
 
-    /* JADX INFO: renamed from: Companion, reason: from kotlin metadata */
     public static final Companion INSTANCE = new Companion(null);
     private static final int MAX_LYRICS_CHARS = 32768;
     private static final int MAX_LYRIC_LINE_CHARS = 512;
@@ -83,7 +81,6 @@ public final class ZeekrMediaCenterAdapter implements AutoCloseable {
     private final SafeZeekrBinder apiCallback;
     private final Context app;
 
-    /* JADX INFO: renamed from: appIcon$delegate, reason: from kotlin metadata */
     private final Lazy appIcon;
     private boolean bound;
     private final SafeZeekrBinder client;
@@ -99,7 +96,6 @@ public final class ZeekrMediaCenterAdapter implements AutoCloseable {
     private String currentMediaId;
     private final IBinder.DeathRecipient death;
 
-    /* JADX INFO: renamed from: directory$delegate, reason: from kotlin metadata */
     private final Lazy directory;
     private final AtomicBoolean disabled;
     private final AtomicBoolean drawableRead;
@@ -145,8 +141,6 @@ public final class ZeekrMediaCenterAdapter implements AutoCloseable {
     private int widgetProgressPushes;
     private boolean widgetProgressRefused;
 
-    /* JADX WARN: Multi-variable type inference failed */
-    /* JADX WARN: Type inference failed for: r1v26, types: [com.shilapi.xcertplay.ZeekrMediaCenterAdapter$progressTick$1] */
     public ZeekrMediaCenterAdapter(Context context, Executor executor, int i, PlaybackPositionClock playbackPositionClock, Executor executor2, Function1<? super Integer, Unit> function1) {
         Intrinsics.checkNotNullParameter(context, "context");
         Intrinsics.checkNotNullParameter(executor, "executor");
@@ -252,7 +246,6 @@ public final class ZeekrMediaCenterAdapter implements AutoCloseable {
         this(context, (i2 & 2) != 0 ? worker : threadPoolExecutor, (i2 & 4) != 0 ? AirPlayPersistence.INSTANCE.loadZeekrMediaSource(context) : i, (i2 & 8) != 0 ? new PlaybackPositionClock((Function0) null, 1, (DefaultConstructorMarker) null) : playbackPositionClock, (i2 & 16) != 0 ? mediaPartWorker : threadPoolExecutor2, function1);
     }
 
-    /* JADX INFO: compiled from: ZeekrMediaCenterAdapter.kt */
     @Metadata(d1 = {"\u00002\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\u000e\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\t\n\u0002\b\u0013\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0010\b\n\u0002\b\u0002\b\u0082\b\u0018\u00002\u00020\u0001B;\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0003\u0012\u0006\u0010\u0005\u001a\u00020\u0003\u0012\b\u0010\u0006\u001a\u0004\u0018\u00010\u0007\u0012\b\u0010\b\u001a\u0004\u0018\u00010\u0003\u0012\u0006\u0010\t\u001a\u00020\n¢\u0006\u0004\b\u000b\u0010\fJ\t\u0010\u0016\u001a\u00020\u0003HÆ\u0003J\t\u0010\u0017\u001a\u00020\u0003HÆ\u0003J\t\u0010\u0018\u001a\u00020\u0003HÆ\u0003J\u000b\u0010\u0019\u001a\u0004\u0018\u00010\u0007HÆ\u0003J\u000b\u0010\u001a\u001a\u0004\u0018\u00010\u0003HÆ\u0003J\t\u0010\u001b\u001a\u00020\nHÆ\u0003JI\u0010\u001c\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u00032\b\b\u0002\u0010\u0005\u001a\u00020\u00032\n\b\u0002\u0010\u0006\u001a\u0004\u0018\u00010\u00072\n\b\u0002\u0010\b\u001a\u0004\u0018\u00010\u00032\b\b\u0002\u0010\t\u001a\u00020\nHÆ\u0001J\u0013\u0010\u001d\u001a\u00020\u001e2\b\u0010\u001f\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010 \u001a\u00020!HÖ\u0001J\t\u0010\"\u001a\u00020\u0003HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\r\u0010\u000eR\u0011\u0010\u0004\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u000f\u0010\u000eR\u0011\u0010\u0005\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0010\u0010\u000eR\u0013\u0010\u0006\u001a\u0004\u0018\u00010\u0007¢\u0006\b\n\u0000\u001a\u0004\b\u0011\u0010\u0012R\u0013\u0010\b\u001a\u0004\u0018\u00010\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0013\u0010\u000eR\u0011\u0010\t\u001a\u00020\n¢\u0006\b\n\u0000\u001a\u0004\b\u0014\u0010\u0015¨\u0006#"}, d2 = {"Lcom/shilapi/xcertplay/ZeekrMediaCenterAdapter$Cover;", "", "title", "", "artist", "album", "bitmap", "Landroid/graphics/Bitmap;", "mediaId", "durationMillis", "", "<init>", "(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Landroid/graphics/Bitmap;Ljava/lang/String;J)V", "getTitle", "()Ljava/lang/String;", "getArtist", "getAlbum", "getBitmap", "()Landroid/graphics/Bitmap;", "getMediaId", "getDurationMillis", "()J", "component1", "component2", "component3", "component4", "component5", "component6", "copy", "equals", "", "other", "hashCode", "", "toString", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static final /* data */ class Cover {
         private final String album;
@@ -287,32 +280,26 @@ public final class ZeekrMediaCenterAdapter implements AutoCloseable {
             return cover.copy(str, str2, str6, bitmap, str5, j2);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final String getTitle() {
             return this.title;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final String getArtist() {
             return this.artist;
         }
 
-        /* JADX INFO: renamed from: component3, reason: from getter */
         public final String getAlbum() {
             return this.album;
         }
 
-        /* JADX INFO: renamed from: component4, reason: from getter */
         public final Bitmap getBitmap() {
             return this.bitmap;
         }
 
-        /* JADX INFO: renamed from: component5, reason: from getter */
         public final String getMediaId() {
             return this.mediaId;
         }
 
-        /* JADX INFO: renamed from: component6, reason: from getter */
         public final long getDurationMillis() {
             return this.durationMillis;
         }
@@ -384,7 +371,6 @@ public final class ZeekrMediaCenterAdapter implements AutoCloseable {
         }
     }
 
-    /* JADX INFO: compiled from: ZeekrMediaCenterAdapter.kt */
     @Metadata(d1 = {"\u0000\"\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\u000e\n\u0002\b\r\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0010\b\n\u0002\b\u0002\b\u0082\b\u0018\u00002\u00020\u0001B'\u0012\n\b\u0002\u0010\u0002\u001a\u0004\u0018\u00010\u0003\u0012\b\b\u0002\u0010\u0004\u001a\u00020\u0003\u0012\b\b\u0002\u0010\u0005\u001a\u00020\u0003¢\u0006\u0004\b\u0006\u0010\u0007J\u000b\u0010\f\u001a\u0004\u0018\u00010\u0003HÆ\u0003J\t\u0010\r\u001a\u00020\u0003HÆ\u0003J\t\u0010\u000e\u001a\u00020\u0003HÆ\u0003J)\u0010\u000f\u001a\u00020\u00002\n\b\u0002\u0010\u0002\u001a\u0004\u0018\u00010\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u00032\b\b\u0002\u0010\u0005\u001a\u00020\u0003HÆ\u0001J\u0013\u0010\u0010\u001a\u00020\u00112\b\u0010\u0012\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010\u0013\u001a\u00020\u0014HÖ\u0001J\t\u0010\u0015\u001a\u00020\u0003HÖ\u0001R\u0013\u0010\u0002\u001a\u0004\u0018\u00010\u0003¢\u0006\b\n\u0000\u001a\u0004\b\b\u0010\tR\u0011\u0010\u0004\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\n\u0010\tR\u0011\u0010\u0005\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u000b\u0010\t¨\u0006\u0016"}, d2 = {"Lcom/shilapi/xcertplay/ZeekrMediaCenterAdapter$Lyrics;", "", "mediaId", "", "text", "line", "<init>", "(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V", "getMediaId", "()Ljava/lang/String;", "getText", "getLine", "component1", "component2", "component3", "copy", "equals", "", "other", "hashCode", "", "toString", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static final /* data */ class Lyrics {
         private final String line;
@@ -408,17 +394,14 @@ public final class ZeekrMediaCenterAdapter implements AutoCloseable {
             return lyrics.copy(str, str2, str3);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final String getMediaId() {
             return this.mediaId;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final String getText() {
             return this.text;
         }
 
-        /* JADX INFO: renamed from: component3, reason: from getter */
         public final String getLine() {
             return this.line;
         }
@@ -474,8 +457,6 @@ public final class ZeekrMediaCenterAdapter implements AutoCloseable {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX INFO: compiled from: ZeekrMediaCenterAdapter.kt */
     @Metadata(d1 = {"\u0000 \n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0002\b\u000b\n\u0002\u0018\u0002\n\u0002\b\u0005\b\u0002\u0018\u00002\u00020\u0001B!\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\b\u0010\u0004\u001a\u0004\u0018\u00010\u0005\u0012\u0006\u0010\u0006\u001a\u00020\u0005¢\u0006\u0004\b\u0007\u0010\bR\u001a\u0010\u0002\u001a\u00020\u0003X\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b\t\u0010\n\"\u0004\b\u000b\u0010\fR\u0013\u0010\u0004\u001a\u0004\u0018\u00010\u0005¢\u0006\b\n\u0000\u001a\u0004\b\r\u0010\u000eR\u0011\u0010\u0006\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\u000f\u0010\u000eR\u001a\u0010\u0010\u001a\u00020\u0011X\u0086.¢\u0006\u000e\n\u0000\u001a\u0004\b\u0012\u0010\u0013\"\u0004\b\u0014\u0010\u0015¨\u0006\u0016"}, d2 = {"Lcom/shilapi/xcertplay/ZeekrMediaCenterAdapter$PlaybackInfo;", "", "track", "Lcom/shilapi/xcertplay/ZeekrMediaCenterProtocol$Track;", "mediaId", "", "uuid", "<init>", "(Lcom/shilapi/xcertplay/ZeekrMediaCenterProtocol$Track;Ljava/lang/String;Ljava/lang/String;)V", "getTrack", "()Lcom/shilapi/xcertplay/ZeekrMediaCenterProtocol$Track;", "setTrack", "(Lcom/shilapi/xcertplay/ZeekrMediaCenterProtocol$Track;)V", "getMediaId", "()Ljava/lang/String;", "getUuid", "binder", "Landroid/os/IBinder;", "getBinder", "()Landroid/os/IBinder;", "setBinder", "(Landroid/os/IBinder;)V", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     static final class PlaybackInfo {
         public IBinder binder;
@@ -523,7 +504,6 @@ public final class ZeekrMediaCenterAdapter implements AutoCloseable {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void publicationCheck$lambda$4(final ZeekrMediaCenterAdapter zeekrMediaCenterAdapter) {
         zeekrMediaCenterAdapter.publicationCheckQueued.set(false);
         zeekrMediaCenterAdapter.submit(new Function0() { // from class: com.shilapi.xcertplay.ZeekrMediaCenterAdapter$$ExternalSyntheticLambda25
@@ -533,7 +513,6 @@ public final class ZeekrMediaCenterAdapter implements AutoCloseable {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit publicationCheck$lambda$4$lambda$3(ZeekrMediaCenterAdapter zeekrMediaCenterAdapter) {
         Object obj;
         IBinder iBinder = zeekrMediaCenterAdapter.widget;
@@ -565,7 +544,6 @@ public final class ZeekrMediaCenterAdapter implements AutoCloseable {
         return (String) this.appIcon.getValue();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final String appIcon_delegate$lambda$8(ZeekrMediaCenterAdapter zeekrMediaCenterAdapter) {
         Object obj;
         try {
@@ -596,7 +574,6 @@ public final class ZeekrMediaCenterAdapter implements AutoCloseable {
         return (String) (Result.isFailure-impl(obj) ? null : obj);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final File directory_delegate$lambda$9(ZeekrMediaCenterAdapter zeekrMediaCenterAdapter) {
         return new File(zeekrMediaCenterAdapter.app.getFilesDir(), "zeekr-media-artwork");
     }
@@ -605,7 +582,6 @@ public final class ZeekrMediaCenterAdapter implements AutoCloseable {
         return (File) this.directory.getValue();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean apiCallback$lambda$12(final ZeekrMediaCenterAdapter zeekrMediaCenterAdapter, int i, Parcel parcel, Parcel parcel2) {
         Intrinsics.checkNotNullParameter(parcel, "data");
         Intrinsics.checkNotNullParameter(parcel2, "reply");
@@ -629,13 +605,11 @@ public final class ZeekrMediaCenterAdapter implements AutoCloseable {
         return true;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit apiCallback$lambda$12$lambda$11(ZeekrMediaCenterAdapter zeekrMediaCenterAdapter, IBinder iBinder) throws ZeekrServiceRejected {
         zeekrMediaCenterAdapter.fpEnrollPeer(iBinder);
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean partCallback$lambda$14(final ZeekrMediaCenterAdapter zeekrMediaCenterAdapter, int i, Parcel parcel, Parcel parcel2) {
         Intrinsics.checkNotNullParameter(parcel, "data");
         Intrinsics.checkNotNullParameter(parcel2, "reply");
@@ -654,7 +628,6 @@ public final class ZeekrMediaCenterAdapter implements AutoCloseable {
         return true;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit partCallback$lambda$14$lambda$13(ZeekrMediaCenterAdapter zeekrMediaCenterAdapter, IBinder iBinder) {
         zeekrMediaCenterAdapter.phase = "desktop-startup";
         IBinder iBinder2 = zeekrMediaCenterAdapter.token;
@@ -670,7 +643,6 @@ public final class ZeekrMediaCenterAdapter implements AutoCloseable {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean widgetCallback$lambda$16(final ZeekrMediaCenterAdapter zeekrMediaCenterAdapter, int i, Parcel parcel, Parcel parcel2) {
         Intrinsics.checkNotNullParameter(parcel, "data");
         Intrinsics.checkNotNullParameter(parcel2, "reply");
@@ -689,14 +661,12 @@ public final class ZeekrMediaCenterAdapter implements AutoCloseable {
         return true;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit widgetCallback$lambda$16$lambda$15(ZeekrMediaCenterAdapter zeekrMediaCenterAdapter, IBinder iBinder) {
         zeekrMediaCenterAdapter.widget = iBinder;
         zeekrMediaCenterAdapter.fpQueuePublicationAudit();
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void postPublishProgress$lambda$17(ZeekrMediaCenterAdapter zeekrMediaCenterAdapter) {
         if (zeekrMediaCenterAdapter.disabled.get() || zeekrMediaCenterAdapter.closed.get()) {
             return;
@@ -715,7 +685,6 @@ public final class ZeekrMediaCenterAdapter implements AutoCloseable {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit scheduleProgress$lambda$18(ZeekrMediaCenterAdapter zeekrMediaCenterAdapter) {
         try {
             zeekrMediaCenterAdapter.fpOfferProgress();
@@ -795,12 +764,10 @@ public final class ZeekrMediaCenterAdapter implements AutoCloseable {
         }
     }
 
-    /* JADX INFO: renamed from: getClient$common, reason: from getter */
     public final SafeZeekrBinder getClient() {
         return this.client;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean client$lambda$28(ZeekrMediaCenterAdapter zeekrMediaCenterAdapter, int i, Parcel parcel, Parcel parcel2) {
         String str;
         Long lPositionMillis;
@@ -926,7 +893,6 @@ public final class ZeekrMediaCenterAdapter implements AutoCloseable {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void enqueueControl$lambda$34(final ZeekrMediaCenterAdapter zeekrMediaCenterAdapter, final IBinder iBinder, int i, final int i2) {
         Object obj;
         final boolean z = false;
@@ -959,7 +925,6 @@ public final class ZeekrMediaCenterAdapter implements AutoCloseable {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit enqueueControl$lambda$34$lambda$33(ZeekrMediaCenterAdapter zeekrMediaCenterAdapter, IBinder iBinder, int i, boolean z) {
         Object obj;
         try {
@@ -977,7 +942,6 @@ public final class ZeekrMediaCenterAdapter implements AutoCloseable {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit _init_$lambda$39(ZeekrMediaCenterAdapter zeekrMediaCenterAdapter) {
         Object obj;
         Object obj2;
@@ -1023,7 +987,6 @@ public final class ZeekrMediaCenterAdapter implements AutoCloseable {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void _init_$lambda$40(ZeekrMediaCenterAdapter zeekrMediaCenterAdapter) {
         if (zeekrMediaCenterAdapter.closed.get() || zeekrMediaCenterAdapter.token != null) {
             return;
@@ -1031,7 +994,6 @@ public final class ZeekrMediaCenterAdapter implements AutoCloseable {
         fail$default(zeekrMediaCenterAdapter, "init-timeout", null, 2, null);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void fpEnrollPeer(final IBinder iBinder) throws ZeekrServiceRejected {
         if (this.token != null || this.registrationRequested) {
             return;
@@ -1072,7 +1034,6 @@ public final class ZeekrMediaCenterAdapter implements AutoCloseable {
         MediaIntegrationDiagnostics.record$default(MediaIntegrationDiagnostics.INSTANCE, "zeekr", "registration-requested path=sdk-new", (Throwable) null, 4, (Object) null);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean registerClient$lambda$48(final ZeekrMediaCenterAdapter zeekrMediaCenterAdapter, final IBinder iBinder, int i, Parcel parcel, Parcel parcel2) {
         Object obj;
         Intrinsics.checkNotNullParameter(parcel, "data");
@@ -1110,7 +1071,6 @@ public final class ZeekrMediaCenterAdapter implements AutoCloseable {
         return true;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void registerClient$lambda$48$lambda$46$lambda$45(ZeekrMediaCenterAdapter zeekrMediaCenterAdapter, IBinder iBinder, final IBinder iBinder2) {
         try {
             Result.Companion companion = Result.Companion;
@@ -1129,26 +1089,22 @@ public final class ZeekrMediaCenterAdapter implements AutoCloseable {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit registerClient$lambda$48$lambda$46$lambda$45$lambda$44$lambda$42(IBinder iBinder, Parcel parcel) {
         Intrinsics.checkNotNullParameter(parcel, "it");
         parcel.writeStrongBinder(iBinder);
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final int registerClient$lambda$48$lambda$46$lambda$45$lambda$44$lambda$43(Parcel parcel) {
         Intrinsics.checkNotNullParameter(parcel, "it");
         return parcel.readInt();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit registerClient$lambda$48$lambda$47(ZeekrMediaCenterAdapter zeekrMediaCenterAdapter, IBinder iBinder) throws ZeekrServiceRejected {
         zeekrMediaCenterAdapter.fpConfigurePeer(iBinder, "sdk-new");
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean registerClient$lambda$49(SafeZeekrBinder safeZeekrBinder, ZeekrMediaCenterAdapter zeekrMediaCenterAdapter, int i, Parcel parcel, Parcel parcel2) {
         Intrinsics.checkNotNullParameter(parcel, "<unused var>");
         Intrinsics.checkNotNullParameter(parcel2, "reply");
@@ -1215,7 +1171,6 @@ public final class ZeekrMediaCenterAdapter implements AutoCloseable {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit configureClient$lambda$50(IBinder iBinder, ZeekrMediaCenterAdapter zeekrMediaCenterAdapter, Parcel parcel) {
         Intrinsics.checkNotNullParameter(parcel, "it");
         parcel.writeStrongBinder(iBinder);
@@ -1223,7 +1178,6 @@ public final class ZeekrMediaCenterAdapter implements AutoCloseable {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit configureClient$lambda$51(IBinder iBinder, Parcel parcel) {
         Intrinsics.checkNotNullParameter(parcel, "it");
         parcel.writeStrongBinder(iBinder);
@@ -1257,7 +1211,6 @@ public final class ZeekrMediaCenterAdapter implements AutoCloseable {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void registerMediaPart$lambda$60$lambda$59(ZeekrMediaCenterAdapter zeekrMediaCenterAdapter, IBinder iBinder, IBinder iBinder2, String str, IBinder iBinder3) {
         Object obj;
         if (zeekrMediaCenterAdapter.closed.get() || zeekrMediaCenterAdapter.disabled.get() || zeekrMediaCenterAdapter.token != iBinder) {
@@ -1367,7 +1320,6 @@ public final class ZeekrMediaCenterAdapter implements AutoCloseable {
         return (this.disabled.get() || this.closed.get()) ? false : true;
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
     public static /* synthetic */ void recordFocusOwner$default(ZeekrMediaCenterAdapter zeekrMediaCenterAdapter, String str, Function1 function1, int i, Object obj) {
         if ((i & 2) != 0) {
             function1 = null;
@@ -1401,7 +1353,6 @@ public final class ZeekrMediaCenterAdapter implements AutoCloseable {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit recordFocusOwner$lambda$70(ZeekrMediaCenterAdapter zeekrMediaCenterAdapter, Function1 function1, String str) {
         Object obj;
         String strTake;
@@ -1493,14 +1444,6 @@ public final class ZeekrMediaCenterAdapter implements AutoCloseable {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX WARN: Code duplicated, block: B:27:0x007b A[Catch: all -> 0x00fc, TryCatch #1 {all -> 0x00fc, blocks: (B:3:0x0003, B:5:0x0014, B:7:0x001a, B:19:0x0059, B:25:0x0075, B:27:0x007b, B:28:0x0084, B:31:0x008b, B:37:0x009a, B:33:0x008f, B:24:0x006b, B:9:0x0026, B:11:0x002a, B:13:0x0036, B:15:0x0046, B:38:0x00c0, B:21:0x005f), top: B:71:0x0003, inners: #0 }] */
-    /* JADX WARN: Code duplicated, block: B:30:0x008a  */
-    /* JADX WARN: Code duplicated, block: B:33:0x008f A[Catch: all -> 0x00fc, TryCatch #1 {all -> 0x00fc, blocks: (B:3:0x0003, B:5:0x0014, B:7:0x001a, B:19:0x0059, B:25:0x0075, B:27:0x007b, B:28:0x0084, B:31:0x008b, B:37:0x009a, B:33:0x008f, B:24:0x006b, B:9:0x0026, B:11:0x002a, B:13:0x0036, B:15:0x0046, B:38:0x00c0, B:21:0x005f), top: B:71:0x0003, inners: #0 }] */
-    /* JADX WARN: Code duplicated, block: B:35:0x0097 A[PHI: r0
-      0x0097: PHI (r0v37 android.net.Uri) = (r0v32 android.net.Uri), (r0v39 android.net.Uri) binds: [B:32:0x008d, B:34:0x0095] A[DONT_GENERATE, DONT_INLINE]] */
-    /* JADX WARN: Code duplicated, block: B:36:0x0099  */
-    /* JADX WARN: Code duplicated, block: B:69:0x005f A[EXC_TOP_SPLITTER, SYNTHETIC] */
     public static final Unit scheduleUpdate$lambda$76(ZeekrMediaCenterAdapter zeekrMediaCenterAdapter) {
         boolean z;
         boolean zAreEqual;
@@ -1673,7 +1616,6 @@ public final class ZeekrMediaCenterAdapter implements AutoCloseable {
                 }
             });
             if (fileArrListFiles != null && (listSortedWith = ArraysKt.sortedWith(fileArrListFiles, new Comparator() { // from class: com.shilapi.xcertplay.ZeekrMediaCenterAdapter$prepareCover$$inlined$sortedByDescending$1
-                /* JADX WARN: Multi-variable type inference failed */
                 @Override // java.util.Comparator
                 public final int compare(T t, T t2) {
                     return ComparisonsKt.compareValues(Long.valueOf(((File) t2).lastModified()), Long.valueOf(((File) t).lastModified()));
@@ -1700,14 +1642,12 @@ public final class ZeekrMediaCenterAdapter implements AutoCloseable {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final CharSequence prepareCover$lambda$80(byte b) {
         String str = String.format("%02x", Arrays.copyOf(new Object[]{Byte.valueOf(b)}, 1));
         Intrinsics.checkNotNullExpressionValue(str, "format(...)");
         return str;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean prepareCover$lambda$81(File file, File file2) {
         if (Intrinsics.areEqual(file2, file)) {
             return false;
@@ -1716,7 +1656,6 @@ public final class ZeekrMediaCenterAdapter implements AutoCloseable {
         return Intrinsics.areEqual(FilesKt.getExtension(file2), "jpg");
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void recordIconRead(int code, int uid) {
         if (this.closed.get() || this.disabled.get()) {
             return;
@@ -1737,14 +1676,6 @@ public final class ZeekrMediaCenterAdapter implements AutoCloseable {
         }
     }
 
-    /* JADX WARN: Code duplicated, block: B:119:0x027b  */
-    /* JADX WARN: Code duplicated, block: B:129:0x02c7  */
-    /* JADX WARN: Code duplicated, block: B:131:0x02d0  */
-    /* JADX WARN: Code duplicated, block: B:132:0x02d5  */
-    /* JADX WARN: Code duplicated, block: B:135:0x02e9  */
-    /* JADX WARN: Code duplicated, block: B:136:0x02eb  */
-    /* JADX WARN: Code duplicated, block: B:38:0x00b4  */
-    /* JADX WARN: Code duplicated, block: B:86:0x01fb  */
     private final void publish() {
         String str;
         Object obj;
@@ -1973,12 +1904,10 @@ public final class ZeekrMediaCenterAdapter implements AutoCloseable {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final long publish$lambda$92$lambda$89(PlaybackInfo playbackInfo) {
         return playbackInfo.getTrack().getDurationMillis();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final long publish$lambda$92$lambda$90(ZeekrMediaCenterAdapter zeekrMediaCenterAdapter, String str, PlaybackInfo playbackInfo) {
         Long lPositionMillis = zeekrMediaCenterAdapter.positionMillis(str, playbackInfo.getTrack().getDurationMillis());
         if (lPositionMillis != null) {
@@ -1987,14 +1916,12 @@ public final class ZeekrMediaCenterAdapter implements AutoCloseable {
         return 0L;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit publish$lambda$95(IBinder iBinder, Parcel parcel) {
         Intrinsics.checkNotNullParameter(parcel, "it");
         parcel.writeStrongBinder(iBinder);
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit publish$lambda$96(IBinder iBinder, ZeekrMediaCenterAdapter zeekrMediaCenterAdapter, Parcel parcel) {
         Intrinsics.checkNotNullParameter(parcel, "it");
         parcel.writeStrongBinder(iBinder);
@@ -2002,7 +1929,6 @@ public final class ZeekrMediaCenterAdapter implements AutoCloseable {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit publish$lambda$97(IBinder iBinder, PlaybackInfo playbackInfo, Parcel parcel) {
         Intrinsics.checkNotNullParameter(parcel, "it");
         parcel.writeStrongBinder(iBinder);
@@ -2033,7 +1959,6 @@ public final class ZeekrMediaCenterAdapter implements AutoCloseable {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit transact$lambda$98(int i, Parcel parcel) {
         Intrinsics.checkNotNullParameter(parcel, "it");
         if ((i == 6 || i == 7) && parcel.readInt() == 0) {
@@ -2042,7 +1967,6 @@ public final class ZeekrMediaCenterAdapter implements AutoCloseable {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void submit(final Function0<Unit> action) {
         if (this.disabled.get() || this.closed.get()) {
             return;
@@ -2059,7 +1983,6 @@ public final class ZeekrMediaCenterAdapter implements AutoCloseable {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void submit$lambda$100(final ZeekrMediaCenterAdapter zeekrMediaCenterAdapter, Function0 function0) {
         if (zeekrMediaCenterAdapter.disabled.get() || zeekrMediaCenterAdapter.closed.get()) {
             return;
@@ -2082,7 +2005,6 @@ public final class ZeekrMediaCenterAdapter implements AutoCloseable {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: package-private */
     public static /* synthetic */ void fail$default(ZeekrMediaCenterAdapter zeekrMediaCenterAdapter, String str, Throwable th, int i, Object obj) {
         if ((i & 1) != 0) {
             str = "disconnected";
@@ -2117,10 +2039,6 @@ public final class ZeekrMediaCenterAdapter implements AutoCloseable {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX WARN: Code duplicated, block: B:25:0x006c A[Catch: all -> 0x0076, TRY_LEAVE, TryCatch #2 {all -> 0x0076, blocks: (B:23:0x0068, B:25:0x006c), top: B:57:0x0068 }] */
-    /* JADX WARN: Code duplicated, block: B:31:0x007e A[Catch: all -> 0x00d7, TRY_LEAVE, TryCatch #3 {all -> 0x00d7, blocks: (B:29:0x007a, B:31:0x007e, B:49:0x00d4, B:46:0x00ca, B:48:0x00ce, B:3:0x0002, B:5:0x0006, B:11:0x0023, B:10:0x0019, B:13:0x0028, B:15:0x002c, B:7:0x000a), top: B:53:0x0002, inners: #0 }] */
-    /* JADX WARN: Code duplicated, block: B:64:0x0039 A[EXC_TOP_SPLITTER, SYNTHETIC] */
     public static final void cleanup$lambda$105(ZeekrMediaCenterAdapter zeekrMediaCenterAdapter) {
         Context context;
         ZeekrMediaCenterAdapter$connection$1 zeekrMediaCenterAdapter$connection$1;
@@ -2255,7 +2173,6 @@ public final class ZeekrMediaCenterAdapter implements AutoCloseable {
         zeekrMediaCenterAdapter.bound = false;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit cleanup$lambda$105$lambda$103(IBinder iBinder, Parcel parcel) {
         Intrinsics.checkNotNullParameter(parcel, "it");
         parcel.writeStrongBinder(iBinder);
@@ -2270,7 +2187,6 @@ public final class ZeekrMediaCenterAdapter implements AutoCloseable {
         }
     }
 
-    /* JADX INFO: compiled from: ZeekrMediaCenterAdapter.kt */
     @Metadata(d1 = {"\u00008\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\t\n\u0002\b\u0002\n\u0002\u0010\b\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\b\u0086\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0015\u0010\u0012\u001a\u00020\u00132\u0006\u0010\u0014\u001a\u00020\u0013H\u0000¢\u0006\u0002\b\u0015R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0007X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\tX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\n\u001a\u00020\tX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u000b\u001a\u00020\fX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\r\u001a\u00020\fX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u000e\u001a\u00020\u0007X\u0082\u0004¢\u0006\u0002\n\u0000R\u0016\u0010\u000f\u001a\n \u0011*\u0004\u0018\u00010\u00100\u0010X\u0082\u0004¢\u0006\u0002\n\u0000¨\u0006\u0016"}, d2 = {"Lcom/shilapi/xcertplay/ZeekrMediaCenterAdapter$Companion;", "", "<init>", "()V", "PACKAGE", "", "mediaPartWorker", "Ljava/util/concurrent/ThreadPoolExecutor;", "PROGRESS_MILLIS", "", "POST_PUBLISH_PROGRESS_DELAY_MILLIS", "MAX_LYRIC_LINE_CHARS", "", "MAX_LYRICS_CHARS", "worker", "watchdog", "Ljava/util/concurrent/ScheduledExecutorService;", "kotlin.jvm.PlatformType", "boundedArtwork", "Landroid/graphics/Bitmap;", "source", "boundedArtwork$common", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final class Companion {
         public /* synthetic */ Companion(DefaultConstructorMarker defaultConstructorMarker) {
@@ -2315,21 +2231,18 @@ public final class ZeekrMediaCenterAdapter implements AutoCloseable {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Thread mediaPartWorker$lambda$107(Runnable runnable) {
         Thread thread = new Thread(runnable, "zcplay-media-part");
         thread.setDaemon(true);
         return thread;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Thread worker$lambda$110(Runnable runnable) {
         Thread thread = new Thread(runnable, "diplay-zeekr-media");
         thread.setDaemon(true);
         return thread;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Thread watchdog$lambda$112(Runnable runnable) {
         Thread thread = new Thread(runnable, "diplay-zeekr-watchdog");
         thread.setDaemon(true);

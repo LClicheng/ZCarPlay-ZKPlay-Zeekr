@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.transport;
 
-/* JADX INFO: compiled from: IphoneUsbAdbGrant.kt */
 @kotlin.Metadata(d1 = {"\u0000b\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\b\n\u0002\b\u0002\n\u0002\u0010\u0002\n\u0000\n\u0002\u0010\u0011\n\u0002\u0010\u000e\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u0003\n\u0002\b\u0002\bÆ\u0002\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u001b\u0010\u0007\u001a\u00020\b2\f\u0010\t\u001a\b\u0012\u0004\u0012\u00020\u000b0\nH\u0007¢\u0006\u0002\u0010\fJ\u001b\u0010\r\u001a\u00020\u000e2\f\u0010\t\u001a\b\u0012\u0004\u0012\u00020\u000b0\nH\u0003¢\u0006\u0002\u0010\u000fJY\u0010\u0010\u001a\u00020\b2\n\u0010\u0011\u001a\u0006\u0012\u0002\b\u00030\u00122\u0006\u0010\u0013\u001a\u00020\u00012\u0006\u0010\u0014\u001a\u00020\u00152\u0006\u0010\u0016\u001a\u00020\u000b2\u0006\u0010\u0017\u001a\u00020\u00052\b\b\u0002\u0010\u0018\u001a\u00020\u00052\u0014\b\u0002\u0010\u0019\u001a\u000e\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u001b0\u001aH\u0000¢\u0006\u0002\b\u001cJ\b\u0010\u001d\u001a\u00020\u001eH\u0003J\n\u0010\u001f\u001a\u0004\u0018\u00010\u0001H\u0003J5\u0010 \u001a\u00020\b2\u0006\u0010!\u001a\u00020\"2\u0006\u0010#\u001a\u00020\u00012\u0016\u0010\t\u001a\f\u0012\b\b\u0001\u0012\u0004\u0018\u00010\u00010\n\"\u0004\u0018\u00010\u0001H\u0002¢\u0006\u0002\u0010$J\u0010\u0010%\u001a\u00020&2\u0006\u0010'\u001a\u00020&H\u0002R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000¨\u0006("}, d2 = {"Lcom/shilapi/xcertplay/transport/IphoneUsbGrantTool;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "ROOT_UID", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "SHELL_UID", "main", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "args", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "([Ljava/lang/String;)V", "execute", "Lcom/shilapi/xcertplay/transport/IphoneUsbAdbGrant$Result;", "([Ljava/lang/String;)Lcom/shilapi/xcertplay/transport/IphoneUsbAdbGrant$Result;", "persistDevicePermissionBestEffort", "serviceInterface", "Ljava/lang/Class;", "service", "device", "Landroid/hardware/usb/UsbDevice;", "packageName", "targetUid", "sdk", "userHandleForUid", "Lkotlin/Function1;", "Landroid/os/UserHandle;", "persistDevicePermissionBestEffort$shared", "systemContext", "Landroid/content/Context;", "usbService", "invoke", "method", "Ljava/lang/reflect/Method;", "target", "(Ljava/lang/reflect/Method;Ljava/lang/Object;[Ljava/lang/Object;)V", "unwrap", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.MapEmbedService.KEY_ERROR, "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class IphoneUsbGrantTool {
     public static final com.shilapi.xcertplay.transport.IphoneUsbGrantTool INSTANCE = new com.shilapi.xcertplay.transport.IphoneUsbGrantTool();
@@ -32,7 +31,6 @@ public final class IphoneUsbGrantTool {
         throw new java.lang.RuntimeException("System.exit returned normally, while it was supposed to halt JVM.");
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void main$lambda$0() throws java.lang.InterruptedException {
         java.lang.Thread.sleep(com.shilapi.xcertplay.transport.BluetoothLinkCheck.SILENCE_MILLIS);
         java.lang.System.exit(2);
@@ -126,7 +124,6 @@ public final class IphoneUsbGrantTool {
         return new com.shilapi.xcertplay.transport.IphoneUsbAdbGrant.Result(code, listTake.size(), i3);
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
     public static /* synthetic */ void persistDevicePermissionBestEffort$shared$default(com.shilapi.xcertplay.transport.IphoneUsbGrantTool iphoneUsbGrantTool, java.lang.Class cls, java.lang.Object obj, android.hardware.usb.UsbDevice usbDevice, java.lang.String str, int i, int i2, kotlin.jvm.functions.Function1 function1, int i3, java.lang.Object obj2) {
         if ((i3 & 32) != 0) {
             i2 = android.os.Build.VERSION.SDK_INT;

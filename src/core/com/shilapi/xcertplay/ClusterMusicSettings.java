@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay;
 
-/* JADX INFO: compiled from: ClusterMusicSettings.kt */
 @kotlin.Metadata(d1 = {"\u0000@\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0010\b\n\u0002\b\u0003\n\u0002\u0010\u0002\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0002\b\u0002\bÀ\u0002\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0018\u0010\u0006\u001a\n \b*\u0004\u0018\u00010\u00070\u00072\u0006\u0010\t\u001a\u00020\nH\u0002J\u000e\u0010\u000b\u001a\u00020\f2\u0006\u0010\t\u001a\u00020\nJ\u000e\u0010\r\u001a\u00020\f2\u0006\u0010\t\u001a\u00020\nJ\u000e\u0010\u000e\u001a\u00020\u000f2\u0006\u0010\t\u001a\u00020\nJ\u000e\u0010\u0010\u001a\u00020\u000f2\u0006\u0010\t\u001a\u00020\nJ\u000e\u0010\u0011\u001a\u00020\u000f2\u0006\u0010\t\u001a\u00020\nJ\u0016\u0010\u0012\u001a\u00020\u00132\u0006\u0010\t\u001a\u00020\n2\u0006\u0010\u0014\u001a\u00020\fJ\u0016\u0010\u0015\u001a\u00020\u00132\u0006\u0010\t\u001a\u00020\n2\u0006\u0010\u0014\u001a\u00020\fJ\u001e\u0010\u0016\u001a\u00020\u00132\u0006\u0010\t\u001a\u00020\n2\u0006\u0010\u0017\u001a\u00020\u00052\u0006\u0010\u0014\u001a\u00020\u000fJ\"\u0010\u0018\u001a\b\u0012\u0004\u0012\u00020\u00130\u00192\u0006\u0010\t\u001a\u00020\n2\f\u0010\u001a\u001a\b\u0012\u0004\u0012\u00020\u00130\u0019R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000¨\u0006\u001b"}, d2 = {"Lcom/shilapi/xcertplay/ClusterMusicSettings;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "PREFIX", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "prefs", "Landroid/content/SharedPreferences;", "kotlin.jvm.PlatformType", "context", "Landroid/content/Context;", "enabled", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "permanent", "x", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "y", "size", "saveEnabled", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "value", "savePermanent", "save", "key", "observe", "Lkotlin/Function0;", "changed", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class ClusterMusicSettings {
     public static final com.shilapi.xcertplay.ClusterMusicSettings INSTANCE = new com.shilapi.xcertplay.ClusterMusicSettings();
@@ -75,14 +74,12 @@ public final class ClusterMusicSettings {
         };
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void observe$lambda$0(kotlin.jvm.functions.Function0 function0, android.content.SharedPreferences sharedPreferences, java.lang.String str) {
         if (str == null || kotlin.text.StringsKt.startsWith$default(str, PREFIX, false, 2, (java.lang.Object) null)) {
             function0.invoke();
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit observe$lambda$1(android.content.SharedPreferences sharedPreferences, android.content.SharedPreferences.OnSharedPreferenceChangeListener onSharedPreferenceChangeListener) {
         sharedPreferences.unregisterOnSharedPreferenceChangeListener(onSharedPreferenceChangeListener);
         return kotlin.Unit.INSTANCE;

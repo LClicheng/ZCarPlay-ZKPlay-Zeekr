@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.media;
 
-/* JADX INFO: compiled from: VehicleIdentifierStats.kt */
 @kotlin.Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
 final /* synthetic */ class VehicleIdentifierStats$checkOnce$2 extends kotlin.jvm.internal.FunctionReferenceImpl implements kotlin.jvm.functions.Function1<android.content.Context, kotlin.Pair<? extends org.json.JSONObject, ? extends org.json.JSONObject>> {
     VehicleIdentifierStats$checkOnce$2(java.lang.Object obj) {

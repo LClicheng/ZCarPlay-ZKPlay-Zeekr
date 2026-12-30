@@ -10,7 +10,6 @@ import kotlin.Metadata;
 import kotlin.jvm.internal.Intrinsics;
 import kotlin.ranges.RangesKt;
 
-/* JADX INFO: compiled from: MegaphoneFloatingOverlayView.kt */
 @Metadata(d1 = {"\u0000@\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\b\u0000\u0018\u00002\u00020\u0001B\u001f\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\u0006\u0010\u0006\u001a\u00020\u0007¢\u0006\u0004\b\b\u0010\tJ\u000e\u0010\u0012\u001a\u00020\u00132\u0006\u0010\u0014\u001a\u00020\u0007J\u0010\u0010\u0015\u001a\u00020\u00132\u0006\u0010\u0016\u001a\u00020\u0017H\u0014R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\n\u001a\u00020\u0007X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u000b\u001a\u00020\fX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\r\u001a\u00020\fX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u000e\u001a\u00020\u000fX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0010\u001a\u00020\u0011X\u0082\u0004¢\u0006\u0002\n\u0000¨\u0006\u0018"}, d2 = {"Lcom/zcplay/ext/megaphone/MegaphoneMiniSpeakerIconView;", "Landroid/view/View;", "context", "Landroid/content/Context;", "ui", "Lcom/zcplay/ext/megaphone/MegaphoneUiScaler;", "initialNight", "", "<init>", "(Landroid/content/Context;Lcom/zcplay/ext/megaphone/MegaphoneUiScaler;Z)V", "night", "fillPaint", "Landroid/graphics/Paint;", "strokePaint", "bodyPath", "Landroid/graphics/Path;", "arcRect", "Landroid/graphics/RectF;", "updateAppearance", "", "isNight", "onDraw", "canvas", "Landroid/graphics/Canvas;", "ext-megaphone"}, k = MegaphonePrefs.BOOST_NORMAL, mv = {MegaphonePrefs.BOOST_HIGH, MegaphonePrefs.BOOST_HIGH, 0}, xi = 48)
 public final class MegaphoneMiniSpeakerIconView extends View {
     private final RectF arcRect;
@@ -20,7 +19,6 @@ public final class MegaphoneMiniSpeakerIconView extends View {
     private final Paint strokePaint;
     private final MegaphoneUiScaler ui;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
     public MegaphoneMiniSpeakerIconView(Context context, MegaphoneUiScaler megaphoneUiScaler, boolean z) {
         super(context);
         Intrinsics.checkNotNullParameter(context, "context");

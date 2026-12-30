@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.network;
 
-/* JADX INFO: compiled from: WifiScanPauseMain.kt */
 @kotlin.Metadata(d1 = {"\u0000D\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\t\n\u0002\b\u0003\n\u0002\u0010\u0011\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0010\u000e\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0002\b\u0004\n\u0002\u0010\u0002\n\u0002\b\u0007\b\u0000\u0018\u0000 \"2\u00020\u0001:\u0001\"B)\u0012\u0006\u0010\u0002\u001a\u00020\u0001\u0012\u000e\b\u0002\u0010\u0003\u001a\b\u0012\u0002\b\u0003\u0018\u00010\u0004\u0012\b\b\u0002\u0010\u0005\u001a\u00020\u0006¢\u0006\u0004\b\u0007\u0010\bJ\u000e\u0010\u0014\u001a\u00020\u00152\u0006\u0010\u0016\u001a\u00020\u0017J\u0011\u0010\u0018\u001a\u0004\u0018\u00010\u0017H\u0000¢\u0006\u0004\b\u0019\u0010\u001aJ)\u0010\u001b\u001a\u00020\u001c2\u0006\u0010\u0010\u001a\u00020\u000b2\u0012\u0010\u001d\u001a\n\u0012\u0006\b\u0001\u0012\u00020\u00010\n\"\u00020\u0001H\u0002¢\u0006\u0002\u0010\u001eJ#\u0010\u001f\u001a\b\u0012\u0004\u0012\u00020\u00010\n2\u0006\u0010\u0010\u001a\u00020\u000b2\u0006\u0010\u0016\u001a\u00020\u0017H\u0002¢\u0006\u0002\u0010 J\u0010\u0010!\u001a\u00020\u00172\u0006\u0010\u0010\u001a\u00020\u000bH\u0002R\u000e\u0010\u0002\u001a\u00020\u0001X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0005\u001a\u00020\u0006X\u0082\u0004¢\u0006\u0002\n\u0000R6\u0010\t\u001a(\u0012\f\u0012\n \f*\u0004\u0018\u00010\u000b0\u000b \f*\u0014\u0012\u000e\b\u0001\u0012\n \f*\u0004\u0018\u00010\u000b0\u000b\u0018\u00010\n0\nX\u0082\u0004¢\u0006\u0004\n\u0002\u0010\rR\u0010\u0010\u000e\u001a\u0004\u0018\u00010\u000bX\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\u000f\u001a\u0004\u0018\u00010\u000bX\u0082\u0004¢\u0006\u0002\n\u0000R\u0013\u0010\u0010\u001a\u0004\u0018\u00010\u00118F¢\u0006\u0006\u001a\u0004\b\u0012\u0010\u0013¨\u0006#"}, d2 = {"Lcom/shilapi/xcertplay/network/WifiAutojoinSwitch;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "wifi", "listenerType", "Ljava/lang/Class;", "queryTimeoutMillis", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Ljava/lang/Object;Ljava/lang/Class;J)V", "methods", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Ljava/lang/reflect/Method;", "kotlin.jvm.PlatformType", "[Ljava/lang/reflect/Method;", "setter", "query", "method", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "getMethod", "()Ljava/lang/String;", "set", "Lcom/shilapi/xcertplay/network/WifiScanSwitchResult;", "enabled", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "read", "read$shared", "()Ljava/lang/Boolean;", "call", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "args", "(Ljava/lang/reflect/Method;[Ljava/lang/Object;)V", "arguments", "(Ljava/lang/reflect/Method;Z)[Ljava/lang/Object;", "isAutojoinSetter", "Companion", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class WifiAutojoinSwitch {
     private static final java.lang.Class<?> BOOLEAN;
@@ -81,7 +80,6 @@ public final class WifiAutojoinSwitch {
         this.query = method;
     }
 
-    /* JADX WARN: Illegal instructions before constructor call */
     public /* synthetic */ WifiAutojoinSwitch(java.lang.Object obj, java.lang.Class cls, long j, int i, kotlin.jvm.internal.DefaultConstructorMarker defaultConstructorMarker) {
         java.lang.Object obj2;
         if ((i & 2) != 0) {
@@ -140,7 +138,6 @@ public final class WifiAutojoinSwitch {
         return (bool2 == null || kotlin.jvm.internal.Intrinsics.areEqual(bool2, java.lang.Boolean.valueOf(enabled))) ? com.shilapi.xcertplay.network.WifiScanSwitchResult.DONE : com.shilapi.xcertplay.network.WifiScanSwitchResult.UNKNOWN;
     }
 
-    /* JADX WARN: Type inference failed for: r5v1, types: [com.shilapi.xcertplay.network.WifiAutojoinSwitch$read$callback$1] */
     public final java.lang.Boolean read$shared() throws java.lang.Throwable {
         java.lang.reflect.Method method = this.query;
         if (method == null) {
@@ -181,9 +178,6 @@ public final class WifiAutojoinSwitch {
         return null;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX WARN: Can't fix incorrect switch cases order, some code will duplicate */
-    /* JADX WARN: Failed to restore switch over string. Please report as a decompilation issue */
     public static final java.lang.Object read$lambda$6(com.shilapi.xcertplay.network.WifiAutojoinSwitch$read$callback$1 wifiAutojoinSwitch$read$callback$1, java.lang.Object obj, java.lang.reflect.Method method, java.lang.Object[] objArr) {
         java.lang.String name = method.getName();
         if (name != null) {
@@ -257,7 +251,6 @@ public final class WifiAutojoinSwitch {
         return true;
     }
 
-    /* JADX INFO: compiled from: WifiScanPauseMain.kt */
     @kotlin.Metadata(d1 = {"\u0000\u001c\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\b\u0082\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003R\u000e\u0010\u0004\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u0015\u0010\u0007\u001a\u0006\u0012\u0002\b\u00030\b¢\u0006\b\n\u0000\u001a\u0004\b\t\u0010\n¨\u0006\u000b"}, d2 = {"Lcom/shilapi/xcertplay/network/WifiAutojoinSwitch$Companion;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "LISTENER", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "SHELL_PACKAGE", "BOOLEAN", "Ljava/lang/Class;", "getBOOLEAN", "()Ljava/lang/Class;", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static final class Companion {
         public /* synthetic */ Companion(kotlin.jvm.internal.DefaultConstructorMarker defaultConstructorMarker) {

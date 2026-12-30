@@ -45,7 +45,6 @@ import kotlin.math.MathKt;
 import kotlin.ranges.RangesKt;
 import kotlin.text.StringsKt;
 
-/* JADX INFO: compiled from: BlindSpotCalibrationDialog.kt */
 @Metadata(d1 = {"\u0000,\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0002\b\u0003\bÀ\u0002\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\"\u0010\u0006\u001a\u00020\u00072\u0006\u0010\b\u001a\u00020\t2\b\u0010\n\u001a\u0004\u0018\u00010\u000b2\b\b\u0002\u0010\f\u001a\u00020\rJ*\u0010\u000e\u001a\u00020\u00072\u0006\u0010\b\u001a\u00020\t2\b\u0010\n\u001a\u0004\u0018\u00010\u000b2\u0006\u0010\f\u001a\u00020\r2\u0006\u0010\u000f\u001a\u00020\rH\u0002R\u0010\u0010\u0004\u001a\u0004\u0018\u00010\u0005X\u0082\u000e¢\u0006\u0002\n\u0000¨\u0006\u0010"}, d2 = {"Lcom/zcplay/ext/blindspot/BlindSpotCalibrationDialog;", "", "<init>", "()V", "currentDialog", "Landroid/app/Dialog;", "show", "", "activity", "Landroid/app/Activity;", "host", "Lcom/zcplay/plugin/sdk/PluginRuntimeHost;", "initialRight", "", "openModalInternal", "signalReady", BlindSpotExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class BlindSpotCalibrationDialog {
     public static final BlindSpotCalibrationDialog INSTANCE = new BlindSpotCalibrationDialog();
@@ -91,7 +90,6 @@ public final class BlindSpotCalibrationDialog {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit show$lambda$1(Activity activity, PluginRuntimeHost pluginRuntimeHost, boolean z, boolean z2) {
         if (activity.isFinishing() || activity.isDestroyed()) {
             BlindSpotController.INSTANCE.fpContinueAfterCalibration();
@@ -101,7 +99,6 @@ public final class BlindSpotCalibrationDialog {
         return Unit.INSTANCE;
     }
 
-    /* JADX WARN: Type inference failed for: r6v25, types: [com.zcplay.ext.blindspot.BlindSpotCalibrationDialog$openModalInternal$stageFrame$1] */
     private final void fpEnterModalInner(final Activity activity, final PluginRuntimeHost pluginRuntimeHost, boolean z, boolean z2) {
         String str;
         String str2;
@@ -246,7 +243,6 @@ public final class BlindSpotCalibrationDialog {
             final /* synthetic */ int $screenH;
             final /* synthetic */ BlindSpotUiScaler $ui;
 
-            /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
             {
                 super(activity);
                 this.$isWideLandscape = z4;
@@ -499,7 +495,6 @@ public final class BlindSpotCalibrationDialog {
             }
         });
         View.OnClickListener onClickListener = new View.OnClickListener() { // from class: com.zcplay.ext.blindspot.BlindSpotCalibrationDialog$$ExternalSyntheticLambda7
-            /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
             @Override // android.view.View.OnClickListener
             public final void onClick(View view3) throws NoWhenBranchMatchedException {
                 BlindSpotCalibrationDialog.openModalInternal$lambda$72(booleanRef, objectRef, objectRef2, activity, zFpSideZoneChinese, objectRef5, booleanRef7, textViewOpenModalInternal$makeSegmentButton, textViewOpenModalInternal$makeSegmentButton2, textViewOpenModalInternal$makeSegmentButton3, intRef, textViewOpenModalInternal$makeSegmentButton4, booleanRef4, booleanRef3, booleanRef2, textViewOpenModalInternal$makeSegmentButton5, r43, r47, linearLayout10, textViewOpenModalInternal$addControlSectionTitle, arrayList, arrayList2, r23, textViewOpenModalInternal$addControlSectionTitle2, seekBar, textViewOpenModalInternal$addControlSectionTitle3, seekBar2, textViewOpenModalInternal$makeText$default3, intRef2, intRef3, textView3, booleanRef6, booleanRef5, textViewOpenModalInternal$makeText$default2, objectRef6, blindSpotStageView, pluginRuntimeHost, objectRef4, objectRef3, blindSpotUiScaler2, z7, zFpPullPresentLensLabels, view3);
@@ -898,12 +893,10 @@ public final class BlindSpotCalibrationDialog {
         return (String) (booleanRef.element ? objectRef.element : objectRef2.element);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final BlindSpotSideCalibration openModalInternal$currentCal(Ref.BooleanRef booleanRef, Ref.ObjectRef<BlindSpotSideCalibration> objectRef, Ref.ObjectRef<BlindSpotSideCalibration> objectRef2) {
         return (BlindSpotSideCalibration) (booleanRef.element ? objectRef.element : objectRef2.element);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void openModalInternal$setCurrentCal(Ref.BooleanRef booleanRef, Ref.ObjectRef<BlindSpotSideCalibration> objectRef, Ref.ObjectRef<BlindSpotSideCalibration> objectRef2, BlindSpotSideCalibration blindSpotSideCalibration) {
         if (booleanRef.element) {
             objectRef.element = blindSpotSideCalibration;
@@ -1035,16 +1028,6 @@ public final class BlindSpotCalibrationDialog {
         return TuplesKt.to(linearLayout2, r9);
     }
 
-    /* JADX WARN: Code duplicated, block: B:118:0x0438 A[DONT_INVERT] */
-    /* JADX WARN: Code duplicated, block: B:119:0x043a  */
-    /* JADX WARN: Code duplicated, block: B:120:0x043d  */
-    /* JADX WARN: Code duplicated, block: B:123:0x044f  */
-    /* JADX WARN: Code duplicated, block: B:125:0x045f  */
-    /* JADX WARN: Code duplicated, block: B:131:0x047c  */
-    /* JADX WARN: Code duplicated, block: B:134:0x0488  */
-    /* JADX WARN: Code duplicated, block: B:136:0x0534  */
-    /* JADX WARN: Code duplicated, block: B:138:0x053a  */
-    /* JADX WARN: Code duplicated, block: B:139:0x054e  */
     private static final void openModalInternal$syncStageAndUi(Ref.BooleanRef booleanRef, final TextView textView, final Ref.BooleanRef booleanRef2, final TextView textView2, final TextView textView3, final boolean z, final Ref.IntRef intRef, final TextView textView4, final Ref.BooleanRef booleanRef3, final Ref.BooleanRef booleanRef4, final Ref.BooleanRef booleanRef5, final TextView textView5, final Switch r59, final Switch r60, final LinearLayout linearLayout, final TextView textView6, final ArrayList<Pair<Integer, TextView>> arrayList, final ArrayList<Pair<Integer, TextView>> arrayList2, final Switch r65, final TextView textView7, final SeekBar seekBar, final TextView textView8, final SeekBar seekBar2, final TextView textView9, final Ref.IntRef intRef2, final Ref.IntRef intRef3, TextView textView10, Ref.BooleanRef booleanRef6, Ref.BooleanRef booleanRef7, final TextView textView11, final Ref.ObjectRef<BlindSpotCameraController> objectRef, final BlindSpotStageView blindSpotStageView, final Ref.ObjectRef<String> objectRef2, final Activity activity, final PluginRuntimeHost pluginRuntimeHost, final Ref.ObjectRef<BlindSpotSideCalibration> objectRef3, final Ref.ObjectRef<BlindSpotSideCalibration> objectRef4, final Ref.ObjectRef<String> objectRef5, final Ref.ObjectRef<String> objectRef6, final BlindSpotUiScaler blindSpotUiScaler, final boolean z2, final boolean z3, boolean z4) {
         StringBuilder sb;
         String str;
@@ -1324,7 +1307,6 @@ public final class BlindSpotCalibrationDialog {
         booleanRef10.element = z5;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit openModalInternal$syncStageAndUi$lambda$62(Ref.IntRef intRef, Ref.IntRef intRef2, Ref.BooleanRef booleanRef, TextView textView, Ref.BooleanRef booleanRef2, TextView textView2, TextView textView3, boolean z, Ref.IntRef intRef3, TextView textView4, Ref.BooleanRef booleanRef3, Ref.BooleanRef booleanRef4, Ref.BooleanRef booleanRef5, TextView textView5, Switch r57, Switch r58, LinearLayout linearLayout, TextView textView6, ArrayList arrayList, ArrayList arrayList2, Switch r63, TextView textView7, SeekBar seekBar, TextView textView8, SeekBar seekBar2, TextView textView9, TextView textView10, Ref.BooleanRef booleanRef6, Ref.BooleanRef booleanRef7, TextView textView11, Ref.ObjectRef objectRef, BlindSpotStageView blindSpotStageView, Ref.ObjectRef objectRef2, Activity activity, PluginRuntimeHost pluginRuntimeHost, Ref.ObjectRef objectRef3, Ref.ObjectRef objectRef4, Ref.ObjectRef objectRef5, Ref.ObjectRef objectRef6, BlindSpotUiScaler blindSpotUiScaler, boolean z2, boolean z3, int i, int i2) {
         intRef.element = i;
         intRef2.element = i2;
@@ -1332,7 +1314,6 @@ public final class BlindSpotCalibrationDialog {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit openModalInternal$syncStageAndUi$lambda$63(Ref.ObjectRef objectRef, TextView textView, String str) {
         objectRef.element = str;
         String str2 = str;
@@ -1345,7 +1326,6 @@ public final class BlindSpotCalibrationDialog {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void openModalInternal$updateStageAndMetaFast(TextView textView, boolean z, Ref.IntRef intRef, Ref.IntRef intRef2, TextView textView2, Ref.BooleanRef booleanRef, Ref.BooleanRef booleanRef2, Ref.BooleanRef booleanRef3, Ref.IntRef intRef3, Ref.BooleanRef booleanRef4, Ref.BooleanRef booleanRef5, Ref.ObjectRef<BlindSpotCameraController> objectRef, BlindSpotStageView blindSpotStageView, Ref.BooleanRef booleanRef6, Ref.ObjectRef<BlindSpotSideCalibration> objectRef2, Ref.ObjectRef<BlindSpotSideCalibration> objectRef3, Ref.ObjectRef<String> objectRef4, Ref.ObjectRef<String> objectRef5, Activity activity, boolean z2) {
         String str;
         String str2;
@@ -1419,7 +1399,6 @@ public final class BlindSpotCalibrationDialog {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit openModalInternal$lambda$64(Ref.BooleanRef booleanRef, Ref.BooleanRef booleanRef2, TextView textView, boolean z, Ref.IntRef intRef, Ref.IntRef intRef2, TextView textView2, Ref.BooleanRef booleanRef3, Ref.BooleanRef booleanRef4, Ref.BooleanRef booleanRef5, Ref.IntRef intRef3, Ref.ObjectRef objectRef, BlindSpotStageView blindSpotStageView, Ref.BooleanRef booleanRef6, Ref.ObjectRef objectRef2, Ref.ObjectRef objectRef3, Ref.ObjectRef objectRef4, Ref.ObjectRef objectRef5, Activity activity, boolean z2, boolean z3, boolean z4) {
         booleanRef.element = z3;
         booleanRef2.element = z4;
@@ -1427,14 +1406,12 @@ public final class BlindSpotCalibrationDialog {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit openModalInternal$lambda$65(Ref.BooleanRef booleanRef, Ref.ObjectRef objectRef, Ref.ObjectRef objectRef2, TextView textView, boolean z, Ref.IntRef intRef, Ref.IntRef intRef2, TextView textView2, Ref.BooleanRef booleanRef2, Ref.BooleanRef booleanRef3, Ref.BooleanRef booleanRef4, Ref.IntRef intRef3, Ref.BooleanRef booleanRef5, Ref.BooleanRef booleanRef6, Ref.ObjectRef objectRef3, BlindSpotStageView blindSpotStageView, Ref.ObjectRef objectRef4, Ref.ObjectRef objectRef5, Activity activity, boolean z2, float f, float f2, float f3) {
         openModalInternal$setCurrentCal(booleanRef, objectRef, objectRef2, BlindSpotSideCalibration.copy$default(openModalInternal$currentCal(booleanRef, objectRef, objectRef2), 0, false, 0.0f, 0.0f, f, f2, f3, 15, null));
         openModalInternal$updateStageAndMetaFast(textView, z, intRef, intRef2, textView2, booleanRef2, booleanRef3, booleanRef4, intRef3, booleanRef5, booleanRef6, objectRef3, blindSpotStageView, booleanRef, objectRef, objectRef2, objectRef4, objectRef5, activity, z2);
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void openModalInternal$lambda$66(Ref.BooleanRef booleanRef, Ref.BooleanRef booleanRef2, TextView textView, TextView textView2, TextView textView3, boolean z, Ref.IntRef intRef, TextView textView4, Ref.BooleanRef booleanRef3, Ref.BooleanRef booleanRef4, Ref.BooleanRef booleanRef5, TextView textView5, Switch r55, Switch r56, LinearLayout linearLayout, TextView textView6, ArrayList arrayList, ArrayList arrayList2, Switch r61, TextView textView7, SeekBar seekBar, TextView textView8, SeekBar seekBar2, TextView textView9, Ref.IntRef intRef2, Ref.IntRef intRef3, TextView textView10, Ref.BooleanRef booleanRef6, Ref.BooleanRef booleanRef7, TextView textView11, Ref.ObjectRef objectRef, BlindSpotStageView blindSpotStageView, Ref.ObjectRef objectRef2, Activity activity, PluginRuntimeHost pluginRuntimeHost, Ref.ObjectRef objectRef3, Ref.ObjectRef objectRef4, Ref.ObjectRef objectRef5, Ref.ObjectRef objectRef6, BlindSpotUiScaler blindSpotUiScaler, boolean z2, boolean z3, View view) {
         if (booleanRef.element) {
             booleanRef.element = false;
@@ -1442,7 +1419,6 @@ public final class BlindSpotCalibrationDialog {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void openModalInternal$lambda$67(Ref.BooleanRef booleanRef, Ref.BooleanRef booleanRef2, TextView textView, TextView textView2, TextView textView3, boolean z, Ref.IntRef intRef, TextView textView4, Ref.BooleanRef booleanRef3, Ref.BooleanRef booleanRef4, Ref.BooleanRef booleanRef5, TextView textView5, Switch r55, Switch r56, LinearLayout linearLayout, TextView textView6, ArrayList arrayList, ArrayList arrayList2, Switch r61, TextView textView7, SeekBar seekBar, TextView textView8, SeekBar seekBar2, TextView textView9, Ref.IntRef intRef2, Ref.IntRef intRef3, TextView textView10, Ref.BooleanRef booleanRef6, Ref.BooleanRef booleanRef7, TextView textView11, Ref.ObjectRef objectRef, BlindSpotStageView blindSpotStageView, Ref.ObjectRef objectRef2, Activity activity, PluginRuntimeHost pluginRuntimeHost, Ref.ObjectRef objectRef3, Ref.ObjectRef objectRef4, Ref.ObjectRef objectRef5, Ref.ObjectRef objectRef6, BlindSpotUiScaler blindSpotUiScaler, boolean z2, boolean z3, View view) {
         if (booleanRef.element) {
             return;
@@ -1451,20 +1427,16 @@ public final class BlindSpotCalibrationDialog {
         openModalInternal$syncStageAndUi(booleanRef2, textView, booleanRef, textView2, textView3, z, intRef, textView4, booleanRef3, booleanRef4, booleanRef5, textView5, r55, r56, linearLayout, textView6, arrayList, arrayList2, r61, textView7, seekBar, textView8, seekBar2, textView9, intRef2, intRef3, textView10, booleanRef6, booleanRef7, textView11, objectRef, blindSpotStageView, objectRef2, activity, pluginRuntimeHost, objectRef3, objectRef4, objectRef5, objectRef6, blindSpotUiScaler, z2, z3, true);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void openModalInternal$lambda$68(Ref.BooleanRef booleanRef, Ref.BooleanRef booleanRef2, TextView textView, Ref.BooleanRef booleanRef3, TextView textView2, TextView textView3, boolean z, Ref.IntRef intRef, TextView textView4, Ref.BooleanRef booleanRef4, Ref.BooleanRef booleanRef5, TextView textView5, Switch r56, Switch r57, LinearLayout linearLayout, TextView textView6, ArrayList arrayList, ArrayList arrayList2, Switch r62, TextView textView7, SeekBar seekBar, TextView textView8, SeekBar seekBar2, TextView textView9, Ref.IntRef intRef2, Ref.IntRef intRef3, TextView textView10, Ref.BooleanRef booleanRef6, Ref.BooleanRef booleanRef7, TextView textView11, Ref.ObjectRef objectRef, BlindSpotStageView blindSpotStageView, Ref.ObjectRef objectRef2, Activity activity, PluginRuntimeHost pluginRuntimeHost, Ref.ObjectRef objectRef3, Ref.ObjectRef objectRef4, Ref.ObjectRef objectRef5, Ref.ObjectRef objectRef6, BlindSpotUiScaler blindSpotUiScaler, boolean z2, boolean z3, View view) {
         booleanRef.element = true;
         openModalInternal$syncStageAndUi(booleanRef2, textView, booleanRef3, textView2, textView3, z, intRef, textView4, booleanRef, booleanRef4, booleanRef5, textView5, r56, r57, linearLayout, textView6, arrayList, arrayList2, r62, textView7, seekBar, textView8, seekBar2, textView9, intRef2, intRef3, textView10, booleanRef6, booleanRef7, textView11, objectRef, blindSpotStageView, objectRef2, activity, pluginRuntimeHost, objectRef3, objectRef4, objectRef5, objectRef6, blindSpotUiScaler, z2, z3, false);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void openModalInternal$lambda$69(Ref.BooleanRef booleanRef, Ref.BooleanRef booleanRef2, TextView textView, Ref.BooleanRef booleanRef3, TextView textView2, TextView textView3, boolean z, Ref.IntRef intRef, TextView textView4, Ref.BooleanRef booleanRef4, Ref.BooleanRef booleanRef5, TextView textView5, Switch r56, Switch r57, LinearLayout linearLayout, TextView textView6, ArrayList arrayList, ArrayList arrayList2, Switch r62, TextView textView7, SeekBar seekBar, TextView textView8, SeekBar seekBar2, TextView textView9, Ref.IntRef intRef2, Ref.IntRef intRef3, TextView textView10, Ref.BooleanRef booleanRef6, Ref.BooleanRef booleanRef7, TextView textView11, Ref.ObjectRef objectRef, BlindSpotStageView blindSpotStageView, Ref.ObjectRef objectRef2, Activity activity, PluginRuntimeHost pluginRuntimeHost, Ref.ObjectRef objectRef3, Ref.ObjectRef objectRef4, Ref.ObjectRef objectRef5, Ref.ObjectRef objectRef6, BlindSpotUiScaler blindSpotUiScaler, boolean z2, boolean z3, View view) {
         booleanRef.element = false;
         openModalInternal$syncStageAndUi(booleanRef2, textView, booleanRef3, textView2, textView3, z, intRef, textView4, booleanRef, booleanRef4, booleanRef5, textView5, r56, r57, linearLayout, textView6, arrayList, arrayList2, r62, textView7, seekBar, textView8, seekBar2, textView9, intRef2, intRef3, textView10, booleanRef6, booleanRef7, textView11, objectRef, blindSpotStageView, objectRef2, activity, pluginRuntimeHost, objectRef3, objectRef4, objectRef5, objectRef6, blindSpotUiScaler, z2, z3, false);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     public static final void openModalInternal$lambda$72(final Ref.BooleanRef booleanRef, final Ref.ObjectRef objectRef, final Ref.ObjectRef objectRef2, final Activity activity, final boolean z, final Ref.ObjectRef objectRef3, final Ref.BooleanRef booleanRef2, final TextView textView, final TextView textView2, final TextView textView3, final Ref.IntRef intRef, final TextView textView4, final Ref.BooleanRef booleanRef3, final Ref.BooleanRef booleanRef4, final Ref.BooleanRef booleanRef5, final TextView textView5, final Switch r64, final Switch r65, final LinearLayout linearLayout, final TextView textView6, final ArrayList arrayList, final ArrayList arrayList2, final Switch r70, final TextView textView7, final SeekBar seekBar, final TextView textView8, final SeekBar seekBar2, final TextView textView9, final Ref.IntRef intRef2, final Ref.IntRef intRef3, final TextView textView10, final Ref.BooleanRef booleanRef6, final Ref.BooleanRef booleanRef7, final TextView textView11, final Ref.ObjectRef objectRef4, final BlindSpotStageView blindSpotStageView, final PluginRuntimeHost pluginRuntimeHost, final Ref.ObjectRef objectRef5, final Ref.ObjectRef objectRef6, final BlindSpotUiScaler blindSpotUiScaler, final boolean z2, final boolean z3, View view) throws NoWhenBranchMatchedException {
         String str;
         String str2 = (String) (booleanRef.element ? objectRef.element : objectRef2.element);
@@ -1485,7 +1457,6 @@ public final class BlindSpotCalibrationDialog {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit openModalInternal$lambda$72$lambda$70(Ref.ObjectRef objectRef, Ref.BooleanRef booleanRef, Ref.ObjectRef objectRef2, Ref.ObjectRef objectRef3, Ref.BooleanRef booleanRef2, TextView textView, TextView textView2, TextView textView3, boolean z, Ref.IntRef intRef, TextView textView4, Ref.BooleanRef booleanRef3, Ref.BooleanRef booleanRef4, Ref.BooleanRef booleanRef5, TextView textView5, Switch r60, Switch r61, LinearLayout linearLayout, TextView textView6, ArrayList arrayList, ArrayList arrayList2, Switch r66, TextView textView7, SeekBar seekBar, TextView textView8, SeekBar seekBar2, TextView textView9, Ref.IntRef intRef2, Ref.IntRef intRef3, TextView textView10, Ref.BooleanRef booleanRef6, Ref.BooleanRef booleanRef7, TextView textView11, Ref.ObjectRef objectRef4, BlindSpotStageView blindSpotStageView, Activity activity, PluginRuntimeHost pluginRuntimeHost, Ref.ObjectRef objectRef5, Ref.ObjectRef objectRef6, BlindSpotUiScaler blindSpotUiScaler, boolean z2, boolean z3, String str) {
         Intrinsics.checkNotNullParameter(str, "chosen");
         openModalInternal$setCurrentCamId(booleanRef, objectRef2, objectRef3, str);
@@ -1494,7 +1465,6 @@ public final class BlindSpotCalibrationDialog {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit openModalInternal$lambda$72$lambda$71(PluginRuntimeHost pluginRuntimeHost, Ref.BooleanRef booleanRef, TextView textView, Ref.BooleanRef booleanRef2, TextView textView2, TextView textView3, boolean z, Ref.IntRef intRef, TextView textView4, Ref.BooleanRef booleanRef3, Ref.BooleanRef booleanRef4, Ref.BooleanRef booleanRef5, TextView textView5, Switch r56, Switch r57, LinearLayout linearLayout, TextView textView6, ArrayList arrayList, ArrayList arrayList2, Switch r62, TextView textView7, SeekBar seekBar, TextView textView8, SeekBar seekBar2, TextView textView9, Ref.IntRef intRef2, Ref.IntRef intRef3, TextView textView10, Ref.BooleanRef booleanRef6, Ref.BooleanRef booleanRef7, TextView textView11, Ref.ObjectRef objectRef, BlindSpotStageView blindSpotStageView, Ref.ObjectRef objectRef2, Activity activity, Ref.ObjectRef objectRef3, Ref.ObjectRef objectRef4, Ref.ObjectRef objectRef5, Ref.ObjectRef objectRef6, BlindSpotUiScaler blindSpotUiScaler, boolean z2, boolean z3) {
         if (pluginRuntimeHost != null) {
             pluginRuntimeHost.notifySettingsChanged();
@@ -1503,7 +1473,6 @@ public final class BlindSpotCalibrationDialog {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void openModalInternal$lambda$73(Ref.BooleanRef booleanRef, Ref.BooleanRef booleanRef2, TextView textView, Ref.BooleanRef booleanRef3, TextView textView2, TextView textView3, boolean z, Ref.IntRef intRef, TextView textView4, Ref.BooleanRef booleanRef4, Ref.BooleanRef booleanRef5, TextView textView5, Switch r56, Switch r57, LinearLayout linearLayout, TextView textView6, ArrayList arrayList, ArrayList arrayList2, Switch r62, TextView textView7, SeekBar seekBar, TextView textView8, SeekBar seekBar2, TextView textView9, Ref.IntRef intRef2, Ref.IntRef intRef3, TextView textView10, Ref.BooleanRef booleanRef6, Ref.BooleanRef booleanRef7, TextView textView11, Ref.ObjectRef objectRef, BlindSpotStageView blindSpotStageView, Ref.ObjectRef objectRef2, Activity activity, PluginRuntimeHost pluginRuntimeHost, Ref.ObjectRef objectRef3, Ref.ObjectRef objectRef4, Ref.ObjectRef objectRef5, Ref.ObjectRef objectRef6, BlindSpotUiScaler blindSpotUiScaler, boolean z2, boolean z3, CompoundButton compoundButton, boolean z4) {
         Intrinsics.checkNotNullParameter(compoundButton, "<unused var>");
         if (booleanRef.element) {
@@ -1513,7 +1482,6 @@ public final class BlindSpotCalibrationDialog {
         openModalInternal$syncStageAndUi(booleanRef, textView, booleanRef3, textView2, textView3, z, intRef, textView4, booleanRef4, booleanRef5, booleanRef2, textView5, r56, r57, linearLayout, textView6, arrayList, arrayList2, r62, textView7, seekBar, textView8, seekBar2, textView9, intRef2, intRef3, textView10, booleanRef6, booleanRef7, textView11, objectRef, blindSpotStageView, objectRef2, activity, pluginRuntimeHost, objectRef3, objectRef4, objectRef5, objectRef6, blindSpotUiScaler, z2, z3, false);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void openModalInternal$lambda$74(Ref.BooleanRef booleanRef, Ref.BooleanRef booleanRef2, Ref.BooleanRef booleanRef3, TextView textView, Ref.BooleanRef booleanRef4, TextView textView2, TextView textView3, boolean z, Ref.IntRef intRef, TextView textView4, Ref.BooleanRef booleanRef5, TextView textView5, Switch r57, Switch r58, LinearLayout linearLayout, TextView textView6, ArrayList arrayList, ArrayList arrayList2, Switch r63, TextView textView7, SeekBar seekBar, TextView textView8, SeekBar seekBar2, TextView textView9, Ref.IntRef intRef2, Ref.IntRef intRef3, TextView textView10, Ref.BooleanRef booleanRef6, Ref.BooleanRef booleanRef7, TextView textView11, Ref.ObjectRef objectRef, BlindSpotStageView blindSpotStageView, Ref.ObjectRef objectRef2, Activity activity, PluginRuntimeHost pluginRuntimeHost, Ref.ObjectRef objectRef3, Ref.ObjectRef objectRef4, Ref.ObjectRef objectRef5, Ref.ObjectRef objectRef6, BlindSpotUiScaler blindSpotUiScaler, boolean z2, boolean z3, CompoundButton compoundButton, boolean z4) {
         Ref.BooleanRef booleanRef8;
         Intrinsics.checkNotNullParameter(compoundButton, "<unused var>");
@@ -1530,7 +1498,6 @@ public final class BlindSpotCalibrationDialog {
         openModalInternal$syncStageAndUi(booleanRef, textView, booleanRef4, textView2, textView3, z, intRef, textView4, booleanRef8, booleanRef2, booleanRef5, textView5, r57, r58, linearLayout, textView6, arrayList, arrayList2, r63, textView7, seekBar, textView8, seekBar2, textView9, intRef2, intRef3, textView10, booleanRef6, booleanRef7, textView11, objectRef, blindSpotStageView, objectRef2, activity, pluginRuntimeHost, objectRef3, objectRef4, objectRef5, objectRef6, blindSpotUiScaler, z2, z3, false);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void openModalInternal$lambda$76$lambda$75(Ref.IntRef intRef, int i, Ref.BooleanRef booleanRef, Ref.BooleanRef booleanRef2, Ref.BooleanRef booleanRef3, TextView textView, Ref.BooleanRef booleanRef4, TextView textView2, TextView textView3, boolean z, TextView textView4, Ref.BooleanRef booleanRef5, TextView textView5, Switch r56, Switch r57, LinearLayout linearLayout, TextView textView6, ArrayList arrayList, ArrayList arrayList2, Switch r62, TextView textView7, SeekBar seekBar, TextView textView8, SeekBar seekBar2, TextView textView9, Ref.IntRef intRef2, Ref.IntRef intRef3, TextView textView10, Ref.BooleanRef booleanRef6, Ref.BooleanRef booleanRef7, TextView textView11, Ref.ObjectRef objectRef, BlindSpotStageView blindSpotStageView, Ref.ObjectRef objectRef2, Activity activity, PluginRuntimeHost pluginRuntimeHost, Ref.ObjectRef objectRef3, Ref.ObjectRef objectRef4, Ref.ObjectRef objectRef5, Ref.ObjectRef objectRef6, BlindSpotUiScaler blindSpotUiScaler, boolean z2, boolean z3, View view) {
         Ref.BooleanRef booleanRef8;
         intRef.element = i;
@@ -1543,13 +1510,11 @@ public final class BlindSpotCalibrationDialog {
         openModalInternal$syncStageAndUi(booleanRef3, textView, booleanRef4, textView2, textView3, z, intRef, textView4, booleanRef8, booleanRef, booleanRef5, textView5, r56, r57, linearLayout, textView6, arrayList, arrayList2, r62, textView7, seekBar, textView8, seekBar2, textView9, intRef2, intRef3, textView10, booleanRef6, booleanRef7, textView11, objectRef, blindSpotStageView, objectRef2, activity, pluginRuntimeHost, objectRef3, objectRef4, objectRef5, objectRef6, blindSpotUiScaler, z2, z3, false);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void openModalInternal$lambda$78$lambda$77(int i, Ref.BooleanRef booleanRef, Ref.ObjectRef objectRef, Ref.ObjectRef objectRef2, Ref.BooleanRef booleanRef2, TextView textView, TextView textView2, TextView textView3, boolean z, Ref.IntRef intRef, TextView textView4, Ref.BooleanRef booleanRef3, Ref.BooleanRef booleanRef4, Ref.BooleanRef booleanRef5, TextView textView5, Switch r59, Switch r60, LinearLayout linearLayout, TextView textView6, ArrayList arrayList, ArrayList arrayList2, Switch r65, TextView textView7, SeekBar seekBar, TextView textView8, SeekBar seekBar2, TextView textView9, Ref.IntRef intRef2, Ref.IntRef intRef3, TextView textView10, Ref.BooleanRef booleanRef6, Ref.BooleanRef booleanRef7, TextView textView11, Ref.ObjectRef objectRef3, BlindSpotStageView blindSpotStageView, Ref.ObjectRef objectRef4, Activity activity, PluginRuntimeHost pluginRuntimeHost, Ref.ObjectRef objectRef5, Ref.ObjectRef objectRef6, BlindSpotUiScaler blindSpotUiScaler, boolean z2, boolean z3, View view) {
         openModalInternal$setCurrentCal(booleanRef, objectRef, objectRef2, BlindSpotSideCalibration.copy$default(openModalInternal$currentCal(booleanRef, objectRef, objectRef2), i, false, 0.0f, 0.0f, 0.0f, 0.0f, 0.0f, 126, null));
         openModalInternal$syncStageAndUi(booleanRef2, textView, booleanRef, textView2, textView3, z, intRef, textView4, booleanRef3, booleanRef4, booleanRef5, textView5, r59, r60, linearLayout, textView6, arrayList, arrayList2, r65, textView7, seekBar, textView8, seekBar2, textView9, intRef2, intRef3, textView10, booleanRef6, booleanRef7, textView11, objectRef3, blindSpotStageView, objectRef4, activity, pluginRuntimeHost, objectRef, objectRef2, objectRef5, objectRef6, blindSpotUiScaler, z2, z3, false);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void openModalInternal$lambda$79(Ref.BooleanRef booleanRef, Ref.BooleanRef booleanRef2, Ref.ObjectRef objectRef, Ref.ObjectRef objectRef2, TextView textView, TextView textView2, TextView textView3, boolean z, Ref.IntRef intRef, TextView textView4, Ref.BooleanRef booleanRef3, Ref.BooleanRef booleanRef4, Ref.BooleanRef booleanRef5, TextView textView5, Switch r58, Switch r59, LinearLayout linearLayout, TextView textView6, ArrayList arrayList, ArrayList arrayList2, Switch r64, TextView textView7, SeekBar seekBar, TextView textView8, SeekBar seekBar2, TextView textView9, Ref.IntRef intRef2, Ref.IntRef intRef3, TextView textView10, Ref.BooleanRef booleanRef6, Ref.BooleanRef booleanRef7, TextView textView11, Ref.ObjectRef objectRef3, BlindSpotStageView blindSpotStageView, Ref.ObjectRef objectRef4, Activity activity, PluginRuntimeHost pluginRuntimeHost, Ref.ObjectRef objectRef5, Ref.ObjectRef objectRef6, BlindSpotUiScaler blindSpotUiScaler, boolean z2, boolean z3, CompoundButton compoundButton, boolean z4) {
         Intrinsics.checkNotNullParameter(compoundButton, "<unused var>");
         if (booleanRef.element) {
@@ -1559,13 +1524,11 @@ public final class BlindSpotCalibrationDialog {
         openModalInternal$syncStageAndUi(booleanRef, textView, booleanRef2, textView2, textView3, z, intRef, textView4, booleanRef3, booleanRef4, booleanRef5, textView5, r58, r59, linearLayout, textView6, arrayList, arrayList2, r64, textView7, seekBar, textView8, seekBar2, textView9, intRef2, intRef3, textView10, booleanRef6, booleanRef7, textView11, objectRef3, blindSpotStageView, objectRef4, activity, pluginRuntimeHost, objectRef, objectRef2, objectRef5, objectRef6, blindSpotUiScaler, z2, z3, false);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void openModalInternal$lambda$80(Ref.BooleanRef booleanRef, Ref.ObjectRef objectRef, Ref.ObjectRef objectRef2, Ref.BooleanRef booleanRef2, TextView textView, TextView textView2, TextView textView3, boolean z, Ref.IntRef intRef, TextView textView4, Ref.BooleanRef booleanRef3, Ref.BooleanRef booleanRef4, Ref.BooleanRef booleanRef5, TextView textView5, Switch r57, Switch r58, LinearLayout linearLayout, TextView textView6, ArrayList arrayList, ArrayList arrayList2, Switch r63, TextView textView7, SeekBar seekBar, TextView textView8, SeekBar seekBar2, TextView textView9, Ref.IntRef intRef2, Ref.IntRef intRef3, TextView textView10, Ref.BooleanRef booleanRef6, Ref.BooleanRef booleanRef7, TextView textView11, Ref.ObjectRef objectRef3, BlindSpotStageView blindSpotStageView, Ref.ObjectRef objectRef4, Activity activity, PluginRuntimeHost pluginRuntimeHost, Ref.ObjectRef objectRef5, Ref.ObjectRef objectRef6, BlindSpotUiScaler blindSpotUiScaler, boolean z2, boolean z3, View view) {
         openModalInternal$setCurrentCal(booleanRef, objectRef, objectRef2, BlindSpotPrefs.INSTANCE.fpBaseSideCalibration(booleanRef.element));
         openModalInternal$syncStageAndUi(booleanRef2, textView, booleanRef, textView2, textView3, z, intRef, textView4, booleanRef3, booleanRef4, booleanRef5, textView5, r57, r58, linearLayout, textView6, arrayList, arrayList2, r63, textView7, seekBar, textView8, seekBar2, textView9, intRef2, intRef3, textView10, booleanRef6, booleanRef7, textView11, objectRef3, blindSpotStageView, objectRef4, activity, pluginRuntimeHost, objectRef, objectRef2, objectRef5, objectRef6, blindSpotUiScaler, z2, z3, false);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void openModalInternal$lambda$84(Activity activity, Ref.ObjectRef objectRef, Ref.ObjectRef objectRef2, Ref.BooleanRef booleanRef, Ref.BooleanRef booleanRef2, Ref.IntRef intRef, Ref.ObjectRef objectRef3, Ref.ObjectRef objectRef4, PluginRuntimeHost pluginRuntimeHost, Dialog dialog, View view) {
         Activity activity2 = activity;
         BlindSpotPrefs.INSTANCE.fpStoreLhLensUid(activity2, (String) objectRef.element);
@@ -1581,7 +1544,6 @@ public final class BlindSpotCalibrationDialog {
         dialog.dismiss();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void openModalInternal$lambda$87(BlindSpotStageView blindSpotStageView, Ref.ObjectRef objectRef, Dialog dialog, DialogInterface dialogInterface) {
         BlindSpotStageView.setPipCalibrationInteraction$default(blindSpotStageView, false, null, null, 6, null);
         BlindSpotCameraController blindSpotCameraController = (BlindSpotCameraController) objectRef.element;
@@ -1609,7 +1571,6 @@ public final class BlindSpotCalibrationDialog {
         BlindSpotController.INSTANCE.fpContinueAfterCalibration();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void openModalInternal$lambda$87$lambda$85(Ref.BooleanRef booleanRef) {
         if (booleanRef.element) {
             return;
@@ -1618,7 +1579,6 @@ public final class BlindSpotCalibrationDialog {
         BlindSpotController.INSTANCE.fpContinueAfterCalibration();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit openModalInternal$lambda$87$lambda$86(Handler handler, Runnable runnable) {
         handler.removeCallbacks(runnable);
         runnable.run();

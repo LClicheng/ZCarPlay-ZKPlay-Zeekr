@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.transport;
 
-/* JADX INFO: compiled from: EthernetIpv6Codec.kt */
 @kotlin.Metadata(d1 = {"\u00000\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\b\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0012\n\u0000\n\u0002\u0018\u0002\n\u0002\b\b\n\u0002\u0010\u0002\n\u0002\b\u0013\bÆ\u0002\u0018\u00002\u00020\u0001:\u0002'(B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0010\u0010\b\u001a\u0004\u0018\u00010\t2\u0006\u0010\n\u001a\u00020\u000bJ\u0010\u0010\f\u001a\u0004\u0018\u00010\r2\u0006\u0010\n\u001a\u00020\u000bJ\u001e\u0010\u000e\u001a\u00020\u000b2\u0006\u0010\u000f\u001a\u00020\u000b2\u0006\u0010\u0010\u001a\u00020\u000b2\u0006\u0010\u0011\u001a\u00020\u000bJ\u0010\u0010\u0012\u001a\u0004\u0018\u00010\u000b2\u0006\u0010\u0011\u001a\u00020\u000bJ\u0016\u0010\u0013\u001a\u00020\u000b2\u0006\u0010\u0011\u001a\u00020\u000b2\u0006\u0010\u0014\u001a\u00020\u000bJ\u0010\u0010\u0015\u001a\u00020\u00162\u0006\u0010\u0011\u001a\u00020\u000bH\u0002J \u0010\u0017\u001a\u00020\u00162\u0006\u0010\u0018\u001a\u00020\u000b2\u0006\u0010\u0019\u001a\u00020\u00052\u0006\u0010\u001a\u001a\u00020\u0005H\u0002J\u0018\u0010\u001b\u001a\u00020\u00052\u0006\u0010\u001c\u001a\u00020\u000b2\u0006\u0010\u0019\u001a\u00020\u0005H\u0002R\u000e\u0010\u0004\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0007\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u001d\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u001e\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u001f\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010 \u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010!\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\"\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010#\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010$\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010%\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010&\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000¨\u0006)"}, d2 = {"Lcom/shilapi/xcertplay/transport/EthernetIpv6Codec;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "ETHERTYPE_IPV6", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "MAC_BYTES", "HEADER_BYTES", "parseIpv6", "Lcom/shilapi/xcertplay/transport/EthernetIpv6Codec$Ipv6Frame;", "frame", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "parseIpv6View", "Lcom/shilapi/xcertplay/transport/EthernetIpv6Codec$Ipv6FrameView;", "build", "sourceMac", "destinationMac", "ipv6", "multicastDestinationMac", "addNeighborAdvertisementTargetMac", "hostMac", "writeIcmpv6Checksum", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "putU16", "target", "offset", "value", "readU16", "source", "IPV6_HEADER_BYTES", "IPV6_PAYLOAD_LENGTH_OFFSET", "IPV6_NEXT_HEADER_OFFSET", "IPV6_SOURCE_OFFSET", "IPV6_DESTINATION_OFFSET", "ICMPV6_NEXT_HEADER", "ICMPV6_NEIGHBOR_ADVERTISEMENT", "ICMPV6_NA_BYTES", "ICMPV6_NA_MIN_BYTES", "ICMPV6_TARGET_LINK_LAYER_OPTION", "Ipv6Frame", "Ipv6FrameView", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class EthernetIpv6Codec {
     public static final int ETHERTYPE_IPV6 = 34525;
@@ -21,7 +20,6 @@ public final class EthernetIpv6Codec {
     private EthernetIpv6Codec() {
     }
 
-    /* JADX INFO: compiled from: EthernetIpv6Codec.kt */
     @kotlin.Metadata(d1 = {"\u0000&\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\u0012\n\u0002\b\r\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0000\b\u0086\b\u0018\u00002\u00020\u0001B\u001f\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0003\u0012\u0006\u0010\u0005\u001a\u00020\u0003¢\u0006\u0004\b\u0006\u0010\u0007J\t\u0010\f\u001a\u00020\u0003HÆ\u0003J\t\u0010\r\u001a\u00020\u0003HÆ\u0003J\t\u0010\u000e\u001a\u00020\u0003HÆ\u0003J'\u0010\u000f\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u00032\b\b\u0002\u0010\u0005\u001a\u00020\u0003HÆ\u0001J\u0013\u0010\u0010\u001a\u00020\u00112\b\u0010\u0012\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010\u0013\u001a\u00020\u0014HÖ\u0001J\t\u0010\u0015\u001a\u00020\u0016HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\b\u0010\tR\u0011\u0010\u0004\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\n\u0010\tR\u0011\u0010\u0005\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u000b\u0010\t¨\u0006\u0017"}, d2 = {"Lcom/shilapi/xcertplay/transport/EthernetIpv6Codec$Ipv6Frame;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "sourceMac", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "destinationMac", "ipv6", "<init>", "([B[B[B)V", "getSourceMac", "()[B", "getDestinationMac", "getIpv6", "component1", "component2", "component3", "copy", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", "hashCode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "toString", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final /* data */ class Ipv6Frame {
         private final byte[] destinationMac;
@@ -41,17 +39,14 @@ public final class EthernetIpv6Codec {
             return ipv6Frame.copy(bArr, bArr2, bArr3);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final byte[] getSourceMac() {
             return this.sourceMac;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final byte[] getDestinationMac() {
             return this.destinationMac;
         }
 
-        /* JADX INFO: renamed from: component3, reason: from getter */
         public final byte[] getIpv6() {
             return this.ipv6;
         }
@@ -104,7 +99,6 @@ public final class EthernetIpv6Codec {
         }
     }
 
-    /* JADX INFO: compiled from: EthernetIpv6Codec.kt */
     @kotlin.Metadata(d1 = {"\u0000&\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\u0012\n\u0000\n\u0002\u0010\b\n\u0002\b\r\n\u0002\u0010\u000b\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0000\b\u0086\b\u0018\u00002\u00020\u0001B\u001f\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\u0006\u0010\u0006\u001a\u00020\u0005¢\u0006\u0004\b\u0007\u0010\bJ\t\u0010\u000e\u001a\u00020\u0003HÆ\u0003J\t\u0010\u000f\u001a\u00020\u0005HÆ\u0003J\t\u0010\u0010\u001a\u00020\u0005HÆ\u0003J'\u0010\u0011\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u00052\b\b\u0002\u0010\u0006\u001a\u00020\u0005HÆ\u0001J\u0013\u0010\u0012\u001a\u00020\u00132\b\u0010\u0014\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010\u0015\u001a\u00020\u0005HÖ\u0001J\t\u0010\u0016\u001a\u00020\u0017HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\t\u0010\nR\u0011\u0010\u0004\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\u000b\u0010\fR\u0011\u0010\u0006\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\r\u0010\f¨\u0006\u0018"}, d2 = {"Lcom/shilapi/xcertplay/transport/EthernetIpv6Codec$Ipv6FrameView;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "sourceMac", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "payloadOffset", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "payloadLength", "<init>", "([BII)V", "getSourceMac", "()[B", "getPayloadOffset", "()I", "getPayloadLength", "component1", "component2", "component3", "copy", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", "hashCode", "toString", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final /* data */ class Ipv6FrameView {
         private final int payloadLength;
@@ -124,17 +118,14 @@ public final class EthernetIpv6Codec {
             return ipv6FrameView.copy(bArr, i, i2);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final byte[] getSourceMac() {
             return this.sourceMac;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final int getPayloadOffset() {
             return this.payloadOffset;
         }
 
-        /* JADX INFO: renamed from: component3, reason: from getter */
         public final int getPayloadLength() {
             return this.payloadLength;
         }

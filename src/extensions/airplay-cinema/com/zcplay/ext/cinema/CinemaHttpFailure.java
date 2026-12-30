@@ -10,11 +10,9 @@ import kotlin.sequences.Sequence;
 import kotlin.sequences.SequencesKt;
 import kotlin.text.StringsKt;
 
-/* JADX INFO: compiled from: CinemaNetworkError.kt */
 @Metadata(d1 = {"\u0000 \n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0002\b\u000e\n\u0002\u0010\u000b\n\u0002\b\u0005\b\u0080\b\u0018\u0000 \u00182\u00020\u0001:\u0001\u0018B!\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\b\u0010\u0004\u001a\u0004\u0018\u00010\u0005\u0012\u0006\u0010\u0006\u001a\u00020\u0005¢\u0006\u0004\b\u0007\u0010\bJ\u0006\u0010\u000e\u001a\u00020\u0005J\t\u0010\u000f\u001a\u00020\u0003HÆ\u0003J\u000b\u0010\u0010\u001a\u0004\u0018\u00010\u0005HÆ\u0003J\t\u0010\u0011\u001a\u00020\u0005HÆ\u0003J)\u0010\u0012\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\n\b\u0002\u0010\u0004\u001a\u0004\u0018\u00010\u00052\b\b\u0002\u0010\u0006\u001a\u00020\u0005HÆ\u0001J\u0013\u0010\u0013\u001a\u00020\u00142\b\u0010\u0015\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010\u0016\u001a\u00020\u0003HÖ\u0001J\t\u0010\u0017\u001a\u00020\u0005HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\t\u0010\nR\u0013\u0010\u0004\u001a\u0004\u0018\u00010\u0005¢\u0006\b\n\u0000\u001a\u0004\b\u000b\u0010\fR\u0011\u0010\u0006\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\r\u0010\f¨\u0006\u0019"}, d2 = {"Lcom/zcplay/ext/cinema/CinemaHttpFailure;", "", "code", "", "host", "", "stage", "<init>", "(ILjava/lang/String;Ljava/lang/String;)V", "getCode", "()I", "getHost", "()Ljava/lang/String;", "getStage", "userMessage", "component1", "component2", "component3", "copy", "equals", "", "other", "hashCode", "toString", "Companion", AirPlayCinemaExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final /* data */ class CinemaHttpFailure {
 
-    /* JADX INFO: renamed from: Companion, reason: from kotlin metadata */
     public static final Companion INSTANCE = new Companion(null);
     private final int code;
     private final String host;
@@ -33,17 +31,14 @@ public final /* data */ class CinemaHttpFailure {
         return cinemaHttpFailure.copy(i, str, str2);
     }
 
-    /* JADX INFO: renamed from: component1, reason: from getter */
     public final int getCode() {
         return this.code;
     }
 
-    /* JADX INFO: renamed from: component2, reason: from getter */
     public final String getHost() {
         return this.host;
     }
 
-    /* JADX INFO: renamed from: component3, reason: from getter */
     public final String getStage() {
         return this.stage;
     }
@@ -127,7 +122,6 @@ public final /* data */ class CinemaHttpFailure {
         return this.stage + "失败（HTTP " + this.code + "）" + str3 + "\n" + str;
     }
 
-    /* JADX INFO: compiled from: CinemaNetworkError.kt */
     @Metadata(d1 = {"\u0000&\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0003\n\u0000\n\u0002\u0010\b\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\b\u0086\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J!\u0010\u0004\u001a\u0004\u0018\u00010\u00052\u0006\u0010\u0006\u001a\u00020\u00072\n\b\u0002\u0010\b\u001a\u0004\u0018\u00010\t¢\u0006\u0002\u0010\nJ\u0010\u0010\u000b\u001a\u0004\u0018\u00010\f2\u0006\u0010\u0006\u001a\u00020\u0007¨\u0006\r"}, d2 = {"Lcom/zcplay/ext/cinema/CinemaHttpFailure$Companion;", "", "<init>", "()V", "from", "Lcom/zcplay/ext/cinema/CinemaHttpFailure;", "error", "", "loadType", "", "(Ljava/lang/Throwable;Ljava/lang/Integer;)Lcom/zcplay/ext/cinema/CinemaHttpFailure;", "findResponse", "Landroidx/media3/datasource/HttpDataSource$InvalidResponseCodeException;", AirPlayCinemaExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final class Companion {
         public /* synthetic */ Companion(DefaultConstructorMarker defaultConstructorMarker) {
@@ -155,7 +149,6 @@ public final /* data */ class CinemaHttpFailure {
             return new CinemaHttpFailure(invalidResponseCodeExceptionFpLookupResp.responseCode, uri.getHost(), CinemaNetworkErrorKt.fpTheaterPullStage(loadType, uri.getPath()));
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final Throwable findResponse$lambda$0(Throwable th) {
             Intrinsics.checkNotNullParameter(th, "it");
             return th.getCause();
@@ -168,7 +161,6 @@ public final /* data */ class CinemaHttpFailure {
                     return CinemaHttpFailure.Companion.findResponse$lambda$0((Throwable) obj);
                 }
             }), 12), new Function1<Object, Boolean>() { // from class: com.zcplay.ext.cinema.CinemaHttpFailure$Companion$findResponse$$inlined$filterIsInstance$1
-                /* JADX INFO: renamed from: invoke, reason: merged with bridge method [inline-methods] */
                 public final Boolean m44invoke(Object obj) {
                     return Boolean.valueOf(obj instanceof HttpDataSource.InvalidResponseCodeException);
                 }

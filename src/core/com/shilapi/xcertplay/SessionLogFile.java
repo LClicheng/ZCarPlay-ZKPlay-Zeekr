@@ -1,12 +1,10 @@
 package com.shilapi.xcertplay;
 
-/* JADX INFO: compiled from: SessionLogFile.kt */
 @kotlin.Metadata(d1 = {"\u0000@\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\t\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\u0002\n\u0000\n\u0002\u0010\u000e\n\u0002\b\u000f\b\u0000\u0018\u0000 '2\u00020\u0001:\u0002&'B\u000f\u0012\u0006\u0010\u0002\u001a\u00020\u0003¢\u0006\u0004\b\u0004\u0010\u0005J\u000e\u0010\u0016\u001a\u00020\u00172\u0006\u0010\u0018\u001a\u00020\u0019J\u000e\u0010\u001a\u001a\u00020\u00172\u0006\u0010\u001b\u001a\u00020\u0019J\u0010\u0010\u001c\u001a\u00020\u00172\u0006\u0010\u001b\u001a\u00020\u0014H\u0002J\u0018\u0010\u001d\u001a\u00020\u00172\u0006\u0010\u001b\u001a\u00020\u00192\b\b\u0002\u0010\u001e\u001a\u00020\rJ\u0010\u0010\u001f\u001a\u00020\u00172\u0006\u0010\u0018\u001a\u00020\u0019H\u0002J\u0010\u0010 \u001a\u00020\u00172\u0006\u0010\u001b\u001a\u00020\u0019H\u0002J\u0015\u0010!\u001a\u00020\u000b2\u0006\u0010\"\u001a\u00020\rH\u0000¢\u0006\u0002\b#J\b\u0010$\u001a\u00020\u0017H\u0002J\b\u0010%\u001a\u00020\u0017H\u0016R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0006\u0010\u0007R\u000e\u0010\b\u001a\u00020\tX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\n\u001a\u00020\u000bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\f\u001a\u00020\rX\u0082\u000e¢\u0006\u0002\n\u0000R\u001e\u0010\u000f\u001a\u00020\r2\u0006\u0010\u000e\u001a\u00020\r@BX\u0080\u000e¢\u0006\b\n\u0000\u001a\u0004\b\u0010\u0010\u0011R\u0014\u0010\u0012\u001a\b\u0012\u0004\u0012\u00020\u00140\u0013X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0015\u001a\u00020\rX\u0082\u000e¢\u0006\u0002\n\u0000¨\u0006("}, d2 = {"Lcom/shilapi/xcertplay/SessionLogFile;", "Ljava/io/Closeable;", "file", "Ljava/io/File;", "<init>", "(Ljava/io/File;)V", "getFile", "()Ljava/io/File;", "lock", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "closed", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "size", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "value", "generation", "getGeneration$common", "()J", "writer", "Lcom/shilapi/xcertplay/BoundedDiagnosticWriter;", "Lcom/shilapi/xcertplay/SessionLogFile$PendingLine;", "reportedDrops", "reset", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "header", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "append", "line", "drain", "appendNow", "expectedGeneration", "clear", "write", "awaitIdle", "timeoutMillis", "awaitIdle$common", "rotate", "close", "PendingLine", "Companion", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class SessionLogFile implements java.io.Closeable {
     private static final java.util.List<java.lang.String> ARCHIVE_NAMES;
     private static final long CLOSE_FLUSH_MILLIS = 250;
 
-    /* JADX INFO: renamed from: Companion, reason: from kotlin metadata */
     public static final com.shilapi.xcertplay.SessionLogFile.Companion INSTANCE = new com.shilapi.xcertplay.SessionLogFile.Companion(null);
     public static final long MAX_BYTES = 524288;
     private static final int MAX_PENDING = 4096;
@@ -37,13 +35,10 @@ public final class SessionLogFile implements java.io.Closeable {
         return this.file;
     }
 
-    /* JADX INFO: renamed from: getGeneration$common, reason: from getter */
     public final long getGeneration() {
         return this.generation;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX INFO: compiled from: SessionLogFile.kt */
     @kotlin.Metadata(d1 = {"\u0000(\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\t\n\u0000\n\u0002\u0010\u000e\n\u0002\b\n\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0010\b\n\u0002\b\u0002\b\u0082\b\u0018\u00002\u00020\u0001B\u0017\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005¢\u0006\u0004\b\u0006\u0010\u0007J\t\u0010\f\u001a\u00020\u0003HÆ\u0003J\t\u0010\r\u001a\u00020\u0005HÆ\u0003J\u001d\u0010\u000e\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u0005HÆ\u0001J\u0013\u0010\u000f\u001a\u00020\u00102\b\u0010\u0011\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010\u0012\u001a\u00020\u0013HÖ\u0001J\t\u0010\u0014\u001a\u00020\u0005HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\b\u0010\tR\u0011\u0010\u0004\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\n\u0010\u000b¨\u0006\u0015"}, d2 = {"Lcom/shilapi/xcertplay/SessionLogFile$PendingLine;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "generation", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "text", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(JLjava/lang/String;)V", "getGeneration", "()J", "getText", "()Ljava/lang/String;", "component1", "component2", "copy", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", "hashCode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "toString", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     static final /* data */ class PendingLine {
         private final long generation;
@@ -59,12 +54,10 @@ public final class SessionLogFile implements java.io.Closeable {
             return pendingLine.copy(j, str);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final long getGeneration() {
             return this.generation;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final java.lang.String getText() {
             return this.text;
         }
@@ -133,7 +126,6 @@ public final class SessionLogFile implements java.io.Closeable {
         this.writer.enqueue(new com.shilapi.xcertplay.SessionLogFile.PendingLine(this.generation, line));
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void drain(com.shilapi.xcertplay.SessionLogFile.PendingLine line) {
         synchronized (this.lock) {
             if (line.getGeneration() == this.generation) {
@@ -166,7 +158,6 @@ public final class SessionLogFile implements java.io.Closeable {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void clear(java.lang.String header) {
         synchronized (this.lock) {
             this.generation++;
@@ -266,7 +257,6 @@ public final class SessionLogFile implements java.io.Closeable {
         }
     }
 
-    /* JADX INFO: compiled from: SessionLogFile.kt */
     @kotlin.Metadata(d1 = {"\u0000>\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\t\n\u0000\n\u0002\u0010\b\n\u0002\b\u0003\n\u0002\u0010 \n\u0002\u0010\u000e\n\u0002\b\u0004\n\u0002\u0010#\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0004\b\u0086\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0016\u0010\u0013\u001a\u00020\u00142\u0006\u0010\u0015\u001a\u00020\u00162\u0006\u0010\u0017\u001a\u00020\fJ\u0016\u0010\u0018\u001a\u00020\u00142\u0006\u0010\u0015\u001a\u00020\u00162\u0006\u0010\u0019\u001a\u00020\fR\u000e\u0010\u0004\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0007X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\t\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u0014\u0010\n\u001a\b\u0012\u0004\u0012\u00020\f0\u000bX\u0082\u0004¢\u0006\u0002\n\u0000R\u0017\u0010\r\u001a\b\u0012\u0004\u0012\u00020\f0\u000b¢\u0006\b\n\u0000\u001a\u0004\b\u000e\u0010\u000fR\u0014\u0010\u0010\u001a\b\u0012\u0004\u0012\u00020\u00120\u0011X\u0082\u0004¢\u0006\u0002\n\u0000¨\u0006\u001a"}, d2 = {"Lcom/shilapi/xcertplay/SessionLogFile$Companion;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "MAX_BYTES", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "MAX_PENDING", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "CLOSE_FLUSH_MILLIS", "UNKNOWN_SIZE", "ARCHIVE_NAMES", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "REPORT_NAMES", "getREPORT_NAMES", "()Ljava/util/List;", "openFiles", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Lcom/shilapi/xcertplay/SessionLogFile;", "appendToOpen", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "directory", "Ljava/io/File;", "line", "clearAll", "header", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final class Companion {
         public /* synthetic */ Companion(kotlin.jvm.internal.DefaultConstructorMarker defaultConstructorMarker) {

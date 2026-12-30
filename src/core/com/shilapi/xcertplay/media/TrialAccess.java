@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.media;
 
-/* JADX INFO: compiled from: TrialAccess.kt */
 @kotlin.Metadata(d1 = {"\u0000\u009c\u0001\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0002\u0010\u000e\n\u0002\u0010\t\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0002\u0010\"\n\u0002\u0010\u0002\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\b\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0007\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0011\bÆ\u0002\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0018\u0010'\u001a\n \u0006*\u0004\u0018\u00010(0(2\u0006\u0010)\u001a\u00020\u0018H\u0002J\u0010\u0010*\u001a\u00020+2\u0006\u0010)\u001a\u00020\u0018H\u0002J\u0018\u0010.\u001a\u00020+2\u0006\u0010)\u001a\u00020\u00182\u0006\u0010/\u001a\u00020\u000fH\u0002J\u0010\u00100\u001a\u0002012\u0006\u0010)\u001a\u00020\u0018H\u0002J\u0015\u00102\u001a\u00020\u000f2\u0006\u0010)\u001a\u00020\u0018H\u0000¢\u0006\u0002\b3J\u000e\u00104\u001a\u00020\u00132\u0006\u0010/\u001a\u00020\u000fJ\u000e\u00105\u001a\u00020\u00132\u0006\u00106\u001a\u000207J\u000e\u00108\u001a\u00020\u00102\u0006\u0010/\u001a\u00020\u000fJ\u000e\u00109\u001a\u00020\u00132\u0006\u0010/\u001a\u00020\u000fJ\u001a\u0010:\u001a\u0004\u0018\u00010\u000f2\u0006\u0010)\u001a\u00020\u00182\u0006\u0010/\u001a\u00020\u000fH\u0002J\u0010\u0010;\u001a\u00020\u00132\u0006\u0010)\u001a\u00020\u0018H\u0002J\u0016\u0010<\u001a\u00020=2\u0006\u0010)\u001a\u00020\u00182\u0006\u0010>\u001a\u00020?J>\u0010@\u001a\u00020?2\u0006\u0010)\u001a\u00020\u00182\u0006\u0010A\u001a\u0002072\u0006\u0010B\u001a\u00020\u000f2\b\b\u0002\u0010C\u001a\u00020\u000f2\b\b\u0002\u0010D\u001a\u00020\u000f2\b\b\u0002\u0010E\u001a\u00020\u000fH\u0002J*\u0010F\u001a\u00020G2\u0006\u0010)\u001a\u00020\u00182\u0006\u0010A\u001a\u0002072\u0012\u0010H\u001a\u000e\u0012\u0004\u0012\u00020I\u0012\u0004\u0012\u00020\"0\u001aJ\u0018\u0010J\u001a\u00020\u00132\u0006\u0010)\u001a\u00020\u00182\u0006\u0010/\u001a\u00020\u000fH\u0002J2\u0010K\u001a\u00020\u00102\u0006\u0010)\u001a\u00020\u00182\u0006\u0010/\u001a\u00020\u000f2\u0006\u0010L\u001a\u00020\u000f2\u0006\u0010M\u001a\u00020?2\b\b\u0002\u0010N\u001a\u00020\u0010H\u0002J\u000e\u0010O\u001a\u00020\"2\u0006\u0010P\u001a\u00020\u0018J \u0010Q\u001a\u00020\u00102\u0006\u0010)\u001a\u00020\u00182\u0006\u0010/\u001a\u00020\u000f2\u0006\u0010M\u001a\u00020?H\u0002J\u0006\u0010R\u001a\u00020\"J\u0010\u0010S\u001a\u00020\u00132\u0006\u0010/\u001a\u00020\u000fH\u0002J\u0010\u0010T\u001a\u00020\"2\u0006\u0010)\u001a\u00020\u0018H\u0002J\u0018\u0010U\u001a\u00020\"2\u0006\u0010)\u001a\u00020\u00182\u0006\u0010/\u001a\u00020\u000fH\u0002J\u0018\u0010V\u001a\u00020\"2\u0006\u0010)\u001a\u00020\u00182\u0006\u0010/\u001a\u00020\u000fH\u0002J\u001e\u0010W\u001a\u00020\"2\u0006\u0010)\u001a\u00020\u00182\u0006\u0010/\u001a\u00020\u000f2\u0006\u0010X\u001a\u00020\u0010J\u0016\u0010Y\u001a\u00020\u00132\u0006\u0010)\u001a\u00020\u00182\u0006\u0010/\u001a\u00020\u000fR\u0016\u0010\u0004\u001a\n \u0006*\u0004\u0018\u00010\u00050\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u001b\u0010\u0007\u001a\u00020\b8BX\u0082\u0084\u0002¢\u0006\f\n\u0004\b\u000b\u0010\f\u001a\u0004\b\t\u0010\nR\u001a\u0010\r\u001a\u000e\u0012\u0004\u0012\u00020\u000f\u0012\u0004\u0012\u00020\u00100\u000eX\u0082\u0004¢\u0006\u0002\n\u0000RN\u0010\u0011\u001aB\u0012\f\u0012\n \u0006*\u0004\u0018\u00010\u000f0\u000f\u0012\f\u0012\n \u0006*\u0004\u0018\u00010\u00130\u0013 \u0006* \u0012\f\u0012\n \u0006*\u0004\u0018\u00010\u000f0\u000f\u0012\f\u0012\n \u0006*\u0004\u0018\u00010\u00130\u0013\u0018\u00010\u00120\u0012X\u0082\u0004¢\u0006\u0002\n\u0000RN\u0010\u0014\u001aB\u0012\f\u0012\n \u0006*\u0004\u0018\u00010\u000f0\u000f\u0012\f\u0012\n \u0006*\u0004\u0018\u00010\u00130\u0013 \u0006* \u0012\f\u0012\n \u0006*\u0004\u0018\u00010\u000f0\u000f\u0012\f\u0012\n \u0006*\u0004\u0018\u00010\u00130\u0013\u0018\u00010\u00120\u0012X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0015\u001a\u00020\u0016X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\u0017\u001a\u0004\u0018\u00010\u0018X\u0082\u000e¢\u0006\u0002\n\u0000R&\u0010\u0019\u001a\u000e\u0012\u0004\u0012\u00020\u000f\u0012\u0004\u0012\u00020\u00130\u001aX\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b\u001b\u0010\u001c\"\u0004\b\u001d\u0010\u001eR2\u0010\u001f\u001a\u001a\u0012\n\u0012\b\u0012\u0004\u0012\u00020\u000f0!\u0012\u0004\u0012\u00020\u0013\u0012\u0004\u0012\u00020\"0 X\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b#\u0010$\"\u0004\b%\u0010&R\u000e\u0010,\u001a\u00020-X\u0082\u0004¢\u0006\u0002\n\u0000¨\u0006Z"}, d2 = {"Lcom/shilapi/xcertplay/media/TrialAccess;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "worker", "Ljava/util/concurrent/ExecutorService;", "kotlin.jvm.PlatformType", "handler", "Landroid/os/Handler;", "getHandler", "()Landroid/os/Handler;", "handler$delegate", "Lkotlin/Lazy;", "deadlines", "Ljava/util/concurrent/ConcurrentHashMap;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "installing", "Ljava/util/concurrent/ConcurrentHashMap$KeySetView;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "pending", "scheduled", "Ljava/lang/Runnable;", "app", "Landroid/content/Context;", "busy", "Lkotlin/Function1;", "getBusy", "()Lkotlin/jvm/functions/Function1;", "setBusy", "(Lkotlin/jvm/functions/Function1;)V", "notice", "Lkotlin/Function2;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "getNotice", "()Lkotlin/jvm/functions/Function2;", "setNotice", "(Lkotlin/jvm/functions/Function2;)V", "prefs", "Landroid/content/SharedPreferences;", "c", "root", "Ljava/io/File;", "validId", "Lkotlin/text/Regex;", "dir", "id", "boot", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "scope", "scope$shared", "isSelf", "canUpdate", "item", "Lcom/shilapi/xcertplay/media/ExtensionStoreClient$StoreExtension;", "remaining", "managed", "receipt", "official", "readOffer", "Lcom/shilapi/xcertplay/media/TrialOffer;", "obj", "Lorg/json/JSONObject;", "request", "ext", "op", "claim", "envelopeSha", "reservation", "install", "Lcom/shilapi/xcertplay/media/HotUpdateExtensions$UpdateResult;", "progress", "Lcom/shilapi/xcertplay/media/HotUpdateExtensions$ImportProgress;", "paidFile", "save", "token", "grant", "elapsed", "start", "context", "left", "refresh", "inSession", "sweep", "expire", "erase", "promoted", "version", "uninstall", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class TrialAccess {
     private static volatile android.content.Context app;
@@ -12,7 +11,6 @@ public final class TrialAccess {
         }
     });
 
-    /* JADX INFO: renamed from: handler$delegate, reason: from kotlin metadata */
     private static final kotlin.Lazy handler = kotlin.LazyKt.lazy(new kotlin.jvm.functions.Function0() { // from class: com.shilapi.xcertplay.media.TrialAccess$$ExternalSyntheticLambda1
         public final java.lang.Object invoke() {
             return com.shilapi.xcertplay.media.TrialAccess.handler_delegate$lambda$2();
@@ -39,7 +37,6 @@ public final class TrialAccess {
     };
     private static final kotlin.text.Regex validId = new kotlin.text.Regex("[a-zA-Z0-9_-][a-zA-Z0-9._-]{0,95}");
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean busy$lambda$4(java.lang.String str) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, com.shilapi.xcertplay.AppLocale.ITALIAN);
         return false;
@@ -48,7 +45,6 @@ public final class TrialAccess {
     private TrialAccess() {
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final java.lang.Thread worker$lambda$1(java.lang.Runnable runnable) {
         java.lang.Thread thread = new java.lang.Thread(runnable, "ZCarPlay-trials");
         thread.setDaemon(true);
@@ -59,12 +55,10 @@ public final class TrialAccess {
         return (android.os.Handler) handler.getValue();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final android.os.Handler handler_delegate$lambda$2() {
         return new android.os.Handler(android.os.Looper.getMainLooper());
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void scheduled$lambda$3() {
         INSTANCE.refresh();
     }
@@ -78,7 +72,6 @@ public final class TrialAccess {
         busy = function1;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit notice$lambda$5(java.util.Set set, boolean z) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(set, "<unused var>");
         return kotlin.Unit.INSTANCE;
@@ -244,7 +237,6 @@ public final class TrialAccess {
         return new com.shilapi.xcertplay.media.TrialOffer(strOptString2, iOptInt, jOptLong, zOptBoolean, zOptBoolean2, strTake, strTake2, kotlin.text.StringsKt.take(kotlin.text.StringsKt.trim(strOptString5).toString(), 64), jSONObjectOptJSONObject.optBoolean("vehicle_required"));
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void readOffer$lambda$11(android.content.Context context, java.lang.String str, java.lang.String str2) {
         android.content.Context context2;
         com.shilapi.xcertplay.media.TrialAccess trialAccess = INSTANCE;
@@ -299,7 +291,6 @@ public final class TrialAccess {
         return trialAccess.request(context, storeExtension, str, str2, str3, str4);
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     private final org.json.JSONObject request(android.content.Context c, com.shilapi.xcertplay.media.ExtensionStoreClient.StoreExtension ext, java.lang.String op, java.lang.String claim, java.lang.String envelopeSha, java.lang.String reservation) throws org.json.JSONException, kotlin.NoWhenBranchMatchedException {
         java.lang.String str = com.shilapi.xcertplay.media.ExtensionStoreClient.INSTANCE.baseUrl(c) + "/api/v1/trials/" + op;
         if (!com.shilapi.xcertplay.media.HubDeviceProof.INSTANCE.fpOpOfficial(new java.net.URI(str))) {
@@ -315,448 +306,6 @@ public final class TrialAccess {
         throw new kotlin.NoWhenBranchMatchedException();
     }
 
-    /* JADX WARN: Code duplicated, block: B:235:0x04ce A[Catch: all -> 0x051e, Exception -> 0x0520, LinkageError -> 0x0543, TryCatch #46 {Exception -> 0x0520, LinkageError -> 0x0543, all -> 0x051e, blocks: (B:230:0x04b6, B:231:0x04c1, B:235:0x04ce, B:236:0x04e0, B:233:0x04c3, B:234:0x04cd, B:247:0x050b, B:248:0x051d), top: B:487:0x00ce }] */
-    /* JADX WARN: Code duplicated, block: B:267:0x0548  */
-    /* JADX WARN: Code duplicated, block: B:294:0x059f  */
-    /* JADX WARN: Code duplicated, block: B:300:0x05c2  */
-    /* JADX WARN: Code duplicated, block: B:304:0x05d3  */
-    /* JADX WARN: Code duplicated, block: B:320:0x0615  */
-    /* JADX WARN: Code duplicated, block: B:323:0x061c  */
-    /* JADX WARN: Code duplicated, block: B:336:0x065b  */
-    /* JADX WARN: Code duplicated, block: B:352:0x069d  */
-    /* JADX WARN: Code duplicated, block: B:355:0x06a4  */
-    /* JADX WARN: Code duplicated, block: B:368:0x06e3  */
-    /* JADX WARN: Code duplicated, block: B:37:0x00b1 A[Catch: all -> 0x0559, Exception -> 0x055f, LinkageError -> 0x0565, TRY_LEAVE, TryCatch #70 {Exception -> 0x055f, LinkageError -> 0x0565, all -> 0x0559, blocks: (B:35:0x00a8, B:37:0x00b1), top: B:451:0x00a8 }] */
-    /* JADX WARN: Code duplicated, block: B:380:0x0725  */
-    /* JADX WARN: Code duplicated, block: B:383:0x072d  */
-    /* JADX WARN: Code duplicated, block: B:406:0x062e A[EXC_TOP_SPLITTER, SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:408:0x0115 A[EXC_TOP_SPLITTER, SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:412:0x06b6 A[EXC_TOP_SPLITTER, SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:416:0x073f A[EXC_TOP_SPLITTER, SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:427:0x05e7 A[EXC_TOP_SPLITTER, SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:433:0x066f A[EXC_TOP_SPLITTER, SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:445:0x06f8 A[EXC_TOP_SPLITTER, SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:46:0x0100 A[Catch: all -> 0x0522, Exception -> 0x052f, LinkageError -> 0x053c, TRY_LEAVE, TryCatch #66 {Exception -> 0x052f, LinkageError -> 0x053c, all -> 0x0522, blocks: (B:38:0x00bc, B:40:0x00d0, B:42:0x00dc, B:44:0x00e9, B:46:0x0100, B:53:0x0119, B:55:0x0144, B:57:0x0149), top: B:457:0x00bc }] */
-    /* JADX WARN: Multi-variable type inference failed */
-    /* JADX WARN: Type inference failed for: r0v14 */
-    /* JADX WARN: Type inference failed for: r0v153, types: [com.shilapi.xcertplay.media.ExtensionExecutionAccess] */
-    /* JADX WARN: Type inference failed for: r0v167, types: [com.shilapi.xcertplay.media.TrialAccess] */
-    /* JADX WARN: Type inference failed for: r0v183, types: [com.shilapi.xcertplay.media.HotUpdateExtensions] */
-    /* JADX WARN: Type inference failed for: r0v206 */
-    /* JADX WARN: Type inference failed for: r0v40 */
-    /* JADX WARN: Type inference failed for: r0v47 */
-    /* JADX WARN: Type inference failed for: r0v7 */
-    /* JADX WARN: Type inference failed for: r0v70 */
-    /* JADX WARN: Type inference failed for: r0v77 */
-    /* JADX WARN: Type inference failed for: r11v0, types: [java.lang.String] */
-    /* JADX WARN: Type inference failed for: r11v1 */
-    /* JADX WARN: Type inference failed for: r11v10 */
-    /* JADX WARN: Type inference failed for: r11v11 */
-    /* JADX WARN: Type inference failed for: r11v12, types: [com.shilapi.xcertplay.media.HotUpdateExtensions$UpdateResult] */
-    /* JADX WARN: Type inference failed for: r11v14 */
-    /* JADX WARN: Type inference failed for: r11v15 */
-    /* JADX WARN: Type inference failed for: r11v21 */
-    /* JADX WARN: Type inference failed for: r11v22 */
-    /* JADX WARN: Type inference failed for: r11v24 */
-    /* JADX WARN: Type inference failed for: r11v25 */
-    /* JADX WARN: Type inference failed for: r11v27 */
-    /* JADX WARN: Type inference failed for: r11v28 */
-    /* JADX WARN: Type inference failed for: r11v30 */
-    /* JADX WARN: Type inference failed for: r11v31 */
-    /* JADX WARN: Type inference failed for: r11v33, types: [com.shilapi.xcertplay.media.HotUpdateExtensions$UpdateResult] */
-    /* JADX WARN: Type inference failed for: r11v35 */
-    /* JADX WARN: Type inference failed for: r11v36 */
-    /* JADX WARN: Type inference failed for: r11v37 */
-    /* JADX WARN: Type inference failed for: r11v38 */
-    /* JADX WARN: Type inference failed for: r11v39 */
-    /* JADX WARN: Type inference failed for: r11v40 */
-    /* JADX WARN: Type inference failed for: r11v41, types: [java.lang.String] */
-    /* JADX WARN: Type inference failed for: r11v42 */
-    /* JADX WARN: Type inference failed for: r11v5 */
-    /* JADX WARN: Type inference failed for: r11v6 */
-    /* JADX WARN: Type inference failed for: r11v7 */
-    /* JADX WARN: Type inference failed for: r11v8 */
-    /* JADX WARN: Type inference failed for: r11v9 */
-    /* JADX WARN: Type inference failed for: r13v42, types: [java.lang.String] */
-    /* JADX WARN: Type inference failed for: r14v1, types: [java.lang.String] */
-    /* JADX WARN: Type inference failed for: r18v0 */
-    /* JADX WARN: Type inference failed for: r18v1 */
-    /* JADX WARN: Type inference failed for: r18v13 */
-    /* JADX WARN: Type inference failed for: r18v14 */
-    /* JADX WARN: Type inference failed for: r18v22 */
-    /* JADX WARN: Type inference failed for: r18v26 */
-    /* JADX WARN: Type inference failed for: r18v27 */
-    /* JADX WARN: Type inference failed for: r18v28 */
-    /* JADX WARN: Type inference failed for: r18v29 */
-    /* JADX WARN: Type inference failed for: r18v31 */
-    /* JADX WARN: Type inference failed for: r18v32 */
-    /* JADX WARN: Type inference failed for: r18v33 */
-    /* JADX WARN: Type inference failed for: r18v34 */
-    /* JADX WARN: Type inference failed for: r1v1 */
-    /* JADX WARN: Type inference failed for: r1v10, types: [android.content.Context] */
-    /* JADX WARN: Type inference failed for: r1v18, types: [android.content.Context] */
-    /* JADX WARN: Type inference failed for: r1v2 */
-    /* JADX WARN: Type inference failed for: r1v3, types: [com.shilapi.xcertplay.media.TrialAccess] */
-    /* JADX WARN: Type inference failed for: r1v37, types: [com.shilapi.xcertplay.media.HubDeviceProof] */
-    /* JADX WARN: Type inference failed for: r1v4, types: [com.shilapi.xcertplay.media.TrialAccess] */
-    /* JADX WARN: Type inference failed for: r1v48, types: [android.content.Context] */
-    /* JADX WARN: Type inference failed for: r1v5 */
-    /* JADX WARN: Type inference failed for: r1v50, types: [com.shilapi.xcertplay.media.ExtensionDeviceBinding] */
-    /* JADX WARN: Type inference failed for: r1v6, types: [android.content.Context] */
-    /* JADX WARN: Type inference failed for: r1v64 */
-    /* JADX WARN: Type inference failed for: r1v65 */
-    /* JADX WARN: Type inference failed for: r2v0, types: [android.content.Context, java.lang.Object] */
-    /* JADX WARN: Type inference failed for: r2v100, types: [android.content.Context] */
-    /* JADX WARN: Type inference failed for: r2v101 */
-    /* JADX WARN: Type inference failed for: r2v104 */
-    /* JADX WARN: Type inference failed for: r2v105 */
-    /* JADX WARN: Type inference failed for: r2v106 */
-    /* JADX WARN: Type inference failed for: r2v107 */
-    /* JADX WARN: Type inference failed for: r2v108 */
-    /* JADX WARN: Type inference failed for: r2v109 */
-    /* JADX WARN: Type inference failed for: r2v11 */
-    /* JADX WARN: Type inference failed for: r2v110 */
-    /* JADX WARN: Type inference failed for: r2v111 */
-    /* JADX WARN: Type inference failed for: r2v112 */
-    /* JADX WARN: Type inference failed for: r2v113 */
-    /* JADX WARN: Type inference failed for: r2v114 */
-    /* JADX WARN: Type inference failed for: r2v115 */
-    /* JADX WARN: Type inference failed for: r2v116 */
-    /* JADX WARN: Type inference failed for: r2v117 */
-    /* JADX WARN: Type inference failed for: r2v118 */
-    /* JADX WARN: Type inference failed for: r2v119 */
-    /* JADX WARN: Type inference failed for: r2v12 */
-    /* JADX WARN: Type inference failed for: r2v120 */
-    /* JADX WARN: Type inference failed for: r2v121 */
-    /* JADX WARN: Type inference failed for: r2v122 */
-    /* JADX WARN: Type inference failed for: r2v123 */
-    /* JADX WARN: Type inference failed for: r2v124 */
-    /* JADX WARN: Type inference failed for: r2v125 */
-    /* JADX WARN: Type inference failed for: r2v126 */
-    /* JADX WARN: Type inference failed for: r2v127 */
-    /* JADX WARN: Type inference failed for: r2v128 */
-    /* JADX WARN: Type inference failed for: r2v129 */
-    /* JADX WARN: Type inference failed for: r2v13 */
-    /* JADX WARN: Type inference failed for: r2v130 */
-    /* JADX WARN: Type inference failed for: r2v131 */
-    /* JADX WARN: Type inference failed for: r2v132 */
-    /* JADX WARN: Type inference failed for: r2v133 */
-    /* JADX WARN: Type inference failed for: r2v134 */
-    /* JADX WARN: Type inference failed for: r2v135 */
-    /* JADX WARN: Type inference failed for: r2v136 */
-    /* JADX WARN: Type inference failed for: r2v137 */
-    /* JADX WARN: Type inference failed for: r2v138 */
-    /* JADX WARN: Type inference failed for: r2v139 */
-    /* JADX WARN: Type inference failed for: r2v14 */
-    /* JADX WARN: Type inference failed for: r2v140 */
-    /* JADX WARN: Type inference failed for: r2v141 */
-    /* JADX WARN: Type inference failed for: r2v142 */
-    /* JADX WARN: Type inference failed for: r2v143 */
-    /* JADX WARN: Type inference failed for: r2v144 */
-    /* JADX WARN: Type inference failed for: r2v145 */
-    /* JADX WARN: Type inference failed for: r2v146 */
-    /* JADX WARN: Type inference failed for: r2v147 */
-    /* JADX WARN: Type inference failed for: r2v148 */
-    /* JADX WARN: Type inference failed for: r2v149 */
-    /* JADX WARN: Type inference failed for: r2v15 */
-    /* JADX WARN: Type inference failed for: r2v150 */
-    /* JADX WARN: Type inference failed for: r2v151 */
-    /* JADX WARN: Type inference failed for: r2v152 */
-    /* JADX WARN: Type inference failed for: r2v153 */
-    /* JADX WARN: Type inference failed for: r2v154 */
-    /* JADX WARN: Type inference failed for: r2v155 */
-    /* JADX WARN: Type inference failed for: r2v156 */
-    /* JADX WARN: Type inference failed for: r2v157 */
-    /* JADX WARN: Type inference failed for: r2v158 */
-    /* JADX WARN: Type inference failed for: r2v159 */
-    /* JADX WARN: Type inference failed for: r2v16 */
-    /* JADX WARN: Type inference failed for: r2v160 */
-    /* JADX WARN: Type inference failed for: r2v161 */
-    /* JADX WARN: Type inference failed for: r2v162 */
-    /* JADX WARN: Type inference failed for: r2v163 */
-    /* JADX WARN: Type inference failed for: r2v164 */
-    /* JADX WARN: Type inference failed for: r2v165 */
-    /* JADX WARN: Type inference failed for: r2v166 */
-    /* JADX WARN: Type inference failed for: r2v167 */
-    /* JADX WARN: Type inference failed for: r2v17 */
-    /* JADX WARN: Type inference failed for: r2v18 */
-    /* JADX WARN: Type inference failed for: r2v19 */
-    /* JADX WARN: Type inference failed for: r2v2 */
-    /* JADX WARN: Type inference failed for: r2v20 */
-    /* JADX WARN: Type inference failed for: r2v21, types: [android.content.Context] */
-    /* JADX WARN: Type inference failed for: r2v22, types: [android.content.Context] */
-    /* JADX WARN: Type inference failed for: r2v23 */
-    /* JADX WARN: Type inference failed for: r2v25 */
-    /* JADX WARN: Type inference failed for: r2v26 */
-    /* JADX WARN: Type inference failed for: r2v27 */
-    /* JADX WARN: Type inference failed for: r2v28 */
-    /* JADX WARN: Type inference failed for: r2v29 */
-    /* JADX WARN: Type inference failed for: r2v3 */
-    /* JADX WARN: Type inference failed for: r2v30, types: [android.content.Context] */
-    /* JADX WARN: Type inference failed for: r2v31, types: [android.content.Context] */
-    /* JADX WARN: Type inference failed for: r2v32 */
-    /* JADX WARN: Type inference failed for: r2v34 */
-    /* JADX WARN: Type inference failed for: r2v35 */
-    /* JADX WARN: Type inference failed for: r2v36 */
-    /* JADX WARN: Type inference failed for: r2v37 */
-    /* JADX WARN: Type inference failed for: r2v38 */
-    /* JADX WARN: Type inference failed for: r2v4 */
-    /* JADX WARN: Type inference failed for: r2v44 */
-    /* JADX WARN: Type inference failed for: r2v45 */
-    /* JADX WARN: Type inference failed for: r2v46 */
-    /* JADX WARN: Type inference failed for: r2v47 */
-    /* JADX WARN: Type inference failed for: r2v48 */
-    /* JADX WARN: Type inference failed for: r2v49 */
-    /* JADX WARN: Type inference failed for: r2v5 */
-    /* JADX WARN: Type inference failed for: r2v50 */
-    /* JADX WARN: Type inference failed for: r2v56 */
-    /* JADX WARN: Type inference failed for: r2v57 */
-    /* JADX WARN: Type inference failed for: r2v58 */
-    /* JADX WARN: Type inference failed for: r2v6, types: [android.content.Context] */
-    /* JADX WARN: Type inference failed for: r2v66 */
-    /* JADX WARN: Type inference failed for: r2v67 */
-    /* JADX WARN: Type inference failed for: r2v68 */
-    /* JADX WARN: Type inference failed for: r2v69 */
-    /* JADX WARN: Type inference failed for: r2v7, types: [android.content.Context] */
-    /* JADX WARN: Type inference failed for: r2v70 */
-    /* JADX WARN: Type inference failed for: r2v71 */
-    /* JADX WARN: Type inference failed for: r2v72, types: [android.content.Context] */
-    /* JADX WARN: Type inference failed for: r2v73, types: [android.content.Context] */
-    /* JADX WARN: Type inference failed for: r2v74 */
-    /* JADX WARN: Type inference failed for: r2v75 */
-    /* JADX WARN: Type inference failed for: r2v76 */
-    /* JADX WARN: Type inference failed for: r2v77 */
-    /* JADX WARN: Type inference failed for: r2v78 */
-    /* JADX WARN: Type inference failed for: r2v79 */
-    /* JADX WARN: Type inference failed for: r2v80 */
-    /* JADX WARN: Type inference failed for: r2v81 */
-    /* JADX WARN: Type inference failed for: r2v82 */
-    /* JADX WARN: Type inference failed for: r2v83 */
-    /* JADX WARN: Type inference failed for: r2v84 */
-    /* JADX WARN: Type inference failed for: r2v85 */
-    /* JADX WARN: Type inference failed for: r2v87 */
-    /* JADX WARN: Type inference failed for: r2v88 */
-    /* JADX WARN: Type inference failed for: r2v89 */
-    /* JADX WARN: Type inference failed for: r2v9 */
-    /* JADX WARN: Type inference failed for: r2v90, types: [android.content.Context] */
-    /* JADX WARN: Type inference failed for: r2v91 */
-    /* JADX WARN: Type inference failed for: r2v92 */
-    /* JADX WARN: Type inference failed for: r2v93 */
-    /* JADX WARN: Type inference failed for: r2v95 */
-    /* JADX WARN: Type inference failed for: r2v96, types: [android.content.Context] */
-    /* JADX WARN: Type inference failed for: r2v97 */
-    /* JADX WARN: Type inference failed for: r2v98 */
-    /* JADX WARN: Type inference failed for: r2v99, types: [android.content.Context] */
-    /* JADX WARN: Type inference failed for: r32v0, types: [com.shilapi.xcertplay.media.TrialAccess] */
-    /* JADX WARN: Type inference failed for: r32v1, types: [com.shilapi.xcertplay.media.TrialAccess] */
-    /* JADX WARN: Type inference failed for: r32v2, types: [com.shilapi.xcertplay.media.TrialAccess] */
-    /* JADX WARN: Type inference failed for: r32v3, types: [com.shilapi.xcertplay.media.TrialAccess] */
-    /* JADX WARN: Type inference failed for: r32v4, types: [com.shilapi.xcertplay.media.TrialAccess] */
-    /* JADX WARN: Type inference failed for: r32v5, types: [com.shilapi.xcertplay.media.TrialAccess] */
-    /* JADX WARN: Type inference failed for: r32v6, types: [com.shilapi.xcertplay.media.TrialAccess] */
-    /* JADX WARN: Type inference failed for: r33v0, types: [android.content.Context] */
-    /* JADX WARN: Type inference failed for: r3v11, types: [boolean] */
-    /* JADX WARN: Type inference failed for: r3v12 */
-    /* JADX WARN: Type inference failed for: r3v13, types: [java.lang.String] */
-    /* JADX WARN: Type inference failed for: r3v21, types: [java.lang.String] */
-    /* JADX WARN: Type inference failed for: r3v22 */
-    /* JADX WARN: Type inference failed for: r3v23, types: [com.shilapi.xcertplay.media.ExtensionStoreClient$StoreExtension] */
-    /* JADX WARN: Type inference failed for: r3v24 */
-    /* JADX WARN: Type inference failed for: r3v25 */
-    /* JADX WARN: Type inference failed for: r3v26 */
-    /* JADX WARN: Type inference failed for: r3v27, types: [java.lang.String] */
-    /* JADX WARN: Type inference failed for: r3v28 */
-    /* JADX WARN: Type inference failed for: r3v29, types: [com.shilapi.xcertplay.media.ExtensionStoreClient$StoreExtension] */
-    /* JADX WARN: Type inference failed for: r3v30 */
-    /* JADX WARN: Type inference failed for: r3v34 */
-    /* JADX WARN: Type inference failed for: r3v35 */
-    /* JADX WARN: Type inference failed for: r3v59 */
-    /* JADX WARN: Type inference failed for: r3v60 */
-    /* JADX WARN: Type inference failed for: r3v61 */
-    /* JADX WARN: Type inference failed for: r3v62 */
-    /* JADX WARN: Type inference failed for: r3v63 */
-    /* JADX WARN: Type inference failed for: r3v64 */
-    /* JADX WARN: Type inference failed for: r3v75 */
-    /* JADX WARN: Type inference failed for: r3v76 */
-    /* JADX WARN: Type inference failed for: r3v77 */
-    /* JADX WARN: Type inference failed for: r3v78 */
-    /* JADX WARN: Type inference failed for: r3v79 */
-    /* JADX WARN: Type inference failed for: r3v80 */
-    /* JADX WARN: Type inference failed for: r3v81 */
-    /* JADX WARN: Type inference failed for: r3v82 */
-    /* JADX WARN: Type inference failed for: r3v83 */
-    /* JADX WARN: Type inference failed for: r3v84 */
-    /* JADX WARN: Type inference failed for: r3v85 */
-    /* JADX WARN: Type inference failed for: r3v86 */
-    /* JADX WARN: Type inference failed for: r3v87 */
-    /* JADX WARN: Type inference failed for: r3v88 */
-    /* JADX WARN: Type inference failed for: r3v90 */
-    /* JADX WARN: Type inference failed for: r3v91 */
-    /* JADX WARN: Type inference failed for: r4v0, types: [com.shilapi.xcertplay.media.ExtensionStoreClient$StoreExtension, java.lang.Object] */
-    /* JADX WARN: Type inference failed for: r4v1 */
-    /* JADX WARN: Type inference failed for: r4v103 */
-    /* JADX WARN: Type inference failed for: r4v104 */
-    /* JADX WARN: Type inference failed for: r4v105 */
-    /* JADX WARN: Type inference failed for: r4v106 */
-    /* JADX WARN: Type inference failed for: r4v107 */
-    /* JADX WARN: Type inference failed for: r4v108 */
-    /* JADX WARN: Type inference failed for: r4v109 */
-    /* JADX WARN: Type inference failed for: r4v110 */
-    /* JADX WARN: Type inference failed for: r4v15 */
-    /* JADX WARN: Type inference failed for: r4v2, types: [java.lang.String] */
-    /* JADX WARN: Type inference failed for: r4v23 */
-    /* JADX WARN: Type inference failed for: r4v33 */
-    /* JADX WARN: Type inference failed for: r4v34 */
-    /* JADX WARN: Type inference failed for: r4v45 */
-    /* JADX WARN: Type inference failed for: r4v5 */
-    /* JADX WARN: Type inference failed for: r4v53, types: [org.json.JSONObject] */
-    /* JADX WARN: Type inference failed for: r4v54 */
-    /* JADX WARN: Type inference failed for: r4v55 */
-    /* JADX WARN: Type inference failed for: r4v6 */
-    /* JADX WARN: Type inference failed for: r4v7 */
-    /* JADX WARN: Type inference failed for: r4v80 */
-    /* JADX WARN: Type inference failed for: r4v87 */
-    /* JADX WARN: Type inference failed for: r4v90 */
-    /* JADX WARN: Type inference failed for: r4v91 */
-    /* JADX WARN: Type inference failed for: r4v95 */
-    /* JADX WARN: Type inference failed for: r4v96 */
-    /* JADX WARN: Type inference failed for: r4v97 */
-    /* JADX WARN: Type inference failed for: r4v98 */
-    /* JADX WARN: Type inference failed for: r4v99 */
-    /* JADX WARN: Type inference failed for: r5v18, types: [com.shilapi.xcertplay.media.VehicleLink] */
-    /* JADX WARN: Type inference failed for: r7v0 */
-    /* JADX WARN: Type inference failed for: r7v1, types: [java.lang.String] */
-    /* JADX WARN: Type inference failed for: r7v10 */
-    /* JADX WARN: Type inference failed for: r7v11 */
-    /* JADX WARN: Type inference failed for: r7v12 */
-    /* JADX WARN: Type inference failed for: r7v13 */
-    /* JADX WARN: Type inference failed for: r7v14 */
-    /* JADX WARN: Type inference failed for: r7v15 */
-    /* JADX WARN: Type inference failed for: r7v16, types: [org.json.JSONObject] */
-    /* JADX WARN: Type inference failed for: r7v3, types: [java.lang.String] */
-    /* JADX WARN: Type inference failed for: r7v5, types: [java.lang.String] */
-    /* JADX WARN: Type inference failed for: r8v1 */
-    /* JADX WARN: Type inference failed for: r8v10 */
-    /* JADX WARN: Type inference failed for: r8v101 */
-    /* JADX WARN: Type inference failed for: r8v104 */
-    /* JADX WARN: Type inference failed for: r8v11 */
-    /* JADX WARN: Type inference failed for: r8v110 */
-    /* JADX WARN: Type inference failed for: r8v115 */
-    /* JADX WARN: Type inference failed for: r8v116 */
-    /* JADX WARN: Type inference failed for: r8v118 */
-    /* JADX WARN: Type inference failed for: r8v119 */
-    /* JADX WARN: Type inference failed for: r8v12 */
-    /* JADX WARN: Type inference failed for: r8v120, types: [com.shilapi.xcertplay.media.TrialAccess] */
-    /* JADX WARN: Type inference failed for: r8v121 */
-    /* JADX WARN: Type inference failed for: r8v122 */
-    /* JADX WARN: Type inference failed for: r8v123 */
-    /* JADX WARN: Type inference failed for: r8v124 */
-    /* JADX WARN: Type inference failed for: r8v125 */
-    /* JADX WARN: Type inference failed for: r8v126 */
-    /* JADX WARN: Type inference failed for: r8v127 */
-    /* JADX WARN: Type inference failed for: r8v128 */
-    /* JADX WARN: Type inference failed for: r8v129 */
-    /* JADX WARN: Type inference failed for: r8v13 */
-    /* JADX WARN: Type inference failed for: r8v130 */
-    /* JADX WARN: Type inference failed for: r8v131 */
-    /* JADX WARN: Type inference failed for: r8v132 */
-    /* JADX WARN: Type inference failed for: r8v133 */
-    /* JADX WARN: Type inference failed for: r8v134 */
-    /* JADX WARN: Type inference failed for: r8v135 */
-    /* JADX WARN: Type inference failed for: r8v136 */
-    /* JADX WARN: Type inference failed for: r8v137 */
-    /* JADX WARN: Type inference failed for: r8v138 */
-    /* JADX WARN: Type inference failed for: r8v139 */
-    /* JADX WARN: Type inference failed for: r8v14 */
-    /* JADX WARN: Type inference failed for: r8v140 */
-    /* JADX WARN: Type inference failed for: r8v141 */
-    /* JADX WARN: Type inference failed for: r8v142 */
-    /* JADX WARN: Type inference failed for: r8v143 */
-    /* JADX WARN: Type inference failed for: r8v144 */
-    /* JADX WARN: Type inference failed for: r8v145 */
-    /* JADX WARN: Type inference failed for: r8v146 */
-    /* JADX WARN: Type inference failed for: r8v147 */
-    /* JADX WARN: Type inference failed for: r8v148 */
-    /* JADX WARN: Type inference failed for: r8v149 */
-    /* JADX WARN: Type inference failed for: r8v150 */
-    /* JADX WARN: Type inference failed for: r8v151 */
-    /* JADX WARN: Type inference failed for: r8v152 */
-    /* JADX WARN: Type inference failed for: r8v153 */
-    /* JADX WARN: Type inference failed for: r8v154 */
-    /* JADX WARN: Type inference failed for: r8v155 */
-    /* JADX WARN: Type inference failed for: r8v156 */
-    /* JADX WARN: Type inference failed for: r8v157 */
-    /* JADX WARN: Type inference failed for: r8v158 */
-    /* JADX WARN: Type inference failed for: r8v159 */
-    /* JADX WARN: Type inference failed for: r8v16 */
-    /* JADX WARN: Type inference failed for: r8v160 */
-    /* JADX WARN: Type inference failed for: r8v161 */
-    /* JADX WARN: Type inference failed for: r8v17 */
-    /* JADX WARN: Type inference failed for: r8v18, types: [com.shilapi.xcertplay.media.TrialAccess] */
-    /* JADX WARN: Type inference failed for: r8v19 */
-    /* JADX WARN: Type inference failed for: r8v20, types: [com.shilapi.xcertplay.media.TrialAccess] */
-    /* JADX WARN: Type inference failed for: r8v21 */
-    /* JADX WARN: Type inference failed for: r8v22 */
-    /* JADX WARN: Type inference failed for: r8v24 */
-    /* JADX WARN: Type inference failed for: r8v25 */
-    /* JADX WARN: Type inference failed for: r8v26, types: [com.shilapi.xcertplay.media.TrialAccess] */
-    /* JADX WARN: Type inference failed for: r8v27 */
-    /* JADX WARN: Type inference failed for: r8v28 */
-    /* JADX WARN: Type inference failed for: r8v3 */
-    /* JADX WARN: Type inference failed for: r8v30 */
-    /* JADX WARN: Type inference failed for: r8v31 */
-    /* JADX WARN: Type inference failed for: r8v32 */
-    /* JADX WARN: Type inference failed for: r8v33 */
-    /* JADX WARN: Type inference failed for: r8v34 */
-    /* JADX WARN: Type inference failed for: r8v35 */
-    /* JADX WARN: Type inference failed for: r8v36 */
-    /* JADX WARN: Type inference failed for: r8v4 */
-    /* JADX WARN: Type inference failed for: r8v42 */
-    /* JADX WARN: Type inference failed for: r8v43 */
-    /* JADX WARN: Type inference failed for: r8v44 */
-    /* JADX WARN: Type inference failed for: r8v45 */
-    /* JADX WARN: Type inference failed for: r8v46 */
-    /* JADX WARN: Type inference failed for: r8v47 */
-    /* JADX WARN: Type inference failed for: r8v48 */
-    /* JADX WARN: Type inference failed for: r8v5 */
-    /* JADX WARN: Type inference failed for: r8v52 */
-    /* JADX WARN: Type inference failed for: r8v53 */
-    /* JADX WARN: Type inference failed for: r8v54 */
-    /* JADX WARN: Type inference failed for: r8v57 */
-    /* JADX WARN: Type inference failed for: r8v58 */
-    /* JADX WARN: Type inference failed for: r8v59 */
-    /* JADX WARN: Type inference failed for: r8v6 */
-    /* JADX WARN: Type inference failed for: r8v60 */
-    /* JADX WARN: Type inference failed for: r8v61 */
-    /* JADX WARN: Type inference failed for: r8v62 */
-    /* JADX WARN: Type inference failed for: r8v63 */
-    /* JADX WARN: Type inference failed for: r8v64 */
-    /* JADX WARN: Type inference failed for: r8v65 */
-    /* JADX WARN: Type inference failed for: r8v66 */
-    /* JADX WARN: Type inference failed for: r8v67 */
-    /* JADX WARN: Type inference failed for: r8v70 */
-    /* JADX WARN: Type inference failed for: r8v72 */
-    /* JADX WARN: Type inference failed for: r8v73 */
-    /* JADX WARN: Type inference failed for: r8v74 */
-    /* JADX WARN: Type inference failed for: r8v79, types: [com.shilapi.xcertplay.media.ExtensionDeviceBinding] */
-    /* JADX WARN: Type inference failed for: r8v8 */
-    /* JADX WARN: Type inference failed for: r8v85 */
-    /* JADX WARN: Type inference failed for: r8v89 */
-    /* JADX WARN: Type inference failed for: r8v9 */
-    /* JADX WARN: Type inference failed for: r8v91 */
-    /* JADX WARN: Type inference failed for: r8v93 */
-    /* JADX WARN: Type inference fix 'apply assigned field type' failed
-    java.lang.UnsupportedOperationException: ArgType.getObject(), call class: class jadx.core.dex.instructions.args.ArgType$UnknownArg
-    	at jadx.core.dex.instructions.args.ArgType.getObject(ArgType.java:596)
-    	at jadx.core.dex.attributes.nodes.ClassTypeVarsAttr.getTypeVarsMapFor(ClassTypeVarsAttr.java:35)
-    	at jadx.core.dex.nodes.utils.TypeUtils.replaceClassGenerics(TypeUtils.java:177)
-    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.insertExplicitUseCast(FixTypesVisitor.java:397)
-    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.tryFieldTypeWithNewCasts(FixTypesVisitor.java:359)
-    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.applyFieldType(FixTypesVisitor.java:309)
-    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.visit(FixTypesVisitor.java:94)
-     */
-    /* JADX WARN: Unreachable blocks removed: 1, instructions: 3 */
-    /* JADX WARN: Unreachable blocks removed: 2, instructions: 2 */
     public final com.shilapi.xcertplay.media.HotUpdateExtensions.UpdateResult install(android.content.Context c, com.shilapi.xcertplay.media.ExtensionStoreClient.StoreExtension ext, kotlin.jvm.functions.Function1<? super com.shilapi.xcertplay.media.HotUpdateExtensions.ImportProgress, kotlin.Unit> progress) throws java.lang.Throwable {
         ?? Add;
         java.lang.Throwable th;
@@ -2552,7 +2101,6 @@ public final class TrialAccess {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final com.zcplay.shell.runtime.CoreBootLoader.TrialCandidate install$lambda$14(android.content.Context context, java.lang.String str, byte[] bArr, java.io.File file) {
         com.zcplay.shell.runtime.CoreBootLoader coreBootLoader = com.zcplay.shell.runtime.CoreBootLoader.INSTANCE;
         java.io.File file2 = new java.io.File(file, "runtime");
@@ -2713,7 +2261,6 @@ public final class TrialAccess {
         refresh();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final com.zcplay.shell.runtime.CoreBootLoader.TrialCandidate start$lambda$27$lambda$24(android.content.Context context, java.lang.String str, byte[] bArr, java.io.File file) {
         com.zcplay.shell.runtime.CoreBootLoader coreBootLoader = com.zcplay.shell.runtime.CoreBootLoader.INSTANCE;
         kotlin.jvm.internal.Intrinsics.checkNotNull(context);
@@ -2723,7 +2270,6 @@ public final class TrialAccess {
         return coreBootLoader.prepareTrial(context, str, bArr, file2);
     }
 
-    /* JADX WARN: Code duplicated, block: B:10:0x008a  */
     private final long left(android.content.Context c, java.lang.String id, org.json.JSONObject grant) throws org.json.JSONException {
         boolean z;
         android.content.SharedPreferences sharedPreferencesPrefs = prefs(c);
@@ -2766,7 +2312,6 @@ public final class TrialAccess {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void refresh$lambda$29(android.content.Context context) {
         INSTANCE.fpOpSweep(context);
     }
@@ -2874,12 +2419,10 @@ public final class TrialAccess {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void sweep$lambda$31(java.util.Set set) {
         notice.invoke(set, false);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void sweep$lambda$32(java.util.Set set) {
         notice.invoke(set, true);
     }

@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.airplay;
 
-/* JADX INFO: compiled from: AudioNegotiationDiagnostics.kt */
 @kotlin.Metadata(d1 = {"\u00008\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\"\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010 \n\u0000\n\u0002\u0010$\n\u0002\b\u0003\n\u0002\u0010\b\n\u0000\n\u0002\u0010\t\n\u0002\b\t\bÀ\u0002\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\"\u0010\t\u001a\b\u0012\u0004\u0012\u00020\b0\n2\u0014\u0010\u000b\u001a\u0010\u0012\u0004\u0012\u00020\b\u0012\u0006\u0012\u0004\u0018\u00010\u00010\fJ\"\u0010\r\u001a\b\u0012\u0004\u0012\u00020\b0\n2\u0014\u0010\u000e\u001a\u0010\u0012\u0004\u0012\u00020\b\u0012\u0006\u0012\u0004\u0018\u00010\u00010\fJ\u001b\u0010\u000f\u001a\b\u0012\u0004\u0012\u00020\u00100\n2\u0006\u0010\u0011\u001a\u00020\u0012H\u0000¢\u0006\u0002\b\u0013J\"\u0010\u0014\u001a\u00020\b2\u0006\u0010\u0015\u001a\u00020\b2\b\u0010\u0016\u001a\u0004\u0018\u00010\u00012\u0006\u0010\u0017\u001a\u00020\u0010H\u0002J\u0018\u0010\u0018\u001a\u00020\b2\u0006\u0010\u0019\u001a\u00020\b2\u0006\u0010\u001a\u001a\u00020\u0010H\u0002R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\u0006\u001a\b\u0012\u0004\u0012\u00020\b0\u0007X\u0082\u0004¢\u0006\u0002\n\u0000¨\u0006\u001b"}, d2 = {"Lcom/shilapi/xcertplay/airplay/AudioNegotiationDiagnostics;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "secret", "Lkotlin/text/Regex;", "strings", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "setup", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "stream", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "offer", "info", "bitIndices", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "mask", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "bitIndices$shared", "value", "key", "item", "depth", "clean", "text", "limit", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class AudioNegotiationDiagnostics {
     public static final com.shilapi.xcertplay.airplay.AudioNegotiationDiagnostics INSTANCE = new com.shilapi.xcertplay.airplay.AudioNegotiationDiagnostics();
@@ -150,7 +149,6 @@ public final class AudioNegotiationDiagnostics {
         return strJoinToString$default2 + str;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final java.lang.CharSequence value$lambda$5(int i, java.util.Map.Entry entry) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(entry, com.shilapi.xcertplay.AppLocale.ITALIAN);
         java.lang.Object key = entry.getKey();
@@ -162,7 +160,6 @@ public final class AudioNegotiationDiagnostics {
         return audioNegotiationDiagnostics.fpTidy(str, 48) + "=" + audioNegotiationDiagnostics.value(str, entry.getValue(), i + 1);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final java.lang.CharSequence value$lambda$6(java.lang.String str, int i, java.lang.Object obj) {
         return INSTANCE.value(str, obj, i + 1);
     }

@@ -4,7 +4,6 @@ import android.os.Handler;
 import android.os.SystemClock;
 import kotlin.Metadata;
 
-/* JADX INFO: compiled from: BlindSpotCameraController.kt */
 @Metadata(d1 = {"\u0000\u0011\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0002\n\u0000*\u0001\u0000\b\n\u0018\u00002\u00020\u0001J\b\u0010\u0002\u001a\u00020\u0003H\u0016¨\u0006\u0004"}, d2 = {"com/zcplay/ext/blindspot/BlindSpotCameraController$staleFrameCheck$1", "Ljava/lang/Runnable;", "run", "", BlindSpotExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class BlindSpotCameraController$staleFrameCheck$1 implements Runnable {
     final /* synthetic */ BlindSpotCameraController this$0;
@@ -35,7 +34,6 @@ public final class BlindSpotCameraController$staleFrameCheck$1 implements Runnab
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void run$lambda$1(final BlindSpotCameraController blindSpotCameraController, final BlindSpotPreviewSession blindSpotPreviewSession, final BlindSpotCameraController$staleFrameCheck$1 blindSpotCameraController$staleFrameCheck$1) {
         if (blindSpotCameraController.closed || blindSpotCameraController.pausedForHandoff || blindSpotCameraController.previewSession != blindSpotPreviewSession || blindSpotPreviewSession.getGeneration() != blindSpotCameraController.getCameraGeneration()) {
             return;
@@ -53,7 +51,6 @@ public final class BlindSpotCameraController$staleFrameCheck$1 implements Runnab
         blindSpotCameraController.fpYieldLens(BlindSpotPreemptReason.SINGLE_CAMERA_IN_USE);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void run$lambda$1$lambda$0(BlindSpotCameraController blindSpotCameraController, BlindSpotPreviewSession blindSpotPreviewSession, BlindSpotCameraController$staleFrameCheck$1 blindSpotCameraController$staleFrameCheck$1) {
         if (blindSpotCameraController.closed || blindSpotCameraController.pausedForHandoff || blindSpotCameraController.previewSession != blindSpotPreviewSession || blindSpotPreviewSession.getGeneration() != blindSpotCameraController.getCameraGeneration()) {
             return;

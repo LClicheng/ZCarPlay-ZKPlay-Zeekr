@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.network;
 
-/* JADX INFO: compiled from: LocalOnlyHotspotManager.kt */
 @kotlin.Metadata(d1 = {"\u0000Î\u0001\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u000e\n\u0002\u0010\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\t\n\u0002\b\u0002\n\u0002\u0010\b\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\b\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0007\n\u0002\u0010\u0012\n\u0000\n\u0002\u0010\"\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010 \n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\b\n\n\u0002\u0018\u0002\n\u0002\b\t\n\u0002\u0018\u0002\n\u0002\b\r\b\u0007\u0018\u0000 n2\u00020\u0001:\u0004klmnB%\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0014\b\u0002\u0010\u0004\u001a\u000e\u0012\u0004\u0012\u00020\u0006\u0012\u0004\u0012\u00020\u00070\u0005¢\u0006\u0004\b\b\u0010\tJ\u0010\u0010\u001c\u001a\u00020\u001d2\u0006\u0010\u001e\u001a\u00020\u001fH\u0016J\b\u0010 \u001a\u00020\u0007H\u0002J\u0017\u0010!\u001a\u0004\u0018\u00010\"2\u0006\u0010#\u001a\u00020$H\u0002¢\u0006\u0002\u0010%J2\u0010&\u001a\u0004\u0018\u00010'2\u0006\u0010(\u001a\u00020\u00182\u0006\u0010)\u001a\u00020*2\u0006\u0010+\u001a\u00020,2\u0006\u0010-\u001a\u00020\u00122\u0006\u0010.\u001a\u00020\u001fH\u0002J\b\u0010/\u001a\u00020\u0007H\u0016J\u0010\u00100\u001a\u00020$2\u0006\u0010-\u001a\u00020\u0012H\u0002J$\u00101\u001a\u00060\u0014R\u00020\u000e2\u0006\u0010-\u001a\u00020\u00122\u0006\u0010.\u001a\u00020\u001f2\u0006\u0010\u001e\u001a\u00020\u001fH\u0002J\u0014\u00102\u001a\u00060\u0016R\u00020\u000e2\u0006\u0010-\u001a\u00020\u0012H\u0002J\u0014\u00103\u001a\u00020,2\n\u0010\u0013\u001a\u00060\u0014R\u00020\u000eH\u0002J\u0010\u00104\u001a\u00020,2\u0006\u0010+\u001a\u000205H\u0003J\u0010\u00106\u001a\u00020,2\u0006\u0010+\u001a\u000207H\u0002J\u001c\u00108\u001a\u000e\u0012\u0004\u0012\u00020\"\u0012\u0004\u0012\u00020\u0006092\u0006\u0010+\u001a\u000205H\u0003J\u001c\u0010:\u001a\u000e\u0012\u0004\u0012\u00020\"\u0012\u0004\u0012\u00020\u0006092\u0006\u0010+\u001a\u000205H\u0003J\u0010\u0010;\u001a\u00020\"2\u0006\u0010+\u001a\u000207H\u0002J\u0018\u0010<\u001a\u00020\u00062\u0006\u0010+\u001a\u0002072\u0006\u0010=\u001a\u00020\"H\u0002J\u0018\u0010>\u001a\u00020\u00062\u0006\u0010+\u001a\u0002052\u0006\u0010=\u001a\u00020\"H\u0003J>\u0010?\u001a\u00020*2\b\u0010@\u001a\u0004\u0018\u00010A2\f\u0010B\u001a\b\u0012\u0004\u0012\u00020\u00060C2\f\u0010D\u001a\b\u0012\u0004\u0012\u00020\u00060C2\u0006\u0010-\u001a\u00020\u00122\u0006\u0010.\u001a\u00020\u001fH\u0002J0\u0010E\u001a\u0004\u0018\u00010F2\b\u0010@\u001a\u0004\u0018\u00010A2\f\u0010B\u001a\b\u0012\u0004\u0012\u00020\u00060C2\f\u0010D\u001a\b\u0012\u0004\u0012\u00020\u00060CH\u0002J\u000e\u0010G\u001a\b\u0012\u0004\u0012\u00020F0HH\u0002J\u000e\u0010I\u001a\b\u0012\u0004\u0012\u00020\u00060CH\u0002J\u0012\u0010J\u001a\b\u0012\u0004\u0012\u00020\u00060C*\u00020FH\u0002J\u000e\u0010K\u001a\u0004\u0018\u00010\u0006*\u00020FH\u0002J\u000e\u0010L\u001a\u0004\u0018\u00010M*\u00020FH\u0002J\u0010\u0010N\u001a\u00020\u00072\u0006\u0010-\u001a\u00020\u0012H\u0002J\u0010\u0010O\u001a\u00020\u00072\u0006\u0010-\u001a\u00020\u0012H\u0002J\u001e\u0010P\u001a\u00020\u00072\u0006\u0010-\u001a\u00020\u00122\f\u0010\u0015\u001a\b\u0018\u00010\u0016R\u00020\u000eH\u0002J\u0010\u0010Q\u001a\u00020\u00072\u0006\u0010R\u001a\u00020\u001fH\u0002J\u0010\u0010S\u001a\u00020\u001f2\u0006\u0010\u001e\u001a\u00020\u001fH\u0002J\u0012\u0010T\u001a\u00020\u00062\b\u0010U\u001a\u0004\u0018\u00010\u0006H\u0002J\u001a\u0010V\u001a\u00020\u00062\u0006\u0010W\u001a\u00020X2\b\u0010U\u001a\u0004\u0018\u00010\u0006H\u0002J\u0010\u0010Y\u001a\u00020X2\u0006\u0010Z\u001a\u00020\"H\u0003J\u0010\u0010[\u001a\u00020X2\u0006\u0010+\u001a\u000207H\u0002J\u0018\u0010\\\u001a\u00020\"2\u0006\u0010=\u001a\u00020\"2\u0006\u0010]\u001a\u00020\u0006H\u0002J \u0010\\\u001a\u00020\"2\u0006\u0010=\u001a\u00020\"2\u0006\u0010]\u001a\u00020\u00062\u0006\u0010^\u001a\u00020\u001aH\u0002J\f\u0010_\u001a\u00020\u0006*\u00020AH\u0002J\u0012\u0010`\u001a\u0004\u0018\u00010A2\u0006\u0010U\u001a\u00020\u0006H\u0002J\u000e\u0010a\u001a\u0004\u0018\u00010\u0006*\u00020bH\u0002J\u0010\u0010c\u001a\u00020\u00062\u0006\u0010d\u001a\u00020\"H\u0002J\u0010\u0010e\u001a\u00020\u00062\u0006\u0010=\u001a\u00020\"H\u0002J\u0014\u0010f\u001a\u0004\u0018\u00010\u00062\b\u0010U\u001a\u0004\u0018\u00010\u0006H\u0002J\u0010\u0010g\u001a\u00020\u00062\u0006\u0010h\u001a\u00020\"H\u0002J\u0016\u0010i\u001a\u00020\u00072\f\u0010j\u001a\b\u0018\u00010\u0016R\u00020\u000eH\u0002R\u001a\u0010\u0004\u001a\u000e\u0012\u0004\u0012\u00020\u0006\u0012\u0004\u0012\u00020\u00070\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u0016\u0010\n\u001a\n \f*\u0004\u0018\u00010\u000b0\u000bX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\r\u001a\u00020\u000eX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u000f\u001a\u00020\u0010X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\u0011\u001a\u0004\u0018\u00010\u0012X\u0082\u000e¢\u0006\u0002\n\u0000R\u0014\u0010\u0013\u001a\b\u0018\u00010\u0014R\u00020\u000eX\u0082\u000e¢\u0006\u0002\n\u0000R\u0014\u0010\u0015\u001a\b\u0018\u00010\u0016R\u00020\u000eX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u0017\u001a\u0004\u0018\u00010\u0018X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0019\u001a\u00020\u001aX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u001b\u001a\u00020\u001aX\u0082\u000e¢\u0006\u0002\n\u0000¨\u0006o"}, d2 = {"Lcom/shilapi/xcertplay/network/LocalOnlyHotspotManager;", "Lcom/shilapi/xcertplay/network/WirelessHotspotManager;", "context", "Landroid/content/Context;", "onDiagnostic", "Lkotlin/Function1;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Landroid/content/Context;Lkotlin/jvm/functions/Function1;)V", "connectivityManager", "Landroid/net/ConnectivityManager;", "kotlin.jvm.PlatformType", "wifiManager", "Landroid/net/wifi/WifiManager;", "stateLock", "Ljava/lang/Object;", "startAttempt", "Lcom/shilapi/xcertplay/network/LocalOnlyHotspotManager$StartAttempt;", "reservation", "Landroid/net/wifi/WifiManager$LocalOnlyHotspotReservation;", "multicastLock", "Landroid/net/wifi/WifiManager$MulticastLock;", "radioObserver", "Lcom/shilapi/xcertplay/network/LocalOnlyHotspotRadioInfo;", "stopped", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "closed", "start", "Lcom/shilapi/xcertplay/network/WirelessHotspotInfo;", "timeoutMillis", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "disconnectTwoPointFourStation", "requestHotspot", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "callback", "Landroid/net/wifi/WifiManager$LocalOnlyHotspotCallback;", "(Landroid/net/wifi/WifiManager$LocalOnlyHotspotCallback;)Ljava/lang/Integer;", "awaitRadioInfo", "Lcom/shilapi/xcertplay/network/LocalOnlyHotspotRadioInfo$Radio;", "observer", "ap", "Lcom/shilapi/xcertplay/network/LocalOnlyHotspotManager$ApInterface;", "configuration", "Lcom/shilapi/xcertplay/network/LocalOnlyHotspotManager$HotspotConfiguration;", "attempt", "deadlineNanos", "close", "createCallback", "awaitStart", "acquireMulticastLock", "readConfiguration", "readSoftApConfiguration", "Landroid/net/wifi/SoftApConfiguration;", "readWifiConfiguration", "Landroid/net/wifi/WifiConfiguration;", "readConfiguredChannel", "Lkotlin/Pair;", "readLegacySoftApChannel", "readWifiConfigurationChannel", "readWifiConfigurationBandLabel", "channel", "readLegacySoftApBandLabel", "awaitApInterface", "bssid", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "previousAddresses", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "previousUpstreams", "findInterface", "Ljava/net/NetworkInterface;", "activeInterfaces", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "upstreamInterfaceNames", "siteLocalIpv4Addresses", "interfaceBssid", "hotspotAddress", "Ljava/net/InetAddress;", "ensureStartActive", "ensureStartActiveLocked", "cleanupFailedStart", "waitNanos", "nanos", "deadlineAfter", "validateSsid", "value", "validatePassphrase", "security", "Lcom/shilapi/xcertplay/transport/Iap2WirelessSecurity;", "mapSoftApSecurity", "securityType", "mapWifiConfigurationSecurity", "requireChannel", "source", "allowAuto", "toMacAddressString", "parseMacAddress", "toEui64MacAddress", "Ljava/net/Inet6Address;", "softApBandLabel", "band", "legacyBandLabel", "unquote", "failureReason", "reason", "releaseMulticastLock", "lock", "StartAttempt", "HotspotConfiguration", "ApInterface", "Companion", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class LocalOnlyHotspotManager implements com.shilapi.xcertplay.network.WirelessHotspotManager {
     private static final com.shilapi.xcertplay.network.LocalOnlyHotspotManager.Companion Companion = new com.shilapi.xcertplay.network.LocalOnlyHotspotManager.Companion(null);
@@ -37,7 +36,6 @@ public final class LocalOnlyHotspotManager implements com.shilapi.xcertplay.netw
         super.validateReady();
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
     public LocalOnlyHotspotManager(android.content.Context context, kotlin.jvm.functions.Function1<? super java.lang.String, kotlin.Unit> function1) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(context, "context");
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(function1, "onDiagnostic");
@@ -59,25 +57,11 @@ public final class LocalOnlyHotspotManager implements com.shilapi.xcertplay.netw
         } : function1);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit _init_$lambda$0(java.lang.String str) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, com.shilapi.xcertplay.AppLocale.ITALIAN);
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX WARN: Code duplicated, block: B:173:0x02ab  */
-    /* JADX WARN: Multi-variable type inference failed */
-    /* JADX WARN: Type inference failed for: r1v0, types: [com.shilapi.xcertplay.network.LocalOnlyHotspotManager] */
-    /* JADX WARN: Type inference failed for: r1v1, types: [com.shilapi.xcertplay.network.LocalOnlyHotspotManager] */
-    /* JADX WARN: Type inference failed for: r1v2 */
-    /* JADX WARN: Type inference failed for: r1v3 */
-    /* JADX WARN: Type inference failed for: r1v4, types: [com.shilapi.xcertplay.network.LocalOnlyHotspotManager] */
-    /* JADX WARN: Type inference failed for: r2v11 */
-    /* JADX WARN: Type inference failed for: r2v12 */
-    /* JADX WARN: Type inference failed for: r2v13, types: [com.shilapi.xcertplay.network.LocalOnlyHotspotRadioInfo] */
-    /* JADX WARN: Type inference failed for: r2v20, types: [com.shilapi.xcertplay.network.LocalOnlyHotspotRadioInfo] */
-    /* JADX WARN: Type inference failed for: r2v8, types: [java.lang.Iterable] */
-    /* JADX WARN: Type inference failed for: r2v9 */
     @Override // com.shilapi.xcertplay.network.WirelessHotspotManager
     public com.shilapi.xcertplay.network.WirelessHotspotInfo start(long timeoutMillis) throws java.lang.Throwable {
         android.net.wifi.WifiManager.MulticastLock multicastLock;
@@ -345,7 +329,6 @@ public final class LocalOnlyHotspotManager implements com.shilapi.xcertplay.netw
         }
     }
 
-    /* JADX WARN: Code duplicated, block: B:31:0x00e3  */
     private final java.lang.Integer fpReqAp(android.net.wifi.WifiManager.LocalOnlyHotspotCallback localOnlyHotspotCallback) throws java.io.IOException {
         java.lang.Object obj;
         int iIntValue;
@@ -842,13 +825,6 @@ public final class LocalOnlyHotspotManager implements com.shilapi.xcertplay.netw
         return kotlin.collections.CollectionsKt.toSet(arrayList3);
     }
 
-    /* JADX WARN: Code duplicated, block: B:23:0x003e  */
-    /* JADX WARN: Code duplicated, block: B:26:0x005e  */
-    /* JADX WARN: Code duplicated, block: B:32:0x0078  */
-    /* JADX WARN: Code duplicated, block: B:39:0x0066 A[SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:41:0x0058 A[SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:43:0x0084 A[SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:45:? A[LOOP:1: B:30:0x0072->B:45:?, LOOP_END, SYNTHETIC] */
     private final java.lang.String fpOpInterfaceBssid(java.net.NetworkInterface networkInterface) {
         java.lang.Object obj;
         java.util.ArrayList arrayList;
@@ -1075,7 +1051,6 @@ public final class LocalOnlyHotspotManager implements com.shilapi.xcertplay.netw
         }, 30, (java.lang.Object) null);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final java.lang.CharSequence toMacAddressString$lambda$39(byte b) {
         java.lang.String str = java.lang.String.format("%02x", java.util.Arrays.copyOf(new java.lang.Object[]{java.lang.Integer.valueOf(b & 255)}, 1));
         kotlin.jvm.internal.Intrinsics.checkNotNullExpressionValue(str, "format(...)");
@@ -1156,7 +1131,6 @@ public final class LocalOnlyHotspotManager implements com.shilapi.xcertplay.netw
         return strSubstring;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final java.lang.String fpOpFailureReason(int i) {
         if (i == 1) {
             return "no channel available";
@@ -1173,7 +1147,6 @@ public final class LocalOnlyHotspotManager implements com.shilapi.xcertplay.netw
         return "reason " + i;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void fpDropMulticastSeal(android.net.wifi.WifiManager.MulticastLock multicastLock) {
         if (multicastLock == null) {
             return;
@@ -1186,8 +1159,6 @@ public final class LocalOnlyHotspotManager implements com.shilapi.xcertplay.netw
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX INFO: compiled from: LocalOnlyHotspotManager.kt */
     @kotlin.Metadata(d1 = {"\u0000(\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0010\u000b\n\u0002\b\u0005\b\u0002\u0018\u00002\u00020\u0001B\u0007¢\u0006\u0004\b\u0002\u0010\u0003R \u0010\u0004\u001a\b\u0018\u00010\u0005R\u00020\u0006X\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b\u0007\u0010\b\"\u0004\b\t\u0010\nR\u001c\u0010\u000b\u001a\u0004\u0018\u00010\fX\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b\r\u0010\u000e\"\u0004\b\u000f\u0010\u0010R\u001a\u0010\u0011\u001a\u00020\u0012X\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b\u0013\u0010\u0014\"\u0004\b\u0015\u0010\u0016¨\u0006\u0017"}, d2 = {"Lcom/shilapi/xcertplay/network/LocalOnlyHotspotManager$StartAttempt;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "reservation", "Landroid/net/wifi/WifiManager$LocalOnlyHotspotReservation;", "Landroid/net/wifi/WifiManager;", "getReservation", "()Landroid/net/wifi/WifiManager$LocalOnlyHotspotReservation;", "setReservation", "(Landroid/net/wifi/WifiManager$LocalOnlyHotspotReservation;)V", "failure", "Ljava/io/IOException;", "getFailure", "()Ljava/io/IOException;", "setFailure", "(Ljava/io/IOException;)V", "stopped", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "getStopped", "()Z", "setStopped", "(Z)V", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     static final class StartAttempt {
         private java.io.IOException failure;
@@ -1198,12 +1169,10 @@ public final class LocalOnlyHotspotManager implements com.shilapi.xcertplay.netw
             this.reservation = localOnlyHotspotReservation;
         }
 
-        /* JADX INFO: renamed from: fpFetchReservation, reason: from getter */
         public final android.net.wifi.WifiManager.LocalOnlyHotspotReservation getReservation() {
             return this.reservation;
         }
 
-        /* JADX INFO: renamed from: fpFetchFailure, reason: from getter */
         public final java.io.IOException getFailure() {
             return this.failure;
         }
@@ -1216,13 +1185,11 @@ public final class LocalOnlyHotspotManager implements com.shilapi.xcertplay.netw
             this.stopped = z;
         }
 
-        /* JADX INFO: renamed from: fpFetchStopped, reason: from getter */
         public final boolean getStopped() {
             return this.stopped;
         }
     }
 
-    /* JADX INFO: compiled from: LocalOnlyHotspotManager.kt */
     @kotlin.Metadata(d1 = {"\u0000(\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\u000e\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\b\n\u0002\b\u0002\n\u0002\u0010\u0012\n\u0002\b\u000f\b\u0002\u0018\u00002\u00020\u0001BC\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0003\u0012\u0006\u0010\u0005\u001a\u00020\u0006\u0012\u0006\u0010\u0007\u001a\u00020\b\u0012\b\u0010\t\u001a\u0004\u0018\u00010\u0003\u0012\b\u0010\n\u001a\u0004\u0018\u00010\u000b\u0012\u0006\u0010\f\u001a\u00020\u0003¢\u0006\u0004\b\r\u0010\u000eR\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u000f\u0010\u0010R\u0011\u0010\u0004\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0011\u0010\u0010R\u0011\u0010\u0005\u001a\u00020\u0006¢\u0006\b\n\u0000\u001a\u0004\b\u0012\u0010\u0013R\u0011\u0010\u0007\u001a\u00020\b¢\u0006\b\n\u0000\u001a\u0004\b\u0014\u0010\u0015R\u0013\u0010\t\u001a\u0004\u0018\u00010\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0016\u0010\u0010R\u0013\u0010\n\u001a\u0004\u0018\u00010\u000b¢\u0006\b\n\u0000\u001a\u0004\b\u0017\u0010\u0018R\u0011\u0010\f\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0019\u0010\u0010¨\u0006\u001a"}, d2 = {"Lcom/shilapi/xcertplay/network/LocalOnlyHotspotManager$HotspotConfiguration;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "ssid", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "passphrase", "security", "Lcom/shilapi/xcertplay/transport/Iap2WirelessSecurity;", "channel", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "bssid", "bssidBytes", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "bandLabel", "<init>", "(Ljava/lang/String;Ljava/lang/String;Lcom/shilapi/xcertplay/transport/Iap2WirelessSecurity;ILjava/lang/String;[BLjava/lang/String;)V", "getSsid", "()Ljava/lang/String;", "getPassphrase", "getSecurity", "()Lcom/shilapi/xcertplay/transport/Iap2WirelessSecurity;", "getChannel", "()I", "getBssid", "getBssidBytes", "()[B", "getBandLabel", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static final class HotspotConfiguration {
         private final java.lang.String bandLabel;
@@ -1255,7 +1222,6 @@ public final class LocalOnlyHotspotManager implements com.shilapi.xcertplay.netw
             return this.passphrase;
         }
 
-        /* JADX INFO: renamed from: fpFetchSecurity, reason: from getter */
         public final com.shilapi.xcertplay.transport.Iap2WirelessSecurity getSecurity() {
             return this.security;
         }
@@ -1268,18 +1234,15 @@ public final class LocalOnlyHotspotManager implements com.shilapi.xcertplay.netw
             return this.bssid;
         }
 
-        /* JADX INFO: renamed from: fpFetchBssidBytes, reason: from getter */
         public final byte[] getBssidBytes() {
             return this.bssidBytes;
         }
 
-        /* JADX INFO: renamed from: fpFetchFreqCaption, reason: from getter */
         public final java.lang.String getBandLabel() {
             return this.bandLabel;
         }
     }
 
-    /* JADX INFO: compiled from: LocalOnlyHotspotManager.kt */
     @kotlin.Metadata(d1 = {"\u0000\u0018\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0018\u0002\n\u0002\b\t\b\u0002\u0018\u00002\u00020\u0001B#\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\b\u0010\u0004\u001a\u0004\u0018\u00010\u0005\u0012\b\u0010\u0006\u001a\u0004\u0018\u00010\u0003¢\u0006\u0004\b\u0007\u0010\bR\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\t\u0010\nR\u0013\u0010\u0004\u001a\u0004\u0018\u00010\u0005¢\u0006\b\n\u0000\u001a\u0004\b\u000b\u0010\fR\u0013\u0010\u0006\u001a\u0004\u0018\u00010\u0003¢\u0006\b\n\u0000\u001a\u0004\b\r\u0010\n¨\u0006\u000e"}, d2 = {"Lcom/shilapi/xcertplay/network/LocalOnlyHotspotManager$ApInterface;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "name", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "hostAddress", "Ljava/net/InetAddress;", "bssid", "<init>", "(Ljava/lang/String;Ljava/net/InetAddress;Ljava/lang/String;)V", "getName", "()Ljava/lang/String;", "getHostAddress", "()Ljava/net/InetAddress;", "getBssid", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static final class ApInterface {
         private final java.lang.String bssid;
@@ -1306,7 +1269,6 @@ public final class LocalOnlyHotspotManager implements com.shilapi.xcertplay.netw
         }
     }
 
-    /* JADX INFO: compiled from: LocalOnlyHotspotManager.kt */
     @kotlin.Metadata(d1 = {"\u0000\u001a\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\t\n\u0002\b\u0004\b\u0082\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003R\u000e\u0010\u0004\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0007X\u0086T¢\u0006\u0002\n\u0000R\u0011\u0010\b\u001a\u00020\u0007¢\u0006\b\n\u0000\u001a\u0004\b\t\u0010\n¨\u0006\u000b"}, d2 = {"Lcom/shilapi/xcertplay/network/LocalOnlyHotspotManager$Companion;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "MULTICAST_LOCK_TAG", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "NANOS_PER_MILLISECOND", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "INTERFACE_POLL_NANOS", "getINTERFACE_POLL_NANOS", "()J", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static final class Companion {
         public /* synthetic */ Companion(kotlin.jvm.internal.DefaultConstructorMarker defaultConstructorMarker) {

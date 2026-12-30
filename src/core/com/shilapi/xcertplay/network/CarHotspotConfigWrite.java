@@ -1,11 +1,9 @@
 package com.shilapi.xcertplay.network;
 
-/* JADX INFO: compiled from: CarHotspotConfigWrite.kt */
 @kotlin.Metadata(d1 = {"\u0000Z\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\t\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u000e\n\u0002\u0010\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u000e\n\u0002\u0018\u0002\n\u0002\u0010\u0012\n\u0002\b\u0006\bÆ\u0002\u0018\u00002\u00020\u0001:\u0002,-B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0010\u0010\u0004\u001a\u00020\u00052\b\b\u0002\u0010\u0006\u001a\u00020\u0007JN\u0010\b\u001a\u00020\t2\u0006\u0010\n\u001a\u00020\u000b2\u0006\u0010\f\u001a\u00020\r2\b\b\u0002\u0010\u000e\u001a\u00020\u000f2\u000e\b\u0002\u0010\u0010\u001a\b\u0012\u0004\u0012\u00020\u00050\u00112\b\b\u0002\u0010\u0006\u001a\u00020\u00072\u0012\u0010\u0012\u001a\u000e\u0012\u0004\u0012\u00020\u0014\u0012\u0004\u0012\u00020\u00150\u0013J]\u0010\u0016\u001a\u00020\t2\u0006\u0010\f\u001a\u00020\r2\f\u0010\u0017\u001a\b\u0012\u0004\u0012\u00020\u00180\u00112\u0014\u0010\b\u001a\u0010\u0012\u0004\u0012\u00020\u0018\u0012\u0006\u0012\u0004\u0018\u00010\u00050\u00132\u000e\u0010\u0019\u001a\n\u0012\u0006\u0012\u0004\u0018\u00010\u00180\u00112\u0012\u0010\u0012\u001a\u000e\u0012\u0004\u0012\u00020\u0014\u0012\u0004\u0012\u00020\u00150\u0013H\u0000¢\u0006\u0002\b\u001aJ,\u0010\u001b\u001a\u00020\t2\u0006\u0010\n\u001a\u00020\u000b2\u0006\u0010\f\u001a\u00020\r2\u0012\u0010\u0012\u001a\u000e\u0012\u0004\u0012\u00020\u0014\u0012\u0004\u0012\u00020\u00150\u0013H\u0002J\u0017\u0010\u001c\u001a\u00020\u00052\b\u0010\u001d\u001a\u0004\u0018\u00010\u0018H\u0000¢\u0006\u0002\b\u001eJ\u001d\u0010\u001f\u001a\u00020\u00152\u0006\u0010\u001d\u001a\u00020\u00182\u0006\u0010\f\u001a\u00020\rH\u0000¢\u0006\u0002\b J\u001f\u0010!\u001a\u00020\u00052\b\u0010\"\u001a\u0004\u0018\u00010\u00182\u0006\u0010\f\u001a\u00020\rH\u0000¢\u0006\u0002\b#JB\u0010$\u001a\u00020\t2\u0006\u0010\n\u001a\u00020\u000b2\u0006\u0010\f\u001a\u00020\r2\u0006\u0010\u000e\u001a\u00020\u000f2\f\u0010\u0010\u001a\b\u0012\u0004\u0012\u00020\u00050\u00112\u0012\u0010\u0012\u001a\u000e\u0012\u0004\u0012\u00020\u0014\u0012\u0004\u0012\u00020\u00150\u0013H\u0002J]\u0010%\u001a\u00020\t2\"\u0010&\u001a\u001e\u0012\u0004\u0012\u00020\u0014\u0012\u0004\u0012\u00020\u0007\u0012\u0006\u0012\u0004\u0018\u00010(\u0012\u0006\u0012\u0004\u0018\u00010\u00140'2\u0006\u0010)\u001a\u00020\u00142\u0006\u0010\f\u001a\u00020\r2\u0006\u0010*\u001a\u00020\u00072\u0012\u0010\u0012\u001a\u000e\u0012\u0004\u0012\u00020\u0014\u0012\u0004\u0012\u00020\u00150\u0013H\u0000¢\u0006\u0002\b+¨\u0006."}, d2 = {"Lcom/shilapi/xcertplay/network/CarHotspotConfigWrite;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "supported", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "sdk", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "write", "Lcom/shilapi/xcertplay/network/CarHotspotConfigWrite$WriteOutcome;", "context", "Landroid/content/Context;", "credentials", "Lcom/shilapi/xcertplay/network/HotspotCredentials;", "deadline", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "isCancelled", "Lkotlin/Function0;", "log", "Lkotlin/Function1;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "writeApp", "newConfig", "Landroid/net/wifi/WifiConfiguration;", "readBack", "writeApp$shared", "writeWithApp", "isSecured", "config", "isSecured$shared", "applyTo", "applyTo$shared", "matches", "saved", "matches$shared", "writeWithAdb", "writeAdb", "shell", "Lkotlin/Function3;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "apk", "timeoutMillis", "writeAdb$shared", "Result", "WriteOutcome", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class CarHotspotConfigWrite {
     public static final com.shilapi.xcertplay.network.CarHotspotConfigWrite INSTANCE = new com.shilapi.xcertplay.network.CarHotspotConfigWrite();
 
-    /* JADX INFO: compiled from: CarHotspotConfigWrite.kt */
     @kotlin.Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
     public static final /* synthetic */ class WhenMappings {
         public static final /* synthetic */ int[] $EnumSwitchMapping$0;
@@ -24,7 +22,6 @@ public final class CarHotspotConfigWrite {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean write$lambda$0() {
         return false;
     }
@@ -33,7 +30,6 @@ public final class CarHotspotConfigWrite {
         return sdk == 25 || sdk >= 30;
     }
 
-    /* JADX INFO: compiled from: CarHotspotConfigWrite.kt */
     @kotlin.Metadata(d1 = {"\u0000\u0012\n\u0002\u0018\u0002\n\u0002\u0010\u0010\n\u0000\n\u0002\u0010\u000e\n\u0002\b\u000b\b\u0086\u0081\u0002\u0018\u00002\b\u0012\u0004\u0012\u00020\u00000\u0001B\u0011\b\u0002\u0012\u0006\u0010\u0002\u001a\u00020\u0003¢\u0006\u0004\b\u0004\u0010\u0005R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0006\u0010\u0007j\u0002\b\bj\u0002\b\tj\u0002\b\nj\u0002\b\u000bj\u0002\b\fj\u0002\b\r¨\u0006\u000e"}, d2 = {"Lcom/shilapi/xcertplay/network/CarHotspotConfigWrite$Result;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "diagnostic", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Ljava/lang/String;ILjava/lang/String;)V", "getDiagnostic", "()Ljava/lang/String;", "WRITTEN", "SKIPPED", "UNSUPPORTED_SDK", "ADB_UNAVAILABLE", "FAILED", "OPEN_REJECTED", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public enum Result {
         WRITTEN("car hotspot configuration written"),
@@ -62,7 +58,6 @@ public final class CarHotspotConfigWrite {
     private CarHotspotConfigWrite() {
     }
 
-    /* JADX INFO: compiled from: CarHotspotConfigWrite.kt */
     @kotlin.Metadata(d1 = {"\u0000(\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0002\b\n\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0010\b\n\u0002\b\u0002\b\u0086\b\u0018\u00002\u00020\u0001B\u001b\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\n\b\u0002\u0010\u0004\u001a\u0004\u0018\u00010\u0005¢\u0006\u0004\b\u0006\u0010\u0007J\t\u0010\f\u001a\u00020\u0003HÆ\u0003J\u000b\u0010\r\u001a\u0004\u0018\u00010\u0005HÆ\u0003J\u001f\u0010\u000e\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\n\b\u0002\u0010\u0004\u001a\u0004\u0018\u00010\u0005HÆ\u0001J\u0013\u0010\u000f\u001a\u00020\u00102\b\u0010\u0011\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010\u0012\u001a\u00020\u0013HÖ\u0001J\t\u0010\u0014\u001a\u00020\u0005HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\b\u0010\tR\u0013\u0010\u0004\u001a\u0004\u0018\u00010\u0005¢\u0006\b\n\u0000\u001a\u0004\b\n\u0010\u000b¨\u0006\u0015"}, d2 = {"Lcom/shilapi/xcertplay/network/CarHotspotConfigWrite$WriteOutcome;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "result", "Lcom/shilapi/xcertplay/network/CarHotspotConfigWrite$Result;", "ssid", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Lcom/shilapi/xcertplay/network/CarHotspotConfigWrite$Result;Ljava/lang/String;)V", "getResult", "()Lcom/shilapi/xcertplay/network/CarHotspotConfigWrite$Result;", "getSsid", "()Ljava/lang/String;", "component1", "component2", "copy", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", "hashCode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "toString", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final /* data */ class WriteOutcome {
         private final com.shilapi.xcertplay.network.CarHotspotConfigWrite.Result result;
@@ -78,12 +73,10 @@ public final class CarHotspotConfigWrite {
             return writeOutcome.copy(result, str);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final com.shilapi.xcertplay.network.CarHotspotConfigWrite.Result getResult() {
             return this.result;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final java.lang.String getSsid() {
             return this.ssid;
         }
@@ -140,7 +133,6 @@ public final class CarHotspotConfigWrite {
         return carHotspotConfigWrite.supported(i);
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
     public static /* synthetic */ com.shilapi.xcertplay.network.CarHotspotConfigWrite.WriteOutcome write$default(com.shilapi.xcertplay.network.CarHotspotConfigWrite carHotspotConfigWrite, android.content.Context context, com.shilapi.xcertplay.network.HotspotCredentials hotspotCredentials, long j, kotlin.jvm.functions.Function0 function0, int i, kotlin.jvm.functions.Function1 function1, int i2, java.lang.Object obj) {
         if ((i2 & 4) != 0) {
             j = Long.MAX_VALUE;
@@ -268,12 +260,10 @@ public final class CarHotspotConfigWrite {
         }, function1);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final android.net.wifi.WifiConfiguration writeWithApp$lambda$4() {
         return new android.net.wifi.WifiConfiguration();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final java.lang.Boolean writeWithApp$lambda$5(java.lang.Class cls, android.net.wifi.WifiManager wifiManager, android.net.wifi.WifiConfiguration wifiConfiguration) throws java.lang.IllegalAccessException, java.lang.reflect.InvocationTargetException {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(wifiConfiguration, "config");
         java.lang.Object objInvoke = cls.getMethod("setWifiApConfiguration", android.net.wifi.WifiConfiguration.class).invoke(wifiManager, wifiConfiguration);
@@ -283,7 +273,6 @@ public final class CarHotspotConfigWrite {
         return null;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final android.net.wifi.WifiConfiguration writeWithApp$lambda$6(java.lang.Class cls, android.net.wifi.WifiManager wifiManager) throws java.lang.IllegalAccessException, java.lang.reflect.InvocationTargetException {
         java.lang.Object objInvoke = cls.getMethod("getWifiApConfiguration", null).invoke(wifiManager, null);
         if (objInvoke instanceof android.net.wifi.WifiConfiguration) {
@@ -349,7 +338,6 @@ public final class CarHotspotConfigWrite {
         return writeOutcome2;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit writeWithAdb$lambda$7(java.util.concurrent.atomic.AtomicReference atomicReference) {
         com.shilapi.xcertplay.adb.LocalAdb localAdb = (com.shilapi.xcertplay.adb.LocalAdb) atomicReference.get();
         if (localAdb != null) {
@@ -358,18 +346,6 @@ public final class CarHotspotConfigWrite {
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX WARN: Multi-variable type inference failed */
-    /* JADX WARN: Type inference fix 'apply assigned field type' failed
-    java.lang.UnsupportedOperationException: ArgType.getObject(), call class: class jadx.core.dex.instructions.args.ArgType$PrimitiveArg
-    	at jadx.core.dex.instructions.args.ArgType.getObject(ArgType.java:596)
-    	at jadx.core.dex.attributes.nodes.ClassTypeVarsAttr.getTypeVarsMapFor(ClassTypeVarsAttr.java:35)
-    	at jadx.core.dex.nodes.utils.TypeUtils.replaceClassGenerics(TypeUtils.java:177)
-    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.insertExplicitUseCast(FixTypesVisitor.java:397)
-    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.tryFieldTypeWithNewCasts(FixTypesVisitor.java:359)
-    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.applyFieldType(FixTypesVisitor.java:309)
-    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.visit(FixTypesVisitor.java:94)
-     */
     public static final boolean writeWithAdb$lambda$10(android.content.Context context, java.util.concurrent.atomic.AtomicReference atomicReference, kotlin.jvm.functions.Function0 function0, long j, kotlin.jvm.functions.Function1 function1, java.util.concurrent.atomic.AtomicReference atomicReference2, com.shilapi.xcertplay.network.HotspotCredentials hotspotCredentials) {
         kotlin.jvm.functions.Function1 function2;
         final com.shilapi.xcertplay.adb.LocalAdb localAdb = new com.shilapi.xcertplay.adb.LocalAdb(com.shilapi.xcertplay.adb.AdbKeys.INSTANCE.load(context), null, 0, 6, null);
@@ -410,7 +386,6 @@ public final class CarHotspotConfigWrite {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final java.lang.String writeWithAdb$lambda$10$lambda$9$lambda$8(com.shilapi.xcertplay.adb.LocalAdb localAdb, java.lang.String str, int i, byte[] bArr) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, "command");
         return localAdb.shell(str, i, bArr);

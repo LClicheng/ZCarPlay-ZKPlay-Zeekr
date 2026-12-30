@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay;
 
-/* JADX INFO: compiled from: ClusterNavigation.kt */
 @kotlin.Metadata(d1 = {"\u0000X\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0002\b\u0005\n\u0002\u0010 \n\u0002\u0018\u0002\n\u0002\u0010\b\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\u0002\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\b\u0006\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\b\bÀ\u0002\u0018\u00002\u00020\u0001:\u0001/B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0018\u0010\u0010\u001a\n \u0012*\u0004\u0018\u00010\u00110\u00112\u0006\u0010\u0013\u001a\u00020\u0014H\u0002J\u000e\u0010\u0015\u001a\u00020\u00162\u0006\u0010\u0013\u001a\u00020\u0014J\u0016\u0010\u0017\u001a\u00020\u00182\u0006\u0010\u0013\u001a\u00020\u00142\u0006\u0010\u0019\u001a\u00020\u0016J\u000e\u0010\u001a\u001a\u00020\u00052\u0006\u0010\u0013\u001a\u00020\u0014J\u0016\u0010\u001b\u001a\u00020\u00052\u0006\u0010\u0013\u001a\u00020\u00142\u0006\u0010\u001c\u001a\u00020\u001dJ\u001e\u0010\u001e\u001a\u00020\u00182\u0006\u0010\u0013\u001a\u00020\u00142\u0006\u0010\u001c\u001a\u00020\u001d2\u0006\u0010\u001b\u001a\u00020\u0005J\u0016\u0010\u001f\u001a\u00020\u00182\u0006\u0010\u0013\u001a\u00020\u00142\u0006\u0010\u001a\u001a\u00020\u0005J\u000e\u0010 \u001a\u00020\r2\u0006\u0010\u0013\u001a\u00020\u0014J\u0016\u0010!\u001a\u00020\u00182\u0006\u0010\u0013\u001a\u00020\u00142\u0006\u0010\"\u001a\u00020\rJ\u000e\u0010#\u001a\u00020$2\u0006\u0010\u0013\u001a\u00020\u0014J\u0016\u0010%\u001a\u00020\u00182\u0006\u0010\u0013\u001a\u00020\u00142\u0006\u0010&\u001a\u00020$J\u000e\u0010'\u001a\u00020(2\u0006\u0010\u0013\u001a\u00020\u0014J\u0014\u0010)\u001a\b\u0012\u0004\u0012\u00020\u001d0\u000b2\u0006\u0010\u0013\u001a\u00020\u0014J \u0010*\u001a\u0004\u0018\u00010\u001d2\u0006\u0010\u0013\u001a\u00020\u00142\u000e\b\u0002\u0010)\u001a\b\u0012\u0004\u0012\u00020\u001d0\u000bJ\"\u0010+\u001a\u000e\u0012\u0004\u0012\u00020\r\u0012\u0004\u0012\u00020\r0\f2\u0006\u0010,\u001a\u00020\r2\u0006\u0010-\u001a\u00020\rJ*\u0010+\u001a\u000e\u0012\u0004\u0012\u00020\r\u0012\u0004\u0012\u00020\r0\f2\u0006\u0010,\u001a\u00020\r2\u0006\u0010-\u001a\u00020\r2\u0006\u0010.\u001a\u00020\rR\u000e\u0010\u0004\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0007\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\t\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R#\u0010\n\u001a\u0014\u0012\u0010\u0012\u000e\u0012\u0004\u0012\u00020\r\u0012\u0004\u0012\u00020\r0\f0\u000b¢\u0006\b\n\u0000\u001a\u0004\b\u000e\u0010\u000f¨\u00060"}, d2 = {"Lcom/shilapi/xcertplay/ClusterNavigation;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "PREFS", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "ENABLED", "TARGET", "STREAM_WIDTH", "AUTO", "resolutions", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Lkotlin/Pair;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "getResolutions", "()Ljava/util/List;", "prefs", "Landroid/content/SharedPreferences;", "kotlin.jvm.PlatformType", "c", "Landroid/content/Context;", com.shilapi.xcertplay.ClusterNavigation.ENABLED, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "setEnabled", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "value", com.shilapi.xcertplay.ClusterNavigation.TARGET, "note", "panel", "Lcom/shilapi/xcertplay/ClusterNavigation$Panel;", "saveNote", "select", "resolution", "setResolution", "index", "tuning", "Lcom/shilapi/xcertplay/MapTuning;", "saveTuning", "settings", "stream", "Lcom/shilapi/xcertplay/airplay/AirPlayDisplayConfig;", "panels", "resolve", "viewport", "w", "h", "widthExpand", "Panel", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class ClusterNavigation {
     public static final java.lang.String AUTO = "auto";
@@ -114,7 +113,6 @@ public final class ClusterNavigation {
         return com.shilapi.xcertplay.airplay.CarPlayClusterDisplay.config$default(com.shilapi.xcertplay.airplay.CarPlayClusterDisplay.INSTANCE, ((java.lang.Number) pair.component1()).intValue(), ((java.lang.Number) pair.component2()).intValue(), 100, 0, 0, com.shilapi.xcertplay.airplay.CarPlayClusterDisplay.Content.MAP, null, null, com.shilapi.xcertplay.airplay.CarPlayClusterDisplay.INSTANCE.fpFetchPercentCore(), 216, null);
     }
 
-    /* JADX INFO: compiled from: ClusterNavigation.kt */
     @kotlin.Metadata(d1 = {"\u0000(\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\b\n\u0002\b\u000b\n\u0002\u0010\u000e\n\u0002\b\u0005\n\u0002\u0010\u000b\n\u0002\b\u000b\b\u0086\b\u0018\u00002\u00020\u0001B\u001f\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\u0006\u0010\u0006\u001a\u00020\u0005¢\u0006\u0004\b\u0007\u0010\bJ\t\u0010\u001a\u001a\u00020\u0003HÆ\u0003J\t\u0010\u001b\u001a\u00020\u0005HÆ\u0003J\t\u0010\u001c\u001a\u00020\u0005HÆ\u0003J'\u0010\u001d\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u00052\b\b\u0002\u0010\u0006\u001a\u00020\u0005HÆ\u0001J\u0013\u0010\u001e\u001a\u00020\u00172\b\u0010\u001f\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010 \u001a\u00020\u0005HÖ\u0001J\t\u0010!\u001a\u00020\u0011HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\t\u0010\nR\u0011\u0010\u0004\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\u000b\u0010\fR\u0011\u0010\u0006\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\r\u0010\fR\u0011\u0010\u000e\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\u000f\u0010\fR\u0011\u0010\u0010\u001a\u00020\u0011¢\u0006\b\n\u0000\u001a\u0004\b\u0012\u0010\u0013R\u0011\u0010\u0014\u001a\u00020\u0011¢\u0006\b\n\u0000\u001a\u0004\b\u0015\u0010\u0013R\u0011\u0010\u0016\u001a\u00020\u00178F¢\u0006\u0006\u001a\u0004\b\u0018\u0010\u0019¨\u0006\""}, d2 = {"Lcom/shilapi/xcertplay/ClusterNavigation$Panel;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "display", "Landroid/view/Display;", "width", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.MapEmbedService.KEY_HEIGHT, "<init>", "(Landroid/view/Display;II)V", "getDisplay", "()Landroid/view/Display;", "getWidth", "()I", "getHeight", "id", "getId", "name", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "getName", "()Ljava/lang/String;", "key", "getKey", "cluster", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "getCluster", "()Z", "component1", "component2", "component3", "copy", "equals", "other", "hashCode", "toString", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final /* data */ class Panel {
         private final android.view.Display display;
@@ -137,17 +135,14 @@ public final class ClusterNavigation {
             return panel.copy(display, i, i2);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final android.view.Display getDisplay() {
             return this.display;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final int getWidth() {
             return this.width;
         }
 
-        /* JADX INFO: renamed from: component3, reason: from getter */
         public final int getHeight() {
             return this.height;
         }
@@ -267,7 +262,6 @@ public final class ClusterNavigation {
             }
         }
         return kotlin.collections.CollectionsKt.sortedWith(arrayList, new java.util.Comparator() { // from class: com.shilapi.xcertplay.ClusterNavigation$panels$$inlined$sortedBy$1
-            /* JADX WARN: Multi-variable type inference failed */
             @Override // java.util.Comparator
             public final int compare(T t, T t2) {
                 return kotlin.comparisons.ComparisonsKt.compareValues(java.lang.Integer.valueOf(((com.shilapi.xcertplay.ClusterNavigation.Panel) t).getId()), java.lang.Integer.valueOf(((com.shilapi.xcertplay.ClusterNavigation.Panel) t2).getId()));
@@ -275,7 +269,6 @@ public final class ClusterNavigation {
         });
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
     public static /* synthetic */ com.shilapi.xcertplay.ClusterNavigation.Panel resolve$default(com.shilapi.xcertplay.ClusterNavigation clusterNavigation, android.content.Context context, java.util.List list, int i, java.lang.Object obj) {
         if ((i & 2) != 0) {
             list = clusterNavigation.panels(context);

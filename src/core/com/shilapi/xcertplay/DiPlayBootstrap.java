@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay;
 
-/* JADX INFO: compiled from: DiPlayBootstrap.kt */
 @kotlin.Metadata(d1 = {"\u00000\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0018\u0002\n\u0000\bÀ\u0002\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0016\u0010\u0006\u001a\u00020\u00072\u0006\u0010\b\u001a\u00020\t2\u0006\u0010\n\u001a\u00020\u000bJ\u000e\u0010\f\u001a\u00020\r2\u0006\u0010\u000e\u001a\u00020\u000fR\u000e\u0010\u0004\u001a\u00020\u0005X\u0082\u000e¢\u0006\u0002\n\u0000¨\u0006\u0010"}, d2 = {"Lcom/shilapi/xcertplay/DiPlayBootstrap;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "ready", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "ensure", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "context", "Landroid/content/Context;", "mfiTarget", "Lcom/shilapi/xcertplay/orchestration/MfiTarget;", "deviceId", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "identity", "Lcom/shilapi/xcertplay/airplay/AirPlayIdentity;", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class DiPlayBootstrap {
     public static final com.shilapi.xcertplay.DiPlayBootstrap INSTANCE = new com.shilapi.xcertplay.DiPlayBootstrap();
@@ -90,7 +89,6 @@ public final class DiPlayBootstrap {
         }, 30, (java.lang.Object) null);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final java.lang.CharSequence deviceId$lambda$4(byte b) {
         java.lang.String str = java.lang.String.format("%02X", java.util.Arrays.copyOf(new java.lang.Object[]{java.lang.Integer.valueOf(b & 255)}, 1));
         kotlin.jvm.internal.Intrinsics.checkNotNullExpressionValue(str, "format(...)");

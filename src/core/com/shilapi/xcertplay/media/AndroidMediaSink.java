@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.media;
 
-/* JADX INFO: compiled from: AndroidMediaSink.kt */
 @kotlin.Metadata(d1 = {"\u0000î\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\b\n\u0002\b\u0002\n\u0002\u0010\u000b\n\u0002\b\u0007\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\u0010\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\u0010\u000e\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\b\b\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0002\b\b\n\u0002\u0010\t\n\u0002\b\u0007\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010#\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u000b\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\r\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u000e\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u0012\n\u0000\n\u0002\u0018\u0002\n\u0002\b\b\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\b\b\n\u0002\u0010 \n\u0002\b\u0007\n\u0002\u0018\u0002\n\u0002\b\u0013\n\u0002\u0018\u0002\n\u0002\b\u000f\n\u0002\u0018\u0002\n\u0002\b\u0010\u0018\u0000 \u008b\u00022\u00020\u0001:\u0004\u008a\u0002\u008b\u0002BÑ\u0003\u0012\n\b\u0002\u0010\u0002\u001a\u0004\u0018\u00010\u0003\u0012\b\b\u0002\u0010\u0004\u001a\u00020\u0005\u0012\b\b\u0002\u0010\u0006\u001a\u00020\u0005\u0012\b\b\u0002\u0010\u0007\u001a\u00020\b\u0012\b\b\u0002\u0010\t\u001a\u00020\b\u0012\b\b\u0002\u0010\n\u001a\u00020\b\u0012\b\b\u0002\u0010\u000b\u001a\u00020\b\u0012\b\b\u0002\u0010\f\u001a\u00020\u0005\u0012\b\b\u0002\u0010\r\u001a\u00020\u0005\u0012\b\b\u0002\u0010\u000e\u001a\u00020\u0005\u0012\n\b\u0002\u0010\u000f\u001a\u0004\u0018\u00010\u0010\u0012\b\b\u0002\u0010\u0011\u001a\u00020\u0005\u0012\u001c\b\u0002\u0010\u0012\u001a\u0016\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\b\u0012\u0004\u0012\u00020\u0014\u0018\u00010\u0013\u0012\b\b\u0002\u0010\u0015\u001a\u00020\u0005\u0012\u0014\b\u0002\u0010\u0016\u001a\u000e\u0012\u0004\u0012\u00020\u0018\u0012\u0004\u0012\u00020\u00140\u0017\u0012\u0014\b\u0002\u0010\u0019\u001a\u000e\u0012\u0004\u0012\u00020\b\u0012\u0004\u0012\u00020\u00140\u0017\u0012\b\b\u0002\u0010\u001a\u001a\u00020\b\u0012\b\b\u0002\u0010\u001b\u001a\u00020\b\u0012\u000e\b\u0002\u0010\u001c\u001a\b\u0012\u0004\u0012\u00020\b0\u001d\u0012\b\b\u0002\u0010\u001e\u001a\u00020\u0005\u0012\b\b\u0002\u0010\u001f\u001a\u00020\u0005\u0012\b\b\u0002\u0010 \u001a\u00020\b\u0012\b\b\u0002\u0010!\u001a\u00020\b\u0012\b\b\u0002\u0010\"\u001a\u00020\b\u0012\b\b\u0002\u0010#\u001a\u00020\b\u0012\u000e\b\u0002\u0010$\u001a\b\u0012\u0004\u0012\u00020\u00140\u001d\u0012\u0012\b\u0002\u0010%\u001a\f\u0012\u0006\u0012\u0004\u0018\u00010&\u0018\u00010\u001d\u0012\b\b\u0002\u0010'\u001a\u00020\b\u0012\u0014\b\u0002\u0010(\u001a\u000e\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u00140\u0017\u0012\u0014\b\u0002\u0010)\u001a\u000e\u0012\u0004\u0012\u00020\u0018\u0012\u0004\u0012\u00020\u00140\u0017\u0012\u0014\b\u0002\u0010*\u001a\u000e\u0012\u0004\u0012\u00020\b\u0012\u0004\u0012\u00020\u00140\u0017\u0012\b\b\u0002\u0010+\u001a\u00020,\u0012\b\b\u0002\u0010-\u001a\u00020,\u0012\u0014\b\u0002\u0010.\u001a\u000e\u0012\u0004\u0012\u00020\u0018\u0012\u0004\u0012\u00020\u00140\u0017¢\u0006\u0004\b/\u00100J\u000e\u0010M\u001a\u00020\u00142\u0006\u0010N\u001a\u00020\u0005J \u0010O\u001a\u00020\u00142\u0006\u0010P\u001a\u00020\b2\u0006\u0010Q\u001a\u00020\b2\u0006\u0010R\u001a\u00020\bH\u0002J\u0010\u0010S\u001a\u00020\b2\u0006\u0010T\u001a\u00020UH\u0002J\b\u0010V\u001a\u00020\bH\u0002J\u0018\u0010W\u001a\u00020\u00142\u0006\u0010T\u001a\u00020U2\u0006\u0010X\u001a\u00020\bH\u0002J\u0018\u0010Y\u001a\u00020\u00142\u0006\u0010P\u001a\u00020\b2\u0006\u0010Z\u001a\u00020\bH\u0002J\b\u0010[\u001a\u00020\u0014H\u0002J\u0010\u0010^\u001a\u00020\u00142\u0006\u0010_\u001a\u00020\bH\u0016J\u000e\u0010`\u001a\u00020\u00142\u0006\u0010a\u001a\u00020\u0005J\u0007\u0010\u0088\u0001\u001a\u00020UJ\u0010\u0010\u0089\u0001\u001a\u00020\u00142\u0007\u0010\u008a\u0001\u001a\u00020\bJ\u0011\u0010\u008b\u0001\u001a\u00020\u00142\b\u0010\u008c\u0001\u001a\u00030\u0084\u0001J\u0010\u0010\u008d\u0001\u001a\u00020\u00142\u0007\u0010\u008a\u0001\u001a\u00020\bJ\u0010\u0010\u008e\u0001\u001a\u00020\u00142\u0007\u0010\u008a\u0001\u001a\u00020\bJ\u0010\u0010\u008f\u0001\u001a\u00020\u00142\u0007\u0010\u0090\u0001\u001a\u00020\u0005J\u0014\u0010¨\u0001\u001a\u0004\u0018\u00010\u00032\u0007\u0010©\u0001\u001a\u00020\u0005H\u0002J\u0012\u0010ª\u0001\u001a\u00020\b2\u0007\u0010©\u0001\u001a\u00020\u0005H\u0002J\u001d\u0010«\u0001\u001a\u00020\u00142\u0007\u0010¬\u0001\u001a\u00020U2\t\u0010\u00ad\u0001\u001a\u0004\u0018\u00010\u0018H\u0002J\u0012\u0010®\u0001\u001a\u00020\u00142\u0007\u0010©\u0001\u001a\u00020\u0005H\u0002J!\u0010º\u0001\u001a\u00020\u00142\u0007\u0010©\u0001\u001a\u00020\u00052\r\u0010»\u0001\u001a\b\u0012\u0004\u0012\u00020\u00140\u001dH\u0016J'\u0010¼\u0001\u001a\u00020\u00142\u0007\u0010©\u0001\u001a\u00020\u00052\u0013\u0010»\u0001\u001a\u000e\u0012\u0004\u0012\u00020\u0018\u0012\u0004\u0012\u00020\u00140\u0017H\u0016J\u0012\u0010½\u0001\u001a\u00020\u00142\u0007\u0010©\u0001\u001a\u00020\u0005H\u0002J\u0018\u0010¾\u0001\u001a\u00020\u00142\u0007\u0010©\u0001\u001a\u00020\u00052\u0006\u0010\u0002\u001a\u00020\u0003J\u0018\u0010¿\u0001\u001a\u00020\u00142\u0007\u0010©\u0001\u001a\u00020\u00052\u0006\u0010\u0002\u001a\u00020\u0003J\u0010\u0010À\u0001\u001a\u00020\b2\u0007\u0010©\u0001\u001a\u00020\u0005J\u0019\u0010Á\u0001\u001a\u00030Â\u00012\u0006\u0010\u0002\u001a\u00020\u00032\u0007\u0010Ã\u0001\u001a\u00020\bJ.\u0010Ä\u0001\u001a\u00020\b2\u0007\u0010©\u0001\u001a\u00020\u00052\u0007\u0010Å\u0001\u001a\u00020j2\b\u0010Æ\u0001\u001a\u00030Ç\u00012\u0007\u0010È\u0001\u001a\u00020UH\u0002J\u001b\u0010É\u0001\u001a\u00020\u00142\u0007\u0010©\u0001\u001a\u00020\u00052\u0007\u0010Å\u0001\u001a\u00020jH\u0002J\u0010\u0010Ê\u0001\u001a\u00020\b2\u0007\u0010Ë\u0001\u001a\u00020UJ\u0016\u0010Ì\u0001\u001a\u00020\u00142\r\u0010Í\u0001\u001a\b\u0012\u0004\u0012\u00020\u00140\u001dJ\u0012\u0010Î\u0001\u001a\u00020\u00142\u0007\u0010Å\u0001\u001a\u00020jH\u0002J\u0016\u0010Ï\u0001\u001a\u000f\u0012\n\u0012\b\u0012\u0004\u0012\u00020\u00140\u001d0Ð\u0001H\u0002J\n\u0010×\u0001\u001a\u0005\u0018\u00010Ø\u0001J\u0010\u0010Ù\u0001\u001a\u00020\u00142\u0007\u0010©\u0001\u001a\u00020\u0005J#\u0010Ú\u0001\u001a\u00020\u00142\u0007\u0010©\u0001\u001a\u00020\u00052\u0007\u0010Û\u0001\u001a\u00020\u00182\b\u0010\u0002\u001a\u0004\u0018\u00010\u0003J\u0019\u0010´\u0001\u001a\t\u0012\u0004\u0012\u00020j0Ð\u00012\u0007\u0010©\u0001\u001a\u00020\u0005H\u0002J$\u0010Ü\u0001\u001a\u00020\u00142\u001b\u0010Ý\u0001\u001a\u0016\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\b\u0012\u0004\u0012\u00020\u0014\u0018\u00010\u0013J\u001c\u0010Þ\u0001\u001a\u00020\u00142\u0007\u0010©\u0001\u001a\u00020\u00052\b\u0010ß\u0001\u001a\u00030\u0099\u0001H\u0016J\u001c\u0010à\u0001\u001a\u00020\u00142\u0007\u0010©\u0001\u001a\u00020\u00052\b\u0010á\u0001\u001a\u00030·\u0001H\u0016J\u001c\u0010â\u0001\u001a\u00020\u00142\u0007\u0010©\u0001\u001a\u00020\u00052\b\u0010ã\u0001\u001a\u00030·\u0001H\u0016J.\u0010â\u0001\u001a\u00020\u00142\u0007\u0010©\u0001\u001a\u00020\u00052\b\u0010ã\u0001\u001a\u00030·\u00012\u0007\u0010ä\u0001\u001a\u00020U2\u0007\u0010å\u0001\u001a\u00020UH\u0016J\u001a\u0010æ\u0001\u001a\u00020\u00142\u0007\u0010©\u0001\u001a\u00020\u00052\u0006\u0010P\u001a\u00020\bH\u0016J\u0012\u0010ç\u0001\u001a\u00020\u00142\u0007\u0010è\u0001\u001a\u00020\u0018H\u0016J%\u0010é\u0001\u001a\u00020\u00142\u0007\u0010ê\u0001\u001a\u0002032\b\u0010ë\u0001\u001a\u00030ì\u00012\u0007\u0010í\u0001\u001a\u00020\u0005H\u0016J\u0012\u0010î\u0001\u001a\u00020\u00142\u0007\u0010ï\u0001\u001a\u00020\bH\u0016J\u0012\u0010ð\u0001\u001a\u00020\u00142\u0007\u0010ñ\u0001\u001a\u00020\u0005H\u0016J\u0012\u0010ò\u0001\u001a\u00020\u00142\u0007\u0010\u00ad\u0001\u001a\u00020\u0018H\u0016J/\u0010ó\u0001\u001a\u00020\u00142\u0007\u0010ê\u0001\u001a\u0002032\b\u0010ë\u0001\u001a\u00030ì\u00012\b\u0010ô\u0001\u001a\u00030·\u00012\u0007\u0010õ\u0001\u001a\u00020\u0005H\u0016J\u0012\u0010ö\u0001\u001a\u00020\u00142\u0007\u0010ê\u0001\u001a\u000203H\u0016J\u0012\u0010÷\u0001\u001a\u00020\u00142\u0007\u0010ê\u0001\u001a\u000203H\u0016J\t\u0010ø\u0001\u001a\u00020\u0014H\u0002J\u001a\u0010ù\u0001\u001a\u00020\u00142\u0007\u0010ê\u0001\u001a\u0002032\u0006\u0010P\u001a\u00020\bH\u0002J\u001c\u0010ú\u0001\u001a\u00020\u00142\u0007\u0010ê\u0001\u001a\u0002032\b\u0010û\u0001\u001a\u00030ü\u0001H\u0016J\u0012\u0010ý\u0001\u001a\u00020\u00142\u0007\u0010ê\u0001\u001a\u000203H\u0016J\u0012\u0010þ\u0001\u001a\u00020\u00142\u0007\u0010ê\u0001\u001a\u000203H\u0002J\u0012\u0010ÿ\u0001\u001a\u00020\u00142\u0007\u0010ê\u0001\u001a\u000203H\u0002J\u0014\u0010\u0080\u0002\u001a\u00020\u00142\t\u0010ê\u0001\u001a\u0004\u0018\u000103H\u0002J\u001b\u0010\u0081\u0002\u001a\u00020\u00142\u0007\u0010\u0082\u0002\u001a\u0002032\u0007\u0010\u00ad\u0001\u001a\u00020\u0018H\u0002J\u0012\u0010\u0083\u0002\u001a\u00020\u00142\u0007\u0010\u0082\u0002\u001a\u000203H\u0002J\u0007\u0010\u0084\u0002\u001a\u00020\u0014J\u0012\u0010\u0085\u0002\u001a\u00020j2\u0007\u0010©\u0001\u001a\u00020\u0005H\u0002J4\u0010\u0086\u0002\u001a\u00020j2\u0007\u0010©\u0001\u001a\u00020\u00052\b\u0010\u0002\u001a\u0004\u0018\u00010\u00032\u000b\b\u0002\u0010\u0087\u0002\u001a\u0004\u0018\u00010\u00182\t\b\u0002\u0010\u0088\u0002\u001a\u00020\bH\u0002J\u001e\u0010\u0089\u0002\u001a\u0004\u0018\u00010}2\u0007\u0010ê\u0001\u001a\u0002032\b\u0010ë\u0001\u001a\u00030ì\u0001H\u0002R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0007\u001a\u00020\bX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\t\u001a\u00020\bX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\n\u001a\u00020\bX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u000b\u001a\u00020\bX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\f\u001a\u00020\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\r\u001a\u00020\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0011\u001a\u00020\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0015\u001a\u00020\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010\u0016\u001a\u000e\u0012\u0004\u0012\u00020\u0018\u0012\u0004\u0012\u00020\u00140\u0017X\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010\u0019\u001a\u000e\u0012\u0004\u0012\u00020\b\u0012\u0004\u0012\u00020\u00140\u0017X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u001a\u001a\u00020\bX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u001b\u001a\u00020\bX\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\u001c\u001a\b\u0012\u0004\u0012\u00020\b0\u001dX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u001e\u001a\u00020\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u001f\u001a\u00020\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010 \u001a\u00020\bX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010!\u001a\u00020\bX\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010$\u001a\b\u0012\u0004\u0012\u00020\u00140\u001dX\u0082\u0004¢\u0006\u0002\n\u0000R\u0018\u0010%\u001a\f\u0012\u0006\u0012\u0004\u0018\u00010&\u0018\u00010\u001dX\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010(\u001a\u000e\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u00140\u0017X\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010)\u001a\u000e\u0012\u0004\u0012\u00020\u0018\u0012\u0004\u0012\u00020\u00140\u0017X\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010*\u001a\u000e\u0012\u0004\u0012\u00020\b\u0012\u0004\u0012\u00020\u00140\u0017X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010+\u001a\u00020,X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010-\u001a\u00020,X\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010.\u001a\u000e\u0012\u0004\u0012\u00020\u0018\u0012\u0004\u0012\u00020\u00140\u0017X\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u00101\u001a\u000e\u0012\u0004\u0012\u000203\u0012\u0004\u0012\u00020402X\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u00105\u001a\u000e\u0012\u0004\u0012\u000203\u0012\u0004\u0012\u00020602X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u00107\u001a\u0004\u0018\u00010\u0010X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u00108\u001a\u0004\u0018\u000109X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010:\u001a\u00020;X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010<\u001a\u00020=X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010>\u001a\u00020?X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010@\u001a\u00020?X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010A\u001a\u00020?X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010B\u001a\u00020CX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010D\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u001b\u0010E\u001a\u00020F8BX\u0082\u0084\u0002¢\u0006\f\n\u0004\bI\u0010J\u001a\u0004\bG\u0010HR\u000e\u0010K\u001a\u00020LX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\\\u001a\u00020]X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010b\u001a\u00020cX\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010d\u001a\b\u0012\u0004\u0012\u00020\u00050eX\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010f\u001a\u0004\u0018\u00010\u0003X\u0082\u000e¢\u0006\u0002\n\u0000R\"\u0010g\u001a\u0016\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\b\u0012\u0004\u0012\u00020\u0014\u0018\u00010\u0013X\u0082\u000e¢\u0006\u0002\n\u0000R\u001a\u0010h\u001a\u000e\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u000302X\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010i\u001a\u000e\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020j02X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010k\u001a\u00020cX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010l\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000R*\u0010m\u001a\u001e\u0012\n\u0012\b\u0012\u0004\u0012\u00020\u00140\u001d0nj\u000e\u0012\n\u0012\b\u0012\u0004\u0012\u00020\u00140\u001d`oX\u0082\u0004¢\u0006\u0002\n\u0000RN\u0010p\u001aB\u0012\f\u0012\n r*\u0004\u0018\u00010j0j\u0012\f\u0012\n r*\u0004\u0018\u00010\b0\b r* \u0012\f\u0012\n r*\u0004\u0018\u00010j0j\u0012\f\u0012\n r*\u0004\u0018\u00010\b0\b\u0018\u00010q0qX\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010s\u001a\u00020UX\u0080\u000e¢\u0006\u000e\n\u0000\u001a\u0004\bt\u0010u\"\u0004\bv\u0010wR\u001a\u0010x\u001a\u00020UX\u0080\u000e¢\u0006\u000e\n\u0000\u001a\u0004\by\u0010u\"\u0004\bz\u0010wR\u0014\u0010{\u001a\b\u0012\u0004\u0012\u0002030eX\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010|\u001a\u000e\u0012\u0004\u0012\u000203\u0012\u0004\u0012\u00020}02X\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010~\u001a\u000e\u0012\u0004\u0012\u000203\u0012\u0004\u0012\u00020\u007f02X\u0082\u0004¢\u0006\u0002\n\u0000R\u000f\u0010\u0080\u0001\u001a\u00020\u007fX\u0082\u0004¢\u0006\u0002\n\u0000R\u0018\u0010\u0081\u0001\u001a\u000b\u0012\u0006\u0012\u0004\u0018\u00010}0\u0082\u0001X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010'\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u0083\u0001\u001a\u00030\u0084\u0001X\u0082\u000e¢\u0006\u0002\n\u0000R\u000f\u0010\u0085\u0001\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000f\u0010\u0086\u0001\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000f\u0010\u0087\u0001\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u000e\u001a\u00020\u0005X\u0082\u000e¢\u0006\u0002\n\u0000R\u001c\u0010\u0091\u0001\u001a\u000f\u0012\u0004\u0012\u000203\u0012\u0005\u0012\u00030\u0092\u000102X\u0082\u0004¢\u0006\u0002\n\u0000R\u000f\u0010\u0093\u0001\u001a\u00020cX\u0082\u0004¢\u0006\u0002\n\u0000R\u0011\u0010\u0094\u0001\u001a\u0004\u0018\u000103X\u0082\u000e¢\u0006\u0002\n\u0000R\u0012\u0010\u0095\u0001\u001a\u0005\u0018\u00010\u0096\u0001X\u0082\u000e¢\u0006\u0002\n\u0000R\u000f\u0010\u0097\u0001\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u001c\u0010\u0098\u0001\u001a\u000f\u0012\u0004\u0012\u00020\u0005\u0012\u0005\u0012\u00030\u0099\u000102X\u0082\u0004¢\u0006\u0002\n\u0000R!\u0010\u009a\u0001\u001a\u0014\u0012\u0004\u0012\u00020\u0005\u0012\n\u0012\b\u0012\u0004\u0012\u00020\u00140\u001d02X\u0082\u0004¢\u0006\u0002\n\u0000R'\u0010\u009b\u0001\u001a\u001a\u0012\u0004\u0012\u00020\u0005\u0012\u0010\u0012\u000e\u0012\u0004\u0012\u00020\u0018\u0012\u0004\u0012\u00020\u00140\u001702X\u0082\u0004¢\u0006\u0002\n\u0000R\u000f\u0010\u009c\u0001\u001a\u00020CX\u0082\u0004¢\u0006\u0002\n\u0000R\u0012\u0010\u009d\u0001\u001a\u0005\u0018\u00010\u009e\u0001X\u0082\u000e¢\u0006\u0002\n\u0000R\u0012\u0010\u009f\u0001\u001a\u0005\u0018\u00010 \u0001X\u0082\u000e¢\u0006\u0002\n\u0000R\u0012\u0010¡\u0001\u001a\u0005\u0018\u00010¢\u0001X\u0082\u000e¢\u0006\u0002\n\u0000R\u0011\u0010£\u0001\u001a\u0004\u0018\u00010\u0003X\u0082\u000e¢\u0006\u0002\n\u0000R\u000f\u0010¤\u0001\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000f\u0010¥\u0001\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000f\u0010¦\u0001\u001a\u00020UX\u0082\u000e¢\u0006\u0002\n\u0000R\u000f\u0010§\u0001\u001a\u00020UX\u0082\u000e¢\u0006\u0002\n\u0000R\u000f\u0010¯\u0001\u001a\u00020cX\u0082\u0004¢\u0006\u0002\n\u0000RG\u0010°\u0001\u001a:\u0012\u0011\u0012\u000f\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u00180²\u0001\u0012\u0004\u0012\u00020\u00030±\u0001j\u001c\u0012\u0011\u0012\u000f\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u00180²\u0001\u0012\u0004\u0012\u00020\u0003`³\u0001X\u0082\u0004¢\u0006\u0002\n\u0000RG\u0010´\u0001\u001a:\u0012\u0011\u0012\u000f\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u00180²\u0001\u0012\u0004\u0012\u00020j0±\u0001j\u001c\u0012\u0011\u0012\u000f\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u00180²\u0001\u0012\u0004\u0012\u00020j`³\u0001X\u0082\u0004¢\u0006\u0002\n\u0000R\u000f\u0010µ\u0001\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000R*\u0010¶\u0001\u001a\u001d\u0012\u0004\u0012\u00020\u0005\u0012\u0013\u0012\u0011\u0012\u0005\u0012\u00030\u0099\u0001\u0012\u0005\u0012\u00030·\u00010²\u000102X\u0082\u0004¢\u0006\u0002\n\u0000R\u0019\u0010¸\u0001\u001a\f r*\u0005\u0018\u00010¹\u00010¹\u0001X\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010Ñ\u0001\u001a\u00020\b8F¢\u0006\b\u001a\u0006\bÒ\u0001\u0010Ó\u0001R\"\u0010Õ\u0001\u001a\u00020\b2\u0007\u0010Ô\u0001\u001a\u00020\b@BX\u0086\u000e¢\u0006\n\n\u0000\u001a\u0006\bÖ\u0001\u0010Ó\u0001¨\u0006\u008c\u0002"}, d2 = {"Lcom/shilapi/xcertplay/media/AndroidMediaSink;", "Lcom/shilapi/xcertplay/airplay/MediaSink;", "surface", "Landroid/view/Surface;", "videoWidth", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "videoHeight", "preferSoftwareHevcDecoder", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "advancedAudioChannelMapping", "audioFocusEnabled", "audioFocusAutoYield", "mediaChannel", "navigationChannel", "navigationAttenuationDb", "context", "Landroid/content/Context;", "navigationStreamType", "onScreenStreamActiveChanged", "Lkotlin/Function2;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "mediaBufferMillis", "onAudioDiagnostic", "Lkotlin/Function1;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "onMediaAudioChanged", "callEchoCancellation", "callVoiceFilter", "callSpeakerphone", "Lkotlin/Function0;", "videoPacingDelayMillis", "mainVideoFrameRate", "vendorLowLatencyDecoder", "mtkDecoderTuningEnabled", "navigationPromptAudioFocus", "mediaFocusManagedExternally", "onMediaPcmStarted", "navigationFocusOwner", "Lcom/shilapi/xcertplay/media/NavigationFocusOwner;", "musicSurroundEnabled", "onBufferedMediaRate", "onBufferedMediaTransition", "onBufferedMediaPlayback", "upmixOutput", "Lcom/shilapi/xcertplay/media/MusicOutputSelection;", "dolbyOutput", "onAudioTrackReleasing", "<init>", "(Landroid/view/Surface;IIZZZZIIILandroid/content/Context;ILkotlin/jvm/functions/Function2;ILkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;ZZLkotlin/jvm/functions/Function0;IIZZZZLkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;ZLkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lcom/shilapi/xcertplay/media/MusicOutputSelection;Lcom/shilapi/xcertplay/media/MusicOutputSelection;Lkotlin/jvm/functions/Function1;)V", "callEchoReferences", "Ljava/util/concurrent/ConcurrentHashMap;", "Lcom/shilapi/xcertplay/airplay/AudioStreamId;", "Lcom/shilapi/xcertplay/media/EchoReference;", "callFarEndWindows", "Lcom/shilapi/xcertplay/media/FarEndPlayoutWindow;", "appContext", "audioManager", "Landroid/media/AudioManager;", "carMicrophoneRoute", "Lcom/shilapi/xcertplay/media/CarMicrophoneRoute;", "mediaBusLayouts", "Lcom/shilapi/xcertplay/media/MediaBusLayouts;", "priorityVoiceRevision", "Ljava/util/concurrent/atomic/AtomicLong;", "pendingMediaSpeechRelease", "lastPriorityVoiceSetupNs", "priorityVoiceClosed", "Ljava/util/concurrent/atomic/AtomicBoolean;", "notifiedPriorityVoiceActive", "priorityVoiceHandler", "Landroid/os/Handler;", "getPriorityVoiceHandler", "()Landroid/os/Handler;", "priorityVoiceHandler$delegate", "Lkotlin/Lazy;", "audioFocusCoordinator", "Lcom/shilapi/xcertplay/media/AudioFocusCoordinator;", "setMusicDuckPercent", "percent", "priorityVoiceChanged", "active", "mediaSpeechReleased", "mediaAvailable", "deferPriorityVoiceReleaseIfBusy", "revision", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "hasActivePriorityVoiceEndpoint", "finishMediaSpeechRelease", "handoff", "notifyPriorityVoice", "mediaSpeechHandoff", "reconcilePriorityVoiceIfIdle", "navigationPromptFocus", "Lcom/shilapi/xcertplay/media/NavigationPromptFocus;", "onAudioDuck", "ducked", "onMediaAudioFocusChanged", "change", "screenStateLock", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "activeScreenTypes", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "defaultSurface", "screenStreamActiveChanged", "surfaces", "videoDecoders", "Lcom/shilapi/xcertplay/media/VideoDecoder;", "videoOwnershipLock", "videoClosed", "videoReleasedListeners", "Ljava/util/ArrayList;", "Lkotlin/collections/ArrayList;", "closingVideoDecoders", "Ljava/util/concurrent/ConcurrentHashMap$KeySetView;", "kotlin.jvm.PlatformType", "detachTimeoutNanos", "getDetachTimeoutNanos$shared", "()J", "setDetachTimeoutNanos$shared", "(J)V", "detachGraceNanos", "getDetachGraceNanos$shared", "setDetachGraceNanos$shared", "mediaAudioTypes", "audioRenderers", "Lcom/shilapi/xcertplay/media/AudioRenderer;", "mediaRendererLocks", "Ljava/util/concurrent/locks/ReentrantLock;", "assistantRendererLock", "finishingAssistant", "Ljava/util/concurrent/atomic/AtomicReference;", "musicSurroundLevels", "Lcom/shilapi/xcertplay/media/MusicSurroundLevels;", "musicSurroundSoftLimiter", "musicSurroundCleanBass", "audioClosed", "mediaOutputLatencyMillis", "setMusicSurroundEnabled", "enabled", "setMusicSurroundLevels", "levels", "setMusicSurroundSoftLimiter", "setMusicSurroundCleanBass", "setNavigationAttenuationDb", "db", "microphoneUplinks", "Lcom/shilapi/xcertplay/media/MicrophoneUplink;", "audioModeLock", "communicationModeStream", "callSpeaker", "Lcom/shilapi/xcertplay/media/CallSpeaker;", "earpieceFallbackTried", "pendingVideoCodec", "Lcom/shilapi/xcertplay/airplay/VideoCodec;", "videoRecoveryHandlers", "videoDiagnosticHandlers", "recoveryPending", "mapThread", "Landroid/os/HandlerThread;", "mapShutdown", "Ljava/util/concurrent/CountDownLatch;", "sharedMap", "Lcom/shilapi/xcertplay/media/SharedMapOutput;", "mapInput", "sharedDisabled", "mapRouting", "mapEpoch", "mapFirstPacket", "visibleTarget", "type", "routeMap", "fallBackMap", "epoch", "reason", "observeMap", "mirrorLock", "mirrorSurfaces", "Ljava/util/HashMap;", "Lkotlin/Pair;", "Lkotlin/collections/HashMap;", "mirrorDecoders", "hasMirrorSurfaces", "lastVideoConfig", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "recoveryExecutor", "Ljava/util/concurrent/ExecutorService;", "setVideoRecoveryHandler", "handler", "setVideoDiagnosticHandler", "requestVideoRecovery", "setSurface", "clearSurface", "releaseIfDetached", "beginSurfaceDetach", "Lcom/shilapi/xcertplay/media/AndroidMediaSink$SurfaceDetach;", "parkMain", "settleDetach", "decoder", "request", "Lcom/shilapi/xcertplay/media/SurfaceDetachRequest;", "deadline", "retire", "awaitVideoReleased", "timeoutMillis", "whenVideoReleased", "onReleased", "onVideoDecoderExit", "releasedListeners", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "videoPacingEnabled", "getVideoPacingEnabled", "()Z", "value", "mainVideoReceived", "getMainVideoReceived", "liveVideoCounters", "Lcom/shilapi/xcertplay/media/LiveVideoCounters;", "refreshPicture", "setMirrorSurface", "key", "setScreenStreamActiveChangedListener", "listener", "onVideoCodec", "codec", "onVideoConfig", "codecData", "onVideoFrame", "naluBytes", "senderNanos", "arrivalNanos", "onScreenStreamActive", "onPriorityVoiceStreamSetup", "audioType", "onAudioStarted", "id", "format", "Lcom/shilapi/xcertplay/airplay/AudioFormat;", "firstSample", "onBufferedAudioPlayback", "playing", "onBufferedAudioRateChanged", "rate", "onBufferedAudioTransition", "onAudioRtp", "rtp", "sample", "onAudioStopped", "onAssistantAudioFinished", "onRegularMediaPcm", "updateMediaAudio", "onMicrophoneStarted", "config", "Lcom/shilapi/xcertplay/airplay/MicrophoneConfig;", "onMicrophoneStopped", "enterCommunicationMode", "moveCallToLoudspeaker", "restoreAudioMode", "verifyAudioModeRestored", "stream", "scheduleAudioModeRestoreVerification", "close", "videoDecoder", "newVideoDecoder", "statsLabel", "startImmediately", "audioRenderer", "SurfaceDetach", "Companion", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class AndroidMediaSink implements com.shilapi.xcertplay.airplay.MediaSink {
     private static final com.shilapi.xcertplay.media.AndroidMediaSink.Companion Companion = new com.shilapi.xcertplay.media.AndroidMediaSink.Companion(null);
@@ -82,7 +81,6 @@ public final class AndroidMediaSink implements com.shilapi.xcertplay.airplay.Med
     private final boolean preferSoftwareHevcDecoder;
     private final java.util.concurrent.atomic.AtomicBoolean priorityVoiceClosed;
 
-    /* JADX INFO: renamed from: priorityVoiceHandler$delegate, reason: from kotlin metadata */
     private final kotlin.Lazy priorityVoiceHandler;
     private final java.util.concurrent.atomic.AtomicLong priorityVoiceRevision;
     private final java.util.concurrent.ExecutorService recoveryExecutor;
@@ -108,12 +106,10 @@ public final class AndroidMediaSink implements com.shilapi.xcertplay.airplay.Med
         this(null, 0, 0, false, false, false, false, 0, 0, 0, null, 0, null, 0, null, null, false, false, null, 0, 0, false, false, false, false, null, null, false, null, null, null, null, null, null, -1, 3, null);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean _init_$lambda$2() {
         return false;
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
     public AndroidMediaSink(android.view.Surface surface, int i, int i2, boolean z, boolean z2, boolean z3, boolean z4, int i3, int i4, int i5, android.content.Context context, int i6, kotlin.jvm.functions.Function2<? super java.lang.Integer, ? super java.lang.Boolean, kotlin.Unit> function2, int i7, kotlin.jvm.functions.Function1<? super java.lang.String, kotlin.Unit> function1, kotlin.jvm.functions.Function1<? super java.lang.Boolean, kotlin.Unit> function3, boolean z5, boolean z6, kotlin.jvm.functions.Function0<java.lang.Boolean> function0, int i8, int i9, boolean z7, boolean z8, boolean z9, boolean z10, kotlin.jvm.functions.Function0<kotlin.Unit> function4, kotlin.jvm.functions.Function0<? extends com.shilapi.xcertplay.media.NavigationFocusOwner> function5, boolean z11, kotlin.jvm.functions.Function1<? super java.lang.Integer, kotlin.Unit> function6, kotlin.jvm.functions.Function1<? super java.lang.String, kotlin.Unit> function7, kotlin.jvm.functions.Function1<? super java.lang.Boolean, kotlin.Unit> function8, com.shilapi.xcertplay.media.MusicOutputSelection musicOutputSelection, com.shilapi.xcertplay.media.MusicOutputSelection musicOutputSelection2, kotlin.jvm.functions.Function1<? super java.lang.String, kotlin.Unit> function9) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(function1, "onAudioDiagnostic");
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(function3, "onMediaAudioChanged");
@@ -304,34 +300,28 @@ public final class AndroidMediaSink implements com.shilapi.xcertplay.airplay.Med
         } : function9);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit _init_$lambda$0(java.lang.String str) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, com.shilapi.xcertplay.AppLocale.ITALIAN);
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit _init_$lambda$1(boolean z) {
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit _init_$lambda$4(int i) {
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit _init_$lambda$5(java.lang.String str) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, com.shilapi.xcertplay.AppLocale.ITALIAN);
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit _init_$lambda$6(boolean z) {
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit _init_$lambda$7(java.lang.String str) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, com.shilapi.xcertplay.AppLocale.ITALIAN);
         return kotlin.Unit.INSTANCE;
@@ -341,7 +331,6 @@ public final class AndroidMediaSink implements com.shilapi.xcertplay.airplay.Med
         return (android.os.Handler) this.priorityVoiceHandler.getValue();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final android.os.Handler priorityVoiceHandler_delegate$lambda$8() {
         return new android.os.Handler(android.os.Looper.getMainLooper());
     }
@@ -350,7 +339,6 @@ public final class AndroidMediaSink implements com.shilapi.xcertplay.airplay.Med
         this.audioFocusCoordinator.setMusicDuckPercent(i);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void priorityVoiceChanged(final boolean active, final boolean mediaSpeechReleased, boolean mediaAvailable) {
         final long jIncrementAndGet = this.priorityVoiceRevision.incrementAndGet();
         long j = 0;
@@ -381,7 +369,6 @@ public final class AndroidMediaSink implements com.shilapi.xcertplay.airplay.Med
         handlerFpFetchPrioritySpeechProc.postDelayed(runnable, j);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void priorityVoiceChanged$lambda$10(com.shilapi.xcertplay.media.AndroidMediaSink androidMediaSink, boolean z, boolean z2, long j) {
         if (androidMediaSink.priorityVoiceClosed.get()) {
             return;
@@ -420,7 +407,6 @@ public final class AndroidMediaSink implements com.shilapi.xcertplay.airplay.Med
         return true;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void deferPriorityVoiceReleaseIfBusy$lambda$11(com.shilapi.xcertplay.media.AndroidMediaSink androidMediaSink, long j, long j2) {
         if (androidMediaSink.priorityVoiceClosed.get() || androidMediaSink.priorityVoiceRevision.get() != j || androidMediaSink.fpHoldsLivePrioritySpeechEndpoint()) {
             return;
@@ -469,7 +455,6 @@ public final class AndroidMediaSink implements com.shilapi.xcertplay.airplay.Med
         return z || z2 || this.audioFocusCoordinator.hasPriorityVoice();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void fpFinishMediaSpeechDrop(long j, boolean z) {
         if (!this.priorityVoiceClosed.get() && this.priorityVoiceRevision.get() == j && this.pendingMediaSpeechRelease.compareAndSet(j, 0L)) {
             fpSignalPrioritySpeech(false, z);
@@ -525,7 +510,6 @@ public final class AndroidMediaSink implements com.shilapi.xcertplay.airplay.Med
         priorityVoiceChanged(false, false, false);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final android.media.AudioAttributes navigationPromptFocus$lambda$18(com.shilapi.xcertplay.media.AndroidMediaSink androidMediaSink) {
         return com.shilapi.xcertplay.media.NavigationPromptFocusKt.navigationRouteAttributes(androidMediaSink.navigationChannel);
     }
@@ -543,7 +527,6 @@ public final class AndroidMediaSink implements com.shilapi.xcertplay.airplay.Med
         this.audioFocusCoordinator.onExternalFocusChange(i);
     }
 
-    /* JADX INFO: renamed from: getDetachTimeoutNanos$shared, reason: from getter */
     public final long getDetachTimeoutNanos() {
         return this.detachTimeoutNanos;
     }
@@ -552,7 +535,6 @@ public final class AndroidMediaSink implements com.shilapi.xcertplay.airplay.Med
         this.detachTimeoutNanos = j;
     }
 
-    /* JADX INFO: renamed from: getDetachGraceNanos$shared, reason: from getter */
     public final long getDetachGraceNanos() {
         return this.detachGraceNanos;
     }
@@ -713,7 +695,6 @@ public final class AndroidMediaSink implements com.shilapi.xcertplay.airplay.Med
         return true;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void routeMap$lambda$44(java.util.List list, final com.shilapi.xcertplay.media.AndroidMediaSink androidMediaSink, boolean z, android.os.Handler handler, com.shilapi.xcertplay.media.SharedMapOutput sharedMapOutput, final long j, java.util.List list2, int i) {
         java.lang.Object obj;
         boolean z2;
@@ -819,7 +800,6 @@ public final class AndroidMediaSink implements com.shilapi.xcertplay.airplay.Med
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit routeMap$lambda$44$lambda$36(com.shilapi.xcertplay.media.AndroidMediaSink androidMediaSink, long j, java.lang.Throwable th) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(th, com.shilapi.xcertplay.MapEmbedService.KEY_ERROR);
         synchronized (androidMediaSink.videoOwnershipLock) {
@@ -856,7 +836,6 @@ public final class AndroidMediaSink implements com.shilapi.xcertplay.airplay.Med
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final java.lang.Thread recoveryExecutor$lambda$46(java.lang.Runnable runnable) {
         java.lang.Thread thread = new java.lang.Thread(runnable, "carplay-video-recovery");
         thread.setDaemon(true);
@@ -890,7 +869,6 @@ public final class AndroidMediaSink implements com.shilapi.xcertplay.airplay.Med
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void requestVideoRecovery$lambda$47(com.shilapi.xcertplay.media.AndroidMediaSink androidMediaSink, int i) {
         try {
             kotlin.jvm.functions.Function0<kotlin.Unit> function0 = androidMediaSink.videoRecoveryHandlers.get(java.lang.Integer.valueOf(i));
@@ -1067,38 +1045,31 @@ public final class AndroidMediaSink implements com.shilapi.xcertplay.airplay.Med
         return new com.shilapi.xcertplay.media.AndroidMediaSink.SurfaceDetach(arrayList, arrayList2);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean beginSurfaceDetach$lambda$64$lambda$52(android.view.Surface surface, java.util.Map.Entry entry) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(entry, com.shilapi.xcertplay.AppLocale.ITALIAN);
         return entry.getValue() == surface;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean beginSurfaceDetach$lambda$64$lambda$53(kotlin.jvm.functions.Function1 function1, java.lang.Object obj) {
         return ((java.lang.Boolean) function1.invoke(obj)).booleanValue();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean beginSurfaceDetach$lambda$64$lambda$58(java.util.concurrent.CountDownLatch countDownLatch, long j, com.shilapi.xcertplay.media.AndroidMediaSink androidMediaSink) {
         return countDownLatch.await((j + androidMediaSink.detachGraceNanos) - java.lang.System.nanoTime(), java.util.concurrent.TimeUnit.NANOSECONDS);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean beginSurfaceDetach$lambda$64$lambda$59(com.shilapi.xcertplay.media.AndroidMediaSink androidMediaSink, java.lang.Integer num, com.shilapi.xcertplay.media.VideoDecoder videoDecoder, com.shilapi.xcertplay.media.SurfaceDetachRequest surfaceDetachRequest, long j) {
         return androidMediaSink.fpSettleUnmount(num.intValue(), videoDecoder, surfaceDetachRequest, j);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean beginSurfaceDetach$lambda$64$lambda$61(kotlin.jvm.functions.Function1 function1, java.lang.Object obj) {
         return ((java.lang.Boolean) function1.invoke(obj)).booleanValue();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean beginSurfaceDetach$lambda$64$lambda$63$lambda$62(com.shilapi.xcertplay.media.VideoDecoder videoDecoder, long j, com.shilapi.xcertplay.media.AndroidMediaSink androidMediaSink) {
         return videoDecoder.awaitExitUntil(j + androidMediaSink.detachGraceNanos);
     }
 
-    /* JADX INFO: compiled from: AndroidMediaSink.kt */
     @kotlin.Metadata(d1 = {"\u0000 \n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010 \n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u000b\n\u0002\b\u0006\u0018\u00002\u00020\u0001B+\b\u0000\u0012\f\u0010\u0002\u001a\b\u0012\u0004\u0012\u00020\u00040\u0003\u0012\u0012\u0010\u0005\u001a\u000e\u0012\n\u0012\b\u0012\u0004\u0012\u00020\u00070\u00060\u0003¢\u0006\u0004\b\b\u0010\tJ\u0006\u0010\f\u001a\u00020\u0007R\u001a\u0010\u0002\u001a\b\u0012\u0004\u0012\u00020\u00040\u0003X\u0080\u0004¢\u0006\b\n\u0000\u001a\u0004\b\n\u0010\u000bR\u001a\u0010\u0005\u001a\u000e\u0012\n\u0012\b\u0012\u0004\u0012\u00020\u00070\u00060\u0003X\u0082\u0004¢\u0006\u0002\n\u0000¨\u0006\r"}, d2 = {"Lcom/shilapi/xcertplay/media/AndroidMediaSink$SurfaceDetach;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "requests", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Lcom/shilapi/xcertplay/media/SurfaceDetachRequest;", "steps", "Lkotlin/Function0;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Ljava/util/List;Ljava/util/List;)V", "getRequests$shared", "()Ljava/util/List;", "await", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final class SurfaceDetach {
         private final java.util.List<com.shilapi.xcertplay.media.SurfaceDetachRequest> requests;
@@ -1217,7 +1188,6 @@ public final class AndroidMediaSink implements com.shilapi.xcertplay.airplay.Med
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void onVideoDecoderExit(final com.shilapi.xcertplay.media.VideoDecoder decoder) {
         java.util.List<kotlin.jvm.functions.Function0<kotlin.Unit>> listFpOpReleasedListeners;
         synchronized (this.videoOwnershipLock) {
@@ -1251,13 +1221,11 @@ public final class AndroidMediaSink implements com.shilapi.xcertplay.airplay.Med
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean onVideoDecoderExit$lambda$73$lambda$71(com.shilapi.xcertplay.media.VideoDecoder videoDecoder, java.util.Map.Entry entry) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(entry, com.shilapi.xcertplay.AppLocale.ITALIAN);
         return entry.getValue() == videoDecoder;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean onVideoDecoderExit$lambda$73$lambda$72(kotlin.jvm.functions.Function1 function1, java.lang.Object obj) {
         return ((java.lang.Boolean) function1.invoke(obj)).booleanValue();
     }
@@ -1279,7 +1247,6 @@ public final class AndroidMediaSink implements com.shilapi.xcertplay.airplay.Med
         return this.videoPacingDelayMillis > 0;
     }
 
-    /* JADX INFO: renamed from: fpFetchMainVisualReceived, reason: from getter */
     public final boolean getMainVideoReceived() {
         return this.mainVideoReceived;
     }
@@ -1561,7 +1528,6 @@ public final class AndroidMediaSink implements com.shilapi.xcertplay.airplay.Med
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void onPriorityVoiceStreamSetup$lambda$102(com.shilapi.xcertplay.media.AndroidMediaSink androidMediaSink, java.lang.String str) {
         com.shilapi.xcertplay.media.NavigationFocusOwner navigationFocusOwner;
         if (androidMediaSink.priorityVoiceClosed.get()) {
@@ -1683,13 +1649,11 @@ public final class AndroidMediaSink implements com.shilapi.xcertplay.airplay.Med
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit onAssistantAudioFinished$lambda$105(com.shilapi.xcertplay.media.AndroidMediaSink androidMediaSink, com.shilapi.xcertplay.media.AudioRenderer audioRenderer) {
         com.shilapi.xcertplay.AudioChannelPreview$$ExternalSyntheticBackportWithForwarding0.m(androidMediaSink.finishingAssistant, audioRenderer, null);
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void onRegularMediaPcm() {
         com.shilapi.xcertplay.media.AudioRenderer audioRenderer = this.finishingAssistant.get();
         if (audioRenderer != null) {
@@ -1707,10 +1671,6 @@ public final class AndroidMediaSink implements com.shilapi.xcertplay.airplay.Med
         this.onMediaPcmStarted.invoke();
     }
 
-    /* JADX WARN: Code duplicated, block: B:11:0x0017 A[Catch: all -> 0x0055, TryCatch #0 {, blocks: (B:5:0x0005, B:9:0x000b, B:11:0x0017, B:13:0x0022, B:12:0x001d), top: B:22:0x0005 }] */
-    /* JADX WARN: Code duplicated, block: B:12:0x001d A[Catch: all -> 0x0055, TryCatch #0 {, blocks: (B:5:0x0005, B:9:0x000b, B:11:0x0017, B:13:0x0022, B:12:0x001d), top: B:22:0x0005 }] */
-    /* JADX WARN: Code duplicated, block: B:17:0x004f  */
-    /* JADX WARN: Code duplicated, block: B:24:? A[RETURN, SYNTHETIC] */
     private final void fpPatchMediaSound(com.shilapi.xcertplay.airplay.AudioStreamId audioStreamId, boolean z) {
         boolean zBooleanValue;
         java.lang.Boolean bool;
@@ -1839,35 +1799,28 @@ public final class AndroidMediaSink implements com.shilapi.xcertplay.airplay.Med
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final com.shilapi.xcertplay.media.EchoReference onMicrophoneStarted$lambda$108(com.shilapi.xcertplay.airplay.MicrophoneConfig microphoneConfig, com.shilapi.xcertplay.airplay.AudioStreamId audioStreamId) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(audioStreamId, com.shilapi.xcertplay.AppLocale.ITALIAN);
         return new com.shilapi.xcertplay.media.EchoReference(microphoneConfig.getSampleRate(), 0, 2, (kotlin.jvm.internal.DefaultConstructorMarker) null);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final com.shilapi.xcertplay.media.EchoReference onMicrophoneStarted$lambda$109(kotlin.jvm.functions.Function1 function1, java.lang.Object obj) {
         return (com.shilapi.xcertplay.media.EchoReference) function1.invoke(obj);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final com.shilapi.xcertplay.media.FarEndPlayoutWindow onMicrophoneStarted$lambda$110(com.shilapi.xcertplay.airplay.AudioStreamId audioStreamId) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(audioStreamId, com.shilapi.xcertplay.AppLocale.ITALIAN);
         return new com.shilapi.xcertplay.media.FarEndPlayoutWindow(0L, 0L, 3, (kotlin.jvm.internal.DefaultConstructorMarker) null);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final com.shilapi.xcertplay.media.FarEndPlayoutWindow onMicrophoneStarted$lambda$111(kotlin.jvm.functions.Function1 function1, java.lang.Object obj) {
         return (com.shilapi.xcertplay.media.FarEndPlayoutWindow) function1.invoke(obj);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final com.shilapi.xcertplay.media.MicrophoneUplink onMicrophoneStarted$lambda$115(kotlin.jvm.functions.Function1 function1, java.lang.Object obj) {
         return (com.shilapi.xcertplay.media.MicrophoneUplink) function1.invoke(obj);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX WARN: Code duplicated, block: B:26:0x0084  */
     public static final com.shilapi.xcertplay.media.MicrophoneUplink onMicrophoneStarted$lambda$114(com.shilapi.xcertplay.airplay.MicrophoneConfig microphoneConfig, com.shilapi.xcertplay.media.AndroidMediaSink androidMediaSink, boolean z, com.shilapi.xcertplay.media.EchoReference echoReference, com.shilapi.xcertplay.media.FarEndPlayoutWindow farEndPlayoutWindow, com.shilapi.xcertplay.airplay.AudioStreamId audioStreamId) {
         java.lang.String str;
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(audioStreamId, com.shilapi.xcertplay.AppLocale.ITALIAN);
@@ -2120,7 +2073,6 @@ public final class AndroidMediaSink implements com.shilapi.xcertplay.airplay.Med
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void scheduleAudioModeRestoreVerification$lambda$129$lambda$128(com.shilapi.xcertplay.media.AndroidMediaSink androidMediaSink, com.shilapi.xcertplay.airplay.AudioStreamId audioStreamId, long j) {
         androidMediaSink.fpConfirmSoundProfileRestored(audioStreamId, "delay-" + j + "ms");
     }
@@ -2248,7 +2200,6 @@ public final class AndroidMediaSink implements com.shilapi.xcertplay.airplay.Med
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void close$lambda$140$lambda$139$lambda$138(java.util.List list, com.shilapi.xcertplay.media.AndroidMediaSink androidMediaSink, android.os.HandlerThread handlerThread, com.shilapi.xcertplay.media.SharedMapOutput sharedMapOutput, java.util.concurrent.CountDownLatch countDownLatch) {
         java.lang.Object obj;
         java.util.List<kotlin.jvm.functions.Function0<kotlin.Unit>> listFpOpReleasedListeners;
@@ -2373,13 +2324,11 @@ public final class AndroidMediaSink implements com.shilapi.xcertplay.airplay.Med
         return videoDecoder;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit newVideoDecoder$lambda$151(com.shilapi.xcertplay.media.AndroidMediaSink androidMediaSink, int i) {
         androidMediaSink.fpReqVisualRescue(i);
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit newVideoDecoder$lambda$152(com.shilapi.xcertplay.media.AndroidMediaSink androidMediaSink, int i, java.lang.String str) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, com.shilapi.xcertplay.AppLocale.ITALIAN);
         kotlin.jvm.functions.Function1<java.lang.String, kotlin.Unit> function1 = androidMediaSink.videoDiagnosticHandlers.get(java.lang.Integer.valueOf(i));
@@ -2389,12 +2338,6 @@ public final class AndroidMediaSink implements com.shilapi.xcertplay.airplay.Med
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX WARN: Code duplicated, block: B:74:0x01a4 A[Catch: all -> 0x0254, TryCatch #0 {, blocks: (B:4:0x0007, B:9:0x000e, B:11:0x0018, B:13:0x001e, B:16:0x0028, B:20:0x0030, B:22:0x003a, B:25:0x004d, B:30:0x0067, B:31:0x006a, B:33:0x006f, B:35:0x007b, B:37:0x0081, B:40:0x008b, B:42:0x0095, B:47:0x00a3, B:48:0x00ad, B:50:0x00be, B:52:0x00ca, B:54:0x00df, B:55:0x00e2, B:57:0x00eb, B:59:0x013f, B:61:0x0143, B:65:0x0166, B:67:0x016a, B:72:0x017f, B:74:0x01a4, B:75:0x01af, B:77:0x01bb, B:78:0x01e4, B:80:0x01f0, B:82:0x01fb, B:83:0x01fe, B:85:0x020b, B:87:0x0211, B:88:0x0214, B:90:0x0239, B:91:0x0241, B:93:0x024a, B:94:0x024d, B:56:0x00e5, B:49:0x00b7), top: B:100:0x0007 }] */
-    /* JADX WARN: Code duplicated, block: B:77:0x01bb A[Catch: all -> 0x0254, TryCatch #0 {, blocks: (B:4:0x0007, B:9:0x000e, B:11:0x0018, B:13:0x001e, B:16:0x0028, B:20:0x0030, B:22:0x003a, B:25:0x004d, B:30:0x0067, B:31:0x006a, B:33:0x006f, B:35:0x007b, B:37:0x0081, B:40:0x008b, B:42:0x0095, B:47:0x00a3, B:48:0x00ad, B:50:0x00be, B:52:0x00ca, B:54:0x00df, B:55:0x00e2, B:57:0x00eb, B:59:0x013f, B:61:0x0143, B:65:0x0166, B:67:0x016a, B:72:0x017f, B:74:0x01a4, B:75:0x01af, B:77:0x01bb, B:78:0x01e4, B:80:0x01f0, B:82:0x01fb, B:83:0x01fe, B:85:0x020b, B:87:0x0211, B:88:0x0214, B:90:0x0239, B:91:0x0241, B:93:0x024a, B:94:0x024d, B:56:0x00e5, B:49:0x00b7), top: B:100:0x0007 }] */
-    /* JADX WARN: Code duplicated, block: B:80:0x01f0 A[Catch: all -> 0x0254, TryCatch #0 {, blocks: (B:4:0x0007, B:9:0x000e, B:11:0x0018, B:13:0x001e, B:16:0x0028, B:20:0x0030, B:22:0x003a, B:25:0x004d, B:30:0x0067, B:31:0x006a, B:33:0x006f, B:35:0x007b, B:37:0x0081, B:40:0x008b, B:42:0x0095, B:47:0x00a3, B:48:0x00ad, B:50:0x00be, B:52:0x00ca, B:54:0x00df, B:55:0x00e2, B:57:0x00eb, B:59:0x013f, B:61:0x0143, B:65:0x0166, B:67:0x016a, B:72:0x017f, B:74:0x01a4, B:75:0x01af, B:77:0x01bb, B:78:0x01e4, B:80:0x01f0, B:82:0x01fb, B:83:0x01fe, B:85:0x020b, B:87:0x0211, B:88:0x0214, B:90:0x0239, B:91:0x0241, B:93:0x024a, B:94:0x024d, B:56:0x00e5, B:49:0x00b7), top: B:100:0x0007 }] */
-    /* JADX WARN: Code duplicated, block: B:82:0x01fb A[Catch: all -> 0x0254, TryCatch #0 {, blocks: (B:4:0x0007, B:9:0x000e, B:11:0x0018, B:13:0x001e, B:16:0x0028, B:20:0x0030, B:22:0x003a, B:25:0x004d, B:30:0x0067, B:31:0x006a, B:33:0x006f, B:35:0x007b, B:37:0x0081, B:40:0x008b, B:42:0x0095, B:47:0x00a3, B:48:0x00ad, B:50:0x00be, B:52:0x00ca, B:54:0x00df, B:55:0x00e2, B:57:0x00eb, B:59:0x013f, B:61:0x0143, B:65:0x0166, B:67:0x016a, B:72:0x017f, B:74:0x01a4, B:75:0x01af, B:77:0x01bb, B:78:0x01e4, B:80:0x01f0, B:82:0x01fb, B:83:0x01fe, B:85:0x020b, B:87:0x0211, B:88:0x0214, B:90:0x0239, B:91:0x0241, B:93:0x024a, B:94:0x024d, B:56:0x00e5, B:49:0x00b7), top: B:100:0x0007 }] */
-    /* JADX WARN: Code duplicated, block: B:90:0x0239 A[Catch: all -> 0x0254, TryCatch #0 {, blocks: (B:4:0x0007, B:9:0x000e, B:11:0x0018, B:13:0x001e, B:16:0x0028, B:20:0x0030, B:22:0x003a, B:25:0x004d, B:30:0x0067, B:31:0x006a, B:33:0x006f, B:35:0x007b, B:37:0x0081, B:40:0x008b, B:42:0x0095, B:47:0x00a3, B:48:0x00ad, B:50:0x00be, B:52:0x00ca, B:54:0x00df, B:55:0x00e2, B:57:0x00eb, B:59:0x013f, B:61:0x0143, B:65:0x0166, B:67:0x016a, B:72:0x017f, B:74:0x01a4, B:75:0x01af, B:77:0x01bb, B:78:0x01e4, B:80:0x01f0, B:82:0x01fb, B:83:0x01fe, B:85:0x020b, B:87:0x0211, B:88:0x0214, B:90:0x0239, B:91:0x0241, B:93:0x024a, B:94:0x024d, B:56:0x00e5, B:49:0x00b7), top: B:100:0x0007 }] */
-    /* JADX WARN: Code duplicated, block: B:93:0x024a A[Catch: all -> 0x0254, TryCatch #0 {, blocks: (B:4:0x0007, B:9:0x000e, B:11:0x0018, B:13:0x001e, B:16:0x0028, B:20:0x0030, B:22:0x003a, B:25:0x004d, B:30:0x0067, B:31:0x006a, B:33:0x006f, B:35:0x007b, B:37:0x0081, B:40:0x008b, B:42:0x0095, B:47:0x00a3, B:48:0x00ad, B:50:0x00be, B:52:0x00ca, B:54:0x00df, B:55:0x00e2, B:57:0x00eb, B:59:0x013f, B:61:0x0143, B:65:0x0166, B:67:0x016a, B:72:0x017f, B:74:0x01a4, B:75:0x01af, B:77:0x01bb, B:78:0x01e4, B:80:0x01f0, B:82:0x01fb, B:83:0x01fe, B:85:0x020b, B:87:0x0211, B:88:0x0214, B:90:0x0239, B:91:0x0241, B:93:0x024a, B:94:0x024d, B:56:0x00e5, B:49:0x00b7), top: B:100:0x0007 }] */
     private final synchronized com.shilapi.xcertplay.media.AudioRenderer fpSoundRenderer(final com.shilapi.xcertplay.airplay.AudioStreamId audioStreamId, com.shilapi.xcertplay.airplay.AudioFormat audioFormat) {
         com.shilapi.xcertplay.media.EchoReference echoReference;
         com.shilapi.xcertplay.media.FarEndPlayoutWindow farEndPlayoutWindow;
@@ -2624,48 +2567,40 @@ public final class AndroidMediaSink implements com.shilapi.xcertplay.airplay.Med
         return audioRenderer;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final com.shilapi.xcertplay.media.FarEndPlayoutWindow audioRenderer$lambda$156(com.shilapi.xcertplay.airplay.AudioStreamId audioStreamId) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(audioStreamId, com.shilapi.xcertplay.AppLocale.ITALIAN);
         return new com.shilapi.xcertplay.media.FarEndPlayoutWindow(0L, 0L, 3, (kotlin.jvm.internal.DefaultConstructorMarker) null);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final com.shilapi.xcertplay.media.FarEndPlayoutWindow audioRenderer$lambda$157(kotlin.jvm.functions.Function1 function1, java.lang.Object obj) {
         return (com.shilapi.xcertplay.media.FarEndPlayoutWindow) function1.invoke(obj);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit audioRenderer$lambda$159(com.shilapi.xcertplay.media.AndroidMediaSink androidMediaSink, java.lang.Object obj) {
         androidMediaSink.navigationPromptFocus.onAudioData(obj);
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit audioRenderer$lambda$160(com.shilapi.xcertplay.media.AndroidMediaSink androidMediaSink, java.lang.Object obj) {
         androidMediaSink.navigationPromptFocus.onPlaybackStarted(obj);
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit audioRenderer$lambda$161(com.shilapi.xcertplay.media.AndroidMediaSink androidMediaSink, java.lang.Object obj, long j) {
         androidMediaSink.navigationPromptFocus.onPlaybackProgress(obj, j, true);
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit audioRenderer$lambda$162(com.shilapi.xcertplay.media.AndroidMediaSink androidMediaSink, java.lang.Object obj) {
         androidMediaSink.navigationPromptFocus.onPlaybackEnded(obj);
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit audioRenderer$lambda$169$lambda$163(com.shilapi.xcertplay.media.AndroidMediaSink androidMediaSink, java.lang.Object obj, long j, boolean z) {
         androidMediaSink.navigationPromptFocus.onPlaybackProgress(obj, j, z);
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit audioRenderer$lambda$169$lambda$164(com.shilapi.xcertplay.media.AndroidMediaSink androidMediaSink, java.lang.String str) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, "reason");
         if (!androidMediaSink.audioClosed) {
@@ -2674,30 +2609,25 @@ public final class AndroidMediaSink implements com.shilapi.xcertplay.airplay.Med
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit audioRenderer$lambda$169$lambda$165(com.shilapi.xcertplay.media.AndroidMediaSink androidMediaSink, com.shilapi.xcertplay.airplay.AudioStreamId audioStreamId) {
         androidMediaSink.fpConfirmSoundProfileRestored(audioStreamId, "telephony-track-released");
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final java.util.concurrent.locks.ReentrantLock audioRenderer$lambda$169$lambda$166(com.shilapi.xcertplay.airplay.AudioStreamId audioStreamId) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(audioStreamId, com.shilapi.xcertplay.AppLocale.ITALIAN);
         return new java.util.concurrent.locks.ReentrantLock(true);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final java.util.concurrent.locks.ReentrantLock audioRenderer$lambda$169$lambda$167(kotlin.jvm.functions.Function1 function1, java.lang.Object obj) {
         return (java.util.concurrent.locks.ReentrantLock) function1.invoke(obj);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit audioRenderer$lambda$169$lambda$168(com.shilapi.xcertplay.media.AndroidMediaSink androidMediaSink, com.shilapi.xcertplay.airplay.AudioStreamId audioStreamId) {
         androidMediaSink.fpOpMoveCallToLoudspeaker(audioStreamId);
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: compiled from: AndroidMediaSink.kt */
     @kotlin.Metadata(d1 = {"\u0000\u001e\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\t\n\u0000\b\u0082\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003R\u000e\u0010\u0004\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0007X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\tX\u0086T¢\u0006\u0002\n\u0000¨\u0006\n"}, d2 = {"Lcom/shilapi/xcertplay/media/AndroidMediaSink$Companion;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "MAP_STREAM", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "TELEPHONY_AUDIO_TYPE", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "PRIORITY_VOICE_SETUP_GRACE_NS", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static final class Companion {
         public /* synthetic */ Companion(kotlin.jvm.internal.DefaultConstructorMarker defaultConstructorMarker) {

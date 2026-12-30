@@ -1,10 +1,8 @@
 package com.shilapi.xcertplay.transport;
 
-/* JADX INFO: compiled from: Iap2CsmChannel.kt */
 @kotlin.Metadata(d1 = {"\u0000d\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\u0003\n\u0002\b\u0004\n\u0002\u0010\t\n\u0000\n\u0002\u0010\u0002\n\u0002\b\u0007\n\u0002\u0010\u0001\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0007\u0018\u0000 /2\u00060\u0001j\u0002`\u0002:\u0001/B\u0011\b\u0002\u0012\u0006\u0010\u0003\u001a\u00020\u0004¢\u0006\u0004\b\u0005\u0010\u0006J\u000e\u0010\u0018\u001a\u00020\u00132\u0006\u0010\u0019\u001a\u00020\u001aJ\u0018\u0010\u001b\u001a\u00020\u001c2\u0006\u0010\u001d\u001a\u00020\u000f2\b\b\u0002\u0010\u0019\u001a\u00020\u001aJ\u0010\u0010\u001e\u001a\u0004\u0018\u00010\u000f2\u0006\u0010\u0019\u001a\u00020\u001aJ\b\u0010\u001f\u001a\u00020\u001cH\u0016J\u0010\u0010 \u001a\u00020\u001c2\u0006\u0010\u001d\u001a\u00020\u000fH\u0002J\n\u0010!\u001a\u0004\u0018\u00010\u000fH\u0002J\b\u0010\"\u001a\u00020\u001cH\u0002J\u0010\u0010#\u001a\u00020$2\u0006\u0010%\u001a\u00020\u0015H\u0002J\u0014\u0010&\u001a\u00020$2\n\u0010'\u001a\u00060(j\u0002`)H\u0002J\u0010\u0010*\u001a\u00020\u00152\u0006\u0010%\u001a\u00020\u0015H\u0002J\u0010\u0010+\u001a\u00020\u001a2\u0006\u0010\u0019\u001a\u00020\u001aH\u0002J\u0010\u0010,\u001a\u00020\u001a2\u0006\u0010-\u001a\u00020\u001aH\u0002J\u0010\u0010.\u001a\u00020\u001c2\u0006\u0010\u0019\u001a\u00020\u001aH\u0002R\u000e\u0010\u0003\u001a\u00020\u0004X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0007\u001a\u00020\bX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\t\u001a\u00020\bX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\n\u001a\u00020\bX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u000b\u001a\u00020\fX\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\r\u001a\b\u0012\u0004\u0012\u00020\u000f0\u000eX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0010\u001a\u00020\u0011X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0012\u001a\u00020\u0013X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u0014\u001a\u0004\u0018\u00010\u0015X\u0082\u000e¢\u0006\u0002\n\u0000R\u0011\u0010\u0016\u001a\u00020\u00138F¢\u0006\u0006\u001a\u0004\b\u0016\u0010\u0017¨\u00060"}, d2 = {"Lcom/shilapi/xcertplay/transport/Iap2CsmChannel;", "Ljava/lang/AutoCloseable;", "Lkotlin/AutoCloseable;", "link", "Lcom/shilapi/xcertplay/transport/Iap2LinkChannel;", "<init>", "(Lcom/shilapi/xcertplay/transport/Iap2LinkChannel;)V", "stateLock", "Ljava/lang/Object;", "sendLock", "receiveLock", "framer", "Lcom/shilapi/xcertplay/iap2/wire/Iap2CsmFramer;", "receivedFrames", "Ljava/util/ArrayDeque;", "Lcom/shilapi/xcertplay/iap2/wire/Iap2Frame;", "receivedBytes", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "closed", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "terminalFailure", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "isClosed", "()Z", "awaitReady", "timeoutMillis", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "send", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "frame", "recv", "close", "enqueue", "takeReceived", "checkOpen", "failClosed", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "failure", "fatal", com.shilapi.xcertplay.MapEmbedService.KEY_ERROR, "Ljava/lang/Error;", "Lkotlin/Error;", "terminalize", "deadlineAfter", "remainingMillis", "deadlineNanos", "requireTimeout", "Companion", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class Iap2CsmChannel implements java.lang.AutoCloseable {
 
-    /* JADX INFO: renamed from: Companion, reason: from kotlin metadata */
     public static final com.shilapi.xcertplay.transport.Iap2CsmChannel.Companion INSTANCE = new com.shilapi.xcertplay.transport.Iap2CsmChannel.Companion(null);
     private static final long DEFAULT_SEND_TIMEOUT_MILLIS = 5000;
     private static final int MAX_PENDING_FRAMES = 64;
@@ -42,7 +40,6 @@ public final class Iap2CsmChannel implements java.lang.AutoCloseable {
         return z;
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.KotlinNothingValueException */
     public final boolean awaitReady(long timeoutMillis) throws java.lang.Throwable {
         fpRequireDeadline(timeoutMillis);
         try {
@@ -188,7 +185,6 @@ public final class Iap2CsmChannel implements java.lang.AutoCloseable {
         }
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.KotlinNothingValueException */
     private final void enqueue(com.shilapi.xcertplay.iap2.wire.Iap2Frame frame) throws java.lang.Throwable {
         int length = frame.fpEncodedSlice().length;
         if (this.receivedFrames.size() >= 64 || length > 1048576 - this.receivedBytes) {
@@ -280,7 +276,6 @@ public final class Iap2CsmChannel implements java.lang.AutoCloseable {
         }
     }
 
-    /* JADX INFO: compiled from: Iap2CsmChannel.kt */
     @kotlin.Metadata(d1 = {"\u00008\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\b\n\u0002\b\u0002\n\u0002\u0010\t\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0010\u0002\n\u0002\b\u0003\b\u0086\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J$\u0010\u000b\u001a\u00020\f2\u0006\u0010\r\u001a\u00020\u000e2\u0014\b\u0002\u0010\u000f\u001a\u000e\u0012\u0004\u0012\u00020\u0011\u0012\u0004\u0012\u00020\u00120\u0010J$\u0010\u0013\u001a\u00020\f2\u0006\u0010\r\u001a\u00020\u000e2\u0014\b\u0002\u0010\u000f\u001a\u000e\u0012\u0004\u0012\u00020\u0011\u0012\u0004\u0012\u00020\u00120\u0010J$\u0010\u0014\u001a\u00020\f2\u0006\u0010\r\u001a\u00020\u000e2\u0014\b\u0002\u0010\u000f\u001a\u000e\u0012\u0004\u0012\u00020\u0011\u0012\u0004\u0012\u00020\u00120\u0010R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0007\u001a\u00020\bX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\t\u001a\u00020\bX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\n\u001a\u00020\bX\u0082T¢\u0006\u0002\n\u0000¨\u0006\u0015"}, d2 = {"Lcom/shilapi/xcertplay/transport/Iap2CsmChannel$Companion;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "MAX_PENDING_FRAMES", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "MAX_PENDING_FRAME_BYTES", "NANOS_PER_MILLISECOND", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "MAX_TIMEOUT_MILLIS", "DEFAULT_SEND_TIMEOUT_MILLIS", "open", "Lcom/shilapi/xcertplay/transport/Iap2CsmChannel;", "underlying", "Lcom/shilapi/xcertplay/transport/BlockingDuplexByteStream;", "onArtwork", "Lkotlin/Function1;", "Lcom/shilapi/xcertplay/transport/Iap2ArtworkTransfer;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "openWireless", "openTunnel", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final class Companion {
         public /* synthetic */ Companion(kotlin.jvm.internal.DefaultConstructorMarker defaultConstructorMarker) {
@@ -290,7 +285,6 @@ public final class Iap2CsmChannel implements java.lang.AutoCloseable {
         private Companion() {
         }
 
-        /* JADX WARN: Multi-variable type inference failed */
         public static /* synthetic */ com.shilapi.xcertplay.transport.Iap2CsmChannel open$default(com.shilapi.xcertplay.transport.Iap2CsmChannel.Companion companion, com.shilapi.xcertplay.transport.BlockingDuplexByteStream blockingDuplexByteStream, kotlin.jvm.functions.Function1 function1, int i, java.lang.Object obj) {
             if ((i & 2) != 0) {
                 function1 = new kotlin.jvm.functions.Function1() { // from class: com.shilapi.xcertplay.transport.Iap2CsmChannel$Companion$$ExternalSyntheticLambda0
@@ -302,7 +296,6 @@ public final class Iap2CsmChannel implements java.lang.AutoCloseable {
             return companion.open(blockingDuplexByteStream, function1);
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final kotlin.Unit open$lambda$0(com.shilapi.xcertplay.transport.Iap2ArtworkTransfer iap2ArtworkTransfer) {
             kotlin.jvm.internal.Intrinsics.checkNotNullParameter(iap2ArtworkTransfer, com.shilapi.xcertplay.AppLocale.ITALIAN);
             return kotlin.Unit.INSTANCE;
@@ -314,7 +307,6 @@ public final class Iap2CsmChannel implements java.lang.AutoCloseable {
             return new com.shilapi.xcertplay.transport.Iap2CsmChannel(com.shilapi.xcertplay.transport.Iap2LinkChannel.INSTANCE.open(underlying, onArtwork), null);
         }
 
-        /* JADX WARN: Multi-variable type inference failed */
         public static /* synthetic */ com.shilapi.xcertplay.transport.Iap2CsmChannel openWireless$default(com.shilapi.xcertplay.transport.Iap2CsmChannel.Companion companion, com.shilapi.xcertplay.transport.BlockingDuplexByteStream blockingDuplexByteStream, kotlin.jvm.functions.Function1 function1, int i, java.lang.Object obj) {
             if ((i & 2) != 0) {
                 function1 = new kotlin.jvm.functions.Function1() { // from class: com.shilapi.xcertplay.transport.Iap2CsmChannel$Companion$$ExternalSyntheticLambda2
@@ -326,7 +318,6 @@ public final class Iap2CsmChannel implements java.lang.AutoCloseable {
             return companion.fpEnterRadio(blockingDuplexByteStream, function1);
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final kotlin.Unit openWireless$lambda$1(com.shilapi.xcertplay.transport.Iap2ArtworkTransfer iap2ArtworkTransfer) {
             kotlin.jvm.internal.Intrinsics.checkNotNullParameter(iap2ArtworkTransfer, com.shilapi.xcertplay.AppLocale.ITALIAN);
             return kotlin.Unit.INSTANCE;
@@ -338,7 +329,6 @@ public final class Iap2CsmChannel implements java.lang.AutoCloseable {
             return new com.shilapi.xcertplay.transport.Iap2CsmChannel(com.shilapi.xcertplay.transport.Iap2LinkChannel.INSTANCE.fpEnterRadio(blockingDuplexByteStream, function1), null);
         }
 
-        /* JADX WARN: Multi-variable type inference failed */
         public static /* synthetic */ com.shilapi.xcertplay.transport.Iap2CsmChannel openTunnel$default(com.shilapi.xcertplay.transport.Iap2CsmChannel.Companion companion, com.shilapi.xcertplay.transport.BlockingDuplexByteStream blockingDuplexByteStream, kotlin.jvm.functions.Function1 function1, int i, java.lang.Object obj) {
             if ((i & 2) != 0) {
                 function1 = new kotlin.jvm.functions.Function1() { // from class: com.shilapi.xcertplay.transport.Iap2CsmChannel$Companion$$ExternalSyntheticLambda1
@@ -350,7 +340,6 @@ public final class Iap2CsmChannel implements java.lang.AutoCloseable {
             return companion.fpEnterTunnel(blockingDuplexByteStream, function1);
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final kotlin.Unit openTunnel$lambda$2(com.shilapi.xcertplay.transport.Iap2ArtworkTransfer iap2ArtworkTransfer) {
             kotlin.jvm.internal.Intrinsics.checkNotNullParameter(iap2ArtworkTransfer, com.shilapi.xcertplay.AppLocale.ITALIAN);
             return kotlin.Unit.INSTANCE;

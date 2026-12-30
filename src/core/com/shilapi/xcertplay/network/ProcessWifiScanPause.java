@@ -1,7 +1,5 @@
 package com.shilapi.xcertplay.network;
 
-/* JADX INFO: Access modifiers changed from: package-private */
-/* JADX INFO: compiled from: WifiScanPause.kt */
 @kotlin.Metadata(d1 = {"\u0000X\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0006\n\u0002\u0018\u0002\n\u0002\b\u0002\bÂ\u0002\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J:\u0010\u000f\u001a\u00020\u00102\u0006\u0010\u0011\u001a\u00020\u00122\u0006\u0010\u0013\u001a\u00020\u00142\f\u0010\u0015\u001a\b\u0012\u0004\u0012\u00020\u00170\u00162\u0012\u0010\u0018\u001a\u000e\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u00100\u0019H\u0016J,\u0010\u001a\u001a\u00020\u00102\u0006\u0010\u0011\u001a\u00020\u00122\u0006\u0010\u0013\u001a\u00020\u00142\u0012\u0010\u0018\u001a\u000e\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u00100\u0019H\u0016J\u000e\u0010\u001b\u001a\u00020\u00102\u0006\u0010\u0011\u001a\u00020\u0012J$\u0010\u001c\u001a\u00020\u00102\u0006\u0010\u0011\u001a\u00020\u00122\u0012\u0010\u001d\u001a\u000e\u0012\u0004\u0012\u00020\f\u0012\u0004\u0012\u00020\u00100\u0019H\u0002J\u0010\u0010\u001e\u001a\u00020\f2\u0006\u0010\u0011\u001a\u00020\u0012H\u0002J\u0018\u0010\u001f\u001a\u00020 2\u0006\u0010\u0011\u001a\u00020\u00122\u0006\u0010!\u001a\u00020\u0017H\u0002R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0007\u001a\u00020\bX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\t\u001a\u00020\nX\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\u000b\u001a\u0004\u0018\u00010\fX\u0082\u000e¢\u0006\u0002\n\u0000R\u0014\u0010\r\u001a\b\u0012\u0002\b\u0003\u0018\u00010\u000eX\u0082\u000e¢\u0006\u0002\n\u0000¨\u0006\""}, d2 = {"Lcom/shilapi/xcertplay/network/ProcessWifiScanPause;", "Lcom/shilapi/xcertplay/network/WifiScanPauseControl;", "<init>", "()V", "PREFS", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "JOURNAL", "worker", "Ljava/util/concurrent/ScheduledExecutorService;", "adb", "Lcom/shilapi/xcertplay/hud/LocalAdbShell;", "session", "Lcom/shilapi/xcertplay/network/WifiScanPauseSession;", "retry", "Ljava/util/concurrent/ScheduledFuture;", "acquire", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "app", "Landroid/content/Context;", "owner", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "current", "Lkotlin/Function0;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "log", "Lkotlin/Function1;", "release", "recover", "enqueue", "action", "state", "switch", "Lcom/shilapi/xcertplay/network/WifiScanSwitchResult;", "enabled", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class ProcessWifiScanPause implements com.shilapi.xcertplay.network.WifiScanPauseControl {
     public static final com.shilapi.xcertplay.network.ProcessWifiScanPause INSTANCE = new com.shilapi.xcertplay.network.ProcessWifiScanPause();
@@ -27,7 +25,6 @@ public final class ProcessWifiScanPause implements com.shilapi.xcertplay.network
         adb = new com.shilapi.xcertplay.hud.LocalAdbShell(com.shilapi.xcertplay.network.WifiScanPause.TAG);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final java.lang.Thread worker$lambda$1(java.lang.Runnable runnable) {
         java.lang.Thread thread = new java.lang.Thread(runnable, com.shilapi.xcertplay.network.WifiScanPause.TAG);
         thread.setDaemon(true);
@@ -47,7 +44,6 @@ public final class ProcessWifiScanPause implements com.shilapi.xcertplay.network
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit acquire$lambda$2(java.lang.Object obj, kotlin.jvm.functions.Function0 function0, kotlin.jvm.functions.Function1 function1, com.shilapi.xcertplay.network.WifiScanPauseSession wifiScanPauseSession) throws java.lang.Throwable {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(wifiScanPauseSession, "state");
         com.shilapi.xcertplay.network.WifiScanPauseSession.Outcome outcomeAcquire = wifiScanPauseSession.acquire(obj, function0);
@@ -55,7 +51,6 @@ public final class ProcessWifiScanPause implements com.shilapi.xcertplay.network
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit release$lambda$3(kotlin.jvm.functions.Function1 function1, java.lang.Object obj, com.shilapi.xcertplay.network.WifiScanPauseSession wifiScanPauseSession) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(wifiScanPauseSession, "state");
         function1.invoke("Wi-Fi scan pause lease released; cleanup ok=" + wifiScanPauseSession.release(obj));
@@ -83,7 +78,6 @@ public final class ProcessWifiScanPause implements com.shilapi.xcertplay.network
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit recover$lambda$4(com.shilapi.xcertplay.network.WifiScanPauseSession wifiScanPauseSession) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(wifiScanPauseSession, "state");
         if (wifiScanPauseSession.fpRescueQueued()) {
@@ -101,7 +95,6 @@ public final class ProcessWifiScanPause implements com.shilapi.xcertplay.network
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void enqueue$lambda$8(final android.content.Context context, kotlin.jvm.functions.Function1 function1) {
         java.lang.Object obj;
         com.shilapi.xcertplay.network.WifiScanPauseSession wifiScanPauseSessionState = INSTANCE.state(context);
@@ -136,7 +129,6 @@ public final class ProcessWifiScanPause implements com.shilapi.xcertplay.network
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void enqueue$lambda$8$lambda$7(android.content.Context context) {
         com.shilapi.xcertplay.network.ProcessWifiScanPause processWifiScanPause = INSTANCE;
         retry = null;
@@ -167,7 +159,6 @@ public final class ProcessWifiScanPause implements com.shilapi.xcertplay.network
         return wifiScanPauseSession2;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean state$lambda$10(android.content.SharedPreferences sharedPreferences, boolean z) {
         android.content.SharedPreferences.Editor editorEdit = sharedPreferences.edit();
         if (z) {
@@ -178,13 +169,10 @@ public final class ProcessWifiScanPause implements com.shilapi.xcertplay.network
         return editorEdit.commit();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final com.shilapi.xcertplay.network.WifiScanSwitchResult state$lambda$11(android.content.Context context, boolean z) {
         return INSTANCE.m640switch(context, z);
     }
 
-    /* JADX INFO: renamed from: com.shilapi.xcertplay.network.ProcessWifiScanPause$state$4, reason: invalid class name */
-    /* JADX INFO: compiled from: WifiScanPause.kt */
     @kotlin.Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
     static final /* synthetic */ class AnonymousClass4 extends kotlin.jvm.internal.FunctionReferenceImpl implements kotlin.jvm.functions.Function1<java.lang.Boolean, java.lang.Boolean> {
         AnonymousClass4(java.lang.Object obj) {
@@ -200,7 +188,6 @@ public final class ProcessWifiScanPause implements com.shilapi.xcertplay.network
         }
     }
 
-    /* JADX INFO: renamed from: switch, reason: not valid java name */
     private final com.shilapi.xcertplay.network.WifiScanSwitchResult m640switch(android.content.Context app, boolean enabled) {
         com.shilapi.xcertplay.hud.LocalAdbShell localAdbShell = adb;
         java.lang.String strRun = localAdbShell.run(app, com.shilapi.xcertplay.network.WifiScanPause.INSTANCE.command(com.zcplay.shell.runtime.CoreBootLoader.INSTANCE.adbHelperClasspath(app), enabled), 15000);

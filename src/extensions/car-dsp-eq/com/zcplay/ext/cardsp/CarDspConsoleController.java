@@ -57,11 +57,9 @@ import kotlin.math.MathKt;
 import kotlin.ranges.RangesKt;
 import kotlin.text.StringsKt;
 
-/* JADX INFO: compiled from: CarDspConsoleActivityDelegate.kt */
 @Metadata(d1 = {"\u0000¹\u0001\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0010\b\n\u0002\b\n\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0007\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u001b\n\u0002\u0018\u0002\n\u0002\b\r\n\u0002\u0018\u0002\n\u0000\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0002\b\u000b\n\u0002\u0010\u000e\n\u0002\b\b\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0006\n\u0002\u0010\u0007\n\u0002\b\u0007*\u0001d\b\u0000\u0018\u0000 \u008e\u00012\u00020\u0001:\u0004\u008d\u0001\u008e\u0001B%\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\f\u0010\u0006\u001a\b\u0012\u0004\u0012\u00020\b0\u0007¢\u0006\u0004\b\t\u0010\nJ\u0010\u0010f\u001a\u00020\u00172\u0006\u0010g\u001a\u00020\u0017H\u0002J\u0006\u0010h\u001a\u00020iJ \u0010j\u001a\u00020\b2\u0006\u0010k\u001a\u00020\u00172\u0006\u0010l\u001a\u00020\u00172\u0006\u0010m\u001a\u00020\u000eH\u0002J\u0006\u0010n\u001a\u00020\bJ\u0006\u0010o\u001a\u00020\bJ\u0006\u0010p\u001a\u00020\bJ\b\u0010q\u001a\u00020TH\u0002J\b\u0010r\u001a\u00020bH\u0002J\u001c\u0010s\u001a\u00020T2\u0006\u0010t\u001a\u00020u2\n\b\u0002\u0010v\u001a\u0004\u0018\u00010(H\u0002J\b\u0010w\u001a\u00020TH\u0002J\b\u0010x\u001a\u00020TH\u0002J\b\u0010y\u001a\u00020\bH\u0002J\b\u0010z\u001a\u00020\bH\u0002J\b\u0010{\u001a\u00020\bH\u0002J\b\u0010|\u001a\u00020TH\u0002JU\u0010}\u001a\u0014\u0012\u0004\u0012\u00020T\u0012\u0004\u0012\u000208\u0012\u0004\u0012\u00020(0~2\u0006\u0010t\u001a\u00020u2\u0006\u0010\u007f\u001a\u00020\u00172\u001a\u0010\u0080\u0001\u001a\u0015\u0012\u0004\u0012\u00020\u0017\u0012\u0004\u0012\u00020\u000e\u0012\u0004\u0012\u00020\b0\u0081\u00012\r\u0010\u0082\u0001\u001a\b\u0012\u0004\u0012\u00020\b0\u0007H\u0002JA\u0010\u0083\u0001\u001a\u00020(2\u0007\u0010\u0084\u0001\u001a\u00020u2\u0007\u0010\u0085\u0001\u001a\u00020\u000e2\t\b\u0002\u0010\u0086\u0001\u001a\u00020\u00172\n\b\u0002\u0010\u0087\u0001\u001a\u00030\u0088\u00012\r\u0010\u0089\u0001\u001a\b\u0012\u0004\u0012\u00020\b0\u0007H\u0002J1\u0010\u008a\u0001\u001a\u00020\b2\u0007\u0010\u008b\u0001\u001a\u00020(2\u0007\u0010\u0085\u0001\u001a\u00020\u000e2\t\b\u0002\u0010\u008c\u0001\u001a\u00020\u000e2\t\b\u0002\u0010\u0086\u0001\u001a\u00020\u0017H\u0002R\u000e\u0010\u0002\u001a\u00020\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\u0006\u001a\b\u0012\u0004\u0012\u00020\b0\u0007X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u000b\u001a\u00020\fX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\r\u001a\u00020\u000eX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u000f\u001a\u00020\u000eX\u0082\u0004¢\u0006\u0002\n\u0000R\u001d\u0010\u0010\u001a\u0004\u0018\u00010\u00118BX\u0082\u0084\u0002¢\u0006\f\n\u0004\b\u0014\u0010\u0015\u001a\u0004\b\u0012\u0010\u0013R\u000e\u0010\u0016\u001a\u00020\u0017X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0018\u001a\u00020\u0017X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0019\u001a\u00020\u0017X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u001a\u001a\u00020\u0017X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u001b\u001a\u00020\u0017X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u001c\u001a\u00020\u0017X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u001d\u001a\u00020\u0017X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u001e\u001a\u00020\u0017X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u001f\u001a\u00020\u0017X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010 \u001a\u00020\u0017X\u0082D¢\u0006\u0002\n\u0000R\u000e\u0010!\u001a\u00020\"X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010#\u001a\u0004\u0018\u00010$X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010%\u001a\u0004\u0018\u00010&X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010'\u001a\u0004\u0018\u00010(X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010)\u001a\u0004\u0018\u00010(X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010*\u001a\u0004\u0018\u00010(X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010+\u001a\u0004\u0018\u00010(X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010,\u001a\u0004\u0018\u00010(X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010-\u001a\u0004\u0018\u00010(X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010.\u001a\u0004\u0018\u00010(X\u0082\u000e¢\u0006\u0002\n\u0000R*\u0010/\u001a\u001e\u0012\u0004\u0012\u000201\u0012\u0004\u0012\u00020(00j\u000e\u0012\u0004\u0012\u000201\u0012\u0004\u0012\u00020(`2X\u0082\u0004¢\u0006\u0002\n\u0000R*\u00103\u001a\u001e\u0012\u0004\u0012\u000204\u0012\u0004\u0012\u00020(00j\u000e\u0012\u0004\u0012\u000204\u0012\u0004\u0012\u00020(`2X\u0082\u0004¢\u0006\u0002\n\u0000R*\u00105\u001a\u001e\u0012\u0004\u0012\u000206\u0012\u0004\u0012\u00020(00j\u000e\u0012\u0004\u0012\u000206\u0012\u0004\u0012\u00020(`2X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u00107\u001a\u0004\u0018\u000108X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u00109\u001a\u0004\u0018\u00010(X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010:\u001a\u0004\u0018\u000108X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010;\u001a\u0004\u0018\u00010(X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010<\u001a\u0004\u0018\u000108X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010=\u001a\u0004\u0018\u00010(X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010>\u001a\u0004\u0018\u000108X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010?\u001a\u0004\u0018\u00010(X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010@\u001a\u0004\u0018\u000108X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010A\u001a\u0004\u0018\u00010(X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010B\u001a\u0004\u0018\u000108X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010C\u001a\u0004\u0018\u00010(X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010D\u001a\u00020\u000eX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010E\u001a\u00020\u000eX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010F\u001a\u00020\u000eX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010G\u001a\u00020\u0017X\u0082\u000e¢\u0006\u0002\n\u0000R\u0012\u0010H\u001a\u0004\u0018\u00010\u000eX\u0082\u000e¢\u0006\u0004\n\u0002\u0010IR\u0012\u0010J\u001a\u0004\u0018\u00010\u000eX\u0082\u000e¢\u0006\u0004\n\u0002\u0010IR\u000e\u0010K\u001a\u00020\u0017X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010L\u001a\u00020\u0017X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010M\u001a\u00020\u0017X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010N\u001a\u00020\u0017X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010O\u001a\u00020\u0017X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010P\u001a\u00020\u0017X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010Q\u001a\u00020\u0017X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010R\u001a\u00020\u0017X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010S\u001a\u0004\u0018\u00010TX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010U\u001a\u0004\u0018\u00010TX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010V\u001a\u0004\u0018\u00010TX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010W\u001a\u0004\u0018\u00010TX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010X\u001a\u0004\u0018\u00010TX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010Y\u001a\u0004\u0018\u00010TX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010Z\u001a\u0004\u0018\u00010TX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010[\u001a\u0004\u0018\u00010TX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\\\u001a\u0004\u0018\u00010TX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010]\u001a\u0004\u0018\u00010TX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010^\u001a\u0004\u0018\u00010TX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010_\u001a\u0004\u0018\u00010TX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010`\u001a\u0004\u0018\u00010TX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010a\u001a\u0004\u0018\u00010bX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010c\u001a\u00020dX\u0082\u0004¢\u0006\u0004\n\u0002\u0010e¨\u0006\u008f\u0001"}, d2 = {"Lcom/zcplay/ext/cardsp/CarDspConsoleController;", "", "activity", "Landroid/app/Activity;", "host", "Lcom/zcplay/plugin/sdk/PluginRuntimeHost;", "onRequestClose", "Lkotlin/Function0;", "", "<init>", "(Landroid/app/Activity;Lcom/zcplay/plugin/sdk/PluginRuntimeHost;Lkotlin/jvm/functions/Function0;)V", "prefs", "Lcom/zcplay/ext/cardsp/CarDspPrefs;", "isZh", "", "night", "uiHandler", "Landroid/os/Handler;", "getUiHandler", "()Landroid/os/Handler;", "uiHandler$delegate", "Lkotlin/Lazy;", "pageBgTop", "", "pageBgBot", "cardFill", "cardStroke", "textPrimary", "textMuted", "accentGold", "accentCyan", "warnAmber", "primaryTextDark", "config", "Lcom/zcplay/ext/cardsp/CarDspConfig;", "curveView", "Lcom/zcplay/ext/cardsp/CarDspCurveView;", "cabinView", "Lcom/zcplay/ext/cardsp/CarDspCabinStageView;", "streamBadgeTv", "Landroid/widget/TextView;", "meterStatusTv", "svcStatusTv", "abBtn", "enableBtn", "limiterBtn", "lfeGuardBtn", "presetChips", "Ljava/util/LinkedHashMap;", "Lcom/zcplay/ext/cardsp/CarDspPreset;", "Lkotlin/collections/LinkedHashMap;", "seatChips", "Lcom/zcplay/ext/cardsp/ListeningSeatMode;", "svcChips", "Lcom/zcplay/ext/cardsp/SvcMode;", "subBassSeek", "Landroid/widget/SeekBar;", "subBassValTv", "vocalSeek", "vocalValTv", "widthSeek", "widthValTv", "hallSeek", "hallValTv", "preampSeek", "preampValTv", "delaySeek", "delayValTv", "syncingSliders", "meterRunning", "dirtyForHostSettings", "lastCabinChannels", "lastAppliedWide", "Ljava/lang/Boolean;", "lastAppliedCompact", "lastViewportW", "lastViewportH", "lastAppliedCurveH", "lastAppliedCabinH", "safeInsetLeft", "safeInsetTop", "safeInsetRight", "safeInsetBottom", "rootLayoutView", "Landroid/widget/LinearLayout;", "topBarContainer", "topLeftHeaderView", "topActionRow", "workspaceLayout", "leftPaneView", "rightPaneView", "contourRowA", "contourRowB", "subBoxView", "vocBoxView", "widBoxView", "hallBoxView", "presetStripScroll", "Landroid/widget/HorizontalScrollView;", "meterTicker", "com/zcplay/ext/cardsp/CarDspConsoleController$meterTicker$1", "Lcom/zcplay/ext/cardsp/CarDspConsoleController$meterTicker$1;", "dp", "v", "buildRootView", "Landroid/view/View;", "applyResponsiveLayout", "viewportW", "viewportH", "forceHeightSync", "startLiveMeters", "pauseLiveMeters", "destroy", "buildTopBar", "buildPresetStrip", "buildSectionHeader", "title", "", "rightTv", "buildLeftEqPane", "buildRightStagePane", "refreshAllControls", "refreshPresetHighlights", "refreshLiveMeters", "cardContainer", "buildSliderCell", "Lkotlin/Triple;", "max", "onProgress", "Lkotlin/Function2;", "onStop", "pillButton", "label", "active", "radiusDp", "textSp", "", "onClick", "styleChip", "tv", "useWarnColor", "ConsoleOverlayContainer", "Companion", CarDspExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class CarDspConsoleController {
 
-    /* JADX INFO: renamed from: Companion, reason: from kotlin metadata */
     public static final Companion INSTANCE = new Companion(null);
     public static final String MODAL_BACK_TRIGGER_TAG = "zcplay_modal_back_trigger";
     private static Function0<Unit> activeDismissAction;
@@ -129,7 +127,6 @@ public final class CarDspConsoleController {
     private LinearLayout topBarContainer;
     private LinearLayout topLeftHeaderView;
 
-    /* JADX INFO: renamed from: uiHandler$delegate, reason: from kotlin metadata */
     private final Lazy uiHandler;
     private LinearLayout vocBoxView;
     private SeekBar vocalSeek;
@@ -140,7 +137,6 @@ public final class CarDspConsoleController {
     private TextView widthValTv;
     private LinearLayout workspaceLayout;
 
-    /* JADX INFO: compiled from: CarDspConsoleActivityDelegate.kt */
     @Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
     public static final /* synthetic */ class WhenMappings {
         public static final /* synthetic */ int[] $EnumSwitchMapping$0;
@@ -167,7 +163,6 @@ public final class CarDspConsoleController {
         }
     }
 
-    /* JADX WARN: Type inference failed for: r3v14, types: [com.zcplay.ext.cardsp.CarDspConsoleController$meterTicker$1] */
     public CarDspConsoleController(Activity activity, PluginRuntimeHost pluginRuntimeHost, Function0<Unit> function0) {
         Object obj;
         Object obj2;
@@ -244,12 +239,10 @@ public final class CarDspConsoleController {
         };
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final Handler getUiHandler() {
         return (Handler) this.uiHandler.getValue();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Handler uiHandler_delegate$lambda$4(CarDspConsoleController carDspConsoleController) {
         Object obj;
         try {
@@ -267,9 +260,6 @@ public final class CarDspConsoleController {
         return MathKt.roundToInt(v * this.activity.getResources().getDisplayMetrics().density);
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
-    /* JADX WARN: Code duplicated, block: B:13:0x009e  */
-    /* JADX WARN: Code duplicated, block: B:20:0x00c5  */
     public final View fpComposeRootWidget() throws NoWhenBranchMatchedException {
         int iIntValue;
         int iIntValue2;
@@ -351,7 +341,6 @@ public final class CarDspConsoleController {
         return linearLayout;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final WindowInsets buildRootView$lambda$8$lambda$7(CarDspConsoleController carDspConsoleController, int i, int i2, View view, WindowInsets windowInsets) {
         Intrinsics.checkNotNullParameter(view, "v");
         Intrinsics.checkNotNullParameter(windowInsets, "insets");
@@ -383,7 +372,6 @@ public final class CarDspConsoleController {
         return windowInsets;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void buildRootView$lambda$16(final CarDspConsoleController carDspConsoleController, View view, int i, int i2, int i3, int i4, int i5, int i6, int i7, int i8) {
         final int i9 = i3 - i;
         final int i10 = i4 - i2;
@@ -403,11 +391,6 @@ public final class CarDspConsoleController {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX WARN: Multi-variable type inference failed */
-    /* JADX WARN: Type inference failed for: r1v0 */
-    /* JADX WARN: Type inference failed for: r1v1, types: [boolean, int] */
-    /* JADX WARN: Type inference failed for: r1v19 */
     public final void fpOnViewportChanged() {
         int[] sz = CarDspViewportHelper.fpLiveWindowSize(this.activity);
         if (sz[0] > 0 && sz[1] > 0) {
@@ -696,20 +679,17 @@ public final class CarDspConsoleController {
         return linearLayout;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit buildTopBar$lambda$30(CarDspConsoleController carDspConsoleController) {
         carDspConsoleController.onRequestClose.invoke();
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit buildTopBar$lambda$38(CarDspConsoleController carDspConsoleController) {
         CarDspLiveState.INSTANCE.fpAssignBypassPreview(!CarDspLiveState.INSTANCE.fpFetchBypassPreview());
         carDspConsoleController.fpSyncEveryControls();
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit buildTopBar$lambda$40(CarDspConsoleController carDspConsoleController) {
         CarDspLiveState.INSTANCE.fpAssignBypassPreview(false);
         carDspConsoleController.config = carDspConsoleController.prefs.fpRewindToFlat();
@@ -718,7 +698,6 @@ public final class CarDspConsoleController {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit buildTopBar$lambda$42(CarDspConsoleController carDspConsoleController) {
         CarDspLiveState.INSTANCE.fpAssignBypassPreview(false);
         CarDspPrefs carDspPrefs = carDspConsoleController.prefs;
@@ -753,7 +732,6 @@ public final class CarDspConsoleController {
         return horizontalScrollView;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit buildPresetStrip$lambda$44(CarDspConsoleController carDspConsoleController, CarDspPreset carDspPreset) {
         CarDspLiveState.INSTANCE.fpAssignBypassPreview(false);
         carDspConsoleController.config = carDspConsoleController.prefs.fpCommitTune(carDspPreset);
@@ -921,7 +899,6 @@ public final class CarDspConsoleController {
         return linearLayoutFpTileContainer;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit buildLeftEqPane$lambda$54(CarDspConsoleController carDspConsoleController, int i, float f) {
         float[] fArrFpFetchFreqGainsDb = carDspConsoleController.config.fpFetchFreqGainsDb();
         float[] fArrCopyOf = Arrays.copyOf(fArrFpFetchFreqGainsDb, fArrFpFetchFreqGainsDb.length);
@@ -937,14 +914,12 @@ public final class CarDspConsoleController {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit buildLeftEqPane$lambda$55(CarDspConsoleController carDspConsoleController) {
         carDspConsoleController.config = carDspConsoleController.prefs.fpStoreCustomCurve(carDspConsoleController.config);
         carDspConsoleController.dirtyForHostSettings = true;
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit buildLeftEqPane$lambda$57(CarDspConsoleController carDspConsoleController, int i, boolean z) {
         if (!z || carDspConsoleController.syncingSliders) {
             return Unit.INSTANCE;
@@ -963,7 +938,6 @@ public final class CarDspConsoleController {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit buildLeftEqPane$lambda$58(CarDspConsoleController carDspConsoleController) {
         carDspConsoleController.config = carDspConsoleController.prefs.fpStoreCustomProfile(carDspConsoleController.config);
         carDspConsoleController.dirtyForHostSettings = true;
@@ -971,7 +945,6 @@ public final class CarDspConsoleController {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit buildLeftEqPane$lambda$59(CarDspConsoleController carDspConsoleController, int i, boolean z) {
         if (!z || carDspConsoleController.syncingSliders) {
             return Unit.INSTANCE;
@@ -990,7 +963,6 @@ public final class CarDspConsoleController {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit buildLeftEqPane$lambda$60(CarDspConsoleController carDspConsoleController) {
         carDspConsoleController.config = carDspConsoleController.prefs.fpStoreCustomProfile(carDspConsoleController.config);
         carDspConsoleController.dirtyForHostSettings = true;
@@ -998,7 +970,6 @@ public final class CarDspConsoleController {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit buildLeftEqPane$lambda$64(CarDspConsoleController carDspConsoleController, int i, boolean z) {
         if (!z || carDspConsoleController.syncingSliders) {
             return Unit.INSTANCE;
@@ -1014,7 +985,6 @@ public final class CarDspConsoleController {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit buildLeftEqPane$lambda$65(CarDspConsoleController carDspConsoleController) {
         carDspConsoleController.config = carDspConsoleController.prefs.fpStoreCustomProfile(carDspConsoleController.config);
         carDspConsoleController.dirtyForHostSettings = true;
@@ -1022,7 +992,6 @@ public final class CarDspConsoleController {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit buildLeftEqPane$lambda$66(CarDspConsoleController carDspConsoleController, int i, boolean z) {
         if (!z || carDspConsoleController.syncingSliders) {
             return Unit.INSTANCE;
@@ -1037,7 +1006,6 @@ public final class CarDspConsoleController {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit buildLeftEqPane$lambda$67(CarDspConsoleController carDspConsoleController) {
         carDspConsoleController.config = carDspConsoleController.prefs.fpStoreCustomProfile(carDspConsoleController.config);
         carDspConsoleController.dirtyForHostSettings = true;
@@ -1045,7 +1013,6 @@ public final class CarDspConsoleController {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit buildLeftEqPane$lambda$70(CarDspConsoleController carDspConsoleController, int i, boolean z) {
         if (!z || carDspConsoleController.syncingSliders) {
             return Unit.INSTANCE;
@@ -1064,7 +1031,6 @@ public final class CarDspConsoleController {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit buildLeftEqPane$lambda$71(CarDspConsoleController carDspConsoleController) {
         carDspConsoleController.config = carDspConsoleController.prefs.fpStoreCustomProfile(carDspConsoleController.config);
         carDspConsoleController.dirtyForHostSettings = true;
@@ -1072,7 +1038,6 @@ public final class CarDspConsoleController {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     private final LinearLayout fpComposeRhStagePane() throws NoWhenBranchMatchedException {
         boolean z;
         char c;
@@ -1225,7 +1190,6 @@ public final class CarDspConsoleController {
         return linearLayoutFpTileContainer;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit buildRightStagePane$lambda$74(CarDspConsoleController carDspConsoleController, ListeningSeatMode listeningSeatMode) {
         Intrinsics.checkNotNullParameter(listeningSeatMode, "seat");
         carDspConsoleController.config = carDspConsoleController.prefs.fpStoreSpec(CarDspConfig.copy$default(carDspConsoleController.config, false, null, null, 0.0f, 0, 0, 0, 0, 0, 0, 0, 0, listeningSeatMode, 0.0f, 0, 0, null, false, false, false, 0, null, 4141055, null));
@@ -1234,7 +1198,6 @@ public final class CarDspConsoleController {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit buildRightStagePane$lambda$75(CarDspConsoleController carDspConsoleController, int i, int i2) {
         carDspConsoleController.config = CarDspConfig.copy$default(carDspConsoleController.config, false, null, null, 0.0f, 0, 0, 0, 0, 0, 0, 0, 0, null, 0.0f, i, i2, null, false, false, false, CarDspConfig.INSTANCE.fpUpcomingRevision(), null, 3096575, null);
         CarDspLiveState.INSTANCE.publishConfig(carDspConsoleController.config);
@@ -1245,14 +1208,12 @@ public final class CarDspConsoleController {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit buildRightStagePane$lambda$76(CarDspConsoleController carDspConsoleController) {
         carDspConsoleController.config = carDspConsoleController.prefs.fpStoreSpec(carDspConsoleController.config);
         carDspConsoleController.dirtyForHostSettings = true;
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit buildRightStagePane$lambda$78(CarDspConsoleController carDspConsoleController, ListeningSeatMode listeningSeatMode) {
         carDspConsoleController.config = carDspConsoleController.prefs.fpStoreSpec(CarDspConfig.copy$default(carDspConsoleController.config, false, null, null, 0.0f, 0, 0, 0, 0, 0, 0, 0, 0, listeningSeatMode, 0.0f, 0, 0, null, false, false, false, 0, null, 4141055, null));
         carDspConsoleController.dirtyForHostSettings = true;
@@ -1260,7 +1221,6 @@ public final class CarDspConsoleController {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit buildRightStagePane$lambda$81(CarDspConsoleController carDspConsoleController, int i, boolean z) {
         if (!z || carDspConsoleController.syncingSliders) {
             return Unit.INSTANCE;
@@ -1282,14 +1242,12 @@ public final class CarDspConsoleController {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit buildRightStagePane$lambda$82(CarDspConsoleController carDspConsoleController) {
         carDspConsoleController.config = carDspConsoleController.prefs.fpStoreSpec(carDspConsoleController.config);
         carDspConsoleController.dirtyForHostSettings = true;
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit buildRightStagePane$lambda$89(CarDspConsoleController carDspConsoleController, SvcMode svcMode) {
         carDspConsoleController.config = carDspConsoleController.prefs.fpStoreSpec(CarDspConfig.copy$default(carDspConsoleController.config, false, null, null, 0.0f, 0, 0, 0, 0, 0, 0, 0, 0, null, 0.0f, 0, 0, svcMode, false, false, false, 0, null, 4128767, null));
         carDspConsoleController.dirtyForHostSettings = true;
@@ -1297,7 +1255,6 @@ public final class CarDspConsoleController {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit buildRightStagePane$lambda$92(CarDspConsoleController carDspConsoleController) {
         CarDspPrefs carDspPrefs = carDspConsoleController.prefs;
         CarDspConfig carDspConfig = carDspConsoleController.config;
@@ -1307,7 +1264,6 @@ public final class CarDspConsoleController {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit buildRightStagePane$lambda$94(CarDspConsoleController carDspConsoleController) {
         CarDspPrefs carDspPrefs = carDspConsoleController.prefs;
         CarDspConfig carDspConfig = carDspConsoleController.config;
@@ -1459,7 +1415,6 @@ public final class CarDspConsoleController {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void refreshPresetHighlights$lambda$100(HorizontalScrollView horizontalScrollView, TextView textView) {
         int width = horizontalScrollView.getWidth();
         if (width <= 0) {
@@ -1468,7 +1423,6 @@ public final class CarDspConsoleController {
         horizontalScrollView.smoothScrollTo(RangesKt.coerceAtLeast(textView.getLeft() - ((width - textView.getWidth()) / 2), 0), 0);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void fpSyncLiveMeters() {
         String str;
         String str2;
@@ -1701,15 +1655,12 @@ public final class CarDspConsoleController {
         textView.setBackground(gradientDrawable3);
     }
 
-    /* JADX INFO: compiled from: CarDspConsoleActivityDelegate.kt */
     @Metadata(d1 = {"\u0000<\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u000b\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\b\n\u0002\b\u0002\b\u0002\u0018\u00002\u00020\u0001B?\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\f\u0010\u0004\u001a\b\u0012\u0004\u0012\u00020\u00060\u0005\u0012\u0012\u0010\u0007\u001a\u000e\u0012\u0004\u0012\u00020\t\u0012\u0004\u0012\u00020\u00060\b\u0012\f\u0010\n\u001a\b\u0012\u0004\u0012\u00020\u00060\u0005¢\u0006\u0004\b\u000b\u0010\fJ\u0010\u0010\r\u001a\u00020\t2\u0006\u0010\u000e\u001a\u00020\u000fH\u0016J\u0010\u0010\u0010\u001a\u00020\t2\u0006\u0010\u000e\u001a\u00020\u0011H\u0016J\u0010\u0010\u0012\u001a\u00020\u00062\u0006\u0010\u0013\u001a\u00020\u0014H\u0014J\b\u0010\u0015\u001a\u00020\u0006H\u0014R\u0014\u0010\u0004\u001a\b\u0012\u0004\u0012\u00020\u00060\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010\u0007\u001a\u000e\u0012\u0004\u0012\u00020\t\u0012\u0004\u0012\u00020\u00060\bX\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\n\u001a\b\u0012\u0004\u0012\u00020\u00060\u0005X\u0082\u0004¢\u0006\u0002\n\u0000¨\u0006\u0016"}, d2 = {"Lcom/zcplay/ext/cardsp/CarDspConsoleController$ConsoleOverlayContainer;", "Landroid/widget/FrameLayout;", "context", "Landroid/content/Context;", "onBackRequested", "Lkotlin/Function0;", "", "onWindowVisibleChanged", "Lkotlin/Function1;", "", "onDetached", "<init>", "(Landroid/content/Context;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function0;)V", "onTouchEvent", "event", "Landroid/view/MotionEvent;", "dispatchKeyEvent", "Landroid/view/KeyEvent;", "onWindowVisibilityChanged", "visibility", "", "onDetachedFromWindow", CarDspExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static final class ConsoleOverlayContainer extends FrameLayout {
         private final Function0<Unit> onBackRequested;
         private final Function0<Unit> onDetached;
         private final Function1<Boolean, Unit> onWindowVisibleChanged;
 
-        /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-        /* JADX WARN: Multi-variable type inference failed */
         public ConsoleOverlayContainer(Context context, Function0<Unit> function0, Function1<? super Boolean, Unit> function1, Function0<Unit> function2) {
             super(context);
             Intrinsics.checkNotNullParameter(context, "context");
@@ -1763,7 +1714,6 @@ public final class CarDspConsoleController {
         }
     }
 
-    /* JADX INFO: compiled from: CarDspConsoleActivityDelegate.kt */
     @Metadata(d1 = {"\u0000P\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u0002\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\b\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0004\b\u0086\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0015\u0010\f\u001a\u00020\r2\u0006\u0010\u000e\u001a\u00020\u000fH\u0000¢\u0006\u0002\b\u0010J'\u0010\u0011\u001a\u00020\u000b2\b\u0010\u0012\u001a\u0004\u0018\u00010\u00132\u0006\u0010\u0014\u001a\u00020\u00152\u0006\u0010\u0016\u001a\u00020\u0015H\u0000¢\u0006\u0002\b\u0017J\u001d\u0010\u0018\u001a\u00020\r2\u0006\u0010\u0019\u001a\u00020\u001a2\u0006\u0010\u001b\u001a\u00020\u001cH\u0000¢\u0006\u0002\b\u001dJ\r\u0010\u001e\u001a\u00020\u000bH\u0000¢\u0006\u0002\b\u001fR\u000e\u0010\u0004\u001a\u00020\u0005X\u0080T¢\u0006\u0002\n\u0000R\u0016\u0010\u0006\u001a\n\u0012\u0004\u0012\u00020\b\u0018\u00010\u0007X\u0082\u000e¢\u0006\u0002\n\u0000R\u0016\u0010\t\u001a\n\u0012\u0004\u0012\u00020\u000b\u0018\u00010\nX\u0082\u000e¢\u0006\u0002\n\u0000¨\u0006 "}, d2 = {"Lcom/zcplay/ext/cardsp/CarDspConsoleController$Companion;", "", "<init>", "()V", "MODAL_BACK_TRIGGER_TAG", "", "activeOverlayRef", "Ljava/lang/ref/WeakReference;", "Landroid/view/View;", "activeDismissAction", "Lkotlin/Function0;", "", "resolveHostNightMode", "", "context", "Landroid/content/Context;", "resolveHostNightMode$ext_car_dsp_eq", "applyImmersiveWindow", "window", "Landroid/view/Window;", "bgTop", "", "bgBot", "applyImmersiveWindow$ext_car_dsp_eq", "showModalDialog", "hostActivity", "Landroid/app/Activity;", "host", "Lcom/zcplay/plugin/sdk/PluginRuntimeHost;", "showModalDialog$ext_car_dsp_eq", "dismissModalDialog", "dismissModalDialog$ext_car_dsp_eq", CarDspExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final class Companion {
         public /* synthetic */ Companion(DefaultConstructorMarker defaultConstructorMarker) {
@@ -1929,7 +1879,6 @@ public final class CarDspConsoleController {
             return ((Boolean) obj).booleanValue();
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final Unit showModalDialog$lambda$12$lambda$7(AtomicBoolean atomicBoolean, Ref.ObjectRef objectRef, Companion companion, Ref.ObjectRef objectRef2) {
             ConsoleOverlayContainer consoleOverlayContainer;
             ConsoleOverlayContainer consoleOverlayContainer2;
@@ -1990,7 +1939,6 @@ public final class CarDspConsoleController {
             return Unit.INSTANCE;
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final Unit showModalDialog$lambda$12$lambda$9(AtomicBoolean atomicBoolean, Companion companion, Ref.ObjectRef objectRef, boolean z) {
             if (!atomicBoolean.get()) {
                 try {
@@ -2020,7 +1968,6 @@ public final class CarDspConsoleController {
             return Unit.INSTANCE;
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final Unit showModalDialog$lambda$12$lambda$11(AtomicBoolean atomicBoolean, Ref.ObjectRef objectRef, Companion companion, Ref.ObjectRef objectRef2) {
             ConsoleOverlayContainer consoleOverlayContainer;
             if (atomicBoolean.compareAndSet(false, true)) {

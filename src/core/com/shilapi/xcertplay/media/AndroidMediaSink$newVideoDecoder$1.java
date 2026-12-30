@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.media;
 
-/* JADX INFO: compiled from: AndroidMediaSink.kt */
 @kotlin.Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
 final /* synthetic */ class AndroidMediaSink$newVideoDecoder$1 extends kotlin.jvm.internal.FunctionReferenceImpl implements kotlin.jvm.functions.Function1<com.shilapi.xcertplay.media.VideoDecoder, kotlin.Unit> {
     AndroidMediaSink$newVideoDecoder$1(java.lang.Object obj) {

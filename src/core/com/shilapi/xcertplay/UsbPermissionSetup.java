@@ -1,13 +1,11 @@
 package com.shilapi.xcertplay;
 
-/* JADX INFO: compiled from: UsbPermissionSetup.kt */
 @kotlin.Metadata(d1 = {"\u00004\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0006\n\u0002\u0010$\n\u0002\u0018\u0002\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u000e\bÀ\u0002\u0018\u00002\u00020\u0001:\u0005\u001b\u001c\u001d\u001e\u001fB\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u001a\u0010\u0007\u001a\u000e\u0012\u0004\u0012\u00020\t\u0012\u0004\u0012\u00020\n0\b2\u0006\u0010\u000b\u001a\u00020\fJ\u0018\u0010\u000f\u001a\u00020\u00102\u0006\u0010\u000b\u001a\u00020\f2\u0006\u0010\u0011\u001a\u00020\u0012H\u0002J\u0010\u0010\u0013\u001a\u00020\u000e2\u0006\u0010\u0014\u001a\u00020\u000eH\u0002J\u0010\u0010\u0015\u001a\u00020\u000e2\u0006\u0010\u0016\u001a\u00020\u000eH\u0002J\u001d\u0010\u0014\u001a\u00020\u000e2\u0006\u0010\u0017\u001a\u00020\t2\u0006\u0010\u0018\u001a\u00020\u000eH\u0000¢\u0006\u0002\b\u0019J\u000e\u0010\u001a\u001a\u00020\u000e2\u0006\u0010\u0018\u001a\u00020\u000eR\u0014\u0010\u0004\u001a\u00020\u0001X\u0080\u0004¢\u0006\b\n\u0000\u001a\u0004\b\u0005\u0010\u0006R\u000e\u0010\r\u001a\u00020\u000eX\u0082T¢\u0006\u0002\n\u0000¨\u0006 "}, d2 = {"Lcom/shilapi/xcertplay/UsbPermissionSetup;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "accessibilityLock", "getAccessibilityLock$common", "()Ljava/lang/Object;", "snapshot", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Lcom/shilapi/xcertplay/UsbPermissionSetup$Permission;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "context", "Landroid/content/Context;", "EXIT_MARKER", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "grantAttachedIphoneBestEffort", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "adb", "Lcom/shilapi/xcertplay/UsbPermissionSetup$Client;", "withExitStatus", "command", "quote", "value", "permission", "packageName", "command$common", "manualCommand", "Permission", "Client", "AdbClient", "Result", "Operation", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class UsbPermissionSetup {
     private static final java.lang.String EXIT_MARKER = "DIPLAY_PERMISSION_EXIT";
     public static final com.shilapi.xcertplay.UsbPermissionSetup INSTANCE = new com.shilapi.xcertplay.UsbPermissionSetup();
     private static final java.lang.Object accessibilityLock = new java.lang.Object();
 
-    /* JADX INFO: compiled from: UsbPermissionSetup.kt */
     @kotlin.Metadata(d1 = {"\u0000\u001e\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0002\b\u0002\n\u0002\u0010\u0002\n\u0000\b`\u0018\u00002\u00020\u0001J\b\u0010\u0002\u001a\u00020\u0003H&J\u0012\u0010\u0004\u001a\u0004\u0018\u00010\u00052\u0006\u0010\u0006\u001a\u00020\u0005H&J\b\u0010\u0007\u001a\u00020\bH&¨\u0006\tÀ\u0006\u0003"}, d2 = {"Lcom/shilapi/xcertplay/UsbPermissionSetup$Client;", "Ljava/io/Closeable;", "connect", "Lcom/shilapi/xcertplay/adb/LocalAdb$Access;", "shell", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "command", "cancel", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public interface Client extends java.io.Closeable {
         void cancel();
@@ -17,7 +15,6 @@ public final class UsbPermissionSetup {
         java.lang.String shell(java.lang.String command);
     }
 
-    /* JADX INFO: compiled from: UsbPermissionSetup.kt */
     @kotlin.Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
     public static final /* synthetic */ class WhenMappings {
         public static final /* synthetic */ int[] $EnumSwitchMapping$0;
@@ -47,7 +44,6 @@ public final class UsbPermissionSetup {
         return accessibilityLock;
     }
 
-    /* JADX INFO: compiled from: UsbPermissionSetup.kt */
     @kotlin.Metadata(d1 = {"\u0000\u0018\n\u0002\u0018\u0002\n\u0002\u0010\u0010\n\u0002\b\u0006\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0000\b\u0086\u0081\u0002\u0018\u00002\b\u0012\u0004\u0012\u00020\u00000\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u000e\u0010\u0007\u001a\u00020\b2\u0006\u0010\t\u001a\u00020\nj\u0002\b\u0004j\u0002\b\u0005j\u0002\b\u0006¨\u0006\u000b"}, d2 = {"Lcom/shilapi/xcertplay/UsbPermissionSetup$Permission;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Ljava/lang/String;I)V", "ACCESSIBILITY", "USAGE", "OVERLAY", "granted", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "context", "Landroid/content/Context;", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public enum Permission {
         ACCESSIBILITY,
@@ -56,7 +52,6 @@ public final class UsbPermissionSetup {
 
         private static final /* synthetic */ kotlin.enums.EnumEntries $ENTRIES = kotlin.enums.EnumEntriesKt.enumEntries(values());
 
-        /* JADX INFO: compiled from: UsbPermissionSetup.kt */
         @kotlin.Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
         public static final /* synthetic */ class WhenMappings {
             public static final /* synthetic */ int[] $EnumSwitchMapping$0;
@@ -125,8 +120,6 @@ public final class UsbPermissionSetup {
         return linkedHashMap;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX INFO: compiled from: UsbPermissionSetup.kt */
     @kotlin.Metadata(d1 = {"\u0000.\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0002\b\u0002\n\u0002\u0010\u0002\n\u0002\b\u0002\b\u0002\u0018\u00002\u00020\u0001B\u000f\u0012\u0006\u0010\u0002\u001a\u00020\u0003¢\u0006\u0004\b\u0004\u0010\u0005J\b\u0010\b\u001a\u00020\tH\u0016J\u0012\u0010\n\u001a\u0004\u0018\u00010\u000b2\u0006\u0010\f\u001a\u00020\u000bH\u0016J\b\u0010\r\u001a\u00020\u000eH\u0016J\b\u0010\u000f\u001a\u00020\u000eH\u0016R\u000e\u0010\u0006\u001a\u00020\u0007X\u0082\u0004¢\u0006\u0002\n\u0000¨\u0006\u0010"}, d2 = {"Lcom/shilapi/xcertplay/UsbPermissionSetup$AdbClient;", "Lcom/shilapi/xcertplay/UsbPermissionSetup$Client;", "context", "Landroid/content/Context;", "<init>", "(Landroid/content/Context;)V", "adb", "Lcom/shilapi/xcertplay/adb/LocalAdb;", "connect", "Lcom/shilapi/xcertplay/adb/LocalAdb$Access;", "shell", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "command", "cancel", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "close", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     static final class AdbClient implements com.shilapi.xcertplay.UsbPermissionSetup.Client {
         private final com.shilapi.xcertplay.adb.LocalAdb adb;
@@ -162,14 +155,12 @@ public final class UsbPermissionSetup {
         }
     }
 
-    /* JADX INFO: compiled from: UsbPermissionSetup.kt */
     @kotlin.Metadata(d1 = {"\u00002\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010$\n\u0002\u0018\u0002\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\"\n\u0002\b\u0012\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0000\b\u0086\b\u0018\u00002\u00020\u0001B3\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0012\u0010\u0004\u001a\u000e\u0012\u0004\u0012\u00020\u0006\u0012\u0004\u0012\u00020\u00070\u0005\u0012\u000e\b\u0002\u0010\b\u001a\b\u0012\u0004\u0012\u00020\u00060\t¢\u0006\u0004\b\n\u0010\u000bJ\t\u0010\u0015\u001a\u00020\u0003HÆ\u0003J\u0015\u0010\u0016\u001a\u000e\u0012\u0004\u0012\u00020\u0006\u0012\u0004\u0012\u00020\u00070\u0005HÆ\u0003J\u000f\u0010\u0017\u001a\b\u0012\u0004\u0012\u00020\u00060\tHÆ\u0003J9\u0010\u0018\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\u0014\b\u0002\u0010\u0004\u001a\u000e\u0012\u0004\u0012\u00020\u0006\u0012\u0004\u0012\u00020\u00070\u00052\u000e\b\u0002\u0010\b\u001a\b\u0012\u0004\u0012\u00020\u00060\tHÆ\u0001J\u0013\u0010\u0019\u001a\u00020\u00072\b\u0010\u001a\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010\u001b\u001a\u00020\u001cHÖ\u0001J\t\u0010\u001d\u001a\u00020\u001eHÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\f\u0010\rR\u001d\u0010\u0004\u001a\u000e\u0012\u0004\u0012\u00020\u0006\u0012\u0004\u0012\u00020\u00070\u0005¢\u0006\b\n\u0000\u001a\u0004\b\u000e\u0010\u000fR\u0017\u0010\b\u001a\b\u0012\u0004\u0012\u00020\u00060\t¢\u0006\b\n\u0000\u001a\u0004\b\u0010\u0010\u0011R\u0011\u0010\u0012\u001a\u00020\u00078F¢\u0006\u0006\u001a\u0004\b\u0013\u0010\u0014¨\u0006\u001f"}, d2 = {"Lcom/shilapi/xcertplay/UsbPermissionSetup$Result;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "access", "Lcom/shilapi/xcertplay/adb/LocalAdb$Access;", "verified", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Lcom/shilapi/xcertplay/UsbPermissionSetup$Permission;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "commandsFailed", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Lcom/shilapi/xcertplay/adb/LocalAdb$Access;Ljava/util/Map;Ljava/util/Set;)V", "getAccess", "()Lcom/shilapi/xcertplay/adb/LocalAdb$Access;", "getVerified", "()Ljava/util/Map;", "getCommandsFailed", "()Ljava/util/Set;", "complete", "getComplete", "()Z", "component1", "component2", "component3", "copy", "equals", "other", "hashCode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "toString", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final /* data */ class Result {
         private final com.shilapi.xcertplay.adb.LocalAdb.Access access;
         private final java.util.Set<com.shilapi.xcertplay.UsbPermissionSetup.Permission> commandsFailed;
         private final java.util.Map<com.shilapi.xcertplay.UsbPermissionSetup.Permission, java.lang.Boolean> verified;
 
-        /* JADX WARN: Multi-variable type inference failed */
         public static /* synthetic */ com.shilapi.xcertplay.UsbPermissionSetup.Result copy$default(com.shilapi.xcertplay.UsbPermissionSetup.Result result, com.shilapi.xcertplay.adb.LocalAdb.Access access, java.util.Map map, java.util.Set set, int i, java.lang.Object obj) {
             if ((i & 1) != 0) {
                 access = result.access;
@@ -183,7 +174,6 @@ public final class UsbPermissionSetup {
             return result.copy(access, map, set);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final com.shilapi.xcertplay.adb.LocalAdb.Access getAccess() {
             return this.access;
         }
@@ -222,7 +212,6 @@ public final class UsbPermissionSetup {
             return "Result(access=" + this.access + ", verified=" + this.verified + ", commandsFailed=" + this.commandsFailed + ")";
         }
 
-        /* JADX WARN: Multi-variable type inference failed */
         public Result(com.shilapi.xcertplay.adb.LocalAdb.Access access, java.util.Map<com.shilapi.xcertplay.UsbPermissionSetup.Permission, java.lang.Boolean> map, java.util.Set<? extends com.shilapi.xcertplay.UsbPermissionSetup.Permission> set) {
             kotlin.jvm.internal.Intrinsics.checkNotNullParameter(access, "access");
             kotlin.jvm.internal.Intrinsics.checkNotNullParameter(map, "verified");
@@ -266,7 +255,6 @@ public final class UsbPermissionSetup {
         }
     }
 
-    /* JADX INFO: compiled from: UsbPermissionSetup.kt */
     @kotlin.Metadata(d1 = {"\u0000>\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0010\u000b\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\u0018\u00002\u00020\u0001B5\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u000e\b\u0002\u0010\u0004\u001a\b\u0012\u0004\u0012\u00020\u00060\u0005\u0012\u0014\b\u0002\u0010\u0007\u001a\u000e\u0012\u0004\u0012\u00020\t\u0012\u0004\u0012\u00020\n0\b¢\u0006\u0004\b\u000b\u0010\fJ\u0006\u0010\u0013\u001a\u00020\u0014J\u0006\u0010\u0015\u001a\u00020\u0016R\u000e\u0010\u0002\u001a\u00020\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\u0004\u001a\b\u0012\u0004\u0012\u00020\u00060\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010\u0007\u001a\u000e\u0012\u0004\u0012\u00020\t\u0012\u0004\u0012\u00020\n0\bX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\r\u001a\u00020\u000eX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u000f\u001a\u00020\u0001X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\u0010\u001a\u0004\u0018\u00010\u0006X\u0082\u000e¢\u0006\u0002\n\u0000R\u0011\u0010\u0011\u001a\u00020\n8F¢\u0006\u0006\u001a\u0004\b\u0011\u0010\u0012¨\u0006\u0017"}, d2 = {"Lcom/shilapi/xcertplay/UsbPermissionSetup$Operation;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "context", "Landroid/content/Context;", "factory", "Lkotlin/Function0;", "Lcom/shilapi/xcertplay/UsbPermissionSetup$Client;", "granted", "Lkotlin/Function1;", "Lcom/shilapi/xcertplay/UsbPermissionSetup$Permission;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Landroid/content/Context;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function1;)V", com.shilapi.xcertplay.network.WifiScanPauseSession.CANCELLED, "Ljava/util/concurrent/atomic/AtomicBoolean;", "lock", "client", "isCancelled", "()Z", "cancel", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "run", "Lcom/shilapi/xcertplay/UsbPermissionSetup$Result;", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final class Operation {
         private final java.util.concurrent.atomic.AtomicBoolean cancelled;
@@ -276,7 +264,6 @@ public final class UsbPermissionSetup {
         private final kotlin.jvm.functions.Function1<com.shilapi.xcertplay.UsbPermissionSetup.Permission, java.lang.Boolean> granted;
         private final java.lang.Object lock;
 
-        /* JADX WARN: Multi-variable type inference failed */
         public Operation(android.content.Context context, kotlin.jvm.functions.Function0<? extends com.shilapi.xcertplay.UsbPermissionSetup.Client> function0, kotlin.jvm.functions.Function1<? super com.shilapi.xcertplay.UsbPermissionSetup.Permission, java.lang.Boolean> function1) {
             kotlin.jvm.internal.Intrinsics.checkNotNullParameter(context, "context");
             kotlin.jvm.internal.Intrinsics.checkNotNullParameter(function0, "factory");
@@ -300,12 +287,10 @@ public final class UsbPermissionSetup {
             } : function1);
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final com.shilapi.xcertplay.UsbPermissionSetup.AdbClient _init_$lambda$0(android.content.Context context) {
             return new com.shilapi.xcertplay.UsbPermissionSetup.AdbClient(context);
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final boolean _init_$lambda$1(android.content.Context context, com.shilapi.xcertplay.UsbPermissionSetup.Permission permission) {
             kotlin.jvm.internal.Intrinsics.checkNotNullParameter(permission, com.shilapi.xcertplay.AppLocale.ITALIAN);
             return permission.granted(context);
@@ -326,13 +311,6 @@ public final class UsbPermissionSetup {
             }
         }
 
-        /* JADX WARN: Code duplicated, block: B:113:0x0179 A[SYNTHETIC] */
-        /* JADX WARN: Code duplicated, block: B:62:0x00ff  */
-        /* JADX WARN: Code duplicated, block: B:69:0x0119  */
-        /* JADX WARN: Code duplicated, block: B:70:0x011e  */
-        /* JADX WARN: Code duplicated, block: B:73:0x0143  */
-        /* JADX WARN: Code duplicated, block: B:80:0x0178  */
-        /* JADX WARN: Code duplicated, block: B:95:0x010e A[EXC_TOP_SPLITTER, SYNTHETIC] */
         public final com.shilapi.xcertplay.UsbPermissionSetup.Result run() {
             java.lang.Object obj;
             java.util.LinkedHashMap linkedHashMap;
@@ -472,7 +450,6 @@ public final class UsbPermissionSetup {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void fpGrantAttachedHandsetBestEffort(android.content.Context context, com.shilapi.xcertplay.UsbPermissionSetup.Client client) {
         int i;
         try {
@@ -494,7 +471,6 @@ public final class UsbPermissionSetup {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final java.lang.String fpWithExitState(java.lang.String str) {
         return "( " + str + " ); result=$?; printf '\\nDIPLAY_PERMISSION_EXIT:%s\\n' \"$result\"";
     }
@@ -503,7 +479,6 @@ public final class UsbPermissionSetup {
         return "'" + kotlin.text.StringsKt.replace$default(value, "'", "'\\''", false, 4, (java.lang.Object) null) + "'";
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     public final java.lang.String command$common(com.shilapi.xcertplay.UsbPermissionSetup.Permission permission, java.lang.String packageName) throws kotlin.NoWhenBranchMatchedException {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(permission, "permission");
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(packageName, "packageName");
@@ -533,7 +508,6 @@ public final class UsbPermissionSetup {
         }, 30, (java.lang.Object) null);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final java.lang.CharSequence manualCommand$lambda$3(java.lang.String str, com.shilapi.xcertplay.UsbPermissionSetup.Permission permission) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(permission, com.shilapi.xcertplay.AppLocale.ITALIAN);
         com.shilapi.xcertplay.UsbPermissionSetup usbPermissionSetup = INSTANCE;

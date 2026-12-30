@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.settings;
 
-/* JADX INFO: compiled from: ZCarPlaySymbol.kt */
 @kotlin.Metadata(d1 = {"\u0000<\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u0007\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0006\n\u0002\u0018\u0002\n\u0002\b\u0003\b\u0000\u0018\u00002\u00020\u0001:\u0001\u001aB+\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\b\b\u0002\u0010\u0006\u001a\u00020\u0007\u0012\b\b\u0002\u0010\b\u001a\u00020\u0005¢\u0006\u0004\b\t\u0010\nJ\u0010\u0010\u000e\u001a\u00020\u000f2\u0006\u0010\u0010\u001a\u00020\u0011H\u0016J\b\u0010\u0012\u001a\u00020\u0005H\u0016J\b\u0010\u0013\u001a\u00020\u0005H\u0016J\u0010\u0010\u0014\u001a\u00020\u000f2\u0006\u0010\u0015\u001a\u00020\u0005H\u0016J\u0012\u0010\u0016\u001a\u00020\u000f2\b\u0010\u0017\u001a\u0004\u0018\u00010\u0018H\u0016J\b\u0010\u0019\u001a\u00020\u0005H\u0017R\u000e\u0010\u0002\u001a\u00020\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u000b\u001a\u00020\fX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\r\u001a\u00020\fX\u0082\u0004¢\u0006\u0002\n\u0000¨\u0006\u001b"}, d2 = {"Lcom/shilapi/xcertplay/settings/ZCarPlaySymbol;", "Landroid/graphics/drawable/Drawable;", "kind", "Lcom/shilapi/xcertplay/settings/ZCarPlaySymbol$Kind;", "color", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "strokeWidth", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "intrinsicPx", "<init>", "(Lcom/shilapi/xcertplay/settings/ZCarPlaySymbol$Kind;IFI)V", "stroke", "Landroid/graphics/Paint;", "fill", "draw", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "canvas", "Landroid/graphics/Canvas;", "getIntrinsicWidth", "getIntrinsicHeight", "setAlpha", "alpha", "setColorFilter", "filter", "Landroid/graphics/ColorFilter;", "getOpacity", "Kind", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class ZCarPlaySymbol extends android.graphics.drawable.Drawable {
     private final android.graphics.Paint fill;
@@ -8,7 +7,6 @@ public final class ZCarPlaySymbol extends android.graphics.drawable.Drawable {
     private final com.shilapi.xcertplay.settings.ZCarPlaySymbol.Kind kind;
     private final android.graphics.Paint stroke;
 
-    /* JADX INFO: compiled from: ZCarPlaySymbol.kt */
     @kotlin.Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0010\u0010\n\u0002\b\u001e\b\u0086\u0081\u0002\u0018\u00002\b\u0012\u0004\u0012\u00020\u00000\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003j\u0002\b\u0004j\u0002\b\u0005j\u0002\b\u0006j\u0002\b\u0007j\u0002\b\bj\u0002\b\tj\u0002\b\nj\u0002\b\u000bj\u0002\b\fj\u0002\b\rj\u0002\b\u000ej\u0002\b\u000fj\u0002\b\u0010j\u0002\b\u0011j\u0002\b\u0012j\u0002\b\u0013j\u0002\b\u0014j\u0002\b\u0015j\u0002\b\u0016j\u0002\b\u0017j\u0002\b\u0018j\u0002\b\u0019j\u0002\b\u001aj\u0002\b\u001bj\u0002\b\u001cj\u0002\b\u001dj\u0002\b\u001e¨\u0006\u001f"}, d2 = {"Lcom/shilapi/xcertplay/settings/ZCarPlaySymbol$Kind;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Ljava/lang/String;I)V", "PHONE", "WIFI", "DISPLAY", "AUDIO", "DIAGNOSTICS", "USB", "ARROW", "LOGO", "OVERVIEW", "NAVIGATION", "CAR", "INFO", "LANGUAGE", "TUNE", "EXTENSION", "Z_MARK", "HOME", "CARPLAY", "BLUETOOTH", "CHEVRON", "REFRESH", "CHECK", "BATTERY", "THERMOMETER", "TIRE", "ODOMETER", "SETTINGS", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public enum Kind {
         PHONE,
@@ -46,7 +44,6 @@ public final class ZCarPlaySymbol extends android.graphics.drawable.Drawable {
         }
     }
 
-    /* JADX INFO: compiled from: ZCarPlaySymbol.kt */
     @kotlin.Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
     public static final /* synthetic */ class WhenMappings {
         public static final /* synthetic */ int[] $EnumSwitchMapping$0;
@@ -192,7 +189,6 @@ public final class ZCarPlaySymbol extends android.graphics.drawable.Drawable {
         this.fill = paint2;
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     @Override // android.graphics.drawable.Drawable
     public void draw(android.graphics.Canvas canvas) throws kotlin.NoWhenBranchMatchedException {
         com.shilapi.xcertplay.settings.ZCarPlaySymbol zcplaySymbol;

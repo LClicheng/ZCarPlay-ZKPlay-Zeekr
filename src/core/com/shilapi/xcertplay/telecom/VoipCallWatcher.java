@@ -1,10 +1,8 @@
 package com.shilapi.xcertplay.telecom;
 
-/* JADX INFO: compiled from: VoipCallWatcher.kt */
 @kotlin.Metadata(d1 = {"\u0000T\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u000b\n\u0002\u0010\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010 \n\u0002\u0010\b\n\u0002\b\u0002\n\u0002\b\u0003\n\u0002\b\u0006\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002*\u0002\u0014\u0017\b\u0001\u0018\u0000  2\u00020\u0001:\u0001 B#\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0012\u0010\u0004\u001a\u000e\u0012\u0004\u0012\u00020\u0006\u0012\u0004\u0012\u00020\u00070\u0005¢\u0006\u0004\b\b\u0010\tJ\u0006\u0010\u0019\u001a\u00020\u0007J\u0006\u0010\u001a\u001a\u00020\u0007J,\u0010\u001b\u001a\u00020\u00072\u0010\b\u0002\u0010\u001c\u001a\n\u0012\u0004\u0012\u00020\u001d\u0018\u00010\u00102\u0010\b\u0002\u0010\u001e\u001a\n\u0012\u0004\u0012\u00020\u001f\u0018\u00010\u0010H\u0002R\u001a\u0010\u0004\u001a\u000e\u0012\u0004\u0012\u00020\u0006\u0012\u0004\u0012\u00020\u00070\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u0016\u0010\n\u001a\n \f*\u0004\u0018\u00010\u000b0\u000bX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\r\u001a\u00020\u000eX\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\u000f\u001a\b\u0012\u0004\u0012\u00020\u00110\u0010X\u0082\u000e¢\u0006\u0002\n\u0000R\u0014\u0010\u0012\u001a\b\u0012\u0004\u0012\u00020\u00110\u0010X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u0013\u001a\u00020\u0014X\u0082\u0004¢\u0006\u0004\n\u0002\u0010\u0015R\u0010\u0010\u0016\u001a\u00020\u0017X\u0082\u0004¢\u0006\u0004\n\u0002\u0010\u0018¨\u0006!"}, d2 = {"Lcom/shilapi/xcertplay/telecom/VoipCallWatcher;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "context", "Landroid/content/Context;", "onChange", "Lkotlin/Function1;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Landroid/content/Context;Lkotlin/jvm/functions/Function1;)V", "audio", "Landroid/media/AudioManager;", "kotlin.jvm.PlatformType", "handler", "Landroid/os/Handler;", "recordingSources", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "playbackUsages", "recordingCallback", "com/shilapi/xcertplay/telecom/VoipCallWatcher$recordingCallback$1", "Lcom/shilapi/xcertplay/telecom/VoipCallWatcher$recordingCallback$1;", "playbackCallback", "com/shilapi/xcertplay/telecom/VoipCallWatcher$playbackCallback$1", "Lcom/shilapi/xcertplay/telecom/VoipCallWatcher$playbackCallback$1;", "start", "stop", "update", "recordings", "Landroid/media/AudioRecordingConfiguration;", "playbacks", "Landroid/media/AudioPlaybackConfiguration;", "Companion", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class VoipCallWatcher {
 
-    /* JADX INFO: renamed from: Companion, reason: from kotlin metadata */
     public static final com.shilapi.xcertplay.telecom.VoipCallWatcher.Companion INSTANCE = new com.shilapi.xcertplay.telecom.VoipCallWatcher.Companion(null);
     private static final java.lang.String TAG = "DiPlay-PhoneAudio";
     private final android.media.AudioManager audio;
@@ -15,9 +13,6 @@ public final class VoipCallWatcher {
     private final com.shilapi.xcertplay.telecom.VoipCallWatcher$recordingCallback$1 recordingCallback;
     private java.util.List<java.lang.Integer> recordingSources;
 
-    /* JADX WARN: Multi-variable type inference failed */
-    /* JADX WARN: Type inference failed for: r2v7, types: [com.shilapi.xcertplay.telecom.VoipCallWatcher$recordingCallback$1] */
-    /* JADX WARN: Type inference failed for: r2v8, types: [com.shilapi.xcertplay.telecom.VoipCallWatcher$playbackCallback$1] */
     public VoipCallWatcher(android.content.Context context, kotlin.jvm.functions.Function1<? super java.lang.Boolean, kotlin.Unit> function1) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(context, "context");
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(function1, "onChange");
@@ -63,7 +58,6 @@ public final class VoipCallWatcher {
         }
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
     static /* synthetic */ void update$default(com.shilapi.xcertplay.telecom.VoipCallWatcher voipCallWatcher, java.util.List list, java.util.List list2, int i, java.lang.Object obj) {
         if ((i & 1) != 0) {
             list = null;
@@ -101,7 +95,6 @@ public final class VoipCallWatcher {
         this.onChange.invoke(java.lang.Boolean.valueOf(z));
     }
 
-    /* JADX INFO: compiled from: VoipCallWatcher.kt */
     @kotlin.Metadata(d1 = {"\u0000$\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010 \n\u0002\u0010\b\n\u0002\b\u0002\b\u0086\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\"\u0010\u0006\u001a\u00020\u00072\f\u0010\b\u001a\b\u0012\u0004\u0012\u00020\n0\t2\f\u0010\u000b\u001a\b\u0012\u0004\u0012\u00020\n0\tR\u000e\u0010\u0004\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000¨\u0006\f"}, d2 = {"Lcom/shilapi/xcertplay/telecom/VoipCallWatcher$Companion;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "TAG", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "voipActive", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "recordingSources", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "playbackUsages", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final class Companion {
         public /* synthetic */ Companion(kotlin.jvm.internal.DefaultConstructorMarker defaultConstructorMarker) {

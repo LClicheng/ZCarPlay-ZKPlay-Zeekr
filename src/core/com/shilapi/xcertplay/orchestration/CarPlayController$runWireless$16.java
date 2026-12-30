@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.orchestration;
 
-/* JADX INFO: compiled from: CarPlayController.kt */
 @kotlin.Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
 final /* synthetic */ class CarPlayController$runWireless$16 extends kotlin.jvm.internal.FunctionReferenceImpl implements kotlin.jvm.functions.Function1<com.shilapi.xcertplay.transport.BlockingDuplexByteStream, java.lang.Boolean> {
     CarPlayController$runWireless$16(java.lang.Object obj) {

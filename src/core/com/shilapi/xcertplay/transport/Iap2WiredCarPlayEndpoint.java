@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.transport;
 
-/* JADX INFO: compiled from: Iap2WiredControlClient.kt */
 @kotlin.Metadata(d1 = {"\u0000\u001c\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010 \n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\b\n\u0002\b\u000f\u0018\u0000 \u00142\u00020\u0001:\u0001\u0014B9\u0012\f\u0010\u0002\u001a\b\u0012\u0004\u0012\u00020\u00040\u0003\u0012\u0006\u0010\u0005\u001a\u00020\u0006\u0012\u0006\u0010\u0007\u001a\u00020\u0004\u0012\u0006\u0010\b\u001a\u00020\u0004\u0012\n\b\u0002\u0010\t\u001a\u0004\u0018\u00010\u0004¢\u0006\u0004\b\n\u0010\u000bR\u0011\u0010\u0005\u001a\u00020\u0006¢\u0006\b\n\u0000\u001a\u0004\b\f\u0010\rR\u0011\u0010\u0007\u001a\u00020\u0004¢\u0006\b\n\u0000\u001a\u0004\b\u000e\u0010\u000fR\u0011\u0010\b\u001a\u00020\u0004¢\u0006\b\n\u0000\u001a\u0004\b\u0010\u0010\u000fR\u0013\u0010\t\u001a\u0004\u0018\u00010\u0004¢\u0006\b\n\u0000\u001a\u0004\b\u0011\u0010\u000fR\u0017\u0010\u0002\u001a\b\u0012\u0004\u0012\u00020\u00040\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0012\u0010\u0013¨\u0006\u0015"}, d2 = {"Lcom/shilapi/xcertplay/transport/Iap2WiredCarPlayEndpoint;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "ipv6Addresses", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "airPlayPort", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "publicKey", "sourceVersion", "deviceIdentifier", "<init>", "(Ljava/util/List;ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)V", "getAirPlayPort", "()I", "getPublicKey", "()Ljava/lang/String;", "getSourceVersion", "getDeviceIdentifier", "getIpv6Addresses", "()Ljava/util/List;", "Companion", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class Iap2WiredCarPlayEndpoint {
     private static final com.shilapi.xcertplay.transport.Iap2WiredCarPlayEndpoint.Companion Companion = new com.shilapi.xcertplay.transport.Iap2WiredCarPlayEndpoint.Companion(null);
@@ -64,7 +63,6 @@ public final class Iap2WiredCarPlayEndpoint {
         this(list, i, str, str2, (i2 & 16) != 0 ? null : str3);
     }
 
-    /* JADX INFO: renamed from: fpFetchAirStreamEp, reason: from getter */
     public final int getAirPlayPort() {
         return this.airPlayPort;
     }
@@ -73,12 +71,10 @@ public final class Iap2WiredCarPlayEndpoint {
         return this.publicKey;
     }
 
-    /* JADX INFO: renamed from: fpFetchOriginRev, reason: from getter */
     public final java.lang.String getSourceVersion() {
         return this.sourceVersion;
     }
 
-    /* JADX INFO: renamed from: fpFetchNodeIdentifier, reason: from getter */
     public final java.lang.String getDeviceIdentifier() {
         return this.deviceIdentifier;
     }
@@ -87,7 +83,6 @@ public final class Iap2WiredCarPlayEndpoint {
         return this.ipv6Addresses;
     }
 
-    /* JADX INFO: compiled from: Iap2WiredControlClient.kt */
     @kotlin.Metadata(d1 = {"\u0000\u0018\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\u000e\n\u0000\b\u0082\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u000e\u0010\u0004\u001a\u00020\u00052\u0006\u0010\u0006\u001a\u00020\u0007¨\u0006\b"}, d2 = {"Lcom/shilapi/xcertplay/transport/Iap2WiredCarPlayEndpoint$Companion;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "isIpv6Literal", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "value", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static final class Companion {
         public /* synthetic */ Companion(kotlin.jvm.internal.DefaultConstructorMarker defaultConstructorMarker) {

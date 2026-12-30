@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay;
 
-/* JADX INFO: compiled from: CarPlayViewAreas.kt */
 @kotlin.Metadata(d1 = {"\u0000:\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010 \n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\b\n\u0002\b\t\n\u0002\u0010\u000b\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0016\n\u0002\u0010\u0002\n\u0002\b\u0005\u0018\u0000 12\u00020\u0001:\u0004./01B-\b\u0002\u0012\f\u0010\u0002\u001a\b\u0012\u0004\u0012\u00020\u00040\u0003\u0012\f\u0010\u0005\u001a\b\u0012\u0004\u0012\u00020\u00060\u0003\u0012\u0006\u0010\u0007\u001a\u00020\b¢\u0006\u0004\b\t\u0010\nJ\u000e\u0010\u0015\u001a\u00020\u00162\u0006\u0010\u0017\u001a\u00020\bJ\u001f\u0010\u0017\u001a\u0004\u0018\u00010\b2\u0006\u0010\u0018\u001a\u00020\u00162\b\u0010\u0019\u001a\u0004\u0018\u00010\b¢\u0006\u0002\u0010\u001aJ'\u0010\u0017\u001a\u0004\u0018\u00010\b2\u0006\u0010\u0018\u001a\u00020\u00162\u0006\u0010\u001b\u001a\u00020\u00122\b\u0010\u0019\u001a\u0004\u0018\u00010\b¢\u0006\u0002\u0010\u001cJ/\u0010\u001d\u001a\u0004\u0018\u00010\b2\u0006\u0010\u001e\u001a\u00020\b2\u0006\u0010\u001f\u001a\u00020\b2\u0006\u0010 \u001a\u00020\u00122\b\b\u0002\u0010\u001b\u001a\u00020\u0012¢\u0006\u0002\u0010!J!\u0010\"\u001a\u0004\u0018\u00010\b2\b\b\u0002\u0010\u001b\u001a\u00020\u00122\b\b\u0002\u0010#\u001a\u00020\b¢\u0006\u0002\u0010$J\u0017\u0010%\u001a\u0004\u0018\u00010\b2\b\b\u0002\u0010\u001b\u001a\u00020\u0012¢\u0006\u0002\u0010&J\u000e\u0010'\u001a\u00020\u00122\u0006\u0010\u0017\u001a\u00020\bJ\u000e\u0010(\u001a\u00020\u00042\u0006\u0010\u0017\u001a\u00020\bJ\u0010\u0010)\u001a\u0004\u0018\u00010\u00042\u0006\u0010\u0017\u001a\u00020\bJ\u0015\u0010*\u001a\u0004\u0018\u00010\b2\u0006\u0010\u0019\u001a\u00020\b¢\u0006\u0002\u0010+J\u000e\u0010,\u001a\u00020-2\u0006\u0010\u0017\u001a\u00020\bR\u0017\u0010\u0002\u001a\b\u0012\u0004\u0012\u00020\u00040\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u000b\u0010\fR\u0014\u0010\u0005\u001a\b\u0012\u0004\u0012\u00020\u00060\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u001e\u0010\u000e\u001a\u00020\b2\u0006\u0010\r\u001a\u00020\b@BX\u0086\u000e¢\u0006\b\n\u0000\u001a\u0004\b\u000f\u0010\u0010R\u0011\u0010\u0011\u001a\u00020\u0012¢\u0006\b\n\u0000\u001a\u0004\b\u0013\u0010\u0014¨\u00062"}, d2 = {"Lcom/shilapi/xcertplay/CarPlayViewAreas;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "areas", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Lcom/shilapi/xcertplay/airplay/AirPlayViewArea;", "slots", "Lcom/shilapi/xcertplay/CarPlayViewAreas$Slot;", "initial", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Ljava/util/List;Ljava/util/List;I)V", "getAreas", "()Ljava/util/List;", "value", "current", "getCurrent", "()I", "turnsWithScreen", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "getTurnsWithScreen", "()Z", "kindOf", "Lcom/shilapi/xcertplay/CarPlayViewAreas$Kind;", "index", "kind", "dockEdge", "(Lcom/shilapi/xcertplay/CarPlayViewAreas$Kind;Ljava/lang/Integer;)Ljava/lang/Integer;", "portrait", "(Lcom/shilapi/xcertplay/CarPlayViewAreas$Kind;ZLjava/lang/Integer;)Ljava/lang/Integer;", "indexFor", com.shilapi.xcertplay.MapEmbedService.KEY_WIDTH, com.shilapi.xcertplay.MapEmbedService.KEY_HEIGHT, "splitScreen", "(IIZZ)Ljava/lang/Integer;", "sidePanel", "sixths", "(ZI)Ljava/lang/Integer;", "fusionSidePanel", "(Z)Ljava/lang/Integer;", "isFusionPanel", "layoutArea", "panelRect", "withDock", "(I)Ljava/lang/Integer;", "use", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Kind", "Screen", "Slot", "Companion", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class CarPlayViewAreas {
     public static final int DEFAULT_SIDE_PANEL_SIXTHS = 4;
@@ -14,11 +13,9 @@ public final class CarPlayViewAreas {
     private final java.util.List<com.shilapi.xcertplay.CarPlayViewAreas.Slot> slots;
     private final boolean turnsWithScreen;
 
-    /* JADX INFO: renamed from: Companion, reason: from kotlin metadata */
     public static final com.shilapi.xcertplay.CarPlayViewAreas.Companion INSTANCE = new com.shilapi.xcertplay.CarPlayViewAreas.Companion(null);
     private static final java.util.List<java.lang.Integer> SIDE_PANEL_SIXTHS = kotlin.collections.CollectionsKt.listOf(new java.lang.Integer[]{4, 3, 2});
 
-    /* JADX INFO: compiled from: CarPlayViewAreas.kt */
     @kotlin.Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0010\u0010\n\u0002\b\u0006\b\u0086\u0081\u0002\u0018\u00002\b\u0012\u0004\u0012\u00020\u00000\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003j\u0002\b\u0004j\u0002\b\u0005j\u0002\b\u0006¨\u0006\u0007"}, d2 = {"Lcom/shilapi/xcertplay/CarPlayViewAreas$Kind;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Ljava/lang/String;I)V", "FULL_SCREEN", "SPLIT_SCREEN", "SIDE_PANEL", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public enum Kind {
         FULL_SCREEN,
@@ -69,7 +66,6 @@ public final class CarPlayViewAreas {
         return this.areas;
     }
 
-    /* JADX INFO: compiled from: CarPlayViewAreas.kt */
     @kotlin.Metadata(d1 = {"\u0000 \n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0002\b\u0002\n\u0002\u0010\u000b\n\u0002\b\u000f\n\u0002\u0010\u000e\n\u0000\b\u0086\b\u0018\u00002\u00020\u0001B\u001f\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0003\u0012\u0006\u0010\u0005\u001a\u00020\u0006¢\u0006\u0004\b\u0007\u0010\bJ\t\u0010\u000e\u001a\u00020\u0003HÆ\u0003J\t\u0010\u000f\u001a\u00020\u0003HÆ\u0003J\t\u0010\u0010\u001a\u00020\u0006HÆ\u0003J'\u0010\u0011\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u00032\b\b\u0002\u0010\u0005\u001a\u00020\u0006HÆ\u0001J\u0013\u0010\u0012\u001a\u00020\u00062\b\u0010\u0013\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010\u0014\u001a\u00020\u0003HÖ\u0001J\t\u0010\u0015\u001a\u00020\u0016HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\t\u0010\nR\u0011\u0010\u0004\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u000b\u0010\nR\u0011\u0010\u0005\u001a\u00020\u0006¢\u0006\b\n\u0000\u001a\u0004\b\f\u0010\r¨\u0006\u0017"}, d2 = {"Lcom/shilapi/xcertplay/CarPlayViewAreas$Screen;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.MapEmbedService.KEY_WIDTH, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.MapEmbedService.KEY_HEIGHT, "portrait", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(IIZ)V", "getWidth", "()I", "getHeight", "getPortrait", "()Z", "component1", "component2", "component3", "copy", "equals", "other", "hashCode", "toString", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final /* data */ class Screen {
         private final int height;
@@ -89,17 +85,14 @@ public final class CarPlayViewAreas {
             return screen.copy(i, i2, z);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final int getWidth() {
             return this.width;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final int getHeight() {
             return this.height;
         }
 
-        /* JADX INFO: renamed from: component3, reason: from getter */
         public final boolean getPortrait() {
             return this.portrait;
         }
@@ -146,8 +139,6 @@ public final class CarPlayViewAreas {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX INFO: compiled from: CarPlayViewAreas.kt */
     @kotlin.Metadata(d1 = {"\u0000$\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\b\n\u0002\b\u0013\n\u0002\u0010\u000e\n\u0000\b\u0082\b\u0018\u00002\u00020\u0001B+\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\b\b\u0002\u0010\u0006\u001a\u00020\u0007\u0012\b\b\u0002\u0010\b\u001a\u00020\u0005¢\u0006\u0004\b\t\u0010\nJ\t\u0010\u0012\u001a\u00020\u0003HÆ\u0003J\t\u0010\u0013\u001a\u00020\u0005HÆ\u0003J\t\u0010\u0014\u001a\u00020\u0007HÆ\u0003J\t\u0010\u0015\u001a\u00020\u0005HÆ\u0003J1\u0010\u0016\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u00052\b\b\u0002\u0010\u0006\u001a\u00020\u00072\b\b\u0002\u0010\b\u001a\u00020\u0005HÆ\u0001J\u0013\u0010\u0017\u001a\u00020\u00052\b\u0010\u0018\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010\u0019\u001a\u00020\u0007HÖ\u0001J\t\u0010\u001a\u001a\u00020\u001bHÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u000b\u0010\fR\u0011\u0010\u0004\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\r\u0010\u000eR\u0011\u0010\u0006\u001a\u00020\u0007¢\u0006\b\n\u0000\u001a\u0004\b\u000f\u0010\u0010R\u0011\u0010\b\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\u0011\u0010\u000e¨\u0006\u001c"}, d2 = {"Lcom/shilapi/xcertplay/CarPlayViewAreas$Slot;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "kind", "Lcom/shilapi/xcertplay/CarPlayViewAreas$Kind;", "portrait", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "sixths", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "fusion", "<init>", "(Lcom/shilapi/xcertplay/CarPlayViewAreas$Kind;ZIZ)V", "getKind", "()Lcom/shilapi/xcertplay/CarPlayViewAreas$Kind;", "getPortrait", "()Z", "getSixths", "()I", "getFusion", "component1", "component2", "component3", "component4", "copy", "equals", "other", "hashCode", "toString", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     static final /* data */ class Slot {
         private final boolean fusion;
@@ -171,22 +162,18 @@ public final class CarPlayViewAreas {
             return slot.copy(kind, z, i, z2);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final com.shilapi.xcertplay.CarPlayViewAreas.Kind getKind() {
             return this.kind;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final boolean getPortrait() {
             return this.portrait;
         }
 
-        /* JADX INFO: renamed from: component3, reason: from getter */
         public final int getSixths() {
             return this.sixths;
         }
 
-        /* JADX INFO: renamed from: component4, reason: from getter */
         public final boolean getFusion() {
             return this.fusion;
         }
@@ -248,7 +235,6 @@ public final class CarPlayViewAreas {
         return this.current;
     }
 
-    /* JADX INFO: renamed from: fpFetchTurnsWithSurface, reason: from getter */
     public final boolean getTurnsWithScreen() {
         return this.turnsWithScreen;
     }
@@ -408,14 +394,12 @@ public final class CarPlayViewAreas {
         this.current = kotlin.ranges.RangesKt.coerceIn(index, 0, kotlin.collections.CollectionsKt.getLastIndex(this.areas));
     }
 
-    /* JADX INFO: compiled from: CarPlayViewAreas.kt */
     @kotlin.Metadata(d1 = {"\u0000^\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\u0006\n\u0000\n\u0002\u0010\b\n\u0002\b\n\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010 \n\u0002\b\u0006\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0007\n\u0000\n\u0002\u0010\u000b\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\t\n\u0002\u0018\u0002\n\u0002\b\u0002\b\u0086\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J/\u0010\u000b\u001a\u00020\u00072\u0006\u0010\f\u001a\u00020\u00072\u0006\u0010\r\u001a\u00020\u00072\b\u0010\u000e\u001a\u0004\u0018\u00010\u00072\b\u0010\u000f\u001a\u0004\u0018\u00010\u0007¢\u0006\u0002\u0010\u0010J;\u0010\u0011\u001a\u000e\u0012\u0004\u0012\u00020\u0007\u0012\u0004\u0012\u00020\u00070\u00122\u0006\u0010\f\u001a\u00020\u00072\u0006\u0010\r\u001a\u00020\u00072\b\u0010\u000e\u001a\u0004\u0018\u00010\u00072\b\u0010\u000f\u001a\u0004\u0018\u00010\u0007¢\u0006\u0002\u0010\u0013J\u000e\u0010\u0019\u001a\u00020\u00072\u0006\u0010\u001a\u001a\u00020\u0005JJ\u0010\u001b\u001a\u0004\u0018\u00010\u001c2\u0006\u0010\u001d\u001a\u00020\u00072\u0006\u0010\u001e\u001a\u00020\u00072\u0006\u0010\u001f\u001a\u00020 2\u0014\u0010!\u001a\u0010\u0012\u0004\u0012\u00020\"\u0012\u0004\u0012\u00020\"\u0018\u00010\u00122\b\b\u0002\u0010#\u001a\u00020$2\b\b\u0002\u0010%\u001a\u00020$Jà\u0001\u0010\u001b\u001a\u0004\u0018\u00010\u001c2\u0006\u0010&\u001a\u00020\u00072\u0006\u0010'\u001a\u00020\u00072\f\u0010(\u001a\b\u0012\u0004\u0012\u00020)0\u00152\u0006\u0010\u001f\u001a\u00020 2/\u0010!\u001a+\u0012\u0013\u0012\u00110$¢\u0006\f\b+\u0012\b\b,\u0012\u0004\b\b(-\u0012\u0012\u0012\u0010\u0012\u0004\u0012\u00020\"\u0012\u0004\u0012\u00020\"\u0018\u00010\u00120*2\u0006\u0010.\u001a\u00020$2\b\b\u0002\u0010#\u001a\u00020$2\b\b\u0002\u0010%\u001a\u00020$25\b\u0002\u0010/\u001a/\u0012\u0013\u0012\u00110$¢\u0006\f\b+\u0012\b\b,\u0012\u0004\b\b(-\u0012\u0016\u0012\u0014\u0012\u0010\u0012\u000e\u0012\u0004\u0012\u00020\"\u0012\u0004\u0012\u00020\"0\u00120\u00150*2\u0018\b\u0002\u00100\u001a\u0012\u0012\u0004\u0012\u00020)\u0012\u0006\u0012\u0004\u0018\u00010\"\u0018\u00010*2\b\b\u0002\u00101\u001a\u00020\u00072\b\b\u0002\u00102\u001a\u00020\u0007J \u00103\u001a\u00020$2\u0006\u00104\u001a\u0002052\u0006\u0010\u001d\u001a\u00020\u00072\u0006\u0010\u001e\u001a\u00020\u0007H\u0002J \u00106\u001a\u00020\u00052\u0006\u00104\u001a\u0002052\u0006\u0010\u001d\u001a\u00020\u00072\u0006\u0010\u001e\u001a\u00020\u0007H\u0002R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0007X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\u0007X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\t\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\n\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u0017\u0010\u0014\u001a\b\u0012\u0004\u0012\u00020\u00070\u0015¢\u0006\b\n\u0000\u001a\u0004\b\u0016\u0010\u0017R\u000e\u0010\u0018\u001a\u00020\u0007X\u0086T¢\u0006\u0002\n\u0000¨\u00067"}, d2 = {"Lcom/shilapi/xcertplay/CarPlayViewAreas$Companion;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "MAX_ASPECT_MISMATCH", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "MIN_LOGICAL_WIDTH_PT", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "MIN_LOGICAL_HEIGHT_PT", "SCALE_2X_MIN_DPI", "SCALE_3X_MIN_DPI", "expectedScaleFactor", "canvasWidthPixels", "canvasHeightPixels", "widthPhysicalMm", "heightPhysicalMm", "(IILjava/lang/Integer;Ljava/lang/Integer;)I", "minSplitPixelsToPreserveScale", "Lkotlin/Pair;", "(IILjava/lang/Integer;Ljava/lang/Integer;)Lkotlin/Pair;", "SIDE_PANEL_SIXTHS", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "getSIDE_PANEL_SIXTHS", "()Ljava/util/List;", "DEFAULT_SIDE_PANEL_SIXTHS", "nearestSidePanelSixths", "fraction", "build", "Lcom/shilapi/xcertplay/CarPlayViewAreas;", com.shilapi.xcertplay.MapEmbedService.KEY_WIDTH, com.shilapi.xcertplay.MapEmbedService.KEY_HEIGHT, "dock", "Lcom/shilapi/xcertplay/CarPlayDock;", "splitWindow", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "sidePanel", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "rightHandDrive", "canvasWidth", "canvasHeight", "screens", "Lcom/shilapi/xcertplay/CarPlayViewAreas$Screen;", "Lkotlin/Function1;", "Lkotlin/ParameterName;", "name", "portrait", "startPortrait", "additionalSplitWindows", "fusionPanelShare", "minSplitWidthPixels", "minSplitHeightPixels", "closeShape", "area", "Lcom/shilapi/xcertplay/airplay/AirPlayViewArea;", "shapeDistance", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final class Companion {
         public /* synthetic */ Companion(kotlin.jvm.internal.DefaultConstructorMarker defaultConstructorMarker) {
             this();
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final kotlin.Pair build$lambda$3(kotlin.Pair pair, boolean z) {
             return pair;
         }
@@ -423,8 +407,6 @@ public final class CarPlayViewAreas {
         private Companion() {
         }
 
-        /* JADX WARN: Code duplicated, block: B:14:0x001b  */
-        /* JADX WARN: Code duplicated, block: B:23:0x0032  */
         public final int fpOpExpectedScaleFactor(int i, int i2, java.lang.Integer num, java.lang.Integer num2) {
             int iIntValue;
             int iCoerceAtLeast;
@@ -523,7 +505,6 @@ public final class CarPlayViewAreas {
             return build$default(this, width, height, listListOf, dock, function1, z, sidePanel, rightHandDrive, null, null, 0, 0, 3840, null);
         }
 
-        /* JADX WARN: Multi-variable type inference failed */
         public static /* synthetic */ com.shilapi.xcertplay.CarPlayViewAreas build$default(com.shilapi.xcertplay.CarPlayViewAreas.Companion companion, int i, int i2, java.util.List list, com.shilapi.xcertplay.CarPlayDock carPlayDock, kotlin.jvm.functions.Function1 function1, boolean z, boolean z2, boolean z3, kotlin.jvm.functions.Function1 function2, kotlin.jvm.functions.Function1 function3, int i3, int i4, int i5, java.lang.Object obj) {
             if ((i5 & 64) != 0) {
                 z2 = false;
@@ -550,12 +531,10 @@ public final class CarPlayViewAreas {
             return companion.build(i, i2, list, carPlayDock, function1, z, z2, z3, function2, function3, i3, i4);
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final java.util.List build$lambda$4(boolean z) {
             return kotlin.collections.CollectionsKt.emptyList();
         }
 
-        /* JADX WARN: Code duplicated, block: B:60:0x01e1  */
         public final com.shilapi.xcertplay.CarPlayViewAreas build(int canvasWidth, int canvasHeight, java.util.List<com.shilapi.xcertplay.CarPlayViewAreas.Screen> screens, com.shilapi.xcertplay.CarPlayDock dock, kotlin.jvm.functions.Function1<? super java.lang.Boolean, kotlin.Pair<java.lang.Float, java.lang.Float>> splitWindow, boolean startPortrait, boolean sidePanel, boolean rightHandDrive, kotlin.jvm.functions.Function1<? super java.lang.Boolean, ? extends java.util.List<kotlin.Pair<java.lang.Float, java.lang.Float>>> additionalSplitWindows, kotlin.jvm.functions.Function1<? super com.shilapi.xcertplay.CarPlayViewAreas.Screen, java.lang.Float> fusionPanelShare, int minSplitWidthPixels, int minSplitHeightPixels) {
             boolean z;
             java.util.List listListOf;
@@ -730,12 +709,10 @@ public final class CarPlayViewAreas {
             return new com.shilapi.xcertplay.CarPlayViewAreas(arrayList3, arrayList4, iIntValue, null);
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public final boolean fpShutShape(com.shilapi.xcertplay.airplay.AirPlayViewArea airPlayViewArea, int i, int i2) {
             return i > 0 && i2 > 0 && fpOpShapeDistance(airPlayViewArea, i, i2) <= java.lang.Math.log(com.shilapi.xcertplay.CarPlayViewAreas.MAX_ASPECT_MISMATCH);
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public final double fpOpShapeDistance(com.shilapi.xcertplay.airplay.AirPlayViewArea airPlayViewArea, int i, int i2) {
             if (i <= 0 || i2 <= 0) {
                 return Double.POSITIVE_INFINITY;

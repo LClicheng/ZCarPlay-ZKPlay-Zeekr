@@ -45,7 +45,6 @@ import kotlin.jvm.internal.FunctionReferenceImpl;
 import kotlin.jvm.internal.Intrinsics;
 import kotlin.text.StringsKt;
 
-/* JADX INFO: compiled from: BlindSpotCameraController.kt */
 @Metadata(d1 = {"\u0000Ò\u0001\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\t\n\u0000\n\u0002\u0010\u000b\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\u0010\b\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0002\b\b\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\b\t\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010#\n\u0002\b\r\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\b\u0003\n\u0002\b\u0018\n\u0002\u0010\u0003\n\u0002\b\u0016*\u0002kn\b\u0000\u0018\u0000 \u009b\u00012\u00020\u0001:\u0004\u009a\u0001\u009b\u0001BÓ\u0001\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\u0006\u0010\u0006\u001a\u00020\u0007\u0012\u0006\u0010\b\u001a\u00020\t\u0012\n\b\u0002\u0010\n\u001a\u0004\u0018\u00010\u000b\u0012\b\b\u0002\u0010\f\u001a\u00020\r\u0012\b\b\u0002\u0010\u000e\u001a\u00020\u000f\u0012\b\b\u0002\u0010\u0010\u001a\u00020\u000f\u0012\b\b\u0002\u0010\u0011\u001a\u00020\r\u0012\u001c\b\u0002\u0010\u0012\u001a\u0016\u0012\u0004\u0012\u00020\u0014\u0012\u0004\u0012\u00020\u0014\u0012\u0004\u0012\u00020\u0015\u0018\u00010\u0013\u0012\u0018\b\u0002\u0010\u0016\u001a\u0012\u0012\u0006\u0012\u0004\u0018\u00010\u0007\u0012\u0004\u0012\u00020\u0015\u0018\u00010\u0017\u0012\b\b\u0002\u0010\u0018\u001a\u00020\u000f\u0012\u0010\b\u0002\u0010\u0019\u001a\n\u0012\u0004\u0012\u00020\u0015\u0018\u00010\u001a\u0012\u0010\b\u0002\u0010\u001b\u001a\n\u0012\u0004\u0012\u00020\u0015\u0018\u00010\u001a\u0012\u0010\b\u0002\u0010\u001c\u001a\n\u0012\u0004\u0012\u00020\u0015\u0018\u00010\u001a¢\u0006\u0004\b\u001d\u0010\u001eJ\b\u0010;\u001a\u00020\u0015H\u0002J\b\u0010_\u001a\u00020\u0015H\u0002J\u0016\u0010`\u001a\u00020\u00152\f\u0010a\u001a\b\u0012\u0004\u0012\u00020\u00150\u001aH\u0002J\u0010\u0010b\u001a\u00020\u00152\u0006\u0010c\u001a\u00020CH\u0002J\u0012\u0010h\u001a\u00020\u00152\b\b\u0002\u0010i\u001a\u00020\u000fH\u0002J\u0006\u0010q\u001a\u00020\u0015J\u0010\u0010r\u001a\u00020\u00152\u0006\u0010s\u001a\u00020&H\u0002J\u000e\u0010t\u001a\u00020\u00152\u0006\u0010u\u001a\u00020\u000fJ\u0006\u0010v\u001a\u00020\u0015J \u0010w\u001a\u00020\u00152\u0006\u0010x\u001a\u00020\u00072\u0006\u0010y\u001a\u00020\t2\b\b\u0002\u0010z\u001a\u00020\rJ\u0014\u0010{\u001a\u00020\u00152\f\u0010|\u001a\b\u0012\u0004\u0012\u00020\u00150\u001aJ\u000e\u0010}\u001a\u00020\u00152\u0006\u0010y\u001a\u00020\tJ\b\u0010\u007f\u001a\u00020\u0015H\u0002J\t\u0010\u0080\u0001\u001a\u00020\u0015H\u0002J\u0012\u0010\u0081\u0001\u001a\u00020\u00152\u0007\u0010\u0082\u0001\u001a\u00020TH\u0002J\u001c\u0010\u0083\u0001\u001a\u00020\u00152\u0007\u0010\u0084\u0001\u001a\u00020\u00072\b\u0010\u0085\u0001\u001a\u00030\u0086\u0001H\u0002J\u0012\u0010\u0087\u0001\u001a\u00020\u00152\u0007\u0010\u0088\u0001\u001a\u00020\rH\u0002J\u0012\u0010\u0089\u0001\u001a\u00020\u00152\u0007\u0010\u0088\u0001\u001a\u00020\rH\u0002J\t\u0010\u008a\u0001\u001a\u00020\u0015H\u0002J\t\u0010\u008b\u0001\u001a\u00020\u0015H\u0002J\t\u0010\u008c\u0001\u001a\u00020\u0015H\u0002J\u0014\u0010\u008d\u0001\u001a\u00020\u00152\t\u0010\u008e\u0001\u001a\u0004\u0018\u00010\u0007H\u0002J\u0012\u0010\u008f\u0001\u001a\u00020\u00152\u0007\u0010\u0084\u0001\u001a\u00020\u0007H\u0002J\u0012\u0010\u0090\u0001\u001a\u00020\u00152\u0007\u0010\u0091\u0001\u001a\u00020\u0007H\u0003J\u001b\u0010\u0092\u0001\u001a\u00020\u00152\u0007\u0010\u0091\u0001\u001a\u00020\u00072\u0007\u0010\u0093\u0001\u001a\u00020\u0007H\u0002J=\u0010\u0094\u0001\u001a\u00020\u00152\u0006\u0010c\u001a\u00020C2\u0007\u0010\u0095\u0001\u001a\u00020&2\u000f\u0010\u0096\u0001\u001a\n\u0012\u0004\u0012\u00020\u0014\u0018\u00010N2\u0007\u0010\u0097\u0001\u001a\u00020\u00142\u0007\u0010\u0091\u0001\u001a\u00020\u0007H\u0002J\t\u0010\u0098\u0001\u001a\u00020\u0015H\u0002J\u0019\u0010\u0099\u0001\u001a\u00020\u00152\u0010\b\u0002\u0010|\u001a\n\u0012\u0004\u0012\u00020\u0015\u0018\u00010\u001aR\u000e\u0010\u0002\u001a\u00020\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\n\u001a\u0004\u0018\u00010\u000bX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\f\u001a\u00020\rX\u0082\u0004¢\u0006\u0002\n\u0000R\"\u0010\u0012\u001a\u0016\u0012\u0004\u0012\u00020\u0014\u0012\u0004\u0012\u00020\u0014\u0012\u0004\u0012\u00020\u0015\u0018\u00010\u0013X\u0082\u0004¢\u0006\u0002\n\u0000R\u001e\u0010\u0016\u001a\u0012\u0012\u0006\u0012\u0004\u0018\u00010\u0007\u0012\u0004\u0012\u00020\u0015\u0018\u00010\u0017X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0018\u001a\u00020\u000fX\u0082\u0004¢\u0006\u0002\n\u0000R\u0016\u0010\u0019\u001a\n\u0012\u0004\u0012\u00020\u0015\u0018\u00010\u001aX\u0082\u0004¢\u0006\u0002\n\u0000R\u0016\u0010\u001b\u001a\n\u0012\u0004\u0012\u00020\u0015\u0018\u00010\u001aX\u0082\u0004¢\u0006\u0002\n\u0000R\u0016\u0010\u001c\u001a\n\u0012\u0004\u0012\u00020\u0015\u0018\u00010\u001aX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u001f\u001a\u00020 X\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010!\u001a\u00020 8BX\u0082\u0004¢\u0006\u0006\u001a\u0004\b\"\u0010#R\u000e\u0010$\u001a\u00020\u0007X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010%\u001a\u0004\u0018\u00010&X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010'\u001a\u00020\tX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010(\u001a\u00020\u000fX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010)\u001a\u00020\u000fX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010*\u001a\u00020\u000fX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010+\u001a\u00020\u000fX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010,\u001a\u00020\rX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010-\u001a\u00020\u000fX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010.\u001a\u00020/X\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u00100\u001a\u00020\u00148BX\u0082\u0004¢\u0006\u0006\u001a\u0004\b1\u00102R\u0010\u00103\u001a\u0004\u0018\u000104X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u00105\u001a\u0004\u0018\u00010&X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00106\u001a\u00020\u0014X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00107\u001a\u00020\u000fX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00108\u001a\u000209X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010:\u001a\u000209X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010<\u001a\u00020\rX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010=\u001a\u00020\rX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010>\u001a\u00020\rX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010?\u001a\u00020\rX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010@\u001a\u00020\rX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010A\u001a\u000209X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010B\u001a\u0004\u0018\u00010CX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010D\u001a\u00020\u0007X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010E\u001a\u0004\u0018\u00010FX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010G\u001a\u0004\u0018\u00010&X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010H\u001a\u0004\u0018\u00010&X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010I\u001a\u0004\u0018\u00010JX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010K\u001a\u00020LX\u0082\u000e¢\u0006\u0002\n\u0000R\u0016\u0010M\u001a\n\u0012\u0004\u0012\u00020\u0014\u0018\u00010NX\u0082\u000e¢\u0006\u0002\n\u0000R\u0012\u0010O\u001a\u0004\u0018\u00010\u0014X\u0082\u000e¢\u0006\u0004\n\u0002\u0010PR\u000e\u0010Q\u001a\u00020\u000fX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010R\u001a\u00020\rX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010S\u001a\u00020TX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010U\u001a\u00020VX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010W\u001a\u00020\u000fX\u0082\u000e¢\u0006\u0002\n\u0000R\u0014\u0010X\u001a\b\u0012\u0004\u0012\u00020\u00070YX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010Z\u001a\u00020\u000fX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010[\u001a\u0004\u0018\u00010CX\u0082\u000e¢\u0006\u0002\n\u0000R\u0012\u0010\\\u001a\u0004\u0018\u00010\u0014X\u0082\u000e¢\u0006\u0004\n\u0002\u0010PR\u0016\u0010]\u001a\n\u0012\u0004\u0012\u00020\u0015\u0018\u00010\u001aX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010^\u001a\u000209X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010d\u001a\u00020\u0014X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010e\u001a\u00020\u000fX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010f\u001a\u0004\u0018\u00010gX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010j\u001a\u00020kX\u0082\u0004¢\u0006\u0004\n\u0002\u0010lR\u0010\u0010m\u001a\u00020nX\u0082\u0004¢\u0006\u0004\n\u0002\u0010oR\u000e\u0010p\u001a\u000209X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010~\u001a\u0004\u0018\u000109X\u0082\u000e¢\u0006\u0002\n\u0000¨\u0006\u009c\u0001"}, d2 = {"Lcom/zcplay/ext/blindspot/BlindSpotCameraController;", "", "appContext", "Landroid/content/Context;", "stageView", "Lcom/zcplay/ext/blindspot/BlindSpotStageView;", "initialCameraId", "", "initialSpec", "Lcom/zcplay/ext/blindspot/BlindSpotRenderSpec;", "host", "Lcom/zcplay/plugin/sdk/PluginRuntimeHost;", "switchDebounceMs", "", "initialDeferCameraOpen", "", "initialMirrorHandoffInFlight", "initialTriggerAtMs", "onPreviewSizeChanged", "Lkotlin/Function2;", "", "", "onCameraStatusChanged", "Lkotlin/Function1;", "showOpeningStatus", "onPermanentBackgroundCameraDenied", "Lkotlin/Function0;", "onFirstFrameTimeout", "onYieldTimeout", "<init>", "(Landroid/content/Context;Lcom/zcplay/ext/blindspot/BlindSpotStageView;Ljava/lang/String;Lcom/zcplay/ext/blindspot/BlindSpotRenderSpec;Lcom/zcplay/plugin/sdk/PluginRuntimeHost;JZZJLkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function1;ZLkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;)V", "uiHandler", "Landroid/os/Handler;", "camHandler", "getCamHandler", "()Landroid/os/Handler;", "desiredCameraId", "activeSurfaceTexture", "Landroid/graphics/SurfaceTexture;", "spec", "closed", "pausedForHandoff", "deferCameraOpen", "mirrorHandoffInFlight", "lastFrameAtMs", "hasDeliveredAnyFrame", "cameraSequence", "Ljava/util/concurrent/atomic/AtomicInteger;", "cameraGeneration", "getCameraGeneration", "()I", "previewSession", "Lcom/zcplay/ext/blindspot/BlindSpotPreviewSession;", "lastSessionInput", "firstFrameRetries", "awaitingImage", "startupDeadline", "Ljava/lang/Runnable;", "preemptionDeadline", "waitForImage", "cycleOpenStartMs", "cycleReleaseMs", "cycleTriggerAtMs", "cycleOpenedAtMs", "cycleConfiguredAtMs", "firstFrameCheck", "cameraDevice", "Landroid/hardware/camera2/CameraDevice;", "openedCameraId", "captureSession", "Landroid/hardware/camera2/CameraCaptureSession;", "sessionSurfaceTexture", "sessionStartingSurfaceTexture", "previewSurface", "Landroid/view/Surface;", "previewSize", "Landroid/util/Size;", "activeFpsRange", "Landroid/util/Range;", "overlapGeneration", "Ljava/lang/Integer;", "opening", "openingStartedAtMs", "preemptReason", "Lcom/zcplay/ext/blindspot/BlindSpotPreemptReason;", "recovery", "Lcom/zcplay/ext/blindspot/BlindSpotRecovery;", "waitingForRelease", "unavailableCameras", "", "listening", "closingDevice", "pendingOpenGeneration", "afterClose", "closeDeadline", "finishClose", "afterDeviceRelease", "next", "retireDevice", "camera", "bgDeniedRetryCount", "permanentlyDeniedInBackground", "availabilityCallback", "Landroid/hardware/camera2/CameraManager$AvailabilityCallback;", "coverLostFrame", "preempted", "staleFrameCheck", "com/zcplay/ext/blindspot/BlindSpotCameraController$staleFrameCheck$1", "Lcom/zcplay/ext/blindspot/BlindSpotCameraController$staleFrameCheck$1;", "watchdogTick", "com/zcplay/ext/blindspot/BlindSpotCameraController$watchdogTick$1", "Lcom/zcplay/ext/blindspot/BlindSpotCameraController$watchdogTick$1;", "reopenRunnable", "attach", "onFrameSubmitted", "input", "prepareMirrorHandoff", "defer", "notifyMirrorCameraReleased", "updateSpecAndCamera", "newCameraId", "newSpec", "signalAtMs", "pauseCameraForHandoff", "onReleased", "updateSpecOnly", "pendingRecovery", "cancelRecovery", "retryTransient", "yieldCamera", "reason", "handleFailure", "id", "e", "", "scheduleRecovery", "delayMs", "scheduleReopenOnCamThread", "ensureCameraOpenOrStreamLocked", "registerAvailabilityCallbackLocked", "unregisterAvailabilityCallbackLocked", "notifyStatus", "msg", "fallbackToSerial", "openCameraLocked", "requestedCamId", "handleBackgroundCameraDeniedLocked", "detail", "startPreviewLocked", "surfaceTexture", "fpsRange", "openGen", "closeCameraLocked", "release", "CachedCameraProfile", "Companion", BlindSpotExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class BlindSpotCameraController {
     private static final long AVAILABLE_RESUME_DELAY_MS = 60;
@@ -121,7 +120,6 @@ public final class BlindSpotCameraController {
     private volatile boolean waitingForRelease;
     private final BlindSpotCameraController$watchdogTick$1 watchdogTick;
 
-    /* JADX INFO: renamed from: Companion, reason: from kotlin metadata */
     public static final Companion INSTANCE = new Companion(null);
     private static final ConcurrentHashMap<String, CachedCameraProfile> cachedCameraProfiles = new ConcurrentHashMap<>();
     private static volatile Set<? extends Set<String>> concurrentIds = SetsKt.emptySet();
@@ -144,8 +142,6 @@ public final class BlindSpotCameraController {
         return -1L;
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
-    /* JADX WARN: Type inference failed for: r2v19, types: [com.zcplay.ext.blindspot.BlindSpotCameraController$watchdogTick$1] */
     public BlindSpotCameraController(Context context, BlindSpotStageView blindSpotStageView, String str, BlindSpotRenderSpec blindSpotRenderSpec, PluginRuntimeHost pluginRuntimeHost, long j, boolean z, boolean z2, long j2, Function2<? super Integer, ? super Integer, Unit> function2, Function1<? super String, Unit> function1, boolean z3, Function0<Unit> function0, Function0<Unit> function3, Function0<Unit> function4) {
         Intrinsics.checkNotNullParameter(context, "appContext");
         Intrinsics.checkNotNullParameter(blindSpotStageView, "stageView");
@@ -250,13 +246,11 @@ public final class BlindSpotCameraController {
         this(context, blindSpotStageView, str, blindSpotRenderSpec, (i & 16) != 0 ? null : pluginRuntimeHost, (i & 32) != 0 ? 0L : j, (i & 64) != 0 ? false : z, (i & 128) != 0 ? false : z2, (i & 256) != 0 ? SystemClock.elapsedRealtime() : j2, (i & 512) != 0 ? null : function2, (i & 1024) != 0 ? null : function1, (i & 2048) != 0 ? false : z3, (i & 4096) != 0 ? null : function0, (i & 8192) != 0 ? null : function3, (i & 16384) != 0 ? null : function4);
     }
 
-    /* JADX INFO: compiled from: BlindSpotCameraController.kt */
     @Metadata(d1 = {"\u0000*\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\b\n\u0002\b\n\n\u0002\u0010\u000b\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0000\b\u0082\b\u0018\u00002\u00020\u0001B\u001f\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u000e\u0010\u0004\u001a\n\u0012\u0004\u0012\u00020\u0006\u0018\u00010\u0005¢\u0006\u0004\b\u0007\u0010\bJ\t\u0010\r\u001a\u00020\u0003HÆ\u0003J\u0011\u0010\u000e\u001a\n\u0012\u0004\u0012\u00020\u0006\u0018\u00010\u0005HÆ\u0003J%\u0010\u000f\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\u0010\b\u0002\u0010\u0004\u001a\n\u0012\u0004\u0012\u00020\u0006\u0018\u00010\u0005HÆ\u0001J\u0013\u0010\u0010\u001a\u00020\u00112\b\u0010\u0012\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010\u0013\u001a\u00020\u0006HÖ\u0001J\t\u0010\u0014\u001a\u00020\u0015HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\t\u0010\nR\u0019\u0010\u0004\u001a\n\u0012\u0004\u0012\u00020\u0006\u0018\u00010\u0005¢\u0006\b\n\u0000\u001a\u0004\b\u000b\u0010\f¨\u0006\u0016"}, d2 = {"Lcom/zcplay/ext/blindspot/BlindSpotCameraController$CachedCameraProfile;", "", "previewSize", "Landroid/util/Size;", "fpsRange", "Landroid/util/Range;", "", "<init>", "(Landroid/util/Size;Landroid/util/Range;)V", "getPreviewSize", "()Landroid/util/Size;", "getFpsRange", "()Landroid/util/Range;", "component1", "component2", "copy", "equals", "", "other", "hashCode", "toString", "", BlindSpotExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static final /* data */ class CachedCameraProfile {
         private final Range<Integer> fpsRange;
         private final Size previewSize;
 
-        /* JADX WARN: Multi-variable type inference failed */
         public static /* synthetic */ CachedCameraProfile copy$default(CachedCameraProfile cachedCameraProfile, Size size, Range range, int i, Object obj) {
             if ((i & 1) != 0) {
                 size = cachedCameraProfile.previewSize;
@@ -267,7 +261,6 @@ public final class BlindSpotCameraController {
             return cachedCameraProfile.copy(size, range);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final Size getPreviewSize() {
             return this.previewSize;
         }
@@ -317,7 +310,6 @@ public final class BlindSpotCameraController {
         }
     }
 
-    /* JADX INFO: compiled from: BlindSpotCameraController.kt */
     @Metadata(d1 = {"\u0000j\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\t\n\u0002\b\n\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\"\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u001e\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\b\u0086\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0016\u0010\u001c\u001a\u00020\u001b2\u0006\u0010\u001d\u001a\u00020\u00052\u0006\u0010\u001e\u001a\u00020\u0005J\u001c\u0010*\u001a\u00020+2\u0006\u0010,\u001a\u00020-2\f\u0010.\u001a\b\u0012\u0004\u0012\u00020\u00050/J\u0018\u00100\u001a\u00020\u00152\u0006\u00101\u001a\u0002022\u0006\u00103\u001a\u00020\u0005H\u0002R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0007X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\tX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\n\u001a\u00020\tX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u000b\u001a\u00020\tX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\f\u001a\u00020\tX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\r\u001a\u00020\tX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u000e\u001a\u00020\tX\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u000f\u001a\u00020\tX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0010\u001a\u00020\tX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0011\u001a\u00020\tX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0012\u001a\u00020\tX\u0082T¢\u0006\u0002\n\u0000R\u001a\u0010\u0013\u001a\u000e\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u00150\u0014X\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010\u0016\u001a\u000e\u0012\n\u0012\b\u0012\u0004\u0012\u00020\u00050\u00170\u0017X\u0082\u000e¢\u0006\u0002\n\u0000RN\u0010\u0018\u001aB\u0012\f\u0012\n \u001a*\u0004\u0018\u00010\u00050\u0005\u0012\f\u0012\n \u001a*\u0004\u0018\u00010\u001b0\u001b \u001a* \u0012\f\u0012\n \u001a*\u0004\u0018\u00010\u00050\u0005\u0012\f\u0012\n \u001a*\u0004\u0018\u00010\u001b0\u001b\u0018\u00010\u00190\u0019X\u0082\u0004¢\u0006\u0002\n\u0000R\u001b\u0010\u001f\u001a\u00020 8BX\u0082\u0084\u0002¢\u0006\f\n\u0004\b#\u0010$\u001a\u0004\b!\u0010\"R\u001b\u0010%\u001a\u00020&8BX\u0082\u0084\u0002¢\u0006\f\n\u0004\b)\u0010$\u001a\u0004\b'\u0010(¨\u00064"}, d2 = {"Lcom/zcplay/ext/blindspot/BlindSpotCameraController$Companion;", "", "<init>", "()V", "TAG", "", "MAX_FPS", "", "FIRST_FRAME_TIMEOUT_MS", "", "STARTUP_TIMEOUT_MS", "WATCHDOG_INTERVAL_MS", "STALL_THRESHOLD_MS", "CAMERA_OPEN_TIMEOUT_MS", "RAPID_SWITCH_DEBOUNCE_MS", "BG_DENIED_QUICK_RETRY_MS", "AVAILABLE_RESUME_DELAY_MS", "CLOSE_TIMEOUT_MS", "STALE_MS", "cachedCameraProfiles", "Ljava/util/concurrent/ConcurrentHashMap;", "Lcom/zcplay/ext/blindspot/BlindSpotCameraController$CachedCameraProfile;", "concurrentIds", "", "serialOnlyCameras", "Ljava/util/concurrent/ConcurrentHashMap$KeySetView;", "kotlin.jvm.PlatformType", "", "canOverlapHandoff", "target", "mirror", "sharedCamThread", "Landroid/os/HandlerThread;", "getSharedCamThread", "()Landroid/os/HandlerThread;", "sharedCamThread$delegate", "Lkotlin/Lazy;", "sharedCamHandler", "Landroid/os/Handler;", "getSharedCamHandler", "()Landroid/os/Handler;", "sharedCamHandler$delegate", "preWarmCameraProfiles", "", "context", "Landroid/content/Context;", "cameraIds", "", "resolveCameraProfileStatic", "cm", "Landroid/hardware/camera2/CameraManager;", "camId", BlindSpotExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final class Companion {
         public /* synthetic */ Companion(DefaultConstructorMarker defaultConstructorMarker) {
@@ -333,12 +325,10 @@ public final class BlindSpotCameraController {
             return !BlindSpotCameraController.serialOnlyCameras.contains(str) && BlindSpotCameraControllerKt.fpShouldParallelEnterSideZoneDuringFlipHan(str, str2, BlindSpotCameraController.concurrentIds);
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public final HandlerThread fpFetchSharedCamWorker() {
             return (HandlerThread) BlindSpotCameraController.sharedCamThread$delegate.getValue();
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public final Handler fpFetchSharedCamProc() {
             return (Handler) BlindSpotCameraController.sharedCamHandler$delegate.getValue();
         }
@@ -371,7 +361,6 @@ public final class BlindSpotCameraController {
             });
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final void preWarmCameraProfiles$lambda$4(Context context, List list) {
             Set setEmptySet;
             Object obj;
@@ -418,7 +407,6 @@ public final class BlindSpotCameraController {
             }
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public final CachedCameraProfile fpLocateLensProfileStatic(CameraManager cameraManager, String str) {
             Object obj;
             Object obj2;
@@ -489,29 +477,24 @@ public final class BlindSpotCameraController {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final HandlerThread sharedCamThread_delegate$lambda$51() {
         HandlerThread handlerThread = new HandlerThread("zcarplay-blindspot-cam", -1);
         handlerThread.start();
         return handlerThread;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Handler sharedCamHandler_delegate$lambda$52() {
         return new Handler(INSTANCE.fpFetchSharedCamWorker().getLooper());
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final Handler getCamHandler() {
         return INSTANCE.fpFetchSharedCamProc();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final int getCameraGeneration() {
         return this.cameraSequence.get();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void startupDeadline$lambda$0(BlindSpotCameraController blindSpotCameraController) {
         if (blindSpotCameraController.closed || blindSpotCameraController.pausedForHandoff || !blindSpotCameraController.awaitingImage) {
             return;
@@ -544,7 +527,6 @@ public final class BlindSpotCameraController {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void preemptionDeadline$lambda$1(BlindSpotCameraController blindSpotCameraController) {
         if (blindSpotCameraController.closed || blindSpotCameraController.pausedForHandoff) {
             return;
@@ -571,7 +553,6 @@ public final class BlindSpotCameraController {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void firstFrameCheck$lambda$3(final BlindSpotCameraController blindSpotCameraController) {
         final BlindSpotPreviewSession blindSpotPreviewSession = blindSpotCameraController.previewSession;
         if (blindSpotPreviewSession == null || blindSpotCameraController.closed || blindSpotCameraController.pausedForHandoff || blindSpotPreviewSession.getFirstFrameAtMs() != 0) {
@@ -598,14 +579,12 @@ public final class BlindSpotCameraController {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void firstFrameCheck$lambda$3$lambda$2(BlindSpotCameraController blindSpotCameraController, BlindSpotPreviewSession blindSpotPreviewSession) {
         if (!blindSpotCameraController.closed && !blindSpotCameraController.pausedForHandoff && blindSpotCameraController.previewSession == blindSpotPreviewSession && blindSpotPreviewSession.getGeneration() == blindSpotCameraController.getCameraGeneration() && blindSpotPreviewSession.getFirstFrameAtMs() == 0) {
             blindSpotCameraController.onFirstFrameTimeout.invoke();
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void closeDeadline$lambda$4(BlindSpotCameraController blindSpotCameraController) {
         BlindSpotDiagLog.INSTANCE.i(blindSpotCameraController.host, TAG, "Camera close callback timeout; checking pending handoff");
         blindSpotCameraController.closingDevice = null;
@@ -613,7 +592,6 @@ public final class BlindSpotCameraController {
         blindSpotCameraController.fpFinishShut();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void fpFinishShut() {
         if (this.closingDevice == null && this.pendingOpenGeneration == null) {
             getCamHandler().removeCallbacks(this.closeDeadline);
@@ -635,7 +613,6 @@ public final class BlindSpotCameraController {
         getCamHandler().postDelayed(this.closeDeadline, CLOSE_TIMEOUT_MS);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void fpRetireNode(CameraDevice cameraDevice) {
         this.closingDevice = cameraDevice;
         try {
@@ -670,7 +647,6 @@ public final class BlindSpotCameraController {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void coverLostFrame$lambda$6(BlindSpotCameraController blindSpotCameraController, boolean z) {
         if (blindSpotCameraController.closed || blindSpotCameraController.pausedForHandoff) {
             return;
@@ -693,7 +669,6 @@ public final class BlindSpotCameraController {
         blindSpotCameraController.fpAwaitForBitmap();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void reopenRunnable$lambda$7(BlindSpotCameraController blindSpotCameraController) {
         if (blindSpotCameraController.closed || blindSpotCameraController.pausedForHandoff || blindSpotCameraController.deferCameraOpen) {
             return;
@@ -741,14 +716,12 @@ public final class BlindSpotCameraController {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean attach$lambda$8(BlindSpotCameraController blindSpotCameraController, SurfaceTexture surfaceTexture) {
         BlindSpotPreviewSession blindSpotPreviewSession;
         Intrinsics.checkNotNullParameter(surfaceTexture, "input");
         return (blindSpotCameraController.closed || blindSpotCameraController.pausedForHandoff || surfaceTexture != blindSpotCameraController.activeSurfaceTexture || (blindSpotPreviewSession = blindSpotCameraController.previewSession) == null || !blindSpotPreviewSession.accepts(blindSpotCameraController.getCameraGeneration(), blindSpotCameraController.desiredCameraId, surfaceTexture)) ? false : true;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit attach$lambda$11(final BlindSpotCameraController blindSpotCameraController, final SurfaceTexture surfaceTexture, int i, int i2) {
         Intrinsics.checkNotNullParameter(surfaceTexture, "surface");
         if (blindSpotCameraController.closed) {
@@ -767,7 +740,6 @@ public final class BlindSpotCameraController {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void attach$lambda$11$lambda$10(BlindSpotCameraController blindSpotCameraController, SurfaceTexture surfaceTexture) {
         if (blindSpotCameraController.closed || blindSpotCameraController.pausedForHandoff || blindSpotCameraController.activeSurfaceTexture != surfaceTexture || blindSpotCameraController.deferCameraOpen || blindSpotCameraController.permanentlyDeniedInBackground || blindSpotCameraController.recovery.getExhausted() || blindSpotCameraController.waitingForRelease || blindSpotCameraController.pendingRecovery != null) {
             return;
@@ -797,12 +769,10 @@ public final class BlindSpotCameraController {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit attach$lambda$12(int i, int i2) {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit attach$lambda$14(final BlindSpotCameraController blindSpotCameraController) {
         blindSpotCameraController.activeSurfaceTexture = null;
         blindSpotCameraController.cameraSequence.incrementAndGet();
@@ -816,8 +786,6 @@ public final class BlindSpotCameraController {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: renamed from: com.zcplay.ext.blindspot.BlindSpotCameraController$attach$5, reason: invalid class name */
-    /* JADX INFO: compiled from: BlindSpotCameraController.kt */
     @Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
     static final /* synthetic */ class AnonymousClass5 extends FunctionReferenceImpl implements Function1<SurfaceTexture, Unit> {
         AnonymousClass5(Object obj) {
@@ -835,7 +803,6 @@ public final class BlindSpotCameraController {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void attach$lambda$16(final BlindSpotCameraController blindSpotCameraController) {
         if (blindSpotCameraController.closed) {
             return;
@@ -851,7 +818,6 @@ public final class BlindSpotCameraController {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void attach$lambda$16$lambda$15(BlindSpotCameraController blindSpotCameraController) {
         if (blindSpotCameraController.closed || blindSpotCameraController.pausedForHandoff || blindSpotCameraController.deferCameraOpen || StringsKt.isBlank(blindSpotCameraController.desiredCameraId)) {
             return;
@@ -859,7 +825,6 @@ public final class BlindSpotCameraController {
         blindSpotCameraController.fpGuardLensEnterOrStreamLocked();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void onFrameSubmitted(final SurfaceTexture input) {
         final BlindSpotPreviewSession blindSpotPreviewSession = this.previewSession;
         if (blindSpotPreviewSession == null || this.closed || this.pausedForHandoff || this.activeSurfaceTexture != input || !blindSpotPreviewSession.accepts(getCameraGeneration(), this.desiredCameraId, input)) {
@@ -880,7 +845,6 @@ public final class BlindSpotCameraController {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void onFrameSubmitted$lambda$17(BlindSpotCameraController blindSpotCameraController, BlindSpotPreviewSession blindSpotPreviewSession, SurfaceTexture surfaceTexture, long j) {
         if (blindSpotCameraController.closed || blindSpotCameraController.pausedForHandoff || blindSpotCameraController.previewSession != blindSpotPreviewSession || !blindSpotPreviewSession.accepts(blindSpotCameraController.getCameraGeneration(), blindSpotCameraController.desiredCameraId, surfaceTexture)) {
             return;
@@ -917,7 +881,6 @@ public final class BlindSpotCameraController {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void notifyMirrorCameraReleased$lambda$19(BlindSpotCameraController blindSpotCameraController) {
         if (blindSpotCameraController.closed || blindSpotCameraController.pausedForHandoff) {
             return;
@@ -1016,7 +979,6 @@ public final class BlindSpotCameraController {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void updateSpecAndCamera$lambda$21(BlindSpotCameraController blindSpotCameraController) {
         if (blindSpotCameraController.closed || blindSpotCameraController.pausedForHandoff) {
             return;
@@ -1035,7 +997,6 @@ public final class BlindSpotCameraController {
         blindSpotCameraController.scheduleReopenOnCamThread(0L);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void updateSpecAndCamera$lambda$22(BlindSpotCameraController blindSpotCameraController, String str) {
         if (blindSpotCameraController.closed || blindSpotCameraController.pausedForHandoff || !Intrinsics.areEqual(str, blindSpotCameraController.desiredCameraId)) {
             return;
@@ -1086,7 +1047,6 @@ public final class BlindSpotCameraController {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void pauseCameraForHandoff$lambda$26(final BlindSpotCameraController blindSpotCameraController, final Function0 function0) {
         blindSpotCameraController.unregisterAvailabilityCallbackLocked();
         blindSpotCameraController.closeCameraLocked();
@@ -1098,7 +1058,6 @@ public final class BlindSpotCameraController {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit pauseCameraForHandoff$lambda$26$lambda$25(BlindSpotCameraController blindSpotCameraController, final Function0 function0) {
         blindSpotCameraController.uiHandler.post(new Runnable() { // from class: com.zcplay.ext.blindspot.BlindSpotCameraController$$ExternalSyntheticLambda8
             @Override // java.lang.Runnable
@@ -1118,7 +1077,6 @@ public final class BlindSpotCameraController {
         this.stageView.fpPatchSideZonePaintSpec(blindSpotRenderSpec);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void cancelRecovery() {
         Runnable runnable = this.pendingRecovery;
         if (runnable != null) {
@@ -1127,7 +1085,6 @@ public final class BlindSpotCameraController {
         this.pendingRecovery = null;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void fpReattemptTransient() {
         if (this.closed || this.pausedForHandoff || this.deferCameraOpen || this.permanentlyDeniedInBackground || this.waitingForRelease || this.pendingRecovery != null) {
             return;
@@ -1139,7 +1096,6 @@ public final class BlindSpotCameraController {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void fpYieldLens(BlindSpotPreemptReason blindSpotPreemptReason) {
         fpCoverLostSlice(true);
         this.preemptReason = blindSpotPreemptReason;
@@ -1148,7 +1104,6 @@ public final class BlindSpotCameraController {
         closeCameraLocked();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void fpProcessFailure(String str, Throwable th) {
         if (this.closed || this.pausedForHandoff || !Intrinsics.areEqual(str, this.desiredCameraId)) {
             return;
@@ -1176,7 +1131,6 @@ public final class BlindSpotCameraController {
         fpReattemptTransient();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void scheduleRecovery(long delayMs) {
         if (this.closed || this.pausedForHandoff || this.deferCameraOpen || this.permanentlyDeniedInBackground || this.pendingRecovery != null || this.opening || this.cameraDevice != null) {
             return;
@@ -1193,7 +1147,6 @@ public final class BlindSpotCameraController {
         getCamHandler().postDelayed(runnable, delayMs);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void scheduleRecovery$lambda$28(BlindSpotCameraController blindSpotCameraController, int i, String str) {
         blindSpotCameraController.pendingRecovery = null;
         if (blindSpotCameraController.closed || blindSpotCameraController.pausedForHandoff || blindSpotCameraController.deferCameraOpen || blindSpotCameraController.permanentlyDeniedInBackground || i != blindSpotCameraController.getCameraGeneration() || !Intrinsics.areEqual(str, blindSpotCameraController.desiredCameraId) || StringsKt.isBlank(str) || blindSpotCameraController.opening || blindSpotCameraController.cameraDevice != null || blindSpotCameraController.recovery.getExhausted()) {
@@ -1339,7 +1292,6 @@ public final class BlindSpotCameraController {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void fpSignalState(final String str) {
         final Function1<String, Unit> function1 = this.onCameraStatusChanged;
         if (function1 == null) {
@@ -1353,7 +1305,6 @@ public final class BlindSpotCameraController {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void notifyStatus$lambda$32(BlindSpotCameraController blindSpotCameraController, Function1 function1, String str) {
         if (blindSpotCameraController.closed) {
             return;
@@ -1361,7 +1312,6 @@ public final class BlindSpotCameraController {
         function1.invoke(str);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void fpDegradeToSerial(String str) {
         serialOnlyCameras.add(str);
         this.deferCameraOpen = this.mirrorHandoffInFlight;
@@ -1601,7 +1551,6 @@ public final class BlindSpotCameraController {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit openCameraLocked$lambda$33(int i, BlindSpotCameraController blindSpotCameraController, String str) {
         if (i == blindSpotCameraController.getCameraGeneration() && Intrinsics.areEqual(str, blindSpotCameraController.desiredCameraId)) {
             blindSpotCameraController.fpGuardLensEnterOrStreamLocked();
@@ -1609,7 +1558,6 @@ public final class BlindSpotCameraController {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void openCameraLocked$lambda$34(BlindSpotCameraController blindSpotCameraController, int i, int i2) {
         if (blindSpotCameraController.closed) {
             return;
@@ -1621,7 +1569,6 @@ public final class BlindSpotCameraController {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void fpProcessBgLensDeniedLocked(final String str, String str2) {
         if (this.closed || this.pausedForHandoff || !Intrinsics.areEqual(str, this.desiredCameraId)) {
             return;
@@ -1651,7 +1598,6 @@ public final class BlindSpotCameraController {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void handleBackgroundCameraDeniedLocked$lambda$38$lambda$37(BlindSpotCameraController blindSpotCameraController, int i, String str, Function0 function0) {
         if (blindSpotCameraController.closed || blindSpotCameraController.pausedForHandoff || i != blindSpotCameraController.getCameraGeneration() || !Intrinsics.areEqual(str, blindSpotCameraController.desiredCameraId)) {
             return;
@@ -1659,7 +1605,6 @@ public final class BlindSpotCameraController {
         function0.invoke();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void startPreviewLocked(final CameraDevice camera, final SurfaceTexture surfaceTexture, final Range<Integer> fpsRange, int openGen, String requestedCamId) {
         BlindSpotCameraController blindSpotCameraController;
         final int i;
@@ -1807,7 +1752,6 @@ public final class BlindSpotCameraController {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void closeCameraLocked() {
         Unit unit;
         Unit unit2;
@@ -1858,7 +1802,6 @@ public final class BlindSpotCameraController {
         this.previewSurface = null;
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
     public static /* synthetic */ void release$default(BlindSpotCameraController blindSpotCameraController, Function0 function0, int i, Object obj) {
         if ((i & 1) != 0) {
             function0 = null;
@@ -1897,7 +1840,6 @@ public final class BlindSpotCameraController {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void release$lambda$49(final BlindSpotCameraController blindSpotCameraController, final Function0 function0) {
         blindSpotCameraController.unregisterAvailabilityCallbackLocked();
         blindSpotCameraController.closeCameraLocked();
@@ -1911,7 +1853,6 @@ public final class BlindSpotCameraController {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit release$lambda$49$lambda$48$lambda$47(BlindSpotCameraController blindSpotCameraController, final Function0 function0) {
         blindSpotCameraController.uiHandler.post(new Runnable() { // from class: com.zcplay.ext.blindspot.BlindSpotCameraController$$ExternalSyntheticLambda16
             @Override // java.lang.Runnable

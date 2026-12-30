@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay;
 
-/* JADX INFO: compiled from: CarPlayMediaKeys.kt */
 @kotlin.Metadata(d1 = {"\u0000 \u0001\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\t\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\b\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\u0002\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u000b\n\u0002\b\n\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0010\u0012\n\u0002\b\u0015\n\u0002\u0018\u0002\n\u0002\b\u0007\n\u0002\u0010$\n\u0002\b\f\bÀ\u0002\u0018\u00002\u00020\u0001:\u0001jB\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0016\u0010%\u001a\u00020&2\u0006\u0010'\u001a\u00020\u00182\u0006\u0010(\u001a\u00020\u0011J\u0010\u0010)\u001a\u00020&2\b\u0010*\u001a\u0004\u0018\u00010\u0011J\b\u0010+\u001a\u0004\u0018\u00010,J\u0006\u0010-\u001a\u00020&J\u000e\u0010.\u001a\u00020&2\u0006\u0010/\u001a\u000200J\u000e\u00101\u001a\u00020&2\u0006\u00102\u001a\u00020\"J\u000e\u00103\u001a\u00020&2\u0006\u00104\u001a\u000200J\u000e\u00105\u001a\u00020&2\u0006\u00106\u001a\u00020\u0005J\u000e\u00107\u001a\u00020&2\u0006\u00106\u001a\u00020\u0005J\u0018\u00108\u001a\u00020&2\u0006\u0010*\u001a\u00020\u00112\u0006\u00104\u001a\u000200H\u0002J\u000e\u00109\u001a\u00020&2\u0006\u0010:\u001a\u00020;J\u000e\u0010<\u001a\u00020&2\u0006\u0010*\u001a\u00020\u0011J\u0010\u0010=\u001a\u00020&2\u0006\u0010*\u001a\u00020\u0011H\u0002J \u0010>\u001a\u00020&2\u0006\u0010*\u001a\u00020\u00112\u0006\u0010?\u001a\u00020\"2\u0006\u0010@\u001a\u00020AH\u0002J\"\u0010B\u001a\u00020&2\u0006\u0010*\u001a\u00020\u00012\u0006\u0010?\u001a\u00020\"2\b\u0010C\u001a\u0004\u0018\u00010\nH\u0002J\b\u0010D\u001a\u000200H\u0002J\b\u0010E\u001a\u000200H\u0002J\u0010\u0010F\u001a\u00020&2\u0006\u0010G\u001a\u00020\rH\u0002J\u0010\u0010H\u001a\u00020&2\u0006\u0010*\u001a\u00020\u0011H\u0002J\b\u0010I\u001a\u00020&H\u0002J\u001d\u0010J\u001a\u0002002\u0006\u0010K\u001a\u00020\"2\u0006\u0010L\u001a\u00020\u0005H\u0000¢\u0006\u0002\bMJ\u0018\u0010N\u001a\u00020&2\u0006\u0010K\u001a\u00020\"2\u0006\u0010L\u001a\u00020\u0005H\u0002J\u0015\u0010O\u001a\u00020&2\u0006\u0010K\u001a\u00020\"H\u0000¢\u0006\u0002\bPJ\r\u0010Q\u001a\u000200H\u0000¢\u0006\u0002\bRJ\u001d\u0010S\u001a\u0002002\u0006\u0010T\u001a\u00020\u001a2\u0006\u0010(\u001a\u00020\u001aH\u0000¢\u0006\u0002\bUJ!\u0010V\u001a\u00020W2\u0006\u0010X\u001a\u00020\u001a2\n\b\u0002\u0010\u001e\u001a\u0004\u0018\u00010\u001fH\u0000¢\u0006\u0002\bYJ\n\u0010Z\u001a\u0004\u0018\u00010\u001fH\u0002J\u0017\u0010[\u001a\u0004\u0018\u00010\u001f2\u0006\u0010'\u001a\u00020\u0018H\u0000¢\u0006\u0002\b\\J;\u0010]\u001a\u0004\u0018\u00010\u001f2\b\u0010?\u001a\u0004\u0018\u00010\"2\u0014\u0010^\u001a\u0010\u0012\u0004\u0012\u00020\"\u0012\u0006\u0012\u0004\u0018\u00010\u001f0_2\b\u0010`\u001a\u0004\u0018\u00010\u001fH\u0000¢\u0006\u0004\ba\u0010bJ\u0012\u0010c\u001a\u0004\u0018\u00010\n2\u0006\u0010@\u001a\u00020AH\u0002J\u0012\u0010d\u001a\u0004\u0018\u00010\u001f2\u0006\u0010@\u001a\u00020AH\u0002J\u0015\u0010e\u001a\u00020\u001f2\u0006\u0010L\u001a\u00020\u001fH\u0000¢\u0006\u0002\bfR\u000e\u0010\u0004\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0007X\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\b\u001a\b\u0012\u0004\u0012\u00020\n0\tX\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\u000b\u001a\u0004\u0018\u00010\u0001X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\f\u001a\u00020\rX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u000e\u001a\u0004\u0018\u00010\u000fX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u0010\u001a\u0004\u0018\u00010\u0011X\u0082\u000e¢\u0006\u0002\n\u0000R\"\u0010\u0014\u001a\u0004\u0018\u00010\u00132\b\u0010\u0012\u001a\u0004\u0018\u00010\u0013@BX\u0080\u000e¢\u0006\b\n\u0000\u001a\u0004\b\u0015\u0010\u0016R\u0010\u0010\u0017\u001a\u0004\u0018\u00010\u0018X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0019\u001a\u00020\u001aX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u001b\u001a\u00020\u001cX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u001d\u001a\u00020\u001cX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u001e\u001a\u0004\u0018\u00010\u001fX\u0082\u000e¢\u0006\u0002\n\u0000R.\u0010 \u001a\"\u0012\u0004\u0012\u00020\"\u0012\u0006\u0012\u0004\u0018\u00010\u001f0!j\u0010\u0012\u0004\u0012\u00020\"\u0012\u0006\u0012\u0004\u0018\u00010\u001f`#X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010$\u001a\u0004\u0018\u00010\u001fX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010g\u001a\u00020\"X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010h\u001a\u00020\"X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010i\u001a\u00020\"X\u0082T¢\u0006\u0002\n\u0000¨\u0006k"}, d2 = {"Lcom/shilapi/xcertplay/CarPlayMediaKeys;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "TAG", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "mainHandler", "Landroid/os/Handler;", "artworkQueue", "Lcom/shilapi/xcertplay/NowPlayingArtworkQueue;", "Lcom/shilapi/xcertplay/CarPlayMediaKeys$DecodedArtwork;", "artworkOwner", "initialAlbumRecovery", "Lcom/shilapi/xcertplay/InitialAlbumRecovery;", "initialAlbumRetry", "Ljava/lang/Runnable;", "controller", "Lcom/shilapi/xcertplay/orchestration/CarPlayController;", "value", "Lcom/shilapi/xcertplay/CarPlayMediaBridge;", "bridge", "getBridge$common", "()Lcom/shilapi/xcertplay/CarPlayMediaBridge;", "appContext", "Landroid/content/Context;", "nowPlaying", "Lcom/shilapi/xcertplay/media/CarPlayNowPlaying;", "elapsedUpdatedAt", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "lastElapsedCount", "artwork", "Landroid/graphics/Bitmap;", "artworkCache", "Ljava/util/LinkedHashMap;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Lkotlin/collections/LinkedHashMap;", "placeholder", "attach", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "context", "next", "detach", "expected", "navigationFocusOwner", "Lcom/shilapi/xcertplay/media/NavigationFocusOwner;", "onMediaPcmStarted", "onMediaAudioChanged", "active", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "onBufferedMediaRate", "rate", "onBufferedMediaPlayback", "playing", "onBufferedMediaTransition", "reason", "onAudioTrackReleasing", "onIphonePlaying", "handleMediaButton", "intent", "Landroid/content/Intent;", "refresh", "onNowPlayingChanged", "onArtworkChanged", "id", "bytes", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "onArtworkDecoded", "result", "hasCurrentAlbumColor", "albumRecoveryEnabled", "logAlbumRecoveryEvents", "recovery", "updateInitialAlbumRecovery", "releaseLocked", "sendMediaButton", "index", "source", "sendMediaButton$common", "send", "onExternalMediaKey", "onExternalMediaKey$common", "onExternalSiriKey", "onExternalSiriKey$common", "metadataChanged", "previous", "metadataChanged$common", "androidMetadata", "Landroid/media/MediaMetadata;", "info", "androidMetadata$common", "shownArtworkLocked", "placeholderArt", "placeholderArt$common", "nextArtwork", "cache", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "current", "nextArtwork$common", "(Ljava/lang/Integer;Ljava/util/Map;Landroid/graphics/Bitmap;)Landroid/graphics/Bitmap;", "decodeDecodedArtwork", "decodeArtwork", "squareArtwork", "squareArtwork$common", "MAX_ARTWORK_DIMENSION", "MAX_ARTWORK_SOURCE_DIMENSION", "MAX_CACHED_ARTWORK", "DecodedArtwork", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class CarPlayMediaKeys {
     public static final com.shilapi.xcertplay.CarPlayMediaKeys INSTANCE;
@@ -23,7 +22,6 @@ public final class CarPlayMediaKeys {
     private static com.shilapi.xcertplay.media.CarPlayNowPlaying nowPlaying;
     private static android.graphics.Bitmap placeholder;
 
-    /* JADX INFO: compiled from: CarPlayMediaKeys.kt */
     @kotlin.Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
     public static final /* synthetic */ class WhenMappings {
         public static final /* synthetic */ int[] $EnumSwitchMapping$0;
@@ -71,19 +69,16 @@ public final class CarPlayMediaKeys {
         artworkCache = new java.util.LinkedHashMap<>();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final java.lang.Thread artworkQueue$lambda$1(java.lang.Runnable runnable) {
         java.lang.Thread thread = new java.lang.Thread(runnable, "diplay-now-playing-artwork");
         thread.setDaemon(true);
         return thread;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void artworkQueue$lambda$2(java.lang.Runnable runnable) {
         mainHandler.post(runnable);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit artworkQueue$lambda$3(com.shilapi.xcertplay.CarPlayMediaKeys.DecodedArtwork decodedArtwork) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(decodedArtwork, com.shilapi.xcertplay.AppLocale.ITALIAN);
         decodedArtwork.getBitmap().recycle();
@@ -151,8 +146,6 @@ public final class CarPlayMediaKeys {
         }
     }
 
-    /* JADX INFO: renamed from: com.shilapi.xcertplay.CarPlayMediaKeys$attach$1, reason: invalid class name */
-    /* JADX INFO: compiled from: CarPlayMediaKeys.kt */
     @kotlin.Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
     static final /* synthetic */ class AnonymousClass1 extends kotlin.jvm.internal.FunctionReferenceImpl implements kotlin.jvm.functions.Function1<java.lang.Integer, java.lang.Boolean> {
         AnonymousClass1(java.lang.Object obj) {
@@ -168,7 +161,6 @@ public final class CarPlayMediaKeys {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final long attach$lambda$4(com.shilapi.xcertplay.orchestration.CarPlayController carPlayController) {
         com.shilapi.xcertplay.CarPlayBackgroundSession.Snapshot snapshot = com.shilapi.xcertplay.CarPlayBackgroundSession.INSTANCE.snapshot();
         if ((snapshot != null ? snapshot.getController() : null) == carPlayController) {
@@ -177,7 +169,6 @@ public final class CarPlayMediaKeys {
         return 0L;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit attach$lambda$5(com.shilapi.xcertplay.orchestration.CarPlayController carPlayController, int i) {
         com.shilapi.xcertplay.CarPlayBackgroundSession.Snapshot snapshot = com.shilapi.xcertplay.CarPlayBackgroundSession.INSTANCE.snapshot();
         if ((snapshot != null ? snapshot.getController() : null) == carPlayController) {
@@ -186,25 +177,21 @@ public final class CarPlayMediaKeys {
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean attach$lambda$6(com.shilapi.xcertplay.CarPlayMediaBridge carPlayMediaBridge, int i) {
         return carPlayMediaBridge.send(i, "app");
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit attach$lambda$7(com.shilapi.xcertplay.orchestration.CarPlayController carPlayController, boolean z) {
         INSTANCE.fpOnHandsetPlaying(carPlayController, z);
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit attach$lambda$8(com.shilapi.xcertplay.orchestration.CarPlayController carPlayController, com.shilapi.xcertplay.media.CarPlayNowPlaying carPlayNowPlaying) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(carPlayNowPlaying, "<unused var>");
         INSTANCE.fpOpOnNowPlayingChanged(carPlayController);
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit attach$lambda$9(com.shilapi.xcertplay.orchestration.CarPlayController carPlayController, int i, byte[] bArr) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(bArr, "bytes");
         INSTANCE.fpOpOnArtworkChanged(carPlayController, i, bArr);
@@ -307,7 +294,6 @@ public final class CarPlayMediaKeys {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void onIphonePlaying$lambda$20(boolean z, com.shilapi.xcertplay.orchestration.CarPlayController carPlayController) {
         com.shilapi.xcertplay.CarPlayMediaBridge carPlayMediaBridge;
         synchronized (INSTANCE) {
@@ -352,7 +338,6 @@ public final class CarPlayMediaKeys {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void onNowPlayingChanged$lambda$23(com.shilapi.xcertplay.orchestration.CarPlayController carPlayController) {
         com.shilapi.xcertplay.CarPlayMediaBridge carPlayMediaBridge;
         com.shilapi.xcertplay.CarPlayMediaKeys carPlayMediaKeys = INSTANCE;
@@ -405,7 +390,6 @@ public final class CarPlayMediaKeys {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final synchronized void onArtworkDecoded(java.lang.Object expected, int id, com.shilapi.xcertplay.CarPlayMediaKeys.DecodedArtwork result) {
         android.graphics.Bitmap bitmap;
         if (result != null) {
@@ -469,7 +453,6 @@ public final class CarPlayMediaKeys {
         return numFpFetchArtworkTransferUid != null && artworkCache.containsKey(numFpFetchArtworkTransferUid);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final boolean albumRecoveryEnabled() {
         android.content.Context context = appContext;
         return context != null && com.shilapi.xcertplay.ClusterMusicSettings.INSTANCE.enabled(context);
@@ -513,7 +496,6 @@ public final class CarPlayMediaKeys {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void updateInitialAlbumRecovery$lambda$39(final com.shilapi.xcertplay.orchestration.CarPlayController carPlayController, final com.shilapi.xcertplay.InitialAlbumRecovery initialAlbumRecovery2, final long j) {
         com.shilapi.xcertplay.CarPlayMediaKeys carPlayMediaKeys = INSTANCE;
         synchronized (carPlayMediaKeys) {
@@ -533,7 +515,6 @@ public final class CarPlayMediaKeys {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void updateInitialAlbumRecovery$lambda$39$lambda$38$lambda$37(final com.shilapi.xcertplay.orchestration.CarPlayController carPlayController, final com.shilapi.xcertplay.InitialAlbumRecovery initialAlbumRecovery2, final long j) {
         carPlayController.fpSyncInitialNowPlaying(new kotlin.jvm.functions.Function0() { // from class: com.shilapi.xcertplay.CarPlayMediaKeys$$ExternalSyntheticLambda9
             public final java.lang.Object invoke() {
@@ -550,8 +531,6 @@ public final class CarPlayMediaKeys {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX WARN: Code duplicated, block: B:15:0x0029 A[Catch: all -> 0x002e, TRY_LEAVE, TryCatch #0 {, blocks: (B:4:0x0003, B:6:0x0007, B:8:0x000b, B:13:0x0025, B:15:0x0029), top: B:22:0x0003 }] */
     public static final boolean updateInitialAlbumRecovery$lambda$39$lambda$38$lambda$37$lambda$32(com.shilapi.xcertplay.orchestration.CarPlayController carPlayController, com.shilapi.xcertplay.InitialAlbumRecovery initialAlbumRecovery2, long j) {
         com.shilapi.xcertplay.InitialAlbumRecovery initialAlbumRecovery3;
         boolean z;
@@ -573,10 +552,6 @@ public final class CarPlayMediaKeys {
         return z;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX WARN: Code duplicated, block: B:15:0x002b A[Catch: all -> 0x0049, TryCatch #0 {, blocks: (B:4:0x0005, B:6:0x0009, B:8:0x000d, B:13:0x0027, B:15:0x002b, B:17:0x0030), top: B:24:0x0005 }] */
-    /* JADX WARN: Code duplicated, block: B:17:0x0030 A[Catch: all -> 0x0049, TRY_LEAVE, TryCatch #0 {, blocks: (B:4:0x0005, B:6:0x0009, B:8:0x000d, B:13:0x0027, B:15:0x002b, B:17:0x0030), top: B:24:0x0005 }] */
-    /* JADX WARN: Instruction removed from duplicated block: B:17:0x0030, please report this as an issue */
     public static final boolean updateInitialAlbumRecovery$lambda$39$lambda$38$lambda$37$lambda$34(com.shilapi.xcertplay.orchestration.CarPlayController carPlayController, com.shilapi.xcertplay.InitialAlbumRecovery initialAlbumRecovery2, long j) {
         com.shilapi.xcertplay.InitialAlbumRecovery initialAlbumRecovery3;
         boolean z;
@@ -604,7 +579,6 @@ public final class CarPlayMediaKeys {
         return z;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit updateInitialAlbumRecovery$lambda$39$lambda$38$lambda$37$lambda$36(com.shilapi.xcertplay.orchestration.CarPlayController carPlayController, com.shilapi.xcertplay.InitialAlbumRecovery initialAlbumRecovery2, long j, com.shilapi.xcertplay.orchestration.CarPlayController.InitialAlbumRefreshResult initialAlbumRefreshResult) {
         java.lang.String str;
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(initialAlbumRefreshResult, "result");
@@ -782,8 +756,6 @@ public final class CarPlayMediaKeys {
         return cache.containsKey(id) ? cache.get(id) : current;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX INFO: compiled from: CarPlayMediaKeys.kt */
     @kotlin.Metadata(d1 = {"\u0000&\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0007\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0000\b\u0082\b\u0018\u00002\u00020\u0001B\u000f\u0012\u0006\u0010\u0002\u001a\u00020\u0003¢\u0006\u0004\b\u0004\u0010\u0005J\t\u0010\b\u001a\u00020\u0003HÆ\u0003J\u0013\u0010\t\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u0003HÆ\u0001J\u0013\u0010\n\u001a\u00020\u000b2\b\u0010\f\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010\r\u001a\u00020\u000eHÖ\u0001J\t\u0010\u000f\u001a\u00020\u0010HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0006\u0010\u0007¨\u0006\u0011"}, d2 = {"Lcom/shilapi/xcertplay/CarPlayMediaKeys$DecodedArtwork;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "bitmap", "Landroid/graphics/Bitmap;", "<init>", "(Landroid/graphics/Bitmap;)V", "getBitmap", "()Landroid/graphics/Bitmap;", "component1", "copy", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", "hashCode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "toString", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     static final /* data */ class DecodedArtwork {
         private final android.graphics.Bitmap bitmap;
@@ -795,7 +767,6 @@ public final class CarPlayMediaKeys {
             return decodedArtwork.copy(bitmap);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final android.graphics.Bitmap getBitmap() {
             return this.bitmap;
         }
@@ -830,7 +801,6 @@ public final class CarPlayMediaKeys {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final com.shilapi.xcertplay.CarPlayMediaKeys.DecodedArtwork decodeDecodedArtwork(byte[] bytes) {
         android.graphics.Bitmap bitmapFpUnpackArtwork = fpUnpackArtwork(bytes);
         if (bitmapFpUnpackArtwork != null) {

@@ -23,7 +23,6 @@ import kotlin.jvm.internal.Intrinsics;
 import kotlin.math.MathKt;
 import kotlin.ranges.RangesKt;
 
-/* JADX INFO: compiled from: CinemaUiViews.kt */
 @Metadata(d1 = {"\u0000*\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\bÀ\u0002\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J4\u0010\u0004\u001a\u00020\u00052\u0006\u0010\u0006\u001a\u00020\u00072\u0006\u0010\b\u001a\u00020\t2\b\b\u0002\u0010\n\u001a\u00020\u000b2\u0012\u0010\f\u001a\u000e\u0012\u0004\u0012\u00020\t\u0012\u0004\u0012\u00020\u00050\r¨\u0006\u000e"}, d2 = {"Lcom/zcplay/ext/cinema/CinemaNameEditorDialog;", "", "<init>", "()V", "show", "", "activity", "Landroid/app/Activity;", "currentName", "", "scaler", "Lcom/zcplay/ext/cinema/CinemaUiScaler;", "onSaved", "Lkotlin/Function1;", AirPlayCinemaExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class CinemaNameEditorDialog {
     public static final CinemaNameEditorDialog INSTANCE = new CinemaNameEditorDialog();
@@ -214,18 +213,15 @@ public final class CinemaNameEditorDialog {
         dialog.show();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void show$lambda$10$lambda$9(EditText editText, View view) {
         editText.setText("");
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void show$lambda$15$lambda$14(EditText editText, String str, View view) {
         editText.setText(str);
         editText.setSelection(str.length());
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit show$lambda$17(EditText editText, Function1 function1, Dialog dialog) {
         CinemaMdnsAdvertiser.Companion companion = CinemaMdnsAdvertiser.INSTANCE;
         Editable text = editText.getText();
@@ -238,7 +234,6 @@ public final class CinemaNameEditorDialog {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean show$lambda$18(Function0 function0, TextView textView, int i, KeyEvent keyEvent) {
         if (i != 6) {
             return false;

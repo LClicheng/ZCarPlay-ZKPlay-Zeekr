@@ -36,7 +36,6 @@ import kotlin.jvm.internal.FunctionReferenceImpl;
 import kotlin.jvm.internal.Intrinsics;
 import kotlin.ranges.RangesKt;
 
-/* JADX INFO: compiled from: BlindSpotStageView.kt */
 @Metadata(d1 = {"\u0000¦\u0001\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0010\b\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0010\u0007\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0007\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\t\n\u0002\u0018\u0002\n\u0002\b\f\n\u0002\u0018\u0002\n\u0002\b\u0007\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u000b\b\u0000\u0018\u00002\u00020\u0001:\u0001cB;\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\n\b\u0002\u0010\u0004\u001a\u0004\u0018\u00010\u0005\u0012\b\b\u0002\u0010\u0006\u001a\u00020\u0007\u0012\b\b\u0002\u0010\b\u001a\u00020\u0007\u0012\n\b\u0002\u0010\t\u001a\u0004\u0018\u00010\n¢\u0006\u0004\b\u000b\u0010\fJ\u009b\u0001\u00105\u001a\u00020\u001b2\u0006\u00106\u001a\u00020\u00072:\b\u0002\u00107\u001a4\u0012\u0013\u0012\u00110\u0007¢\u0006\f\b8\u0012\b\b9\u0012\u0004\b\b(:\u0012\u0013\u0012\u00110\u0007¢\u0006\f\b8\u0012\b\b9\u0012\u0004\b\b(;\u0012\u0004\u0012\u00020\u001b\u0018\u00010\u001d2O\b\u0002\u0010<\u001aI\u0012\u0013\u0012\u00110*¢\u0006\f\b8\u0012\b\b9\u0012\u0004\b\b(=\u0012\u0013\u0012\u00110*¢\u0006\f\b8\u0012\b\b9\u0012\u0004\b\b(>\u0012\u0013\u0012\u00110*¢\u0006\f\b8\u0012\b\b9\u0012\u0004\b\b(?\u0012\u0004\u0012\u00020\u001b\u0018\u00010\u0018J\u0010\u0010@\u001a\u00020\u00072\u0006\u0010A\u001a\u00020BH\u0016Jb\u0010C\u001a\u00020\u001b2\u001e\u0010D\u001a\u001a\u0012\u0004\u0012\u00020\u0019\u0012\u0004\u0012\u00020\u001a\u0012\u0004\u0012\u00020\u001a\u0012\u0004\u0012\u00020\u001b0\u00182\u0018\u0010E\u001a\u0014\u0012\u0004\u0012\u00020\u001a\u0012\u0004\u0012\u00020\u001a\u0012\u0004\u0012\u00020\u001b0\u001d2\f\u0010F\u001a\b\u0012\u0004\u0012\u00020\u001b0\u001f2\u0012\u0010G\u001a\u000e\u0012\u0004\u0012\u00020\u0019\u0012\u0004\u0012\u00020\u001b0!J\u0006\u0010H\u001a\u00020\u001bJ\b\u0010I\u001a\u0004\u0018\u00010\u0019J\u0016\u0010J\u001a\u00020\u001b2\u0006\u0010K\u001a\u00020\u001a2\u0006\u0010L\u001a\u00020\u001aJ\u000e\u0010M\u001a\u00020\u001b2\u0006\u0010N\u001a\u00020OJ\u000e\u0010P\u001a\u00020\u001b2\u0006\u0010Q\u001a\u00020%J\u0016\u0010R\u001a\u00020\u001b2\u0006\u0010S\u001a\u00020*2\u0006\u0010T\u001a\u00020\u0007J*\u0010U\u001a\u00020\u001b2\u0006\u0010V\u001a\u00020W2\u0006\u0010X\u001a\u00020Y2\u0012\u0010Z\u001a\u000e\u0012\u0004\u0012\u00020\u0007\u0012\u0004\u0012\u00020\u001b0!J\u0006\u0010[\u001a\u00020\u001bJ\u000e\u0010\\\u001a\u00020\u001b2\u0006\u0010]\u001a\u00020\u0019J\b\u0010^\u001a\u00020\u001bH\u0002J\b\u0010_\u001a\u00020\u001bH\u0002J\u001c\u0010`\u001a\u00020\u001b2\b\b\u0002\u0010a\u001a\u00020\u001a2\b\b\u0002\u0010b\u001a\u00020\u001aH\u0002R\u000e\u0010\b\u001a\u00020\u0007X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\r\u001a\u00020\u000eX\u0082\u0004¢\u0006\u0002\n\u0000R\u0011\u0010\u000f\u001a\u00020\n8F¢\u0006\u0006\u001a\u0004\b\u0010\u0010\u0011R\u0010\u0010\u0012\u001a\u0004\u0018\u00010\u0013X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0014\u001a\u00020\u0015X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0016\u001a\u00020\u0007X\u0082\u000e¢\u0006\u0002\n\u0000R(\u0010\u0017\u001a\u001c\u0012\u0004\u0012\u00020\u0019\u0012\u0004\u0012\u00020\u001a\u0012\u0004\u0012\u00020\u001a\u0012\u0004\u0012\u00020\u001b\u0018\u00010\u0018X\u0082\u000e¢\u0006\u0002\n\u0000R\"\u0010\u001c\u001a\u0016\u0012\u0004\u0012\u00020\u001a\u0012\u0004\u0012\u00020\u001a\u0012\u0004\u0012\u00020\u001b\u0018\u00010\u001dX\u0082\u000e¢\u0006\u0002\n\u0000R\u0016\u0010\u001e\u001a\n\u0012\u0004\u0012\u00020\u001b\u0018\u00010\u001fX\u0082\u000e¢\u0006\u0002\n\u0000R\u001c\u0010 \u001a\u0010\u0012\u0004\u0012\u00020\u0019\u0012\u0004\u0012\u00020\u001b\u0018\u00010!X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\"\u001a\u00020\u001aX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010#\u001a\u00020\u001aX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010$\u001a\u00020%X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010&\u001a\u00020\u0007X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010'\u001a\u00020\u0007X\u0082\u000e¢\u0006\u0002\n\u0000R\"\u0010(\u001a\u0016\u0012\u0004\u0012\u00020\u0007\u0012\u0004\u0012\u00020\u0007\u0012\u0004\u0012\u00020\u001b\u0018\u00010\u001dX\u0082\u000e¢\u0006\u0002\n\u0000R(\u0010)\u001a\u001c\u0012\u0004\u0012\u00020*\u0012\u0004\u0012\u00020*\u0012\u0004\u0012\u00020*\u0012\u0004\u0012\u00020\u001b\u0018\u00010\u0018X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010+\u001a\u00020,X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010-\u001a\u00020*X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010.\u001a\u00020*X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010/\u001a\u00020*X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00100\u001a\u00020*X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00101\u001a\u00020*X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00102\u001a\u00020\u0007X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00103\u001a\u000204X\u0082\u000e¢\u0006\u0002\n\u0000¨\u0006d"}, d2 = {"Lcom/zcplay/ext/blindspot/BlindSpotStageView;", "Landroid/widget/FrameLayout;", "context", "Landroid/content/Context;", "host", "Lcom/zcplay/plugin/sdk/PluginRuntimeHost;", "preferSurfaceView", "", "hudProjection", "sharedSource", "Lcom/zcplay/ext/blindspot/BlindSpotDewarpGlEngine;", "<init>", "(Landroid/content/Context;Lcom/zcplay/plugin/sdk/PluginRuntimeHost;ZZLcom/zcplay/ext/blindspot/BlindSpotDewarpGlEngine;)V", "glHost", "Lcom/zcplay/ext/blindspot/BlindSpotGlSurfaceHost;", "renderer", "getRenderer", "()Lcom/zcplay/ext/blindspot/BlindSpotDewarpGlEngine;", "fallbackTextureView", "Landroid/view/TextureView;", "hudOverlay", "Lcom/zcplay/ext/blindspot/BlindSpotHudOverlayView;", "usingFallback", "cbAvailable", "Lkotlin/Function3;", "Landroid/graphics/SurfaceTexture;", "", "", "cbSizeChanged", "Lkotlin/Function2;", "cbDestroyed", "Lkotlin/Function0;", "cbFrameUpdated", "Lkotlin/Function1;", "lastPreviewW", "lastPreviewH", "lastSpec", "Lcom/zcplay/ext/blindspot/BlindSpotRenderSpec;", "awaitingCameraFrame", "pipInteractiveEnabled", "pipDragStateCb", "pipTransformCb", "", "touchMode", "Lcom/zcplay/ext/blindspot/BlindSpotStageView$PipTouchMode;", "dragStartX", "dragStartY", "dragStartNormX", "dragStartNormY", "dragStartWidthFraction", "dragGripOnRight", "dragViewport", "Lcom/zcplay/ext/blindspot/BlindSpotViewportRect;", "setPipCalibrationInteraction", "enabled", "onInteractionStateChanged", "Lkotlin/ParameterName;", "name", "draggingOrResizing", "isResizing", "onPipChanged", "normX", "normY", "widthFraction", "onTouchEvent", "event", "Landroid/view/MotionEvent;", "setSurfaceCallbacks", "onAvailable", "onSizeChanged", "onDestroyed", "onFrameUpdated", "revealCameraFrame", "currentSurfaceTexture", "setPreviewFrameSize", "previewW", "previewH", "previewTone", "tone", "Lcom/zcplay/ext/blindspot/HudTone;", "updateBlindSpotRenderSpec", "spec", "updateHudSpeedOnly", "speedKmh", "speedKnown", "copyHudPreview", "target", "Landroid/graphics/Bitmap;", "handler", "Landroid/os/Handler;", "ready", "beginCameraSwitch", "renewCameraInput", "previous", "switchToPlainTextureFallback", "attachFallbackCallbacks", "applyFallbackTransform", "vw", "vh", "PipTouchMode", BlindSpotExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class BlindSpotStageView extends FrameLayout {
     private boolean awaitingCameraFrame;
@@ -64,7 +63,6 @@ public final class BlindSpotStageView extends FrameLayout {
     private PipTouchMode touchMode;
     private volatile boolean usingFallback;
 
-    /* JADX INFO: compiled from: BlindSpotStageView.kt */
     @Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0010\u0010\n\u0002\b\u0006\b\u0082\u0081\u0002\u0018\u00002\b\u0012\u0004\u0012\u00020\u00000\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003j\u0002\b\u0004j\u0002\b\u0005j\u0002\b\u0006¨\u0006\u0007"}, d2 = {"Lcom/zcplay/ext/blindspot/BlindSpotStageView$PipTouchMode;", "", "<init>", "(Ljava/lang/String;I)V", "NONE", "MOVE", "RESIZE", BlindSpotExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = 48)
     private enum PipTouchMode {
         NONE,
@@ -78,7 +76,6 @@ public final class BlindSpotStageView extends FrameLayout {
         }
     }
 
-    /* JADX INFO: compiled from: BlindSpotStageView.kt */
     @Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
     public static final /* synthetic */ class WhenMappings {
         public static final /* synthetic */ int[] $EnumSwitchMapping$0;
@@ -105,7 +102,6 @@ public final class BlindSpotStageView extends FrameLayout {
         this(context, (i & 2) != 0 ? null : pluginRuntimeHost, (i & 4) != 0 ? false : z, (i & 8) != 0 ? false : z2, (i & 16) != 0 ? null : blindSpotDewarpGlEngine);
     }
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
     public BlindSpotStageView(Context context, PluginRuntimeHost pluginRuntimeHost, boolean z, boolean z2, BlindSpotDewarpGlEngine blindSpotDewarpGlEngine) {
         BlindSpotDewarpGlView blindSpotDewarpGlView;
         super(context);
@@ -154,8 +150,6 @@ public final class BlindSpotStageView extends FrameLayout {
         return this.glHost.getEngine();
     }
 
-    /* JADX INFO: renamed from: com.zcplay.ext.blindspot.BlindSpotStageView$1, reason: invalid class name */
-    /* JADX INFO: compiled from: BlindSpotStageView.kt */
     @Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
     static final /* synthetic */ class AnonymousClass1 extends FunctionReferenceImpl implements Function0<Unit> {
         AnonymousClass1(Object obj) {
@@ -167,14 +161,11 @@ public final class BlindSpotStageView extends FrameLayout {
             return Unit.INSTANCE;
         }
 
-        /* JADX INFO: renamed from: invoke, reason: collision with other method in class */
         public final void m78invoke() {
             ((BlindSpotStageView) this.receiver).beginCameraSwitch();
         }
     }
 
-    /* JADX INFO: renamed from: com.zcplay.ext.blindspot.BlindSpotStageView$2, reason: invalid class name */
-    /* JADX INFO: compiled from: BlindSpotStageView.kt */
     @Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
     static final /* synthetic */ class AnonymousClass2 extends FunctionReferenceImpl implements Function0<Unit> {
         AnonymousClass2(Object obj) {
@@ -186,13 +177,11 @@ public final class BlindSpotStageView extends FrameLayout {
             return Unit.INSTANCE;
         }
 
-        /* JADX INFO: renamed from: invoke, reason: collision with other method in class */
         public final void m79invoke() {
             ((BlindSpotStageView) this.receiver).revealCameraFrame();
         }
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
     public static /* synthetic */ void setPipCalibrationInteraction$default(BlindSpotStageView blindSpotStageView, boolean z, Function2 function2, Function3 function3, int i, Object obj) {
         if ((i & 2) != 0) {
             function2 = null;
@@ -221,9 +210,6 @@ public final class BlindSpotStageView extends FrameLayout {
         }
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
-    /* JADX WARN: Code duplicated, block: B:62:0x019a  */
-    /* JADX WARN: Code duplicated, block: B:72:0x01c9  */
     @Override // android.view.View
     public boolean onTouchEvent(MotionEvent event) throws NoWhenBranchMatchedException {
         boolean z;
@@ -364,7 +350,6 @@ public final class BlindSpotStageView extends FrameLayout {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit setSurfaceCallbacks$lambda$1(BlindSpotStageView blindSpotStageView) {
         blindSpotStageView.fpSwitchToPlainTextureDegrade();
         return Unit.INSTANCE;
@@ -488,7 +473,6 @@ public final class BlindSpotStageView extends FrameLayout {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void copyHudPreview$lambda$5$lambda$4(Function1 function1, int i) {
         function1.invoke(Boolean.valueOf(i == 0));
     }
@@ -515,7 +499,6 @@ public final class BlindSpotStageView extends FrameLayout {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void renewCameraInput$lambda$7(BlindSpotStageView blindSpotStageView, SurfaceTexture surfaceTexture) {
         TextureView textureView = blindSpotStageView.fallbackTextureView;
         if (textureView != null && textureView.getSurfaceTexture() == surfaceTexture) {
@@ -614,7 +597,6 @@ public final class BlindSpotStageView extends FrameLayout {
         blindSpotStageView.fpCommitDegradeTransform(i, i2);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void fpCommitDegradeTransform(int i, int i2) {
         Paint paint;
         TextureView textureView = this.fallbackTextureView;

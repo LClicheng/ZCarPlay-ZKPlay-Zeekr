@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.iap2.catalog;
 
-/* JADX INFO: compiled from: Iap2Endpoint.kt */
 @kotlin.Metadata(d1 = {"\u00008\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010 \n\u0002\u0018\u0002\n\u0002\b\u0015\n\u0002\u0010\u000b\n\u0002\b\u0004\b\u0086\b\u0018\u00002\u00020\u0001BA\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\u0006\u0010\u0006\u001a\u00020\u0005\u0012\u0006\u0010\u0007\u001a\u00020\b\u0012\b\b\u0002\u0010\t\u001a\u00020\n\u0012\u000e\b\u0002\u0010\u000b\u001a\b\u0012\u0004\u0012\u00020\r0\f¢\u0006\u0004\b\u000e\u0010\u000fJ\t\u0010\u001b\u001a\u00020\u0003HÆ\u0003J\t\u0010\u001c\u001a\u00020\u0005HÆ\u0003J\t\u0010\u001d\u001a\u00020\u0005HÆ\u0003J\t\u0010\u001e\u001a\u00020\bHÆ\u0003J\t\u0010\u001f\u001a\u00020\nHÆ\u0003J\u000f\u0010 \u001a\b\u0012\u0004\u0012\u00020\r0\fHÆ\u0003JK\u0010!\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u00052\b\b\u0002\u0010\u0006\u001a\u00020\u00052\b\b\u0002\u0010\u0007\u001a\u00020\b2\b\b\u0002\u0010\t\u001a\u00020\n2\u000e\b\u0002\u0010\u000b\u001a\b\u0012\u0004\u0012\u00020\r0\fHÆ\u0001J\u0013\u0010\"\u001a\u00020#2\b\u0010$\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010%\u001a\u00020\u0003HÖ\u0001J\t\u0010&\u001a\u00020\u0005HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0010\u0010\u0011R\u0011\u0010\u0004\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\u0012\u0010\u0013R\u0011\u0010\u0006\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\u0014\u0010\u0013R\u0011\u0010\u0007\u001a\u00020\b¢\u0006\b\n\u0000\u001a\u0004\b\u0015\u0010\u0016R\u0011\u0010\t\u001a\u00020\n¢\u0006\b\n\u0000\u001a\u0004\b\u0017\u0010\u0018R\u0017\u0010\u000b\u001a\b\u0012\u0004\u0012\u00020\r0\f¢\u0006\b\n\u0000\u001a\u0004\b\u0019\u0010\u001a¨\u0006'"}, d2 = {"Lcom/shilapi/xcertplay/iap2/catalog/Iap2Endpoint;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "id", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "name", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "feature", "direction", "Lcom/shilapi/xcertplay/iap2/catalog/Iap2Direction;", "confidence", "Lcom/shilapi/xcertplay/iap2/catalog/Iap2Confidence;", "fields", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Lcom/shilapi/xcertplay/iap2/catalog/Iap2FieldSpec;", "<init>", "(ILjava/lang/String;Ljava/lang/String;Lcom/shilapi/xcertplay/iap2/catalog/Iap2Direction;Lcom/shilapi/xcertplay/iap2/catalog/Iap2Confidence;Ljava/util/List;)V", "getId", "()I", "getName", "()Ljava/lang/String;", "getFeature", "getDirection", "()Lcom/shilapi/xcertplay/iap2/catalog/Iap2Direction;", "getConfidence", "()Lcom/shilapi/xcertplay/iap2/catalog/Iap2Confidence;", "getFields", "()Ljava/util/List;", "component1", "component2", "component3", "component4", "component5", "component6", "copy", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", "hashCode", "toString", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final /* data */ class Iap2Endpoint {
     private final com.shilapi.xcertplay.iap2.catalog.Iap2Confidence confidence;
@@ -10,7 +9,6 @@ public final /* data */ class Iap2Endpoint {
     private final int id;
     private final java.lang.String name;
 
-    /* JADX WARN: Multi-variable type inference failed */
     public static /* synthetic */ com.shilapi.xcertplay.iap2.catalog.Iap2Endpoint copy$default(com.shilapi.xcertplay.iap2.catalog.Iap2Endpoint iap2Endpoint, int i, java.lang.String str, java.lang.String str2, com.shilapi.xcertplay.iap2.catalog.Iap2Direction iap2Direction, com.shilapi.xcertplay.iap2.catalog.Iap2Confidence iap2Confidence, java.util.List list, int i2, java.lang.Object obj) {
         if ((i2 & 1) != 0) {
             i = iap2Endpoint.id;
@@ -35,27 +33,22 @@ public final /* data */ class Iap2Endpoint {
         return iap2Endpoint.copy(i, str, str2, iap2Direction, iap2Confidence2, list2);
     }
 
-    /* JADX INFO: renamed from: component1, reason: from getter */
     public final int getId() {
         return this.id;
     }
 
-    /* JADX INFO: renamed from: component2, reason: from getter */
     public final java.lang.String getName() {
         return this.name;
     }
 
-    /* JADX INFO: renamed from: component3, reason: from getter */
     public final java.lang.String getFeature() {
         return this.feature;
     }
 
-    /* JADX INFO: renamed from: component4, reason: from getter */
     public final com.shilapi.xcertplay.iap2.catalog.Iap2Direction getDirection() {
         return this.direction;
     }
 
-    /* JADX INFO: renamed from: component5, reason: from getter */
     public final com.shilapi.xcertplay.iap2.catalog.Iap2Confidence getConfidence() {
         return this.confidence;
     }

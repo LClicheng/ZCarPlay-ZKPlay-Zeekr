@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay;
 
-/* JADX INFO: compiled from: AudioChannelPreview.kt */
 @kotlin.Metadata(d1 = {"\u0000N\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\b\n\u0002\u0010\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0002\b\u0005\n\u0002\u0010\u0012\n\u0002\b\u0002\b\u0000\u0018\u0000 \u001c2\u00020\u0001:\u0001\u001cB\u001b\u0012\u0012\u0010\u0002\u001a\u000e\u0012\u0004\u0012\u00020\u0004\u0012\u0004\u0012\u00020\u00050\u0003¢\u0006\u0004\b\u0006\u0010\u0007J\u0016\u0010\u0016\u001a\u00020\u00052\u0006\u0010\u0017\u001a\u00020\u00042\u0006\u0010\u0018\u001a\u00020\u0015J\b\u0010\u0019\u001a\u00020\u0005H\u0016J\b\u0010\u001a\u001a\u00020\u001bH\u0002R\u001a\u0010\u0002\u001a\u000e\u0012\u0004\u0012\u00020\u0004\u0012\u0004\u0012\u00020\u00050\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\tX\u0082\u0004¢\u0006\u0002\n\u0000R\u0016\u0010\n\u001a\n \f*\u0004\u0018\u00010\u000b0\u000bX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\r\u001a\u00020\u000eX\u0082\u0004¢\u0006\u0002\n\u0000R\u0016\u0010\u000f\u001a\n\u0012\u0006\u0012\u0004\u0018\u00010\u00110\u0010X\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\u0012\u001a\b\u0012\u0002\b\u0003\u0018\u00010\u0013X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0014\u001a\u00020\u0015X\u0082\u000e¢\u0006\u0002\n\u0000¨\u0006\u001d"}, d2 = {"Lcom/shilapi/xcertplay/AudioChannelPreview;", "Ljava/io/Closeable;", "onUnavailable", "Lkotlin/Function1;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Lkotlin/jvm/functions/Function1;)V", "mainHandler", "Landroid/os/Handler;", "worker", "Ljava/util/concurrent/ExecutorService;", "kotlin.jvm.PlatformType", "generation", "Ljava/util/concurrent/atomic/AtomicInteger;", "activeTrack", "Ljava/util/concurrent/atomic/AtomicReference;", "Landroid/media/AudioTrack;", "pending", "Ljava/util/concurrent/Future;", "closed", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "play", "channel", "navigation", "close", "tone", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Companion", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class AudioChannelPreview implements java.io.Closeable {
     private static final com.shilapi.xcertplay.AudioChannelPreview.Companion Companion = new com.shilapi.xcertplay.AudioChannelPreview.Companion(null);
@@ -15,7 +14,6 @@ public final class AudioChannelPreview implements java.io.Closeable {
     private java.util.concurrent.Future<?> pending;
     private final java.util.concurrent.ExecutorService worker;
 
-    /* JADX WARN: Multi-variable type inference failed */
     public AudioChannelPreview(kotlin.jvm.functions.Function1<? super java.lang.Integer, kotlin.Unit> function1) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(function1, "onUnavailable");
         this.onUnavailable = function1;
@@ -30,7 +28,6 @@ public final class AudioChannelPreview implements java.io.Closeable {
         this.activeTrack = new java.util.concurrent.atomic.AtomicReference<>();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final java.lang.Thread worker$lambda$1(java.lang.Runnable runnable) {
         java.lang.Thread thread = new java.lang.Thread(runnable, "diplay-channel-preview");
         thread.setDaemon(true);
@@ -73,9 +70,6 @@ public final class AudioChannelPreview implements java.io.Closeable {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX WARN: Code duplicated, block: B:103:0x01c7 A[EXC_TOP_SPLITTER, SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:121:? A[SYNTHETIC] */
     public static final void play$lambda$10(final com.shilapi.xcertplay.AudioChannelPreview audioChannelPreview, final int i, final int i2, boolean z) throws java.lang.Throwable {
         java.lang.Throwable th;
         android.media.AudioTrack audioTrack;
@@ -218,7 +212,6 @@ public final class AudioChannelPreview implements java.io.Closeable {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void play$lambda$10$lambda$7(com.shilapi.xcertplay.AudioChannelPreview audioChannelPreview, int i, int i2) {
         if (audioChannelPreview.closed || audioChannelPreview.generation.get() != i) {
             return;
@@ -264,7 +257,6 @@ public final class AudioChannelPreview implements java.io.Closeable {
         return bArr;
     }
 
-    /* JADX INFO: compiled from: AudioChannelPreview.kt */
     @kotlin.Metadata(d1 = {"\u0000\u001a\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\b\n\u0002\b\u0002\b\u0082\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0007X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\u0007X\u0082T¢\u0006\u0002\n\u0000¨\u0006\t"}, d2 = {"Lcom/shilapi/xcertplay/AudioChannelPreview$Companion;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "TAG", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "SAMPLE_RATE", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "TONE_MILLIS", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static final class Companion {
         public /* synthetic */ Companion(kotlin.jvm.internal.DefaultConstructorMarker defaultConstructorMarker) {

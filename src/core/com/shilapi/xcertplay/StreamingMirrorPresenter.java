@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay;
 
-/* JADX INFO: compiled from: StreamingMirrorPresenter.kt */
 @kotlin.Metadata(d1 = {"\u0000f\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\u0014\n\u0002\b\u0003\n\u0002\u0010 \n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u000b\n\u0002\b\u0006\n\u0002\u0010\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\t\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u0007\n\u0002\b\u000b\bÆ\u0002\u0018\u00002\u00020\u0001:\u00044567B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0006\u0010\u001a\u001a\u00020\u001bJ\u000e\u0010\u001c\u001a\u00020\u00142\u0006\u0010\u001d\u001a\u00020\u001eJ\u0014\u0010\u001f\u001a\b\u0012\u0004\u0012\u00020\n0\t2\u0006\u0010\u001d\u001a\u00020\u001eJ\u0014\u0010 \u001a\b\u0012\u0004\u0012\u00020\u00100\t2\u0006\u0010\u001d\u001a\u00020\u001eJ\u0018\u0010!\u001a\u00020\u001b2\u0006\u0010\"\u001a\u00020#2\b\b\u0002\u0010$\u001a\u00020%J.\u0010&\u001a\u00020'2\u0006\u0010\"\u001a\u00020#2\u0006\u0010(\u001a\u00020)2\u0006\u0010*\u001a\u00020+2\u0006\u0010,\u001a\u00020-2\u0006\u0010.\u001a\u00020\u0014J\u0016\u0010/\u001a\u00020\u001b2\u0006\u0010,\u001a\u00020-2\u0006\u0010.\u001a\u00020\u0014J\u0010\u00100\u001a\u00020\u001b2\b\b\u0002\u00101\u001a\u00020\u0014J\u000e\u00102\u001a\u00020\u001b2\u0006\u0010\"\u001a\u00020#J\u0006\u00103\u001a\u00020\u0014R\u0011\u0010\u0004\u001a\u00020\u00058F¢\u0006\u0006\u001a\u0004\b\u0006\u0010\u0007R\"\u0010\b\u001a\n\u0012\u0004\u0012\u00020\n\u0018\u00010\tX\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b\u000b\u0010\f\"\u0004\b\r\u0010\u000eR\"\u0010\u000f\u001a\n\u0012\u0004\u0012\u00020\u0010\u0018\u00010\tX\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b\u0011\u0010\f\"\u0004\b\u0012\u0010\u000eR\u001e\u0010\u0013\u001a\u0004\u0018\u00010\u0014X\u0086\u000e¢\u0006\u0010\n\u0002\u0010\u0019\u001a\u0004\b\u0015\u0010\u0016\"\u0004\b\u0017\u0010\u0018¨\u00068"}, d2 = {"Lcom/shilapi/xcertplay/StreamingMirrorPresenter;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "CROP_PRESETS", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "getCROP_PRESETS", "()[F", "testCamerasOverride", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Lcom/shilapi/xcertplay/StreamingMirrorPresenter$CameraOption;", "getTestCamerasOverride", "()Ljava/util/List;", "setTestCamerasOverride", "(Ljava/util/List;)V", "testDisplaysOverride", "Lcom/shilapi/xcertplay/StreamingMirrorPresenter$DisplayOption;", "getTestDisplaysOverride", "setTestDisplaysOverride", "testCameraPermissionOverride", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "getTestCameraPermissionOverride", "()Ljava/lang/Boolean;", "setTestCameraPermissionOverride", "(Ljava/lang/Boolean;)V", "Ljava/lang/Boolean;", "invalidateDeviceCache", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "hasCameraPermission", "context", "Landroid/content/Context;", "listCameras", "listSecondaryDisplays", "ensureStartedIfEnabled", "activity", "Landroid/app/Activity;", "delayMs", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "start", "Lcom/shilapi/xcertplay/StreamingMirrorPresenter$StartResult;", "cameraId", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.MapEmbedService.KEY_DISPLAY_ID, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "cropScale", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "horizontalFlip", "updateTransform", "stop", "stopService", "onActivityDestroyed", "isRunning", "CameraFacing", "CameraOption", "DisplayOption", "StartResult", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class StreamingMirrorPresenter {
     public static final com.shilapi.xcertplay.StreamingMirrorPresenter INSTANCE = new com.shilapi.xcertplay.StreamingMirrorPresenter();
@@ -8,7 +7,6 @@ public final class StreamingMirrorPresenter {
     private static volatile java.util.List<com.shilapi.xcertplay.StreamingMirrorPresenter.CameraOption> testCamerasOverride;
     private static volatile java.util.List<com.shilapi.xcertplay.StreamingMirrorPresenter.DisplayOption> testDisplaysOverride;
 
-    /* JADX INFO: compiled from: StreamingMirrorPresenter.kt */
     @kotlin.Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0010\u0010\n\u0002\b\u0007\b\u0086\u0081\u0002\u0018\u00002\b\u0012\u0004\u0012\u00020\u00000\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003j\u0002\b\u0004j\u0002\b\u0005j\u0002\b\u0006j\u0002\b\u0007¨\u0006\b"}, d2 = {"Lcom/shilapi/xcertplay/StreamingMirrorPresenter$CameraFacing;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Ljava/lang/String;I)V", "BACK", "FRONT", "EXTERNAL", "UNKNOWN", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public enum CameraFacing {
         BACK,
@@ -23,7 +21,6 @@ public final class StreamingMirrorPresenter {
         }
     }
 
-    /* JADX INFO: compiled from: StreamingMirrorPresenter.kt */
     @kotlin.Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
     public static final /* synthetic */ class WhenMappings {
         public static final /* synthetic */ int[] $EnumSwitchMapping$0;
@@ -53,7 +50,6 @@ public final class StreamingMirrorPresenter {
     private StreamingMirrorPresenter() {
     }
 
-    /* JADX INFO: compiled from: StreamingMirrorPresenter.kt */
     @kotlin.Metadata(d1 = {"\u0000(\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0018\u0002\n\u0002\b\n\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0010\b\n\u0002\b\u0002\b\u0086\b\u0018\u00002\u00020\u0001B\u0017\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005¢\u0006\u0004\b\u0006\u0010\u0007J\t\u0010\f\u001a\u00020\u0003HÆ\u0003J\t\u0010\r\u001a\u00020\u0005HÆ\u0003J\u001d\u0010\u000e\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u0005HÆ\u0001J\u0013\u0010\u000f\u001a\u00020\u00102\b\u0010\u0011\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010\u0012\u001a\u00020\u0013HÖ\u0001J\t\u0010\u0014\u001a\u00020\u0003HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\b\u0010\tR\u0011\u0010\u0004\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\n\u0010\u000b¨\u0006\u0015"}, d2 = {"Lcom/shilapi/xcertplay/StreamingMirrorPresenter$CameraOption;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "id", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "facing", "Lcom/shilapi/xcertplay/StreamingMirrorPresenter$CameraFacing;", "<init>", "(Ljava/lang/String;Lcom/shilapi/xcertplay/StreamingMirrorPresenter$CameraFacing;)V", "getId", "()Ljava/lang/String;", "getFacing", "()Lcom/shilapi/xcertplay/StreamingMirrorPresenter$CameraFacing;", "component1", "component2", "copy", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", "hashCode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "toString", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final /* data */ class CameraOption {
         private final com.shilapi.xcertplay.StreamingMirrorPresenter.CameraFacing facing;
@@ -69,12 +65,10 @@ public final class StreamingMirrorPresenter {
             return cameraOption.copy(str, cameraFacing);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final java.lang.String getId() {
             return this.id;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final com.shilapi.xcertplay.StreamingMirrorPresenter.CameraFacing getFacing() {
             return this.facing;
         }
@@ -120,7 +114,6 @@ public final class StreamingMirrorPresenter {
         }
     }
 
-    /* JADX INFO: compiled from: StreamingMirrorPresenter.kt */
     @kotlin.Metadata(d1 = {"\u0000 \n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0002\b\u0010\n\u0002\u0010\u000b\n\u0002\b\u0004\b\u0086\b\u0018\u00002\u00020\u0001B'\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\u0006\u0010\u0006\u001a\u00020\u0003\u0012\u0006\u0010\u0007\u001a\u00020\u0003¢\u0006\u0004\b\b\u0010\tJ\t\u0010\u0010\u001a\u00020\u0003HÆ\u0003J\t\u0010\u0011\u001a\u00020\u0005HÆ\u0003J\t\u0010\u0012\u001a\u00020\u0003HÆ\u0003J\t\u0010\u0013\u001a\u00020\u0003HÆ\u0003J1\u0010\u0014\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u00052\b\b\u0002\u0010\u0006\u001a\u00020\u00032\b\b\u0002\u0010\u0007\u001a\u00020\u0003HÆ\u0001J\u0013\u0010\u0015\u001a\u00020\u00162\b\u0010\u0017\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010\u0018\u001a\u00020\u0003HÖ\u0001J\t\u0010\u0019\u001a\u00020\u0005HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\n\u0010\u000bR\u0011\u0010\u0004\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\f\u0010\rR\u0011\u0010\u0006\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u000e\u0010\u000bR\u0011\u0010\u0007\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u000f\u0010\u000b¨\u0006\u001a"}, d2 = {"Lcom/shilapi/xcertplay/StreamingMirrorPresenter$DisplayOption;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.MapEmbedService.KEY_DISPLAY_ID, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "name", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.MapEmbedService.KEY_WIDTH, com.shilapi.xcertplay.MapEmbedService.KEY_HEIGHT, "<init>", "(ILjava/lang/String;II)V", "getDisplayId", "()I", "getName", "()Ljava/lang/String;", "getWidth", "getHeight", "component1", "component2", "component3", "component4", "copy", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", "hashCode", "toString", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final /* data */ class DisplayOption {
         private final int displayId;
@@ -144,22 +137,18 @@ public final class StreamingMirrorPresenter {
             return displayOption.copy(i, str, i2, i3);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final int getDisplayId() {
             return this.displayId;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final java.lang.String getName() {
             return this.name;
         }
 
-        /* JADX INFO: renamed from: component3, reason: from getter */
         public final int getWidth() {
             return this.width;
         }
 
-        /* JADX INFO: renamed from: component4, reason: from getter */
         public final int getHeight() {
             return this.height;
         }
@@ -213,7 +202,6 @@ public final class StreamingMirrorPresenter {
         }
     }
 
-    /* JADX INFO: compiled from: StreamingMirrorPresenter.kt */
     @kotlin.Metadata(d1 = {"\u0000 \n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\u000e\n\u0002\b\f\n\u0002\u0010\b\n\u0002\b\u0002\b\u0086\b\u0018\u00002\u00020\u0001B\u001b\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\n\b\u0002\u0010\u0004\u001a\u0004\u0018\u00010\u0005¢\u0006\u0004\b\u0006\u0010\u0007J\t\u0010\f\u001a\u00020\u0003HÆ\u0003J\u000b\u0010\r\u001a\u0004\u0018\u00010\u0005HÆ\u0003J\u001f\u0010\u000e\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\n\b\u0002\u0010\u0004\u001a\u0004\u0018\u00010\u0005HÆ\u0001J\u0013\u0010\u000f\u001a\u00020\u00032\b\u0010\u0010\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010\u0011\u001a\u00020\u0012HÖ\u0001J\t\u0010\u0013\u001a\u00020\u0005HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\b\u0010\tR\u0013\u0010\u0004\u001a\u0004\u0018\u00010\u0005¢\u0006\b\n\u0000\u001a\u0004\b\n\u0010\u000b¨\u0006\u0014"}, d2 = {"Lcom/shilapi/xcertplay/StreamingMirrorPresenter$StartResult;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "started", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "errorCode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(ZLjava/lang/String;)V", "getStarted", "()Z", "getErrorCode", "()Ljava/lang/String;", "component1", "component2", "copy", "equals", "other", "hashCode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "toString", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final /* data */ class StartResult {
         private final java.lang.String errorCode;
@@ -229,12 +217,10 @@ public final class StreamingMirrorPresenter {
             return startResult.copy(z, str);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final boolean getStarted() {
             return this.started;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final java.lang.String getErrorCode() {
             return this.errorCode;
         }
@@ -333,7 +319,6 @@ public final class StreamingMirrorPresenter {
         return false;
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     public final java.util.List<com.shilapi.xcertplay.StreamingMirrorPresenter.CameraOption> listCameras(android.content.Context context) throws kotlin.NoWhenBranchMatchedException {
         java.util.ArrayList arrayList;
         java.util.List listListCameras;

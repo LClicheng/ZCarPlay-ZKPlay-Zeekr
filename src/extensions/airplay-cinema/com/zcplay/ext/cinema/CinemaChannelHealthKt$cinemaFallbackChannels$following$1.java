@@ -9,7 +9,6 @@ import kotlin.coroutines.jvm.internal.RestrictedSuspendLambda;
 import kotlin.jvm.functions.Function2;
 import kotlin.sequences.SequenceScope;
 
-/* JADX INFO: compiled from: CinemaChannelHealth.kt */
 @Metadata(d1 = {"\u0000\u000e\n\u0000\n\u0002\u0010\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\u0010\u0000\u001a\u00020\u0001*\b\u0012\u0004\u0012\u00020\u00030\u0002H\n"}, d2 = {"<anonymous>", "", "Lkotlin/sequences/SequenceScope;", "Lcom/zcplay/ext/cinema/CinemaChannel;"}, k = 3, mv = {2, 2, 0}, xi = 48)
 @DebugMetadata(c = "com.zcplay.ext.cinema.CinemaChannelHealthKt$cinemaFallbackChannels$following$1", f = "CinemaChannelHealth.kt", i = {0, 0}, l = {162}, m = "invokeSuspend", n = {"$this$sequence", "i"}, s = {"L$0", "I$0"})
 final class CinemaChannelHealthKt$cinemaFallbackChannels$following$1 extends RestrictedSuspendLambda implements Function2<SequenceScope<? super CinemaChannel>, Continuation<? super Unit>, Object> {
@@ -20,7 +19,6 @@ final class CinemaChannelHealthKt$cinemaFallbackChannels$following$1 extends Res
     private /* synthetic */ Object L$0;
     int label;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
     CinemaChannelHealthKt$cinemaFallbackChannels$following$1(List<CinemaChannel> list, int i, Continuation<? super CinemaChannelHealthKt$cinemaFallbackChannels$following$1> continuation) {
         super(2, continuation);
         this.$visibleChannels = list;
@@ -37,15 +35,6 @@ final class CinemaChannelHealthKt$cinemaFallbackChannels$following$1 extends Res
         return create(sequenceScope, continuation).invokeSuspend(Unit.INSTANCE);
     }
 
-    /* JADX WARN: Code duplicated, block: B:10:0x002c  */
-    /* JADX WARN: Code duplicated, block: B:12:0x004b A[RETURN] */
-    /* JADX WARN: Unsupported multi-entry loop pattern (BACK_EDGE: B:11:0x0049 -> B:13:0x004c). Please report as a decompilation issue!!! */
-    /*  JADX ERROR: JadxOverflowException in pass: RegionMakerVisitor
-        jadx.core.utils.exceptions.JadxOverflowException: Regions stack size limit reached
-        	at jadx.core.utils.ErrorsCounter.addError(ErrorsCounter.java:59)
-        	at jadx.core.utils.ErrorsCounter.error(ErrorsCounter.java:31)
-        	at jadx.core.dex.attributes.nodes.NotificationAttrNode.addError(NotificationAttrNode.java:19)
-        */
     public final java.lang.Object invokeSuspend(java.lang.Object r8) {
         /*
             r7 = this;

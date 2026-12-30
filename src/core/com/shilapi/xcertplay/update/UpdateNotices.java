@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.update;
 
-/* JADX INFO: compiled from: UpdateNotices.kt */
 @kotlin.Metadata(d1 = {"\u0000\u0094\u0001\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0002\b\u0003\n\u0002\u0010\t\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010#\n\u0002\u0018\u0002\n\u0002\u0010\u0002\n\u0000\n\u0002\u0010 \n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0002\b\u000e\n\u0002\u0018\u0002\n\u0002\b\u0012\n\u0002\u0018\u0002\n\u0002\b\b\n\u0002\u0018\u0002\n\u0002\b\b\n\u0002\u0018\u0002\n\u0002\b\u0002\bÀ\u0002\u0018\u00002\u00020\u0001:\u0001bB\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0018\u0010(\u001a\n \u0014*\u0004\u0018\u00010)0)2\u0006\u0010*\u001a\u00020+H\u0002J\u0016\u0010,\u001a\u00020-2\u0006\u0010*\u001a\u00020+2\u0006\u0010.\u001a\u00020\u0005J\u001e\u0010/\u001a\u00020\u001b2\u0006\u0010*\u001a\u00020+2\u0006\u0010.\u001a\u00020\u00052\u0006\u0010\u001c\u001a\u00020-J\u0014\u00100\u001a\u00020\u001b2\f\u00101\u001a\b\u0012\u0004\u0012\u00020\u001b0\u001aJ\u0014\u00102\u001a\u00020\u001b2\f\u00101\u001a\b\u0012\u0004\u0012\u00020\u001b0\u001aJ\u001e\u00103\u001a\b\u0012\u0004\u0012\u00020\u001e0\u001d2\u0006\u0010*\u001a\u00020+2\b\b\u0002\u00104\u001a\u00020\tJ1\u00105\u001a\b\u0012\u0004\u0012\u00020\u001e0\u001d2\u0006\u00106\u001a\u00020)2\f\u00107\u001a\b\u0012\u0004\u0012\u00020\u001e0\u001d2\u0006\u00104\u001a\u00020\tH\u0000¢\u0006\u0002\b8J.\u00109\u001a\u00020\u001b2\u0006\u0010*\u001a\u00020+2\f\u0010:\u001a\b\u0012\u0004\u0012\u00020\u001e0\u001d2\u0006\u0010;\u001a\u00020<2\b\b\u0002\u00104\u001a\u00020\tJ\u001b\u0010=\u001a\u00020\u001b2\f\u00107\u001a\b\u0012\u0004\u0012\u00020\"0\u001dH\u0000¢\u0006\u0002\b>J\u001e\u0010?\u001a\b\u0012\u0004\u0012\u00020\"0\u001d2\u0006\u0010*\u001a\u00020+2\b\b\u0002\u00104\u001a\u00020\tJ1\u0010@\u001a\b\u0012\u0004\u0012\u00020\"0\u001d2\u0006\u00106\u001a\u00020)2\f\u00107\u001a\b\u0012\u0004\u0012\u00020\"0\u001d2\u0006\u00104\u001a\u00020\tH\u0000¢\u0006\u0002\bAJ$\u0010B\u001a\u00020\u001b2\u0006\u0010*\u001a\u00020+2\f\u0010:\u001a\b\u0012\u0004\u0012\u00020\"0\u001d2\u0006\u0010;\u001a\u00020<J\u001c\u0010C\u001a\u00020\u001b2\u0006\u0010*\u001a\u00020+2\f\u00107\u001a\b\u0012\u0004\u0012\u00020\"0\u001dJ\u0018\u0010D\u001a\u00020-2\u0006\u0010*\u001a\u00020+2\b\b\u0002\u00104\u001a\u00020\tJ\u0016\u0010E\u001a\u00020\u001b2\f\u0010F\u001a\b\u0012\u0004\u0012\u00020\u001b0\u001aH\u0002J\u000e\u0010G\u001a\u00020\u001b2\u0006\u0010H\u001a\u00020+J\u0010\u0010I\u001a\u00020\u00052\u0006\u0010*\u001a\u00020+H\u0002J\u001a\u0010J\u001a\u00020\u00052\u0006\u0010*\u001a\u00020+2\b\b\u0002\u0010K\u001a\u00020\u0005H\u0002J\b\u0010L\u001a\u00020\u0005H\u0002J\u0010\u0010M\u001a\u00020\u001b2\u0006\u0010*\u001a\u00020+H\u0002J\u0016\u0010P\u001a\u00020-2\u0006\u0010Q\u001a\u00020\u00052\u0006\u0010R\u001a\u00020\u0005J$\u0010S\u001a\u00020\u001b2\u0006\u0010H\u001a\u00020+2\f\u00107\u001a\b\u0012\u0004\u0012\u00020'0\u001d2\u0006\u0010T\u001a\u00020\u0005J\u0016\u0010U\u001a\n\u0012\u0004\u0012\u00020'\u0018\u00010\u001d2\u0006\u0010*\u001a\u00020+J\u001e\u0010V\u001a\u00020\u001b2\u0006\u0010H\u001a\u00020+2\u0006\u0010W\u001a\u00020X2\u0006\u0010T\u001a\u00020\u0005J\u0006\u0010Y\u001a\u00020-J\u000e\u0010]\u001a\u00020\u001b2\u0006\u0010H\u001a\u00020+J\u0006\u0010^\u001a\u00020-J\u001e\u0010_\u001a\u00020\u001b2\u0006\u0010*\u001a\u00020+2\u0006\u0010`\u001a\u00020a2\u0006\u0010R\u001a\u00020\u0005R\u000e\u0010\u0004\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0007\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\tX\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\n\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u000b\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u001b\u0010\f\u001a\u00020\r8BX\u0082\u0084\u0002¢\u0006\f\n\u0004\b\u0010\u0010\u0011\u001a\u0004\b\u000e\u0010\u000fR\u0016\u0010\u0012\u001a\n \u0014*\u0004\u0018\u00010\u00130\u0013X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0015\u001a\u00020\u0016X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0017\u001a\u00020\u0016X\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010\u0018\u001a\u000e\u0012\n\u0012\b\u0012\u0004\u0012\u00020\u001b0\u001a0\u0019X\u0082\u0004¢\u0006\u0002\n\u0000R*\u0010\u001f\u001a\b\u0012\u0004\u0012\u00020\u001e0\u001d2\f\u0010\u001c\u001a\b\u0012\u0004\u0012\u00020\u001e0\u001d@BX\u0086\u000e¢\u0006\b\n\u0000\u001a\u0004\b \u0010!R*\u0010#\u001a\b\u0012\u0004\u0012\u00020\"0\u001d2\f\u0010\u001c\u001a\b\u0012\u0004\u0012\u00020\"0\u001d@BX\u0086\u000e¢\u0006\b\n\u0000\u001a\u0004\b$\u0010!R\"\u0010%\u001a\u0016\u0012\u0004\u0012\u00020\u0005\u0012\n\u0012\b\u0012\u0004\u0012\u00020'0\u001d\u0018\u00010&X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010N\u001a\u00020OX\u0082\u0004¢\u0006\u0002\n\u0000R\u001e\u0010Z\u001a\u00020-2\u0006\u0010\u001c\u001a\u00020-@BX\u0086\u000e¢\u0006\b\n\u0000\u001a\u0004\b[\u0010\\¨\u0006c"}, d2 = {"Lcom/shilapi/xcertplay/update/UpdateNotices;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "POPUPS", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "EXTENSIONS", "TRIALS", "DAY", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "KEY_SEEN_TRIAL_BANNERS", "KEY_VISITED_TRIALS", "main", "Landroid/os/Handler;", "getMain", "()Landroid/os/Handler;", "main$delegate", "Lkotlin/Lazy;", "io", "Ljava/util/concurrent/ExecutorService;", "kotlin.jvm.PlatformType", "checking", "Ljava/util/concurrent/atomic/AtomicBoolean;", "refreshPending", "listeners", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Lkotlin/Function0;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "value", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Lcom/shilapi/xcertplay/update/UpdateNotice;", "rows", "getRows", "()Ljava/util/List;", "Lcom/shilapi/xcertplay/update/TrialOfferNotice;", "trialOffers", "getTrialOffers", "catalog", "Lkotlin/Pair;", "Lcom/shilapi/xcertplay/media/ExtensionStoreClient$StoreExtension;", "prefs", "Landroid/content/SharedPreferences;", "c", "Landroid/content/Context;", "enabled", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "key", "enable", "listen", "listener", "remove", "due", "now", "eligible", "p", "items", "eligible$common", "record", "shown", "response", "Lcom/shilapi/xcertplay/update/UpdateNotices$Response;", "setTrialOffersForTest", "setTrialOffersForTest$common", "dueTrialOffers", "eligibleTrialOffers", "eligibleTrialOffers$common", "recordTrialBanner", "markTrialsVisited", "hasUnseenTrialOffers", "enqueue", "block", "refresh", "context", "version", "scope", "current", "inventory", "publish", "shortVersion", "Lkotlin/text/Regex;", "newer", "remote", "installed", "storeCatalog", "source", "cachedCatalog", "storeCore", "result", "Lcom/zcplay/shell/runtime/CoreRemoteUpdater$CheckResult;", "busy", "needsRetry", "getNeedsRetry", "()Z", "checkWhenReady", "fetching", "checkApp", "net", "Landroid/net/Network;", "Response", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class UpdateNotices {
     public static final long DAY = 86400000;
@@ -12,7 +11,6 @@ public final class UpdateNotices {
     private static volatile kotlin.Pair<java.lang.String, ? extends java.util.List<com.shilapi.xcertplay.media.ExtensionStoreClient.StoreExtension>> catalog;
     public static final com.shilapi.xcertplay.update.UpdateNotices INSTANCE = new com.shilapi.xcertplay.update.UpdateNotices();
 
-    /* JADX INFO: renamed from: main$delegate, reason: from kotlin metadata */
     private static final kotlin.Lazy main = kotlin.LazyKt.lazy(new kotlin.jvm.functions.Function0() { // from class: com.shilapi.xcertplay.update.UpdateNotices$$ExternalSyntheticLambda9
         public final java.lang.Object invoke() {
             return com.shilapi.xcertplay.update.UpdateNotices.main_delegate$lambda$0();
@@ -32,7 +30,6 @@ public final class UpdateNotices {
     private static final kotlin.text.Regex shortVersion = new kotlin.text.Regex("[0-9]+(\\.[0-9]+)?");
     private static volatile boolean needsRetry = true;
 
-    /* JADX INFO: compiled from: UpdateNotices.kt */
     @kotlin.Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0010\u0010\n\u0002\b\u0006\b\u0086\u0081\u0002\u0018\u00002\b\u0012\u0004\u0012\u00020\u00000\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003j\u0002\b\u0004j\u0002\b\u0005j\u0002\b\u0006¨\u0006\u0007"}, d2 = {"Lcom/shilapi/xcertplay/update/UpdateNotices$Response;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Ljava/lang/String;I)V", "SHOWN", "LATER", "REVIEWED", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public enum Response {
         SHOWN,
@@ -46,7 +43,6 @@ public final class UpdateNotices {
         }
     }
 
-    /* JADX INFO: compiled from: UpdateNotices.kt */
     @kotlin.Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
     public static final /* synthetic */ class WhenMappings {
         public static final /* synthetic */ int[] $EnumSwitchMapping$0;
@@ -82,12 +78,10 @@ public final class UpdateNotices {
         return (android.os.Handler) main.getValue();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final android.os.Handler main_delegate$lambda$0() {
         return new android.os.Handler(android.os.Looper.getMainLooper());
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final java.lang.Thread io$lambda$2(java.lang.Runnable runnable) {
         java.lang.Thread thread = new java.lang.Thread(runnable, "ZCarPlay-UpdateCache");
         thread.setDaemon(true);
@@ -169,7 +163,6 @@ public final class UpdateNotices {
         return arrayList;
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     public static /* synthetic */ void record$default(com.shilapi.xcertplay.update.UpdateNotices updateNotices, android.content.Context context, java.util.List list, com.shilapi.xcertplay.update.UpdateNotices.Response response, long j, int i, java.lang.Object obj) throws kotlin.NoWhenBranchMatchedException {
         if ((i & 8) != 0) {
             j = java.lang.System.currentTimeMillis();
@@ -177,9 +170,6 @@ public final class UpdateNotices {
         updateNotices.record(context, list, response, j);
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
-    /* JADX WARN: Code duplicated, block: B:17:0x004e A[LOOP:0: B:15:0x0048->B:17:0x004e, LOOP_END] */
-    /* JADX WARN: Instruction removed from duplicated block: B:17:0x004e, please report this as an issue */
     public final void record(android.content.Context c, java.util.List<com.shilapi.xcertplay.update.UpdateNotice> shown, com.shilapi.xcertplay.update.UpdateNotices.Response response, long now) throws kotlin.NoWhenBranchMatchedException {
         long j;
         long j2;
@@ -350,7 +340,6 @@ public final class UpdateNotices {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void recordTrialBanner$lambda$15() {
         java.util.Iterator it = kotlin.collections.CollectionsKt.toList(listeners).iterator();
         while (it.hasNext()) {
@@ -403,7 +392,6 @@ public final class UpdateNotices {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void markTrialsVisited$lambda$21() {
         java.util.Iterator it = kotlin.collections.CollectionsKt.toList(listeners).iterator();
         while (it.hasNext()) {
@@ -450,7 +438,6 @@ public final class UpdateNotices {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void enqueue$lambda$23(kotlin.jvm.functions.Function0 function0) {
         try {
             function0.invoke();
@@ -459,7 +446,6 @@ public final class UpdateNotices {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit refresh$lambda$24(android.content.Context context) throws org.json.JSONException {
         refreshPending.set(false);
         com.shilapi.xcertplay.update.UpdateNotices updateNotices = INSTANCE;
@@ -504,46 +490,11 @@ public final class UpdateNotices {
         return (java.lang.String) obj;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final java.lang.CharSequence inventory$lambda$26$lambda$25(com.zcplay.shell.api.ModuleSlotStatus moduleSlotStatus) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(moduleSlotStatus, com.shilapi.xcertplay.AppLocale.ITALIAN);
         return moduleSlotStatus.getModuleId() + ":" + moduleSlotStatus.getActiveVersionCode() + ":" + moduleSlotStatus.getActiveSlotKey();
     }
 
-    /* JADX WARN: Code duplicated, block: B:101:0x028b  */
-    /* JADX WARN: Code duplicated, block: B:162:0x01af A[EXC_TOP_SPLITTER, SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:172:0x0258 A[SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:32:0x0108  */
-    /* JADX WARN: Code duplicated, block: B:56:0x01ac A[PHI: r0
-      0x01ac: PHI (r0v99 java.lang.String) = (r0v86 java.lang.String), (r0v102 java.lang.String) binds: [B:72:0x01e6, B:54:0x01a9] A[DONT_GENERATE, DONT_INLINE]] */
-    /* JADX WARN: Code duplicated, block: B:59:0x01c3  */
-    /* JADX WARN: Code duplicated, block: B:60:0x01c4  */
-    /* JADX WARN: Code duplicated, block: B:62:0x01c7 A[Catch: all -> 0x01d2, TryCatch #0 {all -> 0x01d2, blocks: (B:57:0x01af, B:62:0x01c7, B:64:0x01cd), top: B:162:0x01af }] */
-    /* JADX WARN: Code duplicated, block: B:63:0x01cc  */
-    /* JADX WARN: Code duplicated, block: B:70:0x01e3  */
-    /* JADX WARN: Code duplicated, block: B:73:0x01e8  */
-    /* JADX WARN: Code duplicated, block: B:76:0x01f3  */
-    /* JADX WARN: Code duplicated, block: B:78:0x01fc  */
-    /* JADX WARN: Code duplicated, block: B:80:0x020a  */
-    /* JADX WARN: Code duplicated, block: B:82:0x0215  */
-    /* JADX WARN: Code duplicated, block: B:84:0x021d  */
-    /* JADX WARN: Code duplicated, block: B:89:0x0231  */
-    /* JADX WARN: Instruction removed from duplicated block: B:89:0x0231, please report this as an issue */
-    /* JADX WARN: Multi-variable type inference failed */
-    /* JADX WARN: Type inference failed for: r15v2, types: [org.json.JSONArray] */
-    /* JADX WARN: Type inference failed for: r15v3 */
-    /* JADX WARN: Type inference failed for: r15v6 */
-    /* JADX WARN: Type inference failed for: r18v1 */
-    /* JADX WARN: Type inference failed for: r19v2 */
-    /* JADX WARN: Type inference failed for: r19v4 */
-    /* JADX WARN: Type inference failed for: r19v5 */
-    /* JADX WARN: Type inference failed for: r5v12 */
-    /* JADX WARN: Type inference failed for: r5v6, types: [org.json.JSONArray] */
-    /* JADX WARN: Type inference failed for: r5v7 */
-    /* JADX WARN: Type inference failed for: r5v8, types: [int] */
-    /* JADX WARN: Type inference failed for: r7v1 */
-    /* JADX WARN: Type inference failed for: r7v15 */
-    /* JADX WARN: Type inference failed for: r7v2, types: [int] */
     private final void publish(android.content.Context c) throws org.json.JSONException {
         boolean z;
         java.lang.Object obj;
@@ -870,7 +821,6 @@ public final class UpdateNotices {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void publish$lambda$43(java.util.List list, java.util.List list2) {
         if (kotlin.jvm.internal.Intrinsics.areEqual(list, rows) && kotlin.jvm.internal.Intrinsics.areEqual(list2, trialOffers)) {
             return;
@@ -923,7 +873,6 @@ public final class UpdateNotices {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit storeCatalog$lambda$45(android.content.Context context, java.lang.String str, java.util.List list) throws org.json.JSONException {
         com.shilapi.xcertplay.media.ExtensionStoreClient extensionStoreClient = com.shilapi.xcertplay.media.ExtensionStoreClient.INSTANCE;
         kotlin.jvm.internal.Intrinsics.checkNotNull(context);
@@ -952,7 +901,6 @@ public final class UpdateNotices {
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX WARN: Code duplicated, block: B:11:0x0039  */
     public final java.util.List<com.shilapi.xcertplay.media.ExtensionStoreClient.StoreExtension> fpOpCachedCatalog(android.content.Context context) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(context, "c");
         kotlin.Pair<java.lang.String, ? extends java.util.List<com.shilapi.xcertplay.media.ExtensionStoreClient.StoreExtension>> pair = catalog;
@@ -987,7 +935,6 @@ public final class UpdateNotices {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit storeCore$lambda$48(java.lang.String str, android.content.Context context, com.zcplay.shell.runtime.CoreRemoteUpdater.CheckResult checkResult) throws org.json.JSONException {
         org.json.JSONObject jSONObjectPut;
         com.shilapi.xcertplay.media.ExtensionStoreClient extensionStoreClient = com.shilapi.xcertplay.media.ExtensionStoreClient.INSTANCE;
@@ -1017,27 +964,6 @@ public final class UpdateNotices {
         return needsRetry;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX WARN: Code duplicated, block: B:100:0x01b0 A[Catch: all -> 0x01c2, Exception -> 0x01c4, TryCatch #4 {Exception -> 0x01c4, blocks: (B:3:0x0006, B:5:0x0038, B:11:0x004c, B:14:0x0054, B:29:0x0087, B:34:0x0094, B:40:0x00b5, B:45:0x00c7, B:48:0x00d2, B:51:0x00d9, B:53:0x00f2, B:59:0x0115, B:64:0x0121, B:66:0x0129, B:75:0x0155, B:74:0x014b, B:79:0x015e, B:81:0x0166, B:83:0x016e, B:85:0x0174, B:95:0x01a5, B:94:0x019b, B:98:0x01ac, B:100:0x01b0, B:104:0x01b9, B:58:0x010b, B:18:0x005e, B:20:0x006c), top: B:115:0x0006, outer: #0 }] */
-    /* JADX WARN: Code duplicated, block: B:10:0x004a  */
-    /* JADX WARN: Code duplicated, block: B:27:0x0083 A[ADDED_TO_REGION] */
-    /* JADX WARN: Code duplicated, block: B:34:0x0094 A[Catch: all -> 0x01c2, Exception -> 0x01c4, TRY_ENTER, TRY_LEAVE, TryCatch #4 {Exception -> 0x01c4, blocks: (B:3:0x0006, B:5:0x0038, B:11:0x004c, B:14:0x0054, B:29:0x0087, B:34:0x0094, B:40:0x00b5, B:45:0x00c7, B:48:0x00d2, B:51:0x00d9, B:53:0x00f2, B:59:0x0115, B:64:0x0121, B:66:0x0129, B:75:0x0155, B:74:0x014b, B:79:0x015e, B:81:0x0166, B:83:0x016e, B:85:0x0174, B:95:0x01a5, B:94:0x019b, B:98:0x01ac, B:100:0x01b0, B:104:0x01b9, B:58:0x010b, B:18:0x005e, B:20:0x006c), top: B:115:0x0006, outer: #0 }] */
-    /* JADX WARN: Code duplicated, block: B:37:0x00aa  */
-    /* JADX WARN: Code duplicated, block: B:42:0x00bf  */
-    /* JADX WARN: Code duplicated, block: B:44:0x00c6  */
-    /* JADX WARN: Code duplicated, block: B:48:0x00d2 A[Catch: all -> 0x01c2, Exception -> 0x01c4, TRY_ENTER, TryCatch #4 {Exception -> 0x01c4, blocks: (B:3:0x0006, B:5:0x0038, B:11:0x004c, B:14:0x0054, B:29:0x0087, B:34:0x0094, B:40:0x00b5, B:45:0x00c7, B:48:0x00d2, B:51:0x00d9, B:53:0x00f2, B:59:0x0115, B:64:0x0121, B:66:0x0129, B:75:0x0155, B:74:0x014b, B:79:0x015e, B:81:0x0166, B:83:0x016e, B:85:0x0174, B:95:0x01a5, B:94:0x019b, B:98:0x01ac, B:100:0x01b0, B:104:0x01b9, B:58:0x010b, B:18:0x005e, B:20:0x006c), top: B:115:0x0006, outer: #0 }] */
-    /* JADX WARN: Code duplicated, block: B:53:0x00f2 A[Catch: all -> 0x01c2, Exception -> 0x01c4, TRY_LEAVE, TryCatch #4 {Exception -> 0x01c4, blocks: (B:3:0x0006, B:5:0x0038, B:11:0x004c, B:14:0x0054, B:29:0x0087, B:34:0x0094, B:40:0x00b5, B:45:0x00c7, B:48:0x00d2, B:51:0x00d9, B:53:0x00f2, B:59:0x0115, B:64:0x0121, B:66:0x0129, B:75:0x0155, B:74:0x014b, B:79:0x015e, B:81:0x0166, B:83:0x016e, B:85:0x0174, B:95:0x01a5, B:94:0x019b, B:98:0x01ac, B:100:0x01b0, B:104:0x01b9, B:58:0x010b, B:18:0x005e, B:20:0x006c), top: B:115:0x0006, outer: #0 }] */
-    /* JADX WARN: Code duplicated, block: B:62:0x011d  */
-    /* JADX WARN: Code duplicated, block: B:64:0x0121 A[Catch: all -> 0x01c2, Exception -> 0x01c4, TryCatch #4 {Exception -> 0x01c4, blocks: (B:3:0x0006, B:5:0x0038, B:11:0x004c, B:14:0x0054, B:29:0x0087, B:34:0x0094, B:40:0x00b5, B:45:0x00c7, B:48:0x00d2, B:51:0x00d9, B:53:0x00f2, B:59:0x0115, B:64:0x0121, B:66:0x0129, B:75:0x0155, B:74:0x014b, B:79:0x015e, B:81:0x0166, B:83:0x016e, B:85:0x0174, B:95:0x01a5, B:94:0x019b, B:98:0x01ac, B:100:0x01b0, B:104:0x01b9, B:58:0x010b, B:18:0x005e, B:20:0x006c), top: B:115:0x0006, outer: #0 }] */
-    /* JADX WARN: Code duplicated, block: B:66:0x0129 A[Catch: all -> 0x01c2, Exception -> 0x01c4, TRY_LEAVE, TryCatch #4 {Exception -> 0x01c4, blocks: (B:3:0x0006, B:5:0x0038, B:11:0x004c, B:14:0x0054, B:29:0x0087, B:34:0x0094, B:40:0x00b5, B:45:0x00c7, B:48:0x00d2, B:51:0x00d9, B:53:0x00f2, B:59:0x0115, B:64:0x0121, B:66:0x0129, B:75:0x0155, B:74:0x014b, B:79:0x015e, B:81:0x0166, B:83:0x016e, B:85:0x0174, B:95:0x01a5, B:94:0x019b, B:98:0x01ac, B:100:0x01b0, B:104:0x01b9, B:58:0x010b, B:18:0x005e, B:20:0x006c), top: B:115:0x0006, outer: #0 }] */
-    /* JADX WARN: Code duplicated, block: B:70:0x013f  */
-    /* JADX WARN: Code duplicated, block: B:77:0x015b  */
-    /* JADX WARN: Code duplicated, block: B:79:0x015e A[Catch: all -> 0x01c2, Exception -> 0x01c4, TryCatch #4 {Exception -> 0x01c4, blocks: (B:3:0x0006, B:5:0x0038, B:11:0x004c, B:14:0x0054, B:29:0x0087, B:34:0x0094, B:40:0x00b5, B:45:0x00c7, B:48:0x00d2, B:51:0x00d9, B:53:0x00f2, B:59:0x0115, B:64:0x0121, B:66:0x0129, B:75:0x0155, B:74:0x014b, B:79:0x015e, B:81:0x0166, B:83:0x016e, B:85:0x0174, B:95:0x01a5, B:94:0x019b, B:98:0x01ac, B:100:0x01b0, B:104:0x01b9, B:58:0x010b, B:18:0x005e, B:20:0x006c), top: B:115:0x0006, outer: #0 }] */
-    /* JADX WARN: Code duplicated, block: B:81:0x0166 A[Catch: all -> 0x01c2, Exception -> 0x01c4, TryCatch #4 {Exception -> 0x01c4, blocks: (B:3:0x0006, B:5:0x0038, B:11:0x004c, B:14:0x0054, B:29:0x0087, B:34:0x0094, B:40:0x00b5, B:45:0x00c7, B:48:0x00d2, B:51:0x00d9, B:53:0x00f2, B:59:0x0115, B:64:0x0121, B:66:0x0129, B:75:0x0155, B:74:0x014b, B:79:0x015e, B:81:0x0166, B:83:0x016e, B:85:0x0174, B:95:0x01a5, B:94:0x019b, B:98:0x01ac, B:100:0x01b0, B:104:0x01b9, B:58:0x010b, B:18:0x005e, B:20:0x006c), top: B:115:0x0006, outer: #0 }] */
-    /* JADX WARN: Code duplicated, block: B:89:0x0186 A[Catch: all -> 0x019a, TryCatch #1 {all -> 0x019a, blocks: (B:87:0x017a, B:89:0x0186, B:91:0x0193), top: B:116:0x017a }] */
-    /* JADX WARN: Code duplicated, block: B:90:0x0192  */
-    /* JADX WARN: Code duplicated, block: B:97:0x01ab  */
-    /* JADX WARN: Instruction removed from duplicated block: B:34:0x0094, please report this as an issue */
     public static final void checkWhenReady$lambda$55(android.content.Context context) {
         com.shilapi.xcertplay.update.UpdateNotices updateNotices;
         boolean z;

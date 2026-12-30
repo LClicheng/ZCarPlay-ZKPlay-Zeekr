@@ -1,10 +1,8 @@
 package com.shilapi.xcertplay.network;
 
-/* JADX INFO: compiled from: CarPlayVpnService.kt */
 @kotlin.Metadata(d1 = {"\u0000¤\u0001\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010#\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010 \n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0002\n\u0002\b\u0003\n\u0002\u0010\u000b\n\u0002\b\u000e\n\u0002\u0010\u0003\n\u0002\b\u0006\u0018\u0000 J2\u00020\u0001:\u0004GHIJB\u0007¢\u0006\u0004\b\u0002\u0010\u0003J\u0012\u0010\u001a\u001a\u00020\u001b2\b\u0010\u001c\u001a\u0004\u0018\u00010\u001dH\u0016J\\\u0010\u001e\u001a\u00020\u001f2\u0006\u0010 \u001a\u00020!2\u0006\u0010\"\u001a\u00020#2\u0006\u0010$\u001a\u00020%2\u0006\u0010&\u001a\u00020'2\b\u0010(\u001a\u0004\u0018\u00010)2\u0006\u0010*\u001a\u00020+2\u0006\u0010,\u001a\u00020-2\u000e\b\u0002\u0010.\u001a\b\u0012\u0004\u0012\u00020!0\u00122\n\b\u0002\u0010/\u001a\u0004\u0018\u000100J\u0006\u00101\u001a\u000202J\u000e\u00103\u001a\u0002022\u0006\u00104\u001a\u000200J\u0006\u00105\u001a\u000206J\r\u00107\u001a\u0004\u0018\u00010\u0014¢\u0006\u0002\u00108J\b\u00109\u001a\u000202H\u0016J\u0018\u0010:\u001a\u0002022\u0006\u0010;\u001a\u00020\u00142\u0006\u0010<\u001a\u00020\u000eH\u0002J\u0018\u0010=\u001a\u0002022\u0006\u0010;\u001a\u00020\u00142\u0006\u0010>\u001a\u00020\u0010H\u0002J\u0010\u0010?\u001a\u0002022\u0006\u0010@\u001a\u00020\fH\u0002J\u0012\u0010A\u001a\u0002022\b\u0010@\u001a\u0004\u0018\u00010\fH\u0002J\b\u0010B\u001a\u000202H\u0002J \u0010C\u001a\u0002022\u0006\u0010;\u001a\u00020\u00142\u0006\u0010*\u001a\u00020+2\u0006\u0010D\u001a\u00020EH\u0002J\b\u0010F\u001a\u000202H\u0002R\u0012\u0010\u0004\u001a\u00060\u0005R\u00020\u0000X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0007X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\tX\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\n\u001a\b\u0012\u0004\u0012\u00020\f0\u000bX\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\r\u001a\u0004\u0018\u00010\u000eX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u000f\u001a\u0004\u0018\u00010\u0010X\u0082\u000e¢\u0006\u0002\n\u0000R\u0014\u0010\u0011\u001a\b\u0012\u0004\u0012\u00020\u00100\u0012X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0013\u001a\u00020\u0014X\u0082\u000e¢\u0006\u0002\n\u0000R\"\u0010\u0017\u001a\u0004\u0018\u00010\u00162\b\u0010\u0015\u001a\u0004\u0018\u00010\u0016@BX\u0086\u000e¢\u0006\b\n\u0000\u001a\u0004\b\u0018\u0010\u0019¨\u0006K"}, d2 = {"Lcom/shilapi/xcertplay/network/CarPlayVpnService;", "Landroid/app/Service;", "<init>", "()V", "binder", "Lcom/shilapi/xcertplay/network/CarPlayVpnService$LocalBinder;", "active", "Ljava/util/concurrent/atomic/AtomicBoolean;", "sessionsLock", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "sessions", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Lcom/shilapi/xcertplay/airplay/AirPlaySession;", "attachment", "Lcom/shilapi/xcertplay/network/CarPlayVpnService$AirPlayAttachment;", "serverSocket", "Ljava/net/ServerSocket;", "additionalServers", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "attachGeneration", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "value", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "lastAttachFailure", "getLastAttachFailure", "()Ljava/lang/String;", "onBind", "Landroid/os/IBinder;", "intent", "Landroid/content/Intent;", "attachWireless", "Lcom/shilapi/xcertplay/network/CarPlayVpnService$AttachResult;", "bindAddress", "Ljava/net/InetAddress;", "config", "Lcom/shilapi/xcertplay/airplay/AirPlayConfig;", "identity", "Lcom/shilapi/xcertplay/airplay/AirPlayIdentity;", "pairings", "Lcom/shilapi/xcertplay/airplay/PairingStore;", "mfi", "Lcom/shilapi/xcertplay/mfi/MfiAuthenticator;", "listener", "Lcom/shilapi/xcertplay/airplay/AirPlaySessionListener;", "media", "Lcom/shilapi/xcertplay/airplay/AirPlayMediaHandler;", "additionalBindAddresses", "listenerIdentity", "Lcom/shilapi/xcertplay/airplay/AirPlayListenerIdentity;", "detach", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "detachWireless", "owner", "isAttached", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "boundPort", "()Ljava/lang/Integer;", "onDestroy", "startAirPlayServer", "generation", "replacement", "acceptLoop", "server", "addSession", "session", "removeSession", "closeSessionsLocked", "onTransportError", com.shilapi.xcertplay.MapEmbedService.KEY_ERROR, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "releaseLocked", "LocalBinder", "AttachResult", "AirPlayAttachment", "Companion", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class CarPlayVpnService extends android.app.Service {
 
-    /* JADX INFO: renamed from: Companion, reason: from kotlin metadata */
     public static final com.shilapi.xcertplay.network.CarPlayVpnService.Companion INSTANCE = new com.shilapi.xcertplay.network.CarPlayVpnService.Companion(null);
     private static final java.lang.String TAG = "xcertplay-usb";
     private int attachGeneration;
@@ -17,26 +15,22 @@ public final class CarPlayVpnService extends android.app.Service {
     private final java.util.Set<com.shilapi.xcertplay.airplay.AirPlaySession> sessions = new java.util.LinkedHashSet();
     private java.util.List<? extends java.net.ServerSocket> additionalServers = kotlin.collections.CollectionsKt.emptyList();
 
-    /* JADX INFO: compiled from: CarPlayVpnService.kt */
     @kotlin.Metadata(d1 = {"\u0000\u0014\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0003\b\u0086\u0004\u0018\u00002\u00020\u0001B\u0007¢\u0006\u0004\b\u0002\u0010\u0003R\u0011\u0010\u0004\u001a\u00020\u00058F¢\u0006\u0006\u001a\u0004\b\u0006\u0010\u0007¨\u0006\b"}, d2 = {"Lcom/shilapi/xcertplay/network/CarPlayVpnService$LocalBinder;", "Landroid/os/Binder;", "<init>", "(Lcom/shilapi/xcertplay/network/CarPlayVpnService;)V", "service", "Lcom/shilapi/xcertplay/network/CarPlayVpnService;", "getService", "()Lcom/shilapi/xcertplay/network/CarPlayVpnService;", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public final class LocalBinder extends android.os.Binder {
         public LocalBinder() {
         }
 
-        /* JADX INFO: renamed from: getService, reason: from getter */
         public final com.shilapi.xcertplay.network.CarPlayVpnService getThis$0() {
             return com.shilapi.xcertplay.network.CarPlayVpnService.this;
         }
     }
 
-    /* JADX INFO: compiled from: CarPlayVpnService.kt */
     @kotlin.Metadata(d1 = {"\u0000\u001a\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\b6\u0018\u00002\u00020\u0001:\u0003\u0004\u0005\u0006B\t\b\u0004¢\u0006\u0004\b\u0002\u0010\u0003\u0082\u0001\u0003\u0007\b\t¨\u0006\n"}, d2 = {"Lcom/shilapi/xcertplay/network/CarPlayVpnService$AttachResult;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "Started", "AlreadyStarted", "Failed", "Lcom/shilapi/xcertplay/network/CarPlayVpnService$AttachResult$AlreadyStarted;", "Lcom/shilapi/xcertplay/network/CarPlayVpnService$AttachResult$Failed;", "Lcom/shilapi/xcertplay/network/CarPlayVpnService$AttachResult$Started;", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static abstract class AttachResult {
         public /* synthetic */ AttachResult(kotlin.jvm.internal.DefaultConstructorMarker defaultConstructorMarker) {
             this();
         }
 
-        /* JADX INFO: compiled from: CarPlayVpnService.kt */
         @kotlin.Metadata(d1 = {"\u0000$\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0000\bÆ\n\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0013\u0010\u0004\u001a\u00020\u00052\b\u0010\u0006\u001a\u0004\u0018\u00010\u0007HÖ\u0003J\t\u0010\b\u001a\u00020\tHÖ\u0001J\t\u0010\n\u001a\u00020\u000bHÖ\u0001¨\u0006\f"}, d2 = {"Lcom/shilapi/xcertplay/network/CarPlayVpnService$AttachResult$Started;", "Lcom/shilapi/xcertplay/network/CarPlayVpnService$AttachResult;", "<init>", "()V", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "hashCode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "toString", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
         public static final /* data */ class Started extends com.shilapi.xcertplay.network.CarPlayVpnService.AttachResult {
             public static final com.shilapi.xcertplay.network.CarPlayVpnService.AttachResult.Started INSTANCE = new com.shilapi.xcertplay.network.CarPlayVpnService.AttachResult.Started();
@@ -67,7 +61,6 @@ public final class CarPlayVpnService extends android.app.Service {
         private AttachResult() {
         }
 
-        /* JADX INFO: compiled from: CarPlayVpnService.kt */
         @kotlin.Metadata(d1 = {"\u0000$\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0000\bÆ\n\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0013\u0010\u0004\u001a\u00020\u00052\b\u0010\u0006\u001a\u0004\u0018\u00010\u0007HÖ\u0003J\t\u0010\b\u001a\u00020\tHÖ\u0001J\t\u0010\n\u001a\u00020\u000bHÖ\u0001¨\u0006\f"}, d2 = {"Lcom/shilapi/xcertplay/network/CarPlayVpnService$AttachResult$AlreadyStarted;", "Lcom/shilapi/xcertplay/network/CarPlayVpnService$AttachResult;", "<init>", "()V", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "hashCode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "toString", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
         public static final /* data */ class AlreadyStarted extends com.shilapi.xcertplay.network.CarPlayVpnService.AttachResult {
             public static final com.shilapi.xcertplay.network.CarPlayVpnService.AttachResult.AlreadyStarted INSTANCE = new com.shilapi.xcertplay.network.CarPlayVpnService.AttachResult.AlreadyStarted();
@@ -95,7 +88,6 @@ public final class CarPlayVpnService extends android.app.Service {
             }
         }
 
-        /* JADX INFO: compiled from: CarPlayVpnService.kt */
         @kotlin.Metadata(d1 = {"\u0000&\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0002\b\u0007\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0002\b\u0002\b\u0086\b\u0018\u00002\u00020\u0001B\u000f\u0012\u0006\u0010\u0002\u001a\u00020\u0003¢\u0006\u0004\b\u0004\u0010\u0005J\t\u0010\b\u001a\u00020\u0003HÆ\u0003J\u0013\u0010\t\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u0003HÆ\u0001J\u0013\u0010\n\u001a\u00020\u000b2\b\u0010\f\u001a\u0004\u0018\u00010\rHÖ\u0003J\t\u0010\u000e\u001a\u00020\u000fHÖ\u0001J\t\u0010\u0010\u001a\u00020\u0003HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0006\u0010\u0007¨\u0006\u0011"}, d2 = {"Lcom/shilapi/xcertplay/network/CarPlayVpnService$AttachResult$Failed;", "Lcom/shilapi/xcertplay/network/CarPlayVpnService$AttachResult;", "message", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Ljava/lang/String;)V", "getMessage", "()Ljava/lang/String;", "component1", "copy", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "hashCode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "toString", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
         public static final /* data */ class Failed extends com.shilapi.xcertplay.network.CarPlayVpnService.AttachResult {
             private final java.lang.String message;
@@ -107,7 +99,6 @@ public final class CarPlayVpnService extends android.app.Service {
                 return failed.copy(str);
             }
 
-            /* JADX INFO: renamed from: component1, reason: from getter */
             public final java.lang.String getMessage() {
                 return this.message;
             }
@@ -132,7 +123,6 @@ public final class CarPlayVpnService extends android.app.Service {
                 return "Failed(message=" + this.message + ")";
             }
 
-            /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
             public Failed(java.lang.String str) {
                 super(null);
                 kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, "message");
@@ -145,8 +135,6 @@ public final class CarPlayVpnService extends android.app.Service {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX INFO: compiled from: CarPlayVpnService.kt */
     @kotlin.Metadata(d1 = {"\u0000V\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010 \n\u0000\n\u0002\u0018\u0002\n\u0002\b\u001f\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0000\b\u0082\b\u0018\u00002\u00020\u0001B]\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\u0006\u0010\u0006\u001a\u00020\u0007\u0012\u0006\u0010\b\u001a\u00020\t\u0012\b\u0010\n\u001a\u0004\u0018\u00010\u000b\u0012\u0006\u0010\f\u001a\u00020\r\u0012\u0006\u0010\u000e\u001a\u00020\u000f\u0012\u000e\b\u0002\u0010\u0010\u001a\b\u0012\u0004\u0012\u00020\u00030\u0011\u0012\n\b\u0002\u0010\u0012\u001a\u0004\u0018\u00010\u0013¢\u0006\u0004\b\u0014\u0010\u0015J\t\u0010(\u001a\u00020\u0003HÆ\u0003J\t\u0010)\u001a\u00020\u0005HÆ\u0003J\t\u0010*\u001a\u00020\u0007HÆ\u0003J\t\u0010+\u001a\u00020\tHÆ\u0003J\u000b\u0010,\u001a\u0004\u0018\u00010\u000bHÆ\u0003J\t\u0010-\u001a\u00020\rHÆ\u0003J\t\u0010.\u001a\u00020\u000fHÆ\u0003J\u000f\u0010/\u001a\b\u0012\u0004\u0012\u00020\u00030\u0011HÆ\u0003J\u000b\u00100\u001a\u0004\u0018\u00010\u0013HÆ\u0003Jm\u00101\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u00052\b\b\u0002\u0010\u0006\u001a\u00020\u00072\b\b\u0002\u0010\b\u001a\u00020\t2\n\b\u0002\u0010\n\u001a\u0004\u0018\u00010\u000b2\b\b\u0002\u0010\f\u001a\u00020\r2\b\b\u0002\u0010\u000e\u001a\u00020\u000f2\u000e\b\u0002\u0010\u0010\u001a\b\u0012\u0004\u0012\u00020\u00030\u00112\n\b\u0002\u0010\u0012\u001a\u0004\u0018\u00010\u0013HÆ\u0001J\u0013\u00102\u001a\u0002032\b\u00104\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u00105\u001a\u000206HÖ\u0001J\t\u00107\u001a\u000208HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0016\u0010\u0017R\u0011\u0010\u0004\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\u0018\u0010\u0019R\u0011\u0010\u0006\u001a\u00020\u0007¢\u0006\b\n\u0000\u001a\u0004\b\u001a\u0010\u001bR\u0011\u0010\b\u001a\u00020\t¢\u0006\b\n\u0000\u001a\u0004\b\u001c\u0010\u001dR\u0013\u0010\n\u001a\u0004\u0018\u00010\u000b¢\u0006\b\n\u0000\u001a\u0004\b\u001e\u0010\u001fR\u0011\u0010\f\u001a\u00020\r¢\u0006\b\n\u0000\u001a\u0004\b \u0010!R\u0011\u0010\u000e\u001a\u00020\u000f¢\u0006\b\n\u0000\u001a\u0004\b\"\u0010#R\u0017\u0010\u0010\u001a\b\u0012\u0004\u0012\u00020\u00030\u0011¢\u0006\b\n\u0000\u001a\u0004\b$\u0010%R\u0013\u0010\u0012\u001a\u0004\u0018\u00010\u0013¢\u0006\b\n\u0000\u001a\u0004\b&\u0010'¨\u00069"}, d2 = {"Lcom/shilapi/xcertplay/network/CarPlayVpnService$AirPlayAttachment;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "address", "Ljava/net/InetAddress;", "config", "Lcom/shilapi/xcertplay/airplay/AirPlayConfig;", "identity", "Lcom/shilapi/xcertplay/airplay/AirPlayIdentity;", "pairings", "Lcom/shilapi/xcertplay/airplay/PairingStore;", "mfi", "Lcom/shilapi/xcertplay/mfi/MfiAuthenticator;", "listener", "Lcom/shilapi/xcertplay/airplay/AirPlaySessionListener;", "media", "Lcom/shilapi/xcertplay/airplay/AirPlayMediaHandler;", "additionalAddresses", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "listenerIdentity", "Lcom/shilapi/xcertplay/airplay/AirPlayListenerIdentity;", "<init>", "(Ljava/net/InetAddress;Lcom/shilapi/xcertplay/airplay/AirPlayConfig;Lcom/shilapi/xcertplay/airplay/AirPlayIdentity;Lcom/shilapi/xcertplay/airplay/PairingStore;Lcom/shilapi/xcertplay/mfi/MfiAuthenticator;Lcom/shilapi/xcertplay/airplay/AirPlaySessionListener;Lcom/shilapi/xcertplay/airplay/AirPlayMediaHandler;Ljava/util/List;Lcom/shilapi/xcertplay/airplay/AirPlayListenerIdentity;)V", "getAddress", "()Ljava/net/InetAddress;", "getConfig", "()Lcom/shilapi/xcertplay/airplay/AirPlayConfig;", "getIdentity", "()Lcom/shilapi/xcertplay/airplay/AirPlayIdentity;", "getPairings", "()Lcom/shilapi/xcertplay/airplay/PairingStore;", "getMfi", "()Lcom/shilapi/xcertplay/mfi/MfiAuthenticator;", "getListener", "()Lcom/shilapi/xcertplay/airplay/AirPlaySessionListener;", "getMedia", "()Lcom/shilapi/xcertplay/airplay/AirPlayMediaHandler;", "getAdditionalAddresses", "()Ljava/util/List;", "getListenerIdentity", "()Lcom/shilapi/xcertplay/airplay/AirPlayListenerIdentity;", "component1", "component2", "component3", "component4", "component5", "component6", "component7", "component8", "component9", "copy", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", "hashCode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "toString", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     static final /* data */ class AirPlayAttachment {
         private final java.util.List<java.net.InetAddress> additionalAddresses;
@@ -159,7 +147,6 @@ public final class CarPlayVpnService extends android.app.Service {
         private final com.shilapi.xcertplay.mfi.MfiAuthenticator mfi;
         private final com.shilapi.xcertplay.airplay.PairingStore pairings;
 
-        /* JADX WARN: Multi-variable type inference failed */
         public static /* synthetic */ com.shilapi.xcertplay.network.CarPlayVpnService.AirPlayAttachment copy$default(com.shilapi.xcertplay.network.CarPlayVpnService.AirPlayAttachment airPlayAttachment, java.net.InetAddress inetAddress, com.shilapi.xcertplay.airplay.AirPlayConfig airPlayConfig, com.shilapi.xcertplay.airplay.AirPlayIdentity airPlayIdentity, com.shilapi.xcertplay.airplay.PairingStore pairingStore, com.shilapi.xcertplay.mfi.MfiAuthenticator mfiAuthenticator, com.shilapi.xcertplay.airplay.AirPlaySessionListener airPlaySessionListener, com.shilapi.xcertplay.airplay.AirPlayMediaHandler airPlayMediaHandler, java.util.List list, com.shilapi.xcertplay.airplay.AirPlayListenerIdentity airPlayListenerIdentity, int i, java.lang.Object obj) {
             if ((i & 1) != 0) {
                 inetAddress = airPlayAttachment.address;
@@ -197,37 +184,30 @@ public final class CarPlayVpnService extends android.app.Service {
             return airPlayAttachment.copy(inetAddress, airPlayConfig, airPlayIdentity2, pairingStore, mfiAuthenticator2, airPlaySessionListener2, airPlayMediaHandler2, list2, airPlayListenerIdentity2);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final java.net.InetAddress getAddress() {
             return this.address;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final com.shilapi.xcertplay.airplay.AirPlayConfig getConfig() {
             return this.config;
         }
 
-        /* JADX INFO: renamed from: component3, reason: from getter */
         public final com.shilapi.xcertplay.airplay.AirPlayIdentity getIdentity() {
             return this.identity;
         }
 
-        /* JADX INFO: renamed from: component4, reason: from getter */
         public final com.shilapi.xcertplay.airplay.PairingStore getPairings() {
             return this.pairings;
         }
 
-        /* JADX INFO: renamed from: component5, reason: from getter */
         public final com.shilapi.xcertplay.mfi.MfiAuthenticator getMfi() {
             return this.mfi;
         }
 
-        /* JADX INFO: renamed from: component6, reason: from getter */
         public final com.shilapi.xcertplay.airplay.AirPlaySessionListener getListener() {
             return this.listener;
         }
 
-        /* JADX INFO: renamed from: component7, reason: from getter */
         public final com.shilapi.xcertplay.airplay.AirPlayMediaHandler getMedia() {
             return this.media;
         }
@@ -236,7 +216,6 @@ public final class CarPlayVpnService extends android.app.Service {
             return this.additionalAddresses;
         }
 
-        /* JADX INFO: renamed from: component9, reason: from getter */
         public final com.shilapi.xcertplay.airplay.AirPlayListenerIdentity getListenerIdentity() {
             return this.listenerIdentity;
         }
@@ -275,7 +254,6 @@ public final class CarPlayVpnService extends android.app.Service {
             return "AirPlayAttachment(address=" + this.address + ", config=" + this.config + ", identity=" + this.identity + ", pairings=" + this.pairings + ", mfi=" + this.mfi + ", listener=" + this.listener + ", media=" + this.media + ", additionalAddresses=" + this.additionalAddresses + ", listenerIdentity=" + this.listenerIdentity + ")";
         }
 
-        /* JADX WARN: Multi-variable type inference failed */
         public AirPlayAttachment(java.net.InetAddress inetAddress, com.shilapi.xcertplay.airplay.AirPlayConfig airPlayConfig, com.shilapi.xcertplay.airplay.AirPlayIdentity airPlayIdentity, com.shilapi.xcertplay.airplay.PairingStore pairingStore, com.shilapi.xcertplay.mfi.MfiAuthenticator mfiAuthenticator, com.shilapi.xcertplay.airplay.AirPlaySessionListener airPlaySessionListener, com.shilapi.xcertplay.airplay.AirPlayMediaHandler airPlayMediaHandler, java.util.List<? extends java.net.InetAddress> list, com.shilapi.xcertplay.airplay.AirPlayListenerIdentity airPlayListenerIdentity) {
             kotlin.jvm.internal.Intrinsics.checkNotNullParameter(inetAddress, "address");
             kotlin.jvm.internal.Intrinsics.checkNotNullParameter(airPlayConfig, "config");
@@ -336,7 +314,6 @@ public final class CarPlayVpnService extends android.app.Service {
         }
     }
 
-    /* JADX INFO: renamed from: fpFetchFinalMountFailure, reason: from getter */
     public final java.lang.String getLastAttachFailure() {
         return this.lastAttachFailure;
     }
@@ -452,19 +429,16 @@ public final class CarPlayVpnService extends android.app.Service {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit startAirPlayServer$lambda$0(int i, int i2) {
         com.shilapi.xcertplay.DiagnosticLog.w("xcertplay-usb", "AirPlay port " + i + " is in use; listening on " + i2 + " instead");
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit startAirPlayServer$lambda$1(int i, int i2) {
         com.shilapi.xcertplay.DiagnosticLog.w("xcertplay-usb", "AirPlay port " + i + " is in use; listening on " + i2 + " instead");
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void acceptLoop(int generation, java.net.ServerSocket server) {
         com.shilapi.xcertplay.network.CarPlayVpnService.AirPlayAttachment airPlayAttachment;
         com.shilapi.xcertplay.airplay.AirPlaySessionListener listener;
@@ -635,7 +609,6 @@ public final class CarPlayVpnService extends android.app.Service {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void fpDropSess(com.shilapi.xcertplay.airplay.AirPlaySession airPlaySession) {
         if (airPlaySession == null) {
             return;
@@ -676,7 +649,6 @@ public final class CarPlayVpnService extends android.app.Service {
         thread.start();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void onTransportError$lambda$17(com.shilapi.xcertplay.network.CarPlayVpnService carPlayVpnService, com.shilapi.xcertplay.airplay.AirPlaySessionListener airPlaySessionListener, java.lang.String str, int i) {
         synchronized (carPlayVpnService) {
             if (i != carPlayVpnService.attachGeneration) {
@@ -712,7 +684,6 @@ public final class CarPlayVpnService extends android.app.Service {
         fpShutSessionsLocked();
     }
 
-    /* JADX INFO: compiled from: CarPlayVpnService.kt */
     @kotlin.Metadata(d1 = {"\u0000.\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010 \n\u0002\b\u0003\n\u0002\u0010\u0003\n\u0002\b\u0003\b\u0086\u0003\u0018\u00002\u00020\u0001:\u0001\u0011B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J%\u0010\u0006\u001a\u0004\u0018\u00010\u00072\u0006\u0010\b\u001a\u00020\t2\f\u0010\n\u001a\b\u0012\u0004\u0012\u00020\u00070\u000bH\u0000¢\u0006\u0002\b\fJ\u0015\u0010\r\u001a\u00020\u00052\u0006\u0010\u000e\u001a\u00020\u000fH\u0000¢\u0006\u0002\b\u0010R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000¨\u0006\u0012"}, d2 = {"Lcom/shilapi/xcertplay/network/CarPlayVpnService$Companion;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "TAG", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "selectTunnelInterface", "Lcom/shilapi/xcertplay/network/CarPlayVpnService$Companion$TunnelCandidate;", "address", "Ljava/net/Inet6Address;", "interfaces", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "selectTunnelInterface$shared", "attachFailure", com.shilapi.xcertplay.MapEmbedService.KEY_ERROR, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "attachFailure$shared", "TunnelCandidate", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final class Companion {
         public /* synthetic */ Companion(kotlin.jvm.internal.DefaultConstructorMarker defaultConstructorMarker) {
@@ -722,14 +693,12 @@ public final class CarPlayVpnService extends android.app.Service {
         private Companion() {
         }
 
-        /* JADX INFO: compiled from: CarPlayVpnService.kt */
         @kotlin.Metadata(d1 = {"\u0000*\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010 \n\u0002\u0018\u0002\n\u0002\b\r\n\u0002\u0010\u000b\n\u0002\b\u0004\b\u0080\b\u0018\u00002\u00020\u0001B%\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\f\u0010\u0006\u001a\b\u0012\u0004\u0012\u00020\b0\u0007¢\u0006\u0004\b\t\u0010\nJ\t\u0010\u0011\u001a\u00020\u0003HÆ\u0003J\t\u0010\u0012\u001a\u00020\u0005HÆ\u0003J\u000f\u0010\u0013\u001a\b\u0012\u0004\u0012\u00020\b0\u0007HÆ\u0003J-\u0010\u0014\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u00052\u000e\b\u0002\u0010\u0006\u001a\b\u0012\u0004\u0012\u00020\b0\u0007HÆ\u0001J\u0013\u0010\u0015\u001a\u00020\u00162\b\u0010\u0017\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010\u0018\u001a\u00020\u0005HÖ\u0001J\t\u0010\u0019\u001a\u00020\u0003HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u000b\u0010\fR\u0011\u0010\u0004\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\r\u0010\u000eR\u0017\u0010\u0006\u001a\b\u0012\u0004\u0012\u00020\b0\u0007¢\u0006\b\n\u0000\u001a\u0004\b\u000f\u0010\u0010¨\u0006\u001a"}, d2 = {"Lcom/shilapi/xcertplay/network/CarPlayVpnService$Companion$TunnelCandidate;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "name", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "index", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "addresses", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Ljava/net/InetAddress;", "<init>", "(Ljava/lang/String;ILjava/util/List;)V", "getName", "()Ljava/lang/String;", "getIndex", "()I", "getAddresses", "()Ljava/util/List;", "component1", "component2", "component3", "copy", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", "hashCode", "toString", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
         public static final /* data */ class TunnelCandidate {
             private final java.util.List<java.net.InetAddress> addresses;
             private final int index;
             private final java.lang.String name;
 
-            /* JADX WARN: Multi-variable type inference failed */
             public static /* synthetic */ com.shilapi.xcertplay.network.CarPlayVpnService.Companion.TunnelCandidate copy$default(com.shilapi.xcertplay.network.CarPlayVpnService.Companion.TunnelCandidate tunnelCandidate, java.lang.String str, int i, java.util.List list, int i2, java.lang.Object obj) {
                 if ((i2 & 1) != 0) {
                     str = tunnelCandidate.name;
@@ -743,12 +712,10 @@ public final class CarPlayVpnService extends android.app.Service {
                 return tunnelCandidate.copy(str, i, list);
             }
 
-            /* JADX INFO: renamed from: component1, reason: from getter */
             public final java.lang.String getName() {
                 return this.name;
             }
 
-            /* JADX INFO: renamed from: component2, reason: from getter */
             public final int getIndex() {
                 return this.index;
             }
@@ -782,7 +749,6 @@ public final class CarPlayVpnService extends android.app.Service {
                 return "TunnelCandidate(name=" + this.name + ", index=" + this.index + ", addresses=" + this.addresses + ")";
             }
 
-            /* JADX WARN: Multi-variable type inference failed */
             public TunnelCandidate(java.lang.String str, int i, java.util.List<? extends java.net.InetAddress> list) {
                 kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, "name");
                 kotlin.jvm.internal.Intrinsics.checkNotNullParameter(list, "addresses");
@@ -840,7 +806,6 @@ public final class CarPlayVpnService extends android.app.Service {
             return tunnelCandidate2 == null ? (com.shilapi.xcertplay.network.CarPlayVpnService.Companion.TunnelCandidate) kotlin.collections.CollectionsKt.firstOrNull(arrayList2) : tunnelCandidate2;
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final java.lang.Throwable attachFailure$lambda$3(java.lang.Throwable th) {
             kotlin.jvm.internal.Intrinsics.checkNotNullParameter(th, com.shilapi.xcertplay.AppLocale.ITALIAN);
             return th.getCause();
@@ -872,7 +837,6 @@ public final class CarPlayVpnService extends android.app.Service {
             return strJoinToString$default + str;
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final java.lang.CharSequence attachFailure$lambda$4(java.lang.Throwable th) {
             kotlin.jvm.internal.Intrinsics.checkNotNullParameter(th, "failure");
             java.lang.String simpleName = th.getClass().getSimpleName();

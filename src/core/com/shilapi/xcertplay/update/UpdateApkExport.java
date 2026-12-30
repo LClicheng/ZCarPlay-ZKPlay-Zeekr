@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.update;
 
-/* JADX INFO: compiled from: UpdateApkExport.kt */
 @kotlin.Metadata(d1 = {"\u00000\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\b\u0002\bÀ\u0002\u0018\u00002\u00020\u0001:\u0001\u0012B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0018\u0010\u0007\u001a\u0004\u0018\u00010\b2\u0006\u0010\t\u001a\u00020\n2\u0006\u0010\u000b\u001a\u00020\fJ\u0018\u0010\r\u001a\u00020\f2\u0006\u0010\u000e\u001a\u00020\f2\u0006\u0010\u000b\u001a\u00020\fH\u0002J\u0018\u0010\u000f\u001a\u00020\b2\u0006\u0010\u0010\u001a\u00020\u00112\u0006\u0010\u000b\u001a\u00020\fH\u0002R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0005X\u0082\u0004¢\u0006\u0002\n\u0000¨\u0006\u0013"}, d2 = {"Lcom/shilapi/xcertplay/update/UpdateApkExport;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "APK_MIME", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "DOWNLOADS_DIRECTORY", "copy", "Lcom/shilapi/xcertplay/update/UpdateApkExport$Saved;", "context", "Landroid/content/Context;", "apk", "Ljava/io/File;", "copyToDirectory", "directory", "copyToDownloads", "resolver", "Landroid/content/ContentResolver;", "Saved", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class UpdateApkExport {
     private static final java.lang.String APK_MIME = "application/vnd.android.package-archive";
@@ -10,7 +9,6 @@ public final class UpdateApkExport {
     private UpdateApkExport() {
     }
 
-    /* JADX INFO: compiled from: UpdateApkExport.kt */
     @kotlin.Metadata(d1 = {"\u0000\u0018\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0007\u0018\u00002\u00020\u0001B\u0019\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\b\u0010\u0004\u001a\u0004\u0018\u00010\u0005¢\u0006\u0004\b\u0006\u0010\u0007R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\b\u0010\tR\u0013\u0010\u0004\u001a\u0004\u0018\u00010\u0005¢\u0006\b\n\u0000\u001a\u0004\b\n\u0010\u000b¨\u0006\f"}, d2 = {"Lcom/shilapi/xcertplay/update/UpdateApkExport$Saved;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "path", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "uri", "Landroid/net/Uri;", "<init>", "(Ljava/lang/String;Landroid/net/Uri;)V", "getPath", "()Ljava/lang/String;", "getUri", "()Landroid/net/Uri;", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final class Saved {
         private final java.lang.String path;
@@ -75,11 +73,6 @@ public final class UpdateApkExport {
         return kotlin.io.FilesKt.copyTo$default(file2, new java.io.File(file, file2.getName()), true, 0, 4, (java.lang.Object) null);
     }
 
-    /* JADX WARN: Code duplicated, block: B:32:0x00b7 A[Catch: Exception -> 0x00f9, TryCatch #4 {Exception -> 0x00f9, blocks: (B:15:0x0091, B:17:0x0097, B:23:0x00a9, B:33:0x00bb, B:30:0x00b3, B:31:0x00b6, B:32:0x00b7, B:35:0x00d3, B:36:0x00db, B:50:0x00ec, B:51:0x00ef, B:52:0x00f0, B:53:0x00f8, B:28:0x00b1, B:48:0x00ea, B:18:0x009a, B:20:0x00a3), top: B:74:0x0053, inners: #1, #6, #9 }] */
-    /* JADX WARN: Multi-variable type inference failed */
-    /* JADX WARN: Type inference failed for: r2v15, types: [android.net.Uri] */
-    /* JADX WARN: Type inference failed for: r2v6 */
-    /* JADX WARN: Type inference failed for: r3v3, types: [android.net.Uri] */
     private final com.shilapi.xcertplay.update.UpdateApkExport.Saved fpDupToDownloads(android.content.ContentResolver contentResolver, java.io.File file) throws java.lang.Exception {
         java.lang.String name;
         android.net.Uri uri = android.provider.MediaStore.Downloads.EXTERNAL_CONTENT_URI;

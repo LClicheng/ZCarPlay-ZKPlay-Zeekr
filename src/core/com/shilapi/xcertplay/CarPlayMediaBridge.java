@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay;
 
-/* JADX INFO: compiled from: CarPlayMediaBridge.kt */
 @kotlin.Metadata(d1 = {"\u0000\u0080\u0001\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\b\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\t\n\u0000\n\u0002\u0010\u0002\n\u0002\b\u000f\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b!\b\u0000\u0018\u0000 [2\u00060\u0001j\u0002`\u0002:\u0001[BG\u0012\u0006\u0010\u0003\u001a\u00020\u0004\u0012\u0012\u0010\u0005\u001a\u000e\u0012\u0004\u0012\u00020\u0007\u0012\u0004\u0012\u00020\b0\u0006\u0012\u000e\b\u0002\u0010\t\u001a\b\u0012\u0004\u0012\u00020\u000b0\n\u0012\u0012\u0010\f\u001a\u000e\u0012\u0004\u0012\u00020\u0007\u0012\u0004\u0012\u00020\r0\u0006¢\u0006\u0004\b\u000e\u0010\u000fB9\b\u0016\u0012\u0006\u0010\u0003\u001a\u00020\u0004\u0012\u0012\u0010\u0005\u001a\u000e\u0012\u0004\u0012\u00020\u0007\u0012\u0004\u0012\u00020\b0\u0006\u0012\u0012\u0010\f\u001a\u000e\u0012\u0004\u0012\u00020\u0007\u0012\u0004\u0012\u00020\r0\u0006¢\u0006\u0004\b\u000e\u0010\u0010J\"\u0010<\u001a\u00020\r2\b\u0010=\u001a\u0004\u0018\u00010(2\u0006\u0010>\u001a\u00020(2\u0006\u0010?\u001a\u00020(H\u0002J\u0010\u0010@\u001a\u00020\r2\u0006\u0010A\u001a\u00020\u0007H\u0002J\b\u0010B\u001a\u00020\rH\u0002J\b\u0010C\u001a\u00020\rH\u0002J\u0016\u0010D\u001a\u00020\b2\u0006\u0010E\u001a\u00020\u00072\u0006\u0010F\u001a\u00020(J\u0006\u0010G\u001a\u00020\rJ\u000e\u0010H\u001a\u00020\r2\u0006\u0010I\u001a\u00020\u0007J\u000e\u0010J\u001a\u00020\r2\u0006\u0010\u0012\u001a\u00020\bJ\u000e\u0010K\u001a\u00020\r2\u0006\u0010L\u001a\u00020(J\u000e\u0010M\u001a\u00020\r2\u0006\u0010L\u001a\u00020(J\u000e\u0010N\u001a\u00020\r2\u0006\u0010O\u001a\u00020\bJ\u000e\u0010P\u001a\u00020\r2\u0006\u0010Q\u001a\u00020\bJ\u0010\u0010R\u001a\u00020\r2\u0006\u0010Q\u001a\u00020\bH\u0002J\u0006\u0010S\u001a\u00020\rJ2\u0010T\u001a\u00020\r2\u0006\u0010U\u001a\u00020,2\b\u0010V\u001a\u0004\u0018\u00010.2\u0006\u0010W\u001a\u00020\u000b2\u0006\u0010X\u001a\u00020\b2\b\b\u0002\u0010Y\u001a\u00020\bJ\b\u0010Z\u001a\u00020\rH\u0016R\u001a\u0010\u0005\u001a\u000e\u0012\u0004\u0012\u00020\u0007\u0012\u0004\u0012\u00020\b0\u0006X\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010\f\u001a\u000e\u0012\u0004\u0012\u00020\u0007\u0012\u0004\u0012\u00020\r0\u0006X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0011\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0012\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u0012\u0010\u0013\u001a\u0004\u0018\u00010\bX\u0082\u000e¢\u0006\u0004\n\u0002\u0010\u0014R\u000e\u0010\u0015\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0016\u001a\u00020\u000bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0017\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0018\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0019\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u001a\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u001b\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u001c\u001a\u00020\u001dX\u0082\u0004¢\u0006\u0002\n\u0000R\u0012\u0010\u001e\u001a\u0004\u0018\u00010\u0007X\u0082\u000e¢\u0006\u0004\n\u0002\u0010\u001fR\u000e\u0010 \u001a\u00020\u000bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010!\u001a\u00020\"X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010#\u001a\u00020$X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010%\u001a\u00020&X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010'\u001a\u00020(X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010)\u001a\u00020\u000bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010*\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010+\u001a\u0004\u0018\u00010,X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010-\u001a\u0004\u0018\u00010.X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010/\u001a\u0004\u0018\u00010,X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u00100\u001a\u0004\u0018\u00010.X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00101\u001a\u00020\u0007X\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u00102\u001a\u000203X\u0080\u0004¢\u0006\b\n\u0000\u001a\u0004\b4\u00105R\u0010\u00106\u001a\u0004\u0018\u000107X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u00108\u001a\u000209X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010:\u001a\u0004\u0018\u00010;X\u0082\u0004¢\u0006\u0002\n\u0000¨\u0006\\"}, d2 = {"Lcom/shilapi/xcertplay/CarPlayMediaBridge;", "Ljava/lang/AutoCloseable;", "Lkotlin/AutoCloseable;", "context", "Landroid/content/Context;", "sendToPhone", "Lkotlin/Function1;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "outputLatencyMillis", "Lkotlin/Function0;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "focusChanged", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Landroid/content/Context;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function1;)V", "(Landroid/content/Context;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;)V", "closed", "playing", "lastReportedPhoneState", "Ljava/lang/Boolean;", "pauseRequested", "pauseRequestedAt", "explicitPhonePause", "resumePrepared", "mediaAudioActive", "mediaStreamEnded", "newMediaStreamActive", "main", "Landroid/os/Handler;", "bufferedRate", "Ljava/lang/Integer;", "phonePlaybackRevision", "commands", "Lcom/shilapi/xcertplay/MediaCommandGate;", "positionClock", "Lcom/shilapi/xcertplay/PlaybackPositionClock;", "lyricIdentity", "Lcom/shilapi/xcertplay/LyricTrackIdentity;", "mediaIdPrefix", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "trackRevision", "awaitingTrackElapsed", "standardMetadata", "Lcom/shilapi/xcertplay/media/CarPlayNowPlaying;", "standardArtwork", "Landroid/graphics/Bitmap;", "vendorMetadata", "vendorArtwork", "sourceType", "standard", "Lcom/shilapi/xcertplay/StandardMediaSessionAdapter;", "getStandard$common", "()Lcom/shilapi/xcertplay/StandardMediaSessionAdapter;", "zeekr", "Lcom/shilapi/xcertplay/ZeekrMediaCenterAdapter;", "focusHandoff", "Lcom/shilapi/xcertplay/BufferedMusicFocusRecovery;", "lyrics", "Lcom/shilapi/xcertplay/CarPlayLyrics;", "onCanonicalTrackResolved", "mediaId", "resolvedTitle", "resolvedArtist", "onStandardFocusChanged", "change", "clearStalePauseRequest", "restorePhoneMediaFocus", "send", "index", "source", "onMediaPcmStarted", "onBufferedMediaRate", "rate", "onBufferedMediaPlayback", "onBufferedMediaTransition", "reason", "onAudioTrackReleasing", "onMediaAudioChanged", "active", "onIphonePlaying", "value", "setPlayingState", "refresh", "update", "info", "artwork", "timestamp", "metadataChanged", "elapsedFresh", "close", "Companion", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class CarPlayMediaBridge implements java.lang.AutoCloseable {
     private static final com.shilapi.xcertplay.CarPlayMediaBridge.Companion Companion = new com.shilapi.xcertplay.CarPlayMediaBridge.Companion(null);
@@ -38,17 +37,14 @@ public final class CarPlayMediaBridge implements java.lang.AutoCloseable {
     private com.shilapi.xcertplay.media.CarPlayNowPlaying vendorMetadata;
     private final com.shilapi.xcertplay.ZeekrMediaCenterAdapter zeekr;
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final long _init_$lambda$0() {
         return 0L;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final long _init_$lambda$1() {
         return 0L;
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
     public CarPlayMediaBridge(android.content.Context context, kotlin.jvm.functions.Function1<? super java.lang.Integer, java.lang.Boolean> function1, kotlin.jvm.functions.Function0<java.lang.Long> function0, kotlin.jvm.functions.Function1<? super java.lang.Integer, kotlin.Unit> function2) {
         java.lang.Object obj;
         java.lang.Object obj2;
@@ -143,7 +139,6 @@ public final class CarPlayMediaBridge implements java.lang.AutoCloseable {
         } : function0, function2);
     }
 
-    /* JADX WARN: 'this' call moved to the top of the method (can break code semantics) */
     public CarPlayMediaBridge(android.content.Context context, kotlin.jvm.functions.Function1<? super java.lang.Integer, java.lang.Boolean> function1, kotlin.jvm.functions.Function1<? super java.lang.Integer, kotlin.Unit> function2) {
         this(context, function1, new kotlin.jvm.functions.Function0() { // from class: com.shilapi.xcertplay.CarPlayMediaBridge$$ExternalSyntheticLambda0
             public final java.lang.Object invoke() {
@@ -155,24 +150,20 @@ public final class CarPlayMediaBridge implements java.lang.AutoCloseable {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(function2, "focusChanged");
     }
 
-    /* JADX INFO: renamed from: getStandard$common, reason: from getter */
     public final com.shilapi.xcertplay.StandardMediaSessionAdapter getStandard() {
         return this.standard;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit zeekr$lambda$4$lambda$3(com.shilapi.xcertplay.CarPlayMediaBridge carPlayMediaBridge, int i) {
         carPlayMediaBridge.send(i, "zeekr-card");
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean focusHandoff$lambda$6(com.shilapi.xcertplay.CarPlayMediaBridge carPlayMediaBridge) {
         com.shilapi.xcertplay.ZeekrMediaCenterAdapter zeekrMediaCenterAdapter = carPlayMediaBridge.zeekr;
         return zeekrMediaCenterAdapter != null && zeekrMediaCenterAdapter.isAvailable();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit focusHandoff$lambda$7(com.shilapi.xcertplay.CarPlayMediaBridge carPlayMediaBridge, java.lang.String str, kotlin.jvm.functions.Function1 function1) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, "reason");
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(function1, "result");
@@ -183,14 +174,12 @@ public final class CarPlayMediaBridge implements java.lang.AutoCloseable {
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit lyrics$lambda$16$lambda$14$lambda$9(java.lang.String str) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, com.shilapi.xcertplay.AppLocale.ITALIAN);
         com.shilapi.xcertplay.MediaIntegrationDiagnostics.record$default(com.shilapi.xcertplay.MediaIntegrationDiagnostics.INSTANCE, "lyrics", str, null, 4, null);
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit lyrics$lambda$16$lambda$14$lambda$11(final com.shilapi.xcertplay.CarPlayMediaBridge carPlayMediaBridge, final java.lang.String str, final java.lang.String str2, final java.lang.String str3) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str2, "resolvedTitle");
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str3, "resolvedArtist");
@@ -203,7 +192,6 @@ public final class CarPlayMediaBridge implements java.lang.AutoCloseable {
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit lyrics$lambda$16$lambda$14$lambda$13(com.shilapi.xcertplay.CarPlayMediaBridge carPlayMediaBridge, com.shilapi.xcertplay.ZeekrMediaCenterAdapter zeekrMediaCenterAdapter, java.lang.String str, java.lang.String str2, java.lang.String str3) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str2, "line");
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str3, "lrc");
@@ -218,7 +206,6 @@ public final class CarPlayMediaBridge implements java.lang.AutoCloseable {
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final synchronized void fpOpOnCanonicalTrackResolved(java.lang.String str, java.lang.String str2, java.lang.String str3) {
         kotlin.Unit unit;
         if (!this.closed && str != null) {
@@ -273,7 +260,6 @@ public final class CarPlayMediaBridge implements java.lang.AutoCloseable {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void onStandardFocusChanged(int change) {
         this.focusChanged.invoke(java.lang.Integer.valueOf(change));
         if (change == -1) {
@@ -289,8 +275,6 @@ public final class CarPlayMediaBridge implements java.lang.AutoCloseable {
         this.explicitPhonePause = false;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX WARN: Code duplicated, block: B:18:0x0024 A[Catch: all -> 0x002b, TRY_LEAVE, TryCatch #0 {, blocks: (B:3:0x0001, B:5:0x0008, B:7:0x000c, B:9:0x0010, B:11:0x0014, B:16:0x0020, B:14:0x0019, B:18:0x0024), top: B:24:0x0001 }] */
     public final synchronized void restorePhoneMediaFocus() {
         java.lang.Integer num;
         fpPurgeStaleHoldReq();
@@ -453,7 +437,6 @@ public final class CarPlayMediaBridge implements java.lang.AutoCloseable {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void onBufferedMediaRate$lambda$25(com.shilapi.xcertplay.CarPlayMediaBridge carPlayMediaBridge, long j) {
         java.lang.Integer num;
         synchronized (carPlayMediaBridge) {
@@ -639,7 +622,6 @@ public final class CarPlayMediaBridge implements java.lang.AutoCloseable {
         carPlayMediaBridge.update(carPlayNowPlaying, bitmap, j, z, z2);
     }
 
-    /* JADX WARN: Code duplicated, block: B:53:0x010d  */
     public final synchronized void update(com.shilapi.xcertplay.media.CarPlayNowPlaying info, android.graphics.Bitmap artwork, long timestamp, boolean metadataChanged, boolean elapsedFresh) {
         java.lang.String str;
         java.lang.String str2;
@@ -799,7 +781,6 @@ public final class CarPlayMediaBridge implements java.lang.AutoCloseable {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean update$lambda$29(com.shilapi.xcertplay.CarPlayMediaBridge carPlayMediaBridge, java.lang.String str) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, com.shilapi.xcertplay.AppLocale.ITALIAN);
         com.shilapi.xcertplay.CarPlayLyrics carPlayLyrics = carPlayMediaBridge.lyrics;
@@ -845,7 +826,6 @@ public final class CarPlayMediaBridge implements java.lang.AutoCloseable {
         }
     }
 
-    /* JADX INFO: compiled from: CarPlayMediaBridge.kt */
     @kotlin.Metadata(d1 = {"\u0000\u0012\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\t\n\u0000\b\u0082\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003R\u000e\u0010\u0004\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000¨\u0006\u0006"}, d2 = {"Lcom/shilapi/xcertplay/CarPlayMediaBridge$Companion;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "PAUSE_ACK_TIMEOUT_MILLIS", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static final class Companion {
         public /* synthetic */ Companion(kotlin.jvm.internal.DefaultConstructorMarker defaultConstructorMarker) {

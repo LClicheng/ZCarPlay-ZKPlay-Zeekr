@@ -59,11 +59,9 @@ import kotlin.text.Typography;
 import org.json.JSONArray;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: LanModuleTransferServer.kt */
 @Metadata(d1 = {"\u0000\u0096\u0001\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0010\u000e\n\u0002\u0010 \n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0010\b\n\u0000\n\u0002\u0010\t\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u0002\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u0012\n\u0002\b\f\n\u0002\u0010$\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u000b\u0018\u0000 I2\u00020\u0001:\u0002HIBu\u0012$\u0010\u0002\u001a \u0012\u0004\u0012\u00020\u0004\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u0005\u0012\n\u0012\b\u0012\u0004\u0012\u00020\u00070\u00060\u0003\u0012\u0012\u0010\b\u001a\u000e\u0012\n\u0012\b\u0012\u0004\u0012\u00020\n0\u00060\t\u0012\u0012\u0010\u000b\u001a\u000e\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\r0\f\u0012\n\b\u0002\u0010\u000e\u001a\u0004\u0018\u00010\u0005\u0012\b\b\u0002\u0010\u000f\u001a\u00020\u0010\u0012\b\b\u0002\u0010\u0011\u001a\u00020\u0012¢\u0006\u0004\b\u0013\u0010\u0014J\u0006\u0010\u001f\u001a\u00020\u001eJ\b\u0010 \u001a\u0004\u0018\u00010\u001eJ\b\u0010!\u001a\u00020\"H\u0016J\u0018\u0010#\u001a\u00020\"2\u0006\u0010$\u001a\u00020\u00182\u0006\u0010%\u001a\u00020\u001eH\u0002J\u0018\u0010&\u001a\u00020\"2\u0006\u0010'\u001a\u00020(2\u0006\u0010%\u001a\u00020\u001eH\u0002J.\u0010)\u001a\u000e\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020+0*2\u0006\u0010,\u001a\u00020+2\u0006\u0010-\u001a\u00020\u00052\b\u0010.\u001a\u0004\u0018\u00010\u0005H\u0002J \u0010/\u001a\u00020\u00102\u0006\u00100\u001a\u00020+2\u0006\u00101\u001a\u00020+2\u0006\u00102\u001a\u00020\u0010H\u0002J\u0012\u00103\u001a\u0004\u0018\u00010\u00052\u0006\u00104\u001a\u00020\u0004H\u0002J\u0018\u00105\u001a\u00020+2\u0006\u00104\u001a\u00020\u00042\u0006\u00106\u001a\u00020\u0010H\u0002J\u001c\u00107\u001a\u000e\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u0005082\u0006\u00109\u001a\u00020\u0005H\u0002J \u0010:\u001a\u00020\"2\u0006\u0010;\u001a\u00020<2\u0006\u0010=\u001a\u00020\u00102\u0006\u0010>\u001a\u00020?H\u0002J(\u0010@\u001a\u00020\"2\u0006\u0010;\u001a\u00020<2\u0006\u0010=\u001a\u00020\u00102\u0006\u0010-\u001a\u00020\u00052\u0006\u0010A\u001a\u00020+H\u0002J\u001a\u0010B\u001a\u00020\u00182\b\u0010C\u001a\u0004\u0018\u00010\u00052\u0006\u0010D\u001a\u00020\u0010H\u0002J\b\u0010E\u001a\u00020\u0005H\u0002J\u0010\u0010F\u001a\u00020\u00052\u0006\u0010G\u001a\u00020\u0005H\u0002R,\u0010\u0002\u001a \u0012\u0004\u0012\u00020\u0004\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u0005\u0012\n\u0012\b\u0012\u0004\u0012\u00020\u00070\u00060\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010\b\u001a\u000e\u0012\n\u0012\b\u0012\u0004\u0012\u00020\n0\u00060\tX\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010\u000b\u001a\u000e\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\r0\fX\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\u000e\u001a\u0004\u0018\u00010\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u000f\u001a\u00020\u0010X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0011\u001a\u00020\u0012X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0015\u001a\u00020\u0016X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\u0017\u001a\u0004\u0018\u00010\u0018X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u0019\u001a\u0004\u0018\u00010\u001aX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u001b\u001a\u0004\u0018\u00010\u001cX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u001d\u001a\u0004\u0018\u00010\u001eX\u0082\u000e¢\u0006\u0002\n\u0000¨\u0006J"}, d2 = {"Lcom/zcplay/shell/runtime/LanModuleTransferServer;", "Ljava/io/Closeable;", "onInstallUpload", "Lkotlin/Function3;", "Ljava/io/InputStream;", "", "", "Lcom/zcplay/shell/api/ModuleInstallResult;", "onListStatuses", "Lkotlin/Function0;", "Lcom/zcplay/shell/api/ModuleSlotStatus;", "onRollbackModule", "Lkotlin/Function1;", "", "bindHost", "preferredPort", "", "ttlMillis", "", "<init>", "(Lkotlin/jvm/functions/Function3;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function1;Ljava/lang/String;IJ)V", "running", "Ljava/util/concurrent/atomic/AtomicBoolean;", "serverSocket", "Ljava/net/ServerSocket;", "acceptThread", "Ljava/lang/Thread;", "workers", "Ljava/util/concurrent/ExecutorService;", "session", "Lcom/zcplay/shell/runtime/LanModuleTransferServer$SessionInfo;", TtmlNode.START, "currentSession", "close", "", "acceptLoop", "server", "info", "handleClient", "socket", "Ljava/net/Socket;", "extractUploadedPayload", "Lkotlin/Pair;", "", "rawBody", "contentType", "queryFileName", "indexOfBytes", "haystack", "needle", "fromIndex", "readLineCrLf", "input", "readExactBytes", "length", "parseQuery", "", "raw", "writeJson", "output", "Ljava/io/OutputStream;", "statusCode", "json", "Lorg/json/JSONObject;", "writeResponse", TtmlNode.TAG_BODY, "openServerSocket", "host", "port", "buildLoginHtml", "buildTransferUiHtml", "tokenPrefix", "SessionInfo", "Companion", "shell-runtime"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class LanModuleTransferServer implements Closeable {
 
-    /* JADX INFO: renamed from: Companion, reason: from kotlin metadata */
     public static final Companion INSTANCE = new Companion(null);
     public static final long MAX_UPLOAD_BYTES = 67108864;
     private Thread acceptThread;
@@ -78,7 +76,6 @@ public final class LanModuleTransferServer implements Closeable {
     private final long ttlMillis;
     private ExecutorService workers;
 
-    /* JADX WARN: Multi-variable type inference failed */
     public LanModuleTransferServer(Function3<? super InputStream, ? super String, ? super String, ? extends List<? extends ModuleInstallResult>> onInstallUpload, Function0<? extends List<ModuleSlotStatus>> onListStatuses, Function1<? super String, Boolean> onRollbackModule, String str, int i, long j) {
         Intrinsics.checkNotNullParameter(onInstallUpload, "onInstallUpload");
         Intrinsics.checkNotNullParameter(onListStatuses, "onListStatuses");
@@ -96,7 +93,6 @@ public final class LanModuleTransferServer implements Closeable {
         this(function3, function0, function1, (i2 & 8) != 0 ? null : str, (i2 & 16) != 0 ? 0 : i, (i2 & 32) != 0 ? 900000L : j);
     }
 
-    /* JADX INFO: compiled from: LanModuleTransferServer.kt */
     @Metadata(d1 = {"\u00000\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0002\b\u0002\n\u0002\u0010 \n\u0002\b\u0002\n\u0002\u0010\t\n\u0002\b\u0014\n\u0002\u0010\u000b\n\u0002\b\u0004\b\u0086\b\u0018\u00002\u00020\u0001B=\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\u0006\u0010\u0006\u001a\u00020\u0005\u0012\f\u0010\u0007\u001a\b\u0012\u0004\u0012\u00020\u00050\b\u0012\u0006\u0010\t\u001a\u00020\u0005\u0012\u0006\u0010\n\u001a\u00020\u000b¢\u0006\u0004\b\f\u0010\rJ\t\u0010\u0018\u001a\u00020\u0003HÆ\u0003J\t\u0010\u0019\u001a\u00020\u0005HÆ\u0003J\t\u0010\u001a\u001a\u00020\u0005HÆ\u0003J\u000f\u0010\u001b\u001a\b\u0012\u0004\u0012\u00020\u00050\bHÆ\u0003J\t\u0010\u001c\u001a\u00020\u0005HÆ\u0003J\t\u0010\u001d\u001a\u00020\u000bHÆ\u0003JK\u0010\u001e\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u00052\b\b\u0002\u0010\u0006\u001a\u00020\u00052\u000e\b\u0002\u0010\u0007\u001a\b\u0012\u0004\u0012\u00020\u00050\b2\b\b\u0002\u0010\t\u001a\u00020\u00052\b\b\u0002\u0010\n\u001a\u00020\u000bHÆ\u0001J\u0013\u0010\u001f\u001a\u00020 2\b\u0010!\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010\"\u001a\u00020\u0003HÖ\u0001J\t\u0010#\u001a\u00020\u0005HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u000e\u0010\u000fR\u0011\u0010\u0004\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\u0010\u0010\u0011R\u0011\u0010\u0006\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\u0012\u0010\u0011R\u0017\u0010\u0007\u001a\b\u0012\u0004\u0012\u00020\u00050\b¢\u0006\b\n\u0000\u001a\u0004\b\u0013\u0010\u0014R\u0011\u0010\t\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\u0015\u0010\u0011R\u0011\u0010\n\u001a\u00020\u000b¢\u0006\b\n\u0000\u001a\u0004\b\u0016\u0010\u0017¨\u0006$"}, d2 = {"Lcom/zcplay/shell/runtime/LanModuleTransferServer$SessionInfo;", "", "port", "", "pairingCode", "", "sessionToken", "baseUrls", "", "qrDirectUrl", "expiresAtMs", "", "<init>", "(ILjava/lang/String;Ljava/lang/String;Ljava/util/List;Ljava/lang/String;J)V", "getPort", "()I", "getPairingCode", "()Ljava/lang/String;", "getSessionToken", "getBaseUrls", "()Ljava/util/List;", "getQrDirectUrl", "getExpiresAtMs", "()J", "component1", "component2", "component3", "component4", "component5", "component6", "copy", "equals", "", "other", "hashCode", "toString", "shell-runtime"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final /* data */ class SessionInfo {
         private final List<String> baseUrls;
@@ -106,7 +102,6 @@ public final class LanModuleTransferServer implements Closeable {
         private final String qrDirectUrl;
         private final String sessionToken;
 
-        /* JADX WARN: Multi-variable type inference failed */
         public static /* synthetic */ SessionInfo copy$default(SessionInfo sessionInfo, int i, String str, String str2, List list, String str3, long j, int i2, Object obj) {
             if ((i2 & 1) != 0) {
                 i = sessionInfo.port;
@@ -132,17 +127,14 @@ public final class LanModuleTransferServer implements Closeable {
             return sessionInfo.copy(i, str, str5, list, str4, j2);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final int getPort() {
             return this.port;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final String getPairingCode() {
             return this.pairingCode;
         }
 
-        /* JADX INFO: renamed from: component3, reason: from getter */
         public final String getSessionToken() {
             return this.sessionToken;
         }
@@ -151,12 +143,10 @@ public final class LanModuleTransferServer implements Closeable {
             return this.baseUrls;
         }
 
-        /* JADX INFO: renamed from: component5, reason: from getter */
         public final String getQrDirectUrl() {
             return this.qrDirectUrl;
         }
 
-        /* JADX INFO: renamed from: component6, reason: from getter */
         public final long getExpiresAtMs() {
             return this.expiresAtMs;
         }
@@ -314,7 +304,6 @@ public final class LanModuleTransferServer implements Closeable {
         this.session = null;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void acceptLoop(ServerSocket server, final SessionInfo info) {
         Object objM511constructorimpl;
         while (this.running.get()) {
@@ -358,7 +347,6 @@ public final class LanModuleTransferServer implements Closeable {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void handleClient(Socket socket, SessionInfo info) throws IOException {
         Throwable th;
         String strSubstring;
@@ -724,7 +712,6 @@ public final class LanModuleTransferServer implements Closeable {
         return -1;
     }
 
-    /* JADX WARN: Code duplicated, block: B:19:0x0035  */
     private final String fpScanLineCrLf(InputStream inputStream) throws IOException {
         int length;
         ByteArrayOutputStream byteArrayOutputStream = new ByteArrayOutputStream();
@@ -888,7 +875,6 @@ public final class LanModuleTransferServer implements Closeable {
         return StringsKt.trimIndent("\n        <!doctype html><html lang=\"zh-CN\"><head><meta charset=\"utf-8\"/>\n        <meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"/>\n        <title>ZCarPlay 更新中心</title>\n        <style>\n          body{margin:0;background:#0e1117;color:#f3f4f6;font-family:system-ui,-apple-system,sans-serif;padding:18px;}\n          .wrap{max-width:560px;margin:0 auto;}\n          .card{background:#161b22;border:1px solid #2b3440;border-radius:16px;padding:18px;margin-bottom:16px;}\n          h2,h3{margin:0 0 10px 0;}\n          .btn{display:inline-block;padding:12px 18px;border:0;border-radius:10px;font-weight:600;background:#f59e0b;color:#111;cursor:pointer;}\n          .btn-sub{background:#2d3748;color:#e5e7eb;padding:8px 12px;font-size:13px;}\n          .row{display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-top:1px solid #252d38;}\n          .muted{color:#9ca3af;font-size:13px;}\n          #log{white-space:pre-wrap;font-size:13px;background:#0d1117;padding:12px;border-radius:10px;margin-top:12px;color:#93c5fd;}\n        </style></head><body><div class=\"wrap\">\n          <div class=\"card\">\n            <h2>ZCarPlay 手机扫码上传</h2>\n            <p class=\"muted\">选择手机中的 <code>.zkmod</code> 或 <code>.zkbundle</code> 更新包即可上传至车机安装。</p>\n            <input id=\"file\" type=\"file\" style=\"margin:10px 0;width:100%;\"/>\n            <button class=\"btn\" onclick=\"upload()\">上传并安装</button>\n            <div id=\"log\">等待选择文件...</div>\n          </div>\n          <div class=\"card\">\n            <h3>当前版本</h3>\n            <div id=\"mods\" class=\"muted\">加载中...</div>\n          </div>\n        </div>\n        <script>\n          const base='" + str + "';\n          async function refresh(){\n            const r=await fetch(base+'/status'); const j=await r.json();\n            const box=document.getElementById('mods');\n            if(!j.modules||!j.modules.length){box.textContent='当前已是默认版本';return;}\n            box.innerHTML=j.modules.map(m=>\n              '<div class=\"row\"><div><b>当前核心包版本</b> <span class=\"muted\">v'+m.activeVersion+'</span></div>'+\n              (m.canRollback?'<button class=\"btn btn-sub\" onclick=\"rb(\\''+m.moduleId+'\\')\">恢复上一版本</button>':'')+\n              '</div>').join('');\n          }\n          async function upload(){\n            const f=document.getElementById('file').files[0];\n            if(!f){alert('请先选择 .zkmod 或 .zkbundle 文件');return;}\n            const log=document.getElementById('log');\n            log.textContent='正在上传 '+f.name+' ('+Math.round(f.size/1024)+' KB)...';\n            const r=await fetch(base+'/upload?filename='+encodeURIComponent(f.name),{method:'POST',headers:{'Content-Type':'application/octet-stream'},body:f});\n            const j=await r.json();\n            log.textContent=j.ok?'上传并安装成功，请在车机重启应用':'安装失败，请检查文件是否完整有效';\n            refresh();\n          }\n          async function rb(id){\n            const r=await fetch(base+'/rollback?moduleId='+encodeURIComponent(id),{method:'POST'});\n            const j=await r.json();\n            document.getElementById('log').textContent=j.ok?'已恢复至上一版本，重启应用后生效':'恢复失败';\n            refresh();\n          }\n          refresh();\n        </script></body></html>\n    ");
     }
 
-    /* JADX INFO: compiled from: LanModuleTransferServer.kt */
     @Metadata(d1 = {"\u0000\u001c\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\t\n\u0000\n\u0002\u0010 \n\u0002\u0010\u000e\n\u0000\b\u0086\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\f\u0010\u0006\u001a\b\u0012\u0004\u0012\u00020\b0\u0007R\u000e\u0010\u0004\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000¨\u0006\t"}, d2 = {"Lcom/zcplay/shell/runtime/LanModuleTransferServer$Companion;", "", "<init>", "()V", "MAX_UPLOAD_BYTES", "", "discoverLanIpv4Addresses", "", "", "shell-runtime"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final class Companion {
         public /* synthetic */ Companion(DefaultConstructorMarker defaultConstructorMarker) {
@@ -935,7 +921,6 @@ public final class LanModuleTransferServer implements Closeable {
                     }
                 }
                 List listSortedWith = CollectionsKt.sortedWith(arrayList, new Comparator() { // from class: com.zcplay.shell.runtime.LanModuleTransferServer$Companion$discoverLanIpv4Addresses$lambda$2$$inlined$sortedBy$1
-                    /* JADX WARN: Multi-variable type inference failed */
                     @Override // java.util.Comparator
                     public final int compare(T t, T t2) {
                         return ComparisonsKt.compareValues((Integer) ((Pair) t).getFirst(), (Integer) ((Pair) t2).getFirst());

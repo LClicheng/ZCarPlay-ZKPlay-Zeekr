@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay;
 
-/* JADX INFO: compiled from: SafeAreaEditorView.kt */
 @kotlin.Metadata(d1 = {"\u0000j\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u0007\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\b\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0002\b\b\n\u0002\u0018\u0002\n\u0002\u0010\u0002\n\u0002\b\u0011\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\b\n\u0002\u0010\u000e\n\u0002\b\u0002\b\u0000\u0018\u00002\u00020\u0001:\u0001BB\u0019\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\b\b\u0002\u0010\u0004\u001a\u00020\u0005¢\u0006\u0004\b\u0006\u0010\u0007J\u000e\u0010(\u001a\u00020#2\u0006\u0010\u0004\u001a\u00020\u0005J\u001e\u0010)\u001a\u00020#2\u0006\u0010*\u001a\u00020\u00112\u0006\u0010+\u001a\u00020\u00142\u0006\u0010,\u001a\u00020\u0014J\b\u0010-\u001a\u0004\u0018\u00010\u0011J(\u0010.\u001a\u00020#2\u0006\u0010/\u001a\u00020\u00142\u0006\u00100\u001a\u00020\u00142\u0006\u00101\u001a\u00020\u00142\u0006\u00102\u001a\u00020\u0014H\u0014J\u0010\u00103\u001a\u00020#2\u0006\u00104\u001a\u000205H\u0014J\u0010\u00106\u001a\u00020\u00192\u0006\u00107\u001a\u000208H\u0016J\b\u00109\u001a\u00020\u0019H\u0016J\"\u0010:\u001a\u0004\u0018\u00010\u00172\u0006\u0010;\u001a\u00020\t2\u0006\u0010<\u001a\u00020\t2\u0006\u0010=\u001a\u00020\u0011H\u0002J(\u0010>\u001a\u00020\u00112\u0006\u0010=\u001a\u00020\u00112\u0006\u0010?\u001a\u00020\u00172\u0006\u0010;\u001a\u00020\t2\u0006\u0010<\u001a\u00020\tH\u0002J(\u0010@\u001a\u00020#2\u0006\u00104\u001a\u0002052\u0006\u0010*\u001a\u00020A2\u0006\u0010;\u001a\u00020\t2\u0006\u0010<\u001a\u00020\tH\u0002R\u000e\u0010\b\u001a\u00020\tX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\n\u001a\u00020\tX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u000b\u001a\u00020\fX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\r\u001a\u00020\fX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u000e\u001a\u00020\fX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u000f\u001a\u00020\fX\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\u0010\u001a\u0004\u0018\u00010\u0011X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u0012\u001a\u0004\u0018\u00010\u0011X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0013\u001a\u00020\u0014X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0015\u001a\u00020\u0014X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u0016\u001a\u0004\u0018\u00010\u0017X\u0082\u000e¢\u0006\u0002\n\u0000R\u001a\u0010\u0018\u001a\u00020\u0019X\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b\u001a\u0010\u001b\"\u0004\b\u001c\u0010\u001dR\u001a\u0010\u001e\u001a\u00020\u0019X\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b\u001f\u0010\u001b\"\u0004\b \u0010\u001dR(\u0010!\u001a\u0010\u0012\u0004\u0012\u00020\u0011\u0012\u0004\u0012\u00020#\u0018\u00010\"X\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b$\u0010%\"\u0004\b&\u0010'¨\u0006C"}, d2 = {"Lcom/shilapi/xcertplay/SafeAreaEditorView;", "Landroid/view/View;", "context", "Landroid/content/Context;", "palette", "Lcom/shilapi/xcertplay/DiPlayPalette;", "<init>", "(Landroid/content/Context;Lcom/shilapi/xcertplay/DiPlayPalette;)V", "density", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "touchRadius", "dimPaint", "Landroid/graphics/Paint;", "linePaint", "borderPaint", "textPaint", "rect", "Lcom/shilapi/xcertplay/airplay/SafeAreaRect;", "sourceRect", "sourceWidth", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "sourceHeight", "activeEdge", "Lcom/shilapi/xcertplay/SafeAreaEditorView$Edge;", "interactive", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "getInteractive", "()Z", "setInteractive", "(Z)V", "dimOutside", "getDimOutside", "setDimOutside", "onRectChanged", "Lkotlin/Function1;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "getOnRectChanged", "()Lkotlin/jvm/functions/Function1;", "setOnRectChanged", "(Lkotlin/jvm/functions/Function1;)V", "applyPalette", "setRect", "value", "sourceWidthPixels", "sourceHeightPixels", "currentRectForSource", "onSizeChanged", com.shilapi.xcertplay.MapEmbedService.KEY_WIDTH, com.shilapi.xcertplay.MapEmbedService.KEY_HEIGHT, "oldWidth", "oldHeight", "onDraw", "canvas", "Landroid/graphics/Canvas;", "onTouchEvent", "event", "Landroid/view/MotionEvent;", "performClick", "nearestEdge", "x", "y", "safe", "moveEdge", "edge", "drawLabel", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Edge", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class SafeAreaEditorView extends android.view.View {
     private com.shilapi.xcertplay.SafeAreaEditorView.Edge activeEdge;
@@ -18,7 +17,6 @@ public final class SafeAreaEditorView extends android.view.View {
     private final android.graphics.Paint textPaint;
     private final float touchRadius;
 
-    /* JADX INFO: compiled from: SafeAreaEditorView.kt */
     @kotlin.Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0010\u0010\n\u0002\b\u0007\b\u0082\u0081\u0002\u0018\u00002\b\u0012\u0004\u0012\u00020\u00000\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003j\u0002\b\u0004j\u0002\b\u0005j\u0002\b\u0006j\u0002\b\u0007¨\u0006\b"}, d2 = {"Lcom/shilapi/xcertplay/SafeAreaEditorView$Edge;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Ljava/lang/String;I)V", "LEFT", "TOP", "RIGHT", "BOTTOM", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     private enum Edge {
         LEFT,
@@ -33,7 +31,6 @@ public final class SafeAreaEditorView extends android.view.View {
         }
     }
 
-    /* JADX INFO: compiled from: SafeAreaEditorView.kt */
     @kotlin.Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
     public static final /* synthetic */ class WhenMappings {
         public static final /* synthetic */ int[] $EnumSwitchMapping$0;
@@ -64,7 +61,6 @@ public final class SafeAreaEditorView extends android.view.View {
         this(context, (i & 2) != 0 ? com.shilapi.xcertplay.DiPlayPalette.INSTANCE.fpFetchDark() : diPlayPalette);
     }
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
     public SafeAreaEditorView(android.content.Context context, com.shilapi.xcertplay.DiPlayPalette diPlayPalette) {
         super(context);
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(context, "context");
@@ -96,7 +92,6 @@ public final class SafeAreaEditorView extends android.view.View {
         setClickable(true);
     }
 
-    /* JADX INFO: renamed from: fpFetchInteractive, reason: from getter */
     public final boolean getInteractive() {
         return this.interactive;
     }
@@ -109,7 +104,6 @@ public final class SafeAreaEditorView extends android.view.View {
         this.dimOutside = z;
     }
 
-    /* JADX INFO: renamed from: fpFetchDimOutside, reason: from getter */
     public final boolean getDimOutside() {
         return this.dimOutside;
     }
@@ -244,7 +238,6 @@ public final class SafeAreaEditorView extends android.view.View {
         fpSketchCaption(canvas, str4, f5 - (88.0f * f15), f7 + (f15 * 20.0f));
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     @Override // android.view.View
     public boolean onTouchEvent(android.view.MotionEvent event) throws kotlin.NoWhenBranchMatchedException {
         kotlin.jvm.functions.Function1<? super com.shilapi.xcertplay.airplay.SafeAreaRect, kotlin.Unit> function1;
@@ -327,7 +320,6 @@ public final class SafeAreaEditorView extends android.view.View {
         return null;
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     private final com.shilapi.xcertplay.airplay.SafeAreaRect fpOpMoveEdge(com.shilapi.xcertplay.airplay.SafeAreaRect safeAreaRect, com.shilapi.xcertplay.SafeAreaEditorView.Edge edge, float f, float f2) throws kotlin.NoWhenBranchMatchedException {
         int iCoerceIn = kotlin.ranges.RangesKt.coerceIn((int) f, 0, getWidth());
         int iCoerceIn2 = kotlin.ranges.RangesKt.coerceIn((int) f2, 0, getHeight());

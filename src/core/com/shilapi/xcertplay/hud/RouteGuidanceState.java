@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.hud;
 
-/* JADX INFO: compiled from: RouteGuidanceState.kt */
 @kotlin.Metadata(d1 = {"\u0000\\\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\t\n\u0002\b\u0003\n\u0002\u0010\u000b\n\u0002\b\u0004\n\u0002\u0010%\n\u0002\u0010\b\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0010\u000e\n\u0002\b\t\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\u0012\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\u0002\n\u0002\b\b\n\u0002\u0018\u0002\n\u0002\b\n\b\u0000\u0018\u0000 82\u00020\u0001:\u000278B?\u0012\u000e\b\u0002\u0010\u0002\u001a\b\u0012\u0004\u0012\u00020\u00040\u0003\u0012\b\b\u0002\u0010\u0005\u001a\u00020\u0004\u0012\b\b\u0002\u0010\u0006\u001a\u00020\u0004\u0012\b\b\u0002\u0010\u0007\u001a\u00020\b\u0012\b\b\u0002\u0010\t\u001a\u00020\u0004¢\u0006\u0004\b\n\u0010\u000bJ\u0016\u0010\u001d\u001a\u00020\u001e2\u0006\u0010\u001f\u001a\u00020\u000e2\u0006\u0010 \u001a\u00020!J\b\u0010\"\u001a\u0004\u0018\u00010#J\u0006\u0010$\u001a\u00020\bJ\u0006\u0010%\u001a\u00020&J\n\u0010'\u001a\u0004\u0018\u00010\u000fH\u0002J\u0010\u0010(\u001a\u00020\u00142\u0006\u0010)\u001a\u00020\u000fH\u0002J\u0010\u0010*\u001a\u00020\u001e2\u0006\u0010+\u001a\u00020!H\u0002J\u0010\u0010,\u001a\u00020\u001e2\u0006\u0010+\u001a\u00020!H\u0002J1\u0010-\u001a\u00020&2\u0006\u0010+\u001a\u00020!2\u001e\u0010.\u001a\u001a\u0012\u0004\u0012\u00020\u000e\u0012\u0004\u0012\u00020\u000e\u0012\u0004\u0012\u00020\u000e\u0012\u0004\u0012\u00020&0/H\u0082\bJ\u0010\u00100\u001a\u00020\b2\u0006\u0010+\u001a\u00020!H\u0002J\u0018\u00101\u001a\u00020\u000e2\u0006\u0010+\u001a\u00020!2\u0006\u00102\u001a\u00020\u000eH\u0002J\u0018\u00103\u001a\u00020\u00042\u0006\u0010+\u001a\u00020!2\u0006\u00102\u001a\u00020\u000eH\u0002J\u0018\u00104\u001a\u00020\u00042\u0006\u0010+\u001a\u00020!2\u0006\u00102\u001a\u00020\u000eH\u0002J \u00105\u001a\u00020\u00142\u0006\u0010+\u001a\u00020!2\u0006\u00102\u001a\u00020\u000e2\u0006\u00106\u001a\u00020\u000eH\u0002R\u0014\u0010\u0002\u001a\b\u0012\u0004\u0012\u00020\u00040\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0005\u001a\u00020\u0004X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0004X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0007\u001a\u00020\bX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\t\u001a\u00020\u0004X\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010\f\u001a\u000e\u0012\u0004\u0012\u00020\u000e\u0012\u0004\u0012\u00020\u000f0\rX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0010\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0011\u001a\u00020\u000eX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0012\u001a\u00020\u000eX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0013\u001a\u00020\u0014X\u0082\u000e¢\u0006\u0002\n\u0000R\u0012\u0010\u0015\u001a\u0004\u0018\u00010\u0004X\u0082\u000e¢\u0006\u0004\n\u0002\u0010\u0016R\u0012\u0010\u0017\u001a\u0004\u0018\u00010\u0004X\u0082\u000e¢\u0006\u0004\n\u0002\u0010\u0016R\u0012\u0010\u0018\u001a\u0004\u0018\u00010\u0004X\u0082\u000e¢\u0006\u0004\n\u0002\u0010\u0016R\u0012\u0010\u0019\u001a\u0004\u0018\u00010\u0004X\u0082\u000e¢\u0006\u0004\n\u0002\u0010\u0016R\u0012\u0010\u001a\u001a\u0004\u0018\u00010\u0004X\u0082\u000e¢\u0006\u0004\n\u0002\u0010\u0016R\u0012\u0010\u001b\u001a\u0004\u0018\u00010\u0004X\u0082\u000e¢\u0006\u0004\n\u0002\u0010\u0016R\u000e\u0010\u001c\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000¨\u00069"}, d2 = {"Lcom/shilapi/xcertplay/hud/RouteGuidanceState;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "nanoTime", "Lkotlin/Function0;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "staleRouteNs", "emptyListHideNs", "keepAcrossNoRoute", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "noRouteHideNs", "<init>", "(Lkotlin/jvm/functions/Function0;JJZJ)V", "maneuvers", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Lcom/shilapi/xcertplay/hud/RouteGuidanceState$Maneuver;", "routeActive", "activeIndex", "distanceMeters", "currentRoad", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "arrivalEpochSeconds", "Ljava/lang/Long;", "remainingSeconds", "remainingMeters", "emptyListSinceNs", "lastRouteUpdateNs", "noRouteSinceNs", "holdingAcrossDrop", "accept", "Lcom/shilapi/xcertplay/hud/RouteGuidanceChange;", "messageId", "payload", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "currentApple", "Lcom/shilapi/xcertplay/hud/AppleRouteManeuver;", "clear", "holdAcrossDrop", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "activeManeuver", "roadFor", "maneuver", "parseRouteUpdate", "data", "parseManeuverUpdate", "forEachTlv", "block", "Lkotlin/Function3;", "validTlvs", "u16", "offset", "u32", "u64", "utf8", "length", "Maneuver", "Companion", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class RouteGuidanceState {
     private static final long EMPTY_LIST_HIDE_NS = 3000000000L;
@@ -31,9 +30,6 @@ public final class RouteGuidanceState {
         this(null, 0L, 0L, false, 0L, 31, null);
     }
 
-    /* JADX INFO: Access modifiers changed from: package-private */
-    /* JADX INFO: renamed from: com.shilapi.xcertplay.hud.RouteGuidanceState$1, reason: invalid class name */
-    /* JADX INFO: compiled from: RouteGuidanceState.kt */
     @kotlin.Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
     public static final /* synthetic */ class AnonymousClass1 extends kotlin.jvm.internal.FunctionReferenceImpl implements kotlin.jvm.functions.Function0<java.lang.Long> {
         public static final com.shilapi.xcertplay.hud.RouteGuidanceState.AnonymousClass1 INSTANCE = new com.shilapi.xcertplay.hud.RouteGuidanceState.AnonymousClass1();
@@ -42,7 +38,6 @@ public final class RouteGuidanceState {
             super(0, java.lang.System.class, "nanoTime", "nanoTime()J", 0);
         }
 
-        /* JADX INFO: renamed from: invoke, reason: merged with bridge method [inline-methods] */
         public final java.lang.Long m533invoke() {
             return java.lang.Long.valueOf(java.lang.System.nanoTime());
         }
@@ -64,7 +59,6 @@ public final class RouteGuidanceState {
         this((i & 1) != 0 ? com.shilapi.xcertplay.hud.RouteGuidanceState.AnonymousClass1.INSTANCE : anonymousClass1, (i & 2) != 0 ? STALE_ROUTE_NS : j, (i & 4) != 0 ? EMPTY_LIST_HIDE_NS : j2, (i & 8) != 0 ? false : z, (i & 16) != 0 ? 5000000000L : j3);
     }
 
-    /* JADX INFO: compiled from: RouteGuidanceState.kt */
     @kotlin.Metadata(d1 = {"\u0000\"\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0002\b\u0002\n\u0002\u0010\u000e\n\u0002\b\f\n\u0002\u0010\u000b\n\u0002\b\u0004\b\u0082\b\u0018\u00002\u00020\u0001B\u001f\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0003\u0012\u0006\u0010\u0005\u001a\u00020\u0006¢\u0006\u0004\b\u0007\u0010\bJ\t\u0010\u000e\u001a\u00020\u0003HÆ\u0003J\t\u0010\u000f\u001a\u00020\u0003HÆ\u0003J\t\u0010\u0010\u001a\u00020\u0006HÆ\u0003J'\u0010\u0011\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u00032\b\b\u0002\u0010\u0005\u001a\u00020\u0006HÆ\u0001J\u0013\u0010\u0012\u001a\u00020\u00132\b\u0010\u0014\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010\u0015\u001a\u00020\u0003HÖ\u0001J\t\u0010\u0016\u001a\u00020\u0006HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\t\u0010\nR\u0011\u0010\u0004\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u000b\u0010\nR\u0011\u0010\u0005\u001a\u00020\u0006¢\u0006\b\n\u0000\u001a\u0004\b\f\u0010\r¨\u0006\u0017"}, d2 = {"Lcom/shilapi/xcertplay/hud/RouteGuidanceState$Maneuver;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "type", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "drivingSide", "afterRoad", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(IILjava/lang/String;)V", "getType", "()I", "getDrivingSide", "getAfterRoad", "()Ljava/lang/String;", "component1", "component2", "component3", "copy", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", "hashCode", "toString", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static final /* data */ class Maneuver {
         private final java.lang.String afterRoad;
@@ -84,17 +78,14 @@ public final class RouteGuidanceState {
             return maneuver.copy(i, i2, str);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final int getType() {
             return this.type;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final int getDrivingSide() {
             return this.drivingSide;
         }
 
-        /* JADX INFO: renamed from: component3, reason: from getter */
         public final java.lang.String getAfterRoad() {
             return this.afterRoad;
         }

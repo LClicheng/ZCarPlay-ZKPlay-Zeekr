@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.network;
 
-/* JADX INFO: compiled from: CarHotspotStartMain.kt */
 @kotlin.Metadata(d1 = {"\u0000Z\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0002\b\u0005\n\u0002\u0010\t\n\u0002\b\u0002\n\u0002\u0010\b\n\u0002\b\u0003\n\u0002\u0010\u0002\n\u0000\n\u0002\u0010\u0011\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0006\n\u0002\u0018\u0002\n\u0002\b\u0007\n\u0002\u0018\u0002\n\u0002\b\b\n\u0002\u0010\u000b\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\r\bÆ\u0002\u0018\u00002\u00020\u0001:\u0002>?B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u001b\u0010\u0011\u001a\u00020\u00122\f\u0010\u0013\u001a\b\u0012\u0004\u0012\u00020\u00050\u0014H\u0007¢\u0006\u0002\u0010\u0015J\u0012\u0010\u0016\u001a\u0004\u0018\u00010\u00172\u0006\u0010\u0018\u001a\u00020\u0005H\u0002J\u001b\u0010\u0019\u001a\u00020\u00052\f\u0010\u0013\u001a\b\u0012\u0004\u0012\u00020\u00050\u0014H\u0002¢\u0006\u0002\u0010\u001aJ\n\u0010\u001b\u001a\u0004\u0018\u00010\u0005H\u0002J\u0010\u0010\u001c\u001a\u00020\u00052\u0006\u0010\u001d\u001a\u00020\u001eH\u0002J\b\u0010\u001f\u001a\u00020\u0005H\u0002J\u0012\u0010 \u001a\u0004\u0018\u00010\u00012\u0006\u0010!\u001a\u00020\u0001H\u0002J\u0010\u0010\"\u001a\u00020\u00052\u0006\u0010#\u001a\u00020\u0005H\u0002J\u001c\u0010$\u001a\u00020\u000e2\n\u0010%\u001a\u0006\u0012\u0002\b\u00030&2\u0006\u0010'\u001a\u00020\u0005H\u0002J\b\u0010(\u001a\u00020\u0005H\u0002J\b\u0010)\u001a\u00020\u0005H\u0002J\u000e\u0010*\u001a\u00020\u00052\u0006\u0010+\u001a\u00020\u0005J\u0012\u0010,\u001a\u0004\u0018\u00010\u00052\b\u0010-\u001a\u0004\u0018\u00010\u0005J\u0010\u0010.\u001a\u00020/2\b\u00100\u001a\u0004\u0018\u00010\u0005J\u0016\u00101\u001a\u00020\u00052\u0006\u0010+\u001a\u00020\u00052\u0006\u00102\u001a\u000203J\u000e\u00104\u001a\u00020\u00052\u0006\u0010+\u001a\u00020\u0005J\u0012\u00105\u001a\u0004\u0018\u00010\u00052\b\u0010-\u001a\u0004\u0018\u00010\u0005J\u0012\u00106\u001a\u0004\u0018\u00010\u00052\b\u0010-\u001a\u0004\u0018\u00010\u0005J\u0010\u00107\u001a\u00020/2\b\u00100\u001a\u0004\u0018\u00010\u0005J\u0012\u00108\u001a\u0004\u0018\u00010\u00052\b\u00100\u001a\u0004\u0018\u00010\u0005J\u0010\u00109\u001a\u00020\u00052\b\u00100\u001a\u0004\u0018\u00010\u0005J\u0017\u0010:\u001a\u0004\u0018\u00010\u000e2\b\u00100\u001a\u0004\u0018\u00010\u0005¢\u0006\u0002\u0010;J\u001c\u0010<\u001a\u0004\u0018\u00010\u00052\b\u00100\u001a\u0004\u0018\u00010\u00052\u0006\u0010=\u001a\u00020\u000eH\u0002R\u000e\u0010\u0004\u001a\u00020\u0005X\u0080T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0005X\u0080T¢\u0006\u0002\n\u0000R\u000e\u0010\u0007\u001a\u00020\u0005X\u0080T¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\t\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\n\u001a\u00020\u000bX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\f\u001a\u00020\u000bX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\r\u001a\u00020\u000eX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u000f\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0010\u001a\u00020\u000eX\u0082T¢\u0006\u0002\n\u0000¨\u0006@"}, d2 = {"Lcom/shilapi/xcertplay/network/CarHotspotStartMain;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "HEADER", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "APCONFIG_HEADER", "APCONFIG_READ_HEADER", "APCONFIG_COMMAND", "APCONFIG_READ_COMMAND", "DEADLINE_MS", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "RESULT_WAIT_MS", "TETHERING_WIFI", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "SHELL_PACKAGE", "NO_RESULT", "main", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "args", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "([Ljava/lang/String;)V", "service", "Landroid/os/IBinder;", "name", "apConfig", "([Ljava/lang/String;)Ljava/lang/String;", "readPassphrase", "readAsciiLine", "input", "Ljava/io/InputStream;", "apConfigRead", "currentSoftAp", "wifi", "b64", "value", "staticInt", "type", "Ljava/lang/Class;", "field", "startWithConnectivity", "startWithTetheringManager", "command", "apk", "parse", "output", "accepted", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "reply", "apConfigCommand", "credentials", "Lcom/shilapi/xcertplay/network/HotspotCredentials;", "apConfigReadCommand", "parseApConfig", "parseApConfigRead", "apConfigAccepted", "apConfigSsid", "apConfigPassphrase", "apConfigSecurity", "(Ljava/lang/String;)Ljava/lang/Integer;", "apConfigField", "index", "ShellContext", "Answer", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class CarHotspotStartMain {
     private static final java.lang.String APCONFIG_COMMAND = "apconfig";
@@ -15,7 +14,6 @@ public final class CarHotspotStartMain {
     private static final java.lang.String SHELL_PACKAGE = "com.android.shell";
     private static final int TETHERING_WIFI = 0;
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final android.os.IBinder startWithTetheringManager$lambda$14(android.os.IBinder iBinder) {
         return iBinder;
     }
@@ -61,7 +59,6 @@ public final class CarHotspotStartMain {
         throw new java.lang.RuntimeException("System.exit returned normally, while it was supposed to halt JVM.");
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void main$lambda$0() throws java.lang.InterruptedException {
         java.lang.Thread.sleep(10000L);
         java.lang.System.exit(2);
@@ -76,35 +73,6 @@ public final class CarHotspotStartMain {
         return null;
     }
 
-    /* JADX WARN: Code duplicated, block: B:106:0x01c7  */
-    /* JADX WARN: Code duplicated, block: B:109:0x01cc  */
-    /* JADX WARN: Code duplicated, block: B:110:0x01cf  */
-    /* JADX WARN: Code duplicated, block: B:113:0x01d4  */
-    /* JADX WARN: Code duplicated, block: B:115:0x01de  */
-    /* JADX WARN: Code duplicated, block: B:118:0x0217  */
-    /* JADX WARN: Code duplicated, block: B:127:0x0245 A[RETURN] */
-    /* JADX WARN: Code duplicated, block: B:128:0x0246  */
-    /* JADX WARN: Code duplicated, block: B:130:0x0254  */
-    /* JADX WARN: Code duplicated, block: B:131:0x0258  */
-    /* JADX WARN: Code duplicated, block: B:134:0x0263  */
-    /* JADX WARN: Code duplicated, block: B:136:0x0276 A[RETURN] */
-    /* JADX WARN: Code duplicated, block: B:144:0x0240 A[SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:37:0x00ac  */
-    /* JADX WARN: Code duplicated, block: B:38:0x00af  */
-    /* JADX WARN: Code duplicated, block: B:40:0x00b2  */
-    /* JADX WARN: Code duplicated, block: B:43:0x00bc  */
-    /* JADX WARN: Code duplicated, block: B:46:0x00c0  */
-    /* JADX WARN: Code duplicated, block: B:62:0x0102  */
-    /* JADX WARN: Code duplicated, block: B:65:0x0107  */
-    /* JADX WARN: Code duplicated, block: B:66:0x010b  */
-    /* JADX WARN: Code duplicated, block: B:79:0x0134  */
-    /* JADX WARN: Code duplicated, block: B:81:0x0142  */
-    /* JADX WARN: Code duplicated, block: B:84:0x0155  */
-    /* JADX WARN: Code duplicated, block: B:86:0x0158  */
-    /* JADX WARN: Code duplicated, block: B:87:0x015d  */
-    /* JADX WARN: Code duplicated, block: B:89:0x0172  */
-    /* JADX WARN: Code duplicated, block: B:92:0x0199  */
-    /* JADX WARN: Instruction removed from duplicated block: B:134:0x0263, please report this as an issue */
     private final java.lang.String fpApSpec(java.lang.String[] strArr) throws java.lang.IllegalAccessException, java.lang.NoSuchMethodException, java.lang.InstantiationException, java.lang.ClassNotFoundException, java.lang.reflect.InvocationTargetException {
         java.lang.Object objInvoke;
         java.lang.Object objNewInstance;
@@ -669,9 +637,6 @@ public final class CarHotspotStartMain {
         return answer.await();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX WARN: Can't fix incorrect switch cases order, some code will duplicate */
-    /* JADX WARN: Failed to restore switch over string. Please report as a decompilation issue */
     public static final java.lang.Object startWithTetheringManager$lambda$15(com.shilapi.xcertplay.network.CarHotspotStartMain.Answer answer, java.lang.Object obj, java.lang.reflect.Method method, java.lang.Object[] objArr) {
         java.lang.String name = method.getName();
         if (name != null) {
@@ -709,7 +674,6 @@ public final class CarHotspotStartMain {
         return null;
     }
 
-    /* JADX INFO: compiled from: CarHotspotStartMain.kt */
     @kotlin.Metadata(d1 = {"\u0000\u0014\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0002\b\u0003\b\u0002\u0018\u00002\u00020\u0001B\u0007¢\u0006\u0004\b\u0002\u0010\u0003J\b\u0010\u0004\u001a\u00020\u0005H\u0016J\b\u0010\u0006\u001a\u00020\u0005H\u0016J\n\u0010\u0007\u001a\u0004\u0018\u00010\u0005H\u0016¨\u0006\b"}, d2 = {"Lcom/shilapi/xcertplay/network/CarHotspotStartMain$ShellContext;", "Landroid/content/ContextWrapper;", "<init>", "()V", "getPackageName", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "getOpPackageName", "getAttributionTag", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static final class ShellContext extends android.content.ContextWrapper {
         @Override // android.content.ContextWrapper, android.content.Context
@@ -732,8 +696,6 @@ public final class CarHotspotStartMain {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX INFO: compiled from: CarHotspotStartMain.kt */
     @kotlin.Metadata(d1 = {"\u0000*\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0002\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0000\b\u0002\u0018\u00002\u00020\u0001B\u0007¢\u0006\u0004\b\u0002\u0010\u0003J\u000e\u0010\b\u001a\u00020\t2\u0006\u0010\n\u001a\u00020\u000bJ\u0006\u0010\f\u001a\u00020\rR\u000e\u0010\u0004\u001a\u00020\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0007X\u0082\u0004¢\u0006\u0002\n\u0000¨\u0006\u000e"}, d2 = {"Lcom/shilapi/xcertplay/network/CarHotspotStartMain$Answer;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "code", "Ljava/util/concurrent/atomic/AtomicInteger;", "answered", "Ljava/util/concurrent/CountDownLatch;", "set", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "value", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "await", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     static final class Answer {
         private final java.util.concurrent.atomic.AtomicInteger code = new java.util.concurrent.atomic.AtomicInteger(com.shilapi.xcertplay.network.CarHotspotStartMain.NO_RESULT);
@@ -758,8 +720,6 @@ public final class CarHotspotStartMain {
         return "CLASSPATH=" + ("'" + kotlin.text.StringsKt.replace$default(apk, "'", "'\"'\"'", false, 4, (java.lang.Object) null) + "'") + " app_process /system/bin " + com.shilapi.xcertplay.network.CarHotspotStartMain.class.getName();
     }
 
-    /* JADX INFO: renamed from: com.shilapi.xcertplay.network.CarHotspotStartMain$parse$1, reason: invalid class name */
-    /* JADX INFO: compiled from: CarHotspotStartMain.kt */
     @kotlin.Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
     static final /* synthetic */ class AnonymousClass1 extends kotlin.jvm.internal.FunctionReferenceImpl implements kotlin.jvm.functions.Function1<java.lang.String, java.lang.String> {
         public static final com.shilapi.xcertplay.network.CarHotspotStartMain.AnonymousClass1 INSTANCE = new com.shilapi.xcertplay.network.CarHotspotStartMain.AnonymousClass1();

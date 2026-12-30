@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay;
 
-/* JADX INFO: compiled from: DiPlayActivity.kt */
 @kotlin.Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
 final /* synthetic */ class DiPlayActivity$modularPackagePicker$1 implements androidx.activity.result.ActivityResultCallback, kotlin.jvm.internal.FunctionAdapter {
     final /* synthetic */ com.shilapi.xcertplay.DiPlayActivity $tmp0;
@@ -24,7 +23,6 @@ final /* synthetic */ class DiPlayActivity$modularPackagePicker$1 implements and
         return getFunctionDelegate().hashCode();
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     public final void onActivityResult(android.net.Uri uri) throws kotlin.NoWhenBranchMatchedException, java.io.IOException {
         this.$tmp0.importModularPackageUri(uri);
     }

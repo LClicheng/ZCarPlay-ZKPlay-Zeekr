@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.media;
 
-/* JADX INFO: compiled from: SubscriptionRecovery.kt */
 @kotlin.Metadata(d1 = {"\u0000p\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0002\b\u0003\n\u0002\u0010\b\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0012\n\u0000\n\u0002\u0010$\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0007\n\u0002\u0010\u000b\n\u0002\b\u0003\n\u0002\u0010 \n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0010\u0002\n\u0002\b\u0005\bÆ\u0002\u0018\u00002\u00020\u0001:\u00015B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0018\u0010\r\u001a\n \u000f*\u0004\u0018\u00010\u000e0\u000e2\u0006\u0010\u0010\u001a\u00020\u0011H\u0002J\u0010\u0010\u0012\u001a\u00020\u00132\u0006\u0010\u0010\u001a\u00020\u0011H\u0002J$\u0010\u0014\u001a\u00020\u00152\u0006\u0010\u0010\u001a\u00020\u00112\u0012\u0010\u0016\u001a\u000e\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u00050\u0017H\u0002J$\u0010\u0018\u001a\u000e\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u00050\u00172\u0006\u0010\u0010\u001a\u00020\u00112\u0006\u0010\u0019\u001a\u00020\u0015H\u0002J\"\u0010\u001a\u001a\u000e\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u00050\u00172\u0006\u0010\u0010\u001a\u00020\u00112\u0006\u0010\u001b\u001a\u00020\u001cJ\"\u0010\u001d\u001a\u000e\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u00050\u00172\u0006\u0010\u0010\u001a\u00020\u00112\u0006\u0010\u001e\u001a\u00020\u001fJ\n\u0010 \u001a\u0004\u0018\u00010\u001fH\u0002J+\u0010\"\u001a\u000e\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u00050\u00172\u0006\u0010\u0010\u001a\u00020\u00112\b\u0010#\u001a\u0004\u0018\u00010\u001fH\u0000¢\u0006\u0002\b$J\u001a\u0010%\u001a\u0004\u0018\u00010\u00052\u0006\u0010\u0010\u001a\u00020\u00112\u0006\u0010\u0019\u001a\u00020\u0015H\u0002J\u000e\u0010&\u001a\u00020'2\u0006\u0010\u0010\u001a\u00020\u0011J\u000e\u0010(\u001a\u00020\u00052\u0006\u0010\u0010\u001a\u00020\u0011J\u001a\u0010)\u001a\u0004\u0018\u00010\u00052\u0006\u0010\u0010\u001a\u00020\u00112\u0006\u0010\u0019\u001a\u00020\u0015H\u0002J\u0014\u0010*\u001a\b\u0012\u0004\u0012\u00020,0+2\u0006\u0010\u0010\u001a\u00020\u0011J\u001c\u0010-\u001a\u000e\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u00050\u00172\u0006\u0010\u0010\u001a\u00020\u0011H\u0002J!\u0010.\u001a\u000e\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u00050\u00172\u0006\u0010\u0010\u001a\u00020\u0011H\u0000¢\u0006\u0002\b/J)\u00100\u001a\u0002012\u0006\u0010\u0010\u001a\u00020\u00112\u0012\u00102\u001a\u000e\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u00050\u0017H\u0000¢\u0006\u0002\b3J\u0016\u00104\u001a\u0002012\u0006\u0010\u0010\u001a\u00020\u00112\u0006\u0010\u001b\u001a\u00020\u001cR\u000e\u0010\u0004\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0007\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\tX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\n\u001a\u00020\u000bX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\f\u001a\u00020\u000bX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010!\u001a\u00020\u000bX\u0082\u0004¢\u0006\u0002\n\u0000¨\u00066"}, d2 = {"Lcom/shilapi/xcertplay/media/SubscriptionRecovery;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "name", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "fileName", "folder", "limit", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "extensionId", "Lkotlin/text/Regex;", "token", "prefs", "Landroid/content/SharedPreferences;", "kotlin.jvm.PlatformType", "app", "Landroid/content/Context;", "key", "Ljavax/crypto/spec/SecretKeySpec;", "encode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "grants", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "decode", "bytes", "readDocument", "uri", "Landroid/net/Uri;", "readFile", "file", "Ljava/io/File;", "downloadFolder", "backupName", "savedDownloads", "directory", "savedDownloads$shared", "saveDownload", "hasExportableGrants", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "exportToHeadUnitStorage", "savePublicBackup", "scanLocalRecoveryFiles", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Lcom/shilapi/xcertplay/media/SubscriptionRecovery$RecoveryCandidate;", "privateGrants", "available", "available$shared", "remember", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "received", "remember$shared", "exportDocument", "RecoveryCandidate", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class SubscriptionRecovery {
     public static final java.lang.String fileName = "ZCarPlay-recovery.zkr";
@@ -19,7 +18,6 @@ public final class SubscriptionRecovery {
         return app.getSharedPreferences("zcplay_recovery_v1", 0);
     }
 
-    /* JADX INFO: compiled from: SubscriptionRecovery.kt */
     @kotlin.Metadata(d1 = {"\u00000\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\u000e\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\t\n\u0002\b\u000f\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0010\b\n\u0002\b\u0002\b\u0086\b\u0018\u00002\u00020\u0001B'\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0003\u0012\u0006\u0010\u0005\u001a\u00020\u0006\u0012\u0006\u0010\u0007\u001a\u00020\b¢\u0006\u0004\b\t\u0010\nJ\t\u0010\u0012\u001a\u00020\u0003HÆ\u0003J\t\u0010\u0013\u001a\u00020\u0003HÆ\u0003J\t\u0010\u0014\u001a\u00020\u0006HÆ\u0003J\t\u0010\u0015\u001a\u00020\bHÆ\u0003J1\u0010\u0016\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u00032\b\b\u0002\u0010\u0005\u001a\u00020\u00062\b\b\u0002\u0010\u0007\u001a\u00020\bHÆ\u0001J\u0013\u0010\u0017\u001a\u00020\u00182\b\u0010\u0019\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010\u001a\u001a\u00020\u001bHÖ\u0001J\t\u0010\u001c\u001a\u00020\u0003HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u000b\u0010\fR\u0011\u0010\u0004\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\r\u0010\fR\u0011\u0010\u0005\u001a\u00020\u0006¢\u0006\b\n\u0000\u001a\u0004\b\u000e\u0010\u000fR\u0011\u0010\u0007\u001a\u00020\b¢\u0006\b\n\u0000\u001a\u0004\b\u0010\u0010\u0011¨\u0006\u001d"}, d2 = {"Lcom/shilapi/xcertplay/media/SubscriptionRecovery$RecoveryCandidate;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "displayName", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "locationHint", "uri", "Landroid/net/Uri;", "lastModifiedMs", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Ljava/lang/String;Ljava/lang/String;Landroid/net/Uri;J)V", "getDisplayName", "()Ljava/lang/String;", "getLocationHint", "getUri", "()Landroid/net/Uri;", "getLastModifiedMs", "()J", "component1", "component2", "component3", "component4", "copy", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", "hashCode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "toString", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final /* data */ class RecoveryCandidate {
         private final java.lang.String displayName;
@@ -44,22 +42,18 @@ public final class SubscriptionRecovery {
             return recoveryCandidate.copy(str, str2, uri2, j);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final java.lang.String getDisplayName() {
             return this.displayName;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final java.lang.String getLocationHint() {
             return this.locationHint;
         }
 
-        /* JADX INFO: renamed from: component3, reason: from getter */
         public final android.net.Uri getUri() {
             return this.uri;
         }
 
-        /* JADX INFO: renamed from: component4, reason: from getter */
         public final long getLastModifiedMs() {
             return this.lastModifiedMs;
         }
@@ -246,7 +240,6 @@ public final class SubscriptionRecovery {
         throw new java.lang.IllegalArgumentException("Failed requirement.".toString());
     }
 
-    /* JADX WARN: Code duplicated, block: B:5:0x000e  */
     private final java.io.File fpPullFolder() {
         java.lang.Object obj;
         java.io.File file;
@@ -291,14 +284,12 @@ public final class SubscriptionRecovery {
                 }
             });
             final java.util.Comparator comparator = new java.util.Comparator() { // from class: com.shilapi.xcertplay.media.SubscriptionRecovery$savedDownloads$lambda$12$$inlined$compareByDescending$1
-                /* JADX WARN: Multi-variable type inference failed */
                 @Override // java.util.Comparator
                 public final int compare(T t, T t2) {
                     return kotlin.comparisons.ComparisonsKt.compareValues(java.lang.Long.valueOf(((java.io.File) t2).lastModified()), java.lang.Long.valueOf(((java.io.File) t).lastModified()));
                 }
             };
             for (java.io.File file : kotlin.sequences.SequencesKt.take(kotlin.sequences.SequencesKt.sortedWith(sequenceFilter, new java.util.Comparator() { // from class: com.shilapi.xcertplay.media.SubscriptionRecovery$savedDownloads$lambda$12$$inlined$thenByDescending$1
-                /* JADX WARN: Multi-variable type inference failed */
                 @Override // java.util.Comparator
                 public final int compare(T t, T t2) {
                     int iCompare = comparator.compare(t, t2);
@@ -338,7 +329,6 @@ public final class SubscriptionRecovery {
         return linkedHashMap;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean savedDownloads$lambda$12$lambda$6(java.io.File file) {
         kotlin.text.Regex regex = backupName;
         java.lang.String name2 = file.getName();
@@ -501,119 +491,6 @@ public final class SubscriptionRecovery {
         return fpStorePull(context, bArr);
     }
 
-    /* JADX WARN: Code duplicated, block: B:139:0x03c1  */
-    /* JADX WARN: Multi-variable type inference failed */
-    /* JADX WARN: Type inference failed for: r13v15, types: [java.lang.StringBuilder] */
-    /* JADX WARN: Type inference failed for: r15v1 */
-    /* JADX WARN: Type inference failed for: r15v6, types: [java.lang.StringBuilder] */
-    /* JADX WARN: Type inference failed for: r15v7, types: [java.lang.StringBuilder] */
-    /* JADX WARN: Type inference failed for: r15v8, types: [java.lang.StringBuilder] */
-    /* JADX WARN: Type inference failed for: r16v0 */
-    /* JADX WARN: Type inference failed for: r16v1 */
-    /* JADX WARN: Type inference failed for: r16v10 */
-    /* JADX WARN: Type inference failed for: r16v11 */
-    /* JADX WARN: Type inference failed for: r16v12 */
-    /* JADX WARN: Type inference failed for: r16v13 */
-    /* JADX WARN: Type inference failed for: r16v14 */
-    /* JADX WARN: Type inference failed for: r16v15 */
-    /* JADX WARN: Type inference failed for: r16v16 */
-    /* JADX WARN: Type inference failed for: r16v17 */
-    /* JADX WARN: Type inference failed for: r16v18 */
-    /* JADX WARN: Type inference failed for: r16v19 */
-    /* JADX WARN: Type inference failed for: r16v2, types: [android.content.ContentResolver] */
-    /* JADX WARN: Type inference failed for: r16v3 */
-    /* JADX WARN: Type inference failed for: r16v4 */
-    /* JADX WARN: Type inference failed for: r16v5 */
-    /* JADX WARN: Type inference failed for: r16v6 */
-    /* JADX WARN: Type inference failed for: r16v7 */
-    /* JADX WARN: Type inference failed for: r16v8 */
-    /* JADX WARN: Type inference failed for: r16v9 */
-    /* JADX WARN: Type inference failed for: r17v0 */
-    /* JADX WARN: Type inference failed for: r17v1 */
-    /* JADX WARN: Type inference failed for: r17v10 */
-    /* JADX WARN: Type inference failed for: r17v11 */
-    /* JADX WARN: Type inference failed for: r17v12 */
-    /* JADX WARN: Type inference failed for: r17v17 */
-    /* JADX WARN: Type inference failed for: r17v2, types: [android.net.Uri] */
-    /* JADX WARN: Type inference failed for: r17v20 */
-    /* JADX WARN: Type inference failed for: r17v23 */
-    /* JADX WARN: Type inference failed for: r17v24 */
-    /* JADX WARN: Type inference failed for: r17v25 */
-    /* JADX WARN: Type inference failed for: r17v26 */
-    /* JADX WARN: Type inference failed for: r17v27 */
-    /* JADX WARN: Type inference failed for: r17v28 */
-    /* JADX WARN: Type inference failed for: r17v29 */
-    /* JADX WARN: Type inference failed for: r17v3 */
-    /* JADX WARN: Type inference failed for: r17v30 */
-    /* JADX WARN: Type inference failed for: r17v31 */
-    /* JADX WARN: Type inference failed for: r17v4 */
-    /* JADX WARN: Type inference failed for: r17v5 */
-    /* JADX WARN: Type inference failed for: r17v6 */
-    /* JADX WARN: Type inference failed for: r17v7 */
-    /* JADX WARN: Type inference failed for: r17v8 */
-    /* JADX WARN: Type inference failed for: r17v9 */
-    /* JADX WARN: Type inference failed for: r18v0 */
-    /* JADX WARN: Type inference failed for: r18v1 */
-    /* JADX WARN: Type inference failed for: r18v10 */
-    /* JADX WARN: Type inference failed for: r18v11 */
-    /* JADX WARN: Type inference failed for: r18v12 */
-    /* JADX WARN: Type inference failed for: r18v15 */
-    /* JADX WARN: Type inference failed for: r18v16 */
-    /* JADX WARN: Type inference failed for: r18v17 */
-    /* JADX WARN: Type inference failed for: r18v18 */
-    /* JADX WARN: Type inference failed for: r18v19 */
-    /* JADX WARN: Type inference failed for: r18v2, types: [java.lang.String[]] */
-    /* JADX WARN: Type inference failed for: r18v20 */
-    /* JADX WARN: Type inference failed for: r18v21 */
-    /* JADX WARN: Type inference failed for: r18v22 */
-    /* JADX WARN: Type inference failed for: r18v23 */
-    /* JADX WARN: Type inference failed for: r18v24 */
-    /* JADX WARN: Type inference failed for: r18v25 */
-    /* JADX WARN: Type inference failed for: r18v26 */
-    /* JADX WARN: Type inference failed for: r18v27 */
-    /* JADX WARN: Type inference failed for: r18v28 */
-    /* JADX WARN: Type inference failed for: r18v29 */
-    /* JADX WARN: Type inference failed for: r18v3 */
-    /* JADX WARN: Type inference failed for: r18v4 */
-    /* JADX WARN: Type inference failed for: r18v5 */
-    /* JADX WARN: Type inference failed for: r18v6 */
-    /* JADX WARN: Type inference failed for: r18v7 */
-    /* JADX WARN: Type inference failed for: r18v8 */
-    /* JADX WARN: Type inference failed for: r18v9 */
-    /* JADX WARN: Type inference failed for: r2v0, types: [java.lang.String] */
-    /* JADX WARN: Type inference failed for: r2v1 */
-    /* JADX WARN: Type inference failed for: r2v17 */
-    /* JADX WARN: Type inference failed for: r2v18 */
-    /* JADX WARN: Type inference failed for: r2v2 */
-    /* JADX WARN: Type inference failed for: r2v20, types: [java.lang.String] */
-    /* JADX WARN: Type inference failed for: r2v31 */
-    /* JADX WARN: Type inference failed for: r2v8 */
-    /* JADX WARN: Type inference failed for: r6v0, types: [java.lang.String] */
-    /* JADX WARN: Type inference failed for: r6v1 */
-    /* JADX WARN: Type inference failed for: r6v10 */
-    /* JADX WARN: Type inference failed for: r6v11 */
-    /* JADX WARN: Type inference failed for: r6v12 */
-    /* JADX WARN: Type inference failed for: r6v13 */
-    /* JADX WARN: Type inference failed for: r6v14 */
-    /* JADX WARN: Type inference failed for: r6v15 */
-    /* JADX WARN: Type inference failed for: r6v16 */
-    /* JADX WARN: Type inference failed for: r6v17 */
-    /* JADX WARN: Type inference failed for: r6v18, types: [java.lang.String] */
-    /* JADX WARN: Type inference failed for: r6v2 */
-    /* JADX WARN: Type inference failed for: r6v27 */
-    /* JADX WARN: Type inference failed for: r6v28 */
-    /* JADX WARN: Type inference failed for: r6v29 */
-    /* JADX WARN: Type inference failed for: r6v30 */
-    /* JADX WARN: Type inference failed for: r6v8 */
-    /* JADX WARN: Type inference failed for: r6v9 */
-    /* JADX WARN: Type inference failed for: r7v0, types: [java.util.ArrayList] */
-    /* JADX WARN: Type inference failed for: r7v1 */
-    /* JADX WARN: Type inference failed for: r7v15 */
-    /* JADX WARN: Type inference failed for: r7v2 */
-    /* JADX WARN: Type inference failed for: r7v3 */
-    /* JADX WARN: Type inference failed for: r7v30 */
-    /* JADX WARN: Type inference failed for: r7v6 */
-    /* JADX WARN: Unreachable blocks removed: 2, instructions: 5 */
     public final java.util.List<com.shilapi.xcertplay.media.SubscriptionRecovery.RecoveryCandidate> fpSweepNativeRescueFiles(android.content.Context context) {
         ?? r18;
         ?? r17;
@@ -949,7 +826,6 @@ public final class SubscriptionRecovery {
             }
         }
         return kotlin.collections.CollectionsKt.sortedWith((java.lang.Iterable) r113, new java.util.Comparator() { // from class: com.shilapi.xcertplay.media.SubscriptionRecovery$scanLocalRecoveryFiles$$inlined$sortedByDescending$1
-            /* JADX WARN: Multi-variable type inference failed */
             @Override // java.util.Comparator
             public final int compare(T t, T t2) {
                 return kotlin.comparisons.ComparisonsKt.compareValues(java.lang.Long.valueOf(((com.shilapi.xcertplay.media.SubscriptionRecovery.RecoveryCandidate) t2).fpFetchFinalModifiedMs()), java.lang.Long.valueOf(((com.shilapi.xcertplay.media.SubscriptionRecovery.RecoveryCandidate) t).fpFetchFinalModifiedMs()));
@@ -1080,14 +956,6 @@ public final class SubscriptionRecovery {
         }
     }
 
-    /* JADX WARN: Code duplicated, block: B:31:0x00af A[DONT_GENERATE] */
-    /* JADX WARN: Code duplicated, block: B:33:0x00b1 A[Catch: all -> 0x00fb, TRY_ENTER, TryCatch #0 {, blocks: (B:3:0x0001, B:4:0x001a, B:6:0x0020, B:8:0x003c, B:10:0x0046, B:11:0x0052, B:15:0x005a, B:24:0x0095, B:28:0x009f, B:33:0x00b1, B:35:0x00ba, B:37:0x00d5, B:39:0x00db, B:42:0x00eb, B:43:0x00f2, B:44:0x00f3, B:45:0x00fa, B:18:0x006a, B:19:0x0072, B:21:0x0078), top: B:49:0x0001 }] */
-    /* JADX WARN: Code duplicated, block: B:35:0x00ba A[Catch: all -> 0x00fb, TryCatch #0 {, blocks: (B:3:0x0001, B:4:0x001a, B:6:0x0020, B:8:0x003c, B:10:0x0046, B:11:0x0052, B:15:0x005a, B:24:0x0095, B:28:0x009f, B:33:0x00b1, B:35:0x00ba, B:37:0x00d5, B:39:0x00db, B:42:0x00eb, B:43:0x00f2, B:44:0x00f3, B:45:0x00fa, B:18:0x006a, B:19:0x0072, B:21:0x0078), top: B:49:0x0001 }] */
-    /* JADX WARN: Code duplicated, block: B:37:0x00d5 A[Catch: all -> 0x00fb, TryCatch #0 {, blocks: (B:3:0x0001, B:4:0x001a, B:6:0x0020, B:8:0x003c, B:10:0x0046, B:11:0x0052, B:15:0x005a, B:24:0x0095, B:28:0x009f, B:33:0x00b1, B:35:0x00ba, B:37:0x00d5, B:39:0x00db, B:42:0x00eb, B:43:0x00f2, B:44:0x00f3, B:45:0x00fa, B:18:0x006a, B:19:0x0072, B:21:0x0078), top: B:49:0x0001 }] */
-    /* JADX WARN: Code duplicated, block: B:39:0x00db A[Catch: all -> 0x00fb, TRY_LEAVE, TryCatch #0 {, blocks: (B:3:0x0001, B:4:0x001a, B:6:0x0020, B:8:0x003c, B:10:0x0046, B:11:0x0052, B:15:0x005a, B:24:0x0095, B:28:0x009f, B:33:0x00b1, B:35:0x00ba, B:37:0x00d5, B:39:0x00db, B:42:0x00eb, B:43:0x00f2, B:44:0x00f3, B:45:0x00fa, B:18:0x006a, B:19:0x0072, B:21:0x0078), top: B:49:0x0001 }] */
-    /* JADX WARN: Code duplicated, block: B:42:0x00eb A[Catch: all -> 0x00fb, TRY_ENTER, TryCatch #0 {, blocks: (B:3:0x0001, B:4:0x001a, B:6:0x0020, B:8:0x003c, B:10:0x0046, B:11:0x0052, B:15:0x005a, B:24:0x0095, B:28:0x009f, B:33:0x00b1, B:35:0x00ba, B:37:0x00d5, B:39:0x00db, B:42:0x00eb, B:43:0x00f2, B:44:0x00f3, B:45:0x00fa, B:18:0x006a, B:19:0x0072, B:21:0x0078), top: B:49:0x0001 }] */
-    /* JADX WARN: Code duplicated, block: B:44:0x00f3 A[Catch: all -> 0x00fb, TryCatch #0 {, blocks: (B:3:0x0001, B:4:0x001a, B:6:0x0020, B:8:0x003c, B:10:0x0046, B:11:0x0052, B:15:0x005a, B:24:0x0095, B:28:0x009f, B:33:0x00b1, B:35:0x00ba, B:37:0x00d5, B:39:0x00db, B:42:0x00eb, B:43:0x00f2, B:44:0x00f3, B:45:0x00fa, B:18:0x006a, B:19:0x0072, B:21:0x0078), top: B:49:0x0001 }] */
-    /* JADX WARN: Instruction removed from duplicated block: B:31:0x00af, please report this as an issue */
     public final synchronized void remember$shared(android.content.Context app, java.util.Map<java.lang.String, java.lang.String> received) {
         java.util.Map<java.lang.String, java.lang.String> mapPlus;
         byte[] bArrEncode;

@@ -36,7 +36,6 @@ import org.bouncycastle.i18n.ErrorBundle;
 import org.json.JSONArray;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: ZkModPackageParser.kt */
 @Metadata(d1 = {"\u0000d\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0002\b\u0005\n\u0002\u0010\t\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0012\n\u0000\n\u0002\u0010$\n\u0000\n\u0002\u0018\u0002\n\u0002\b\b\bÆ\u0002\u0018\u00002\u00020\u0001:\u0003*+,B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u000e\u0010\u0011\u001a\u00020\u00122\u0006\u0010\u0013\u001a\u00020\u0014J(\u0010\u0015\u001a\u00020\u00162\u0006\u0010\u0013\u001a\u00020\u00142\u0006\u0010\u0017\u001a\u00020\u00182\u0006\u0010\u0019\u001a\u00020\u00052\b\b\u0002\u0010\u001a\u001a\u00020\u0012J0\u0010\u001b\u001a\u00020\u001c2\u0006\u0010\u0013\u001a\u00020\u00142\u0006\u0010\u0017\u001a\u00020\u00182\u0006\u0010\u0019\u001a\u00020\u00052\u0006\u0010\u001d\u001a\u00020\u00142\b\b\u0002\u0010\u001a\u001a\u00020\u0012J\u0010\u0010\u001e\u001a\u0004\u0018\u00010\u001f2\u0006\u0010 \u001a\u00020!J\u001e\u0010\"\u001a\u0010\u0012\u0004\u0012\u00020\u0007\u0012\u0004\u0012\u00020!\u0018\u00010#2\u0006\u0010\u0013\u001a\u00020\u0014H\u0002J#\u0010\"\u001a\u0010\u0012\u0004\u0012\u00020\u0007\u0012\u0004\u0012\u00020!\u0018\u00010#2\u0006\u0010$\u001a\u00020%H\u0000¢\u0006\u0002\b&J\u0019\u0010'\u001a\u0004\u0018\u00010\u00072\b\u0010(\u001a\u0004\u0018\u00010\u0007H\u0000¢\u0006\u0002\b)R\u000e\u0010\u0004\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0007X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\u0007X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\t\u001a\u00020\u0007X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\n\u001a\u00020\u0007X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u000b\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\f\u001a\u00020\rX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u000e\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u000f\u001a\u00020\u0010X\u0082\u0004¢\u0006\u0002\n\u0000¨\u0006-"}, d2 = {"Lcom/zcplay/shell/runtime/ZkModPackageParser;", "", "<init>", "()V", "SUPPORTED_SCHEMA_VERSION", "", "MANIFEST_ENTRY", "", "BUNDLE_MANIFEST_ENTRY", "SIGNATURE_ENTRY", "DELEGATED_CERT_ENTRY", "MAX_ENTRIES", "MAX_UNCOMPRESSED_BYTES", "", "MAX_MANIFEST_BYTES", "SAFE_MODULE_ID", "Lkotlin/text/Regex;", "isBundleArchive", "", "file", "Ljava/io/File;", "parseAndVerifyModule", "Lcom/zcplay/shell/runtime/ZkModPackageParser$ParseResult;", "verifier", "Lcom/zcplay/shell/runtime/ZkModSignatureVerifier;", "currentShellApi", "allowUnsignedForDev", "parseAndVerifyBundle", "Lcom/zcplay/shell/runtime/ZkModPackageParser$BundleParseResult;", "tempDir", "parseManifest", "Lcom/zcplay/shell/api/ModuleDescriptor;", "manifestBytes", "", "readSafeZipEntries", "", "input", "Ljava/io/InputStream;", "readSafeZipEntries$shell_runtime", "normalizeEntryName", "raw", "normalizeEntryName$shell_runtime", "VerifiedPackage", "ParseResult", "BundleParseResult", "shell-runtime"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class ZkModPackageParser {
     public static final String BUNDLE_MANIFEST_ENTRY = "bundle-manifest.json";
@@ -53,7 +52,6 @@ public final class ZkModPackageParser {
     private ZkModPackageParser() {
     }
 
-    /* JADX INFO: compiled from: ZkModPackageParser.kt */
     @Metadata(d1 = {"\u00004\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0012\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010$\n\u0002\b\u0013\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0010\b\n\u0002\b\u0002\b\u0086\b\u0018\u00002\u00020\u0001B;\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\u0006\u0010\u0006\u001a\u00020\u0007\u0012\u0012\u0010\b\u001a\u000e\u0012\u0004\u0012\u00020\u0007\u0012\u0004\u0012\u00020\u00050\t\u0012\u0006\u0010\n\u001a\u00020\u0007¢\u0006\u0004\b\u000b\u0010\fJ\t\u0010\u0016\u001a\u00020\u0003HÆ\u0003J\t\u0010\u0017\u001a\u00020\u0005HÆ\u0003J\t\u0010\u0018\u001a\u00020\u0007HÆ\u0003J\u0015\u0010\u0019\u001a\u000e\u0012\u0004\u0012\u00020\u0007\u0012\u0004\u0012\u00020\u00050\tHÆ\u0003J\t\u0010\u001a\u001a\u00020\u0007HÆ\u0003JG\u0010\u001b\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u00052\b\b\u0002\u0010\u0006\u001a\u00020\u00072\u0014\b\u0002\u0010\b\u001a\u000e\u0012\u0004\u0012\u00020\u0007\u0012\u0004\u0012\u00020\u00050\t2\b\b\u0002\u0010\n\u001a\u00020\u0007HÆ\u0001J\u0013\u0010\u001c\u001a\u00020\u001d2\b\u0010\u001e\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010\u001f\u001a\u00020 HÖ\u0001J\t\u0010!\u001a\u00020\u0007HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\r\u0010\u000eR\u0011\u0010\u0004\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\u000f\u0010\u0010R\u0011\u0010\u0006\u001a\u00020\u0007¢\u0006\b\n\u0000\u001a\u0004\b\u0011\u0010\u0012R\u001d\u0010\b\u001a\u000e\u0012\u0004\u0012\u00020\u0007\u0012\u0004\u0012\u00020\u00050\t¢\u0006\b\n\u0000\u001a\u0004\b\u0013\u0010\u0014R\u0011\u0010\n\u001a\u00020\u0007¢\u0006\b\n\u0000\u001a\u0004\b\u0015\u0010\u0012¨\u0006\""}, d2 = {"Lcom/zcplay/shell/runtime/ZkModPackageParser$VerifiedPackage;", "", "descriptor", "Lcom/zcplay/shell/api/ModuleDescriptor;", "manifestRawBytes", "", "signerKeyId", "", "entries", "", "packageSha256", "<init>", "(Lcom/zcplay/shell/api/ModuleDescriptor;[BLjava/lang/String;Ljava/util/Map;Ljava/lang/String;)V", "getDescriptor", "()Lcom/zcplay/shell/api/ModuleDescriptor;", "getManifestRawBytes", "()[B", "getSignerKeyId", "()Ljava/lang/String;", "getEntries", "()Ljava/util/Map;", "getPackageSha256", "component1", "component2", "component3", "component4", "component5", "copy", "equals", "", "other", "hashCode", "", "toString", "shell-runtime"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final /* data */ class VerifiedPackage {
         private final ModuleDescriptor descriptor;
@@ -62,7 +60,6 @@ public final class ZkModPackageParser {
         private final String packageSha256;
         private final String signerKeyId;
 
-        /* JADX WARN: Multi-variable type inference failed */
         public static /* synthetic */ VerifiedPackage copy$default(VerifiedPackage verifiedPackage, ModuleDescriptor moduleDescriptor, byte[] bArr, String str, Map map, String str2, int i, Object obj) {
             if ((i & 1) != 0) {
                 moduleDescriptor = verifiedPackage.descriptor;
@@ -84,17 +81,14 @@ public final class ZkModPackageParser {
             return verifiedPackage.copy(moduleDescriptor, bArr, str4, map, str3);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final ModuleDescriptor getDescriptor() {
             return this.descriptor;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final byte[] getManifestRawBytes() {
             return this.manifestRawBytes;
         }
 
-        /* JADX INFO: renamed from: component3, reason: from getter */
         public final String getSignerKeyId() {
             return this.signerKeyId;
         }
@@ -103,7 +97,6 @@ public final class ZkModPackageParser {
             return this.entries;
         }
 
-        /* JADX INFO: renamed from: component5, reason: from getter */
         public final String getPackageSha256() {
             return this.packageSha256;
         }
@@ -170,14 +163,12 @@ public final class ZkModPackageParser {
         }
     }
 
-    /* JADX INFO: compiled from: ZkModPackageParser.kt */
     @Metadata(d1 = {"\u0000\u0016\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\b6\u0018\u00002\u00020\u0001:\u0002\u0004\u0005B\t\b\u0004¢\u0006\u0004\b\u0002\u0010\u0003\u0082\u0001\u0002\u0006\u0007¨\u0006\b"}, d2 = {"Lcom/zcplay/shell/runtime/ZkModPackageParser$ParseResult;", "", "<init>", "()V", "Ok", "Err", "Lcom/zcplay/shell/runtime/ZkModPackageParser$ParseResult$Err;", "Lcom/zcplay/shell/runtime/ZkModPackageParser$ParseResult$Ok;", "shell-runtime"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static abstract class ParseResult {
         public /* synthetic */ ParseResult(DefaultConstructorMarker defaultConstructorMarker) {
             this();
         }
 
-        /* JADX INFO: compiled from: ZkModPackageParser.kt */
         @Metadata(d1 = {"\u0000*\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0007\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0000\b\u0086\b\u0018\u00002\u00020\u0001B\u000f\u0012\u0006\u0010\u0002\u001a\u00020\u0003¢\u0006\u0004\b\u0004\u0010\u0005J\t\u0010\b\u001a\u00020\u0003HÆ\u0003J\u0013\u0010\t\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u0003HÆ\u0001J\u0013\u0010\n\u001a\u00020\u000b2\b\u0010\f\u001a\u0004\u0018\u00010\rHÖ\u0003J\t\u0010\u000e\u001a\u00020\u000fHÖ\u0001J\t\u0010\u0010\u001a\u00020\u0011HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0006\u0010\u0007¨\u0006\u0012"}, d2 = {"Lcom/zcplay/shell/runtime/ZkModPackageParser$ParseResult$Ok;", "Lcom/zcplay/shell/runtime/ZkModPackageParser$ParseResult;", "pkg", "Lcom/zcplay/shell/runtime/ZkModPackageParser$VerifiedPackage;", "<init>", "(Lcom/zcplay/shell/runtime/ZkModPackageParser$VerifiedPackage;)V", "getPkg", "()Lcom/zcplay/shell/runtime/ZkModPackageParser$VerifiedPackage;", "component1", "copy", "equals", "", "other", "", "hashCode", "", "toString", "", "shell-runtime"}, k = 1, mv = {2, 2, 0}, xi = 48)
         public static final /* data */ class Ok extends ParseResult {
             private final VerifiedPackage pkg;
@@ -189,7 +180,6 @@ public final class ZkModPackageParser {
                 return ok.copy(verifiedPackage);
             }
 
-            /* JADX INFO: renamed from: component1, reason: from getter */
             public final VerifiedPackage getPkg() {
                 return this.pkg;
             }
@@ -214,7 +204,6 @@ public final class ZkModPackageParser {
                 return "Ok(pkg=" + this.pkg + ")";
             }
 
-            /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
             public Ok(VerifiedPackage pkg) {
                 super(null);
                 Intrinsics.checkNotNullParameter(pkg, "pkg");
@@ -229,7 +218,6 @@ public final class ZkModPackageParser {
         private ParseResult() {
         }
 
-        /* JADX INFO: compiled from: ZkModPackageParser.kt */
         @Metadata(d1 = {"\u0000&\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0002\b\n\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0002\b\u0002\b\u0086\b\u0018\u00002\u00020\u0001B\u001b\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\n\b\u0002\u0010\u0004\u001a\u0004\u0018\u00010\u0003¢\u0006\u0004\b\u0005\u0010\u0006J\t\u0010\n\u001a\u00020\u0003HÆ\u0003J\u000b\u0010\u000b\u001a\u0004\u0018\u00010\u0003HÆ\u0003J\u001f\u0010\f\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\n\b\u0002\u0010\u0004\u001a\u0004\u0018\u00010\u0003HÆ\u0001J\u0013\u0010\r\u001a\u00020\u000e2\b\u0010\u000f\u001a\u0004\u0018\u00010\u0010HÖ\u0003J\t\u0010\u0011\u001a\u00020\u0012HÖ\u0001J\t\u0010\u0013\u001a\u00020\u0003HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0007\u0010\bR\u0013\u0010\u0004\u001a\u0004\u0018\u00010\u0003¢\u0006\b\n\u0000\u001a\u0004\b\t\u0010\b¨\u0006\u0014"}, d2 = {"Lcom/zcplay/shell/runtime/ZkModPackageParser$ParseResult$Err;", "Lcom/zcplay/shell/runtime/ZkModPackageParser$ParseResult;", "reason", "", "moduleId", "<init>", "(Ljava/lang/String;Ljava/lang/String;)V", "getReason", "()Ljava/lang/String;", "getModuleId", "component1", "component2", "copy", "equals", "", "other", "", "hashCode", "", "toString", "shell-runtime"}, k = 1, mv = {2, 2, 0}, xi = 48)
         public static final /* data */ class Err extends ParseResult {
             private final String moduleId;
@@ -245,12 +233,10 @@ public final class ZkModPackageParser {
                 return err.copy(str, str2);
             }
 
-            /* JADX INFO: renamed from: component1, reason: from getter */
             public final String getReason() {
                 return this.reason;
             }
 
-            /* JADX INFO: renamed from: component2, reason: from getter */
             public final String getModuleId() {
                 return this.moduleId;
             }
@@ -281,7 +267,6 @@ public final class ZkModPackageParser {
                 return "Err(reason=" + this.reason + ", moduleId=" + this.moduleId + ")";
             }
 
-            /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
             public Err(String reason, String str) {
                 super(null);
                 Intrinsics.checkNotNullParameter(reason, "reason");
@@ -303,20 +288,17 @@ public final class ZkModPackageParser {
         }
     }
 
-    /* JADX INFO: compiled from: ZkModPackageParser.kt */
     @Metadata(d1 = {"\u0000\u0016\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\b6\u0018\u00002\u00020\u0001:\u0002\u0004\u0005B\t\b\u0004¢\u0006\u0004\b\u0002\u0010\u0003\u0082\u0001\u0002\u0006\u0007¨\u0006\b"}, d2 = {"Lcom/zcplay/shell/runtime/ZkModPackageParser$BundleParseResult;", "", "<init>", "()V", "Ok", "Err", "Lcom/zcplay/shell/runtime/ZkModPackageParser$BundleParseResult$Err;", "Lcom/zcplay/shell/runtime/ZkModPackageParser$BundleParseResult$Ok;", "shell-runtime"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static abstract class BundleParseResult {
         public /* synthetic */ BundleParseResult(DefaultConstructorMarker defaultConstructorMarker) {
             this();
         }
 
-        /* JADX INFO: compiled from: ZkModPackageParser.kt */
         @Metadata(d1 = {"\u00000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010 \n\u0002\u0018\u0002\n\u0002\b\n\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0002\b\u0002\b\u0086\b\u0018\u00002\u00020\u0001B\u001d\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\f\u0010\u0004\u001a\b\u0012\u0004\u0012\u00020\u00060\u0005¢\u0006\u0004\b\u0007\u0010\bJ\t\u0010\r\u001a\u00020\u0003HÆ\u0003J\u000f\u0010\u000e\u001a\b\u0012\u0004\u0012\u00020\u00060\u0005HÆ\u0003J#\u0010\u000f\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\u000e\b\u0002\u0010\u0004\u001a\b\u0012\u0004\u0012\u00020\u00060\u0005HÆ\u0001J\u0013\u0010\u0010\u001a\u00020\u00112\b\u0010\u0012\u001a\u0004\u0018\u00010\u0013HÖ\u0003J\t\u0010\u0014\u001a\u00020\u0015HÖ\u0001J\t\u0010\u0016\u001a\u00020\u0003HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\t\u0010\nR\u0017\u0010\u0004\u001a\b\u0012\u0004\u0012\u00020\u00060\u0005¢\u0006\b\n\u0000\u001a\u0004\b\u000b\u0010\f¨\u0006\u0017"}, d2 = {"Lcom/zcplay/shell/runtime/ZkModPackageParser$BundleParseResult$Ok;", "Lcom/zcplay/shell/runtime/ZkModPackageParser$BundleParseResult;", "bundleId", "", "packages", "", "Lcom/zcplay/shell/runtime/ZkModPackageParser$VerifiedPackage;", "<init>", "(Ljava/lang/String;Ljava/util/List;)V", "getBundleId", "()Ljava/lang/String;", "getPackages", "()Ljava/util/List;", "component1", "component2", "copy", "equals", "", "other", "", "hashCode", "", "toString", "shell-runtime"}, k = 1, mv = {2, 2, 0}, xi = 48)
         public static final /* data */ class Ok extends BundleParseResult {
             private final String bundleId;
             private final List<VerifiedPackage> packages;
 
-            /* JADX WARN: Multi-variable type inference failed */
             public static /* synthetic */ Ok copy$default(Ok ok, String str, List list, int i, Object obj) {
                 if ((i & 1) != 0) {
                     str = ok.bundleId;
@@ -327,7 +309,6 @@ public final class ZkModPackageParser {
                 return ok.copy(str, list);
             }
 
-            /* JADX INFO: renamed from: component1, reason: from getter */
             public final String getBundleId() {
                 return this.bundleId;
             }
@@ -361,7 +342,6 @@ public final class ZkModPackageParser {
                 return "Ok(bundleId=" + this.bundleId + ", packages=" + this.packages + ")";
             }
 
-            /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
             public Ok(String bundleId, List<VerifiedPackage> packages) {
                 super(null);
                 Intrinsics.checkNotNullParameter(bundleId, "bundleId");
@@ -382,7 +362,6 @@ public final class ZkModPackageParser {
         private BundleParseResult() {
         }
 
-        /* JADX INFO: compiled from: ZkModPackageParser.kt */
         @Metadata(d1 = {"\u0000&\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0002\b\u0007\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0002\b\u0002\b\u0086\b\u0018\u00002\u00020\u0001B\u000f\u0012\u0006\u0010\u0002\u001a\u00020\u0003¢\u0006\u0004\b\u0004\u0010\u0005J\t\u0010\b\u001a\u00020\u0003HÆ\u0003J\u0013\u0010\t\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u0003HÆ\u0001J\u0013\u0010\n\u001a\u00020\u000b2\b\u0010\f\u001a\u0004\u0018\u00010\rHÖ\u0003J\t\u0010\u000e\u001a\u00020\u000fHÖ\u0001J\t\u0010\u0010\u001a\u00020\u0003HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0006\u0010\u0007¨\u0006\u0011"}, d2 = {"Lcom/zcplay/shell/runtime/ZkModPackageParser$BundleParseResult$Err;", "Lcom/zcplay/shell/runtime/ZkModPackageParser$BundleParseResult;", "reason", "", "<init>", "(Ljava/lang/String;)V", "getReason", "()Ljava/lang/String;", "component1", "copy", "equals", "", "other", "", "hashCode", "", "toString", "shell-runtime"}, k = 1, mv = {2, 2, 0}, xi = 48)
         public static final /* data */ class Err extends BundleParseResult {
             private final String reason;
@@ -394,7 +373,6 @@ public final class ZkModPackageParser {
                 return err.copy(str);
             }
 
-            /* JADX INFO: renamed from: component1, reason: from getter */
             public final String getReason() {
                 return this.reason;
             }
@@ -419,7 +397,6 @@ public final class ZkModPackageParser {
                 return "Err(reason=" + this.reason + ")";
             }
 
-            /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
             public Err(String reason) {
                 super(null);
                 Intrinsics.checkNotNullParameter(reason, "reason");
@@ -468,11 +445,6 @@ public final class ZkModPackageParser {
         return zkModPackageParser.parseAndVerifyModule(file, zkModSignatureVerifier, i, z);
     }
 
-    /* JADX WARN: Code duplicated, block: B:108:0x01a5 A[ADDED_TO_REGION, REMOVE, SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:110:0x01b3 A[SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:118:0x0160 A[SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:80:0x019d  */
-    /* JADX WARN: Multi-variable type inference failed */
     public final ParseResult parseAndVerifyModule(File file, ZkModSignatureVerifier verifier, int currentShellApi, boolean allowUnsignedForDev) {
         String signerKeyId;
         Intrinsics.checkNotNullParameter(file, "file");
@@ -682,8 +654,6 @@ public final class ZkModPackageParser {
         return new BundleParseResult.Ok(str, arrayList);
     }
 
-    /* JADX WARN: Code duplicated, block: B:67:0x01e0  */
-    /* JADX WARN: Code duplicated, block: B:68:0x01e3  */
     public final ModuleDescriptor parseManifest(byte[] manifestBytes) {
         Object obj;
         Object objM511constructorimpl;

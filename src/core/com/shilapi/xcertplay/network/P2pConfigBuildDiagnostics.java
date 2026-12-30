@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.network;
 
-/* JADX INFO: compiled from: P2pConfigBuildDiagnostics.kt */
 @kotlin.Metadata(d1 = {"\u0000<\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0005\n\u0002\u0010\b\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u000e\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\u0003\n\u0002\b\n\bÀ\u0002\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003JC\u0010\u0004\u001a\u0002H\u0005\"\u0004\b\u0000\u0010\u00052\u0006\u0010\u0006\u001a\u00020\u00072\u0006\u0010\b\u001a\u00020\t2\u0012\u0010\n\u001a\u000e\u0012\u0004\u0012\u00020\f\u0012\u0004\u0012\u00020\r0\u000b2\f\u0010\u000e\u001a\b\u0012\u0004\u0012\u0002H\u00050\u000f¢\u0006\u0002\u0010\u0010J\u001d\u0010\u0011\u001a\u00020\u00122\u0006\u0010\u0006\u001a\u00020\u00072\u0006\u0010\u0013\u001a\u00020\u0014H\u0000¢\u0006\u0002\b\u0015J*\u0010\u0016\u001a\u00020\r2\u0012\u0010\n\u001a\u000e\u0012\u0004\u0012\u00020\f\u0012\u0004\u0012\u00020\r0\u000b2\f\u0010\u0017\u001a\b\u0012\u0004\u0012\u00020\f0\u000fH\u0002J \u0010\u0018\u001a\u00020\f2\u0006\u0010\u0019\u001a\u00020\f2\u0006\u0010\u0006\u001a\u00020\u00072\u0006\u0010\b\u001a\u00020\tH\u0002J\u0010\u0010\u001a\u001a\u00020\f2\u0006\u0010\u0013\u001a\u00020\u0014H\u0002J\u0018\u0010\u001b\u001a\u00020\f2\u0006\u0010\u001c\u001a\u00020\f2\u0006\u0010\u001d\u001a\u00020\u0007H\u0002¨\u0006\u001e"}, d2 = {"Lcom/shilapi/xcertplay/network/P2pConfigBuildDiagnostics;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "build", "T", "sdkInt", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "selection", "Lcom/shilapi/xcertplay/network/P2pCreationRequest;", "diagnostic", "Lkotlin/Function1;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "create", "Lkotlin/Function0;", "(ILcom/shilapi/xcertplay/network/P2pCreationRequest;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function0;)Ljava/lang/Object;", "isKnownApi29BuilderFailure", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.MapEmbedService.KEY_ERROR, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "isKnownApi29BuilderFailure$shared", "emit", "message", "context", "stage", "describe", "identifier", "value", "limit", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class P2pConfigBuildDiagnostics {
     public static final com.shilapi.xcertplay.network.P2pConfigBuildDiagnostics INSTANCE = new com.shilapi.xcertplay.network.P2pConfigBuildDiagnostics();
@@ -8,7 +7,6 @@ public final class P2pConfigBuildDiagnostics {
     private P2pConfigBuildDiagnostics() {
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final java.lang.String build$lambda$0(int i, com.shilapi.xcertplay.network.P2pCreationRequest p2pCreationRequest) {
         return INSTANCE.context("begin", i, p2pCreationRequest);
     }
@@ -49,23 +47,19 @@ public final class P2pConfigBuildDiagnostics {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final java.lang.String build$lambda$1(int i, com.shilapi.xcertplay.network.P2pCreationRequest p2pCreationRequest) {
         return INSTANCE.context("complete", i, p2pCreationRequest);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final java.lang.String build$lambda$2(int i, com.shilapi.xcertplay.network.P2pCreationRequest p2pCreationRequest, java.lang.Throwable th) throws java.io.IOException {
         com.shilapi.xcertplay.network.P2pConfigBuildDiagnostics p2pConfigBuildDiagnostics = INSTANCE;
         return p2pConfigBuildDiagnostics.context("failed", i, p2pCreationRequest) + " " + p2pConfigBuildDiagnostics.describe(th);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final java.lang.String build$lambda$3(int i, com.shilapi.xcertplay.network.P2pCreationRequest p2pCreationRequest) {
         return INSTANCE.context("compatibility", i, p2pCreationRequest) + " reason=config_get_network_name fallback=guarded_system_default";
     }
 
-    /* JADX WARN: Code duplicated, block: B:9:0x001a  */
     public final boolean isKnownApi29BuilderFailure$shared(int sdkInt, java.lang.Throwable error) {
         java.lang.Object obj;
         boolean z;
@@ -120,7 +114,6 @@ public final class P2pConfigBuildDiagnostics {
         return "P2P_CONFIG_DIAGNOSTIC stage=" + stage + " api=" + sdkInt + " mode=" + mode + " frequencyMHz=" + objFpFetchFrequencyMHz;
     }
 
-    /* JADX WARN: Code duplicated, block: B:31:0x00df  */
     private final java.lang.String describe(java.lang.Throwable error) throws java.io.IOException {
         java.lang.Object obj;
         java.lang.String str;
@@ -186,7 +179,6 @@ public final class P2pConfigBuildDiagnostics {
         return "failureClass=" + identifier(simpleName, 64) + " causes=" + strJoinToString$default + " at=" + str;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final java.lang.CharSequence describe$lambda$6(java.lang.Throwable th) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(th, com.shilapi.xcertplay.AppLocale.ITALIAN);
         com.shilapi.xcertplay.network.P2pConfigBuildDiagnostics p2pConfigBuildDiagnostics = INSTANCE;
@@ -195,7 +187,6 @@ public final class P2pConfigBuildDiagnostics {
         return p2pConfigBuildDiagnostics.identifier(simpleName, 64);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.sequences.Sequence describe$lambda$7(java.lang.Throwable th) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(th, com.shilapi.xcertplay.AppLocale.ITALIAN);
         java.lang.StackTraceElement[] stackTrace = th.getStackTrace();

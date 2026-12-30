@@ -1,10 +1,8 @@
 package com.shilapi.xcertplay.network;
 
-/* JADX INFO: compiled from: LocalOnlyHotspotRadioInfo.kt */
 @kotlin.Metadata(d1 = {"\u0000D\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u0002\n\u0000\n\u0002\u0010\b\n\u0002\b\b\n\u0002\u0018\u0002\n\u0002\b\f\b\u0000\u0018\u0000 &2\u00020\u0001:\u0003$%&B\u000f\u0012\u0006\u0010\u0002\u001a\u00020\u0003¢\u0006\u0004\b\u0004\u0010\u0005J\u0006\u0010\u0019\u001a\u00020\u0010J\u0012\u0010\u001a\u001a\u0004\u0018\u00010\u001b2\b\u0010\u001c\u001a\u0004\u0018\u00010\rJ\u0012\u0010\u001d\u001a\u0004\u0018\u00010\u001b2\b\u0010\u001c\u001a\u0004\u0018\u00010\rJ$\u0010\u001e\u001a\u00020\u00102\b\u0010\u001c\u001a\u0004\u0018\u00010\r2\u0012\u0010\u001f\u001a\u000e\u0012\u0004\u0012\u00020\r\u0012\u0004\u0012\u00020\u00100\u000fJ\b\u0010 \u001a\u00020\u0010H\u0002J\u0010\u0010!\u001a\u00020\u00102\u0006\u0010\"\u001a\u00020\u0012H\u0002J\b\u0010#\u001a\u00020\u0010H\u0016R\u000e\u0010\u0002\u001a\u00020\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0007X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\b\u001a\u0004\u0018\u00010\tX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\n\u001a\u0004\u0018\u00010\u000bX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\f\u001a\u0004\u0018\u00010\rX\u0082\u000e¢\u0006\u0002\n\u0000R\u001c\u0010\u000e\u001a\u0010\u0012\u0004\u0012\u00020\r\u0012\u0004\u0012\u00020\u0010\u0018\u00010\u000fX\u0082\u000e¢\u0006\u0002\n\u0000R\u0012\u0010\u0011\u001a\u0004\u0018\u00010\u0012X\u0082\u000e¢\u0006\u0004\n\u0002\u0010\u0013R\u0012\u0010\u0014\u001a\u0004\u0018\u00010\u0012X\u0082\u000e¢\u0006\u0004\n\u0002\u0010\u0013R\"\u0010\u0016\u001a\u0004\u0018\u00010\r2\b\u0010\u0015\u001a\u0004\u0018\u00010\r@BX\u0086\u000e¢\u0006\b\n\u0000\u001a\u0004\b\u0017\u0010\u0018¨\u0006'"}, d2 = {"Lcom/shilapi/xcertplay/network/LocalOnlyHotspotRadioInfo;", "Ljava/io/Closeable;", "wifi", "Landroid/net/wifi/WifiManager;", "<init>", "(Landroid/net/wifi/WifiManager;)V", "snapshot", "Lcom/shilapi/xcertplay/network/LocalOnlyHotspotRadioInfo$Snapshot;", "callback", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "unregister", "Ljava/lang/reflect/Method;", "watchedBssid", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "diagnostic", "Lkotlin/Function1;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "lastFrequency", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Ljava/lang/Integer;", "lastClientCount", "value", "unavailableReason", "getUnavailableReason", "()Ljava/lang/String;", "start", "forBssid", "Lcom/shilapi/xcertplay/network/LocalOnlyHotspotRadioInfo$Radio;", "bssid", "settledForBssid", "watch", "onDiagnostic", "reportRadio", "reportClients", "count", "close", "Radio", "Snapshot", "Companion", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class LocalOnlyHotspotRadioInfo implements java.io.Closeable {
 
-    /* JADX INFO: renamed from: Companion, reason: from kotlin metadata */
     public static final com.shilapi.xcertplay.network.LocalOnlyHotspotRadioInfo.Companion INSTANCE = new com.shilapi.xcertplay.network.LocalOnlyHotspotRadioInfo.Companion(null);
     private java.lang.Object callback;
     private volatile kotlin.jvm.functions.Function1<? super java.lang.String, kotlin.Unit> diagnostic;
@@ -16,7 +14,6 @@ public final class LocalOnlyHotspotRadioInfo implements java.io.Closeable {
     private volatile java.lang.String watchedBssid;
     private final android.net.wifi.WifiManager wifi;
 
-    /* JADX INFO: compiled from: LocalOnlyHotspotRadioInfo.kt */
     @kotlin.Metadata(d1 = {"\u0000 \n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\b\n\u0002\b\n\n\u0002\u0010\u000b\n\u0002\b\u0004\b\u0086\b\u0018\u00002\u00020\u0001B\u0019\u0012\b\u0010\u0002\u001a\u0004\u0018\u00010\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005¢\u0006\u0004\b\u0006\u0010\u0007J\u000b\u0010\f\u001a\u0004\u0018\u00010\u0003HÆ\u0003J\t\u0010\r\u001a\u00020\u0005HÆ\u0003J\u001f\u0010\u000e\u001a\u00020\u00002\n\b\u0002\u0010\u0002\u001a\u0004\u0018\u00010\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u0005HÆ\u0001J\u0013\u0010\u000f\u001a\u00020\u00102\b\u0010\u0011\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010\u0012\u001a\u00020\u0005HÖ\u0001J\t\u0010\u0013\u001a\u00020\u0003HÖ\u0001R\u0013\u0010\u0002\u001a\u0004\u0018\u00010\u0003¢\u0006\b\n\u0000\u001a\u0004\b\b\u0010\tR\u0011\u0010\u0004\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\n\u0010\u000b¨\u0006\u0014"}, d2 = {"Lcom/shilapi/xcertplay/network/LocalOnlyHotspotRadioInfo$Radio;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "bssid", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "frequencyMHz", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Ljava/lang/String;I)V", "getBssid", "()Ljava/lang/String;", "getFrequencyMHz", "()I", "component1", "component2", "copy", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", "hashCode", "toString", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final /* data */ class Radio {
         private final java.lang.String bssid;
@@ -32,12 +29,10 @@ public final class LocalOnlyHotspotRadioInfo implements java.io.Closeable {
             return radio.copy(str, i);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final java.lang.String getBssid() {
             return this.bssid;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final int getFrequencyMHz() {
             return this.frequencyMHz;
         }
@@ -86,13 +81,11 @@ public final class LocalOnlyHotspotRadioInfo implements java.io.Closeable {
         this.snapshot = new com.shilapi.xcertplay.network.LocalOnlyHotspotRadioInfo.Snapshot(kotlin.collections.CollectionsKt.emptyList(), java.lang.System.nanoTime());
     }
 
-    /* JADX INFO: compiled from: LocalOnlyHotspotRadioInfo.kt */
     @kotlin.Metadata(d1 = {"\u00000\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010 \n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\t\n\u0002\b\n\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0000\b\u0082\b\u0018\u00002\u00020\u0001B\u001d\u0012\f\u0010\u0002\u001a\b\u0012\u0004\u0012\u00020\u00040\u0003\u0012\u0006\u0010\u0005\u001a\u00020\u0006¢\u0006\u0004\b\u0007\u0010\bJ\u000f\u0010\r\u001a\b\u0012\u0004\u0012\u00020\u00040\u0003HÆ\u0003J\t\u0010\u000e\u001a\u00020\u0006HÆ\u0003J#\u0010\u000f\u001a\u00020\u00002\u000e\b\u0002\u0010\u0002\u001a\b\u0012\u0004\u0012\u00020\u00040\u00032\b\b\u0002\u0010\u0005\u001a\u00020\u0006HÆ\u0001J\u0013\u0010\u0010\u001a\u00020\u00112\b\u0010\u0012\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010\u0013\u001a\u00020\u0014HÖ\u0001J\t\u0010\u0015\u001a\u00020\u0016HÖ\u0001R\u0017\u0010\u0002\u001a\b\u0012\u0004\u0012\u00020\u00040\u0003¢\u0006\b\n\u0000\u001a\u0004\b\t\u0010\nR\u0011\u0010\u0005\u001a\u00020\u0006¢\u0006\b\n\u0000\u001a\u0004\b\u000b\u0010\f¨\u0006\u0017"}, d2 = {"Lcom/shilapi/xcertplay/network/LocalOnlyHotspotRadioInfo$Snapshot;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "radios", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Lcom/shilapi/xcertplay/network/LocalOnlyHotspotRadioInfo$Radio;", "changedNs", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Ljava/util/List;J)V", "getRadios", "()Ljava/util/List;", "getChangedNs", "()J", "component1", "component2", "copy", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", "hashCode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "toString", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static final /* data */ class Snapshot {
         private final long changedNs;
         private final java.util.List<com.shilapi.xcertplay.network.LocalOnlyHotspotRadioInfo.Radio> radios;
 
-        /* JADX WARN: Multi-variable type inference failed */
         public static /* synthetic */ com.shilapi.xcertplay.network.LocalOnlyHotspotRadioInfo.Snapshot copy$default(com.shilapi.xcertplay.network.LocalOnlyHotspotRadioInfo.Snapshot snapshot, java.util.List list, long j, int i, java.lang.Object obj) {
             if ((i & 1) != 0) {
                 list = snapshot.radios;
@@ -107,7 +100,6 @@ public final class LocalOnlyHotspotRadioInfo implements java.io.Closeable {
             return this.radios;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final long getChangedNs() {
             return this.changedNs;
         }
@@ -151,7 +143,6 @@ public final class LocalOnlyHotspotRadioInfo implements java.io.Closeable {
         }
     }
 
-    /* JADX INFO: renamed from: fpFetchUnavailableReason, reason: from getter */
     public final java.lang.String getUnavailableReason() {
         return this.unavailableReason;
     }
@@ -192,9 +183,6 @@ public final class LocalOnlyHotspotRadioInfo implements java.io.Closeable {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX WARN: Can't fix incorrect switch cases order, some code will duplicate */
-    /* JADX WARN: Failed to restore switch over string. Please report as a decompilation issue */
     public static final java.lang.Object start$lambda$2(com.shilapi.xcertplay.network.LocalOnlyHotspotRadioInfo localOnlyHotspotRadioInfo, java.lang.Object obj, java.lang.reflect.Method method, java.lang.Object[] objArr) {
         java.lang.Object obj2;
         com.shilapi.xcertplay.network.LocalOnlyHotspotRadioInfo.Radio radio;
@@ -322,7 +310,6 @@ public final class LocalOnlyHotspotRadioInfo implements java.io.Closeable {
         }
     }
 
-    /* JADX INFO: compiled from: LocalOnlyHotspotRadioInfo.kt */
     @kotlin.Metadata(d1 = {"\u0000&\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010 \n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\t\n\u0002\b\u0002\b\u0086\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J(\u0010\u0004\u001a\u0004\u0018\u00010\u00052\f\u0010\u0006\u001a\b\u0012\u0004\u0012\u00020\u00050\u00072\b\u0010\b\u001a\u0004\u0018\u00010\t2\u0006\u0010\n\u001a\u00020\u000bJ \u0010\f\u001a\u0004\u0018\u00010\u00052\f\u0010\u0006\u001a\b\u0012\u0004\u0012\u00020\u00050\u00072\b\u0010\b\u001a\u0004\u0018\u00010\t¨\u0006\r"}, d2 = {"Lcom/shilapi/xcertplay/network/LocalOnlyHotspotRadioInfo$Companion;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "settledRadio", "Lcom/shilapi/xcertplay/network/LocalOnlyHotspotRadioInfo$Radio;", "radios", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "bssid", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "unchangedMillis", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "matchingRadio", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final class Companion {
         public /* synthetic */ Companion(kotlin.jvm.internal.DefaultConstructorMarker defaultConstructorMarker) {

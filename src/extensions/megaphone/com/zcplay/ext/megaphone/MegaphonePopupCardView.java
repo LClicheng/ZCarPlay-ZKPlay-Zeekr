@@ -24,7 +24,6 @@ import kotlin.jvm.internal.Intrinsics;
 import kotlin.math.MathKt;
 import kotlin.ranges.RangesKt;
 
-/* JADX INFO: compiled from: MegaphoneFloatingOverlayView.kt */
 @Metadata(d1 = {"\u0000n\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\b\n\u0002\u0018\u0002\n\u0002\b\b\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0010\u0007\n\u0002\b\u000b\n\u0002\u0018\u0002\n\u0002\b\u0003\b\u0000\u0018\u00002\u00020\u0001Br\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\f\u0010\u0006\u001a\b\u0012\u0004\u0012\u00020\b0\u0007\u0012K\u0010\t\u001aG\u0012\u0013\u0012\u00110\u000b¢\u0006\f\b\f\u0012\b\b\r\u0012\u0004\b\b(\u000e\u0012\u0013\u0012\u00110\u000b¢\u0006\f\b\f\u0012\b\b\r\u0012\u0004\b\b(\u000f\u0012\u0013\u0012\u00110\u0005¢\u0006\f\b\f\u0012\b\b\r\u0012\u0004\b\b(\u0010\u0012\u0004\u0012\u00020\b0\n¢\u0006\u0004\b\u0011\u0010\u0012J\u000e\u00102\u001a\u00020\u000b2\u0006\u00103\u001a\u00020\u000bJ\u0006\u00104\u001a\u00020\u000bJ\u000e\u00105\u001a\u00020\b2\u0006\u00106\u001a\u00020\u0005J\u000e\u00107\u001a\u00020\b2\u0006\u00108\u001a\u000209J\b\u0010:\u001a\u00020\bH\u0002J\b\u0010;\u001a\u00020\bH\u0002R\u000e\u0010\u0002\u001a\u00020\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\u0006\u001a\b\u0012\u0004\u0012\u00020\b0\u0007X\u0082\u0004¢\u0006\u0002\n\u0000RS\u0010\t\u001aG\u0012\u0013\u0012\u00110\u000b¢\u0006\f\b\f\u0012\b\b\r\u0012\u0004\b\b(\u000e\u0012\u0013\u0012\u00110\u000b¢\u0006\f\b\f\u0012\b\b\r\u0012\u0004\b\b(\u000f\u0012\u0013\u0012\u00110\u0005¢\u0006\f\b\f\u0012\b\b\r\u0012\u0004\b\b(\u0010\u0012\u0004\u0012\u00020\b0\nX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0013\u001a\u00020\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0014\u001a\u00020\u0015X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0016\u001a\u00020\u0005X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0017\u001a\u00020\u0001X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0018\u001a\u00020\u0019X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u001a\u001a\u00020\u001bX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u001c\u001a\u00020\u001bX\u0082\u0004¢\u0006\u0002\n\u0000R\u0011\u0010\u001d\u001a\u00020\u001e¢\u0006\b\n\u0000\u001a\u0004\b\u001f\u0010 R\u000e\u0010!\u001a\u00020\u001bX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\"\u001a\u00020\u0001X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010#\u001a\u00020$X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010%\u001a\u00020\u001bX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010&\u001a\u00020\u001bX\u0082\u0004¢\u0006\u0002\n\u0000R\u0011\u0010'\u001a\u00020(¢\u0006\b\n\u0000\u001a\u0004\b)\u0010*R\u000e\u0010+\u001a\u00020\u0005X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010,\u001a\u00020-X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010.\u001a\u00020-X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010/\u001a\u00020\u000bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00100\u001a\u00020\u000bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00101\u001a\u00020\u0005X\u0082\u000e¢\u0006\u0002\n\u0000¨\u0006<"}, d2 = {"Lcom/zcplay/ext/megaphone/MegaphonePopupCardView;", "Landroid/widget/LinearLayout;", "activity", "Landroid/app/Activity;", "initialNight", "", "onRequestCollapse", "Lkotlin/Function0;", "", "onDragMoved", "Lkotlin/Function3;", "", "Lkotlin/ParameterName;", "name", "leftPx", "topPx", "save", "<init>", "(Landroid/app/Activity;ZLkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function3;)V", "zh", "ui", "Lcom/zcplay/ext/megaphone/MegaphoneUiScaler;", "night", "headerBar", "statusDot", "Landroid/view/View;", "titleText", "Landroid/widget/TextView;", "closeBtn", "bigMicButton", "Lcom/zcplay/ext/megaphone/MegaphoneBigMicButtonView;", "getBigMicButton", "()Lcom/zcplay/ext/megaphone/MegaphoneBigMicButtonView;", "statusCaption", "volumeTray", "speakerIcon", "Lcom/zcplay/ext/megaphone/MegaphoneMiniSpeakerIconView;", "volumeLabel", "volumePercentText", "volumeSeekBar", "Landroid/widget/SeekBar;", "getVolumeSeekBar", "()Landroid/widget/SeekBar;", "updatingSliderProgrammatically", "dragDownRawX", "", "dragDownRawY", "dragStartLeft", "dragStartTop", "draggingHeader", "preferredPanelWidthPx", "viewportW", "estimatedPanelHeightPx", "updateAppearance", "isNight", "renderSnapshot", "snapshot", "Lcom/zcplay/ext/megaphone/MegaphoneSnapshot;", "applyTheme", "installHeaderDragHandler", "ext-megaphone"}, k = MegaphonePrefs.BOOST_NORMAL, mv = {MegaphonePrefs.BOOST_HIGH, MegaphonePrefs.BOOST_HIGH, 0}, xi = 48)
 public final class MegaphonePopupCardView extends LinearLayout {
     private final Activity activity;
@@ -51,7 +50,6 @@ public final class MegaphonePopupCardView extends LinearLayout {
     private final LinearLayout volumeTray;
     private final boolean zh;
 
-    /* JADX INFO: compiled from: MegaphoneFloatingOverlayView.kt */
     @Metadata(k = MegaphonePrefs.BOOST_MAX, mv = {MegaphonePrefs.BOOST_HIGH, MegaphonePrefs.BOOST_HIGH, 0}, xi = 48)
     public static final /* synthetic */ class WhenMappings {
         public static final /* synthetic */ int[] $EnumSwitchMapping$0;
@@ -74,9 +72,6 @@ public final class MegaphonePopupCardView extends LinearLayout {
         }
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    /* JADX WARN: Multi-variable type inference failed */
     public MegaphonePopupCardView(Activity activity, boolean z, Function0<Unit> function0, Function3<? super Integer, ? super Integer, ? super Boolean, Unit> function3) throws NoWhenBranchMatchedException {
         super(activity);
         Intrinsics.checkNotNullParameter(activity, "activity");
@@ -217,12 +212,10 @@ public final class MegaphonePopupCardView extends LinearLayout {
         fpPaintSnapshot(MegaphoneRuntime.INSTANCE.snapshot(activity));
     }
 
-    /* JADX INFO: renamed from: fpFetchBigCaptureCtrl, reason: from getter */
     public final MegaphoneBigMicButtonView getBigMicButton() {
         return this.bigMicButton;
     }
 
-    /* JADX INFO: renamed from: fpFetchGainJumpStrip, reason: from getter */
     public final SeekBar getVolumeSeekBar() {
         return this.volumeSeekBar;
     }
@@ -257,8 +250,6 @@ public final class MegaphonePopupCardView extends LinearLayout {
         return RangesKt.coerceAtMost(this.ui.dp(216), RangesKt.coerceAtLeast(i - (this.ui.dp(12) * 2), this.ui.dp(180)));
     }
 
-    /* JADX WARN: Code duplicated, block: B:9:0x0027 A[PHI: r0
-      0x0027: PHI (r0v3 java.lang.Integer) = (r0v2 java.lang.Integer), (r0v8 java.lang.Integer) binds: [B:6:0x0014, B:8:0x0025] A[DONT_GENERATE, DONT_INLINE]] */
     public final int fpEstimatedPanelTallPx() {
         Integer num;
         Integer numValueOf = Integer.valueOf(getHeight());
@@ -272,7 +263,6 @@ public final class MegaphonePopupCardView extends LinearLayout {
         return num != null ? num.intValue() : this.ui.dp(236);
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     public final void updateAppearance(boolean isNight) throws NoWhenBranchMatchedException {
         if (this.night == isNight) {
             return;
@@ -282,7 +272,6 @@ public final class MegaphonePopupCardView extends LinearLayout {
         fpPaintSnapshot(MegaphoneRuntime.INSTANCE.snapshot(this.activity));
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     public final void fpPaintSnapshot(MegaphoneSnapshot megaphoneSnapshot) throws NoWhenBranchMatchedException {
         int iFpOpLiveDot;
         String str;
@@ -373,7 +362,6 @@ public final class MegaphonePopupCardView extends LinearLayout {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean installHeaderDragHandler$lambda$22(MegaphonePopupCardView megaphonePopupCardView, float f, View view, MotionEvent motionEvent) {
         int actionMasked = motionEvent.getActionMasked();
         if (actionMasked == 0) {

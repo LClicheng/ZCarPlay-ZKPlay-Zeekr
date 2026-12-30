@@ -9,7 +9,6 @@ import androidx.core.view.accessibility.AccessibilityNodeInfoCompat;
 import kotlin.Metadata;
 import kotlin.jvm.internal.Intrinsics;
 
-/* JADX INFO: compiled from: ShellDelegates.kt */
 @Metadata(d1 = {"\u00000\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\bf\u0018\u00002\u00020\u0001J\u0010\u0010\u0002\u001a\u00020\u00032\u0006\u0010\u0004\u001a\u00020\u0005H\u0016J\u0012\u0010\u0006\u001a\u00020\u00032\b\u0010\u0007\u001a\u0004\u0018\u00010\bH\u0016J\u0012\u0010\t\u001a\u00020\n2\b\u0010\u0007\u001a\u0004\u0018\u00010\u000bH\u0016J\b\u0010\f\u001a\u00020\u0003H\u0016J\u0012\u0010\r\u001a\u00020\n2\b\u0010\u000e\u001a\u0004\u0018\u00010\u000fH\u0016¨\u0006\u0010À\u0006\u0003"}, d2 = {"Lcom/zcplay/shell/api/AccessibilityDelegate;", "", "onServiceConnected", "", NotificationCompat.CATEGORY_SERVICE, "Landroid/accessibilityservice/AccessibilityService;", "onAccessibilityEvent", NotificationCompat.CATEGORY_EVENT, "Landroid/view/accessibility/AccessibilityEvent;", "onKeyEvent", "", "Landroid/view/KeyEvent;", "onInterrupt", "onUnbind", AccessibilityNodeInfoCompat.MathInfoCompat.MATH_ATTRIBUTE_INTENT, "Landroid/content/Intent;", "shell-api"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public interface AccessibilityDelegate {
     default void onAccessibilityEvent(AccessibilityEvent event) {
@@ -30,7 +29,6 @@ public interface AccessibilityDelegate {
         return false;
     }
 
-    /* JADX INFO: compiled from: ShellDelegates.kt */
     @Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
     public static final class DefaultImpls {
         @Deprecated

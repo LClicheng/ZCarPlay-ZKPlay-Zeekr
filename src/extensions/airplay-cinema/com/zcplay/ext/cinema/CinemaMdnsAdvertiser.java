@@ -52,7 +52,6 @@ import kotlin.ranges.RangesKt;
 import kotlin.text.Regex;
 import kotlin.text.StringsKt;
 
-/* JADX INFO: compiled from: CinemaMdnsAdvertiser.kt */
 @Metadata(d1 = {"\u0000\u009a\u0001\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u000e\n\u0002\u0010\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010 \n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u0012\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\t\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0010\u000b\n\u0002\b\b\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010$\n\u0002\b\b\b\u0000\u0018\u0000 I2\u00020\u0001:\u0003IJKB#\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0012\u0010\u0004\u001a\u000e\u0012\u0004\u0012\u00020\u0006\u0012\u0004\u0012\u00020\u00070\u0005¢\u0006\u0004\b\b\u0010\tJ0\u0010.\u001a\u00020/2\u0006\u00100\u001a\u00020\u00062\u0006\u00101\u001a\u00020\u00062\u0006\u00102\u001a\u00020\u00062\u0006\u00103\u001a\u00020 2\b\b\u0002\u00104\u001a\u000205J>\u00106\u001a\u00020\u00072\f\u00107\u001a\b\u0012\u0004\u0012\u00020\u001c0\u001b2\u0006\u00100\u001a\u00020\u00062\u0006\u00108\u001a\u00020\u00062\u0006\u00103\u001a\u00020 2\u0006\u00109\u001a\u00020\"2\u0006\u0010:\u001a\u00020\"H\u0002J\u0010\u0010;\u001a\u00020\u00072\u0006\u0010<\u001a\u00020 H\u0002J\u0012\u0010=\u001a\u0004\u0018\u00010>2\u0006\u0010?\u001a\u00020@H\u0002JP\u0010A\u001a\u0002052\u0006\u0010B\u001a\u00020>2\u0006\u00100\u001a\u00020\u00062\u0006\u00108\u001a\u00020\u00062\u0006\u00103\u001a\u00020 2\u0012\u0010C\u001a\u000e\u0012\u0004\u0012\u00020\u0006\u0012\u0004\u0012\u00020\u00060D2\u0012\u0010E\u001a\u000e\u0012\u0004\u0012\u00020\u0006\u0012\u0004\u0012\u00020\u00060DH\u0002JH\u0010F\u001a\u0002052\u0006\u00100\u001a\u00020\u00062\u0006\u00108\u001a\u00020\u00062\u0006\u00103\u001a\u00020 2\u0012\u0010C\u001a\u000e\u0012\u0004\u0012\u00020\u0006\u0012\u0004\u0012\u00020\u00060D2\u0012\u0010E\u001a\u000e\u0012\u0004\u0012\u00020\u0006\u0012\u0004\u0012\u00020\u00060DH\u0002J\b\u0010G\u001a\u00020\u0007H\u0002J\u0006\u0010H\u001a\u00020\u0007R\u000e\u0010\u0002\u001a\u00020\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010\u0004\u001a\u000e\u0012\u0004\u0012\u00020\u0006\u0012\u0004\u0012\u00020\u00070\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\n\u001a\b\u0018\u00010\u000bR\u00020\fX\u0082\u000e¢\u0006\u0002\n\u0000R\u001e\u0010\r\u001a\u0012\u0012\u0004\u0012\u00020\u000f0\u000ej\b\u0012\u0004\u0012\u00020\u000f`\u0010X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\u0011\u001a\u0004\u0018\u00010\u0012X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u0013\u001a\u0004\u0018\u00010\u0014X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u0015\u001a\u0004\u0018\u00010\u0014X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0016\u001a\u00020\u0017X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\u0018\u001a\u0004\u0018\u00010\u0019X\u0082\u000e¢\u0006\u0002\n\u0000R\u0014\u0010\u001a\u001a\b\u0012\u0004\u0012\u00020\u001c0\u001bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u001d\u001a\u00020\u0006X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u001e\u001a\u00020\u0006X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u001f\u001a\u00020 X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010!\u001a\u00020\"X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010#\u001a\u00020\"X\u0082\u000e¢\u0006\u0002\n\u0000R\"\u0010&\u001a\u0004\u0018\u00010%2\b\u0010$\u001a\u0004\u0018\u00010%@BX\u0086\u000e¢\u0006\b\n\u0000\u001a\u0004\b'\u0010(R\u001e\u0010)\u001a\u00020\u00062\u0006\u0010$\u001a\u00020\u0006@BX\u0086\u000e¢\u0006\b\n\u0000\u001a\u0004\b*\u0010+R\u001e\u0010,\u001a\u00020\u00062\u0006\u0010$\u001a\u00020\u0006@BX\u0086\u000e¢\u0006\b\n\u0000\u001a\u0004\b-\u0010+¨\u0006L"}, d2 = {"Lcom/zcplay/ext/cinema/CinemaMdnsAdvertiser;", "", "context", "Landroid/content/Context;", "onLog", "Lkotlin/Function1;", "", "", "<init>", "(Landroid/content/Context;Lkotlin/jvm/functions/Function1;)V", "multicastLock", "Landroid/net/wifi/WifiManager$MulticastLock;", "Landroid/net/wifi/WifiManager;", "jmdnsList", "Ljava/util/ArrayList;", "Ljavax/jmdns/JmDNS;", "Lkotlin/collections/ArrayList;", "nsdManager", "Landroid/net/nsd/NsdManager;", "nsdAirPlayListener", "Landroid/net/nsd/NsdManager$RegistrationListener;", "nsdRaopListener", "beaconRunning", "Ljava/util/concurrent/atomic/AtomicBoolean;", "beaconThread", "Ljava/lang/Thread;", "lastBeaconTargets", "", "Lcom/zcplay/ext/cinema/CinemaMdnsAdvertiser$BeaconTarget;", "lastBeaconName", "lastBeaconRaopName", "lastBeaconPort", "", "lastBeaconAirPlayTxt", "", "lastBeaconRaopTxt", "value", "Ljava/net/InetAddress;", "boundAddress", "getBoundAddress", "()Ljava/net/InetAddress;", "lastStatusSummary", "getLastStatusSummary", "()Ljava/lang/String;", "lastAdvertiseSignature", "getLastAdvertiseSignature", "start", "Lcom/zcplay/ext/cinema/MdnsAdvertiseResult;", "deviceName", "deviceMac", "pkHex", "port", "hevcEnabled", "", "startAnnouncementBeacon", "targets", "raopInstanceName", "airplayTxtBytes", "raopTxtBytes", "sendBeaconBurst", "ttlSeconds", "findMatchingWifiNetwork", "Landroid/net/Network;", "targetIpv4", "Ljava/net/Inet4Address;", "registerNetworkScopedSystemNsd", "wifiNetwork", "airplayTxt", "", "raopTxt", "registerLegacySystemNsd", "unregisterSystemNsdLocked", "stop", "Companion", "BeaconTarget", "Api33NsdHelper", AirPlayCinemaExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class CinemaMdnsAdvertiser {
     public static final long AIRPLAY_FEATURES_HIGH_H265 = 1024;
@@ -63,7 +62,6 @@ public final class CinemaMdnsAdvertiser {
     public static final String AIRPLAY_PI = "2e388006-13ba-4041-9a67-25dd4a43d536";
     public static final String AIRPLAY_SRCVERS = "220.68";
 
-    /* JADX INFO: renamed from: Companion, reason: from kotlin metadata */
     public static final Companion INSTANCE = new Companion(null);
     private static final int DNS_CLASS_IN = 1;
     private static final int DNS_CLASS_IN_FLUSH = 32769;
@@ -92,7 +90,6 @@ public final class CinemaMdnsAdvertiser {
     private NsdManager.RegistrationListener nsdRaopListener;
     private final Function1<String, Unit> onLog;
 
-    /* JADX WARN: Multi-variable type inference failed */
     public CinemaMdnsAdvertiser(Context context, Function1<? super String, Unit> function1) {
         Intrinsics.checkNotNullParameter(context, "context");
         Intrinsics.checkNotNullParameter(function1, "onLog");
@@ -109,7 +106,6 @@ public final class CinemaMdnsAdvertiser {
         this.lastAdvertiseSignature = "";
     }
 
-    /* JADX INFO: compiled from: CinemaMdnsAdvertiser.kt */
     @Metadata(d1 = {"\u0000r\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\t\n\u0002\b\u0002\n\u0002\u0010\u000e\n\u0002\b\u0006\n\u0002\u0010\u000b\n\u0002\b\u0003\n\u0002\u0010\b\n\u0002\b\u0007\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0010\u0012\n\u0000\n\u0002\u0010$\n\u0002\b\n\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0010 \n\u0000\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u000f\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\b\u0086\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u000e\u0010\r\u001a\u00020\u00052\u0006\u0010\u000e\u001a\u00020\u000fJ\u000e\u0010\u0010\u001a\u00020\b2\u0006\u0010\u000e\u001a\u00020\u000fJ<\u0010\u001a\u001a\u001e\u0012\u0004\u0012\u00020\b\u0012\u0004\u0012\u00020\b0\u001bj\u000e\u0012\u0004\u0012\u00020\b\u0012\u0004\u0012\u00020\b`\u001c2\u0006\u0010\u001d\u001a\u00020\b2\u0006\u0010\u001e\u001a\u00020\b2\b\b\u0002\u0010\u000e\u001a\u00020\u000fJ4\u0010\u001f\u001a\u001e\u0012\u0004\u0012\u00020\b\u0012\u0004\u0012\u00020\b0\u001bj\u000e\u0012\u0004\u0012\u00020\b\u0012\u0004\u0012\u00020\b`\u001c2\u0006\u0010\u001e\u001a\u00020\b2\b\b\u0002\u0010\u000e\u001a\u00020\u000fJ\u001a\u0010 \u001a\u00020!2\u0012\u0010\"\u001a\u000e\u0012\u0004\u0012\u00020\b\u0012\u0004\u0012\u00020\b0#J\u000e\u0010$\u001a\u00020\b2\u0006\u0010%\u001a\u00020\bJ\u0018\u0010&\u001a\u00020\b2\u0006\u0010'\u001a\u00020\b2\u0006\u0010(\u001a\u00020\u0013H\u0002J@\u0010)\u001a\u00020!2\u0006\u0010*\u001a\u00020\b2\u0006\u0010+\u001a\u00020\b2\u0006\u0010,\u001a\u00020\b2\u0006\u0010-\u001a\u00020.2\u0006\u0010/\u001a\u00020\u00132\u0006\u00100\u001a\u00020!2\b\b\u0002\u00101\u001a\u00020\u0013J\u0016\u00102\u001a\u00020!2\f\u00103\u001a\b\u0012\u0004\u0012\u00020\b04H\u0002J>\u00105\u001a\u0002062\u0006\u00107\u001a\u0002082\f\u00109\u001a\b\u0012\u0004\u0012\u00020\b042\u0006\u0010:\u001a\u00020\u00132\u0006\u0010;\u001a\u00020\u00132\u0006\u0010<\u001a\u00020\u00132\u0006\u0010=\u001a\u00020!H\u0002J\u0018\u0010>\u001a\u0002062\u0006\u00107\u001a\u0002082\u0006\u0010?\u001a\u00020\u0013H\u0002J\u0018\u0010@\u001a\u0002062\u0006\u00107\u001a\u0002082\u0006\u0010?\u001a\u00020\u0005H\u0002J\u000e\u0010A\u001a\u00020\u000f2\u0006\u0010B\u001a\u00020\bJ\u000e\u0010C\u001a\u00020\u000f2\u0006\u0010B\u001a\u00020\bJ\u000e\u0010D\u001a\u00020\u000f2\u0006\u0010E\u001a\u00020.J\u000e\u0010F\u001a\u00020\u00132\u0006\u0010B\u001a\u00020\bJ\f\u0010G\u001a\b\u0012\u0004\u0012\u00020H04J\u0014\u0010I\u001a\u0010\u0012\u0004\u0012\u00020K\u0012\u0004\u0012\u00020.\u0018\u00010JR\u000e\u0010\u0004\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0007\u001a\u00020\bX\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\t\u001a\u00020\bX\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\n\u001a\u00020\bX\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u000b\u001a\u00020\bX\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\f\u001a\u00020\bX\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0011\u001a\u00020\bX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0012\u001a\u00020\u0013X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0014\u001a\u00020\u0013X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0015\u001a\u00020\u0013X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0016\u001a\u00020\u0013X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0017\u001a\u00020\u0013X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0018\u001a\u00020\u0013X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0019\u001a\u00020\u0013X\u0082T¢\u0006\u0002\n\u0000¨\u0006L"}, d2 = {"Lcom/zcplay/ext/cinema/CinemaMdnsAdvertiser$Companion;", "", "<init>", "()V", "AIRPLAY_FEATURES_LOW", "", "AIRPLAY_FEATURES_HIGH_H265", "AIRPLAY_FEATURES_STR", "", "AIRPLAY_FEATURES_STR_H265", "AIRPLAY_PI", "AIRPLAY_MODEL", "AIRPLAY_SRCVERS", "airPlayFeaturesInt64", "hevcEnabled", "", "airPlayFeaturesString", "MDNS_GROUP_V4", "MDNS_PORT", "", "DNS_TYPE_A", "DNS_TYPE_PTR", "DNS_TYPE_TXT", "DNS_TYPE_SRV", "DNS_CLASS_IN", "DNS_CLASS_IN_FLUSH", "buildAirPlayTxtMap", "Ljava/util/LinkedHashMap;", "Lkotlin/collections/LinkedHashMap;", "deviceMac", "pkHex", "buildRaopTxtMap", "encodeDnsSdTxt", "", "entries", "", "sanitizeDeviceName", "raw", "trimUtf8Bytes", "input", "maxBytes", "buildMdnsServiceAnnouncementPacket", "serviceType", "instanceName", "hostLabel", "ipv4", "Ljava/net/Inet4Address;", "port", "txtBytes", "ttlSeconds", "encodeDnsName", "labels", "", "writeResourceRecord", "", "out", "Ljava/io/ByteArrayOutputStream;", "nameLabels", "type", "rclass", "ttl", "rdata", "writeU16", "value", "writeU32", "isExcludedInterfaceName", "rawName", "isWirelessLanInterfaceName", "isInternalBenchmarkIpv4", "addr", "scoreInterfaceName", "selectAllLanEndpoints", "Lcom/zcplay/ext/cinema/LanEndpoint;", "selectBestLanIpv4", "Lkotlin/Pair;", "Ljava/net/NetworkInterface;", AirPlayCinemaExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final class Companion {
         public /* synthetic */ Companion(DefaultConstructorMarker defaultConstructorMarker) {
@@ -422,7 +418,6 @@ public final class CinemaMdnsAdvertiser {
             ArrayList arrayList3 = arrayList;
             if (arrayList3.size() > 1) {
                 CollectionsKt.sortWith(arrayList3, new Comparator() { // from class: com.zcplay.ext.cinema.CinemaMdnsAdvertiser$Companion$selectAllLanEndpoints$$inlined$sortByDescending$1
-                    /* JADX WARN: Multi-variable type inference failed */
                     @Override // java.util.Comparator
                     public final int compare(T t, T t2) {
                         return ComparisonsKt.compareValues(Integer.valueOf(((LanEndpoint) t2).getScore()), Integer.valueOf(((LanEndpoint) t).getScore()));
@@ -453,7 +448,6 @@ public final class CinemaMdnsAdvertiser {
         }
     }
 
-    /* JADX INFO: compiled from: CinemaMdnsAdvertiser.kt */
     @Metadata(d1 = {"\u0000.\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0002\b\r\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0010\b\n\u0002\b\u0002\b\u0082\b\u0018\u00002\u00020\u0001B\u001f\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\u0006\u0010\u0006\u001a\u00020\u0007¢\u0006\u0004\b\b\u0010\tJ\t\u0010\u0010\u001a\u00020\u0003HÆ\u0003J\t\u0010\u0011\u001a\u00020\u0005HÆ\u0003J\t\u0010\u0012\u001a\u00020\u0007HÆ\u0003J'\u0010\u0013\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u00052\b\b\u0002\u0010\u0006\u001a\u00020\u0007HÆ\u0001J\u0013\u0010\u0014\u001a\u00020\u00152\b\u0010\u0016\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010\u0017\u001a\u00020\u0018HÖ\u0001J\t\u0010\u0019\u001a\u00020\u0007HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\n\u0010\u000bR\u0011\u0010\u0004\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\f\u0010\rR\u0011\u0010\u0006\u001a\u00020\u0007¢\u0006\b\n\u0000\u001a\u0004\b\u000e\u0010\u000f¨\u0006\u001a"}, d2 = {"Lcom/zcplay/ext/cinema/CinemaMdnsAdvertiser$BeaconTarget;", "", "iface", "Ljava/net/NetworkInterface;", "ipv4", "Ljava/net/Inet4Address;", "hostLabel", "", "<init>", "(Ljava/net/NetworkInterface;Ljava/net/Inet4Address;Ljava/lang/String;)V", "getIface", "()Ljava/net/NetworkInterface;", "getIpv4", "()Ljava/net/Inet4Address;", "getHostLabel", "()Ljava/lang/String;", "component1", "component2", "component3", "copy", "equals", "", "other", "hashCode", "", "toString", AirPlayCinemaExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static final /* data */ class BeaconTarget {
         private final String hostLabel;
@@ -473,17 +467,14 @@ public final class CinemaMdnsAdvertiser {
             return beaconTarget.copy(networkInterface, inet4Address, str);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final NetworkInterface getIface() {
             return this.iface;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final Inet4Address getIpv4() {
             return this.ipv4;
         }
 
-        /* JADX INFO: renamed from: component3, reason: from getter */
         public final String getHostLabel() {
             return this.hostLabel;
         }
@@ -536,17 +527,14 @@ public final class CinemaMdnsAdvertiser {
         }
     }
 
-    /* JADX INFO: renamed from: fpFetchBoundAddr, reason: from getter */
     public final InetAddress getBoundAddress() {
         return this.boundAddress;
     }
 
-    /* JADX INFO: renamed from: fpFetchFinalStateBrief, reason: from getter */
     public final String getLastStatusSummary() {
         return this.lastStatusSummary;
     }
 
-    /* JADX INFO: renamed from: fpFetchFinalAdvertiseSignature, reason: from getter */
     public final String getLastAdvertiseSignature() {
         return this.lastAdvertiseSignature;
     }
@@ -819,7 +807,6 @@ public final class CinemaMdnsAdvertiser {
         throw th;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void start$lambda$10$lambda$8(CinemaMdnsAdvertiser cinemaMdnsAdvertiser, String str, int i, LinkedHashMap linkedHashMap, String str2, LinkedHashMap linkedHashMap2, JmDNS jmDNS, ArrayList arrayList, LanEndpoint lanEndpoint, ArrayList arrayList2, String str3) {
         Object obj;
         boolean zAdd;
@@ -866,7 +853,6 @@ public final class CinemaMdnsAdvertiser {
         this.beaconThread = thread;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void startAnnouncementBeacon$lambda$13(CinemaMdnsAdvertiser cinemaMdnsAdvertiser) {
         long j;
         long[] jArr = {250, 1200, 3000, 6000};
@@ -1245,16 +1231,6 @@ public final class CinemaMdnsAdvertiser {
         }
     }
 
-    /* JADX WARN: Code duplicated, block: B:14:0x0051 A[Catch: all -> 0x0112, TryCatch #2 {, blocks: (B:3:0x0001, B:5:0x000c, B:6:0x000f, B:12:0x002c, B:14:0x0051, B:15:0x0071, B:17:0x0077, B:19:0x007f, B:20:0x0082, B:21:0x00ab, B:22:0x00b1, B:24:0x00b7, B:30:0x00de, B:31:0x00e8, B:40:0x010c, B:39:0x0103, B:11:0x0023, B:33:0x00ee, B:35:0x00f9, B:36:0x00fc, B:8:0x0014, B:27:0x00cf), top: B:50:0x0001, inners: #0, #1, #3 }] */
-    /* JADX WARN: Code duplicated, block: B:17:0x0077 A[Catch: all -> 0x0112, TryCatch #2 {, blocks: (B:3:0x0001, B:5:0x000c, B:6:0x000f, B:12:0x002c, B:14:0x0051, B:15:0x0071, B:17:0x0077, B:19:0x007f, B:20:0x0082, B:21:0x00ab, B:22:0x00b1, B:24:0x00b7, B:30:0x00de, B:31:0x00e8, B:40:0x010c, B:39:0x0103, B:11:0x0023, B:33:0x00ee, B:35:0x00f9, B:36:0x00fc, B:8:0x0014, B:27:0x00cf), top: B:50:0x0001, inners: #0, #1, #3 }] */
-    /* JADX WARN: Code duplicated, block: B:19:0x007f A[Catch: all -> 0x0112, TryCatch #2 {, blocks: (B:3:0x0001, B:5:0x000c, B:6:0x000f, B:12:0x002c, B:14:0x0051, B:15:0x0071, B:17:0x0077, B:19:0x007f, B:20:0x0082, B:21:0x00ab, B:22:0x00b1, B:24:0x00b7, B:30:0x00de, B:31:0x00e8, B:40:0x010c, B:39:0x0103, B:11:0x0023, B:33:0x00ee, B:35:0x00f9, B:36:0x00fc, B:8:0x0014, B:27:0x00cf), top: B:50:0x0001, inners: #0, #1, #3 }] */
-    /* JADX WARN: Code duplicated, block: B:24:0x00b7 A[Catch: all -> 0x0112, TRY_LEAVE, TryCatch #2 {, blocks: (B:3:0x0001, B:5:0x000c, B:6:0x000f, B:12:0x002c, B:14:0x0051, B:15:0x0071, B:17:0x0077, B:19:0x007f, B:20:0x0082, B:21:0x00ab, B:22:0x00b1, B:24:0x00b7, B:30:0x00de, B:31:0x00e8, B:40:0x010c, B:39:0x0103, B:11:0x0023, B:33:0x00ee, B:35:0x00f9, B:36:0x00fc, B:8:0x0014, B:27:0x00cf), top: B:50:0x0001, inners: #0, #1, #3 }] */
-    /* JADX WARN: Code duplicated, block: B:31:0x00e8 A[Catch: all -> 0x0112, EDGE_INSN: B:58:0x00e8->B:31:0x00e8 BREAK  A[LOOP:1: B:22:0x00b1->B:59:0x00b1], TRY_LEAVE, TryCatch #2 {, blocks: (B:3:0x0001, B:5:0x000c, B:6:0x000f, B:12:0x002c, B:14:0x0051, B:15:0x0071, B:17:0x0077, B:19:0x007f, B:20:0x0082, B:21:0x00ab, B:22:0x00b1, B:24:0x00b7, B:30:0x00de, B:31:0x00e8, B:40:0x010c, B:39:0x0103, B:11:0x0023, B:33:0x00ee, B:35:0x00f9, B:36:0x00fc, B:8:0x0014, B:27:0x00cf), top: B:50:0x0001, inners: #0, #1, #3 }] */
-    /* JADX WARN: Code duplicated, block: B:35:0x00f9 A[Catch: all -> 0x0102, TryCatch #0 {all -> 0x0102, blocks: (B:33:0x00ee, B:35:0x00f9, B:36:0x00fc), top: B:46:0x00ee, outer: #2 }] */
-    /* JADX WARN: Code duplicated, block: B:46:0x00ee A[EXC_TOP_SPLITTER, SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:52:0x00cf A[EXC_TOP_SPLITTER, SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:56:0x0082 A[SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:58:0x00e8 A[EDGE_INSN: B:58:0x00e8->B:31:0x00e8 BREAK  A[LOOP:1: B:22:0x00b1->B:59:0x00b1], SYNTHETIC] */
     public final synchronized void stop() {
         List list;
         WifiManager.MulticastLock multicastLock;
@@ -1416,7 +1392,6 @@ public final class CinemaMdnsAdvertiser {
         throw th;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void stop$lambda$42$lambda$40(CinemaMdnsAdvertiser cinemaMdnsAdvertiser, JmDNS jmDNS) {
         try {
             Result.Companion companion = Result.Companion;
@@ -1436,7 +1411,6 @@ public final class CinemaMdnsAdvertiser {
         }
     }
 
-    /* JADX INFO: compiled from: CinemaMdnsAdvertiser.kt */
     @Metadata(d1 = {"\u00008\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\bÂ\u0002\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0016\u0010\u0004\u001a\u00020\u00052\u0006\u0010\u0006\u001a\u00020\u00072\u0006\u0010\b\u001a\u00020\tJ.\u0010\n\u001a\u00020\u00052\u0006\u0010\u000b\u001a\u00020\f2\u0006\u0010\u0006\u001a\u00020\u00072\u0006\u0010\r\u001a\u00020\u000e2\u0006\u0010\u000f\u001a\u00020\u00102\u0006\u0010\u0011\u001a\u00020\u0012¨\u0006\u0013"}, d2 = {"Lcom/zcplay/ext/cinema/CinemaMdnsAdvertiser$Api33NsdHelper;", "", "<init>", "()V", "setNetwork", "", "info", "Landroid/net/nsd/NsdServiceInfo;", "network", "Landroid/net/Network;", "registerService", "mgr", "Landroid/net/nsd/NsdManager;", "protocolType", "", "executor", "Ljava/util/concurrent/Executor;", "listener", "Landroid/net/nsd/NsdManager$RegistrationListener;", AirPlayCinemaExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static final class Api33NsdHelper {
         public static final Api33NsdHelper INSTANCE = new Api33NsdHelper();

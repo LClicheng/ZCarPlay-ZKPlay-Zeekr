@@ -1,10 +1,8 @@
 package com.shilapi.xcertplay.mfi;
 
-/* JADX INFO: compiled from: LocalMfiAuthenticationClient.kt */
 @kotlin.Metadata(d1 = {"\u0000&\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0012\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\b\n\u0002\u0010\u0002\n\u0002\b\t\u0018\u0000 \u00112\u00020\u0001:\u0001\u0011B-\b\u0002\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\u0012\u0010\u0006\u001a\u000e\u0012\u0004\u0012\u00020\b\u0012\u0004\u0012\u00020\t0\u0007¢\u0006\u0004\b\n\u0010\u000bJ\b\u0010\f\u001a\u00020\bH\u0016J\u0010\u0010\r\u001a\u00020\u00052\u0006\u0010\u000e\u001a\u00020\bH\u0016J\u0010\u0010\u000f\u001a\u00020\u00052\u0006\u0010\u0010\u001a\u00020\u0005H\u0016R\u000e\u0010\u0002\u001a\u00020\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010\u0006\u001a\u000e\u0012\u0004\u0012\u00020\b\u0012\u0004\u0012\u00020\t0\u0007X\u0082\u0004¢\u0006\u0002\n\u0000¨\u0006\u0012"}, d2 = {"Lcom/shilapi/xcertplay/mfi/LocalMfiAuthenticationClient;", "Lcom/shilapi/xcertplay/mfi/MfiAuthenticator;", "privateKey", "Ljava/security/PrivateKey;", "certificate", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "onSignature", "Lkotlin/Function1;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Ljava/security/PrivateKey;[BLkotlin/jvm/functions/Function1;)V", "protocolMajor", "readCertificate", "maximumOutputLength", "signChallenge", "challenge", "Companion", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class LocalMfiAuthenticationClient implements com.shilapi.xcertplay.mfi.MfiAuthenticator {
 
-    /* JADX INFO: renamed from: Companion, reason: from kotlin metadata */
     public static final com.shilapi.xcertplay.mfi.LocalMfiAuthenticationClient.Companion INSTANCE = new com.shilapi.xcertplay.mfi.LocalMfiAuthenticationClient.Companion(null);
     public static final java.lang.String DIRECTORY = "offline-mfi";
     private static final int MAX_FILE_BYTES = 16384;
@@ -21,7 +19,6 @@ public final class LocalMfiAuthenticationClient implements com.shilapi.xcertplay
         return 3;
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
     private LocalMfiAuthenticationClient(java.security.PrivateKey privateKey, byte[] bArr, kotlin.jvm.functions.Function1<? super java.lang.Integer, kotlin.Unit> function1) {
         this.privateKey = privateKey;
         this.certificate = bArr;
@@ -68,7 +65,6 @@ public final class LocalMfiAuthenticationClient implements com.shilapi.xcertplay
         return bArrDerToRaw$shared;
     }
 
-    /* JADX INFO: compiled from: LocalMfiAuthenticationClient.kt */
     @kotlin.Metadata(d1 = {"\u00006\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u0002\n\u0000\n\u0002\u0010\u0012\n\u0002\b\u0005\b\u0086\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J$\u0010\b\u001a\u00020\t2\u0006\u0010\n\u001a\u00020\u000b2\u0014\b\u0002\u0010\f\u001a\u000e\u0012\u0004\u0012\u00020\u0007\u0012\u0004\u0012\u00020\u000e0\rJ\u0010\u0010\u000f\u001a\u00020\u00102\u0006\u0010\u0011\u001a\u00020\u000bH\u0002J\u0015\u0010\u0012\u001a\u00020\u00102\u0006\u0010\u0013\u001a\u00020\u0010H\u0000¢\u0006\u0002\b\u0014R\u000e\u0010\u0004\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0007X\u0082T¢\u0006\u0002\n\u0000¨\u0006\u0015"}, d2 = {"Lcom/shilapi/xcertplay/mfi/LocalMfiAuthenticationClient$Companion;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "DIRECTORY", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "MAX_FILE_BYTES", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "load", "Lcom/shilapi/xcertplay/mfi/LocalMfiAuthenticationClient;", "directory", "Ljava/io/File;", "onSignature", "Lkotlin/Function1;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "readBounded", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "file", "derToRaw", "der", "derToRaw$shared", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final class Companion {
         public /* synthetic */ Companion(kotlin.jvm.internal.DefaultConstructorMarker defaultConstructorMarker) {
@@ -78,7 +74,6 @@ public final class LocalMfiAuthenticationClient implements com.shilapi.xcertplay
         private Companion() {
         }
 
-        /* JADX WARN: Multi-variable type inference failed */
         public static /* synthetic */ com.shilapi.xcertplay.mfi.LocalMfiAuthenticationClient load$default(com.shilapi.xcertplay.mfi.LocalMfiAuthenticationClient.Companion companion, java.io.File file, kotlin.jvm.functions.Function1 function1, int i, java.lang.Object obj) {
             if ((i & 2) != 0) {
                 function1 = new kotlin.jvm.functions.Function1() { // from class: com.shilapi.xcertplay.mfi.LocalMfiAuthenticationClient$Companion$$ExternalSyntheticLambda0
@@ -90,7 +85,6 @@ public final class LocalMfiAuthenticationClient implements com.shilapi.xcertplay
             return companion.load(file, function1);
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final kotlin.Unit load$lambda$0(int i) {
             return kotlin.Unit.INSTANCE;
         }

@@ -6,7 +6,6 @@ import kotlin.jvm.internal.FunctionReferenceImpl;
 import kotlin.jvm.internal.Intrinsics;
 import kotlin.text.StringsKt;
 
-/* JADX INFO: compiled from: CinemaPlaylist.kt */
 @Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
 final /* synthetic */ class CinemaPlaylistReader$parse$lines$1 extends FunctionReferenceImpl implements Function1<String, String> {
     public static final CinemaPlaylistReader$parse$lines$1 INSTANCE = new CinemaPlaylistReader$parse$lines$1();

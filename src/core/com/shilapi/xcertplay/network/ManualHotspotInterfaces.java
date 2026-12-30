@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.network;
 
-/* JADX INFO: compiled from: ManualHotspotInterfaces.kt */
 @kotlin.Metadata(d1 = {"\u0000P\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u000e\n\u0002\u0010\u0002\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\"\n\u0002\b\u0002\n\u0002\u0010 \n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0002\b\t\b\u0000\u0018\u0000 \"2\u00020\u0001:\u0002\"#B1\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0014\b\u0002\u0010\u0004\u001a\u000e\u0012\u0004\u0012\u00020\u0006\u0012\u0004\u0012\u00020\u00070\u0005\u0012\n\b\u0002\u0010\b\u001a\u0004\u0018\u00010\u0006¢\u0006\u0004\b\t\u0010\nJ\u0006\u0010\u0012\u001a\u00020\u0013JW\u0010\u0014\u001a\n\u0012\u0004\u0012\u00020\u0006\u0018\u00010\u00152\u000e\u0010\u0016\u001a\n\u0012\u0004\u0012\u00020\u0006\u0018\u00010\u00152\f\u0010\u0017\u001a\b\u0012\u0004\u0012\u00020\u00190\u00182\b\u0010\u001a\u001a\u0004\u0018\u00010\u001b2\u000e\u0010\u001c\u001a\n\u0012\u0004\u0012\u00020\u0006\u0018\u00010\u00152\b\u0010\u001d\u001a\u0004\u0018\u00010\u0006H\u0002¢\u0006\u0002\u0010\u001eJ4\u0010\u001f\u001a\b\u0012\u0004\u0012\u00020\u00060\u00152\f\u0010\u0017\u001a\b\u0012\u0004\u0012\u00020\u00190\u00182\f\u0010\u001c\u001a\b\u0012\u0004\u0012\u00020\u00060\u00152\b\u0010\u001d\u001a\u0004\u0018\u00010\u0006H\u0002J\u0010\u0010 \u001a\n\u0012\u0004\u0012\u00020\u0006\u0018\u00010\u0015H\u0003J\b\u0010!\u001a\u00020\u0007H\u0016R\u000e\u0010\u0002\u001a\u00020\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010\u0004\u001a\u000e\u0012\u0004\u0012\u00020\u0006\u0012\u0004\u0012\u00020\u00070\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\b\u001a\u0004\u0018\u00010\u0006X\u0082\u0004¢\u0006\u0002\n\u0000R\u0016\u0010\u000b\u001a\n \r*\u0004\u0018\u00010\f0\fX\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\u000e\u001a\u0004\u0018\u00010\u000fX\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\u0010\u001a\u0004\u0018\u00010\u0006X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u0011\u001a\u0004\u0018\u00010\u0006X\u0082\u000e¢\u0006\u0002\n\u0000¨\u0006$"}, d2 = {"Lcom/shilapi/xcertplay/network/ManualHotspotInterfaces;", "Ljava/io/Closeable;", "context", "Landroid/content/Context;", "onDiagnostic", "Lkotlin/Function1;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "configuredInterface", "<init>", "(Landroid/content/Context;Lkotlin/jvm/functions/Function1;Ljava/lang/String;)V", "connectivity", "Landroid/net/ConnectivityManager;", "kotlin.jvm.PlatformType", "publicTethering", "Lcom/shilapi/xcertplay/network/ManualHotspotInterfaces$PublicTethering;", "lastLegacyDiagnostic", "lastOwnershipDiagnostic", "sample", "Lcom/shilapi/xcertplay/network/HotspotNetworkSnapshot;", "apInterfaces", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "observed", "interfaces", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Lcom/shilapi/xcertplay/network/HotspotInterfaceSnapshot;", "apEnabled", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "upstreams", "defaultInterface", "(Ljava/util/Set;Ljava/util/List;Ljava/lang/Boolean;Ljava/util/Set;Ljava/lang/String;)Ljava/util/Set;", "hotspotCarrierCandidates", "legacyApInterfaces", "close", "Companion", "PublicTethering", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class ManualHotspotInterfaces implements java.io.Closeable {
     public static final java.lang.String DEFAULT_CAR_HOTSPOT_INTERFACE = "eth0.3";
@@ -13,7 +12,6 @@ public final class ManualHotspotInterfaces implements java.io.Closeable {
     private final com.shilapi.xcertplay.network.ManualHotspotInterfaces.PublicTethering publicTethering;
     private static final java.util.Set<java.lang.String> EXCLUDED_INTERFACES = kotlin.collections.SetsKt.setOf(new java.lang.String[]{"dummy0", "sit0", "bond0", "ip6tnl0", "tunl0", "rmnet0"});
 
-    /* JADX WARN: Multi-variable type inference failed */
     public ManualHotspotInterfaces(android.content.Context context, kotlin.jvm.functions.Function1<? super java.lang.String, kotlin.Unit> function1, java.lang.String str) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(context, "context");
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(function1, "onDiagnostic");
@@ -32,13 +30,11 @@ public final class ManualHotspotInterfaces implements java.io.Closeable {
         } : function1, (i & 4) != 0 ? null : str);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit _init_$lambda$0(java.lang.String str) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, com.shilapi.xcertplay.AppLocale.ITALIAN);
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX WARN: Code duplicated, block: B:123:0x0227  */
     public final com.shilapi.xcertplay.network.HotspotNetworkSnapshot sample() {
         java.lang.Object obj;
         java.lang.Object obj2;
@@ -200,19 +196,6 @@ public final class ManualHotspotInterfaces implements java.io.Closeable {
         }
     }
 
-    /* JADX WARN: Code duplicated, block: B:23:0x004d  */
-    /* JADX WARN: Multi-variable type inference failed */
-    /* JADX WARN: Type inference failed for: r4v0, types: [java.util.Set, java.util.Set<java.lang.String>] */
-    /* JADX WARN: Type inference failed for: r4v1, types: [java.lang.Object] */
-    /* JADX WARN: Type inference failed for: r4v4, types: [java.lang.String] */
-    /* JADX WARN: Type inference failed for: r5v1 */
-    /* JADX WARN: Type inference failed for: r5v10 */
-    /* JADX WARN: Type inference failed for: r5v3, types: [java.lang.Object, java.util.Set<java.lang.String>] */
-    /* JADX WARN: Type inference failed for: r5v4 */
-    /* JADX WARN: Type inference failed for: r5v5, types: [java.util.Set] */
-    /* JADX WARN: Type inference failed for: r5v8 */
-    /* JADX WARN: Type inference failed for: r5v9 */
-    /* JADX WARN: Type inference failed for: r6v4, types: [java.lang.StringBuilder] */
     private final java.util.Set<java.lang.String> fpOpApInterfaces(java.util.Set<java.lang.String> set, java.util.List<com.shilapi.xcertplay.network.HotspotInterfaceSnapshot> list, java.lang.Boolean bool, java.util.Set<java.lang.String> set2, java.lang.String str) {
         ?? Plus;
         java.lang.String string;
@@ -333,8 +316,6 @@ public final class ManualHotspotInterfaces implements java.io.Closeable {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX INFO: compiled from: ManualHotspotInterfaces.kt */
     @kotlin.Metadata(d1 = {"\u00009\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\"\n\u0002\u0010\u000e\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\b\u0003\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\u0002\n\u0000*\u0001\u0010\b\u0003\u0018\u00002\u00020\u0001B\u000f\u0012\u0006\u0010\u0002\u001a\u00020\u0003¢\u0006\u0004\b\u0004\u0010\u0005J\b\u0010\u0014\u001a\u00020\u0015H\u0016R.\u0010\t\u001a\n\u0012\u0004\u0012\u00020\b\u0018\u00010\u00072\u000e\u0010\u0006\u001a\n\u0012\u0004\u0012\u00020\b\u0018\u00010\u0007@BX\u0086\u000e¢\u0006\b\n\u0000\u001a\u0004\b\n\u0010\u000bR\u0016\u0010\f\u001a\n \u000e*\u0004\u0018\u00010\r0\rX\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\u000f\u001a\u00020\u0010X\u0082\u0004¢\u0006\u0004\n\u0002\u0010\u0011R\u000e\u0010\u0012\u001a\u00020\u0013X\u0082\u0004¢\u0006\u0002\n\u0000¨\u0006\u0016"}, d2 = {"Lcom/shilapi/xcertplay/network/ManualHotspotInterfaces$PublicTethering;", "Ljava/io/Closeable;", "context", "Landroid/content/Context;", "<init>", "(Landroid/content/Context;)V", "value", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "interfaces", "getInterfaces", "()Ljava/util/Set;", "manager", "Landroid/net/TetheringManager;", "kotlin.jvm.PlatformType", "callback", "com/shilapi/xcertplay/network/ManualHotspotInterfaces$PublicTethering$callback$1", "Lcom/shilapi/xcertplay/network/ManualHotspotInterfaces$PublicTethering$callback$1;", "registered", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "close", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     static final class PublicTethering implements java.io.Closeable {
         private final com.shilapi.xcertplay.network.ManualHotspotInterfaces$PublicTethering$callback$1 callback;
@@ -342,7 +323,6 @@ public final class ManualHotspotInterfaces implements java.io.Closeable {
         private final android.net.TetheringManager manager;
         private final boolean registered;
 
-        /* JADX WARN: Type inference failed for: r0v4, types: [com.shilapi.xcertplay.network.ManualHotspotInterfaces$PublicTethering$callback$1] */
         public PublicTethering(android.content.Context context) {
             java.lang.Object obj;
             kotlin.jvm.internal.Intrinsics.checkNotNullParameter(context, "context");

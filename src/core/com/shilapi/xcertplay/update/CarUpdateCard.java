@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.update;
 
-/* JADX INFO: compiled from: UpdateViews.kt */
 @kotlin.Metadata(d1 = {"\u0000R\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0010\u0002\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\t\n\u0002\b\u0005\n\u0002\u0010 \n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\b\b\u0000\u0018\u00002\u00020\u0001B[\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\f\u0010\u0004\u001a\b\u0012\u0004\u0012\u00020\u00060\u0005\u0012\f\u0010\u0007\u001a\b\u0012\u0004\u0012\u00020\u00060\u0005\u0012\f\u0010\b\u001a\b\u0012\u0004\u0012\u00020\t0\u0005\u0012\u000e\b\u0002\u0010\n\u001a\b\u0012\u0004\u0012\u00020\u00060\u0005\u0012\u0010\b\u0002\u0010\u000b\u001a\n\u0012\u0004\u0012\u00020\t\u0018\u00010\u0005¢\u0006\u0004\b\f\u0010\rJ\u0010\u0010!\u001a\u00020\t2\u0006\u0010\"\u001a\u00020\u0014H\u0002J\u0006\u0010#\u001a\u00020\tJ\u0006\u0010$\u001a\u00020\tJ\u0006\u0010%\u001a\u00020\tJ\b\u0010&\u001a\u00020\tH\u0002R\u000e\u0010\u0002\u001a\u00020\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\u0004\u001a\b\u0012\u0004\u0012\u00020\u00060\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\u0007\u001a\b\u0012\u0004\u0012\u00020\u00060\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\b\u001a\b\u0012\u0004\u0012\u00020\t0\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\n\u001a\b\u0012\u0004\u0012\u00020\u00060\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u0016\u0010\u000b\u001a\n\u0012\u0004\u0012\u00020\t\u0018\u00010\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u000e\u001a\u00020\u000fX\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\u0010\u001a\u0004\u0018\u00010\u0011X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0012\u001a\u00020\u0006X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0013\u001a\u00020\u0014X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0015\u001a\u00020\u0014X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0016\u001a\u00020\u0006X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0017\u001a\u00020\u0014X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0018\u001a\u00020\u0014X\u0082\u000e¢\u0006\u0002\n\u0000R\u0014\u0010\u0019\u001a\b\u0012\u0004\u0012\u00020\u001b0\u001aX\u0082\u000e¢\u0006\u0002\n\u0000R\u0014\u0010\u001c\u001a\b\u0012\u0004\u0012\u00020\u001d0\u001aX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u001e\u001a\u00020\u001fX\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010 \u001a\b\u0012\u0004\u0012\u00020\t0\u0005X\u0082\u0004¢\u0006\u0002\n\u0000¨\u0006'"}, d2 = {"Lcom/shilapi/xcertplay/update/CarUpdateCard;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "activity", "Landroid/app/Activity;", "ready", "Lkotlin/Function0;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "blocked", "open", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "night", "openExtensions", "<init>", "(Landroid/app/Activity;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;)V", "main", "Landroid/os/Handler;", "banner", "Landroid/view/View;", "active", "nextCheck", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "retryMs", "recorded", "stableAt", "visibleUntil", "shown", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Lcom/shilapi/xcertplay/update/UpdateNotice;", "shownTrials", "Lcom/shilapi/xcertplay/update/TrialOfferNotice;", "tick", "Ljava/lang/Runnable;", "changed", "schedule", "ms", "resume", "stop", "hide", "evaluate", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class CarUpdateCard {
     private boolean active;
@@ -22,7 +21,6 @@ public final class CarUpdateCard {
     private final java.lang.Runnable tick;
     private long visibleUntil;
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean _init_$lambda$0() {
         return true;
     }
@@ -44,7 +42,6 @@ public final class CarUpdateCard {
         this.shown = kotlin.collections.CollectionsKt.emptyList();
         this.shownTrials = kotlin.collections.CollectionsKt.emptyList();
         this.tick = new java.lang.Runnable() { // from class: com.shilapi.xcertplay.update.CarUpdateCard$$ExternalSyntheticLambda5
-            /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
             @Override // java.lang.Runnable
             public final void run() throws kotlin.NoWhenBranchMatchedException {
                 this.f$0.evaluate();
@@ -65,7 +62,6 @@ public final class CarUpdateCard {
         } : function3, (i & 32) != 0 ? null : function4);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit changed$lambda$2(com.shilapi.xcertplay.update.CarUpdateCard carUpdateCard) {
         carUpdateCard.schedule(150L);
         return kotlin.Unit.INSTANCE;
@@ -112,15 +108,6 @@ public final class CarUpdateCard {
         this.shownTrials = kotlin.collections.CollectionsKt.emptyList();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
-    /* JADX WARN: Code duplicated, block: B:44:0x00d7  */
-    /* JADX WARN: Code duplicated, block: B:49:0x00e6  */
-    /* JADX WARN: Code duplicated, block: B:51:0x00ea  */
-    /* JADX WARN: Code duplicated, block: B:53:0x00ee  */
-    /* JADX WARN: Code duplicated, block: B:61:0x010b  */
-    /* JADX WARN: Code duplicated, block: B:62:0x0120  */
-    /* JADX WARN: Code duplicated, block: B:64:0x012a  */
     public final void evaluate() throws kotlin.NoWhenBranchMatchedException {
         long j;
         android.view.View view;
@@ -304,16 +291,12 @@ public final class CarUpdateCard {
         return kotlin.math.MathKt.roundToInt(i * f);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     public static final kotlin.Unit evaluate$lambda$6(com.shilapi.xcertplay.update.CarUpdateCard carUpdateCard, java.util.List list) throws kotlin.NoWhenBranchMatchedException {
         com.shilapi.xcertplay.update.UpdateNotices.record$default(com.shilapi.xcertplay.update.UpdateNotices.INSTANCE, carUpdateCard.activity, list, com.shilapi.xcertplay.update.UpdateNotices.Response.LATER, 0L, 8, null);
         carUpdateCard.hide();
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     public static final kotlin.Unit evaluate$lambda$7(com.shilapi.xcertplay.update.CarUpdateCard carUpdateCard, java.util.List list) throws kotlin.NoWhenBranchMatchedException {
         com.shilapi.xcertplay.update.UpdateNotices.record$default(com.shilapi.xcertplay.update.UpdateNotices.INSTANCE, carUpdateCard.activity, list, com.shilapi.xcertplay.update.UpdateNotices.Response.REVIEWED, 0L, 8, null);
         carUpdateCard.hide();
@@ -325,14 +308,12 @@ public final class CarUpdateCard {
         return kotlin.math.MathKt.roundToInt(i * f);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit evaluate$lambda$10(com.shilapi.xcertplay.update.CarUpdateCard carUpdateCard, java.util.List list) {
         com.shilapi.xcertplay.update.UpdateNotices.INSTANCE.fpCaptureTrialStrip(carUpdateCard.activity, list, com.shilapi.xcertplay.update.UpdateNotices.Response.LATER);
         carUpdateCard.hide();
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit evaluate$lambda$11(com.shilapi.xcertplay.update.CarUpdateCard carUpdateCard, java.util.List list, kotlin.jvm.functions.Function0 function0) {
         com.shilapi.xcertplay.update.UpdateNotices.INSTANCE.fpCaptureTrialStrip(carUpdateCard.activity, list, com.shilapi.xcertplay.update.UpdateNotices.Response.REVIEWED);
         carUpdateCard.hide();

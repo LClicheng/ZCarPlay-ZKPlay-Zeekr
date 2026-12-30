@@ -8,7 +8,6 @@ import kotlin.jvm.functions.Function1;
 import kotlin.jvm.internal.Intrinsics;
 import kotlin.ranges.RangesKt;
 
-/* JADX INFO: compiled from: CinemaSessionController.kt */
 @Metadata(d1 = {"\u0000\u0011\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0002\n\u0000*\u0001\u0000\b\n\u0018\u00002\u00020\u0001J\b\u0010\u0002\u001a\u00020\u0003H\u0016¨\u0006\u0004"}, d2 = {"com/zcplay/ext/cinema/CinemaSessionController$progressTicker$1", "Ljava/lang/Runnable;", "run", "", AirPlayCinemaExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class CinemaSessionController$progressTicker$1 implements Runnable {
     CinemaSessionController$progressTicker$1() {
@@ -54,7 +53,6 @@ public final class CinemaSessionController$progressTicker$1 implements Runnable 
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final CinemaUiState run$lambda$1(boolean z, long j, long j2, boolean z2, CinemaUiState cinemaUiState) {
         Intrinsics.checkNotNullParameter(cinemaUiState, "it");
         return CinemaUiState.copy$default(cinemaUiState, false, null, null, null, null, null, null, 0L, 0, 0, 0, 0, 0, null, false, z, j, j2, CinemaSessionController.requestedPlaybackSpeed, z2, false, false, null, 0, 0, null, null, false, null, false, null, null, null, null, null, null, -1015809, 15, null);

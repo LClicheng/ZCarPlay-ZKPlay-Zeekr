@@ -21,7 +21,6 @@ import kotlin.jvm.internal.DefaultConstructorMarker;
 import kotlin.jvm.internal.Intrinsics;
 import kotlin.text.StringsKt;
 
-/* JADX INFO: compiled from: CarMicrophoneRoute.kt */
 @Metadata(d1 = {"\u0000N\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u000e\n\u0002\u0010\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0002\b\u0004\n\u0002\u0010#\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010 \n\u0002\b\u0002\n\u0002\u0010\b\n\u0002\b\u0004\b\u0000\u0018\u00002\u00020\u0001B'\u0012\b\u0010\u0002\u001a\u0004\u0018\u00010\u0003\u0012\u0014\b\u0002\u0010\u0004\u001a\u000e\u0012\u0004\u0012\u00020\u0006\u0012\u0004\u0012\u00020\u00070\u0005¢\u0006\u0004\b\b\u0010\tJ\u0012\u0010\u0015\u001a\u0004\u0018\u00010\u00162\b\b\u0002\u0010\u0017\u001a\u00020\u0006J \u0010\u0018\u001a\u0004\u0018\u00010\u00162\f\u0010\u0019\u001a\b\u0012\u0004\u0012\u00020\u00160\u001a2\u0006\u0010\u001b\u001a\u00020\u0006H\u0002J\u0010\u0010\u001c\u001a\u00020\u001d2\u0006\u0010\u001e\u001a\u00020\u0016H\u0002J\u0010\u0010\u001f\u001a\u00020\u00062\u0006\u0010\u001e\u001a\u00020\u0016H\u0002J\u0006\u0010 \u001a\u00020\rR\u001a\u0010\u0004\u001a\u000e\u0012\u0004\u0012\u00020\u0006\u0012\u0004\u0012\u00020\u00070\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\n\u001a\u0004\u0018\u00010\u000bX\u0082\u0004¢\u0006\u0002\n\u0000R\u0011\u0010\f\u001a\u00020\r¢\u0006\b\n\u0000\u001a\u0004\b\u000e\u0010\u000fR\u000e\u0010\u0010\u001a\u00020\rX\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\u0011\u001a\b\u0012\u0004\u0012\u00020\u00060\u0012X\u0082\u0004¢\u0006\u0002\n\u0000R\u0011\u0010\u0013\u001a\u00020\r8F¢\u0006\u0006\u001a\u0004\b\u0014\u0010\u000f¨\u0006!"}, d2 = {"Lcom/shilapi/xcertplay/media/CarMicrophoneRoute;", "", "context", "Landroid/content/Context;", "report", "Lkotlin/Function1;", "", "", "<init>", "(Landroid/content/Context;Lkotlin/jvm/functions/Function1;)V", "manager", "Landroid/media/AudioManager;", "zeekr", "", "getZeekr", "()Z", "automotive", "reported", "", "supportsVoiceLevelCompensation", "getSupportsVoiceLevelCompensation", "cabinInput", "Landroid/media/AudioDeviceInfo;", "audioType", "selectForRole", "inputs", "", "role", "builtinCabinRank", "", "device", "inputRole", "communicationInputNeedsCabinRoute", "shared"}, k = 1, mv = {2, 2, 0}, xi = AudioRenderer.NAVIGATION_AUDIBLE_PEAK_MIN)
 public final class CarMicrophoneRoute {
     private final boolean automotive;
@@ -30,9 +29,6 @@ public final class CarMicrophoneRoute {
     private final Set<String> reported;
     private final boolean zeekr;
 
-    /* JADX WARN: Code duplicated, block: B:15:0x0043  */
-    /* JADX WARN: Code duplicated, block: B:29:0x0081  */
-    /* JADX WARN: Multi-variable type inference failed */
     public CarMicrophoneRoute(Context context, Function1<? super String, Unit> function1) {
         Object obj;
         boolean z;
@@ -88,7 +84,6 @@ public final class CarMicrophoneRoute {
         } : function1);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit _init_$lambda$0(String str) {
         Intrinsics.checkNotNullParameter(str, "it");
         return Unit.INSTANCE;
@@ -98,7 +93,6 @@ public final class CarMicrophoneRoute {
         return this.zeekr;
     }
 
-    /* JADX INFO: renamed from: getSupportsVoiceLevelCompensation, reason: from getter */
     public final boolean getAutomotive() {
         return this.automotive;
     }
@@ -110,7 +104,6 @@ public final class CarMicrophoneRoute {
         return carMicrophoneRoute.cabinInput(str);
     }
 
-    /* JADX WARN: Code duplicated, block: B:50:0x010d  */
     public final synchronized AudioDeviceInfo cabinInput(String audioType) {
         Object obj;
         String str;
@@ -195,7 +188,6 @@ public final class CarMicrophoneRoute {
         return audioDeviceInfo;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final CharSequence cabinInput$lambda$10$lambda$6(CarMicrophoneRoute carMicrophoneRoute, AudioDeviceInfo audioDeviceInfo) {
         int id = audioDeviceInfo.getId();
         int type = audioDeviceInfo.getType();
@@ -203,7 +195,6 @@ public final class CarMicrophoneRoute {
         return id + ":" + type + ":" + carMicrophoneRoute.fpInRole(audioDeviceInfo);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final CharSequence cabinInput$lambda$10$lambda$9$lambda$8(AudioDeviceInfo audioDeviceInfo) {
         int id = audioDeviceInfo.getId();
         int type = audioDeviceInfo.getType();

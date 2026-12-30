@@ -16,11 +16,8 @@ import kotlin.ranges.RangesKt;
 import kotlin.sequences.Sequence;
 import kotlin.sequences.SequencesKt;
 
-/* JADX INFO: compiled from: CinemaSourceLibrary.kt */
 @Metadata(d1 = {"\u0000\u000e\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\u001a\u0014\u0010\u0000\u001a\u00020\u0001*\u00020\u00012\u0006\u0010\u0002\u001a\u00020\u0003H\u0000¨\u0006\u0004"}, d2 = {"replacing", "Lcom/zcplay/ext/cinema/CinemaSourceSnapshot;", "source", "Lcom/zcplay/ext/cinema/CinemaSource;", AirPlayCinemaExtensionPlugin.MODULE_ID}, k = 2, mv = {2, 2, 0}, xi = 48)
 public final class CinemaSourceLibraryKt {
-    /* JADX WARN: Code duplicated, block: B:48:0x0181 A[PHI: r10
-      0x0181: PHI (r10v7 com.zcplay.ext.cinema.CinemaChannel) = (r10v6 com.zcplay.ext.cinema.CinemaChannel), (r10v13 com.zcplay.ext.cinema.CinemaChannel) binds: [B:41:0x0160, B:46:0x017e] A[DONT_GENERATE, DONT_INLINE]] */
     public static final CinemaSourceSnapshot fpOpReplacing(CinemaSourceSnapshot cinemaSourceSnapshot, CinemaSource cinemaSource) {
         Object next;
         Intrinsics.checkNotNullParameter(cinemaSourceSnapshot, "<this>");
@@ -112,13 +109,11 @@ public final class CinemaSourceLibraryKt {
         return cinemaSourceSnapshot.copy(arrayList4, arrayList3);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean replacing$lambda$2(CinemaSource cinemaSource, CinemaSource cinemaSource2) {
         Intrinsics.checkNotNullParameter(cinemaSource2, "it");
         return !Intrinsics.areEqual(cinemaSource2.getId(), cinemaSource.getId());
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Sequence replacing$lambda$3(CinemaSource cinemaSource) {
         Intrinsics.checkNotNullParameter(cinemaSource, "it");
         return CollectionsKt.asSequence(cinemaSource.getChannels());

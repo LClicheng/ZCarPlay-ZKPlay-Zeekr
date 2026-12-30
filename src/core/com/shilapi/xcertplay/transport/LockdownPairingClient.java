@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.transport;
 
-/* JADX INFO: compiled from: LockdownPairingClient.kt */
 @kotlin.Metadata(d1 = {"\u0000`\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0002\b\u0003\n\u0002\u0010\t\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\u0012\n\u0002\b\u0007\u0018\u0000 &2\u00020\u0001:\u0002%&B\u000f\u0012\u0006\u0010\u0002\u001a\u00020\u0003¢\u0006\u0004\b\u0004\u0010\u0005J6\u0010\u0006\u001a\u00020\u00072\u0006\u0010\b\u001a\u00020\t2\u0006\u0010\n\u001a\u00020\t2\u0006\u0010\u000b\u001a\u00020\t2\u0006\u0010\f\u001a\u00020\r2\u000e\b\u0002\u0010\u000e\u001a\b\u0012\u0004\u0012\u00020\u00100\u000fJ>\u0010\u0011\u001a\u00020\u00122\u0006\u0010\u0013\u001a\u00020\u00142\u0006\u0010\b\u001a\u00020\t2\u0006\u0010\n\u001a\u00020\t2\u0006\u0010\u000b\u001a\u00020\t2\u0006\u0010\u0015\u001a\u00020\u00162\f\u0010\u000e\u001a\b\u0012\u0004\u0012\u00020\u00100\u000fH\u0002J\u0018\u0010\u0017\u001a\u00020\u00182\u0006\u0010\b\u001a\u00020\t2\u0006\u0010\u0019\u001a\u00020\u0012H\u0002J6\u0010\u001a\u001a\u00020\u001b2\u0006\u0010\u0013\u001a\u00020\u00142\u0006\u0010\b\u001a\u00020\t2\u0006\u0010\u000b\u001a\u00020\t2\u0006\u0010\u0015\u001a\u00020\u00162\f\u0010\u000e\u001a\b\u0012\u0004\u0012\u00020\u00100\u000fH\u0002J6\u0010\u001c\u001a\u00020\u001d2\u0006\u0010\u0013\u001a\u00020\u00142\u0006\u0010\b\u001a\u00020\t2\u0006\u0010\u001e\u001a\u00020\t2\u0006\u0010\u0015\u001a\u00020\u00162\f\u0010\u000e\u001a\b\u0012\u0004\u0012\u00020\u00100\u000fH\u0002J\u0010\u0010\u001f\u001a\u0004\u0018\u00010 *\u0004\u0018\u00010\u001dH\u0002J\u000e\u0010!\u001a\u0004\u0018\u00010\t*\u00020\u0018H\u0002J\u0016\u0010\"\u001a\u00020\u001b2\f\u0010\u000e\u001a\b\u0012\u0004\u0012\u00020\u00100\u000fH\u0002J\u0010\u0010#\u001a\u00020\r2\u0006\u0010\u0015\u001a\u00020\u0016H\u0002J\u001e\u0010$\u001a\u00020\u001b2\u0006\u0010\u0015\u001a\u00020\u00162\f\u0010\u000e\u001a\b\u0012\u0004\u0012\u00020\u00100\u000fH\u0002R\u000e\u0010\u0002\u001a\u00020\u0003X\u0082\u0004¢\u0006\u0002\n\u0000¨\u0006'"}, d2 = {"Lcom/shilapi/xcertplay/transport/LockdownPairingClient;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "host", "Lcom/shilapi/xcertplay/transport/Iap2UsbMuxHost;", "<init>", "(Lcom/shilapi/xcertplay/transport/Iap2UsbMuxHost;)V", "pair", "Lcom/shilapi/xcertplay/transport/PairedRecord;", "label", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "hostId", "systemBuid", "totalTimeoutMillis", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "isCancelled", "Lkotlin/Function0;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "generatePairRecord", "Lcom/shilapi/xcertplay/transport/LockdownPairRecord;", "channel", "Lcom/shilapi/xcertplay/transport/LockdownPlistChannel;", "deadline", "Lcom/shilapi/xcertplay/transport/LockdownPairingClient$Deadline;", "pairRequest", "Lcom/shilapi/xcertplay/transport/LockdownPlistValue$Dictionary;", "pairRecord", "setUntrustedHostBuid", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "getValue", "Lcom/shilapi/xcertplay/transport/LockdownPlistValue;", "key", "asOptionalData", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "errorCodeOrNull", "checkCancelled", "stepTimeoutMillis", "waitForRetry", "Deadline", "Companion", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class LockdownPairingClient {
     private static final com.shilapi.xcertplay.transport.LockdownPairingClient.Companion Companion = new com.shilapi.xcertplay.transport.LockdownPairingClient.Companion(null);
@@ -24,7 +23,6 @@ public final class LockdownPairingClient {
     public static final java.lang.String TAG = "xcertplay-usb";
     private final com.shilapi.xcertplay.transport.Iap2UsbMuxHost host;
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean pair$lambda$0() {
         return false;
     }
@@ -34,7 +32,6 @@ public final class LockdownPairingClient {
         this.host = iap2UsbMuxHost;
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
     public static /* synthetic */ com.shilapi.xcertplay.transport.PairedRecord pair$default(com.shilapi.xcertplay.transport.LockdownPairingClient lockdownPairingClient, java.lang.String str, java.lang.String str2, java.lang.String str3, long j, kotlin.jvm.functions.Function0 function0, int i, java.lang.Object obj) throws java.security.GeneralSecurityException, com.shilapi.xcertplay.transport.IphoneUsbException, com.shilapi.xcertplay.transport.LockdownPairingException {
         if ((i & 16) != 0) {
             function0 = new kotlin.jvm.functions.Function0() { // from class: com.shilapi.xcertplay.transport.LockdownPairingClient$$ExternalSyntheticLambda0
@@ -235,7 +232,6 @@ public final class LockdownPairingClient {
         }
     }
 
-    /* JADX INFO: compiled from: LockdownPairingClient.kt */
     @kotlin.Metadata(d1 = {"\u0000\u0012\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\t\n\u0002\b\u0005\b\u0002\u0018\u00002\u00020\u0001B\u000f\u0012\u0006\u0010\u0002\u001a\u00020\u0003¢\u0006\u0004\b\u0004\u0010\u0005J\u0006\u0010\u0007\u001a\u00020\u0003R\u000e\u0010\u0006\u001a\u00020\u0003X\u0082\u0004¢\u0006\u0002\n\u0000¨\u0006\b"}, d2 = {"Lcom/shilapi/xcertplay/transport/LockdownPairingClient$Deadline;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "timeoutMillis", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(J)V", "deadlineNanos", "remainingMillis", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static final class Deadline {
         private final long deadlineNanos;
@@ -253,7 +249,6 @@ public final class LockdownPairingClient {
         }
     }
 
-    /* JADX INFO: compiled from: LockdownPairingClient.kt */
     @kotlin.Metadata(d1 = {"\u0000\u001a\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\t\n\u0002\b\u0005\b\u0082\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003R\u000e\u0010\u0004\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0007X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\u0007X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\t\u001a\u00020\u0007X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\n\u001a\u00020\u0007X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u000b\u001a\u00020\u0007X\u0086T¢\u0006\u0002\n\u0000¨\u0006\f"}, d2 = {"Lcom/shilapi/xcertplay/transport/LockdownPairingClient$Companion;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "TAG", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "RETRY_INTERVAL_MILLIS", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "RETRY_CHECK_MILLIS", "NANOS_PER_MILLISECOND", "MAXIMUM_STEP_TIMEOUT_MILLIS", "MAXIMUM_TOTAL_TIMEOUT_MILLIS", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static final class Companion {
         public /* synthetic */ Companion(kotlin.jvm.internal.DefaultConstructorMarker defaultConstructorMarker) {

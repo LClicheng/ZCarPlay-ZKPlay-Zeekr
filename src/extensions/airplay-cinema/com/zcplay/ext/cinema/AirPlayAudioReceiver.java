@@ -26,7 +26,6 @@ import kotlin.jvm.internal.DefaultConstructorMarker;
 import kotlin.jvm.internal.Intrinsics;
 import kotlin.ranges.RangesKt;
 
-/* JADX INFO: compiled from: AirPlayAudioReceiver.kt */
 @Metadata(d1 = {"\u0000\u008e\u0001\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\u0010\u0012\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u000e\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\b\n\u0002\u0010\u0007\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0010\n\u0002\u0010\t\n\u0000\n\u0002\u0018\u0002\n\u0002\b\t\b\u0000\u0018\u0000 L2\u00020\u0001:\u0003LMNB§\u0001\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\u0006\u0010\u0006\u001a\u00020\u0007\u0012\u0006\u0010\b\u001a\u00020\u0005\u0012\b\b\u0002\u0010\t\u001a\u00020\u0005\u0012`\u0010\n\u001a\\\u0012\u0013\u0012\u00110\f¢\u0006\f\b\r\u0012\b\b\u000e\u0012\u0004\b\b(\u000f\u0012\u0013\u0012\u00110\u0005¢\u0006\f\b\r\u0012\b\b\u000e\u0012\u0004\b\b(\u0010\u0012\u0013\u0012\u00110\u0005¢\u0006\f\b\r\u0012\b\b\u000e\u0012\u0004\b\b(\u0011\u0012\u0013\u0012\u00110\u0005¢\u0006\f\b\r\u0012\b\b\u000e\u0012\u0004\b\b(\t\u0012\u0004\u0012\u00020\u00120\u000b\u0012\u0012\u0010\u0013\u001a\u000e\u0012\u0004\u0012\u00020\u0015\u0012\u0004\u0012\u00020\u00120\u0014¢\u0006\u0004\b\u0016\u0010\u0017J\u0012\u00102\u001a\u000e\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u000503J\u000e\u00104\u001a\u00020\u00122\u0006\u00105\u001a\u000200J\u000e\u00106\u001a\u00020\u00122\u0006\u00107\u001a\u00020\u0005J\u0010\u00108\u001a\u00020\u001f2\u0006\u00109\u001a\u00020\u0005H\u0002J\u0010\u0010:\u001a\u00020\u00122\u0006\u0010;\u001a\u00020\u001fH\u0002J\b\u0010<\u001a\u00020\u0012H\u0002J\u0010\u0010=\u001a\u00020\u00122\u0006\u0010;\u001a\u00020\u001fH\u0002J\b\u0010>\u001a\u00020\u0012H\u0002J\u0010\u0010?\u001a\u00020\u00122\u0006\u0010@\u001a\u00020\"H\u0002J \u0010A\u001a\u00020\u00122\u0006\u0010B\u001a\u00020\f2\u0006\u0010C\u001a\u00020D2\u0006\u0010E\u001a\u00020FH\u0002J\u0018\u0010G\u001a\u00020\u00122\u0006\u0010H\u001a\u00020\f2\u0006\u0010\u0011\u001a\u00020\u0005H\u0002J\u0010\u0010I\u001a\u00020\u00122\u0006\u0010J\u001a\u00020\fH\u0002J\u0006\u0010K\u001a\u00020\u0012R\u000e\u0010\u0002\u001a\u00020\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0007X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\t\u001a\u00020\u0005X\u0082\u0004¢\u0006\u0002\n\u0000Rh\u0010\n\u001a\\\u0012\u0013\u0012\u00110\f¢\u0006\f\b\r\u0012\b\b\u000e\u0012\u0004\b\b(\u000f\u0012\u0013\u0012\u00110\u0005¢\u0006\f\b\r\u0012\b\b\u000e\u0012\u0004\b\b(\u0010\u0012\u0013\u0012\u00110\u0005¢\u0006\f\b\r\u0012\b\b\u000e\u0012\u0004\b\b(\u0011\u0012\u0013\u0012\u00110\u0005¢\u0006\f\b\r\u0012\b\b\u000e\u0012\u0004\b\b(\t\u0012\u0004\u0012\u00020\u00120\u000bX\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010\u0013\u001a\u000e\u0012\u0004\u0012\u00020\u0015\u0012\u0004\u0012\u00020\u00120\u0014X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0018\u001a\u00020\u0019X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u001a\u001a\u00020\u0001X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u001b\u001a\u00020\u001cX\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\u001d\u001a\b\u0012\u0004\u0012\u00020\u001f0\u001eX\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010 \u001a\b\u0012\u0004\u0012\u00020\u001f0\u001eX\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010!\u001a\u0004\u0018\u00010\"X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010#\u001a\u0004\u0018\u00010\"X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010$\u001a\u0004\u0018\u00010%X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010&\u001a\u0004\u0018\u00010'X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010(\u001a\u0004\u0018\u00010'X\u0082\u000e¢\u0006\u0002\n\u0000R\u001e\u0010*\u001a\u00020\u00052\u0006\u0010)\u001a\u00020\u0005@BX\u0086\u000e¢\u0006\b\n\u0000\u001a\u0004\b+\u0010,R\u001e\u0010-\u001a\u00020\u00052\u0006\u0010)\u001a\u00020\u0005@BX\u0086\u000e¢\u0006\b\n\u0000\u001a\u0004\b.\u0010,R\u000e\u0010/\u001a\u000200X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00101\u001a\u00020\u0005X\u0082\u000e¢\u0006\u0002\n\u0000¨\u0006O"}, d2 = {"Lcom/zcplay/ext/cinema/AirPlayAudioReceiver;", "", "remoteAddr", "Ljava/net/InetAddress;", "remoteControlPort", "", "decryptor", "Lcom/zcplay/ext/cinema/RaopAudioDecryptor;", "codecType", "sampleRate", "onPcmFrame", "Lkotlin/Function4;", "", "Lkotlin/ParameterName;", "name", "pcm16", "offset", "length", "", "onLog", "Lkotlin/Function1;", "", "<init>", "(Ljava/net/InetAddress;ILcom/zcplay/ext/cinema/RaopAudioDecryptor;IILkotlin/jvm/functions/Function4;Lkotlin/jvm/functions/Function1;)V", "running", "Ljava/util/concurrent/atomic/AtomicBoolean;", "codecLock", "dedup", "Lcom/zcplay/ext/cinema/AirPlayAudioReceiver$SeqDeduplicator;", "pcmQueue", "Ljava/util/concurrent/ArrayBlockingQueue;", "Lcom/zcplay/ext/cinema/AirPlayAudioReceiver$PcmChunk;", "freePool", "dataSocket", "Ljava/net/DatagramSocket;", "controlSocket", "codec", "Landroid/media/MediaCodec;", "rxThread", "Ljava/lang/Thread;", "playoutThread", "value", "dataLocalPort", "getDataLocalPort", "()I", "controlLocalPort", "getControlLocalPort", "volumeGain", "", "activeSampleRate", "start", "Lkotlin/Pair;", "setVolumeDb", "db", "flush", "nextSeq", "obtainChunk", "requiredLen", "enqueuePcm", "chunk", "playoutLoop", "emitChunk", "initDecoder", "rxLoop", "ds", "decodeCompressedFrame", "frame", "ptsUs", "", "info", "Landroid/media/MediaCodec$BufferInfo;", "applyVolumeInPlace", "pcm", "swapBeToLe16InPlace", "buf", "stop", "Companion", "SeqDeduplicator", "PcmChunk", AirPlayCinemaExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = AirPlayAudioReceiver.JITTER_QUEUE_CAPACITY)
 public final class AirPlayAudioReceiver {
     public static final int CODEC_AAC_ELD = 8;
@@ -57,13 +56,11 @@ public final class AirPlayAudioReceiver {
     private final int sampleRate;
     private volatile float volumeGain;
 
-    /* JADX INFO: renamed from: Companion, reason: from kotlin metadata */
     public static final Companion INSTANCE = new Companion(null);
     private static final byte[] NO_DATA_MARKER = {0, 104, 52, 0};
     private static final byte[] AAC_ELD_CSD = {-8, -24, 80, 0};
     private static final byte[] AAC_LC_CSD = {18, 16};
 
-    /* JADX WARN: Multi-variable type inference failed */
     public AirPlayAudioReceiver(InetAddress inetAddress, int i, RaopAudioDecryptor raopAudioDecryptor, int i2, int i3, Function4<? super byte[], ? super Integer, ? super Integer, ? super Integer, Unit> function4, Function1<? super String, Unit> function1) {
         Intrinsics.checkNotNullParameter(inetAddress, "remoteAddr");
         Intrinsics.checkNotNullParameter(raopAudioDecryptor, "decryptor");
@@ -89,7 +86,6 @@ public final class AirPlayAudioReceiver {
         this(inetAddress, i, raopAudioDecryptor, i2, (i4 & 16) != 0 ? 44100 : i3, function4, function1);
     }
 
-    /* JADX INFO: compiled from: AirPlayAudioReceiver.kt */
     @Metadata(d1 = {"\u0000,\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\b\n\u0002\b\u0006\n\u0002\u0010\u0012\n\u0002\b\u0003\n\u0002\u0010\u0007\n\u0002\b\u0002\n\u0002\u0010\u000b\n\u0002\b\u0002\b\u0086\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u000e\u0010\u000f\u001a\u00020\u00102\u0006\u0010\u0011\u001a\u00020\u0010J\u000e\u0010\u0012\u001a\u00020\u00132\u0006\u0010\u0014\u001a\u00020\fR\u000e\u0010\u0004\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0007\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\t\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\n\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u000b\u001a\u00020\fX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\r\u001a\u00020\fX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u000e\u001a\u00020\fX\u0082\u0004¢\u0006\u0002\n\u0000¨\u0006\u0015"}, d2 = {"Lcom/zcplay/ext/cinema/AirPlayAudioReceiver$Companion;", "", "<init>", "()V", "CODEC_PCM", "", "CODEC_ALAC", "CODEC_AAC_LC", "CODEC_AAC_ELD", "JITTER_QUEUE_CAPACITY", "PREBUFFER_FRAMES", "NO_DATA_MARKER", "", "AAC_ELD_CSD", "AAC_LC_CSD", "volumeDbToLinearGain", "", "db", "isNoDataMarker", "", "payload", AirPlayCinemaExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = AirPlayAudioReceiver.JITTER_QUEUE_CAPACITY)
     public static final class Companion {
         public /* synthetic */ Companion(DefaultConstructorMarker defaultConstructorMarker) {
@@ -115,7 +111,6 @@ public final class AirPlayAudioReceiver {
         }
     }
 
-    /* JADX INFO: compiled from: AirPlayAudioReceiver.kt */
     @Metadata(d1 = {"\u0000.\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0002\b\u0003\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0010\u0018\n\u0000\n\u0002\u0010\u0015\n\u0000\n\u0002\u0010\u0002\n\u0002\b\u0007\b\u0000\u0018\u00002\u00020\u0001B\u0011\u0012\b\b\u0002\u0010\u0002\u001a\u00020\u0003¢\u0006\u0004\b\u0004\u0010\u0005J\u0010\u0010\r\u001a\u00020\u000e2\b\b\u0002\u0010\u000f\u001a\u00020\u0003J\u000e\u0010\u0010\u001a\u00020\u00072\u0006\u0010\u0011\u001a\u00020\u0003J\u0010\u0010\u0012\u001a\u00020\u00072\u0006\u0010\u0013\u001a\u00020\u0003H\u0002J\u0010\u0010\u0014\u001a\u00020\u000e2\u0006\u0010\u0013\u001a\u00020\u0003H\u0002R\u000e\u0010\u0002\u001a\u00020\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0007X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\u0003X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\t\u001a\u00020\nX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u000b\u001a\u00020\fX\u0082\u0004¢\u0006\u0002\n\u0000¨\u0006\u0015"}, d2 = {"Lcom/zcplay/ext/cinema/AirPlayAudioReceiver$SeqDeduplicator;", "", "windowSize", "", "<init>", "(I)V", "initialized", "", "nextSeq", "seenMask", "", "seenSeq", "", "reset", "", "flushNextSeq", "accept", "seq16", "isSeen", "seq", "markSeen", AirPlayCinemaExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = AirPlayAudioReceiver.JITTER_QUEUE_CAPACITY)
     public static final class SeqDeduplicator {
         private boolean initialized;
@@ -199,7 +194,6 @@ public final class AirPlayAudioReceiver {
         }
     }
 
-    /* JADX INFO: compiled from: AirPlayAudioReceiver.kt */
     @Metadata(d1 = {"\u0000\u0018\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\u0012\n\u0000\n\u0002\u0010\b\n\u0002\b\u000b\b\u0002\u0018\u00002\u00020\u0001B\u0019\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\b\b\u0002\u0010\u0004\u001a\u00020\u0005¢\u0006\u0004\b\u0006\u0010\u0007R\u001a\u0010\u0002\u001a\u00020\u0003X\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b\b\u0010\t\"\u0004\b\n\u0010\u000bR\u001a\u0010\u0004\u001a\u00020\u0005X\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b\f\u0010\r\"\u0004\b\u000e\u0010\u000f¨\u0006\u0010"}, d2 = {"Lcom/zcplay/ext/cinema/AirPlayAudioReceiver$PcmChunk;", "", "data", "", "length", "", "<init>", "([BI)V", "getData", "()[B", "setData", "([B)V", "getLength", "()I", "setLength", "(I)V", AirPlayCinemaExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = AirPlayAudioReceiver.JITTER_QUEUE_CAPACITY)
     private static final class PcmChunk {
         private byte[] data;
@@ -233,12 +227,10 @@ public final class AirPlayAudioReceiver {
         }
     }
 
-    /* JADX INFO: renamed from: fpFetchPayloadNativeEp, reason: from getter */
     public final int getDataLocalPort() {
         return this.dataLocalPort;
     }
 
-    /* JADX INFO: renamed from: fpFetchControlNativeEp, reason: from getter */
     public final int getControlLocalPort() {
         return this.controlLocalPort;
     }
@@ -320,7 +312,6 @@ public final class AirPlayAudioReceiver {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void fpOpPlayoutLoop() {
         while (true) {
             boolean z = true;
@@ -413,7 +404,6 @@ public final class AirPlayAudioReceiver {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void fpOpRxLoop(DatagramSocket datagramSocket) {
         int i;
         boolean zAccept;

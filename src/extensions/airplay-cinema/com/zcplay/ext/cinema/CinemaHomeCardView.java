@@ -13,7 +13,6 @@ import kotlin.jvm.functions.Function0;
 import kotlin.jvm.functions.Function1;
 import kotlin.jvm.internal.Intrinsics;
 
-/* JADX INFO: compiled from: CinemaUiViews.kt */
 @Metadata(d1 = {"\u0000@\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\u0010\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0002\b\u0003\b\u0000\u0018\u00002\u00020\u0001B\u0017\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005¢\u0006\u0004\b\u0006\u0010\u0007J\u0018\u0010\u0012\u001a\u00020\u00112\u0006\u0010\u0013\u001a\u00020\u00142\u0006\u0010\u0015\u001a\u00020\u0016H\u0002J\b\u0010\u0017\u001a\u00020\u0011H\u0014J\b\u0010\u0018\u001a\u00020\u0011H\u0014R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\t\u001a\u00020\u0001X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\n\u001a\u00020\u000bX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\f\u001a\u00020\rX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u000e\u001a\u00020\rX\u0082\u0004¢\u0006\u0002\n\u0000R\u0016\u0010\u000f\u001a\n\u0012\u0004\u0012\u00020\u0011\u0018\u00010\u0010X\u0082\u000e¢\u0006\u0002\n\u0000¨\u0006\u0019"}, d2 = {"Lcom/zcplay/ext/cinema/CinemaHomeCardView;", "Landroid/widget/LinearLayout;", "context", "Landroid/content/Context;", "darkMode", "", "<init>", "(Landroid/content/Context;Z)V", "zh", "pillContainer", "pillDot", "Landroid/view/View;", "pillText", "Landroid/widget/TextView;", "statusLabel", "detachListener", "Lkotlin/Function0;", "", "applyPill", "tone", "Lcom/zcplay/ext/cinema/CinemaTheme$PillTone;", "label", "", "onAttachedToWindow", "onDetachedFromWindow", AirPlayCinemaExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class CinemaHomeCardView extends LinearLayout {
     private final boolean darkMode;
@@ -24,7 +23,6 @@ public final class CinemaHomeCardView extends LinearLayout {
     private final TextView statusLabel;
     private final boolean zh;
 
-    /* JADX INFO: compiled from: CinemaUiViews.kt */
     @Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
     public static final /* synthetic */ class WhenMappings {
         public static final /* synthetic */ int[] $EnumSwitchMapping$0;
@@ -59,8 +57,6 @@ public final class CinemaHomeCardView extends LinearLayout {
         }
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
     public CinemaHomeCardView(final Context context, boolean z) throws NoWhenBranchMatchedException {
         super(context);
         Intrinsics.checkNotNullParameter(context, "context");
@@ -149,12 +145,10 @@ public final class CinemaHomeCardView extends LinearLayout {
         return CinemaTheme.INSTANCE.dp(context, i);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void _init_$lambda$14(Context context, View view) {
         CinemaSessionController.INSTANCE.fpEnterControlStage(context instanceof Activity ? (Activity) context : null);
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     private final void applyPill(CinemaTheme.PillTone tone, String label) throws NoWhenBranchMatchedException {
         CinemaTheme.PillStyle pillStyle = CinemaTheme.INSTANCE.pillStyle(this.darkMode, tone);
         LinearLayout linearLayout = this.pillContainer;
@@ -177,8 +171,6 @@ public final class CinemaHomeCardView extends LinearLayout {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     public static final Unit onAttachedToWindow$lambda$15(CinemaHomeCardView cinemaHomeCardView, CinemaUiState cinemaUiState) throws NoWhenBranchMatchedException {
         StringBuilder sb;
         String str;

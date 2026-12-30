@@ -4,7 +4,6 @@ import kotlin.Metadata;
 import kotlin.jvm.functions.Function1;
 import kotlin.jvm.internal.FunctionReferenceImpl;
 
-/* JADX INFO: compiled from: CinemaFloatingWindowView.kt */
 @Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
 final /* synthetic */ class CinemaFloatingWindowView$styledText$1$themedColor$3 extends FunctionReferenceImpl implements Function1<Boolean, Integer> {
     CinemaFloatingWindowView$styledText$1$themedColor$3(Object obj) {

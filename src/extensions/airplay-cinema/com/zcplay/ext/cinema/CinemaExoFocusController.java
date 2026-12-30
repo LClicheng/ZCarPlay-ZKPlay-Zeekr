@@ -19,7 +19,6 @@ import kotlin.jvm.internal.DefaultConstructorMarker;
 import kotlin.jvm.internal.Intrinsics;
 import kotlin.ranges.RangesKt;
 
-/* JADX INFO: compiled from: CinemaAudioPipeline.kt */
 @Metadata(d1 = {"\u0000j\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\b\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u0007\n\u0002\u0010\u0002\n\u0002\b\u0003\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\t\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\n\n\u0002\u0018\u0002\n\u0002\b)\b\u0000\u0018\u0000 V2\u00020\u0001:\u0001VB»\u0001\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\f\u0010\u0004\u001a\b\u0012\u0004\u0012\u00020\u00060\u0005\u0012\u0012\u0010\u0007\u001a\u000e\u0012\u0004\u0012\u00020\t\u0012\u0004\u0012\u00020\n0\b\u0012\f\u0010\u000b\u001a\b\u0012\u0004\u0012\u00020\n0\u0005\u0012\f\u0010\f\u001a\b\u0012\u0004\u0012\u00020\n0\u0005\u0012\u0012\u0010\r\u001a\u000e\u0012\u0004\u0012\u00020\u000e\u0012\u0004\u0012\u00020\n0\b\u0012\u0012\u0010\u000f\u001a\u000e\u0012\u0004\u0012\u00020\u0010\u0012\u0004\u0012\u00020\n0\b\u0012\u000e\b\u0002\u0010\u0011\u001a\b\u0012\u0004\u0012\u00020\u00120\u0005\u0012\u000e\b\u0002\u0010\u0013\u001a\b\u0012\u0004\u0012\u00020\u00140\u0005\u0012\u0014\b\u0002\u0010\u0015\u001a\u000e\u0012\u0004\u0012\u00020\u000e\u0012\u0004\u0012\u00020\n0\b\u0012\u000e\b\u0002\u0010\u0016\u001a\b\u0012\u0004\u0012\u00020\u00170\u0005¢\u0006\u0004\b\u0018\u0010\u0019J\r\u00104\u001a\u00020\tH\u0000¢\u0006\u0002\b5J\r\u00106\u001a\u00020\u000eH\u0000¢\u0006\u0002\b7J \u00108\u001a\u00020\u000e2\u0006\u00109\u001a\u00020\u00122\u0006\u0010:\u001a\u00020\u00142\u0006\u0010;\u001a\u00020\u0017H\u0002J\u0012\u0010<\u001a\u00020\u000e2\b\b\u0002\u0010;\u001a\u00020\u0017H\u0002J\b\u0010=\u001a\u00020\nH\u0002J\u0018\u0010>\u001a\u00020\n2\u0006\u0010?\u001a\u00020\t2\u0006\u0010@\u001a\u00020\u000eH\u0002J\u0010\u0010A\u001a\u00020\u000e2\b\b\u0002\u0010B\u001a\u00020\u000eJ\u000e\u0010C\u001a\u00020\n2\u0006\u0010D\u001a\u00020\u000eJ\u000e\u0010E\u001a\u00020\n2\u0006\u0010F\u001a\u00020\u0006J\u0006\u0010G\u001a\u00020\nJ\u0015\u0010H\u001a\u00020\n2\u0006\u0010I\u001a\u00020\u0006H\u0000¢\u0006\u0002\bJJ\r\u0010K\u001a\u00020\u000eH\u0000¢\u0006\u0002\bLJ\u0006\u0010M\u001a\u00020\nJ\u001a\u0010N\u001a\u00020\n2\u0006\u0010O\u001a\u00020\u00172\b\b\u0002\u0010P\u001a\u00020\u000eH\u0002J\b\u0010Q\u001a\u00020\nH\u0002J\u0017\u0010R\u001a\u0004\u0018\u00010\u00062\u0006\u0010S\u001a\u00020\u000eH\u0002¢\u0006\u0002\u0010TJ\b\u0010U\u001a\u00020\nH\u0002R\u000e\u0010\u0002\u001a\u00020\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\u0004\u001a\b\u0012\u0004\u0012\u00020\u00060\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010\u0007\u001a\u000e\u0012\u0004\u0012\u00020\t\u0012\u0004\u0012\u00020\n0\bX\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\u000b\u001a\b\u0012\u0004\u0012\u00020\n0\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\f\u001a\b\u0012\u0004\u0012\u00020\n0\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010\r\u001a\u000e\u0012\u0004\u0012\u00020\u000e\u0012\u0004\u0012\u00020\n0\bX\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010\u000f\u001a\u000e\u0012\u0004\u0012\u00020\u0010\u0012\u0004\u0012\u00020\n0\bX\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\u0011\u001a\b\u0012\u0004\u0012\u00020\u00120\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\u0013\u001a\b\u0012\u0004\u0012\u00020\u00140\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010\u0015\u001a\u000e\u0012\u0004\u0012\u00020\u000e\u0012\u0004\u0012\u00020\n0\bX\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\u0016\u001a\b\u0012\u0004\u0012\u00020\u00170\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u001d\u0010\u001a\u001a\u0004\u0018\u00010\u001b8BX\u0082\u0084\u0002¢\u0006\f\n\u0004\b\u001e\u0010\u001f\u001a\u0004\b\u001c\u0010\u001dR\u0010\u0010 \u001a\u0004\u0018\u00010!X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\"\u001a\u0004\u0018\u00010#X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010$\u001a\u00020\u000eX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010%\u001a\u00020\u000eX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010&\u001a\u00020\u000eX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010'\u001a\u00020\u000eX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010(\u001a\u00020\u000eX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010)\u001a\u00020\u0006X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010*\u001a\u00020\u000eX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010+\u001a\u00020\u0017X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010,\u001a\u00020\u000eX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010-\u001a\u00020.X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010/\u001a\u00020\tX\u0082\u000e¢\u0006\u0002\n\u0000R\u001e\u00101\u001a\u00020\u00062\u0006\u00100\u001a\u00020\u0006@BX\u0080\u000e¢\u0006\b\n\u0000\u001a\u0004\b2\u00103¨\u0006W"}, d2 = {"Lcom/zcplay/ext/cinema/CinemaExoFocusController;", "", "context", "Landroid/content/Context;", "audioFocusModeProvider", "Lkotlin/Function0;", "", "onGainChanged", "Lkotlin/Function1;", "", "", "onPauseForYield", "onResumeAfterReclaim", "onMuteStateChanged", "", "onLog", "", "systemAudioSnapshotProvider", "Lcom/zcplay/ext/cinema/CinemaSystemAudioSnapshot;", "carPlayBridgeProvider", "Lcom/zcplay/ext/cinema/CarPlayAudioCoexistenceSnapshot;", "onExternalMixActiveChanged", "nowMsProvider", "", "<init>", "(Landroid/content/Context;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function0;)V", "mainHandler", "Landroid/os/Handler;", "getMainHandler", "()Landroid/os/Handler;", "mainHandler$delegate", "Lkotlin/Lazy;", "focusRequest", "Landroid/media/AudioFocusRequest;", "legacyFocusListener", "Landroid/media/AudioManager$OnAudioFocusChangeListener;", "focusHeld", "focusRegisteredWithSystem", "interruptedByNavigation", "interruptedByTransient", "permanentLossConfirmed", "recoveryAttempts", "playbackActive", "manualReclaimUntilMs", "lastNotifiedMuted", "recoveryRunnable", "Ljava/lang/Runnable;", "focusGain", "value", "systemAbandonCallCountForTest", "getSystemAbandonCallCountForTest$ext_airplay_cinema", "()I", "currentFocusGain", "currentFocusGain$ext_airplay_cinema", "isMutedByFocusLoss", "isMutedByFocusLoss$ext_airplay_cinema", "isCarPlayMediaBlocking", "snap", "bridge", "nowMs", "isCarPlayAudioActiveNow", "publishExternalMixStateLocked", "setGainLocked", "gain", "muted", "onPlaybackRequested", "manualReclaim", "onPlaybackStoppedOrPaused", "releaseFocus", "onFocusModeChanged", "newMode", "reclaimManually", "handleAudioFocusChange", "focusChange", "handleAudioFocusChange$ext_airplay_cinema", "pollNavigationRecoveryStep", "pollNavigationRecoveryStep$ext_airplay_cinema", "release", "scheduleRecoveryWatchdog", "delayMs", "resetCounter", "cancelRecoveryWatchdog", "requestMediaFocus", "reclaiming", "(Z)Ljava/lang/Integer;", "abandonMediaFocus", "Companion", AirPlayCinemaExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class CinemaExoFocusController {
     private static final long CARPLAY_MUSIC_GRANT_GRACE_MS = 3500;
@@ -41,7 +40,6 @@ public final class CinemaExoFocusController {
     private boolean lastNotifiedMuted;
     private AudioManager.OnAudioFocusChangeListener legacyFocusListener;
 
-    /* JADX INFO: renamed from: mainHandler$delegate, reason: from kotlin metadata */
     private final Lazy mainHandler;
     private long manualReclaimUntilMs;
     private final Function0<Long> nowMsProvider;
@@ -58,7 +56,6 @@ public final class CinemaExoFocusController {
     private int systemAbandonCallCountForTest;
     private final Function0<CinemaSystemAudioSnapshot> systemAudioSnapshotProvider;
 
-    /* JADX WARN: Multi-variable type inference failed */
     public CinemaExoFocusController(Context context, Function0<Integer> function0, Function1<? super Float, Unit> function1, Function0<Unit> function2, Function0<Unit> function3, Function1<? super Boolean, Unit> function4, Function1<? super String, Unit> function5, Function0<CinemaSystemAudioSnapshot> function6, Function0<CarPlayAudioCoexistenceSnapshot> function7, Function1<? super Boolean, Unit> function8, Function0<Long> function9) {
         Intrinsics.checkNotNullParameter(context, "context");
         Intrinsics.checkNotNullParameter(function0, "audioFocusModeProvider");
@@ -116,17 +113,14 @@ public final class CinemaExoFocusController {
         } : function9);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final CinemaSystemAudioSnapshot _init_$lambda$0(Context context) {
         return CinemaAudioPipeline.INSTANCE.fpProbeSysSound(context);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final CarPlayAudioCoexistenceSnapshot _init_$lambda$1() {
         return CinemaCarPlayBridge.INSTANCE.fpScanSnapshot();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit _init_$lambda$2(boolean z) {
         CinemaCarPlayBridge.INSTANCE.fpAssignExoSoundLive(z);
         return Unit.INSTANCE;
@@ -136,7 +130,6 @@ public final class CinemaExoFocusController {
         return (Handler) this.mainHandler.getValue();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Handler mainHandler_delegate$lambda$5(CinemaExoFocusController cinemaExoFocusController) {
         Object obj;
         try {
@@ -150,12 +143,10 @@ public final class CinemaExoFocusController {
         return (Handler) (Result.isFailure-impl(obj) ? null : obj);
     }
 
-    /* JADX INFO: renamed from: getSystemAbandonCallCountForTest$ext_airplay_cinema, reason: from getter */
     public final int getSystemAbandonCallCountForTest() {
         return this.systemAbandonCallCountForTest;
     }
 
-    /* JADX INFO: renamed from: currentFocusGain$ext_airplay_cinema, reason: from getter */
     public final float getFocusGain() {
         return this.focusGain;
     }
@@ -164,7 +155,6 @@ public final class CinemaExoFocusController {
         return this.focusGain <= 0.001f || this.permanentLossConfirmed;
     }
 
-    /* JADX WARN: Code duplicated, block: B:9:0x001d  */
     private final boolean fpVerifyAutoStreamMediaBlocking(CinemaSystemAudioSnapshot cinemaSystemAudioSnapshot, CarPlayAudioCoexistenceSnapshot carPlayAudioCoexistenceSnapshot, long j) {
         boolean z;
         if (carPlayAudioCoexistenceSnapshot.fpFetchFinalAutoStreamTrackGrantedAtMs() > 0) {
@@ -187,7 +177,6 @@ public final class CinemaExoFocusController {
         return cinemaExoFocusController.fpVerifyAutoStreamSoundLiveNow(j);
     }
 
-    /* JADX WARN: Code duplicated, block: B:16:0x0053  */
     private final boolean fpVerifyAutoStreamSoundLiveNow(long j) {
         Object obj;
         boolean z;
@@ -217,7 +206,6 @@ public final class CinemaExoFocusController {
         return carPlayAudioCoexistenceSnapshot2.fpFetchAutoStreamMediaLive() || carPlayAudioCoexistenceSnapshot2.fpFetchAutoStreamNavLive() || carPlayAudioCoexistenceSnapshot2.fpFetchAutoStreamPrioritySpeechLive() || z;
     }
 
-    /* JADX WARN: Code duplicated, block: B:11:0x0021  */
     private final void fpPublishOuterMixPhaseLocked() {
         boolean z;
         if (this.playbackActive && !this.permanentLossConfirmed && this.focusGain > 0.001f) {
@@ -259,14 +247,6 @@ public final class CinemaExoFocusController {
         return cinemaExoFocusController.fpOpOnPlaybackRequested(z);
     }
 
-    /* JADX WARN: Code duplicated, block: B:11:0x0040 A[Catch: all -> 0x0114, TryCatch #2 {, blocks: (B:6:0x0006, B:7:0x0020, B:9:0x0031, B:11:0x0040, B:12:0x0043, B:15:0x004a, B:17:0x0059, B:25:0x007e, B:28:0x008f, B:33:0x00af, B:36:0x00c7, B:38:0x00cf, B:40:0x00d5, B:42:0x00db, B:32:0x00a5, B:24:0x0074, B:45:0x00ed, B:47:0x00f3, B:50:0x00f8, B:51:0x00fc, B:54:0x0103, B:56:0x0109, B:21:0x0061, B:29:0x0092), top: B:68:0x0006, inners: #0, #1 }] */
-    /* JADX WARN: Code duplicated, block: B:15:0x004a A[Catch: all -> 0x0114, TRY_ENTER, TryCatch #2 {, blocks: (B:6:0x0006, B:7:0x0020, B:9:0x0031, B:11:0x0040, B:12:0x0043, B:15:0x004a, B:17:0x0059, B:25:0x007e, B:28:0x008f, B:33:0x00af, B:36:0x00c7, B:38:0x00cf, B:40:0x00d5, B:42:0x00db, B:32:0x00a5, B:24:0x0074, B:45:0x00ed, B:47:0x00f3, B:50:0x00f8, B:51:0x00fc, B:54:0x0103, B:56:0x0109, B:21:0x0061, B:29:0x0092), top: B:68:0x0006, inners: #0, #1 }] */
-    /* JADX WARN: Code duplicated, block: B:27:0x008e  */
-    /* JADX WARN: Code duplicated, block: B:35:0x00c6  */
-    /* JADX WARN: Code duplicated, block: B:51:0x00fc A[Catch: all -> 0x0114, TryCatch #2 {, blocks: (B:6:0x0006, B:7:0x0020, B:9:0x0031, B:11:0x0040, B:12:0x0043, B:15:0x004a, B:17:0x0059, B:25:0x007e, B:28:0x008f, B:33:0x00af, B:36:0x00c7, B:38:0x00cf, B:40:0x00d5, B:42:0x00db, B:32:0x00a5, B:24:0x0074, B:45:0x00ed, B:47:0x00f3, B:50:0x00f8, B:51:0x00fc, B:54:0x0103, B:56:0x0109, B:21:0x0061, B:29:0x0092), top: B:68:0x0006, inners: #0, #1 }] */
-    /* JADX WARN: Code duplicated, block: B:53:0x0102 A[ADDED_TO_REGION] */
-    /* JADX WARN: Code duplicated, block: B:54:0x0103 A[Catch: all -> 0x0114, TryCatch #2 {, blocks: (B:6:0x0006, B:7:0x0020, B:9:0x0031, B:11:0x0040, B:12:0x0043, B:15:0x004a, B:17:0x0059, B:25:0x007e, B:28:0x008f, B:33:0x00af, B:36:0x00c7, B:38:0x00cf, B:40:0x00d5, B:42:0x00db, B:32:0x00a5, B:24:0x0074, B:45:0x00ed, B:47:0x00f3, B:50:0x00f8, B:51:0x00fc, B:54:0x0103, B:56:0x0109, B:21:0x0061, B:29:0x0092), top: B:68:0x0006, inners: #0, #1 }] */
-    /* JADX WARN: Code duplicated, block: B:9:0x0031 A[Catch: all -> 0x0114, TryCatch #2 {, blocks: (B:6:0x0006, B:7:0x0020, B:9:0x0031, B:11:0x0040, B:12:0x0043, B:15:0x004a, B:17:0x0059, B:25:0x007e, B:28:0x008f, B:33:0x00af, B:36:0x00c7, B:38:0x00cf, B:40:0x00d5, B:42:0x00db, B:32:0x00a5, B:24:0x0074, B:45:0x00ed, B:47:0x00f3, B:50:0x00f8, B:51:0x00fc, B:54:0x0103, B:56:0x0109, B:21:0x0061, B:29:0x0092), top: B:68:0x0006, inners: #0, #1 }] */
     public final synchronized boolean fpOpOnPlaybackRequested(boolean z) {
         long jLongValue;
         Integer numFpReqMediaSel;

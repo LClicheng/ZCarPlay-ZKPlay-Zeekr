@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.glance;
 
-/* JADX INFO: compiled from: CarPlayGlance.kt */
 @kotlin.Metadata(d1 = {"\u0000X\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u0002\n\u0002\b\u0005\n\u0002\u0010 \n\u0002\u0018\u0002\n\u0002\b\u0006\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0010\u0012\n\u0002\b\u0003\bÆ\u0002\u0018\u00002\u00020\u0001:\u0001(B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0006\u0010\u001d\u001a\u00020\u000fJ\u000e\u0010\u001e\u001a\u00020\u00122\u0006\u0010\u001f\u001a\u00020 J\u000e\u0010!\u001a\u00020\u00122\u0006\u0010\"\u001a\u00020\rJ\u001e\u0010#\u001a\u00020\u00072\f\u0010$\u001a\b\u0012\u0004\u0012\u00020\u00190\u00182\u0006\u0010%\u001a\u00020&H\u0002J\n\u0010'\u001a\u0004\u0018\u00010\u000fH\u0002R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0007X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\tX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\n\u001a\u00020\u000bX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\f\u001a\u00020\rX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u000e\u001a\u00020\u000fX\u0082\u000e¢\u0006\u0002\n\u0000R(\u0010\u0010\u001a\u0010\u0012\u0004\u0012\u00020\u000f\u0012\u0004\u0012\u00020\u0012\u0018\u00010\u0011X\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b\u0013\u0010\u0014\"\u0004\b\u0015\u0010\u0016R.\u0010\u0017\u001a\u0016\u0012\n\u0012\b\u0012\u0004\u0012\u00020\u00190\u0018\u0012\u0004\u0012\u00020\u0012\u0018\u00010\u0011X\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b\u001a\u0010\u0014\"\u0004\b\u001b\u0010\u0016R\u0016\u0010\u001c\u001a\n\u0012\u0004\u0012\u00020\u0019\u0018\u00010\u0018X\u0082\u000e¢\u0006\u0002\n\u0000¨\u0006)"}, d2 = {"Lcom/shilapi/xcertplay/glance/CarPlayGlance;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "LANE_GUIDANCE_UPDATE", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "TAG", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "route", "Lcom/shilapi/xcertplay/hud/RouteGuidanceState;", "song", "Lcom/shilapi/xcertplay/hud/ClusterSongState;", "connected", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "last", "Lcom/shilapi/xcertplay/glance/CarPlayGlance$Snapshot;", "listener", "Lkotlin/Function1;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "getListener", "()Lkotlin/jvm/functions/Function1;", "setListener", "(Lkotlin/jvm/functions/Function1;)V", "laneListener", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Lcom/shilapi/xcertplay/iap2/message/LaneGuidanceLane;", "getLaneListener", "setLaneListener", "loggedLanes", "snapshot", "onFrame", "frame", "Lcom/shilapi/xcertplay/iap2/wire/Iap2Frame;", "setConnected", "next", "describeLanes", "lanes", "payload", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "publishLocked", "Snapshot", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class CarPlayGlance {
     private static final int LANE_GUIDANCE_UPDATE = 20996;
@@ -17,7 +16,6 @@ public final class CarPlayGlance {
     private CarPlayGlance() {
     }
 
-    /* JADX INFO: compiled from: CarPlayGlance.kt */
     @kotlin.Metadata(d1 = {"\u0000&\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\b\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\t\n\u0002\b(\b\u0086\b\u0018\u00002\u00020\u0001Bu\u0012\b\b\u0002\u0010\u0002\u001a\u00020\u0003\u0012\n\b\u0002\u0010\u0004\u001a\u0004\u0018\u00010\u0005\u0012\b\b\u0002\u0010\u0006\u001a\u00020\u0005\u0012\b\b\u0002\u0010\u0007\u001a\u00020\u0005\u0012\b\b\u0002\u0010\b\u001a\u00020\t\u0012\n\b\u0002\u0010\n\u001a\u0004\u0018\u00010\u000b\u0012\n\b\u0002\u0010\f\u001a\u0004\u0018\u00010\u000b\u0012\n\b\u0002\u0010\r\u001a\u0004\u0018\u00010\u000b\u0012\n\b\u0002\u0010\u000e\u001a\u0004\u0018\u00010\t\u0012\b\b\u0002\u0010\u000f\u001a\u00020\u0003¢\u0006\u0004\b\u0010\u0010\u0011J\t\u0010#\u001a\u00020\u0003HÆ\u0003J\u0010\u0010$\u001a\u0004\u0018\u00010\u0005HÆ\u0003¢\u0006\u0002\u0010\u0015J\t\u0010%\u001a\u00020\u0005HÆ\u0003J\t\u0010&\u001a\u00020\u0005HÆ\u0003J\t\u0010'\u001a\u00020\tHÆ\u0003J\u0010\u0010(\u001a\u0004\u0018\u00010\u000bHÆ\u0003¢\u0006\u0002\u0010\u001dJ\u0010\u0010)\u001a\u0004\u0018\u00010\u000bHÆ\u0003¢\u0006\u0002\u0010\u001dJ\u0010\u0010*\u001a\u0004\u0018\u00010\u000bHÆ\u0003¢\u0006\u0002\u0010\u001dJ\u000b\u0010+\u001a\u0004\u0018\u00010\tHÆ\u0003J\t\u0010,\u001a\u00020\u0003HÆ\u0003J|\u0010-\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\n\b\u0002\u0010\u0004\u001a\u0004\u0018\u00010\u00052\b\b\u0002\u0010\u0006\u001a\u00020\u00052\b\b\u0002\u0010\u0007\u001a\u00020\u00052\b\b\u0002\u0010\b\u001a\u00020\t2\n\b\u0002\u0010\n\u001a\u0004\u0018\u00010\u000b2\n\b\u0002\u0010\f\u001a\u0004\u0018\u00010\u000b2\n\b\u0002\u0010\r\u001a\u0004\u0018\u00010\u000b2\n\b\u0002\u0010\u000e\u001a\u0004\u0018\u00010\t2\b\b\u0002\u0010\u000f\u001a\u00020\u0003HÆ\u0001¢\u0006\u0002\u0010.J\u0013\u0010/\u001a\u00020\u00032\b\u00100\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u00101\u001a\u00020\u0005HÖ\u0001J\t\u00102\u001a\u00020\tHÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0012\u0010\u0013R\u0015\u0010\u0004\u001a\u0004\u0018\u00010\u0005¢\u0006\n\n\u0002\u0010\u0016\u001a\u0004\b\u0014\u0010\u0015R\u0011\u0010\u0006\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\u0017\u0010\u0018R\u0011\u0010\u0007\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\u0019\u0010\u0018R\u0011\u0010\b\u001a\u00020\t¢\u0006\b\n\u0000\u001a\u0004\b\u001a\u0010\u001bR\u0015\u0010\n\u001a\u0004\u0018\u00010\u000b¢\u0006\n\n\u0002\u0010\u001e\u001a\u0004\b\u001c\u0010\u001dR\u0015\u0010\f\u001a\u0004\u0018\u00010\u000b¢\u0006\n\n\u0002\u0010\u001e\u001a\u0004\b\u001f\u0010\u001dR\u0015\u0010\r\u001a\u0004\u0018\u00010\u000b¢\u0006\n\n\u0002\u0010\u001e\u001a\u0004\b \u0010\u001dR\u0013\u0010\u000e\u001a\u0004\u0018\u00010\t¢\u0006\b\n\u0000\u001a\u0004\b!\u0010\u001bR\u0011\u0010\u000f\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\"\u0010\u0013¨\u00063"}, d2 = {"Lcom/shilapi/xcertplay/glance/CarPlayGlance$Snapshot;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "connected", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "maneuverType", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "drivingSide", "distanceMeters", "road", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "arrivalEpochSeconds", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "remainingSeconds", "remainingMeters", "song", "playing", "<init>", "(ZLjava/lang/Integer;IILjava/lang/String;Ljava/lang/Long;Ljava/lang/Long;Ljava/lang/Long;Ljava/lang/String;Z)V", "getConnected", "()Z", "getManeuverType", "()Ljava/lang/Integer;", "Ljava/lang/Integer;", "getDrivingSide", "()I", "getDistanceMeters", "getRoad", "()Ljava/lang/String;", "getArrivalEpochSeconds", "()Ljava/lang/Long;", "Ljava/lang/Long;", "getRemainingSeconds", "getRemainingMeters", "getSong", "getPlaying", "component1", "component2", "component3", "component4", "component5", "component6", "component7", "component8", "component9", "component10", "copy", "(ZLjava/lang/Integer;IILjava/lang/String;Ljava/lang/Long;Ljava/lang/Long;Ljava/lang/Long;Ljava/lang/String;Z)Lcom/shilapi/xcertplay/glance/CarPlayGlance$Snapshot;", "equals", "other", "hashCode", "toString", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final /* data */ class Snapshot {
         private final java.lang.Long arrivalEpochSeconds;
@@ -75,52 +73,42 @@ public final class CarPlayGlance {
             return snapshot.copy(z, num, i, i2, str4, l6, l4, l5, str3, z3);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final boolean getConnected() {
             return this.connected;
         }
 
-        /* JADX INFO: renamed from: component10, reason: from getter */
         public final boolean getPlaying() {
             return this.playing;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final java.lang.Integer getManeuverType() {
             return this.maneuverType;
         }
 
-        /* JADX INFO: renamed from: component3, reason: from getter */
         public final int getDrivingSide() {
             return this.drivingSide;
         }
 
-        /* JADX INFO: renamed from: component4, reason: from getter */
         public final int getDistanceMeters() {
             return this.distanceMeters;
         }
 
-        /* JADX INFO: renamed from: component5, reason: from getter */
         public final java.lang.String getRoad() {
             return this.road;
         }
 
-        /* JADX INFO: renamed from: component6, reason: from getter */
         public final java.lang.Long getArrivalEpochSeconds() {
             return this.arrivalEpochSeconds;
         }
 
-        /* JADX INFO: renamed from: component7, reason: from getter */
         public final java.lang.Long getRemainingSeconds() {
             return this.remainingSeconds;
         }
 
-        /* JADX INFO: renamed from: component8, reason: from getter */
         public final java.lang.Long getRemainingMeters() {
             return this.remainingMeters;
         }
 
-        /* JADX INFO: renamed from: component9, reason: from getter */
         public final java.lang.String getSong() {
             return this.song;
         }
@@ -351,13 +339,11 @@ public final class CarPlayGlance {
         }, 30, (java.lang.Object) null);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final java.lang.CharSequence describeLanes$lambda$9(com.shilapi.xcertplay.iap2.message.LaneGuidanceLane laneGuidanceLane) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(laneGuidanceLane, com.shilapi.xcertplay.AppLocale.ITALIAN);
         return "i=" + laneGuidanceLane.getIndex() + " st=" + laneGuidanceLane.getStatus() + " a=" + laneGuidanceLane.fpFetchAngle() + " h=" + laneGuidanceLane.fpFetchHighlightAngle();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final java.lang.CharSequence describeLanes$lambda$10(byte b) {
         java.lang.String str = java.lang.String.format("%02x", java.util.Arrays.copyOf(new java.lang.Object[]{java.lang.Integer.valueOf(b & 255)}, 1));
         kotlin.jvm.internal.Intrinsics.checkNotNullExpressionValue(str, "format(...)");

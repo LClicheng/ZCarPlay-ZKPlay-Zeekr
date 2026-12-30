@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay;
 
-/* JADX INFO: compiled from: CarPlayPicturePanel.kt */
 @kotlin.Metadata(d1 = {"\u0000R\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u0002\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010%\n\u0002\u0010\u000e\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\b\n\u0002\b\u0005\b\u0000\u0018\u00002\u00020\u0001B1\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\b\b\u0002\u0010\u0004\u001a\u00020\u0005\u0012\b\b\u0002\u0010\u0006\u001a\u00020\u0007\u0012\f\u0010\b\u001a\b\u0012\u0004\u0012\u00020\n0\t¢\u0006\u0004\b\u000b\u0010\fJ\u0010\u0010\u0018\u001a\u00020\u00192\u0006\u0010\u001a\u001a\u00020\u0019H\u0002J\u0010\u0010\u001b\u001a\u00020\u00142\u0006\u0010\u001c\u001a\u00020\u0012H\u0002J\u000e\u0010\u001d\u001a\u00020\n2\u0006\u0010\r\u001a\u00020\u0007R\u000e\u0010\r\u001a\u00020\u0007X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u000e\u001a\u00020\u000fX\u0082\u0004¢\u0006\u0002\n\u0000R&\u0010\u0010\u001a\u001a\u0012\u0004\u0012\u00020\u0012\u0012\u0010\u0012\u000e\u0012\u0004\u0012\u00020\u0014\u0012\u0004\u0012\u00020\u00150\u00130\u0011X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0016\u001a\u00020\u0017X\u0082\u0004¢\u0006\u0002\n\u0000¨\u0006\u001e"}, d2 = {"Lcom/shilapi/xcertplay/CarPlayPicturePanel;", "Landroid/widget/LinearLayout;", "context", "Landroid/content/Context;", "adjustmentsAvailable", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "initialPalette", "Lcom/shilapi/xcertplay/DiPlayPalette;", "close", "Lkotlin/Function0;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Landroid/content/Context;ZLcom/shilapi/xcertplay/DiPlayPalette;Lkotlin/jvm/functions/Function0;)V", "palette", "prefs", "Landroid/content/SharedPreferences;", "controls", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Lkotlin/Pair;", "Landroid/widget/TextView;", "Landroid/widget/SeekBar;", "original", "Landroid/widget/Switch;", "dp", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "n", "text", "value", "applyPalette", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class CarPlayPicturePanel extends android.widget.LinearLayout {
     private final java.util.Map<java.lang.String, kotlin.Pair<android.widget.TextView, android.widget.SeekBar>> controls;
@@ -12,7 +11,6 @@ public final class CarPlayPicturePanel extends android.widget.LinearLayout {
         this(context, (i & 2) != 0 ? true : z, (i & 4) != 0 ? com.shilapi.xcertplay.DiPlayPalette.INSTANCE.fpFetchDark() : diPlayPalette, function0);
     }
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
     public CarPlayPicturePanel(final android.content.Context context, final boolean z, com.shilapi.xcertplay.DiPlayPalette diPlayPalette, final kotlin.jvm.functions.Function0<kotlin.Unit> function0) {
         int i;
         super(context);
@@ -133,7 +131,6 @@ public final class CarPlayPicturePanel extends android.widget.LinearLayout {
         return textView;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void lambda$4$updateLabel(android.widget.TextView textView, android.content.Context context, java.util.List<java.lang.Integer> list, int i, int i2) {
         textView.setText(context.getString(list.get(i).intValue()) + ": " + i2);
     }
@@ -160,7 +157,6 @@ public final class CarPlayPicturePanel extends android.widget.LinearLayout {
         }
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     public final void fpCommitPalette(com.shilapi.xcertplay.DiPlayPalette diPlayPalette) throws kotlin.NoWhenBranchMatchedException {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(diPlayPalette, "palette");
         this.palette = diPlayPalette;
@@ -168,7 +164,6 @@ public final class CarPlayPicturePanel extends android.widget.LinearLayout {
         applyPalette$apply(diPlayPalette, this);
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     private static final void applyPalette$apply(com.shilapi.xcertplay.DiPlayPalette diPlayPalette, android.view.View view) throws kotlin.NoWhenBranchMatchedException {
         if (view instanceof android.widget.Switch) {
             android.widget.Switch r2 = (android.widget.Switch) view;

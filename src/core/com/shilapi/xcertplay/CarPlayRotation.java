@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay;
 
-/* JADX INFO: compiled from: CarPlayRotation.kt */
 @kotlin.Metadata(d1 = {"\u0000T\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0002\b\u0004\n\u0002\u0010 \n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0006\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0006\n\u0002\u0018\u0002\n\u0002\b\b\n\u0002\u0018\u0002\n\u0002\b\u0003\bÆ\u0002\u0018\u00002\u00020\u0001:\u0001-B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u000e\u0010\f\u001a\u00020\r2\u0006\u0010\u000e\u001a\u00020\u000fJ\u0016\u0010\u0010\u001a\u00020\u00112\u0006\u0010\u000e\u001a\u00020\u000f2\u0006\u0010\f\u001a\u00020\rJ\u000e\u0010\u0012\u001a\u00020\u00132\u0006\u0010\u000e\u001a\u00020\u000fJ\u0016\u0010\u0014\u001a\u00020\u00112\u0006\u0010\u000e\u001a\u00020\u000f2\u0006\u0010\u0012\u001a\u00020\u0013J~\u0010\u0015\u001a\u0004\u0018\u00010\u000b2\u0006\u0010\u0016\u001a\u00020\u000b2\u0006\u0010\u0012\u001a\u00020\u00132\u0006\u0010\u0017\u001a\u00020\r2\b\b\u0002\u0010\u0018\u001a\u00020\r2M\b\u0002\u0010\u0019\u001aG\u0012\u0013\u0012\u00110\u0005¢\u0006\f\b\u001b\u0012\b\b\u001c\u0012\u0004\b\b(\u001d\u0012\u0013\u0012\u00110\u0005¢\u0006\f\b\u001b\u0012\b\b\u001c\u0012\u0004\b\b(\u001e\u0012\u0013\u0012\u00110\u000b¢\u0006\f\b\u001b\u0012\b\b\u001c\u0012\u0004\b\b(\u001f\u0012\u0004\u0012\u00020\r0\u001a¢\u0006\u0002\u0010 JY\u0010!\u001a&\u0012\u0010\u0012\u000e\u0012\u0004\u0012\u00020\u000b\u0012\u0004\u0012\u00020\u000b0\"\u0012\u0010\u0012\u000e\u0012\u0004\u0012\u00020\u000b\u0012\u0004\u0012\u00020\u000b0\"0\"2\u0006\u0010\u001f\u001a\u00020\u000b2\u0006\u0010#\u001a\u00020\u000b2\u0006\u0010$\u001a\u00020\u000b2\u0006\u0010%\u001a\u00020\u000b2\u0006\u0010&\u001a\u00020\u000bH\u0000¢\u0006\u0002\b'JQ\u0010(\u001a&\u0012\u0010\u0012\u000e\u0012\u0004\u0012\u00020\u000b\u0012\u0004\u0012\u00020\u000b0\"\u0012\u0010\u0012\u000e\u0012\u0004\u0012\u00020\u000b\u0012\u0004\u0012\u00020\u000b0\"0\"2\u0006\u0010#\u001a\u00020\u000b2\u0006\u0010$\u001a\u00020\u000b2\u0006\u0010%\u001a\u00020\u000b2\u0006\u0010&\u001a\u00020\u000bH\u0000¢\u0006\u0002\b)J \u0010\u0019\u001a\u00020\r2\u0006\u0010\u001d\u001a\u00020\u00052\u0006\u0010\u001e\u001a\u00020\u00052\u0006\u0010\u001f\u001a\u00020\u000bH\u0002J\u0018\u0010*\u001a\n ,*\u0004\u0018\u00010+0+2\u0006\u0010\u000e\u001a\u00020\u000fH\u0002R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0007\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u0014\u0010\t\u001a\b\u0012\u0004\u0012\u00020\u000b0\nX\u0082\u0004¢\u0006\u0002\n\u0000¨\u0006."}, d2 = {"Lcom/shilapi/xcertplay/CarPlayRotation;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "TAG", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "PREFS", "KEY_ENABLED", "KEY_PICTURE", "SIDES", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.CarPlayRotation.KEY_ENABLED, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "context", "Landroid/content/Context;", "setEnabled", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.CarPlayRotation.KEY_PICTURE, "Lcom/shilapi/xcertplay/CarPlayRotation$Picture;", "setPicture", "squareSide", "longSide", "hevc", "preferSoftwareHevcDecoder", "configures", "Lkotlin/Function3;", "Lkotlin/ParameterName;", "name", "decoder", "mime", "side", "(ILcom/shilapi/xcertplay/CarPlayRotation$Picture;ZZLkotlin/jvm/functions/Function3;)Ljava/lang/Integer;", "turningAreas", "Lkotlin/Pair;", "windowWidth", "windowHeight", "screenWidth", "screenHeight", "turningAreas$common", "turnedWindows", "turnedWindows$common", "prefs", "Landroid/content/SharedPreferences;", "kotlin.jvm.PlatformType", "Picture", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class CarPlayRotation {
     private static final java.lang.String KEY_ENABLED = "enabled";
@@ -17,7 +16,6 @@ public final class CarPlayRotation {
     private CarPlayRotation() {
     }
 
-    /* JADX INFO: compiled from: CarPlayRotation.kt */
     @kotlin.Metadata(d1 = {"\u0000\u0012\n\u0002\u0018\u0002\n\u0002\u0010\u0010\n\u0000\n\u0002\u0010\b\n\u0002\b\b\b\u0086\u0081\u0002\u0018\u00002\b\u0012\u0004\u0012\u00020\u00000\u0001B\u0013\b\u0002\u0012\b\u0010\u0002\u001a\u0004\u0018\u00010\u0003¢\u0006\u0004\b\u0004\u0010\u0005R\u0015\u0010\u0002\u001a\u0004\u0018\u00010\u0003¢\u0006\n\n\u0002\u0010\b\u001a\u0004\b\u0006\u0010\u0007j\u0002\b\tj\u0002\b\n¨\u0006\u000b"}, d2 = {"Lcom/shilapi/xcertplay/CarPlayRotation$Picture;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "maxSide", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Ljava/lang/String;ILjava/lang/Integer;)V", "getMaxSide", "()Ljava/lang/Integer;", "Ljava/lang/Integer;", "SMOOTHER", "SHARPER", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public enum Picture {
         SMOOTHER(java.lang.Integer.valueOf(com.shilapi.xcertplay.GeelyClusterDisplay.STREAM_WIDTH)),
@@ -74,7 +72,6 @@ public final class CarPlayRotation {
         prefs(context).edit().putString(KEY_PICTURE, picture.name()).apply();
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
     public static /* synthetic */ java.lang.Integer squareSide$default(com.shilapi.xcertplay.CarPlayRotation carPlayRotation, int i, com.shilapi.xcertplay.CarPlayRotation.Picture picture, boolean z, boolean z2, kotlin.jvm.functions.Function3 function3, int i2, java.lang.Object obj) {
         if ((i2 & 8) != 0) {
             z2 = false;
@@ -86,11 +83,6 @@ public final class CarPlayRotation {
         return carPlayRotation.fpOpSquareSide(i, picture, z, z3, function3);
     }
 
-    /* JADX WARN: Code duplicated, block: B:117:0x0249 A[LOOP:4: B:88:0x018e->B:117:0x0249, LOOP_END] */
-    /* JADX WARN: Code duplicated, block: B:149:0x0245 A[SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:23:0x0081  */
-    /* JADX WARN: Code duplicated, block: B:61:0x010f  */
-    /* JADX WARN: Code duplicated, block: B:64:0x0114  */
     public final java.lang.Integer fpOpSquareSide(int i, com.shilapi.xcertplay.CarPlayRotation.Picture picture, boolean z, boolean z2, kotlin.jvm.functions.Function3<? super java.lang.String, ? super java.lang.String, ? super java.lang.Integer, java.lang.Boolean> function3) {
         java.lang.Object obj;
         android.media.MediaCodecInfo mediaCodecInfo;
@@ -337,8 +329,6 @@ public final class CarPlayRotation {
         return windowWidth >= windowHeight ? kotlin.TuplesKt.to(pair2, pair) : kotlin.TuplesKt.to(pair, pair2);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX WARN: Code duplicated, block: B:32:0x0083 A[Catch: all -> 0x008c, TryCatch #3 {all -> 0x008c, blocks: (B:30:0x007c, B:32:0x0083, B:33:0x0088), top: B:43:0x007c }] */
     public final boolean configures(java.lang.String decoder, java.lang.String mime, int side) throws java.lang.Throwable {
         android.media.MediaCodec mediaCodecCreateByCodecName;
         kotlin.Unit unit = null;

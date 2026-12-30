@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.adb;
 
-/* JADX INFO: compiled from: LocalAdb.kt */
 @kotlin.Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
 final /* synthetic */ class LocalAdb$openShell$1 extends kotlin.jvm.internal.FunctionReferenceImpl implements kotlin.jvm.functions.Function1<com.shilapi.xcertplay.adb.AdbPacket, kotlin.Unit> {
     LocalAdb$openShell$1(java.lang.Object obj) {

@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.iap2.catalog;
 
-/* JADX INFO: compiled from: Iap2Endpoint.kt */
 @kotlin.Metadata(d1 = {"\u0000,\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0010 \n\u0002\b\u0019\b\u0086\b\u0018\u00002\u00020\u0001BC\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\u0006\u0010\u0006\u001a\u00020\u0007\u0012\b\b\u0002\u0010\b\u001a\u00020\t\u0012\b\b\u0002\u0010\n\u001a\u00020\t\u0012\u000e\b\u0002\u0010\u000b\u001a\b\u0012\u0004\u0012\u00020\u00000\f¢\u0006\u0004\b\r\u0010\u000eJ\t\u0010\u001a\u001a\u00020\u0003HÆ\u0003J\t\u0010\u001b\u001a\u00020\u0005HÆ\u0003J\t\u0010\u001c\u001a\u00020\u0007HÆ\u0003J\t\u0010\u001d\u001a\u00020\tHÆ\u0003J\t\u0010\u001e\u001a\u00020\tHÆ\u0003J\u000f\u0010\u001f\u001a\b\u0012\u0004\u0012\u00020\u00000\fHÆ\u0003JK\u0010 \u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u00052\b\b\u0002\u0010\u0006\u001a\u00020\u00072\b\b\u0002\u0010\b\u001a\u00020\t2\b\b\u0002\u0010\n\u001a\u00020\t2\u000e\b\u0002\u0010\u000b\u001a\b\u0012\u0004\u0012\u00020\u00000\fHÆ\u0001J\u0013\u0010!\u001a\u00020\t2\b\u0010\"\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010#\u001a\u00020\u0003HÖ\u0001J\t\u0010$\u001a\u00020\u0005HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u000f\u0010\u0010R\u0011\u0010\u0004\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\u0011\u0010\u0012R\u0011\u0010\u0006\u001a\u00020\u0007¢\u0006\b\n\u0000\u001a\u0004\b\u0013\u0010\u0014R\u0011\u0010\b\u001a\u00020\t¢\u0006\b\n\u0000\u001a\u0004\b\u0015\u0010\u0016R\u0011\u0010\n\u001a\u00020\t¢\u0006\b\n\u0000\u001a\u0004\b\u0017\u0010\u0016R\u0017\u0010\u000b\u001a\b\u0012\u0004\u0012\u00020\u00000\f¢\u0006\b\n\u0000\u001a\u0004\b\u0018\u0010\u0019¨\u0006%"}, d2 = {"Lcom/shilapi/xcertplay/iap2/catalog/Iap2FieldSpec;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "id", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "name", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "type", "Lcom/shilapi/xcertplay/iap2/catalog/Iap2WireType;", "required", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "repeatable", "children", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(ILjava/lang/String;Lcom/shilapi/xcertplay/iap2/catalog/Iap2WireType;ZZLjava/util/List;)V", "getId", "()I", "getName", "()Ljava/lang/String;", "getType", "()Lcom/shilapi/xcertplay/iap2/catalog/Iap2WireType;", "getRequired", "()Z", "getRepeatable", "getChildren", "()Ljava/util/List;", "component1", "component2", "component3", "component4", "component5", "component6", "copy", "equals", "other", "hashCode", "toString", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final /* data */ class Iap2FieldSpec {
     private final java.util.List<com.shilapi.xcertplay.iap2.catalog.Iap2FieldSpec> children;
@@ -10,7 +9,6 @@ public final /* data */ class Iap2FieldSpec {
     private final boolean required;
     private final com.shilapi.xcertplay.iap2.catalog.Iap2WireType type;
 
-    /* JADX WARN: Multi-variable type inference failed */
     public static /* synthetic */ com.shilapi.xcertplay.iap2.catalog.Iap2FieldSpec copy$default(com.shilapi.xcertplay.iap2.catalog.Iap2FieldSpec iap2FieldSpec, int i, java.lang.String str, com.shilapi.xcertplay.iap2.catalog.Iap2WireType iap2WireType, boolean z, boolean z2, java.util.List list, int i2, java.lang.Object obj) {
         if ((i2 & 1) != 0) {
             i = iap2FieldSpec.id;
@@ -35,27 +33,22 @@ public final /* data */ class Iap2FieldSpec {
         return iap2FieldSpec.copy(i, str, iap2WireType, z, z3, list2);
     }
 
-    /* JADX INFO: renamed from: component1, reason: from getter */
     public final int getId() {
         return this.id;
     }
 
-    /* JADX INFO: renamed from: component2, reason: from getter */
     public final java.lang.String getName() {
         return this.name;
     }
 
-    /* JADX INFO: renamed from: component3, reason: from getter */
     public final com.shilapi.xcertplay.iap2.catalog.Iap2WireType getType() {
         return this.type;
     }
 
-    /* JADX INFO: renamed from: component4, reason: from getter */
     public final boolean getRequired() {
         return this.required;
     }
 
-    /* JADX INFO: renamed from: component5, reason: from getter */
     public final boolean getRepeatable() {
         return this.repeatable;
     }

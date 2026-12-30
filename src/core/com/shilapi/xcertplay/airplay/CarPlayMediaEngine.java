@@ -1,10 +1,8 @@
 package com.shilapi.xcertplay.airplay;
 
-/* JADX INFO: compiled from: CarPlayMediaEngine.kt */
 @kotlin.Metadata(d1 = {"\u0000Ä\u0001\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0000\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010#\n\u0000\n\u0002\u0010\"\n\u0002\b\u0003\n\u0002\u0010\t\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0002\n\u0002\b\u0002\n\u0002\u0010\b\n\u0002\b\u0002\n\u0002\u0010$\n\u0002\u0010\u000e\n\u0002\b\u0015\n\u0002\u0010\u0012\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u000b\u0018\u0000 a2\u00020\u0001:\u0007[\\]^_`aB%\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\b\b\u0002\u0010\u0004\u001a\u00020\u0005\u0012\n\b\u0002\u0010\u0006\u001a\u0004\u0018\u00010\u0007¢\u0006\u0004\b\b\u0010\tJ\u0010\u0010.\u001a\u00020\u00052\u0006\u0010/\u001a\u00020\u0017H\u0002J\u001e\u00105\u001a\u0002062\u0014\u00107\u001a\u0010\u0012\u0004\u0012\u000204\u0012\u0004\u0012\u00020\u0005\u0018\u000103H\u0016J5\u00108\u001a\u0004\u0018\u0001092\u0006\u0010/\u001a\u00020\u00172\u0006\u0010:\u001a\u0002092\u0014\u0010;\u001a\u0010\u0012\u0004\u0012\u00020=\u0012\u0006\u0012\u0004\u0018\u00010&0<H\u0016¢\u0006\u0002\u0010>J>\u0010?\u001a\u0012\u0012\u0004\u0012\u00020=\u0012\u0006\u0012\u0004\u0018\u00010&\u0018\u00010<2\u0006\u0010/\u001a\u00020\u00172\u0006\u0010:\u001a\u0002092\u0014\u0010;\u001a\u0010\u0012\u0004\u0012\u00020=\u0012\u0006\u0012\u0004\u0018\u00010&0<H\u0016J6\u0010@\u001a\u0012\u0012\u0004\u0012\u00020=\u0012\u0006\u0012\u0004\u0018\u00010&\u0018\u00010<2\u0006\u0010/\u001a\u00020\u00172\u0014\u0010;\u001a\u0010\u0012\u0004\u0012\u00020=\u0012\u0006\u0012\u0004\u0018\u00010&0<H\u0016J>\u0010A\u001a\u0012\u0012\u0004\u0012\u00020=\u0012\u0006\u0012\u0004\u0018\u00010&\u0018\u00010<2\u0006\u0010/\u001a\u00020\u00172\u0006\u0010B\u001a\u00020=2\u0014\u0010C\u001a\u0010\u0012\u0004\u0012\u00020=\u0012\u0006\u0012\u0004\u0018\u00010&0<H\u0016J6\u0010D\u001a\u0012\u0012\u0004\u0012\u00020=\u0012\u0006\u0012\u0004\u0018\u00010&\u0018\u00010<2\u0006\u0010/\u001a\u00020\u00172\u0014\u0010;\u001a\u0010\u0012\u0004\u0012\u00020=\u0012\u0006\u0012\u0004\u0018\u00010&0<H\u0016J>\u0010E\u001a\u0012\u0012\u0004\u0012\u00020=\u0012\u0006\u0012\u0004\u0018\u00010&\u0018\u00010<2\u0006\u0010/\u001a\u00020\u00172\u0006\u0010F\u001a\u00020=2\u0014\u0010;\u001a\u0010\u0012\u0004\u0012\u00020=\u0012\u0006\u0012\u0004\u0018\u00010&0<H\u0002J\u0010\u0010G\u001a\u0002062\u0006\u0010/\u001a\u00020\u0017H\u0016J \u0010H\u001a\u0012\u0012\u0004\u0012\u00020=\u0012\u0006\u0012\u0004\u0018\u00010&\u0018\u00010<2\u0006\u0010/\u001a\u00020\u0017H\u0016J\u0018\u0010I\u001a\u0002062\u0006\u0010/\u001a\u00020\u00172\u0006\u0010:\u001a\u000209H\u0016J\u0018\u0010J\u001a\u0002062\u0006\u0010/\u001a\u00020\u00172\u0006\u0010K\u001a\u00020\u0005H\u0016J\u0010\u0010L\u001a\u0002062\u0006\u0010/\u001a\u00020\u0017H\u0016J\u0012\u0010M\u001a\u0004\u0018\u00010\u001c2\u0006\u0010/\u001a\u00020\u0017H\u0002J\u0010\u0010N\u001a\u0002062\u0006\u0010/\u001a\u00020\u0017H\u0002J\u0018\u0010O\u001a\u0002062\u0006\u0010/\u001a\u00020\u00172\u0006\u0010P\u001a\u00020\u0018H\u0002J\u0014\u0010Q\u001a\u0002062\n\b\u0002\u0010/\u001a\u0004\u0018\u00010\u0017H\u0002J(\u0010R\u001a\u0004\u0018\u00010S2\u0006\u0010/\u001a\u00020\u00172\u0014\u0010;\u001a\u0010\u0012\u0004\u0012\u00020=\u0012\u0006\u0012\u0004\u0018\u00010&0<H\u0002J8\u0010T\u001a\u0004\u0018\u00010U2\u0006\u0010/\u001a\u00020\u00172\u0006\u0010:\u001a\u0002092\u0014\u0010;\u001a\u0010\u0012\u0004\u0012\u00020=\u0012\u0006\u0012\u0004\u0018\u00010&0<2\u0006\u0010V\u001a\u00020WH\u0002J0\u0010X\u001a\u0004\u0018\u00010S2\u0006\u0010/\u001a\u00020\u00172\u0014\u0010;\u001a\u0010\u0012\u0004\u0012\u00020=\u0012\u0006\u0012\u0004\u0018\u00010&0<2\u0006\u0010Y\u001a\u00020=H\u0002J\u0010\u0010Z\u001a\u00020\u00052\u0006\u0010:\u001a\u000209H\u0002R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\u0006\u001a\u0004\u0018\u00010\u0007X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\n\u001a\u00020\u000bX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0002\u001a\u00020\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010\f\u001a\u000e\u0012\u0004\u0012\u00020\u000e\u0012\u0004\u0012\u00020\u000f0\rX\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010\u0010\u001a\u000e\u0012\u0004\u0012\u00020\u000e\u0012\u0004\u0012\u00020\u00110\rX\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010\u0012\u001a\u000e\u0012\u0004\u0012\u00020\u000e\u0012\u0004\u0012\u00020\u00130\rX\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010\u0014\u001a\u000e\u0012\u0004\u0012\u00020\u000e\u0012\u0004\u0012\u00020\u00150\rX\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010\u0016\u001a\u000e\u0012\u0004\u0012\u00020\u0017\u0012\u0004\u0012\u00020\u00180\rX\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010\u0019\u001a\u000e\u0012\u0004\u0012\u00020\u0017\u0012\u0004\u0012\u00020\u001a0\rX\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010\u001b\u001a\u000e\u0012\u0004\u0012\u00020\u0017\u0012\u0004\u0012\u00020\u001c0\rX\u0082\u0004¢\u0006\u0002\n\u0000R\u001b\u0010\u001d\u001a\u00020\u001e8BX\u0082\u0084\u0002¢\u0006\f\n\u0004\b!\u0010\"\u001a\u0004\b\u001f\u0010 R\u0016\u0010#\u001a\n\u0012\u0006\u0012\u0004\u0018\u00010\u00170$X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010%\u001a\u00020&X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010'\u001a\u0004\u0018\u00010\u0017X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010(\u001a\u0004\u0018\u00010)X\u0082\u000e¢\u0006\u0002\n\u0000R2\u0010*\u001a&\u0012\f\u0012\n ,*\u0004\u0018\u00010\u00170\u0017 ,*\u0012\u0012\f\u0012\n ,*\u0004\u0018\u00010\u00170\u0017\u0018\u00010-0+X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u00100\u001a\u000201X\u0082\u000e¢\u0006\u0002\n\u0000R\u001c\u00102\u001a\u0010\u0012\u0004\u0012\u000204\u0012\u0004\u0012\u00020\u0005\u0018\u000103X\u0082\u000e¢\u0006\u0002\n\u0000¨\u0006b"}, d2 = {"Lcom/shilapi/xcertplay/airplay/CarPlayMediaEngine;", "Lcom/shilapi/xcertplay/airplay/AirPlayMediaHandler;", "sink", "Lcom/shilapi/xcertplay/airplay/MediaSink;", "microphoneEnabled", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "audioCaptureDirectory", "Ljava/io/File;", "<init>", "(Lcom/shilapi/xcertplay/airplay/MediaSink;ZLjava/io/File;)V", "mediaOutput", "Lcom/shilapi/xcertplay/airplay/BufferedMediaOutput;", "streams", "Ljava/util/concurrent/ConcurrentHashMap;", "Lcom/shilapi/xcertplay/airplay/CarPlayMediaEngine$StreamKey;", "Ljava/io/Closeable;", "audioMeta", "Lcom/shilapi/xcertplay/airplay/CarPlayMediaEngine$AudioMeta;", "pendingMicrophone", "Lcom/shilapi/xcertplay/airplay/CarPlayMediaEngine$PendingMicrophone;", "audioCaptures", "Lcom/shilapi/xcertplay/airplay/AudioPacketCapture;", "pendingIapTunnels", "Lcom/shilapi/xcertplay/airplay/AirPlaySession;", "Lcom/shilapi/xcertplay/airplay/CarPlayMediaEngine$PendingIapTunnel;", "videoSettingsChannels", "Lcom/shilapi/xcertplay/airplay/VideoSettingsChannel;", "bufferedStreams", "Lcom/shilapi/xcertplay/airplay/CarPlayMediaEngine$BufferedStream;", "microphoneScheduler", "Ljava/util/concurrent/ScheduledThreadPoolExecutor;", "getMicrophoneScheduler", "()Ljava/util/concurrent/ScheduledThreadPoolExecutor;", "microphoneScheduler$delegate", "Lkotlin/Lazy;", "duckingSession", "Ljava/util/concurrent/atomic/AtomicReference;", "bufferedOwnershipLock", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "bufferedOwner", "bufferedTransition", "Lcom/shilapi/xcertplay/airplay/CarPlayMediaEngine$BufferedTransition;", "retiredBufferedSessions", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "kotlin.jvm.PlatformType", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "mayInstallBufferedLocked", "session", "nextRemoteControlStreamId", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "iapTunnelHandler", "Lkotlin/Function1;", "Lcom/shilapi/xcertplay/transport/BlockingDuplexByteStream;", "setIapTunnelHandler", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "handler", "onScreen", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "type", "stream", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "(Lcom/shilapi/xcertplay/airplay/AirPlaySession;ILjava/util/Map;)Ljava/lang/Integer;", "onAudio", "onBufferedAudio", "onBufferedAudioControl", "method", "body", "onDataStream", "videoDataStream", "uuid", "onSetupResponseSent", "onFeedback", "onTeardown", "onAudioDuck", "ducked", "onSessionClosed", "detachBufferedLocked", "retireBuffered", "replacePendingIapTunnel", "next", "clearPendingIapTunnel", "outputKey", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "microphoneConfig", "Lcom/shilapi/xcertplay/airplay/MicrophoneConfig;", "format", "Lcom/shilapi/xcertplay/airplay/AudioFormat;", "dataStreamKey", "label", "isScreenStreamType", "StreamKey", "AudioMeta", "PendingIapTunnel", "PendingMicrophone", "BufferedStream", "BufferedTransition", "Companion", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class CarPlayMediaEngine implements com.shilapi.xcertplay.airplay.AirPlayMediaHandler {
 
-    /* JADX INFO: renamed from: Companion, reason: from kotlin metadata */
     public static final com.shilapi.xcertplay.airplay.CarPlayMediaEngine.Companion INSTANCE = new com.shilapi.xcertplay.airplay.CarPlayMediaEngine.Companion(null);
     private static final java.lang.String DATASTREAM_INPUT_KEY = "DataStream-Input-Encryption-Key";
     private static final java.lang.String DATASTREAM_OUTPUT_KEY = "DataStream-Output-Encryption-Key";
@@ -31,7 +29,6 @@ public final class CarPlayMediaEngine implements com.shilapi.xcertplay.airplay.A
     private final com.shilapi.xcertplay.airplay.BufferedMediaOutput mediaOutput;
     private final boolean microphoneEnabled;
 
-    /* JADX INFO: renamed from: microphoneScheduler$delegate, reason: from kotlin metadata */
     private final kotlin.Lazy microphoneScheduler;
     private volatile long nextRemoteControlStreamId;
     private final java.util.concurrent.ConcurrentHashMap<com.shilapi.xcertplay.airplay.AirPlaySession, com.shilapi.xcertplay.airplay.CarPlayMediaEngine.PendingIapTunnel> pendingIapTunnels;
@@ -74,7 +71,6 @@ public final class CarPlayMediaEngine implements com.shilapi.xcertplay.airplay.A
         this(mediaSink, (i & 2) != 0 ? false : z, (i & 4) != 0 ? null : file);
     }
 
-    /* JADX INFO: compiled from: CarPlayMediaEngine.kt */
     @kotlin.Metadata(d1 = {"\u0000&\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0002\b\r\n\u0002\u0010\u000b\n\u0002\b\u0004\b\u0080\b\u0018\u00002\u00020\u0001B!\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\b\b\u0002\u0010\u0006\u001a\u00020\u0007¢\u0006\u0004\b\b\u0010\tJ\t\u0010\u0010\u001a\u00020\u0003HÆ\u0003J\t\u0010\u0011\u001a\u00020\u0005HÆ\u0003J\t\u0010\u0012\u001a\u00020\u0007HÆ\u0003J'\u0010\u0013\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u00052\b\b\u0002\u0010\u0006\u001a\u00020\u0007HÆ\u0001J\u0013\u0010\u0014\u001a\u00020\u00152\b\u0010\u0016\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010\u0017\u001a\u00020\u0005HÖ\u0001J\t\u0010\u0018\u001a\u00020\u0007HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\n\u0010\u000bR\u0011\u0010\u0004\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\f\u0010\rR\u0011\u0010\u0006\u001a\u00020\u0007¢\u0006\b\n\u0000\u001a\u0004\b\u000e\u0010\u000f¨\u0006\u0019"}, d2 = {"Lcom/shilapi/xcertplay/airplay/CarPlayMediaEngine$StreamKey;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "session", "Lcom/shilapi/xcertplay/airplay/AirPlaySession;", "type", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "audioType", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Lcom/shilapi/xcertplay/airplay/AirPlaySession;ILjava/lang/String;)V", "getSession", "()Lcom/shilapi/xcertplay/airplay/AirPlaySession;", "getType", "()I", "getAudioType", "()Ljava/lang/String;", "component1", "component2", "component3", "copy", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", "hashCode", "toString", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final /* data */ class StreamKey {
         private final java.lang.String audioType;
@@ -94,17 +90,14 @@ public final class CarPlayMediaEngine implements com.shilapi.xcertplay.airplay.A
             return streamKey.copy(airPlaySession, i, str);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final com.shilapi.xcertplay.airplay.AirPlaySession getSession() {
             return this.session;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final int getType() {
             return this.type;
         }
 
-        /* JADX INFO: renamed from: component3, reason: from getter */
         public final java.lang.String getAudioType() {
             return this.audioType;
         }
@@ -159,7 +152,6 @@ public final class CarPlayMediaEngine implements com.shilapi.xcertplay.airplay.A
         }
     }
 
-    /* JADX INFO: compiled from: CarPlayMediaEngine.kt */
     @kotlin.Metadata(d1 = {"\u0000B\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0010\t\n\u0002\b\u0014\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\r\n\u0002\u0010\u000e\n\u0000\b\u0082\b\u0018\u00002\u00020\u0001BA\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\b\u0010\u0006\u001a\u0004\u0018\u00010\u0001\u0012\u0006\u0010\u0007\u001a\u00020\u0003\u0012\n\b\u0002\u0010\b\u001a\u0004\u0018\u00010\u0003\u0012\n\b\u0002\u0010\t\u001a\u0004\u0018\u00010\n¢\u0006\u0004\b\u000b\u0010\fJ\u0014\u0010$\u001a\u00020%2\f\u0010&\u001a\b\u0012\u0004\u0012\u00020%0'J\u0006\u0010(\u001a\u00020%J\t\u0010)\u001a\u00020\u0003HÆ\u0003J\t\u0010*\u001a\u00020\u0005HÆ\u0003J\u000b\u0010+\u001a\u0004\u0018\u00010\u0001HÆ\u0003J\t\u0010,\u001a\u00020\u0003HÆ\u0003J\u0010\u0010-\u001a\u0004\u0018\u00010\u0003HÆ\u0003¢\u0006\u0002\u0010\u0015J\u0010\u0010.\u001a\u0004\u0018\u00010\nHÆ\u0003¢\u0006\u0002\u0010\u001aJP\u0010/\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u00052\n\b\u0002\u0010\u0006\u001a\u0004\u0018\u00010\u00012\b\b\u0002\u0010\u0007\u001a\u00020\u00032\n\b\u0002\u0010\b\u001a\u0004\u0018\u00010\u00032\n\b\u0002\u0010\t\u001a\u0004\u0018\u00010\nHÆ\u0001¢\u0006\u0002\u00100J\u0013\u00101\u001a\u00020#2\b\u00102\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u00103\u001a\u00020\u0003HÖ\u0001J\t\u00104\u001a\u000205HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\r\u0010\u000eR\u0011\u0010\u0004\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\u000f\u0010\u0010R\u0013\u0010\u0006\u001a\u0004\u0018\u00010\u0001¢\u0006\b\n\u0000\u001a\u0004\b\u0011\u0010\u0012R\u0011\u0010\u0007\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0013\u0010\u000eR\u001e\u0010\b\u001a\u0004\u0018\u00010\u0003X\u0086\u000e¢\u0006\u0010\n\u0002\u0010\u0018\u001a\u0004\b\u0014\u0010\u0015\"\u0004\b\u0016\u0010\u0017R\u001e\u0010\t\u001a\u0004\u0018\u00010\nX\u0086\u000e¢\u0006\u0010\n\u0002\u0010\u001d\u001a\u0004\b\u0019\u0010\u001a\"\u0004\b\u001b\u0010\u001cR\u0011\u0010\u001e\u001a\u00020\u001f¢\u0006\b\n\u0000\u001a\u0004\b \u0010!R\u000e\u0010\"\u001a\u00020#X\u0082\u000e¢\u0006\u0002\n\u0000¨\u00066"}, d2 = {"Lcom/shilapi/xcertplay/airplay/CarPlayMediaEngine$AudioMeta;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "type", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "format", "Lcom/shilapi/xcertplay/airplay/AudioFormat;", "connectionId", "playoutLatencyMs", "firstSample", "originNs", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(ILcom/shilapi/xcertplay/airplay/AudioFormat;Ljava/lang/Object;ILjava/lang/Integer;Ljava/lang/Long;)V", "getType", "()I", "getFormat", "()Lcom/shilapi/xcertplay/airplay/AudioFormat;", "getConnectionId", "()Ljava/lang/Object;", "getPlayoutLatencyMs", "getFirstSample", "()Ljava/lang/Integer;", "setFirstSample", "(Ljava/lang/Integer;)V", "Ljava/lang/Integer;", "getOriginNs", "()Ljava/lang/Long;", "setOriginNs", "(Ljava/lang/Long;)V", "Ljava/lang/Long;", "position", "Lcom/shilapi/xcertplay/airplay/FeedbackPositionMonitor;", "getPosition", "()Lcom/shilapi/xcertplay/airplay/FeedbackPositionMonitor;", "retired", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "deliverToSink", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "deliver", "Lkotlin/Function0;", "retire", "component1", "component2", "component3", "component4", "component5", "component6", "copy", "(ILcom/shilapi/xcertplay/airplay/AudioFormat;Ljava/lang/Object;ILjava/lang/Integer;Ljava/lang/Long;)Lcom/shilapi/xcertplay/airplay/CarPlayMediaEngine$AudioMeta;", "equals", "other", "hashCode", "toString", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static final /* data */ class AudioMeta {
         private final java.lang.Object connectionId;
@@ -195,32 +187,26 @@ public final class CarPlayMediaEngine implements com.shilapi.xcertplay.airplay.A
             return audioMeta.copy(i, audioFormat, obj, i2, num2, l2);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final int getType() {
             return this.type;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final com.shilapi.xcertplay.airplay.AudioFormat getFormat() {
             return this.format;
         }
 
-        /* JADX INFO: renamed from: component3, reason: from getter */
         public final java.lang.Object getConnectionId() {
             return this.connectionId;
         }
 
-        /* JADX INFO: renamed from: component4, reason: from getter */
         public final int getPlayoutLatencyMs() {
             return this.playoutLatencyMs;
         }
 
-        /* JADX INFO: renamed from: component5, reason: from getter */
         public final java.lang.Integer getFirstSample() {
             return this.firstSample;
         }
 
-        /* JADX INFO: renamed from: component6, reason: from getter */
         public final java.lang.Long getOriginNs() {
             return this.originNs;
         }
@@ -320,13 +306,11 @@ public final class CarPlayMediaEngine implements com.shilapi.xcertplay.airplay.A
         }
     }
 
-    /* JADX INFO: compiled from: CarPlayMediaEngine.kt */
     @kotlin.Metadata(d1 = {"\u0000,\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0010\u000b\n\u0002\b\f\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0000\b\u0082\b\u0018\u00002\u00020\u0001B#\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0012\u0010\u0004\u001a\u000e\u0012\u0004\u0012\u00020\u0006\u0012\u0004\u0012\u00020\u00070\u0005¢\u0006\u0004\b\b\u0010\tJ\t\u0010\u000e\u001a\u00020\u0003HÆ\u0003J\u0015\u0010\u000f\u001a\u000e\u0012\u0004\u0012\u00020\u0006\u0012\u0004\u0012\u00020\u00070\u0005HÆ\u0003J)\u0010\u0010\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\u0014\b\u0002\u0010\u0004\u001a\u000e\u0012\u0004\u0012\u00020\u0006\u0012\u0004\u0012\u00020\u00070\u0005HÆ\u0001J\u0013\u0010\u0011\u001a\u00020\u00072\b\u0010\u0012\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010\u0013\u001a\u00020\u0014HÖ\u0001J\t\u0010\u0015\u001a\u00020\u0016HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\n\u0010\u000bR\u001d\u0010\u0004\u001a\u000e\u0012\u0004\u0012\u00020\u0006\u0012\u0004\u0012\u00020\u00070\u0005¢\u0006\b\n\u0000\u001a\u0004\b\f\u0010\r¨\u0006\u0017"}, d2 = {"Lcom/shilapi/xcertplay/airplay/CarPlayMediaEngine$PendingIapTunnel;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "bridge", "Lcom/shilapi/xcertplay/airplay/AirPlayIapTunnelStream;", "handler", "Lkotlin/Function1;", "Lcom/shilapi/xcertplay/transport/BlockingDuplexByteStream;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Lcom/shilapi/xcertplay/airplay/AirPlayIapTunnelStream;Lkotlin/jvm/functions/Function1;)V", "getBridge", "()Lcom/shilapi/xcertplay/airplay/AirPlayIapTunnelStream;", "getHandler", "()Lkotlin/jvm/functions/Function1;", "component1", "component2", "copy", "equals", "other", "hashCode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "toString", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static final /* data */ class PendingIapTunnel {
         private final com.shilapi.xcertplay.airplay.AirPlayIapTunnelStream bridge;
         private final kotlin.jvm.functions.Function1<com.shilapi.xcertplay.transport.BlockingDuplexByteStream, java.lang.Boolean> handler;
 
-        /* JADX WARN: Multi-variable type inference failed */
         public static /* synthetic */ com.shilapi.xcertplay.airplay.CarPlayMediaEngine.PendingIapTunnel copy$default(com.shilapi.xcertplay.airplay.CarPlayMediaEngine.PendingIapTunnel pendingIapTunnel, com.shilapi.xcertplay.airplay.AirPlayIapTunnelStream airPlayIapTunnelStream, kotlin.jvm.functions.Function1 function1, int i, java.lang.Object obj) {
             if ((i & 1) != 0) {
                 airPlayIapTunnelStream = pendingIapTunnel.bridge;
@@ -337,7 +321,6 @@ public final class CarPlayMediaEngine implements com.shilapi.xcertplay.airplay.A
             return pendingIapTunnel.copy(airPlayIapTunnelStream, function1);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final com.shilapi.xcertplay.airplay.AirPlayIapTunnelStream getBridge() {
             return this.bridge;
         }
@@ -371,7 +354,6 @@ public final class CarPlayMediaEngine implements com.shilapi.xcertplay.airplay.A
             return "PendingIapTunnel(bridge=" + this.bridge + ", handler=" + this.handler + ")";
         }
 
-        /* JADX WARN: Multi-variable type inference failed */
         public PendingIapTunnel(com.shilapi.xcertplay.airplay.AirPlayIapTunnelStream airPlayIapTunnelStream, kotlin.jvm.functions.Function1<? super com.shilapi.xcertplay.transport.BlockingDuplexByteStream, java.lang.Boolean> function1) {
             kotlin.jvm.internal.Intrinsics.checkNotNullParameter(airPlayIapTunnelStream, "bridge");
             kotlin.jvm.internal.Intrinsics.checkNotNullParameter(function1, "handler");
@@ -388,8 +370,6 @@ public final class CarPlayMediaEngine implements com.shilapi.xcertplay.airplay.A
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX INFO: compiled from: CarPlayMediaEngine.kt */
     @kotlin.Metadata(d1 = {"\u0000,\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\n\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0000\b\u0082\b\u0018\u00002\u00020\u0001B\u0019\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\b\b\u0002\u0010\u0004\u001a\u00020\u0005¢\u0006\u0004\b\u0006\u0010\u0007J\t\u0010\f\u001a\u00020\u0003HÆ\u0003J\t\u0010\r\u001a\u00020\u0005HÆ\u0003J\u001d\u0010\u000e\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u0005HÆ\u0001J\u0013\u0010\u000f\u001a\u00020\u00102\b\u0010\u0011\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010\u0012\u001a\u00020\u0013HÖ\u0001J\t\u0010\u0014\u001a\u00020\u0015HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\b\u0010\tR\u0011\u0010\u0004\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\n\u0010\u000b¨\u0006\u0016"}, d2 = {"Lcom/shilapi/xcertplay/airplay/CarPlayMediaEngine$PendingMicrophone;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "config", "Lcom/shilapi/xcertplay/airplay/MicrophoneConfig;", "active", "Ljava/util/concurrent/atomic/AtomicBoolean;", "<init>", "(Lcom/shilapi/xcertplay/airplay/MicrophoneConfig;Ljava/util/concurrent/atomic/AtomicBoolean;)V", "getConfig", "()Lcom/shilapi/xcertplay/airplay/MicrophoneConfig;", "getActive", "()Ljava/util/concurrent/atomic/AtomicBoolean;", "component1", "component2", "copy", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", "hashCode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "toString", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     static final /* data */ class PendingMicrophone {
         private final java.util.concurrent.atomic.AtomicBoolean active;
@@ -405,12 +385,10 @@ public final class CarPlayMediaEngine implements com.shilapi.xcertplay.airplay.A
             return pendingMicrophone.copy(microphoneConfig, atomicBoolean);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final com.shilapi.xcertplay.airplay.MicrophoneConfig getConfig() {
             return this.config;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final java.util.concurrent.atomic.AtomicBoolean getActive() {
             return this.active;
         }
@@ -464,7 +442,6 @@ public final class CarPlayMediaEngine implements com.shilapi.xcertplay.airplay.A
         return (java.util.concurrent.ScheduledThreadPoolExecutor) this.microphoneScheduler.getValue();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final java.util.concurrent.ScheduledThreadPoolExecutor microphoneScheduler_delegate$lambda$3() {
         java.util.concurrent.ScheduledThreadPoolExecutor scheduledThreadPoolExecutor = new java.util.concurrent.ScheduledThreadPoolExecutor(1, new java.util.concurrent.ThreadFactory() { // from class: com.shilapi.xcertplay.airplay.CarPlayMediaEngine$$ExternalSyntheticLambda5
             @Override // java.util.concurrent.ThreadFactory
@@ -478,14 +455,12 @@ public final class CarPlayMediaEngine implements com.shilapi.xcertplay.airplay.A
         return scheduledThreadPoolExecutor;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final java.lang.Thread microphoneScheduler_delegate$lambda$3$lambda$1(java.lang.Runnable runnable) {
         java.lang.Thread thread = new java.lang.Thread(runnable, "carplay-mic-start");
         thread.setDaemon(true);
         return thread;
     }
 
-    /* JADX INFO: compiled from: CarPlayMediaEngine.kt */
     @kotlin.Metadata(d1 = {"\u0000\u001a\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\t\n\u0002\b\u000b\b\u0002\u0018\u00002\u00020\u0001B#\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\b\u0010\u0004\u001a\u0004\u0018\u00010\u0001\u0012\b\b\u0002\u0010\u0005\u001a\u00020\u0006¢\u0006\u0004\b\u0007\u0010\bR\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\t\u0010\nR\u0013\u0010\u0004\u001a\u0004\u0018\u00010\u0001¢\u0006\b\n\u0000\u001a\u0004\b\u000b\u0010\fR\u001a\u0010\u0005\u001a\u00020\u0006X\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b\r\u0010\u000e\"\u0004\b\u000f\u0010\u0010¨\u0006\u0011"}, d2 = {"Lcom/shilapi/xcertplay/airplay/CarPlayMediaEngine$BufferedStream;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "stream", "Lcom/shilapi/xcertplay/airplay/BufferedAudioStream;", "connectionId", "lastFeedbackLogNs", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Lcom/shilapi/xcertplay/airplay/BufferedAudioStream;Ljava/lang/Object;J)V", "getStream", "()Lcom/shilapi/xcertplay/airplay/BufferedAudioStream;", "getConnectionId", "()Ljava/lang/Object;", "getLastFeedbackLogNs", "()J", "setLastFeedbackLogNs", "(J)V", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static final class BufferedStream {
         private final java.lang.Object connectionId;
@@ -507,7 +482,6 @@ public final class CarPlayMediaEngine implements com.shilapi.xcertplay.airplay.A
             return this.stream;
         }
 
-        /* JADX INFO: renamed from: fpFetchConnUid, reason: from getter */
         public final java.lang.Object getConnectionId() {
             return this.connectionId;
         }
@@ -516,13 +490,11 @@ public final class CarPlayMediaEngine implements com.shilapi.xcertplay.airplay.A
             this.lastFeedbackLogNs = j;
         }
 
-        /* JADX INFO: renamed from: fpFetchFinalFeedbackTraceNs, reason: from getter */
         public final long getLastFeedbackLogNs() {
             return this.lastFeedbackLogNs;
         }
     }
 
-    /* JADX INFO: compiled from: CarPlayMediaEngine.kt */
     @kotlin.Metadata(d1 = {"\u0000 \n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0007\n\u0002\u0010\u000b\n\u0002\b\t\b\u0002\u0018\u00002\u00020\u0001B\u0019\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\b\u0010\u0004\u001a\u0004\u0018\u00010\u0005¢\u0006\u0004\b\u0006\u0010\u0007R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\b\u0010\tR\u0013\u0010\u0004\u001a\u0004\u0018\u00010\u0005¢\u0006\b\n\u0000\u001a\u0004\b\n\u0010\u000bR\u001a\u0010\f\u001a\u00020\rX\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b\u000e\u0010\u000f\"\u0004\b\u0010\u0010\u0011R\u001c\u0010\u0012\u001a\u0004\u0018\u00010\u0005X\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b\u0013\u0010\u000b\"\u0004\b\u0014\u0010\u0015¨\u0006\u0016"}, d2 = {"Lcom/shilapi/xcertplay/airplay/CarPlayMediaEngine$BufferedTransition;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "session", "Lcom/shilapi/xcertplay/airplay/AirPlaySession;", "candidate", "Lcom/shilapi/xcertplay/airplay/CarPlayMediaEngine$BufferedStream;", "<init>", "(Lcom/shilapi/xcertplay/airplay/AirPlaySession;Lcom/shilapi/xcertplay/airplay/CarPlayMediaEngine$BufferedStream;)V", "getSession", "()Lcom/shilapi/xcertplay/airplay/AirPlaySession;", "getCandidate", "()Lcom/shilapi/xcertplay/airplay/CarPlayMediaEngine$BufferedStream;", com.shilapi.xcertplay.network.WifiScanPauseSession.CANCELLED, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "getCancelled", "()Z", "setCancelled", "(Z)V", "retiring", "getRetiring", "setRetiring", "(Lcom/shilapi/xcertplay/airplay/CarPlayMediaEngine$BufferedStream;)V", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static final class BufferedTransition {
         private boolean cancelled;
@@ -536,7 +508,6 @@ public final class CarPlayMediaEngine implements com.shilapi.xcertplay.airplay.A
             this.candidate = bufferedStream;
         }
 
-        /* JADX INFO: renamed from: fpFetchCandidate, reason: from getter */
         public final com.shilapi.xcertplay.airplay.CarPlayMediaEngine.BufferedStream getCandidate() {
             return this.candidate;
         }
@@ -557,7 +528,6 @@ public final class CarPlayMediaEngine implements com.shilapi.xcertplay.airplay.A
             this.retiring = bufferedStream;
         }
 
-        /* JADX INFO: renamed from: fpFetchRetiring, reason: from getter */
         public final com.shilapi.xcertplay.airplay.CarPlayMediaEngine.BufferedStream getRetiring() {
             return this.retiring;
         }
@@ -614,7 +584,6 @@ public final class CarPlayMediaEngine implements com.shilapi.xcertplay.airplay.A
         return java.lang.Integer.valueOf(iListen);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit onScreen$lambda$6(int i, com.shilapi.xcertplay.airplay.CarPlayMediaEngine carPlayMediaEngine, com.shilapi.xcertplay.airplay.CarPlayMediaEngine.StreamKey streamKey, com.shilapi.xcertplay.airplay.ScreenStream screenStream, com.shilapi.xcertplay.airplay.AirPlaySession airPlaySession, java.lang.String str) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, com.shilapi.xcertplay.AppLocale.ITALIAN);
         if (i == 110 && carPlayMediaEngine.streams.get(streamKey) == screenStream && kotlin.jvm.internal.Intrinsics.areEqual(str, "first frame rendered")) {
@@ -624,7 +593,6 @@ public final class CarPlayMediaEngine implements com.shilapi.xcertplay.airplay.A
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit onScreen$lambda$7(com.shilapi.xcertplay.airplay.CarPlayMediaEngine carPlayMediaEngine, com.shilapi.xcertplay.airplay.CarPlayMediaEngine.StreamKey streamKey, com.shilapi.xcertplay.airplay.ScreenStream screenStream, int i, com.shilapi.xcertplay.airplay.AirPlaySession airPlaySession) {
         java.util.Map<java.lang.String, ? extends java.lang.Object> mapMapOf;
         if (carPlayMediaEngine.streams.get(streamKey) == screenStream) {
@@ -638,18 +606,6 @@ public final class CarPlayMediaEngine implements com.shilapi.xcertplay.airplay.A
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.KotlinNothingValueException */
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
-    /* JADX WARN: Code duplicated, block: B:59:0x018c  */
-    /* JADX WARN: Code duplicated, block: B:64:0x019b  */
-    /* JADX WARN: Code duplicated, block: B:8:0x002f  */
-    /* JADX WARN: Multi-variable type inference failed */
-    /* JADX WARN: Type inference failed for: r2v10, types: [java.lang.Number] */
-    /* JADX WARN: Type inference failed for: r2v37 */
-    /* JADX WARN: Type inference failed for: r2v9 */
-    /* JADX WARN: Type inference failed for: r9v16 */
-    /* JADX WARN: Type inference failed for: r9v17, types: [java.lang.Number] */
-    /* JADX WARN: Type inference failed for: r9v44 */
     @Override // com.shilapi.xcertplay.airplay.AirPlayMediaHandler
     public java.util.Map<java.lang.String, java.lang.Object> onAudio(final com.shilapi.xcertplay.airplay.AirPlaySession session, final int type, java.util.Map<java.lang.String, ? extends java.lang.Object> stream) throws kotlin.NoWhenBranchMatchedException, kotlin.KotlinNothingValueException, java.io.IOException {
         java.lang.String lowerCase;
@@ -945,7 +901,6 @@ public final class CarPlayMediaEngine implements com.shilapi.xcertplay.airplay.A
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit onAudio$lambda$17(com.shilapi.xcertplay.airplay.CarPlayMediaEngine carPlayMediaEngine, com.shilapi.xcertplay.airplay.CarPlayMediaEngine.StreamKey streamKey, com.shilapi.xcertplay.airplay.AudioStreamId audioStreamId, com.shilapi.xcertplay.airplay.CarPlayMediaEngine.PendingMicrophone pendingMicrophone) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(pendingMicrophone, "target");
         if (pendingMicrophone.getActive().get() && carPlayMediaEngine.pendingMicrophone.get(streamKey) == pendingMicrophone) {
@@ -957,7 +912,6 @@ public final class CarPlayMediaEngine implements com.shilapi.xcertplay.airplay.A
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit onAudio$lambda$21$lambda$20(com.shilapi.xcertplay.airplay.CarPlayMediaEngine carPlayMediaEngine, final kotlin.jvm.functions.Function1 function1, final com.shilapi.xcertplay.airplay.CarPlayMediaEngine.PendingMicrophone pendingMicrophone) {
         try {
             kotlin.Result.Companion companion = kotlin.Result.Companion;
@@ -975,8 +929,6 @@ public final class CarPlayMediaEngine implements com.shilapi.xcertplay.airplay.A
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: renamed from: com.shilapi.xcertplay.airplay.CarPlayMediaEngine$onAudio$4, reason: invalid class name */
-    /* JADX INFO: compiled from: CarPlayMediaEngine.kt */
     @kotlin.Metadata(d1 = {"\u00007\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0002\n\u0000\n\u0002\u0010\b\n\u0002\b\u0002\n\u0002\u0010\u0012\n\u0002\b\u0002\n\u0002\u0010\u000b\n\u0002\b\u0003\n\u0002\u0010\u0003\n\u0002\b\u0002*\u0001\u0000\b\n\u0018\u00002\u00020\u0001J\u0010\u0010\u0004\u001a\u00020\u00052\u0006\u0010\u0006\u001a\u00020\u0007H\u0016J\u0018\u0010\b\u001a\u00020\u00052\u0006\u0010\t\u001a\u00020\n2\u0006\u0010\u000b\u001a\u00020\u0007H\u0016J\b\u0010\f\u001a\u00020\rH\u0016J3\u0010\u000e\u001a\u00020\u00052\u0006\u0010\u000f\u001a\u00020\n2\b\u0010\t\u001a\u0004\u0018\u00010\n2\b\u0010\u000b\u001a\u0004\u0018\u00010\u00072\b\u0010\u0010\u001a\u0004\u0018\u00010\u0011H\u0016¢\u0006\u0002\u0010\u0012R\u000e\u0010\u0002\u001a\u00020\u0003X\u0082\u000e¢\u0006\u0002\n\u0000¨\u0006\u0013"}, d2 = {"com/shilapi/xcertplay/airplay/CarPlayMediaEngine$onAudio$4", "Lcom/shilapi/xcertplay/airplay/AudioStream$Listener;", "rendererFormat", "Lcom/shilapi/xcertplay/airplay/AudioFormat;", "onStarted", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "firstSample", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "onRtp", "rtp", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "sample", "needsWireOnSuccess", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "onPacket", "wire", com.shilapi.xcertplay.MapEmbedService.KEY_ERROR, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "([B[BLjava/lang/Integer;Ljava/lang/Throwable;)V", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final class AnonymousClass4 implements com.shilapi.xcertplay.airplay.AudioStream.Listener {
         final /* synthetic */ java.lang.String $audioType;
@@ -1060,18 +1012,15 @@ public final class CarPlayMediaEngine implements com.shilapi.xcertplay.airplay.A
             }
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final kotlin.Unit onStarted$lambda$0(com.shilapi.xcertplay.airplay.CarPlayMediaEngine carPlayMediaEngine, com.shilapi.xcertplay.airplay.AudioStreamId audioStreamId, com.shilapi.xcertplay.airplay.CarPlayMediaEngine.AnonymousClass4 anonymousClass4, int i) {
             carPlayMediaEngine.sink.onAudioStarted(audioStreamId, anonymousClass4.rendererFormat, i);
             return kotlin.Unit.INSTANCE;
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final com.shilapi.xcertplay.airplay.CarPlayMediaEngine.PendingMicrophone onStarted$lambda$2(kotlin.jvm.functions.Function2 function2, java.lang.Object obj, java.lang.Object obj2) {
             return (com.shilapi.xcertplay.airplay.CarPlayMediaEngine.PendingMicrophone) function2.invoke(obj, obj2);
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final com.shilapi.xcertplay.airplay.CarPlayMediaEngine.PendingMicrophone onStarted$lambda$1(com.shilapi.xcertplay.airplay.CarPlayMediaEngine.PendingMicrophone pendingMicrophone, com.shilapi.xcertplay.airplay.MicrophoneStart microphoneStart, com.shilapi.xcertplay.airplay.CarPlayMediaEngine.StreamKey streamKey, com.shilapi.xcertplay.airplay.CarPlayMediaEngine.PendingMicrophone pendingMicrophone2) {
             kotlin.jvm.internal.Intrinsics.checkNotNullParameter(streamKey, "<unused var>");
             kotlin.jvm.internal.Intrinsics.checkNotNullParameter(pendingMicrophone2, "pending");
@@ -1081,7 +1030,6 @@ public final class CarPlayMediaEngine implements com.shilapi.xcertplay.airplay.A
             return pendingMicrophone2;
         }
 
-        /* JADX WARN: Code duplicated, block: B:24:0x0094  */
         @Override // com.shilapi.xcertplay.airplay.AudioStream.Listener
         public void onRtp(byte[] rtp, final int sample) {
             java.io.IOException iOException;
@@ -1135,7 +1083,6 @@ public final class CarPlayMediaEngine implements com.shilapi.xcertplay.airplay.A
             }
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final kotlin.Unit onRtp$lambda$4(com.shilapi.xcertplay.airplay.CarPlayMediaEngine carPlayMediaEngine, com.shilapi.xcertplay.airplay.AudioStreamId audioStreamId, com.shilapi.xcertplay.airplay.CarPlayMediaEngine.AnonymousClass4 anonymousClass4, byte[] bArr, int i) {
             carPlayMediaEngine.sink.onAudioRtp(audioStreamId, anonymousClass4.rendererFormat, bArr, i);
             return kotlin.Unit.INSTANCE;
@@ -1156,7 +1103,6 @@ public final class CarPlayMediaEngine implements com.shilapi.xcertplay.airplay.A
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit onAudio$lambda$24(com.shilapi.xcertplay.airplay.CarPlayMediaEngine carPlayMediaEngine, com.shilapi.xcertplay.airplay.CarPlayMediaEngine.StreamKey streamKey, com.shilapi.xcertplay.airplay.AirPlaySession airPlaySession, int i, java.lang.String str, long j, final com.shilapi.xcertplay.airplay.CarPlayMediaEngine.PendingMicrophone pendingMicrophone, final kotlin.jvm.functions.Function0 function0) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(function0, "startNow");
         final kotlin.jvm.internal.Ref.BooleanRef booleanRef = new kotlin.jvm.internal.Ref.BooleanRef();
@@ -1178,12 +1124,10 @@ public final class CarPlayMediaEngine implements com.shilapi.xcertplay.airplay.A
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final com.shilapi.xcertplay.airplay.CarPlayMediaEngine.PendingMicrophone onAudio$lambda$24$lambda$23(kotlin.jvm.functions.Function2 function2, java.lang.Object obj, java.lang.Object obj2) {
         return (com.shilapi.xcertplay.airplay.CarPlayMediaEngine.PendingMicrophone) function2.invoke(obj, obj2);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final com.shilapi.xcertplay.airplay.CarPlayMediaEngine.PendingMicrophone onAudio$lambda$24$lambda$22(com.shilapi.xcertplay.airplay.CarPlayMediaEngine.PendingMicrophone pendingMicrophone, kotlin.jvm.internal.Ref.BooleanRef booleanRef, kotlin.jvm.functions.Function0 function0, com.shilapi.xcertplay.airplay.CarPlayMediaEngine.StreamKey streamKey, com.shilapi.xcertplay.airplay.CarPlayMediaEngine.PendingMicrophone pendingMicrophone2) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(streamKey, "<unused var>");
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(pendingMicrophone2, "pending");
@@ -1193,99 +1137,6 @@ public final class CarPlayMediaEngine implements com.shilapi.xcertplay.airplay.A
         return pendingMicrophone2;
     }
 
-    /* JADX WARN: Failed to calculate best type for var: r0v58 ??
-    jadx.core.utils.exceptions.JadxRuntimeException: Type update failed for variable: r0v58 ??, new type: boolean
-    	at jadx.core.dex.visitors.typeinference.TypeUpdate.apply(TypeUpdate.java:109)
-    	at jadx.core.dex.visitors.typeinference.TypeUpdate.apply(TypeUpdate.java:59)
-    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
-    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
-    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-    	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
-    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
-    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
-    Caused by: java.lang.NullPointerException: Cannot invoke "jadx.core.dex.instructions.args.InsnArg.getType()" because "arg" is null
-    	at jadx.core.dex.visitors.typeinference.TypeUpdate.verifyType(TypeUpdate.java:210)
-    	at jadx.core.dex.visitors.typeinference.TypeUpdate.queueTypeUpdate(TypeUpdate.java:171)
-    	at jadx.core.dex.visitors.typeinference.TypeUpdate.sameFirstArgListener(TypeUpdate.java:454)
-    	at jadx.core.dex.visitors.typeinference.TypeUpdate.requestUpdate(TypeUpdate.java:310)
-    	at jadx.core.dex.visitors.typeinference.TypeUpdate.runUpdate(TypeUpdate.java:124)
-    	at jadx.core.dex.visitors.typeinference.TypeUpdate.apply(TypeUpdate.java:91)
-    	... 7 more
-     */
-    /* JADX WARN: Failed to calculate best type for var: r0v59 ??
-    jadx.core.utils.exceptions.JadxRuntimeException: Type update failed for variable: r0v59 ??, new type: boolean
-    	at jadx.core.dex.visitors.typeinference.TypeUpdate.apply(TypeUpdate.java:109)
-    	at jadx.core.dex.visitors.typeinference.TypeUpdate.apply(TypeUpdate.java:59)
-    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
-    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
-    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-    	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
-    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
-    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
-    Caused by: java.lang.NullPointerException: Cannot invoke "jadx.core.dex.instructions.args.InsnArg.getType()" because "arg" is null
-    	at jadx.core.dex.visitors.typeinference.TypeUpdate.verifyType(TypeUpdate.java:210)
-    	at jadx.core.dex.visitors.typeinference.TypeUpdate.queueTypeUpdate(TypeUpdate.java:171)
-    	at jadx.core.dex.visitors.typeinference.TypeUpdate.sameFirstArgListener(TypeUpdate.java:454)
-    	at jadx.core.dex.visitors.typeinference.TypeUpdate.requestUpdate(TypeUpdate.java:310)
-    	at jadx.core.dex.visitors.typeinference.TypeUpdate.runUpdate(TypeUpdate.java:124)
-    	at jadx.core.dex.visitors.typeinference.TypeUpdate.apply(TypeUpdate.java:91)
-    	... 7 more
-     */
-    /* JADX WARN: Failed to calculate best type for var: r0v77 ??
-    jadx.core.utils.exceptions.JadxRuntimeException: Type update failed for variable: r0v77 ??, new type: boolean
-    	at jadx.core.dex.visitors.typeinference.TypeUpdate.apply(TypeUpdate.java:109)
-    	at jadx.core.dex.visitors.typeinference.TypeUpdate.apply(TypeUpdate.java:59)
-    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
-    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
-    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-    	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
-    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
-    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
-    Caused by: java.lang.NullPointerException: Cannot invoke "jadx.core.dex.instructions.args.InsnArg.getType()" because "arg" is null
-    	at jadx.core.dex.visitors.typeinference.TypeUpdate.verifyType(TypeUpdate.java:210)
-    	at jadx.core.dex.visitors.typeinference.TypeUpdate.queueTypeUpdate(TypeUpdate.java:171)
-    	at jadx.core.dex.visitors.typeinference.TypeUpdate.sameFirstArgListener(TypeUpdate.java:454)
-    	at jadx.core.dex.visitors.typeinference.TypeUpdate.requestUpdate(TypeUpdate.java:310)
-    	at jadx.core.dex.visitors.typeinference.TypeUpdate.runUpdate(TypeUpdate.java:124)
-    	at jadx.core.dex.visitors.typeinference.TypeUpdate.apply(TypeUpdate.java:91)
-    	... 7 more
-     */
-    /* JADX WARN: Failed to calculate best type for var: r3v8 ??
-    jadx.core.utils.exceptions.JadxRuntimeException: Type update failed for variable: r3v8 ??, new type: java.lang.StringBuilder
-    	at jadx.core.dex.visitors.typeinference.TypeUpdate.apply(TypeUpdate.java:109)
-    	at jadx.core.dex.visitors.typeinference.TypeUpdate.apply(TypeUpdate.java:59)
-    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
-    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
-    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-    	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
-    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
-    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
-    Caused by: java.lang.NullPointerException: Cannot invoke "jadx.core.dex.instructions.args.InsnArg.getType()" because "arg" is null
-    	at jadx.core.dex.visitors.typeinference.TypeUpdate.verifyType(TypeUpdate.java:210)
-    	at jadx.core.dex.visitors.typeinference.TypeUpdate.queueTypeUpdate(TypeUpdate.java:171)
-    	at jadx.core.dex.visitors.typeinference.TypeUpdate.sameFirstArgListener(TypeUpdate.java:454)
-    	at jadx.core.dex.visitors.typeinference.TypeUpdate.requestUpdate(TypeUpdate.java:310)
-    	at jadx.core.dex.visitors.typeinference.TypeUpdate.runUpdate(TypeUpdate.java:124)
-    	at jadx.core.dex.visitors.typeinference.TypeUpdate.apply(TypeUpdate.java:91)
-    	... 7 more
-     */
-    /*  JADX ERROR: Types fix failed
-        jadx.core.utils.exceptions.JadxRuntimeException: Type update failed for variable: r0v51 ??, new type: boolean
-        	at jadx.core.dex.visitors.typeinference.TypeUpdate.apply(TypeUpdate.java:109)
-        	at jadx.core.dex.visitors.typeinference.TypeUpdate.apply(TypeUpdate.java:59)
-        	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.tryPossibleTypes(FixTypesVisitor.java:186)
-        	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.deduceType(FixTypesVisitor.java:245)
-        	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.tryDeduceTypes(FixTypesVisitor.java:224)
-        	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.visit(FixTypesVisitor.java:94)
-        Caused by: java.lang.NullPointerException: Cannot invoke "jadx.core.dex.instructions.args.InsnArg.getType()" because "arg" is null
-        	at jadx.core.dex.visitors.typeinference.TypeUpdate.verifyType(TypeUpdate.java:210)
-        	at jadx.core.dex.visitors.typeinference.TypeUpdate.queueTypeUpdate(TypeUpdate.java:171)
-        	at jadx.core.dex.visitors.typeinference.TypeUpdate.sameFirstArgListener(TypeUpdate.java:454)
-        	at jadx.core.dex.visitors.typeinference.TypeUpdate.requestUpdate(TypeUpdate.java:310)
-        	at jadx.core.dex.visitors.typeinference.TypeUpdate.runUpdate(TypeUpdate.java:124)
-        	at jadx.core.dex.visitors.typeinference.TypeUpdate.apply(TypeUpdate.java:91)
-        	... 5 more
-        */
     @Override // com.shilapi.xcertplay.airplay.AirPlayMediaHandler
     public java.util.Map<java.lang.String, java.lang.Object> onBufferedAudio(com.shilapi.xcertplay.airplay.AirPlaySession r38, java.util.Map<java.lang.String, ? extends java.lang.Object> r39) {
         /*
@@ -1295,7 +1146,6 @@ public final class CarPlayMediaEngine implements com.shilapi.xcertplay.airplay.A
         throw new UnsupportedOperationException("Method not decompiled: com.shilapi.xcertplay.airplay.CarPlayMediaEngine.onBufferedAudio(com.shilapi.xcertplay.airplay.AirPlaySession, java.util.Map):java.util.Map");
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit onBufferedAudio$lambda$34(java.lang.ref.WeakReference weakReference, java.lang.String str) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, com.shilapi.xcertplay.AppLocale.ITALIAN);
         com.shilapi.xcertplay.airplay.AirPlaySession airPlaySession = (com.shilapi.xcertplay.airplay.AirPlaySession) weakReference.get();
@@ -1305,10 +1155,6 @@ public final class CarPlayMediaEngine implements com.shilapi.xcertplay.airplay.A
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX WARN: Can't fix incorrect switch cases order, some code will duplicate */
-    /* JADX WARN: Code duplicated, block: B:75:0x0129  */
-    /* JADX WARN: Code duplicated, block: B:81:0x0143  */
-    /* JADX WARN: Failed to restore switch over string. Please report as a decompilation issue */
     @Override // com.shilapi.xcertplay.airplay.AirPlayMediaHandler
     public java.util.Map<java.lang.String, java.lang.Object> onBufferedAudioControl(com.shilapi.xcertplay.airplay.AirPlaySession session, java.lang.String method, java.util.Map<java.lang.String, ? extends java.lang.Object> body) throws java.io.IOException {
         com.shilapi.xcertplay.airplay.BufferedAudioStream stream;
@@ -1550,7 +1396,6 @@ public final class CarPlayMediaEngine implements com.shilapi.xcertplay.airplay.A
         return airPlayCrypto.fpOpHkdfSha512(bArr, bytes, bytes2, 32);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit videoDataStream$lambda$42(com.shilapi.xcertplay.airplay.AirPlaySession airPlaySession, java.lang.String str) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, com.shilapi.xcertplay.AppLocale.ITALIAN);
         airPlaySession.logDebug$shared(str);
@@ -1846,7 +1691,6 @@ public final class CarPlayMediaEngine implements com.shilapi.xcertplay.airplay.A
         return bufferedStreamRemove;
     }
 
-    /* JADX WARN: Code duplicated, block: B:12:0x0020  */
     private final void fpOpRetireBuffered(com.shilapi.xcertplay.airplay.AirPlaySession airPlaySession) {
         com.shilapi.xcertplay.airplay.CarPlayMediaEngine.BufferedStream candidate;
         com.shilapi.xcertplay.airplay.CarPlayMediaEngine.BufferedStream bufferedStreamFpUnmountBufferedLocked;
@@ -2015,7 +1859,6 @@ public final class CarPlayMediaEngine implements com.shilapi.xcertplay.airplay.A
         return airPlayCrypto.fpOpHkdfSha512(sharedSecret, bytes, bytes2, 32);
     }
 
-    /* JADX INFO: compiled from: CarPlayMediaEngine.kt */
     @kotlin.Metadata(d1 = {"\u0000.\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010$\n\u0002\b\u0002\n\u0002\u0010\t\n\u0000\n\u0002\u0010\b\n\u0002\b\u000b\b\u0080\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J$\u0010\u0004\u001a\u00020\u00052\u0006\u0010\u0006\u001a\u00020\u00072\u0014\u0010\b\u001a\u0010\u0012\u0004\u0012\u00020\u0007\u0012\u0006\u0012\u0004\u0018\u00010\u00010\tR\u000e\u0010\n\u001a\u00020\u0007X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u000b\u001a\u00020\fX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\r\u001a\u00020\u000eX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u000f\u001a\u00020\u000eX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0010\u001a\u00020\u000eX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0011\u001a\u00020\u000eX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0012\u001a\u00020\u0007X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0013\u001a\u00020\u0007X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0014\u001a\u00020\u0007X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0015\u001a\u00020\fX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0016\u001a\u00020\fX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0017\u001a\u00020\fX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0018\u001a\u00020\fX\u0082T¢\u0006\u0002\n\u0000¨\u0006\u0019"}, d2 = {"Lcom/shilapi/xcertplay/airplay/CarPlayMediaEngine$Companion;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "wantsMicrophone", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "audioType", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "stream", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "TAG", "MICROPHONE_SCHEDULER_IDLE_SECONDS", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "STREAM_TYPE_MAIN_SCREEN", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "STREAM_TYPE_ALT_SCREEN", "STREAM_TYPE_MAIN_AUDIO", "STREAM_TYPE_DATA", "DATASTREAM_OUTPUT_KEY", "DATASTREAM_INPUT_KEY", "IAP_DATASTREAM_UUID", "VIDEO_SETTINGS_STREAM_ID", "FIRST_REMOTE_CONTROL_STREAM_ID", "OPUS_24K", "OPUS_48K", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final class Companion {
         public /* synthetic */ Companion(kotlin.jvm.internal.DefaultConstructorMarker defaultConstructorMarker) {
@@ -2025,86 +1868,6 @@ public final class CarPlayMediaEngine implements com.shilapi.xcertplay.airplay.A
         private Companion() {
         }
 
-        /* JADX WARN: Can't fix incorrect switch cases order, some code will duplicate */
-        /* JADX WARN: Code duplicated, block: B:38:0x0073 A[RETURN] */
-        /* JADX WARN: Code duplicated, block: B:39:0x0074 A[RETURN] */
-        /* JADX WARN: Code restructure failed: missing block: B:11:0x0026, code lost:
-        
-            r4 = r5.get("input");
-         */
-        /* JADX WARN: Code restructure failed: missing block: B:12:0x002e, code lost:
-        
-            if ((r4 instanceof java.lang.Boolean) == false) goto L15;
-         */
-        /* JADX WARN: Code restructure failed: missing block: B:14:0x0036, code lost:
-        
-            return ((java.lang.Boolean) r4).booleanValue();
-         */
-        /* JADX WARN: Code restructure failed: missing block: B:16:0x0039, code lost:
-        
-            if ((r4 instanceof java.lang.Number) == false) goto L21;
-         */
-        /* JADX WARN: Code restructure failed: missing block: B:18:0x0041, code lost:
-        
-            if (((java.lang.Number) r4).intValue() == 0) goto L20;
-         */
-        /* JADX WARN: Code restructure failed: missing block: B:19:0x0043, code lost:
-        
-            return true;
-         */
-        /* JADX WARN: Code restructure failed: missing block: B:20:0x0044, code lost:
-        
-            return false;
-         */
-        /* JADX WARN: Code restructure failed: missing block: B:21:0x0045, code lost:
-        
-            r4 = r5.get("dataPort");
-         */
-        /* JADX WARN: Code restructure failed: missing block: B:22:0x004d, code lost:
-        
-            if ((r4 instanceof java.lang.Number) == false) goto L24;
-         */
-        /* JADX WARN: Code restructure failed: missing block: B:23:0x004f, code lost:
-        
-            r4 = (java.lang.Number) r4;
-         */
-        /* JADX WARN: Code restructure failed: missing block: B:24:0x0052, code lost:
-        
-            r4 = null;
-         */
-        /* JADX WARN: Code restructure failed: missing block: B:25:0x0053, code lost:
-        
-            if (r4 == null) goto L31;
-         */
-        /* JADX WARN: Code restructure failed: missing block: B:26:0x0055, code lost:
-        
-            r4 = r4.intValue();
-         */
-        /* JADX WARN: Code restructure failed: missing block: B:27:0x0059, code lost:
-        
-            if (1 > r4) goto L31;
-         */
-        /* JADX WARN: Code restructure failed: missing block: B:29:0x005d, code lost:
-        
-            if (r4 >= 65536) goto L31;
-         */
-        /* JADX WARN: Code restructure failed: missing block: B:30:0x005f, code lost:
-        
-            return true;
-         */
-        /* JADX WARN: Code restructure failed: missing block: B:31:0x0060, code lost:
-        
-            return false;
-         */
-        /* JADX WARN: Code restructure failed: missing block: B:6:0x001a, code lost:
-        
-            if (r4.equals("compatibility") == false) goto L39;
-         */
-        /* JADX WARN: Code restructure failed: missing block: B:9:0x0023, code lost:
-        
-            if (r4.equals("default") == false) goto L39;
-         */
-        /* JADX WARN: Failed to restore switch over string. Please report as a decompilation issue */
         /*
             Code decompiled incorrectly, please refer to instructions dump.
             To view partially-correct add '--show-bad-code' argument

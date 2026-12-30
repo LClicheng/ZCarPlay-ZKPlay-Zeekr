@@ -42,7 +42,6 @@ import org.json.JSONArray;
 import org.json.JSONException;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: FoundationSlots.kt */
 @Metadata(d1 = {"\u0000n\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010$\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010 \n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0002\n\u0002\b\u0006\n\u0002\u0010\b\n\u0002\b\b\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\u000b\n\u0002\b\t\n\u0002\u0018\u0002\n\u0002\b\b\n\u0002\u0018\u0002\n\u0002\b\t\b\u0000\u0018\u0000 D2\u00020\u0001:\u0005@ABCDB\u000f\u0012\u0006\u0010\u0002\u001a\u00020\u0003¢\u0006\u0004\b\u0004\u0010\u0005J\f\u0010\u000e\u001a\b\u0012\u0004\u0012\u00020\u00100\u000fJ\u0006\u0010\u0011\u001a\u00020\u0012J\u000e\u0010\u0013\u001a\u00020\u00142\u0006\u0010\u0015\u001a\u00020\u0012J\u001e\u0010\u0016\u001a\u00020\u00142\u0006\u0010\u0017\u001a\u00020\r2\u0006\u0010\u0018\u001a\u00020\r2\u0006\u0010\u0019\u001a\u00020\rJ\u0015\u0010\u001a\u001a\u0004\u0018\u00010\u001b2\u0006\u0010\u001c\u001a\u00020\r¢\u0006\u0002\u0010\u001dJ\u0016\u0010\u001e\u001a\u00020\u00142\u0006\u0010\u001c\u001a\u00020\r2\u0006\u0010\u001f\u001a\u00020\u001bJ\u0014\u0010 \u001a\u00020\r2\f\u0010!\u001a\b\u0012\u0004\u0012\u00020\u00100\u000fJ\f\u0010\"\u001a\b\u0012\u0004\u0012\u00020\u00100\u000fJ8\u0010#\u001a\u00020$2\f\u0010%\u001a\b\u0012\u0004\u0012\u00020&0\u000f2\u0006\u0010'\u001a\u00020\r2\u0006\u0010(\u001a\u00020)2\b\b\u0002\u0010*\u001a\u00020)2\b\b\u0002\u0010+\u001a\u00020\rJ\u0014\u0010,\u001a\u00020\u00142\f\u0010!\u001a\b\u0012\u0004\u0012\u00020\u00100\u000fJ\u0014\u0010-\u001a\u00020)2\f\u0010!\u001a\b\u0012\u0004\u0012\u00020\u00100\u000fJ\u0014\u0010.\u001a\u00020\u00142\f\u0010!\u001a\b\u0012\u0004\u0012\u00020\u00100\u000fJ\u000e\u0010/\u001a\u00020)2\u0006\u00100\u001a\u00020)J\u0006\u00101\u001a\u00020)J\f\u00102\u001a\b\u0012\u0004\u0012\u0002030\u000fJ\"\u00104\u001a\b\u0012\u0004\u0012\u00020\u00100\u000f2\u0012\u00105\u001a\u000e\u0012\u0004\u0012\u00020\r\u0012\u0004\u0012\u00020\r0\fH\u0002J\"\u00106\u001a\b\u0012\u0004\u0012\u00020\u00100\u000f2\u0012\u00105\u001a\u000e\u0012\u0004\u0012\u00020\r\u0012\u0004\u0012\u00020\r0\fH\u0002J\u0018\u00107\u001a\u00020\u00032\u0006\u00108\u001a\u00020\r2\u0006\u00109\u001a\u00020\rH\u0002J\u0010\u0010:\u001a\u00020\u00142\u0006\u0010;\u001a\u00020<H\u0002J\u0010\u0010=\u001a\u00020<2\u0006\u0010;\u001a\u00020<H\u0002J\b\u0010>\u001a\u00020<H\u0002J\u0010\u0010?\u001a\u00020\u00142\u0006\u0010;\u001a\u00020<H\u0002R\u000e\u0010\u0006\u001a\u00020\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0007\u001a\u00020\bX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\t\u001a\u00020\nX\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010\u000b\u001a\u000e\u0012\u0004\u0012\u00020\r\u0012\u0004\u0012\u00020\r0\fX\u0082\u000e¢\u0006\u0002\n\u0000¨\u0006E"}, d2 = {"Lcom/zcplay/shell/runtime/FoundationSlots;", "", "rootDir", "Ljava/io/File;", "<init>", "(Ljava/io/File;)V", "root", "staging", "Lcom/zcplay/shell/runtime/AtomicSlotStore;", "pointer", "Landroid/util/AtomicFile;", "attemptedSelection", "", "", "selected", "", "Lcom/zcplay/shell/runtime/FoundationSlots$Slot;", "remoteReceipts", "Lorg/json/JSONArray;", "acknowledgeReceipts", "", "delivered", "recordRemoteFailure", "attempt", NotificationCompat.CATEGORY_STATUS, "detail", "verifiedSeedVersion", "", "identity", "(Ljava/lang/String;)Ljava/lang/Integer;", "rememberVerifiedSeed", "coreVersionCode", "releaseSha256", "loaded", "selectForBoot", "install", "Lcom/zcplay/shell/api/ModuleInstallResult;", "packages", "Lcom/zcplay/shell/runtime/ZkModPackageParser$VerifiedPackage;", "source", "bundle", "", "seed", "bundleSha256", "markHealthy", "recordCrash", "rejectFailedBoot", "rollback", "allowLegacy", "reset", "statuses", "Lcom/zcplay/shell/api/ModuleSlotStatus;", "resolve", "selection", "resolveSlots", "slotDirectory", TtmlNode.ATTR_ID, "key", "prune", "state", "Lcom/zcplay/shell/runtime/FoundationSlots$State;", "failureState", "read", "write", "Slot", "VerifiedSeed", "Receipt", "State", "Companion", "shell-runtime"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class FoundationSlots {
     public static final String CORE = "zcplay-core";
@@ -51,7 +50,6 @@ public final class FoundationSlots {
     private final File root;
     private final AtomicSlotStore staging;
 
-    /* JADX INFO: renamed from: Companion, reason: from kotlin metadata */
     public static final Companion INSTANCE = new Companion(null);
     private static final LinkedHashMap<String, ModuleCategory> MODULES = MapsKt.linkedMapOf(TuplesKt.to("zcplay-core", ModuleCategory.CORE), TuplesKt.to("zcplay-audio", ModuleCategory.AUDIO), TuplesKt.to("zcplay-video", ModuleCategory.VIDEO), TuplesKt.to("zcplay-vehicle", ModuleCategory.VEHICLE));
     private static final Regex SLOT_KEY = new Regex("[1-9][0-9]*_(?:[0-9a-f]{8}|[0-9a-f]{64})");
@@ -59,7 +57,6 @@ public final class FoundationSlots {
     private static final Regex ATTEMPT = new Regex("[0-9a-f]{32}");
     private static final Set<String> FAILURE_STAGES = SetsKt.setOf((Object[]) new String[]{"download_failed", "failed", "rejected"});
 
-    /* JADX INFO: compiled from: FoundationSlots.kt */
     @Metadata(d1 = {"\u0000,\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\b\n\u0002\b\u0013\n\u0002\u0010\u000b\n\u0002\b\u0004\b\u0086\b\u0018\u00002\u00020\u0001B/\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\u0006\u0010\u0006\u001a\u00020\u0007\u0012\u0006\u0010\b\u001a\u00020\t\u0012\u0006\u0010\n\u001a\u00020\u0003¢\u0006\u0004\b\u000b\u0010\fJ\t\u0010\u0016\u001a\u00020\u0003HÆ\u0003J\t\u0010\u0017\u001a\u00020\u0005HÆ\u0003J\t\u0010\u0018\u001a\u00020\u0007HÆ\u0003J\t\u0010\u0019\u001a\u00020\tHÆ\u0003J\t\u0010\u001a\u001a\u00020\u0003HÆ\u0003J;\u0010\u001b\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u00052\b\b\u0002\u0010\u0006\u001a\u00020\u00072\b\b\u0002\u0010\b\u001a\u00020\t2\b\b\u0002\u0010\n\u001a\u00020\u0003HÆ\u0001J\u0013\u0010\u001c\u001a\u00020\u001d2\b\u0010\u001e\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010\u001f\u001a\u00020\tHÖ\u0001J\t\u0010 \u001a\u00020\u0003HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\r\u0010\u000eR\u0011\u0010\u0004\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\u000f\u0010\u0010R\u0011\u0010\u0006\u001a\u00020\u0007¢\u0006\b\n\u0000\u001a\u0004\b\u0011\u0010\u0012R\u0011\u0010\b\u001a\u00020\t¢\u0006\b\n\u0000\u001a\u0004\b\u0013\u0010\u0014R\u0011\u0010\n\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0015\u0010\u000e¨\u0006!"}, d2 = {"Lcom/zcplay/shell/runtime/FoundationSlots$Slot;", "", "key", "", "directory", "Ljava/io/File;", "descriptor", "Lcom/zcplay/shell/api/ModuleDescriptor;", "abi", "", "archiveSha256", "<init>", "(Ljava/lang/String;Ljava/io/File;Lcom/zcplay/shell/api/ModuleDescriptor;ILjava/lang/String;)V", "getKey", "()Ljava/lang/String;", "getDirectory", "()Ljava/io/File;", "getDescriptor", "()Lcom/zcplay/shell/api/ModuleDescriptor;", "getAbi", "()I", "getArchiveSha256", "component1", "component2", "component3", "component4", "component5", "copy", "equals", "", "other", "hashCode", "toString", "shell-runtime"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final /* data */ class Slot {
         private final int abi;
@@ -89,27 +86,22 @@ public final class FoundationSlots {
             return slot.copy(str, file, moduleDescriptor2, i, str3);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final String getKey() {
             return this.key;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final File getDirectory() {
             return this.directory;
         }
 
-        /* JADX INFO: renamed from: component3, reason: from getter */
         public final ModuleDescriptor getDescriptor() {
             return this.descriptor;
         }
 
-        /* JADX INFO: renamed from: component4, reason: from getter */
         public final int getAbi() {
             return this.abi;
         }
 
-        /* JADX INFO: renamed from: component5, reason: from getter */
         public final String getArchiveSha256() {
             return this.archiveSha256;
         }
@@ -184,7 +176,6 @@ public final class FoundationSlots {
         this.attemptedSelection = MapsKt.emptyMap();
     }
 
-    /* JADX INFO: compiled from: FoundationSlots.kt */
     @Metadata(d1 = {"\u0000 \n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\b\n\u0002\b\n\n\u0002\u0010\u000b\n\u0002\b\u0004\b\u0082\b\u0018\u00002\u00020\u0001B\u0017\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005¢\u0006\u0004\b\u0006\u0010\u0007J\t\u0010\f\u001a\u00020\u0003HÆ\u0003J\t\u0010\r\u001a\u00020\u0005HÆ\u0003J\u001d\u0010\u000e\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u0005HÆ\u0001J\u0013\u0010\u000f\u001a\u00020\u00102\b\u0010\u0011\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010\u0012\u001a\u00020\u0005HÖ\u0001J\t\u0010\u0013\u001a\u00020\u0003HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\b\u0010\tR\u0011\u0010\u0004\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\n\u0010\u000b¨\u0006\u0014"}, d2 = {"Lcom/zcplay/shell/runtime/FoundationSlots$VerifiedSeed;", "", "identity", "", "coreVersionCode", "", "<init>", "(Ljava/lang/String;I)V", "getIdentity", "()Ljava/lang/String;", "getCoreVersionCode", "()I", "component1", "component2", "copy", "equals", "", "other", "hashCode", "toString", "shell-runtime"}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static final /* data */ class VerifiedSeed {
         private final int coreVersionCode;
@@ -200,12 +191,10 @@ public final class FoundationSlots {
             return verifiedSeed.copy(str, i);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final String getIdentity() {
             return this.identity;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final int getCoreVersionCode() {
             return this.coreVersionCode;
         }
@@ -249,7 +238,6 @@ public final class FoundationSlots {
         }
     }
 
-    /* JADX INFO: compiled from: FoundationSlots.kt */
     @Metadata(d1 = {"\u0000*\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\u000e\n\u0002\b\t\n\u0002\u0018\u0002\n\u0002\b\u0006\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0010\b\n\u0002\b\u0002\b\u0082\b\u0018\u00002\u00020\u0001B!\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0003\u0012\b\b\u0002\u0010\u0005\u001a\u00020\u0003¢\u0006\u0004\b\u0006\u0010\u0007J\u000e\u0010\f\u001a\n \u000e*\u0004\u0018\u00010\r0\rJ\t\u0010\u000f\u001a\u00020\u0003HÆ\u0003J\t\u0010\u0010\u001a\u00020\u0003HÆ\u0003J\t\u0010\u0011\u001a\u00020\u0003HÆ\u0003J'\u0010\u0012\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u00032\b\b\u0002\u0010\u0005\u001a\u00020\u0003HÆ\u0001J\u0013\u0010\u0013\u001a\u00020\u00142\b\u0010\u0015\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010\u0016\u001a\u00020\u0017HÖ\u0001J\t\u0010\u0018\u001a\u00020\u0003HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\b\u0010\tR\u0011\u0010\u0004\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\n\u0010\tR\u0011\u0010\u0005\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u000b\u0010\t¨\u0006\u0019"}, d2 = {"Lcom/zcplay/shell/runtime/FoundationSlots$Receipt;", "", "attempt", "", NotificationCompat.CATEGORY_STATUS, "detail", "<init>", "(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V", "getAttempt", "()Ljava/lang/String;", "getStatus", "getDetail", "json", "Lorg/json/JSONObject;", "kotlin.jvm.PlatformType", "component1", "component2", "component3", "copy", "equals", "", "other", "hashCode", "", "toString", "shell-runtime"}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static final /* data */ class Receipt {
         private final String attempt;
@@ -269,17 +257,14 @@ public final class FoundationSlots {
             return receipt.copy(str, str2, str3);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final String getAttempt() {
             return this.attempt;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final String getStatus() {
             return this.status;
         }
 
-        /* JADX INFO: renamed from: component3, reason: from getter */
         public final String getDetail() {
             return this.detail;
         }
@@ -340,7 +325,6 @@ public final class FoundationSlots {
         }
     }
 
-    /* JADX INFO: compiled from: FoundationSlots.kt */
     @Metadata(d1 = {"\u0000>\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010$\n\u0002\u0010\u000e\n\u0002\b\u0004\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\"\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010 \n\u0002\u0018\u0002\n\u0002\b'\b\u0082\b\u0018\u00002\u00020\u0001B¥\u0001\u0012\u0014\b\u0002\u0010\u0002\u001a\u000e\u0012\u0004\u0012\u00020\u0004\u0012\u0004\u0012\u00020\u00040\u0003\u0012\u0014\b\u0002\u0010\u0005\u001a\u000e\u0012\u0004\u0012\u00020\u0004\u0012\u0004\u0012\u00020\u00040\u0003\u0012\b\b\u0002\u0010\u0006\u001a\u00020\u0004\u0012\b\b\u0002\u0010\u0007\u001a\u00020\u0004\u0012\b\b\u0002\u0010\b\u001a\u00020\t\u0012\b\b\u0002\u0010\n\u001a\u00020\u000b\u0012\u000e\b\u0002\u0010\f\u001a\b\u0012\u0004\u0012\u00020\u00040\r\u0012\b\b\u0002\u0010\u000e\u001a\u00020\u0004\u0012\n\b\u0002\u0010\u000f\u001a\u0004\u0018\u00010\u0010\u0012\b\b\u0002\u0010\u0011\u001a\u00020\u0004\u0012\b\b\u0002\u0010\u0012\u001a\u00020\u0004\u0012\u000e\b\u0002\u0010\u0013\u001a\b\u0012\u0004\u0012\u00020\u00150\u0014¢\u0006\u0004\b\u0016\u0010\u0017J\u0015\u0010+\u001a\u000e\u0012\u0004\u0012\u00020\u0004\u0012\u0004\u0012\u00020\u00040\u0003HÆ\u0003J\u0015\u0010,\u001a\u000e\u0012\u0004\u0012\u00020\u0004\u0012\u0004\u0012\u00020\u00040\u0003HÆ\u0003J\t\u0010-\u001a\u00020\u0004HÆ\u0003J\t\u0010.\u001a\u00020\u0004HÆ\u0003J\t\u0010/\u001a\u00020\tHÆ\u0003J\t\u00100\u001a\u00020\u000bHÆ\u0003J\u000f\u00101\u001a\b\u0012\u0004\u0012\u00020\u00040\rHÆ\u0003J\t\u00102\u001a\u00020\u0004HÆ\u0003J\u000b\u00103\u001a\u0004\u0018\u00010\u0010HÆ\u0003J\t\u00104\u001a\u00020\u0004HÆ\u0003J\t\u00105\u001a\u00020\u0004HÆ\u0003J\u000f\u00106\u001a\b\u0012\u0004\u0012\u00020\u00150\u0014HÆ\u0003J§\u0001\u00107\u001a\u00020\u00002\u0014\b\u0002\u0010\u0002\u001a\u000e\u0012\u0004\u0012\u00020\u0004\u0012\u0004\u0012\u00020\u00040\u00032\u0014\b\u0002\u0010\u0005\u001a\u000e\u0012\u0004\u0012\u00020\u0004\u0012\u0004\u0012\u00020\u00040\u00032\b\b\u0002\u0010\u0006\u001a\u00020\u00042\b\b\u0002\u0010\u0007\u001a\u00020\u00042\b\b\u0002\u0010\b\u001a\u00020\t2\b\b\u0002\u0010\n\u001a\u00020\u000b2\u000e\b\u0002\u0010\f\u001a\b\u0012\u0004\u0012\u00020\u00040\r2\b\b\u0002\u0010\u000e\u001a\u00020\u00042\n\b\u0002\u0010\u000f\u001a\u0004\u0018\u00010\u00102\b\b\u0002\u0010\u0011\u001a\u00020\u00042\b\b\u0002\u0010\u0012\u001a\u00020\u00042\u000e\b\u0002\u0010\u0013\u001a\b\u0012\u0004\u0012\u00020\u00150\u0014HÆ\u0001J\u0013\u00108\u001a\u00020\t2\b\u00109\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010:\u001a\u00020\u000bHÖ\u0001J\t\u0010;\u001a\u00020\u0004HÖ\u0001R\u001d\u0010\u0002\u001a\u000e\u0012\u0004\u0012\u00020\u0004\u0012\u0004\u0012\u00020\u00040\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0018\u0010\u0019R\u001d\u0010\u0005\u001a\u000e\u0012\u0004\u0012\u00020\u0004\u0012\u0004\u0012\u00020\u00040\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u001a\u0010\u0019R\u0011\u0010\u0006\u001a\u00020\u0004¢\u0006\b\n\u0000\u001a\u0004\b\u001b\u0010\u001cR\u0011\u0010\u0007\u001a\u00020\u0004¢\u0006\b\n\u0000\u001a\u0004\b\u001d\u0010\u001cR\u0011\u0010\b\u001a\u00020\t¢\u0006\b\n\u0000\u001a\u0004\b\u001e\u0010\u001fR\u0011\u0010\n\u001a\u00020\u000b¢\u0006\b\n\u0000\u001a\u0004\b \u0010!R\u0017\u0010\f\u001a\b\u0012\u0004\u0012\u00020\u00040\r¢\u0006\b\n\u0000\u001a\u0004\b\"\u0010#R\u0011\u0010\u000e\u001a\u00020\u0004¢\u0006\b\n\u0000\u001a\u0004\b$\u0010\u001cR\u0013\u0010\u000f\u001a\u0004\u0018\u00010\u0010¢\u0006\b\n\u0000\u001a\u0004\b%\u0010&R\u0011\u0010\u0011\u001a\u00020\u0004¢\u0006\b\n\u0000\u001a\u0004\b'\u0010\u001cR\u0011\u0010\u0012\u001a\u00020\u0004¢\u0006\b\n\u0000\u001a\u0004\b(\u0010\u001cR\u0017\u0010\u0013\u001a\b\u0012\u0004\u0012\u00020\u00150\u0014¢\u0006\b\n\u0000\u001a\u0004\b)\u0010*¨\u0006<"}, d2 = {"Lcom/zcplay/shell/runtime/FoundationSlots$State;", "", "active", "", "", "previous", "activeReleaseSha256", "previousReleaseSha256", "confirmed", "", "crashes", "", "rejected", "", "source", "verifiedSeed", "Lcom/zcplay/shell/runtime/FoundationSlots$VerifiedSeed;", "pendingAttempt", "activeAttempt", "receipts", "", "Lcom/zcplay/shell/runtime/FoundationSlots$Receipt;", "<init>", "(Ljava/util/Map;Ljava/util/Map;Ljava/lang/String;Ljava/lang/String;ZILjava/util/Set;Ljava/lang/String;Lcom/zcplay/shell/runtime/FoundationSlots$VerifiedSeed;Ljava/lang/String;Ljava/lang/String;Ljava/util/List;)V", "getActive", "()Ljava/util/Map;", "getPrevious", "getActiveReleaseSha256", "()Ljava/lang/String;", "getPreviousReleaseSha256", "getConfirmed", "()Z", "getCrashes", "()I", "getRejected", "()Ljava/util/Set;", "getSource", "getVerifiedSeed", "()Lcom/zcplay/shell/runtime/FoundationSlots$VerifiedSeed;", "getPendingAttempt", "getActiveAttempt", "getReceipts", "()Ljava/util/List;", "component1", "component2", "component3", "component4", "component5", "component6", "component7", "component8", "component9", "component10", "component11", "component12", "copy", "equals", "other", "hashCode", "toString", "shell-runtime"}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static final /* data */ class State {
         private final Map<String, String> active;
@@ -360,7 +344,6 @@ public final class FoundationSlots {
             this(null, null, null, null, false, 0, null, null, null, null, null, null, 4095, null);
         }
 
-        /* JADX WARN: Multi-variable type inference failed */
         public static /* synthetic */ State copy$default(State state, Map map, Map map2, String str, String str2, boolean z, int i, Set set, String str3, VerifiedSeed verifiedSeed, String str4, String str5, List list, int i2, Object obj) {
             if ((i2 & 1) != 0) {
                 map = state.active;
@@ -413,12 +396,10 @@ public final class FoundationSlots {
             return this.active;
         }
 
-        /* JADX INFO: renamed from: component10, reason: from getter */
         public final String getPendingAttempt() {
             return this.pendingAttempt;
         }
 
-        /* JADX INFO: renamed from: component11, reason: from getter */
         public final String getActiveAttempt() {
             return this.activeAttempt;
         }
@@ -431,22 +412,18 @@ public final class FoundationSlots {
             return this.previous;
         }
 
-        /* JADX INFO: renamed from: component3, reason: from getter */
         public final String getActiveReleaseSha256() {
             return this.activeReleaseSha256;
         }
 
-        /* JADX INFO: renamed from: component4, reason: from getter */
         public final String getPreviousReleaseSha256() {
             return this.previousReleaseSha256;
         }
 
-        /* JADX INFO: renamed from: component5, reason: from getter */
         public final boolean getConfirmed() {
             return this.confirmed;
         }
 
-        /* JADX INFO: renamed from: component6, reason: from getter */
         public final int getCrashes() {
             return this.crashes;
         }
@@ -455,12 +432,10 @@ public final class FoundationSlots {
             return this.rejected;
         }
 
-        /* JADX INFO: renamed from: component8, reason: from getter */
         public final String getSource() {
             return this.source;
         }
 
-        /* JADX INFO: renamed from: component9, reason: from getter */
         public final VerifiedSeed getVerifiedSeed() {
             return this.verifiedSeed;
         }
@@ -1192,7 +1167,6 @@ public final class FoundationSlots {
         }
     }
 
-    /* JADX INFO: compiled from: FoundationSlots.kt */
     @Metadata(d1 = {"\u0000j\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\"\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0006\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u0012\n\u0002\b\u0002\n\u0002\u0010$\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0010 \n\u0002\u0018\u0002\n\u0002\b\u0003\b\u0086\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0014\u0010\u0012\u001a\u0004\u0018\u00010\u00132\b\u0010\u0014\u001a\u0004\u0018\u00010\u0015H\u0002J&\u0010\u0016\u001a\u00020\u0017*\u00020\u00172\u0006\u0010\u0018\u001a\u00020\u00052\u0006\u0010\u0019\u001a\u00020\u00052\b\b\u0002\u0010\u001a\u001a\u00020\u0005H\u0002J\u0014\u0010\u001b\u001a\u00020\u0017*\u00020\u00172\u0006\u0010\u001c\u001a\u00020\u0005H\u0002J\u000e\u0010\u001d\u001a\u00020\u001e2\u0006\u0010\u001f\u001a\u00020 J0\u0010!\u001a\u0004\u0018\u00010\u00052\u0012\u0010\"\u001a\u000e\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020$0#2\u0012\u0010%\u001a\u000e\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u001e0#J\u001e\u0010&\u001a\u000e\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u00050#2\b\u0010\u0014\u001a\u0004\u0018\u00010\u0015H\u0002J\"\u0010'\u001a\u000e\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u00050#2\f\u0010(\u001a\b\u0012\u0004\u0012\u00020*0)H\u0002J\u001c\u0010+\u001a\u00020\u00052\u0012\u0010'\u001a\u000e\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u00050#H\u0002J\u0018\u0010,\u001a\b\u0012\u0004\u0012\u00020\u00050\u0011*\b\u0012\u0004\u0012\u00020\u00050\u0011H\u0002R\u000e\u0010\u0004\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R-\u0010\u0006\u001a\u001e\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\b0\u0007j\u000e\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\b`\t¢\u0006\b\n\u0000\u001a\u0004\b\n\u0010\u000bR\u000e\u0010\f\u001a\u00020\rX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u000e\u001a\u00020\rX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u000f\u001a\u00020\rX\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\u0010\u001a\b\u0012\u0004\u0012\u00020\u00050\u0011X\u0082\u0004¢\u0006\u0002\n\u0000¨\u0006-"}, d2 = {"Lcom/zcplay/shell/runtime/FoundationSlots$Companion;", "", "<init>", "()V", "CORE", "", "MODULES", "Ljava/util/LinkedHashMap;", "Lcom/zcplay/shell/api/ModuleCategory;", "Lkotlin/collections/LinkedHashMap;", "getMODULES", "()Ljava/util/LinkedHashMap;", "SLOT_KEY", "Lkotlin/text/Regex;", "RELEASE_SHA", "ATTEMPT", "FAILURE_STAGES", "", "readReceipt", "Lcom/zcplay/shell/runtime/FoundationSlots$Receipt;", "json", "Lorg/json/JSONObject;", "withReceipt", "Lcom/zcplay/shell/runtime/FoundationSlots$State;", "attempt", NotificationCompat.CATEGORY_STATUS, "detail", "supersede", "nextAttempt", "readAbi", "", "manifest", "", "compatibilityProblem", "descriptors", "", "Lcom/zcplay/shell/api/ModuleDescriptor;", "abis", "readSelection", "keys", "slots", "", "Lcom/zcplay/shell/runtime/FoundationSlots$Slot;", "fingerprint", "takeLastBounded", "shell-runtime"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final class Companion {
         public /* synthetic */ Companion(DefaultConstructorMarker defaultConstructorMarker) {
@@ -1206,7 +1180,6 @@ public final class FoundationSlots {
             return FoundationSlots.MODULES;
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public final Receipt fpScanReceipt(JSONObject jSONObject) {
             if (jSONObject == null) {
                 return null;
@@ -1234,7 +1207,6 @@ public final class FoundationSlots {
             return companion.fpOpWithReceipt(state, str, str2, str3);
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public final State fpOpWithReceipt(State state, String str, String str2, String str3) {
             if (str.length() == 0) {
                 return state;
@@ -1249,7 +1221,6 @@ public final class FoundationSlots {
             return State.copy$default(state, null, null, null, null, false, 0, null, null, null, null, null, CollectionsKt.takeLast(CollectionsKt.plus((Collection<? extends Receipt>) arrayList, new Receipt(str, str2, str3)), 32), 2047, null);
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public final State fpOpSupersede(State state, String str) {
             return Intrinsics.areEqual(state.getPendingAttempt(), str) ? state : withReceipt$default(this, state, state.getPendingAttempt(), "superseded", null, 4, null);
         }
@@ -1308,7 +1279,6 @@ public final class FoundationSlots {
             return null;
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public final Map<String, String> fpScanSelection(JSONObject jSONObject) {
             if (jSONObject == null) {
                 return MapsKt.emptyMap();
@@ -1331,7 +1301,6 @@ public final class FoundationSlots {
             return MapsKt.toMap(arrayList);
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public final Map<String, String> keys(List<Slot> slots) {
             List<Slot> list = slots;
             LinkedHashMap linkedHashMap = new LinkedHashMap(RangesKt.coerceAtLeast(MapsKt.mapCapacity(CollectionsKt.collectionSizeOrDefault(list, 10)), 16));
@@ -1342,7 +1311,6 @@ public final class FoundationSlots {
             return linkedHashMap;
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public final String fingerprint(final Map<String, String> keys) {
             Set<String> setKeySet = getMODULES().keySet();
             Intrinsics.checkNotNullExpressionValue(setKeySet, "<get-keys>(...)");
@@ -1363,7 +1331,6 @@ public final class FoundationSlots {
             return str;
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public final Set<String> fpTakeFinalBounded(Set<String> set) {
             return CollectionsKt.toSet(CollectionsKt.takeLast(CollectionsKt.toList(set), 32));
         }

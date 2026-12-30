@@ -1,10 +1,8 @@
 package com.shilapi.xcertplay.transport;
 
-/* JADX INFO: compiled from: LinuxI2cTransport.kt */
 @kotlin.Metadata(d1 = {"\u00008\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\b\n\u0002\b\u0003\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\u0012\n\u0002\b\u0004\n\u0002\u0010\u0002\n\u0002\b\u0003\u0018\u0000 \u00152\u00020\u00012\u00020\u0002:\u0001\u0015B\u0019\b\u0002\u0012\u0006\u0010\u0003\u001a\u00020\u0004\u0012\u0006\u0010\u0005\u001a\u00020\u0006¢\u0006\u0004\b\u0007\u0010\bJ \u0010\r\u001a\u00020\u000e2\u0006\u0010\u000f\u001a\u00020\u00062\u0006\u0010\u0010\u001a\u00020\u000e2\u0006\u0010\u0011\u001a\u00020\u0006H\u0016J\b\u0010\u0012\u001a\u00020\u0013H\u0016J\b\u0010\u0014\u001a\u00020\u0013H\u0002R\u000e\u0010\u0003\u001a\u00020\u0004X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0005\u001a\u00020\u0006X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\t\u001a\u00020\nX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u000b\u001a\u00020\fX\u0082\u000e¢\u0006\u0002\n\u0000¨\u0006\u0016"}, d2 = {"Lcom/shilapi/xcertplay/transport/LinuxI2cTransport;", "Lcom/shilapi/xcertplay/transport/I2cTransport;", "Ljava/io/Closeable;", "bridge", "Lcom/shilapi/xcertplay/transport/LinuxI2cBridge;", "handle", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Lcom/shilapi/xcertplay/transport/LinuxI2cBridge;I)V", "lock", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "closed", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "transaction", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "address7Bit", "writeData", "readLength", "close", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "checkOpen", "Companion", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class LinuxI2cTransport implements com.shilapi.xcertplay.transport.I2cTransport, java.io.Closeable {
 
-    /* JADX INFO: renamed from: Companion, reason: from kotlin metadata */
     public static final com.shilapi.xcertplay.transport.LinuxI2cTransport.Companion INSTANCE = new com.shilapi.xcertplay.transport.LinuxI2cTransport.Companion(null);
     private static final kotlin.text.Regex I2C_DEVICE_PATH = new kotlin.text.Regex("/dev/i2c-[0-9]+");
     private static final int MAX_MESSAGE_LENGTH = 65535;
@@ -64,7 +62,6 @@ public final class LinuxI2cTransport implements com.shilapi.xcertplay.transport.
         }
     }
 
-    /* JADX INFO: compiled from: LinuxI2cTransport.kt */
     @kotlin.Metadata(d1 = {"\u0000H\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\b\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\u0002\n\u0002\b\u0002\n\u0002\u0010\u0012\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\b\u0086\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u000e\u0010\b\u001a\u00020\t2\u0006\u0010\n\u001a\u00020\u000bJ\u001d\u0010\b\u001a\u00020\t2\u0006\u0010\n\u001a\u00020\u000b2\u0006\u0010\f\u001a\u00020\rH\u0000¢\u0006\u0002\b\u000eJ \u0010\u000f\u001a\u00020\u00102\u0006\u0010\u0011\u001a\u00020\u00052\u0006\u0010\u0012\u001a\u00020\u00132\u0006\u0010\u0014\u001a\u00020\u0005H\u0002J\u0010\u0010\u0015\u001a\u00020\u00162\u0006\u0010\u0017\u001a\u00020\u0018H\u0002R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0007X\u0082\u0004¢\u0006\u0002\n\u0000¨\u0006\u0019"}, d2 = {"Lcom/shilapi/xcertplay/transport/LinuxI2cTransport$Companion;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "MAX_MESSAGE_LENGTH", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "I2C_DEVICE_PATH", "Lkotlin/text/Regex;", "open", "Lcom/shilapi/xcertplay/transport/LinuxI2cTransport;", "devicePath", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "bridge", "Lcom/shilapi/xcertplay/transport/LinuxI2cBridge;", "open$shared", "validateTransaction", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "address7Bit", "writeData", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "readLength", "mapNativeError", "Lcom/shilapi/xcertplay/transport/I2cTransportException;", com.shilapi.xcertplay.MapEmbedService.KEY_ERROR, "Lcom/shilapi/xcertplay/transport/LinuxI2cNativeException;", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final class Companion {
         public /* synthetic */ Companion(kotlin.jvm.internal.DefaultConstructorMarker defaultConstructorMarker) {
@@ -92,7 +89,6 @@ public final class LinuxI2cTransport implements com.shilapi.xcertplay.transport.
             }
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public final void fpInspectTransaction(int i, byte[] bArr, int i2) throws com.shilapi.xcertplay.transport.I2cTransportException.InvalidRequest {
             if (i < 0 || i >= 128) {
                 java.lang.String string = java.lang.Integer.toString(i, kotlin.text.CharsKt.checkRadix(16));
@@ -107,7 +103,6 @@ public final class LinuxI2cTransport implements com.shilapi.xcertplay.transport.
             }
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public final com.shilapi.xcertplay.transport.I2cTransportException fpAtlasNativeFault(com.shilapi.xcertplay.transport.LinuxI2cNativeException linuxI2cNativeException) {
             int errnoCode = linuxI2cNativeException.getErrnoCode();
             if (errnoCode != 1) {

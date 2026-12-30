@@ -6,7 +6,6 @@ import kotlin.jvm.functions.Function1;
 import kotlin.jvm.internal.FunctionReferenceImpl;
 import kotlin.jvm.internal.Intrinsics;
 
-/* JADX INFO: compiled from: Instrument.kt */
 @Metadata(k = 3, mv = {SoundProfile.V8, SoundProfile.V8, SoundProfile.FLAT6}, xi = 48)
 final /* synthetic */ class Instrument$showPanel$1$dialog$1$onStop$1 extends FunctionReferenceImpl implements Function1<String, Unit> {
     Instrument$showPanel$1$dialog$1$onStop$1(Object obj) {

@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.network;
 
-/* JADX INFO: compiled from: WiredLwipAirPlayServer.kt */
 @kotlin.Metadata(d1 = {"\u0000®\u0001\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010#\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\u0012\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\u0002\n\u0000\n\u0002\u0010\u000b\n\u0002\b\u0006\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\n\n\u0002\u0010\u0003\n\u0002\b\u0005\u0018\u0000 M2\u00020\u0001:\u0003KLMB\u0013\b\u0000\u0012\b\b\u0002\u0010\u0002\u001a\u00020\u0003¢\u0006\u0004\b\u0004\u0010\u0005B\t\b\u0016¢\u0006\u0004\b\u0004\u0010\u0006JP\u0010\u001b\u001a\u00020\u001c2\u0006\u0010\u001d\u001a\u00020\u001e2\u0006\u0010\u001f\u001a\u00020\u00172\u0006\u0010 \u001a\u00020!2\u0006\u0010\"\u001a\u00020#2\u0006\u0010$\u001a\u00020%2\u0006\u0010&\u001a\u00020'2\b\u0010(\u001a\u0004\u0018\u00010)2\u0006\u0010*\u001a\u00020+2\u0006\u0010,\u001a\u00020-JW\u0010.\u001a\u00020\u001c2\u0006\u0010/\u001a\u0002002\u0006\u0010\u001f\u001a\u00020\u00172\u0006\u0010 \u001a\u00020!2\u0006\u0010\"\u001a\u00020#2\u0006\u0010$\u001a\u00020%2\u0006\u0010&\u001a\u00020'2\b\u0010(\u001a\u0004\u0018\u00010)2\u0006\u0010*\u001a\u00020+2\u0006\u0010,\u001a\u00020-H\u0000¢\u0006\u0002\b1J\u0006\u00102\u001a\u000203J\u0006\u00104\u001a\u000205J\r\u00106\u001a\u0004\u0018\u00010\u0015¢\u0006\u0002\u00107J\u0006\u00108\u001a\u000203J\b\u00109\u001a\u000203H\u0016J \u0010:\u001a\u00020\u00112\u0006\u0010;\u001a\u00020<2\u0006\u0010=\u001a\u00020>2\u0006\u0010?\u001a\u00020\u0015H\u0002J\u0018\u0010@\u001a\u0002032\u0006\u0010A\u001a\u00020\u00152\u0006\u0010B\u001a\u00020\u0011H\u0002J\u0010\u0010C\u001a\u0002032\u0006\u0010D\u001a\u00020\rH\u0002J\u0012\u0010E\u001a\u0002032\b\u0010D\u001a\u0004\u0018\u00010\rH\u0002J\b\u0010F\u001a\u000205H\u0002J \u0010G\u001a\u0002032\u0006\u0010A\u001a\u00020\u00152\u0006\u0010*\u001a\u00020+2\u0006\u0010H\u001a\u00020IH\u0002J\b\u0010J\u001a\u000203H\u0002R\u000e\u0010\u0002\u001a\u00020\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0007\u001a\u00020\bX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\t\u001a\u00020\nX\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\u000b\u001a\b\u0012\u0004\u0012\u00020\r0\fX\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\u000e\u001a\u0004\u0018\u00010\u000fX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u0010\u001a\u0004\u0018\u00010\u0011X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u0012\u001a\u0004\u0018\u00010\u0013X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0014\u001a\u00020\u0015X\u0082\u000e¢\u0006\u0002\n\u0000R\"\u0010\u0018\u001a\u0004\u0018\u00010\u00172\b\u0010\u0016\u001a\u0004\u0018\u00010\u0017@BX\u0086\u000e¢\u0006\b\n\u0000\u001a\u0004\b\u0019\u0010\u001a¨\u0006N"}, d2 = {"Lcom/shilapi/xcertplay/network/WiredLwipAirPlayServer;", "Ljava/io/Closeable;", "backend", "Lcom/shilapi/xcertplay/network/LwipBackend;", "<init>", "(Lcom/shilapi/xcertplay/network/LwipBackend;)V", "()V", "active", "Ljava/util/concurrent/atomic/AtomicBoolean;", "sessionsLock", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "sessions", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Lcom/shilapi/xcertplay/airplay/AirPlaySession;", "attachment", "Lcom/shilapi/xcertplay/network/WiredLwipAirPlayServer$Attachment;", "serverSocket", "Ljava/net/ServerSocket;", "bridge", "Lcom/shilapi/xcertplay/network/LwipNcmBridge;", "attachGeneration", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "value", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "lastAttachFailure", "getLastAttachFailure", "()Ljava/lang/String;", "attach", "Lcom/shilapi/xcertplay/network/WiredLwipAirPlayServer$AttachResult;", "ncm", "Lcom/shilapi/xcertplay/transport/NcmUsbBridge;", "linkLocal", "hostMac", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "config", "Lcom/shilapi/xcertplay/airplay/AirPlayConfig;", "identity", "Lcom/shilapi/xcertplay/airplay/AirPlayIdentity;", "pairings", "Lcom/shilapi/xcertplay/airplay/PairingStore;", "mfi", "Lcom/shilapi/xcertplay/mfi/MfiAuthenticator;", "listener", "Lcom/shilapi/xcertplay/airplay/AirPlaySessionListener;", "media", "Lcom/shilapi/xcertplay/airplay/AirPlayMediaHandler;", "attachPipe", "pipe", "Lcom/shilapi/xcertplay/network/EthernetFramePipe;", "attachPipe$shared", "detach", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "isAttached", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "boundPort", "()Ljava/lang/Integer;", "announceNeighbor", "close", "bindControlPort", "stack", "Lcom/shilapi/xcertplay/airplay/AirPlayNetworkStack;", "address", "Ljava/net/InetAddress;", "preferredPort", "acceptLoop", "generation", "server", "addSession", "session", "removeSession", "closeSessionsLocked", "onTransportError", com.shilapi.xcertplay.MapEmbedService.KEY_ERROR, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "releaseLocked", "AttachResult", "Attachment", "Companion", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class WiredLwipAirPlayServer implements java.io.Closeable {
     private static final com.shilapi.xcertplay.network.WiredLwipAirPlayServer.Companion Companion = new com.shilapi.xcertplay.network.WiredLwipAirPlayServer.Companion(null);
@@ -36,14 +35,12 @@ public final class WiredLwipAirPlayServer implements java.io.Closeable {
         this(com.shilapi.xcertplay.network.LwipNcmNative.INSTANCE);
     }
 
-    /* JADX INFO: compiled from: WiredLwipAirPlayServer.kt */
     @kotlin.Metadata(d1 = {"\u0000\u0016\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\b6\u0018\u00002\u00020\u0001:\u0002\u0004\u0005B\t\b\u0004¢\u0006\u0004\b\u0002\u0010\u0003\u0082\u0001\u0002\u0006\u0007¨\u0006\b"}, d2 = {"Lcom/shilapi/xcertplay/network/WiredLwipAirPlayServer$AttachResult;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "Started", "Failed", "Lcom/shilapi/xcertplay/network/WiredLwipAirPlayServer$AttachResult$Failed;", "Lcom/shilapi/xcertplay/network/WiredLwipAirPlayServer$AttachResult$Started;", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static abstract class AttachResult {
         public /* synthetic */ AttachResult(kotlin.jvm.internal.DefaultConstructorMarker defaultConstructorMarker) {
             this();
         }
 
-        /* JADX INFO: compiled from: WiredLwipAirPlayServer.kt */
         @kotlin.Metadata(d1 = {"\u0000$\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0000\bÆ\n\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0013\u0010\u0004\u001a\u00020\u00052\b\u0010\u0006\u001a\u0004\u0018\u00010\u0007HÖ\u0003J\t\u0010\b\u001a\u00020\tHÖ\u0001J\t\u0010\n\u001a\u00020\u000bHÖ\u0001¨\u0006\f"}, d2 = {"Lcom/shilapi/xcertplay/network/WiredLwipAirPlayServer$AttachResult$Started;", "Lcom/shilapi/xcertplay/network/WiredLwipAirPlayServer$AttachResult;", "<init>", "()V", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "hashCode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "toString", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
         public static final /* data */ class Started extends com.shilapi.xcertplay.network.WiredLwipAirPlayServer.AttachResult {
             public static final com.shilapi.xcertplay.network.WiredLwipAirPlayServer.AttachResult.Started INSTANCE = new com.shilapi.xcertplay.network.WiredLwipAirPlayServer.AttachResult.Started();
@@ -74,7 +71,6 @@ public final class WiredLwipAirPlayServer implements java.io.Closeable {
         private AttachResult() {
         }
 
-        /* JADX INFO: compiled from: WiredLwipAirPlayServer.kt */
         @kotlin.Metadata(d1 = {"\u0000&\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0002\b\u0007\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0002\b\u0002\b\u0086\b\u0018\u00002\u00020\u0001B\u000f\u0012\u0006\u0010\u0002\u001a\u00020\u0003¢\u0006\u0004\b\u0004\u0010\u0005J\t\u0010\b\u001a\u00020\u0003HÆ\u0003J\u0013\u0010\t\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u0003HÆ\u0001J\u0013\u0010\n\u001a\u00020\u000b2\b\u0010\f\u001a\u0004\u0018\u00010\rHÖ\u0003J\t\u0010\u000e\u001a\u00020\u000fHÖ\u0001J\t\u0010\u0010\u001a\u00020\u0003HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0006\u0010\u0007¨\u0006\u0011"}, d2 = {"Lcom/shilapi/xcertplay/network/WiredLwipAirPlayServer$AttachResult$Failed;", "Lcom/shilapi/xcertplay/network/WiredLwipAirPlayServer$AttachResult;", "message", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Ljava/lang/String;)V", "getMessage", "()Ljava/lang/String;", "component1", "copy", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "hashCode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "toString", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
         public static final /* data */ class Failed extends com.shilapi.xcertplay.network.WiredLwipAirPlayServer.AttachResult {
             private final java.lang.String message;
@@ -86,7 +82,6 @@ public final class WiredLwipAirPlayServer implements java.io.Closeable {
                 return failed.copy(str);
             }
 
-            /* JADX INFO: renamed from: component1, reason: from getter */
             public final java.lang.String getMessage() {
                 return this.message;
             }
@@ -111,7 +106,6 @@ public final class WiredLwipAirPlayServer implements java.io.Closeable {
                 return "Failed(message=" + this.message + ")";
             }
 
-            /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
             public Failed(java.lang.String str) {
                 super(null);
                 kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, "message");
@@ -124,8 +118,6 @@ public final class WiredLwipAirPlayServer implements java.io.Closeable {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX INFO: compiled from: WiredLwipAirPlayServer.kt */
     @kotlin.Metadata(d1 = {"\u0000J\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0019\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0000\b\u0082\b\u0018\u00002\u00020\u0001BA\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\u0006\u0010\u0006\u001a\u00020\u0007\u0012\b\u0010\b\u001a\u0004\u0018\u00010\t\u0012\u0006\u0010\n\u001a\u00020\u000b\u0012\u0006\u0010\f\u001a\u00020\r\u0012\u0006\u0010\u000e\u001a\u00020\u000f¢\u0006\u0004\b\u0010\u0010\u0011J\t\u0010 \u001a\u00020\u0003HÆ\u0003J\t\u0010!\u001a\u00020\u0005HÆ\u0003J\t\u0010\"\u001a\u00020\u0007HÆ\u0003J\u000b\u0010#\u001a\u0004\u0018\u00010\tHÆ\u0003J\t\u0010$\u001a\u00020\u000bHÆ\u0003J\t\u0010%\u001a\u00020\rHÆ\u0003J\t\u0010&\u001a\u00020\u000fHÆ\u0003JQ\u0010'\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u00052\b\b\u0002\u0010\u0006\u001a\u00020\u00072\n\b\u0002\u0010\b\u001a\u0004\u0018\u00010\t2\b\b\u0002\u0010\n\u001a\u00020\u000b2\b\b\u0002\u0010\f\u001a\u00020\r2\b\b\u0002\u0010\u000e\u001a\u00020\u000fHÆ\u0001J\u0013\u0010(\u001a\u00020)2\b\u0010*\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010+\u001a\u00020,HÖ\u0001J\t\u0010-\u001a\u00020.HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0012\u0010\u0013R\u0011\u0010\u0004\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\u0014\u0010\u0015R\u0011\u0010\u0006\u001a\u00020\u0007¢\u0006\b\n\u0000\u001a\u0004\b\u0016\u0010\u0017R\u0013\u0010\b\u001a\u0004\u0018\u00010\t¢\u0006\b\n\u0000\u001a\u0004\b\u0018\u0010\u0019R\u0011\u0010\n\u001a\u00020\u000b¢\u0006\b\n\u0000\u001a\u0004\b\u001a\u0010\u001bR\u0011\u0010\f\u001a\u00020\r¢\u0006\b\n\u0000\u001a\u0004\b\u001c\u0010\u001dR\u0011\u0010\u000e\u001a\u00020\u000f¢\u0006\b\n\u0000\u001a\u0004\b\u001e\u0010\u001f¨\u0006/"}, d2 = {"Lcom/shilapi/xcertplay/network/WiredLwipAirPlayServer$Attachment;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "config", "Lcom/shilapi/xcertplay/airplay/AirPlayConfig;", "identity", "Lcom/shilapi/xcertplay/airplay/AirPlayIdentity;", "pairings", "Lcom/shilapi/xcertplay/airplay/PairingStore;", "mfi", "Lcom/shilapi/xcertplay/mfi/MfiAuthenticator;", "listener", "Lcom/shilapi/xcertplay/airplay/AirPlaySessionListener;", "media", "Lcom/shilapi/xcertplay/airplay/AirPlayMediaHandler;", "networkStack", "Lcom/shilapi/xcertplay/airplay/AirPlayNetworkStack;", "<init>", "(Lcom/shilapi/xcertplay/airplay/AirPlayConfig;Lcom/shilapi/xcertplay/airplay/AirPlayIdentity;Lcom/shilapi/xcertplay/airplay/PairingStore;Lcom/shilapi/xcertplay/mfi/MfiAuthenticator;Lcom/shilapi/xcertplay/airplay/AirPlaySessionListener;Lcom/shilapi/xcertplay/airplay/AirPlayMediaHandler;Lcom/shilapi/xcertplay/airplay/AirPlayNetworkStack;)V", "getConfig", "()Lcom/shilapi/xcertplay/airplay/AirPlayConfig;", "getIdentity", "()Lcom/shilapi/xcertplay/airplay/AirPlayIdentity;", "getPairings", "()Lcom/shilapi/xcertplay/airplay/PairingStore;", "getMfi", "()Lcom/shilapi/xcertplay/mfi/MfiAuthenticator;", "getListener", "()Lcom/shilapi/xcertplay/airplay/AirPlaySessionListener;", "getMedia", "()Lcom/shilapi/xcertplay/airplay/AirPlayMediaHandler;", "getNetworkStack", "()Lcom/shilapi/xcertplay/airplay/AirPlayNetworkStack;", "component1", "component2", "component3", "component4", "component5", "component6", "component7", "copy", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", "hashCode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "toString", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     static final /* data */ class Attachment {
         private final com.shilapi.xcertplay.airplay.AirPlayConfig config;
@@ -165,37 +157,30 @@ public final class WiredLwipAirPlayServer implements java.io.Closeable {
             return attachment.copy(airPlayConfig, airPlayIdentity, pairingStore2, mfiAuthenticator, airPlaySessionListener2, airPlayMediaHandler2, airPlayNetworkStack2);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final com.shilapi.xcertplay.airplay.AirPlayConfig getConfig() {
             return this.config;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final com.shilapi.xcertplay.airplay.AirPlayIdentity getIdentity() {
             return this.identity;
         }
 
-        /* JADX INFO: renamed from: component3, reason: from getter */
         public final com.shilapi.xcertplay.airplay.PairingStore getPairings() {
             return this.pairings;
         }
 
-        /* JADX INFO: renamed from: component4, reason: from getter */
         public final com.shilapi.xcertplay.mfi.MfiAuthenticator getMfi() {
             return this.mfi;
         }
 
-        /* JADX INFO: renamed from: component5, reason: from getter */
         public final com.shilapi.xcertplay.airplay.AirPlaySessionListener getListener() {
             return this.listener;
         }
 
-        /* JADX INFO: renamed from: component6, reason: from getter */
         public final com.shilapi.xcertplay.airplay.AirPlayMediaHandler getMedia() {
             return this.media;
         }
 
-        /* JADX INFO: renamed from: component7, reason: from getter */
         public final com.shilapi.xcertplay.airplay.AirPlayNetworkStack getNetworkStack() {
             return this.networkStack;
         }
@@ -276,7 +261,6 @@ public final class WiredLwipAirPlayServer implements java.io.Closeable {
         }
     }
 
-    /* JADX INFO: renamed from: fpFetchFinalMountFailure, reason: from getter */
     public final java.lang.String getLastAttachFailure() {
         return this.lastAttachFailure;
     }
@@ -387,7 +371,6 @@ public final class WiredLwipAirPlayServer implements java.io.Closeable {
         return failed;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit attachPipe$lambda$1(com.shilapi.xcertplay.network.WiredLwipAirPlayServer wiredLwipAirPlayServer, int i, com.shilapi.xcertplay.airplay.AirPlaySessionListener airPlaySessionListener, java.lang.Throwable th) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(th, com.shilapi.xcertplay.MapEmbedService.KEY_ERROR);
         wiredLwipAirPlayServer.fpOnLinkFault(i, airPlaySessionListener, th);
@@ -451,7 +434,6 @@ public final class WiredLwipAirPlayServer implements java.io.Closeable {
         throw new java.net.BindException("No lwIP AirPlay port available");
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void acceptLoop(int generation, java.net.ServerSocket server) {
         com.shilapi.xcertplay.network.WiredLwipAirPlayServer.Attachment attachment;
         com.shilapi.xcertplay.airplay.AirPlaySessionListener listener;
@@ -611,7 +593,6 @@ public final class WiredLwipAirPlayServer implements java.io.Closeable {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void fpDropSess(com.shilapi.xcertplay.airplay.AirPlaySession airPlaySession) {
         if (airPlaySession == null) {
             return;
@@ -654,7 +635,6 @@ public final class WiredLwipAirPlayServer implements java.io.Closeable {
         thread.start();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void onTransportError$lambda$17(com.shilapi.xcertplay.network.WiredLwipAirPlayServer wiredLwipAirPlayServer, com.shilapi.xcertplay.airplay.AirPlaySessionListener airPlaySessionListener, java.lang.String str, int i) {
         synchronized (wiredLwipAirPlayServer) {
             if (i != wiredLwipAirPlayServer.attachGeneration) {
@@ -718,7 +698,6 @@ public final class WiredLwipAirPlayServer implements java.io.Closeable {
         this.bridge = null;
     }
 
-    /* JADX INFO: compiled from: WiredLwipAirPlayServer.kt */
     @kotlin.Metadata(d1 = {"\u0000\u0018\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\t\n\u0000\b\u0082\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003R\u000e\u0010\u0004\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0007X\u0086T¢\u0006\u0002\n\u0000¨\u0006\b"}, d2 = {"Lcom/shilapi/xcertplay/network/WiredLwipAirPlayServer$Companion;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "TAG", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "TEARDOWN_FIN_FLUSH_MILLIS", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static final class Companion {
         public /* synthetic */ Companion(kotlin.jvm.internal.DefaultConstructorMarker defaultConstructorMarker) {

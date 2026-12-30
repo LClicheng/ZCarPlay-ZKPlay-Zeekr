@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.orchestration;
 
-/* JADX INFO: compiled from: CarPlayController.kt */
 @kotlin.Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
 final /* synthetic */ class CarPlayController$startWirelessTunnelControl$channel$2 extends kotlin.jvm.internal.FunctionReferenceImpl implements kotlin.jvm.functions.Function1<com.shilapi.xcertplay.transport.Iap2ArtworkTransfer, kotlin.Unit> {
     CarPlayController$startWirelessTunnelControl$channel$2(java.lang.Object obj) {

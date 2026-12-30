@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay;
 
-/* JADX INFO: compiled from: PlaybackPositionClock.kt */
 @kotlin.Metadata(d1 = {"\u00004\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\t\n\u0002\b\u0005\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\u000e\n\u0002\b\u0007\n\u0002\u0010\u0002\n\u0002\b\f\b\u0000\u0018\u0000 \"2\u00020\u0001:\u0001\"B\u0017\u0012\u000e\b\u0002\u0010\u0002\u001a\b\u0012\u0004\u0012\u00020\u00040\u0003¢\u0006\u0004\b\u0005\u0010\u0006J\u0012\u0010\u0016\u001a\u00020\u00172\n\b\u0002\u0010\u000e\u001a\u0004\u0018\u00010\u000fJ\u001d\u0010\u0018\u001a\u00020\n2\b\u0010\u0019\u001a\u0004\u0018\u00010\u00042\u0006\u0010\u001a\u001a\u00020\u0004¢\u0006\u0002\u0010\u001bJ\u000e\u0010\u001c\u001a\u00020\u00172\u0006\u0010\u0019\u001a\u00020\nJ\b\u0010\u001d\u001a\u00020\u0004H\u0002J\b\u0010\u001e\u001a\u00020\u0004H\u0002J\u0006\u0010\u001f\u001a\u00020\u0004J\u0017\u0010 \u001a\u0004\u0018\u00010\u00042\b\u0010\u000e\u001a\u0004\u0018\u00010\u000f¢\u0006\u0002\u0010!R\u0014\u0010\u0002\u001a\b\u0012\u0004\u0012\u00020\u00040\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0007\u001a\u00020\u0004X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\u0004X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\t\u001a\u00020\nX\u0082\u000e¢\u0006\u0002\n\u0000R\u001c\u0010\u000b\u001a\u0010\u0012\u0004\u0012\u00020\u0004\u0012\u0004\u0012\u00020\u0004\u0018\u00010\fX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\r\u001a\u00020\nX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u000e\u001a\u0004\u0018\u00010\u000fX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0010\u001a\u00020\u0004X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0011\u001a\u00020\u0004X\u0082\u000e¢\u0006\u0002\n\u0000R \u0010\u0012\u001a\b\u0012\u0004\u0012\u00020\u00040\u0003X\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b\u0013\u0010\u0014\"\u0004\b\u0015\u0010\u0006¨\u0006#"}, d2 = {"Lcom/shilapi/xcertplay/PlaybackPositionClock;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "now", "Lkotlin/Function0;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Lkotlin/jvm/functions/Function0;)V", "position", "at", "playing", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "report", "Lkotlin/Pair;", "trackStarted", "mediaId", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "smoothedLatencyMs", "lastAudibleMillis", "outputLatencyMillis", "getOutputLatencyMillis", "()Lkotlin/jvm/functions/Function0;", "setOutputLatencyMillis", "startTrack", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "update", "value", "timestamp", "(Ljava/lang/Long;J)Z", "setPlaying", "rawPositionMillis", "currentLatencyMillis", "positionMillis", "positionFor", "(Ljava/lang/String;)Ljava/lang/Long;", "Companion", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class PlaybackPositionClock {
     public static final long MAX_OUTPUT_LATENCY_MILLIS = 2500;
@@ -15,19 +14,15 @@ public final class PlaybackPositionClock {
     private long smoothedLatencyMs;
     private boolean trackStarted;
 
-    /* JADX WARN: Illegal instructions before constructor call */
     public PlaybackPositionClock() {
         kotlin.jvm.functions.Function0 function0 = null;
         this(function0, 1, function0);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final long outputLatencyMillis$lambda$0() {
         return 0L;
     }
 
-    /* JADX INFO: renamed from: com.shilapi.xcertplay.PlaybackPositionClock$1, reason: invalid class name */
-    /* JADX INFO: compiled from: PlaybackPositionClock.kt */
     @kotlin.Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
     static final /* synthetic */ class AnonymousClass1 extends kotlin.jvm.internal.FunctionReferenceImpl implements kotlin.jvm.functions.Function0<java.lang.Long> {
         public static final com.shilapi.xcertplay.PlaybackPositionClock.AnonymousClass1 INSTANCE = new com.shilapi.xcertplay.PlaybackPositionClock.AnonymousClass1();
@@ -36,7 +31,6 @@ public final class PlaybackPositionClock {
             super(0, android.os.SystemClock.class, "elapsedRealtime", "elapsedRealtime()J", 0);
         }
 
-        /* JADX INFO: renamed from: invoke, reason: merged with bridge method [inline-methods] */
         public final java.lang.Long m448invoke() {
             return java.lang.Long.valueOf(android.os.SystemClock.elapsedRealtime());
         }

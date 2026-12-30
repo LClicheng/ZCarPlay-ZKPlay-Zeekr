@@ -38,7 +38,6 @@ import kotlin.jvm.internal.Intrinsics;
 import kotlin.math.MathKt;
 import kotlin.text.StringsKt;
 
-/* JADX INFO: compiled from: SecondaryBoardManager.kt */
 @Metadata(d1 = {"\u0000h\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010 \n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u000e\b\u0000\u0018\u0000 22\u00020\u0001:\u00012B\u0017\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005¢\u0006\u0004\b\u0006\u0010\u0007J\u0012\u0010\u001c\u001a\u00020\u001d2\b\u0010\u001e\u001a\u0004\u0018\u00010\u001fH\u0016J\u0010\u0010 \u001a\u00020\u001d2\u0006\u0010!\u001a\u00020\"H\u0016J\u0010\u0010#\u001a\u00020\u001d2\u0006\u0010$\u001a\u00020%H\u0016J\b\u0010&\u001a\u00020\u001dH\u0016J\b\u0010'\u001a\u00020\u001dH\u0016J\b\u0010(\u001a\u00020\u001dH\u0016J\r\u0010)\u001a\u00020\u001dH\u0000¢\u0006\u0002\b*J\r\u0010+\u001a\u00020\u001dH\u0000¢\u0006\u0002\b,J\u0012\u0010-\u001a\u00020\u001d2\b\u0010!\u001a\u0004\u0018\u00010\"H\u0002J\b\u0010.\u001a\u00020\u000fH\u0002J\b\u0010/\u001a\u00020\u001dH\u0002J\b\u00100\u001a\u00020\u001dH\u0002J\b\u00101\u001a\u00020\u001dH\u0002R\u000e\u0010\u0002\u001a\u00020\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u001b\u0010\b\u001a\u00020\t8BX\u0082\u0084\u0002¢\u0006\f\n\u0004\b\f\u0010\r\u001a\u0004\b\n\u0010\u000bR\u000e\u0010\u000e\u001a\u00020\u000fX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0010\u001a\u00020\u0011X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0012\u001a\u00020\u0013X\u0082\u000e¢\u0006\u0002\n\u0000R\u0014\u0010\u0014\u001a\b\u0012\u0004\u0012\u00020\u00160\u0015X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u0017\u001a\u0004\u0018\u00010\u0018X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u0019\u001a\u0004\u0018\u00010\u001aX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u001b\u001a\u0004\u0018\u00010\u001aX\u0082\u000e¢\u0006\u0002\n\u0000¨\u00063"}, d2 = {"Lcom/zcplay/ext/cast/SecondaryBoardActivityDelegate;", "Lcom/zcplay/shell/api/ActivityDelegate;", "activity", "Landroid/app/Activity;", "host", "Lcom/zcplay/plugin/sdk/PluginRuntimeHost;", "<init>", "(Landroid/app/Activity;Lcom/zcplay/plugin/sdk/PluginRuntimeHost;)V", "uiHandler", "Landroid/os/Handler;", "getUiHandler", "()Landroid/os/Handler;", "uiHandler$delegate", "Lkotlin/Lazy;", "expectedDisplayId", "", "screenName", "", "rejectedWrongDisplay", "", "apps", "", "Lcom/zcplay/ext/cast/CastAppEntry;", "gridBox", "Landroid/widget/LinearLayout;", "emptyView", "Landroid/widget/TextView;", "titleView", "onCreate", "", "savedInstanceState", "Landroid/os/Bundle;", "onNewIntent", "intent", "Landroid/content/Intent;", "onConfigurationChanged", "newConfig", "Landroid/content/res/Configuration;", "onResume", "onPause", "onDestroy", "finishQuietly", "finishQuietly$ext_secondary_cast", "bringToFront", "bringToFront$ext_secondary_cast", "readIntentPayload", "currentDisplayId", "buildContentView", "loadAppsAsync", "renderGrid", "Companion", SecondaryCastExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class SecondaryBoardActivityDelegate implements ActivityDelegate {
     private static final String EXTRA_PAYLOAD = "zcplay.plugin.payload";
@@ -53,7 +52,6 @@ public final class SecondaryBoardActivityDelegate implements ActivityDelegate {
     private String screenName;
     private TextView titleView;
 
-    /* JADX INFO: renamed from: uiHandler$delegate, reason: from kotlin metadata */
     private final Lazy uiHandler;
 
     public SecondaryBoardActivityDelegate(Activity activity, PluginRuntimeHost pluginRuntimeHost) {
@@ -111,7 +109,6 @@ public final class SecondaryBoardActivityDelegate implements ActivityDelegate {
         return (Handler) this.uiHandler.getValue();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Handler uiHandler_delegate$lambda$0() {
         return new Handler(Looper.getMainLooper());
     }
@@ -177,7 +174,6 @@ public final class SecondaryBoardActivityDelegate implements ActivityDelegate {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit onPause$lambda$2(int i) {
         SecondaryBoardManager.INSTANCE.bringActivityToFront$ext_secondary_cast(i);
         return Unit.INSTANCE;
@@ -200,7 +196,6 @@ public final class SecondaryBoardActivityDelegate implements ActivityDelegate {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void finishQuietly$lambda$3(SecondaryBoardActivityDelegate secondaryBoardActivityDelegate) {
         if (secondaryBoardActivityDelegate.activity.isFinishing() || secondaryBoardActivityDelegate.activity.isDestroyed()) {
             return;
@@ -217,7 +212,6 @@ public final class SecondaryBoardActivityDelegate implements ActivityDelegate {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void bringToFront$lambda$6(SecondaryBoardActivityDelegate secondaryBoardActivityDelegate) {
         try {
             Result.Companion companion = Result.Companion;
@@ -240,8 +234,6 @@ public final class SecondaryBoardActivityDelegate implements ActivityDelegate {
         SecondaryDotPresenter.INSTANCE.hide(secondaryBoardActivityDelegate.expectedDisplayId);
     }
 
-    /* JADX WARN: Code duplicated, block: B:18:0x002d  */
-    /* JADX WARN: Instruction removed from duplicated block: B:18:0x002d, please report this as an issue */
     private final void fpScanActPayload(Intent intent) {
         String str;
         String string;
@@ -343,13 +335,11 @@ public final class SecondaryBoardActivityDelegate implements ActivityDelegate {
         return MathKt.roundToInt(i * f);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit buildContentView$lambda$13(SecondaryBoardActivityDelegate secondaryBoardActivityDelegate) {
         secondaryBoardActivityDelegate.fpPullAppsAsync();
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit buildContentView$lambda$15(SecondaryBoardActivityDelegate secondaryBoardActivityDelegate) {
         SecondaryBoardManager.INSTANCE.fpOpDismissOn(secondaryBoardActivityDelegate.expectedDisplayId);
         return Unit.INSTANCE;
@@ -364,7 +354,6 @@ public final class SecondaryBoardActivityDelegate implements ActivityDelegate {
         }, "zcarplay-board-scan").start();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void loadAppsAsync$lambda$21(final SecondaryBoardActivityDelegate secondaryBoardActivityDelegate) {
         final List<CastAppEntry> listScan = CastAppCatalog.INSTANCE.scan(secondaryBoardActivityDelegate.activity);
         secondaryBoardActivityDelegate.getUiHandler().post(new Runnable() { // from class: com.zcplay.ext.cast.SecondaryBoardActivityDelegate$$ExternalSyntheticLambda0
@@ -375,7 +364,6 @@ public final class SecondaryBoardActivityDelegate implements ActivityDelegate {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void loadAppsAsync$lambda$21$lambda$20(SecondaryBoardActivityDelegate secondaryBoardActivityDelegate, List list) {
         if (secondaryBoardActivityDelegate.activity.isFinishing() || secondaryBoardActivityDelegate.activity.isDestroyed()) {
             return;
@@ -421,7 +409,6 @@ public final class SecondaryBoardActivityDelegate implements ActivityDelegate {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit renderGrid$lambda$23(int i, SecondaryBoardActivityDelegate secondaryBoardActivityDelegate, CastAppEntry castAppEntry) {
         Intrinsics.checkNotNullParameter(castAppEntry, "entry");
         CastCoverPresenter.INSTANCE.fpOpDismissOn(i);

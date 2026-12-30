@@ -28,7 +28,6 @@ import kotlin.collections.ArraysKt;
 import kotlin.collections.CollectionsKt;
 import kotlin.jvm.internal.Intrinsics;
 
-/* JADX INFO: compiled from: StreamingMirrorExtensionPlugin.kt */
 @Metadata(d1 = {"\u0000l\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010 \n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000b\n\u0002\b\u0003\u0018\u0000 &2\u00020\u00012\u00020\u00022\u00020\u0003:\u0002&'B\u0007¢\u0006\u0004\b\u0004\u0010\u0005J\u0018\u0010\u0012\u001a\u00020\u00132\u0006\u0010\u0014\u001a\u00020\u000f2\u0006\u0010\u0015\u001a\u00020\u0016H\u0016J\b\u0010\u0017\u001a\u00020\u0013H\u0016J \u0010\u0018\u001a\b\u0012\u0004\u0012\u00020\u001a0\u00192\u0006\u0010\u001b\u001a\u00020\u001c2\b\u0010\u001d\u001a\u0004\u0018\u00010\u001eH\u0016J\b\u0010\u001f\u001a\u00020\u0011H\u0016J\"\u0010 \u001a\u0004\u0018\u00010!2\u0006\u0010\u001d\u001a\u00020\u001e2\u0006\u0010\"\u001a\u00020#2\u0006\u0010$\u001a\u00020%H\u0016R\u0014\u0010\u0006\u001a\u00020\u0007X\u0096\u0004¢\u0006\b\n\u0000\u001a\u0004\b\b\u0010\tR\u0014\u0010\n\u001a\u00020\u000bX\u0096D¢\u0006\b\n\u0000\u001a\u0004\b\f\u0010\rR\u0010\u0010\u000e\u001a\u0004\u0018\u00010\u000fX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0010\u001a\u00020\u0011X\u0082\u0004¢\u0006\u0002\n\u0000¨\u0006("}, d2 = {"Lcom/zcplay/ext/streaming/StreamingMirrorExtensionPlugin;", "Lcom/zcplay/plugin/sdk/ZkExtensionPlugin;", "Lcom/zcplay/plugin/sdk/PluginSettingsContributor;", "Lcom/zcplay/plugin/sdk/VideoDisplayHook;", "<init>", "()V", "meta", "Lcom/zcplay/plugin/sdk/PluginMeta;", "getMeta", "()Lcom/zcplay/plugin/sdk/PluginMeta;", "extensionId", "", "getExtensionId", "()Ljava/lang/String;", "runtimeHost", "Lcom/zcplay/plugin/sdk/PluginRuntimeHost;", "controller", "Lcom/zcplay/plugin/sdk/StreamingMirrorController;", "onPluginAttach", "", "host", "registry", "Lcom/zcplay/plugin/sdk/PluginRegistry;", "onPluginDetach", "contributeSettings", "", "Lcom/zcplay/plugin/sdk/PluginSettingsItem;", "anchor", "Lcom/zcplay/plugin/sdk/PluginSettingsAnchor;", "context", "Landroid/content/Context;", "streamingMirrorController", "createSecondaryOverlayView", "Landroid/view/View;", "displayId", "", "darkMode", "", "Companion", "StreamingMirrorControllerBridge", "ext-streaming-mirror"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class StreamingMirrorExtensionPlugin implements ZkExtensionPlugin, PluginSettingsContributor, VideoDisplayHook {
     public static final int CARPLAY_HOST_OVERLAY_DISPLAY_ID = -1001;
@@ -47,11 +46,9 @@ public final class StreamingMirrorExtensionPlugin implements ZkExtensionPlugin, 
         return this.extensionId;
     }
 
-    /* JADX INFO: compiled from: StreamingMirrorExtensionPlugin.kt */
     @Metadata(d1 = {"\u0000b\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010 \n\u0002\u0010\u0007\n\u0002\b\u0003\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0002\n\u0002\b\u0002\n\u0002\u0010\t\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\b\n\u0002\b\u0007\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0005\u0018\u00002\u00020\u0001B\u0007¢\u0006\u0004\b\u0002\u0010\u0003J\u0010\u0010\t\u001a\u00020\n2\u0006\u0010\u000b\u001a\u00020\fH\u0016J\u0016\u0010\r\u001a\b\u0012\u0004\u0012\u00020\u000e0\u00052\u0006\u0010\u000b\u001a\u00020\fH\u0016J\u0016\u0010\u000f\u001a\b\u0012\u0004\u0012\u00020\u00100\u00052\u0006\u0010\u000b\u001a\u00020\fH\u0016J\b\u0010\u0011\u001a\u00020\u0012H\u0016J\u0018\u0010\u0013\u001a\u00020\u00122\u0006\u0010\u000b\u001a\u00020\f2\u0006\u0010\u0014\u001a\u00020\u0015H\u0016J0\u0010\u0016\u001a\u00020\u00172\u0006\u0010\u000b\u001a\u00020\f2\u0006\u0010\u0018\u001a\u00020\u00192\u0006\u0010\u001a\u001a\u00020\u001b2\u0006\u0010\u001c\u001a\u00020\u00062\u0006\u0010\u001d\u001a\u00020\nH\u0016J\u0018\u0010\u001e\u001a\u00020\u00122\u0006\u0010\u001c\u001a\u00020\u00062\u0006\u0010\u001d\u001a\u00020\nH\u0016J\u0010\u0010\u001f\u001a\u00020\u00122\u0006\u0010 \u001a\u00020\nH\u0016J\u0010\u0010!\u001a\u00020\u00122\u0006\u0010\"\u001a\u00020#H\u0016J\b\u0010$\u001a\u00020\nH\u0016J\u0010\u0010%\u001a\u00020\n2\b\u0010&\u001a\u0004\u0018\u00010'J\u0010\u0010(\u001a\u00020\n2\b\u0010)\u001a\u0004\u0018\u00010'J\b\u0010*\u001a\u0004\u0018\u00010\u0019J\b\u0010+\u001a\u0004\u0018\u00010#R\u001a\u0010\u0004\u001a\b\u0012\u0004\u0012\u00020\u00060\u00058VX\u0096\u0004¢\u0006\u0006\u001a\u0004\b\u0007\u0010\b¨\u0006,"}, d2 = {"Lcom/zcplay/ext/streaming/StreamingMirrorExtensionPlugin$StreamingMirrorControllerBridge;", "Lcom/zcplay/plugin/sdk/StreamingMirrorController;", "<init>", "()V", "cropPresets", "", "", "getCropPresets", "()Ljava/util/List;", "hasCameraPermission", "", "context", "Landroid/content/Context;", "listCameras", "Lcom/zcplay/plugin/sdk/MirrorCameraOption;", "listSecondaryDisplays", "Lcom/zcplay/plugin/sdk/MirrorDisplayOption;", "invalidateDeviceCache", "", "ensureStartedIfEnabled", "delayMs", "", "start", "Lcom/zcplay/plugin/sdk/MirrorStartResult;", "cameraId", "", "displayId", "", "cropScale", "horizontalFlip", "updateTransform", "stop", "stopService", "onActivityDestroyed", "activity", "Landroid/app/Activity;", "isRunning", "suspendCameraKeepWindowForHandoff", "onReleased", "Ljava/lang/Runnable;", "resumeCameraAfterHandoff", "onFirstFrameReady", "currentMirrorCameraId", "currentPresentationHostActivity", "ext-streaming-mirror"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final class StreamingMirrorControllerBridge implements StreamingMirrorController {
 
-        /* JADX INFO: compiled from: StreamingMirrorExtensionPlugin.kt */
         @Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
         public static final /* synthetic */ class WhenMappings {
             public static final /* synthetic */ int[] $EnumSwitchMapping$0;
@@ -87,7 +84,6 @@ public final class StreamingMirrorExtensionPlugin implements ZkExtensionPlugin, 
             return StreamingMirrorPresenterImpl.INSTANCE.hasCameraPermission(context);
         }
 
-        /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
         public List<MirrorCameraOption> listCameras(Context context) throws NoWhenBranchMatchedException {
             MirrorCameraFacing mirrorCameraFacing;
             Intrinsics.checkNotNullParameter(context, "context");
@@ -209,7 +205,6 @@ public final class StreamingMirrorExtensionPlugin implements ZkExtensionPlugin, 
         return CollectionsKt.emptyList();
     }
 
-    /* JADX INFO: renamed from: streamingMirrorController, reason: from getter */
     public StreamingMirrorController getController() {
         return this.controller;
     }

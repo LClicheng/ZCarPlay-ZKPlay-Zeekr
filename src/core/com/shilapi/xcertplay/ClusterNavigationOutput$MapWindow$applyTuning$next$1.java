@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay;
 
-/* JADX INFO: compiled from: ClusterNavigation.kt */
 @kotlin.Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
 final /* synthetic */ class ClusterNavigationOutput$MapWindow$applyTuning$next$1 extends kotlin.jvm.internal.FunctionReferenceImpl implements kotlin.jvm.functions.Function1<android.view.Surface, kotlin.Unit> {
     ClusterNavigationOutput$MapWindow$applyTuning$next$1(java.lang.Object obj) {

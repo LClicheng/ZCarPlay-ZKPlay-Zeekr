@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.telecom;
 
-/* JADX INFO: compiled from: PhoneAudioRoute.kt */
 @kotlin.Metadata(d1 = {"\u0000@\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\t\n\u0002\b\u0006\n\u0002\u0010#\n\u0002\b\u0002\n\u0002\u0010\u0002\n\u0002\b\u000b\b\u0000\u0018\u0000  2\u00020\u0001:\u0001 BO\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\u0012\u0010\u0006\u001a\u000e\u0012\u0004\u0012\u00020\b\u0012\u0004\u0012\u00020\t0\u0007\u0012\u000e\b\u0002\u0010\n\u001a\b\u0012\u0004\u0012\u00020\f0\u000b\u0012\b\b\u0002\u0010\r\u001a\u00020\f\u0012\b\b\u0002\u0010\u000e\u001a\u00020\f¢\u0006\u0004\b\u000f\u0010\u0010J\u0016\u0010\u0018\u001a\u00020\u00162\u0006\u0010\u0019\u001a\u00020\b2\u0006\u0010\u001a\u001a\u00020\tJ\u0006\u0010\u001b\u001a\u00020\u0016J\u0006\u0010\u001c\u001a\u00020\tJ\b\u0010\u001d\u001a\u00020\tH\u0002J\b\u0010\u001e\u001a\u00020\tH\u0002J\b\u0010\u001f\u001a\u00020\u0016H\u0002R\u000e\u0010\u0002\u001a\u00020\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010\u0006\u001a\u000e\u0012\u0004\u0012\u00020\b\u0012\u0004\u0012\u00020\t0\u0007X\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\n\u001a\b\u0012\u0004\u0012\u00020\f0\u000bX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\r\u001a\u00020\fX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u000e\u001a\u00020\fX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0011\u001a\u00020\u0001X\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\u0012\u001a\b\u0012\u0004\u0012\u00020\b0\u0013X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0014\u001a\u00020\tX\u0082\u000e¢\u0006\u0002\n\u0000R\u0016\u0010\u0015\u001a\n\u0012\u0004\u0012\u00020\u0016\u0018\u00010\u000bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0017\u001a\u00020\fX\u0082\u000e¢\u0006\u0002\n\u0000¨\u0006!"}, d2 = {"Lcom/shilapi/xcertplay/telecom/PhoneAudioRouteController;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "backend", "Lcom/shilapi/xcertplay/telecom/PhoneAudioBackend;", "scheduler", "Lcom/shilapi/xcertplay/telecom/RouteScheduler;", "enabled", "Lkotlin/Function1;", "Lcom/shilapi/xcertplay/telecom/PhoneAudioReason;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "now", "Lkotlin/Function0;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "releaseDelayMillis", "failureBackoffMillis", "<init>", "(Lcom/shilapi/xcertplay/telecom/PhoneAudioBackend;Lcom/shilapi/xcertplay/telecom/RouteScheduler;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function0;JJ)V", "lock", "wanted", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "held", "cancelRelease", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "failedAt", "setWanted", "reason", "value", "settingsChanged", "carPlayCallsUseCarAudio", "failedRecently", "needed", "evaluate", "Companion", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class PhoneAudioRouteController {
     public static final long FAILURE_BACKOFF_MILLIS = 300000;
@@ -19,7 +18,6 @@ public final class PhoneAudioRouteController {
     private final com.shilapi.xcertplay.telecom.RouteScheduler scheduler;
     private final java.util.Set<com.shilapi.xcertplay.telecom.PhoneAudioReason> wanted;
 
-    /* JADX WARN: Multi-variable type inference failed */
     public PhoneAudioRouteController(com.shilapi.xcertplay.telecom.PhoneAudioBackend phoneAudioBackend, com.shilapi.xcertplay.telecom.RouteScheduler routeScheduler, kotlin.jvm.functions.Function1<? super com.shilapi.xcertplay.telecom.PhoneAudioReason, java.lang.Boolean> function1, kotlin.jvm.functions.Function0<java.lang.Long> function0, long j, long j2) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(phoneAudioBackend, "backend");
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(routeScheduler, "scheduler");
@@ -36,8 +34,6 @@ public final class PhoneAudioRouteController {
         this.failedAt = NEVER;
     }
 
-    /* JADX INFO: renamed from: com.shilapi.xcertplay.telecom.PhoneAudioRouteController$1, reason: invalid class name */
-    /* JADX INFO: compiled from: PhoneAudioRoute.kt */
     @kotlin.Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
     static final /* synthetic */ class AnonymousClass1 extends kotlin.jvm.internal.FunctionReferenceImpl implements kotlin.jvm.functions.Function0<java.lang.Long> {
         public static final com.shilapi.xcertplay.telecom.PhoneAudioRouteController.AnonymousClass1 INSTANCE = new com.shilapi.xcertplay.telecom.PhoneAudioRouteController.AnonymousClass1();
@@ -46,7 +42,6 @@ public final class PhoneAudioRouteController {
             super(0, java.lang.System.class, "currentTimeMillis", "currentTimeMillis()J", 0);
         }
 
-        /* JADX INFO: renamed from: invoke, reason: merged with bridge method [inline-methods] */
         public final java.lang.Long m709invoke() {
             return java.lang.Long.valueOf(java.lang.System.currentTimeMillis());
         }
@@ -112,7 +107,6 @@ public final class PhoneAudioRouteController {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit evaluate$lambda$3(final com.shilapi.xcertplay.telecom.PhoneAudioRouteController phoneAudioRouteController) {
         if (phoneAudioRouteController.fpOpNeeded()) {
             kotlin.jvm.functions.Function0<kotlin.Unit> function0 = phoneAudioRouteController.cancelRelease;
@@ -140,7 +134,6 @@ public final class PhoneAudioRouteController {
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit evaluate$lambda$3$lambda$2(com.shilapi.xcertplay.telecom.PhoneAudioRouteController phoneAudioRouteController) {
         phoneAudioRouteController.cancelRelease = null;
         if (!phoneAudioRouteController.fpOpNeeded()) {

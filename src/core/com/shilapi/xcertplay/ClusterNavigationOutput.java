@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay;
 
-/* JADX INFO: compiled from: ClusterNavigation.kt */
 @kotlin.Metadata(d1 = {"\u0000N\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0010\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\b\n\u0002\u0010\u000b\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0015\b\u0000\u0018\u00002\u00020\u0001:\u0001-B\u0081\u0001\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0012\u0010\u0004\u001a\u000e\u0012\u0004\u0012\u00020\u0006\u0012\u0004\u0012\u00020\u00070\u0005\u0012\u0012\u0010\b\u001a\u000e\u0012\u0004\u0012\u00020\u0006\u0012\u0004\u0012\u00020\u00070\u0005\u0012\f\u0010\t\u001a\b\u0012\u0004\u0012\u00020\u00070\n\u0012\u0012\u0010\u000b\u001a\u000e\u0012\u0004\u0012\u00020\f\u0012\u0004\u0012\u00020\u00070\u0005\u0012\u0016\b\u0002\u0010\r\u001a\u0010\u0012\u0004\u0012\u00020\u000e\u0012\u0004\u0012\u00020\u000f\u0018\u00010\u0005\u0012\u000e\b\u0002\u0010\u0010\u001a\b\u0012\u0004\u0012\u00020\u000f0\n¢\u0006\u0004\b\u0011\u0010\u0012J\u0006\u0010\u001b\u001a\u00020\u0007J\u000e\u0010$\u001a\u00020\u00072\u0006\u0010%\u001a\u00020\u000fJ\u0006\u0010&\u001a\u00020\u0007J\b\u0010'\u001a\u00020\u0007H\u0002J\b\u0010(\u001a\u00020\u0007H\u0002J\b\u0010*\u001a\u00020\u0007H\u0002J\u0010\u0010+\u001a\u00020\u000f2\u0006\u0010,\u001a\u00020\u000eH\u0002R\u000e\u0010\u0002\u001a\u00020\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010\u0004\u001a\u000e\u0012\u0004\u0012\u00020\u0006\u0012\u0004\u0012\u00020\u00070\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010\b\u001a\u000e\u0012\u0004\u0012\u00020\u0006\u0012\u0004\u0012\u00020\u00070\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\t\u001a\b\u0012\u0004\u0012\u00020\u00070\nX\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010\u000b\u001a\u000e\u0012\u0004\u0012\u00020\f\u0012\u0004\u0012\u00020\u00070\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u001c\u0010\r\u001a\u0010\u0012\u0004\u0012\u00020\u000e\u0012\u0004\u0012\u00020\u000f\u0018\u00010\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\u0010\u001a\b\u0012\u0004\u0012\u00020\u000f0\nX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0013\u001a\u00020\u0014X\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\u0015\u001a\b\u0018\u00010\u0016R\u00020\u0000X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0017\u001a\u00020\u000fX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0018\u001a\u00020\u0019X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u001a\u001a\u00020\u000fX\u0082\u000e¢\u0006\u0002\n\u0000R\u0011\u0010\u001c\u001a\u00020\u000f8F¢\u0006\u0006\u001a\u0004\b\u001d\u0010\u001eR\u0013\u0010\u001f\u001a\u0004\u0018\u00010\u000e8F¢\u0006\u0006\u001a\u0004\b \u0010!R\u0011\u0010\"\u001a\u00020\u000f8F¢\u0006\u0006\u001a\u0004\b#\u0010\u001eR\u000e\u0010)\u001a\u00020\u0019X\u0082\u0004¢\u0006\u0002\n\u0000¨\u0006."}, d2 = {"Lcom/shilapi/xcertplay/ClusterNavigationOutput;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "context", "Landroid/content/Context;", "attach", "Lkotlin/Function1;", "Landroid/view/Surface;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "detach", "changed", "Lkotlin/Function0;", "log", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "busy", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "textureSafe", "<init>", "(Landroid/content/Context;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function0;)V", "handler", "Landroid/os/Handler;", "current", "Lcom/shilapi/xcertplay/ClusterNavigationOutput$MapWindow;", "waiting", "retry", "Ljava/lang/Runnable;", "requested", "applySettings", "visible", "getVisible", "()Z", com.shilapi.xcertplay.MapEmbedService.KEY_DISPLAY_ID, "getDisplayId", "()Ljava/lang/Integer;", "covered", "getCovered", "sync", "ready", "stop", "closeWindow", "refresh", "watch", "checkWindows", "occupied", "id", "MapWindow", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class ClusterNavigationOutput {
     private final kotlin.jvm.functions.Function1<android.view.Surface, kotlin.Unit> attach;
@@ -17,12 +16,10 @@ public final class ClusterNavigationOutput {
     private boolean waiting;
     private final java.lang.Runnable watch;
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean _init_$lambda$0() {
         return true;
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
     public ClusterNavigationOutput(android.content.Context context, kotlin.jvm.functions.Function1<? super android.view.Surface, kotlin.Unit> function1, kotlin.jvm.functions.Function1<? super android.view.Surface, kotlin.Unit> function2, kotlin.jvm.functions.Function0<kotlin.Unit> function0, kotlin.jvm.functions.Function1<? super java.lang.String, kotlin.Unit> function3, kotlin.jvm.functions.Function1<? super java.lang.Integer, java.lang.Boolean> function4, kotlin.jvm.functions.Function0<java.lang.Boolean> function5) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(context, "context");
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(function1, "attach");
@@ -130,7 +127,6 @@ public final class ClusterNavigationOutput {
         this.changed.invoke();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void refresh() {
         this.handler.removeCallbacks(this.retry);
         if (this.requested) {
@@ -177,7 +173,6 @@ public final class ClusterNavigationOutput {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void refresh$lambda$5(com.shilapi.xcertplay.ClusterNavigationOutput clusterNavigationOutput, com.shilapi.xcertplay.ClusterNavigationOutput.MapWindow mapWindow, android.content.DialogInterface dialogInterface) {
         if (clusterNavigationOutput.current == mapWindow) {
             clusterNavigationOutput.handler.removeCallbacks(clusterNavigationOutput.watch);
@@ -187,7 +182,6 @@ public final class ClusterNavigationOutput {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void fpAuditWindows() {
         this.handler.removeCallbacks(this.watch);
         com.shilapi.xcertplay.ClusterNavigationOutput.MapWindow mapWindow = this.current;
@@ -253,12 +247,9 @@ public final class ClusterNavigationOutput {
         return ((java.lang.Boolean) obj).booleanValue();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX INFO: compiled from: ClusterNavigation.kt */
     @kotlin.Metadata(d1 = {"\u0000h\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0010\u000b\n\u0002\b\b\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0007\n\u0002\u0010\u000e\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\b\n\u0002\b\u0005\b\u0082\u0004\u0018\u00002\u00020\u00012\u00020\u0002B\u000f\u0012\u0006\u0010\u0003\u001a\u00020\u0004¢\u0006\u0004\b\u0005\u0010\u0006J\u0012\u0010\u0017\u001a\u00020\u00182\b\u0010\u0019\u001a\u0004\u0018\u00010\u001aH\u0014J\u0018\u0010(\u001a\u00020\u00182\u0006\u0010)\u001a\u00020*2\u0006\u0010+\u001a\u00020\nH\u0002J\u0006\u0010.\u001a\u00020\u0018J\u0010\u0010/\u001a\u00020\u00182\u0006\u00100\u001a\u00020\u0013H\u0002J\u0010\u00101\u001a\u00020\u00182\u0006\u00100\u001a\u00020\u0013H\u0002J\u0010\u00102\u001a\u00020\u00182\u0006\u0010\u001b\u001a\u000203H\u0016J(\u00104\u001a\u00020\u00182\u0006\u0010\u001b\u001a\u0002032\u0006\u00105\u001a\u0002062\u0006\u00107\u001a\u0002062\u0006\u00108\u001a\u000206H\u0016J\u0010\u00109\u001a\u00020\u00182\u0006\u0010\u001b\u001a\u000203H\u0016J\u0006\u0010:\u001a\u00020\u0018R\u0011\u0010\u0003\u001a\u00020\u0004¢\u0006\b\n\u0000\u001a\u0004\b\u0007\u0010\bR\u001a\u0010\t\u001a\u00020\nX\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b\u000b\u0010\f\"\u0004\b\r\u0010\u000eR\u001a\u0010\u000f\u001a\u00020\nX\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b\u0010\u0010\f\"\u0004\b\u0011\u0010\u000eR\"\u0010\u0014\u001a\u0004\u0018\u00010\u00132\b\u0010\u0012\u001a\u0004\u0018\u00010\u0013@BX\u0086\u000e¢\u0006\b\n\u0000\u001a\u0004\b\u0015\u0010\u0016R\u000e\u0010\u001b\u001a\u00020\u001cX\u0082.¢\u0006\u0002\n\u0000R\u000e\u0010\u001d\u001a\u00020\u001cX\u0082.¢\u0006\u0002\n\u0000R\u000e\u0010\u001e\u001a\u00020\u001cX\u0082.¢\u0006\u0002\n\u0000R\u000e\u0010\u001f\u001a\u00020 X\u0082.¢\u0006\u0002\n\u0000R\u0010\u0010!\u001a\u0004\u0018\u00010\"X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010#\u001a\u00020\nX\u0082\u000e¢\u0006\u0002\n\u0000R\u001b\u0010$\u001a\u00020\n8BX\u0082\u0084\u0002¢\u0006\f\n\u0004\b&\u0010'\u001a\u0004\b%\u0010\fR\u0010\u0010,\u001a\u0004\u0018\u00010-X\u0082\u000e¢\u0006\u0002\n\u0000¨\u0006;"}, d2 = {"Lcom/shilapi/xcertplay/ClusterNavigationOutput$MapWindow;", "Landroid/app/Presentation;", "Landroid/view/SurfaceHolder$Callback;", "panel", "Lcom/shilapi/xcertplay/ClusterNavigation$Panel;", "<init>", "(Lcom/shilapi/xcertplay/ClusterNavigationOutput;Lcom/shilapi/xcertplay/ClusterNavigation$Panel;)V", "getPanel", "()Lcom/shilapi/xcertplay/ClusterNavigation$Panel;", "covered", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "getCovered", "()Z", "setCovered", "(Z)V", "clearOnce", "getClearOnce", "setClearOnce", "value", "Landroid/view/Surface;", "output", "getOutput", "()Landroid/view/Surface;", "onCreate", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "savedInstanceState", "Landroid/os/Bundle;", "holder", "Landroid/widget/FrameLayout;", "stage", "videoFrame", "mask", "Lcom/shilapi/xcertplay/ClusterEdgeMask;", "video", "Landroid/view/View;", "textureFailed", "canCrop", "getCanCrop", "canCrop$delegate", "Lkotlin/Lazy;", "skipCrop", "reason", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "zoomed", "last", "Lcom/shilapi/xcertplay/MapTuning;", "applyTuning", "connect", "surface", "disconnect", "surfaceCreated", "Landroid/view/SurfaceHolder;", "surfaceChanged", "format", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.MapEmbedService.KEY_WIDTH, com.shilapi.xcertplay.MapEmbedService.KEY_HEIGHT, "surfaceDestroyed", "releaseOutput", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     final class MapWindow extends android.app.Presentation implements android.view.SurfaceHolder.Callback {
 
-        /* JADX INFO: renamed from: canCrop$delegate, reason: from kotlin metadata */
         private final kotlin.Lazy canCrop;
         private boolean clearOnce;
         private boolean covered;
@@ -278,7 +269,6 @@ public final class ClusterNavigationOutput {
             kotlin.jvm.internal.Intrinsics.checkNotNullParameter(holder, "holder");
         }
 
-        /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
         public MapWindow(final com.shilapi.xcertplay.ClusterNavigationOutput clusterNavigationOutput, com.shilapi.xcertplay.ClusterNavigation.Panel panel) {
             super(clusterNavigationOutput.context, panel.getDisplay());
             kotlin.jvm.internal.Intrinsics.checkNotNullParameter(panel, "panel");
@@ -291,7 +281,6 @@ public final class ClusterNavigationOutput {
             });
         }
 
-        /* JADX INFO: renamed from: fpFetchPanel, reason: from getter */
         public final com.shilapi.xcertplay.ClusterNavigation.Panel getPanel() {
             return this.panel;
         }
@@ -300,7 +289,6 @@ public final class ClusterNavigationOutput {
             this.covered = z;
         }
 
-        /* JADX INFO: renamed from: fpFetchCovered, reason: from getter */
         public final boolean getCovered() {
             return this.covered;
         }
@@ -309,7 +297,6 @@ public final class ClusterNavigationOutput {
             this.clearOnce = z;
         }
 
-        /* JADX INFO: renamed from: fpFetchPurgeOnce, reason: from getter */
         public final boolean getClearOnce() {
             return this.clearOnce;
         }
@@ -318,7 +305,6 @@ public final class ClusterNavigationOutput {
             return this.output;
         }
 
-        /* JADX WARN: Type inference failed for: r0v0, types: [com.shilapi.xcertplay.ClusterNavigationOutput$MapWindow$onCreate$holder$1] */
         @Override // android.app.Dialog
         protected void onCreate(android.os.Bundle savedInstanceState) {
             super.onCreate(savedInstanceState);
@@ -403,7 +389,6 @@ public final class ClusterNavigationOutput {
             }
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final boolean canCrop_delegate$lambda$1(com.shilapi.xcertplay.ClusterNavigationOutput clusterNavigationOutput) {
             return ((java.lang.Boolean) clusterNavigationOutput.textureSafe.invoke()).booleanValue();
         }
@@ -412,7 +397,6 @@ public final class ClusterNavigationOutput {
             return ((java.lang.Boolean) this.canCrop.getValue()).booleanValue();
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public final void fpSkipClip(java.lang.String str, boolean z) {
             java.lang.Object obj;
             this.textureFailed = true;
@@ -527,7 +511,6 @@ public final class ClusterNavigationOutput {
             this.last = mapTuningFpOpTuning;
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public final void connect(android.view.Surface surface) {
             android.view.Surface surface2;
             if (this.this$0.current == this && this.this$0.requested && surface.isValid() && (surface2 = this.output) != surface) {
@@ -540,7 +523,6 @@ public final class ClusterNavigationOutput {
             }
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public final void disconnect(android.view.Surface surface) {
             if (this.output != surface) {
                 return;

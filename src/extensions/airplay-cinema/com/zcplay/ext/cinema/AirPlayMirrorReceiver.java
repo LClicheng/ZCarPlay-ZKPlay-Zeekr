@@ -24,7 +24,6 @@ import kotlin.jvm.internal.DefaultConstructorMarker;
 import kotlin.jvm.internal.Intrinsics;
 import kotlin.ranges.RangesKt;
 
-/* JADX INFO: compiled from: AirPlayMirrorReceiver.kt */
 @Metadata(d1 = {"\u0000r\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u0012\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\b\n\u0000\n\u0002\u0010\t\n\u0000\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\t\n\u0002\u0018\u0002\n\u0002\b\u0006\b\u0000\u0018\u0000 02\u00020\u0001:\u00010B§\u0001\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0012\u0010\u0004\u001a\u000e\u0012\u0004\u0012\u00020\u0006\u0012\u0004\u0012\u00020\u00070\u0005\u0012`\u0010\b\u001a\\\u0012\u0013\u0012\u00110\n¢\u0006\f\b\u000b\u0012\b\b\f\u0012\u0004\b\b(\r\u0012\u0013\u0012\u00110\u000e¢\u0006\f\b\u000b\u0012\b\b\f\u0012\u0004\b\b(\u000f\u0012\u0013\u0012\u00110\u0010¢\u0006\f\b\u000b\u0012\b\b\f\u0012\u0004\b\b(\u0011\u0012\u0013\u0012\u00110\u0012¢\u0006\f\b\u000b\u0012\b\b\f\u0012\u0004\b\b(\u0013\u0012\u0004\u0012\u00020\u00070\t\u0012\f\u0010\u0014\u001a\b\u0012\u0004\u0012\u00020\u00070\u0015\u0012\u0012\u0010\u0016\u001a\u000e\u0012\u0004\u0012\u00020\u0017\u0012\u0004\u0012\u00020\u00070\u0005¢\u0006\u0004\b\u0018\u0010\u0019J\u0006\u0010&\u001a\u00020\u000eJ\u0010\u0010'\u001a\u00020\u00072\u0006\u0010(\u001a\u00020\u001dH\u0002J\u0018\u0010)\u001a\u00020\u00072\u0006\u0010*\u001a\u00020+2\u0006\u0010,\u001a\u00020\nH\u0002J \u0010-\u001a\u00020\u00122\u0006\u0010*\u001a\u00020+2\u0006\u0010.\u001a\u00020\n2\u0006\u0010\u000f\u001a\u00020\u000eH\u0002J\u0006\u0010/\u001a\u00020\u0007R\u000e\u0010\u0002\u001a\u00020\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010\u0004\u001a\u000e\u0012\u0004\u0012\u00020\u0006\u0012\u0004\u0012\u00020\u00070\u0005X\u0082\u0004¢\u0006\u0002\n\u0000Rh\u0010\b\u001a\\\u0012\u0013\u0012\u00110\n¢\u0006\f\b\u000b\u0012\b\b\f\u0012\u0004\b\b(\r\u0012\u0013\u0012\u00110\u000e¢\u0006\f\b\u000b\u0012\b\b\f\u0012\u0004\b\b(\u000f\u0012\u0013\u0012\u00110\u0010¢\u0006\f\b\u000b\u0012\b\b\f\u0012\u0004\b\b(\u0011\u0012\u0013\u0012\u00110\u0012¢\u0006\f\b\u000b\u0012\b\b\f\u0012\u0004\b\b(\u0013\u0012\u0004\u0012\u00020\u00070\tX\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\u0014\u001a\b\u0012\u0004\u0012\u00020\u00070\u0015X\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010\u0016\u001a\u000e\u0012\u0004\u0012\u00020\u0017\u0012\u0004\u0012\u00020\u00070\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u001a\u001a\u00020\u001bX\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\u001c\u001a\u0004\u0018\u00010\u001dX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u001e\u001a\u0004\u0018\u00010\u001fX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010 \u001a\u0004\u0018\u00010!X\u0082\u000e¢\u0006\u0002\n\u0000R\u001e\u0010#\u001a\u00020\u000e2\u0006\u0010\"\u001a\u00020\u000e@BX\u0086\u000e¢\u0006\b\n\u0000\u001a\u0004\b$\u0010%¨\u00061"}, d2 = {"Lcom/zcplay/ext/cinema/AirPlayMirrorReceiver;", "", "decryptor", "Lcom/zcplay/ext/cinema/MirrorStreamDecryptor;", "onVideoConfig", "Lkotlin/Function1;", "Lcom/zcplay/ext/cinema/MirrorVideoConfig;", "", "onVideoFrame", "Lkotlin/Function4;", "", "Lkotlin/ParameterName;", "name", "annexB", "", "length", "", "ptsUs", "", "isKeyFrame", "onStreamClosed", "Lkotlin/Function0;", "onLog", "", "<init>", "(Lcom/zcplay/ext/cinema/MirrorStreamDecryptor;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function4;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function1;)V", "running", "Ljava/util/concurrent/atomic/AtomicBoolean;", "serverSocket", "Ljava/net/ServerSocket;", "clientSocket", "Ljava/net/Socket;", "thread", "Ljava/lang/Thread;", "value", "localPort", "getLocalPort", "()I", "start", "acceptAndReadLoop", "ss", "readStream", "input", "Ljava/io/InputStream;", "header", "readFullyOrTimeout", "dst", "stop", "Companion", AirPlayCinemaExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class AirPlayMirrorReceiver {
     private static final int HEADER_SIZE = 128;
@@ -40,12 +39,10 @@ public final class AirPlayMirrorReceiver {
     private ServerSocket serverSocket;
     private Thread thread;
 
-    /* JADX INFO: renamed from: Companion, reason: from kotlin metadata */
     public static final Companion INSTANCE = new Companion(null);
     private static final byte[] NAL_START_CODE = {0, 0, 0, 1};
     private static final byte[] HVC1_TAG = {104, 118, 99, 49};
 
-    /* JADX WARN: Multi-variable type inference failed */
     public AirPlayMirrorReceiver(MirrorStreamDecryptor mirrorStreamDecryptor, Function1<? super MirrorVideoConfig, Unit> function1, Function4<? super byte[], ? super Integer, ? super Long, ? super Boolean, Unit> function4, Function0<Unit> function0, Function1<? super String, Unit> function2) {
         Intrinsics.checkNotNullParameter(mirrorStreamDecryptor, "decryptor");
         Intrinsics.checkNotNullParameter(function1, "onVideoConfig");
@@ -60,7 +57,6 @@ public final class AirPlayMirrorReceiver {
         this.running = new AtomicBoolean(false);
     }
 
-    /* JADX INFO: compiled from: AirPlayMirrorReceiver.kt */
     @Metadata(d1 = {"\u0000@\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\b\n\u0002\b\u0002\n\u0002\u0010\u0012\n\u0002\b\u0007\n\u0002\u0010\t\n\u0000\n\u0002\u0010\u0007\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0007\n\u0002\u0010\f\n\u0002\b\u0004\n\u0002\u0010\u000b\n\u0002\b\u0005\b\u0086\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0016\u0010\n\u001a\u00020\u00052\u0006\u0010\u000b\u001a\u00020\b2\u0006\u0010\f\u001a\u00020\u0005J\u0016\u0010\r\u001a\u00020\u00052\u0006\u0010\u000b\u001a\u00020\b2\u0006\u0010\f\u001a\u00020\u0005J\u0016\u0010\u000e\u001a\u00020\u00052\u0006\u0010\u000b\u001a\u00020\b2\u0006\u0010\f\u001a\u00020\u0005J\u0016\u0010\u000f\u001a\u00020\u00102\u0006\u0010\u000b\u001a\u00020\b2\u0006\u0010\f\u001a\u00020\u0005J\u0016\u0010\u0011\u001a\u00020\u00122\u0006\u0010\u000b\u001a\u00020\b2\u0006\u0010\f\u001a\u00020\u0005J\u0018\u0010\u0013\u001a\u0004\u0018\u00010\u00142\u0006\u0010\u0015\u001a\u00020\b2\u0006\u0010\u0016\u001a\u00020\bJ\u0012\u0010\u0017\u001a\u0004\u0018\u00010\b2\u0006\u0010\u0016\u001a\u00020\bH\u0002J\u0012\u0010\u0018\u001a\u0004\u0018\u00010\b2\u0006\u0010\u0016\u001a\u00020\bH\u0002J0\u0010\u0019\u001a\u00020\u00052\u0006\u0010\u001a\u001a\u00020\b2\u0006\u0010\u001b\u001a\u00020\u001c2\u0006\u0010\u001d\u001a\u00020\u001c2\u0006\u0010\u001e\u001a\u00020\u001c2\u0006\u0010\u001f\u001a\u00020\u001cH\u0002J-\u0010 \u001a\u0004\u0018\u00010!2\u0006\u0010\u001a\u001a\u00020\b2\u0006\u0010\"\u001a\u00020\u00052\u0006\u0010#\u001a\u00020\u00052\u0006\u0010$\u001a\u00020!¢\u0006\u0002\u0010%R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0007\u001a\u00020\bX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\t\u001a\u00020\bX\u0082\u0004¢\u0006\u0002\n\u0000¨\u0006&"}, d2 = {"Lcom/zcplay/ext/cinema/AirPlayMirrorReceiver$Companion;", "", "<init>", "()V", "HEADER_SIZE", "", "MAX_PAYLOAD_BYTES", "NAL_START_CODE", "", "HVC1_TAG", "readLeInt", "buf", "off", "readBeInt", "readBeShort", "readLeLong", "", "readLeFloat", "", "parseConfigPacket", "Lcom/zcplay/ext/cinema/MirrorVideoConfig;", "header128", "payload", "extractAvccAnnexB", "extractHvccAnnexB", "findFourCc", "data", "c0", "", "c1", "c2", "c3", "convertAvccToAnnexBInPlace", "", "offset", "length", "isH265", "([BIIZ)Ljava/lang/Boolean;", AirPlayCinemaExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final class Companion {
         public /* synthetic */ Companion(DefaultConstructorMarker defaultConstructorMarker) {
@@ -99,10 +95,6 @@ public final class AirPlayMirrorReceiver {
             return Float.intBitsToFloat(fpScanLeInt(bArr, i));
         }
 
-        /* JADX WARN: Code duplicated, block: B:20:0x004c A[PHI: r3
-          0x004c: PHI (r3v49 java.lang.Integer) = (r3v9 java.lang.Integer), (r3v15 java.lang.Integer), (r3v21 java.lang.Integer) binds: [B:19:0x004a, B:27:0x006a, B:34:0x0085] A[DONT_GENERATE, DONT_INLINE]] */
-        /* JADX WARN: Code duplicated, block: B:43:0x00a7 A[PHI: r3
-          0x00a7: PHI (r3v48 java.lang.Integer) = (r3v29 java.lang.Integer), (r3v35 java.lang.Integer) binds: [B:42:0x00a5, B:50:0x00c5] A[DONT_GENERATE, DONT_INLINE]] */
         public final MirrorVideoConfig fpDecodeSpecPacket(byte[] bArr, byte[] bArr2) {
             int iIntValue;
             int iIntValue2;
@@ -326,7 +318,6 @@ public final class AirPlayMirrorReceiver {
             return -1;
         }
 
-        /* JADX WARN: Code duplicated, block: B:24:0x004d  */
         public final Boolean fpAdaptAvccToAnnexBInPlace(byte[] bArr, int i, int i2, boolean z) {
             int i3;
             int iFpScanBeInt;
@@ -390,7 +381,6 @@ public final class AirPlayMirrorReceiver {
         return this.localPort;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void fpAcceptAndScanLoop(ServerSocket serverSocket) throws IOException {
         Unit unit;
         boolean andSet;

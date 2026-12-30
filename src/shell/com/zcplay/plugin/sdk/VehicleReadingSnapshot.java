@@ -8,7 +8,6 @@ import kotlin.collections.CollectionsKt;
 import kotlin.jvm.internal.DefaultConstructorMarker;
 import kotlin.jvm.internal.Intrinsics;
 
-/* JADX INFO: compiled from: PluginCapabilityHooks.kt */
 @Metadata(d1 = {"\u00004\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\u0007\n\u0002\b\u0005\n\u0002\u0010 \n\u0000\n\u0002\u0010\t\n\u0002\b\u000e\n\u0002\u0010\u000b\n\u0002\b\u000e\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0000\b\u0086\b\u0018\u00002\u00020\u0001B_\u0012\n\b\u0002\u0010\u0002\u001a\u0004\u0018\u00010\u0003\u0012\n\b\u0002\u0010\u0004\u001a\u0004\u0018\u00010\u0003\u0012\n\b\u0002\u0010\u0005\u001a\u0004\u0018\u00010\u0003\u0012\n\b\u0002\u0010\u0006\u001a\u0004\u0018\u00010\u0003\u0012\n\b\u0002\u0010\u0007\u001a\u0004\u0018\u00010\u0003\u0012\u0010\b\u0002\u0010\b\u001a\n\u0012\u0006\u0012\u0004\u0018\u00010\u00030\t\u0012\b\b\u0002\u0010\n\u001a\u00020\u000b¢\u0006\u0004\b\f\u0010\rJ\u0010\u0010\u001d\u001a\u0004\u0018\u00010\u0003HÆ\u0003¢\u0006\u0002\u0010\u000fJ\u0010\u0010\u001e\u001a\u0004\u0018\u00010\u0003HÆ\u0003¢\u0006\u0002\u0010\u000fJ\u0010\u0010\u001f\u001a\u0004\u0018\u00010\u0003HÆ\u0003¢\u0006\u0002\u0010\u000fJ\u0010\u0010 \u001a\u0004\u0018\u00010\u0003HÆ\u0003¢\u0006\u0002\u0010\u000fJ\u0010\u0010!\u001a\u0004\u0018\u00010\u0003HÆ\u0003¢\u0006\u0002\u0010\u000fJ\u0011\u0010\"\u001a\n\u0012\u0006\u0012\u0004\u0018\u00010\u00030\tHÆ\u0003J\t\u0010#\u001a\u00020\u000bHÆ\u0003Jf\u0010$\u001a\u00020\u00002\n\b\u0002\u0010\u0002\u001a\u0004\u0018\u00010\u00032\n\b\u0002\u0010\u0004\u001a\u0004\u0018\u00010\u00032\n\b\u0002\u0010\u0005\u001a\u0004\u0018\u00010\u00032\n\b\u0002\u0010\u0006\u001a\u0004\u0018\u00010\u00032\n\b\u0002\u0010\u0007\u001a\u0004\u0018\u00010\u00032\u0010\b\u0002\u0010\b\u001a\n\u0012\u0006\u0012\u0004\u0018\u00010\u00030\t2\b\b\u0002\u0010\n\u001a\u00020\u000bHÆ\u0001¢\u0006\u0002\u0010%J\u0013\u0010&\u001a\u00020\u001a2\b\u0010'\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010(\u001a\u00020)HÖ\u0001J\t\u0010*\u001a\u00020+HÖ\u0001R\u0015\u0010\u0002\u001a\u0004\u0018\u00010\u0003¢\u0006\n\n\u0002\u0010\u0010\u001a\u0004\b\u000e\u0010\u000fR\u0015\u0010\u0004\u001a\u0004\u0018\u00010\u0003¢\u0006\n\n\u0002\u0010\u0010\u001a\u0004\b\u0011\u0010\u000fR\u0015\u0010\u0005\u001a\u0004\u0018\u00010\u0003¢\u0006\n\n\u0002\u0010\u0010\u001a\u0004\b\u0012\u0010\u000fR\u0015\u0010\u0006\u001a\u0004\u0018\u00010\u0003¢\u0006\n\n\u0002\u0010\u0010\u001a\u0004\b\u0013\u0010\u000fR\u0015\u0010\u0007\u001a\u0004\u0018\u00010\u0003¢\u0006\n\n\u0002\u0010\u0010\u001a\u0004\b\u0014\u0010\u000fR\u0019\u0010\b\u001a\n\u0012\u0006\u0012\u0004\u0018\u00010\u00030\t¢\u0006\b\n\u0000\u001a\u0004\b\u0015\u0010\u0016R\u0011\u0010\n\u001a\u00020\u000b¢\u0006\b\n\u0000\u001a\u0004\b\u0017\u0010\u0018R\u0011\u0010\u0019\u001a\u00020\u001a8F¢\u0006\u0006\u001a\u0004\b\u001b\u0010\u001c¨\u0006,"}, d2 = {"Lcom/zcplay/plugin/sdk/VehicleReadingSnapshot;", "", "batteryPercent", "", "rangeKm", "odometerKm", "outsideCelsius", "insideCelsius", "tirePressureKpa", "", "elapsedMillis", "", "<init>", "(Ljava/lang/Float;Ljava/lang/Float;Ljava/lang/Float;Ljava/lang/Float;Ljava/lang/Float;Ljava/util/List;J)V", "getBatteryPercent", "()Ljava/lang/Float;", "Ljava/lang/Float;", "getRangeKm", "getOdometerKm", "getOutsideCelsius", "getInsideCelsius", "getTirePressureKpa", "()Ljava/util/List;", "getElapsedMillis", "()J", "hasAnything", "", "getHasAnything", "()Z", "component1", "component2", "component3", "component4", "component5", "component6", "component7", "copy", "(Ljava/lang/Float;Ljava/lang/Float;Ljava/lang/Float;Ljava/lang/Float;Ljava/lang/Float;Ljava/util/List;J)Lcom/zcplay/plugin/sdk/VehicleReadingSnapshot;", "equals", "other", "hashCode", "", "toString", "", "plugin-sdk"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final /* data */ class VehicleReadingSnapshot {
     private final Float batteryPercent;
@@ -23,7 +22,6 @@ public final /* data */ class VehicleReadingSnapshot {
         this(null, null, null, null, null, null, 0L, 127, null);
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
     public static /* synthetic */ VehicleReadingSnapshot copy$default(VehicleReadingSnapshot vehicleReadingSnapshot, Float f, Float f2, Float f3, Float f4, Float f5, List list, long j, int i, Object obj) {
         if ((i & 1) != 0) {
             f = vehicleReadingSnapshot.batteryPercent;
@@ -52,27 +50,22 @@ public final /* data */ class VehicleReadingSnapshot {
         return vehicleReadingSnapshot.copy(f, f2, f3, f4, f6, list2, j2);
     }
 
-    /* JADX INFO: renamed from: component1, reason: from getter */
     public final Float getBatteryPercent() {
         return this.batteryPercent;
     }
 
-    /* JADX INFO: renamed from: component2, reason: from getter */
     public final Float getRangeKm() {
         return this.rangeKm;
     }
 
-    /* JADX INFO: renamed from: component3, reason: from getter */
     public final Float getOdometerKm() {
         return this.odometerKm;
     }
 
-    /* JADX INFO: renamed from: component4, reason: from getter */
     public final Float getOutsideCelsius() {
         return this.outsideCelsius;
     }
 
-    /* JADX INFO: renamed from: component5, reason: from getter */
     public final Float getInsideCelsius() {
         return this.insideCelsius;
     }
@@ -81,7 +74,6 @@ public final /* data */ class VehicleReadingSnapshot {
         return this.tirePressureKpa;
     }
 
-    /* JADX INFO: renamed from: component7, reason: from getter */
     public final long getElapsedMillis() {
         return this.elapsedMillis;
     }

@@ -32,7 +32,6 @@ import org.json.JSONArray;
 import org.json.JSONException;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: AtomicSlotStore.kt */
 @Metadata(d1 = {"\u0000\\\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0006\n\u0002\u0018\u0002\n\u0002\u0010\u000e\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\u0002\n\u0002\b\u0007\n\u0002\u0018\u0002\n\u0002\b\u0007\n\u0002\u0018\u0002\n\u0002\b\t\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010 \n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0010\"\n\u0002\b\u0007\u0018\u0000 =2\u00020\u0001:\u0003;<=B\u000f\u0012\u0006\u0010\u0002\u001a\u00020\u0003¢\u0006\u0004\b\u0004\u0010\u0005J\u001a\u0010\t\u001a\u000e\u0012\u0004\u0012\u00020\u000b\u0012\u0004\u0012\u00020\u00030\n2\u0006\u0010\f\u001a\u00020\rJ!\u0010\u000e\u001a\u000e\u0012\u0004\u0012\u00020\u000b\u0012\u0004\u0012\u00020\u00030\n2\u0006\u0010\f\u001a\u00020\rH\u0000¢\u0006\u0002\b\u000fJ$\u0010\u0010\u001a\u000e\u0012\u0004\u0012\u00020\u000b\u0012\u0004\u0012\u00020\u00030\n2\u0006\u0010\f\u001a\u00020\r2\u0006\u0010\u0011\u001a\u00020\u0012H\u0002J\u0018\u0010\u0013\u001a\u00020\u00142\u0006\u0010\u0015\u001a\u00020\u00032\u0006\u0010\u0016\u001a\u00020\u000bH\u0002J(\u0010\u0017\u001a\u00020\u00122\u0006\u0010\f\u001a\u00020\r2\u0006\u0010\u0018\u001a\u00020\u000b2\u0006\u0010\u0019\u001a\u00020\u000b2\b\b\u0002\u0010\u001a\u001a\u00020\u0012J\u000e\u0010\u001b\u001a\u00020\u001c2\u0006\u0010\u001d\u001a\u00020\u000bJ\u000e\u0010\u001e\u001a\u00020\u00122\u0006\u0010\u001d\u001a\u00020\u000bJ)\u0010\u001e\u001a\u00020\u00122\u0006\u0010\u001d\u001a\u00020\u000b2\b\u0010\u001f\u001a\u0004\u0018\u00010\u000b2\b\b\u0002\u0010 \u001a\u00020\u0012H\u0000¢\u0006\u0002\b!J\u0018\u0010\"\u001a\u00020\u001c2\u0006\u0010#\u001a\u00020$2\u0006\u0010%\u001a\u00020\u000bH\u0002J\u000e\u0010&\u001a\u00020\u00142\u0006\u0010\u001d\u001a\u00020\u000bJ\u001f\u0010&\u001a\u00020\u00142\u0006\u0010\u001d\u001a\u00020\u000b2\b\u0010\u001f\u001a\u0004\u0018\u00010\u000bH\u0000¢\u0006\u0002\b'J\u0006\u0010(\u001a\u00020\u0014J\u000e\u0010)\u001a\u00020\u00122\u0006\u0010\u001d\u001a\u00020\u000bJ\u0010\u0010*\u001a\u0004\u0018\u00010\u000b2\u0006\u0010\u001d\u001a\u00020\u000bJ\u000e\u0010+\u001a\u00020\u00122\u0006\u0010\u001d\u001a\u00020\u000bJ\u001c\u0010,\u001a\u0010\u0012\u0004\u0012\u00020\u000b\u0012\u0004\u0012\u00020\u0003\u0018\u00010\n2\u0006\u0010\u001d\u001a\u00020\u000bJ\u0010\u0010-\u001a\u0004\u0018\u00010.2\u0006\u0010\u001d\u001a\u00020\u000bJ\f\u0010/\u001a\b\u0012\u0004\u0012\u00020100J\u001a\u00102\u001a\u0004\u0018\u00010.2\u0006\u0010\u001d\u001a\u00020\u000b2\u0006\u0010\u0018\u001a\u00020\u000bH\u0002J\u0010\u00103\u001a\u00020\u00142\u0006\u00104\u001a\u00020\u0003H\u0002J\u001e\u00105\u001a\u00020\u00142\u0006\u0010\u001d\u001a\u00020\u000b2\f\u00106\u001a\b\u0012\u0004\u0012\u00020\u000b07H\u0002J\u0012\u00108\u001a\u0004\u0018\u00010$2\u0006\u0010\u001d\u001a\u00020\u000bH\u0002J\u0010\u00109\u001a\u00020\u00142\u0006\u0010:\u001a\u00020$H\u0002R\u000e\u0010\u0002\u001a\u00020\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0007\u001a\u00020\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\u0001X\u0082\u0004¢\u0006\u0002\n\u0000¨\u0006>"}, d2 = {"Lcom/zcplay/shell/runtime/AtomicSlotStore;", "", "runtimeRootDir", "Ljava/io/File;", "<init>", "(Ljava/io/File;)V", "storeRoot", "stateRoot", "lock", "stageVerifiedPackage", "Lkotlin/Pair;", "", "pkg", "Lcom/zcplay/shell/runtime/ZkModPackageParser$VerifiedPackage;", "stageFoundationPackage", "stageFoundationPackage$shell_runtime", "stage", "foundation", "", "verifyFoundationDigest", "", "directory", "expected", "activateSlot", "slotKey", "sourceLabel", "markConfirmedImmediately", "beginBoot", "Lcom/zcplay/shell/runtime/AtomicSlotStore$BootDecision;", "moduleId", "recordCrashAndMaybeRollback", "bootedKey", "loadFailed", "recordCrashAndMaybeRollback$shell_runtime", "rollBackFailedBoot", "state", "Lcom/zcplay/shell/runtime/AtomicSlotStore$SlotStateRecord;", "failedKey", "markHealthy", "markHealthy$shell_runtime", "markAllActiveHealthy", "rollback", "activePackageSha256", "remove", "activeSlotDir", "activeDescriptor", "Lcom/zcplay/shell/api/ModuleDescriptor;", "listStatuses", "", "Lcom/zcplay/shell/api/ModuleSlotStatus;", "readSlotDescriptor", "enforceImmutablePermissions", "slotDir", "gcOldSlots", "keepKeys", "", "readState", "writeStateAtomic", "record", "BootDecision", "SlotStateRecord", "Companion", "shell-runtime"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class AtomicSlotStore {
     public static final int MAX_BOOT_CRASHES = 2;
@@ -49,7 +48,6 @@ public final class AtomicSlotStore {
         this.lock = new Object();
     }
 
-    /* JADX INFO: compiled from: AtomicSlotStore.kt */
     @Metadata(d1 = {"\u0000*\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\u000e\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u000f\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0010\b\n\u0002\b\u0002\b\u0086\b\u0018\u00002\u00020\u0001B/\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\b\u0010\u0004\u001a\u0004\u0018\u00010\u0003\u0012\b\u0010\u0005\u001a\u0004\u0018\u00010\u0006\u0012\n\b\u0002\u0010\u0007\u001a\u0004\u0018\u00010\u0003¢\u0006\u0004\b\b\u0010\tJ\t\u0010\u0010\u001a\u00020\u0003HÆ\u0003J\u000b\u0010\u0011\u001a\u0004\u0018\u00010\u0003HÆ\u0003J\u000b\u0010\u0012\u001a\u0004\u0018\u00010\u0006HÆ\u0003J\u000b\u0010\u0013\u001a\u0004\u0018\u00010\u0003HÆ\u0003J7\u0010\u0014\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\n\b\u0002\u0010\u0004\u001a\u0004\u0018\u00010\u00032\n\b\u0002\u0010\u0005\u001a\u0004\u0018\u00010\u00062\n\b\u0002\u0010\u0007\u001a\u0004\u0018\u00010\u0003HÆ\u0001J\u0013\u0010\u0015\u001a\u00020\u00162\b\u0010\u0017\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010\u0018\u001a\u00020\u0019HÖ\u0001J\t\u0010\u001a\u001a\u00020\u0003HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\n\u0010\u000bR\u0013\u0010\u0004\u001a\u0004\u0018\u00010\u0003¢\u0006\b\n\u0000\u001a\u0004\b\f\u0010\u000bR\u0013\u0010\u0005\u001a\u0004\u0018\u00010\u0006¢\u0006\b\n\u0000\u001a\u0004\b\r\u0010\u000eR\u0013\u0010\u0007\u001a\u0004\u0018\u00010\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u000f\u0010\u000b¨\u0006\u001b"}, d2 = {"Lcom/zcplay/shell/runtime/AtomicSlotStore$BootDecision;", "", "moduleId", "", "activeSlotKey", "activeSlotDir", "Ljava/io/File;", "rolledBackFrom", "<init>", "(Ljava/lang/String;Ljava/lang/String;Ljava/io/File;Ljava/lang/String;)V", "getModuleId", "()Ljava/lang/String;", "getActiveSlotKey", "getActiveSlotDir", "()Ljava/io/File;", "getRolledBackFrom", "component1", "component2", "component3", "component4", "copy", "equals", "", "other", "hashCode", "", "toString", "shell-runtime"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final /* data */ class BootDecision {
         private final File activeSlotDir;
@@ -73,22 +71,18 @@ public final class AtomicSlotStore {
             return bootDecision.copy(str, str2, file, str3);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final String getModuleId() {
             return this.moduleId;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final String getActiveSlotKey() {
             return this.activeSlotKey;
         }
 
-        /* JADX INFO: renamed from: component3, reason: from getter */
         public final File getActiveSlotDir() {
             return this.activeSlotDir;
         }
 
-        /* JADX INFO: renamed from: component4, reason: from getter */
         public final String getRolledBackFrom() {
             return this.rolledBackFrom;
         }
@@ -152,8 +146,6 @@ public final class AtomicSlotStore {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX INFO: compiled from: AtomicSlotStore.kt */
     @Metadata(d1 = {"\u0000@\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\b\n\u0002\b\u0005\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0010\"\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\t\n\u0002\b/\b\u0082\b\u0018\u00002\u00020\u0001B\u009b\u0001\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\b\u0010\u0006\u001a\u0004\u0018\u00010\u0003\u0012\b\u0010\u0007\u001a\u0004\u0018\u00010\u0003\u0012\u0006\u0010\b\u001a\u00020\t\u0012\n\b\u0002\u0010\n\u001a\u0004\u0018\u00010\u0003\u0012\b\u0010\u000b\u001a\u0004\u0018\u00010\u0003\u0012\b\u0010\f\u001a\u0004\u0018\u00010\u0003\u0012\b\u0010\r\u001a\u0004\u0018\u00010\u0003\u0012\u0006\u0010\u000e\u001a\u00020\u000f\u0012\u0006\u0010\u0010\u001a\u00020\t\u0012\f\u0010\u0011\u001a\b\u0012\u0004\u0012\u00020\u00030\u0012\u0012\u0006\u0010\u0013\u001a\u00020\u0003\u0012\u0006\u0010\u0014\u001a\u00020\u0015\u0012\u0006\u0010\u0016\u001a\u00020\u000f\u0012\u0006\u0010\u0017\u001a\u00020\u0018¢\u0006\u0004\b\u0019\u0010\u001aJ\t\u00102\u001a\u00020\u0003HÆ\u0003J\t\u00103\u001a\u00020\u0005HÆ\u0003J\u000b\u00104\u001a\u0004\u0018\u00010\u0003HÆ\u0003J\u000b\u00105\u001a\u0004\u0018\u00010\u0003HÆ\u0003J\t\u00106\u001a\u00020\tHÆ\u0003J\u000b\u00107\u001a\u0004\u0018\u00010\u0003HÆ\u0003J\u000b\u00108\u001a\u0004\u0018\u00010\u0003HÆ\u0003J\u000b\u00109\u001a\u0004\u0018\u00010\u0003HÆ\u0003J\u000b\u0010:\u001a\u0004\u0018\u00010\u0003HÆ\u0003J\t\u0010;\u001a\u00020\u000fHÆ\u0003J\t\u0010<\u001a\u00020\tHÆ\u0003J\u000f\u0010=\u001a\b\u0012\u0004\u0012\u00020\u00030\u0012HÆ\u0003J\t\u0010>\u001a\u00020\u0003HÆ\u0003J\t\u0010?\u001a\u00020\u0015HÆ\u0003J\t\u0010@\u001a\u00020\u000fHÆ\u0003J\t\u0010A\u001a\u00020\u0018HÆ\u0003J»\u0001\u0010B\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u00052\n\b\u0002\u0010\u0006\u001a\u0004\u0018\u00010\u00032\n\b\u0002\u0010\u0007\u001a\u0004\u0018\u00010\u00032\b\b\u0002\u0010\b\u001a\u00020\t2\n\b\u0002\u0010\n\u001a\u0004\u0018\u00010\u00032\n\b\u0002\u0010\u000b\u001a\u0004\u0018\u00010\u00032\n\b\u0002\u0010\f\u001a\u0004\u0018\u00010\u00032\n\b\u0002\u0010\r\u001a\u0004\u0018\u00010\u00032\b\b\u0002\u0010\u000e\u001a\u00020\u000f2\b\b\u0002\u0010\u0010\u001a\u00020\t2\u000e\b\u0002\u0010\u0011\u001a\b\u0012\u0004\u0012\u00020\u00030\u00122\b\b\u0002\u0010\u0013\u001a\u00020\u00032\b\b\u0002\u0010\u0014\u001a\u00020\u00152\b\b\u0002\u0010\u0016\u001a\u00020\u000f2\b\b\u0002\u0010\u0017\u001a\u00020\u0018HÆ\u0001J\u0013\u0010C\u001a\u00020\u000f2\b\u0010D\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010E\u001a\u00020\tHÖ\u0001J\t\u0010F\u001a\u00020\u0003HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u001b\u0010\u001cR\u0011\u0010\u0004\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\u001d\u0010\u001eR\u0013\u0010\u0006\u001a\u0004\u0018\u00010\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u001f\u0010\u001cR\u0013\u0010\u0007\u001a\u0004\u0018\u00010\u0003¢\u0006\b\n\u0000\u001a\u0004\b \u0010\u001cR\u0011\u0010\b\u001a\u00020\t¢\u0006\b\n\u0000\u001a\u0004\b!\u0010\"R\u0013\u0010\n\u001a\u0004\u0018\u00010\u0003¢\u0006\b\n\u0000\u001a\u0004\b#\u0010\u001cR\u0013\u0010\u000b\u001a\u0004\u0018\u00010\u0003¢\u0006\b\n\u0000\u001a\u0004\b$\u0010\u001cR\u0013\u0010\f\u001a\u0004\u0018\u00010\u0003¢\u0006\b\n\u0000\u001a\u0004\b%\u0010\u001cR\u0013\u0010\r\u001a\u0004\u0018\u00010\u0003¢\u0006\b\n\u0000\u001a\u0004\b&\u0010\u001cR\u0011\u0010\u000e\u001a\u00020\u000f¢\u0006\b\n\u0000\u001a\u0004\b'\u0010(R\u0011\u0010\u0010\u001a\u00020\t¢\u0006\b\n\u0000\u001a\u0004\b)\u0010\"R\u0017\u0010\u0011\u001a\b\u0012\u0004\u0012\u00020\u00030\u0012¢\u0006\b\n\u0000\u001a\u0004\b*\u0010+R\u0011\u0010\u0013\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b,\u0010\u001cR\u0011\u0010\u0014\u001a\u00020\u0015¢\u0006\b\n\u0000\u001a\u0004\b-\u0010.R\u0011\u0010\u0016\u001a\u00020\u000f¢\u0006\b\n\u0000\u001a\u0004\b/\u0010(R\u0011\u0010\u0017\u001a\u00020\u0018¢\u0006\b\n\u0000\u001a\u0004\b0\u00101¨\u0006G"}, d2 = {"Lcom/zcplay/shell/runtime/AtomicSlotStore$SlotStateRecord;", "", "moduleId", "", "category", "Lcom/zcplay/shell/api/ModuleCategory;", "activeSlotKey", "activeVersion", "activeVersionCode", "", "activeSha256", "previousSlotKey", "previousVersion", "pendingSlotKey", "confirmed", "", "crashCount", "blacklistedSlotKeys", "", "source", "reloadMode", "Lcom/zcplay/shell/api/ModuleReloadMode;", "licenseRequired", "updatedAtMs", "", "<init>", "(Ljava/lang/String;Lcom/zcplay/shell/api/ModuleCategory;Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ZILjava/util/Set;Ljava/lang/String;Lcom/zcplay/shell/api/ModuleReloadMode;ZJ)V", "getModuleId", "()Ljava/lang/String;", "getCategory", "()Lcom/zcplay/shell/api/ModuleCategory;", "getActiveSlotKey", "getActiveVersion", "getActiveVersionCode", "()I", "getActiveSha256", "getPreviousSlotKey", "getPreviousVersion", "getPendingSlotKey", "getConfirmed", "()Z", "getCrashCount", "getBlacklistedSlotKeys", "()Ljava/util/Set;", "getSource", "getReloadMode", "()Lcom/zcplay/shell/api/ModuleReloadMode;", "getLicenseRequired", "getUpdatedAtMs", "()J", "component1", "component2", "component3", "component4", "component5", "component6", "component7", "component8", "component9", "component10", "component11", "component12", "component13", "component14", "component15", "component16", "copy", "equals", "other", "hashCode", "toString", "shell-runtime"}, k = 1, mv = {2, 2, 0}, xi = 48)
     static final /* data */ class SlotStateRecord {
         private final String activeSha256;
@@ -173,7 +165,6 @@ public final class AtomicSlotStore {
         private final String source;
         private final long updatedAtMs;
 
-        /* JADX WARN: Multi-variable type inference failed */
         public static /* synthetic */ SlotStateRecord copy$default(SlotStateRecord slotStateRecord, String str, ModuleCategory moduleCategory, String str2, String str3, int i, String str4, String str5, String str6, String str7, boolean z, int i2, Set set, String str8, ModuleReloadMode moduleReloadMode, boolean z2, long j, int i3, Object obj) {
             long j2;
             boolean z3;
@@ -203,17 +194,14 @@ public final class AtomicSlotStore {
             return slotStateRecord.copy(str17, moduleCategory2, str10, str11, i4, str12, str13, str14, str15, z4, i5, set2, str16, moduleReloadMode2, z3, j2);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final String getModuleId() {
             return this.moduleId;
         }
 
-        /* JADX INFO: renamed from: component10, reason: from getter */
         public final boolean getConfirmed() {
             return this.confirmed;
         }
 
-        /* JADX INFO: renamed from: component11, reason: from getter */
         public final int getCrashCount() {
             return this.crashCount;
         }
@@ -222,62 +210,50 @@ public final class AtomicSlotStore {
             return this.blacklistedSlotKeys;
         }
 
-        /* JADX INFO: renamed from: component13, reason: from getter */
         public final String getSource() {
             return this.source;
         }
 
-        /* JADX INFO: renamed from: component14, reason: from getter */
         public final ModuleReloadMode getReloadMode() {
             return this.reloadMode;
         }
 
-        /* JADX INFO: renamed from: component15, reason: from getter */
         public final boolean getLicenseRequired() {
             return this.licenseRequired;
         }
 
-        /* JADX INFO: renamed from: component16, reason: from getter */
         public final long getUpdatedAtMs() {
             return this.updatedAtMs;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final ModuleCategory getCategory() {
             return this.category;
         }
 
-        /* JADX INFO: renamed from: component3, reason: from getter */
         public final String getActiveSlotKey() {
             return this.activeSlotKey;
         }
 
-        /* JADX INFO: renamed from: component4, reason: from getter */
         public final String getActiveVersion() {
             return this.activeVersion;
         }
 
-        /* JADX INFO: renamed from: component5, reason: from getter */
         public final int getActiveVersionCode() {
             return this.activeVersionCode;
         }
 
-        /* JADX INFO: renamed from: component6, reason: from getter */
         public final String getActiveSha256() {
             return this.activeSha256;
         }
 
-        /* JADX INFO: renamed from: component7, reason: from getter */
         public final String getPreviousSlotKey() {
             return this.previousSlotKey;
         }
 
-        /* JADX INFO: renamed from: component8, reason: from getter */
         public final String getPreviousVersion() {
             return this.previousVersion;
         }
 
-        /* JADX INFO: renamed from: component9, reason: from getter */
         public final String getPendingSlotKey() {
             return this.pendingSlotKey;
         }
@@ -500,10 +476,6 @@ public final class AtomicSlotStore {
         return atomicSlotStore.activateSlot(verifiedPackage, str, str2, z);
     }
 
-    /* JADX WARN: Code duplicated, block: B:35:0x0096  */
-    /* JADX WARN: Code duplicated, block: B:36:0x0098  */
-    /* JADX WARN: Code duplicated, block: B:42:0x00a6 A[Catch: all -> 0x00a0, TryCatch #1 {all -> 0x00a0, blocks: (B:38:0x009b, B:42:0x00a6, B:43:0x00aa), top: B:58:0x009b }] */
-    /* JADX WARN: Code duplicated, block: B:58:0x009b A[EXC_TOP_SPLITTER, SYNTHETIC] */
     public final boolean activateSlot(ZkModPackageParser.VerifiedPackage pkg, String slotKey, String sourceLabel, boolean markConfirmedImmediately) throws Throwable {
         Object obj;
         String previousSlotKey;
@@ -863,7 +835,6 @@ public final class AtomicSlotStore {
                 }
             }
             List<SlotStateRecord> listSortedWith = CollectionsKt.sortedWith(arrayList2, new Comparator() { // from class: com.zcplay.shell.runtime.AtomicSlotStore$listStatuses$lambda$27$$inlined$sortedBy$1
-                /* JADX WARN: Multi-variable type inference failed */
                 @Override // java.util.Comparator
                 public final int compare(T t, T t2) {
                     return ComparisonsKt.compareValues(((AtomicSlotStore.SlotStateRecord) t).getModuleId(), ((AtomicSlotStore.SlotStateRecord) t2).getModuleId());
@@ -897,7 +868,6 @@ public final class AtomicSlotStore {
         return null;
     }
 
-    /* JADX WARN: Code duplicated, block: B:16:0x003f A[EXC_TOP_SPLITTER, SYNTHETIC] */
     private final void fpEnforceImmutableGrants(File file) {
         for (File file2 : FilesKt.walkTopDown(file)) {
             if (file2.isFile()) {

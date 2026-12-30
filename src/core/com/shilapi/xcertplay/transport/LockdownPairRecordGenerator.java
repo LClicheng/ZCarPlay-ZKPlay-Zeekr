@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.transport;
 
-/* JADX INFO: compiled from: LockdownPairRecord.kt */
 @kotlin.Metadata(d1 = {"\u0000 \n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0012\n\u0000\n\u0002\u0010\u000e\n\u0002\b\u0003\bÆ\u0002\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J&\u0010\u0004\u001a\u00020\u00052\u0006\u0010\u0006\u001a\u00020\u00072\u0006\u0010\b\u001a\u00020\t2\u0006\u0010\n\u001a\u00020\t2\u0006\u0010\u000b\u001a\u00020\t¨\u0006\f"}, d2 = {"Lcom/shilapi/xcertplay/transport/LockdownPairRecordGenerator;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "generate", "Lcom/shilapi/xcertplay/transport/LockdownPairRecord;", "devicePublicKeyPkcs1Pem", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "wifiAddress", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "hostId", "systemBuid", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class LockdownPairRecordGenerator {
     public static final com.shilapi.xcertplay.transport.LockdownPairRecordGenerator INSTANCE = new com.shilapi.xcertplay.transport.LockdownPairRecordGenerator();

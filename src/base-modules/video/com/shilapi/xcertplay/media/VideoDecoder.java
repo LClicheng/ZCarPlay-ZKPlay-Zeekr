@@ -38,7 +38,6 @@ import kotlin.jvm.internal.Intrinsics;
 import kotlin.jvm.internal.Ref;
 import kotlin.text.StringsKt;
 
-/* JADX INFO: compiled from: VideoDecoder.kt */
 @Metadata(d1 = {"\u0000\u0098\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u000e\n\u0002\b\u0002\n\u0002\u0010\t\n\u0002\b\n\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0016\n\u0002\b\u0002\n\u0002\u0010\u0018\n\u0002\b\u0002\n\u0002\u0010\u0015\n\u0002\b\u0006\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\n\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0012\n\u0002\b\u0006\n\u0002\u0018\u0002\n\u0002\b\u0019\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010 \n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0007\n\u0002\u0018\u0002\n\u0002\b\b\n\u0002\u0018\u0002\n\u0002\b\n\n\u0002\u0010\u0003\n\u0002\b\n\b\u0000\u0018\u0000 ³\u00012\u00020\u0001:\u0004²\u0001³\u0001B»\u0001\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\b\u0010\u0004\u001a\u0004\u0018\u00010\u0005\u0012\u0006\u0010\u0006\u001a\u00020\u0003\u0012\u0006\u0010\u0007\u001a\u00020\u0003\u0012\u0006\u0010\b\u001a\u00020\t\u0012\f\u0010\n\u001a\b\u0012\u0004\u0012\u00020\f0\u000b\u0012\u0012\u0010\r\u001a\u000e\u0012\u0004\u0012\u00020\u000f\u0012\u0004\u0012\u00020\f0\u000e\u0012\n\b\u0002\u0010\u0010\u001a\u0004\u0018\u00010\u000f\u0012\b\b\u0002\u0010\u0011\u001a\u00020\u0012\u0012\u0014\b\u0002\u0010\u0013\u001a\u000e\u0012\u0004\u0012\u00020\u0000\u0012\u0004\u0012\u00020\f0\u000e\u0012\b\b\u0002\u0010\u0014\u001a\u00020\u0003\u0012\b\b\u0002\u0010\u0015\u001a\u00020\t\u0012\b\b\u0002\u0010\u0016\u001a\u00020\t\u0012\b\b\u0002\u0010\u0017\u001a\u00020\t\u0012\b\b\u0002\u0010\u0018\u001a\u00020\t\u0012\b\b\u0002\u0010\u0019\u001a\u00020\t¢\u0006\u0004\b\u001a\u0010\u001bJ\u0006\u0010U\u001a\u00020VJ\u0006\u0010`\u001a\u00020\fJ\u0016\u0010a\u001a\u00020\f2\u0006\u0010b\u001a\u00020c2\u0006\u0010d\u001a\u00020eJ\"\u0010f\u001a\u00020\f2\u0006\u0010g\u001a\u00020e2\b\b\u0002\u0010h\u001a\u00020\u00122\b\b\u0002\u0010i\u001a\u00020\u0012J\u0010\u0010j\u001a\u00020\f2\b\u0010\u0004\u001a\u0004\u0018\u00010\u0005J\u0016\u0010k\u001a\u00020l2\u0006\u0010\u0004\u001a\u00020\u00052\u0006\u0010m\u001a\u00020\tJ\u0016\u0010n\u001a\u00020\t2\u0006\u0010o\u001a\u00020l2\u0006\u0010p\u001a\u00020\u0012J\u000e\u0010t\u001a\u00020\t2\u0006\u0010p\u001a\u00020\u0012J\u0006\u0010u\u001a\u00020\fJ\b\u0010v\u001a\u00020\fH\u0016J\b\u0010w\u001a\u00020\fH\u0002J\u001c\u0010x\u001a\u00020\f2\u0006\u0010y\u001a\u00020\u000f2\n\u0010z\u001a\u00060^j\u0002`_H\u0002J\u0010\u0010|\u001a\u00020\f2\u0006\u0010}\u001a\u00020\tH\u0002J\b\u0010~\u001a\u00020\fH\u0002J\u0011\u0010\u007f\u001a\u00020\f2\u0007\u0010\u0080\u0001\u001a\u00020;H\u0002J\u0012\u0010\u0081\u0001\u001a\u00020\f2\u0007\u0010\u0082\u0001\u001a\u00020\u000fH\u0002J\u0012\u0010\u0083\u0001\u001a\u00020\f2\u0007\u0010\u0082\u0001\u001a\u00020\u000fH\u0002J\u0012\u0010\u0084\u0001\u001a\u00020\f2\u0007\u0010\u0082\u0001\u001a\u00020\u000fH\u0002J6\u0010\u0085\u0001\u001a\u00030\u0086\u00012\u0007\u0010\u0087\u0001\u001a\u00020\u000f2\u000e\u0010\u0088\u0001\u001a\t\u0012\u0004\u0012\u00020e0\u0089\u00012\b\u0010\u008a\u0001\u001a\u00030\u008b\u00012\u0007\u0010\u008c\u0001\u001a\u00020?H\u0002JB\u0010\u008d\u0001\u001a\u0005\u0018\u00010\u008e\u00012\u0007\u0010\u0087\u0001\u001a\u00020\u000f2\u000e\u0010\u0088\u0001\u001a\t\u0012\u0004\u0012\u00020e0\u0089\u00012\u0006\u0010\u0004\u001a\u00020\u00052\b\u0010\u008a\u0001\u001a\u00030\u008b\u00012\t\b\u0002\u0010\u008f\u0001\u001a\u00020\tH\u0002J\u0014\u0010\u0090\u0001\u001a\u0004\u0018\u00010\u000f2\u0007\u0010\u0087\u0001\u001a\u00020\u000fH\u0002J\u0011\u0010\u0091\u0001\u001a\u00020\t2\u0006\u0010b\u001a\u000201H\u0002J\u0014\u0010\u0092\u0001\u001a\u0004\u0018\u00010\u000f2\u0007\u0010\u0087\u0001\u001a\u00020\u000fH\u0002J\u0012\u0010\u0093\u0001\u001a\u0002012\u0007\u0010\u0087\u0001\u001a\u00020\u000fH\u0002J\u0013\u0010\u0094\u0001\u001a\u00020\u00122\b\u0010\u0095\u0001\u001a\u00030\u0096\u0001H\u0002J\u0011\u0010\u0097\u0001\u001a\u00020\f2\u0006\u0010o\u001a\u00020lH\u0002J\u0013\u0010\u0098\u0001\u001a\u00020\f2\b\u0010\u0004\u001a\u0004\u0018\u00010\u0005H\u0002J%\u0010\u0099\u0001\u001a\u00020\f2\u0006\u0010g\u001a\u00020e2\u0007\u0010\u009a\u0001\u001a\u00020\u00122\t\b\u0002\u0010\u009b\u0001\u001a\u00020\u0012H\u0002J\u0012\u0010\u009c\u0001\u001a\u00020\f2\u0007\u0010\u0082\u0001\u001a\u00020\u000fH\u0002J\t\u0010\u009d\u0001\u001a\u00020\fH\u0002J\u0012\u0010 \u0001\u001a\u00020\u00032\u0007\u0010¡\u0001\u001a\u00020\u0012H\u0002J\u0011\u0010¢\u0001\u001a\u00020\f2\u0006\u0010b\u001a\u000201H\u0002J$\u0010£\u0001\u001a\u00020\t2\u0006\u0010b\u001a\u0002012\u0007\u0010¤\u0001\u001a\u00020\u00032\b\u0010¥\u0001\u001a\u00030\u009f\u0001H\u0002J\u0013\u0010¦\u0001\u001a\u00020\f2\b\u0010§\u0001\u001a\u00030\u0086\u0001H\u0002J\u001b\u0010¨\u0001\u001a\u00020\f2\u0007\u0010©\u0001\u001a\u00020\u000f2\u0007\u0010z\u001a\u00030ª\u0001H\u0002J\t\u0010«\u0001\u001a\u00020\fH\u0002J\t\u0010¬\u0001\u001a\u00020\fH\u0002J\t\u0010\u00ad\u0001\u001a\u00020\fH\u0002J\t\u0010®\u0001\u001a\u00020\fH\u0002J\u0013\u0010¯\u0001\u001a\u00020\f2\b\u0010b\u001a\u0004\u0018\u000101H\u0002J\u001a\u0010°\u0001\u001a\u00020\f2\u0006\u0010W\u001a\u00020X2\u0007\u0010±\u0001\u001a\u00020\u0012H\u0002R\u000e\u0010\u0002\u001a\u00020\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0007\u001a\u00020\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\tX\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\n\u001a\b\u0012\u0004\u0012\u00020\f0\u000bX\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010\r\u001a\u000e\u0012\u0004\u0012\u00020\u000f\u0012\u0004\u0012\u00020\f0\u000eX\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010\u0013\u001a\u000e\u0012\u0004\u0012\u00020\u0000\u0012\u0004\u0012\u00020\f0\u000eX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0015\u001a\u00020\tX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0017\u001a\u00020\tX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0018\u001a\u00020\tX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0019\u001a\u00020\tX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u001c\u001a\u00020\u001dX\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\u001e\u001a\u0004\u0018\u00010\u001fX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010 \u001a\u00020!X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\"\u001a\u00020!X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010#\u001a\u00020$X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010%\u001a\u00020$X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010&\u001a\u00020'X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010(\u001a\u00020\u0003X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010)\u001a\u00020\u0012X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010*\u001a\u00020\u0003X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010+\u001a\u00020\u0012X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010,\u001a\u00020\u0012X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010-\u001a\u00020.X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010/\u001a\u00020\tX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u00100\u001a\u0004\u0018\u000101X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u00102\u001a\u0004\u0018\u00010\u0005X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u00103\u001a\u0004\u0018\u000104X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00105\u001a\u00020\u000fX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00106\u001a\u00020\u000fX\u0082\u000e¢\u0006\u0002\n\u0000R\u0014\u00107\u001a\b\u0012\u0004\u0012\u00020\f0\u000bX\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u00108\u001a\u0004\u0018\u000109X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010:\u001a\u0004\u0018\u00010;X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010<\u001a\u00020\tX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0014\u001a\u00020\u0003X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010=\u001a\u00020\u0003X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010>\u001a\u00020?X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010@\u001a\u00020?X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010A\u001a\u00020\tX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010B\u001a\u00020\tX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010C\u001a\u00020\tX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010D\u001a\u00020\tX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010E\u001a\u00020\tX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010F\u001a\u00020\tX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010G\u001a\u00020\tX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010H\u001a\u00020\u0003X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010I\u001a\u00020JX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010K\u001a\u00020LX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010M\u001a\u00020\u0012X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010N\u001a\u00020OX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010P\u001a\u00020QX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010R\u001a\u00020QX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010S\u001a\u00020QX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010T\u001a\u00020QX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010W\u001a\u00020XX\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010Y\u001a\u0004\u0018\u00010XX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010Z\u001a\u00020[X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\\\u001a\u0004\u0018\u000101X\u0082\u000e¢\u0006\u0002\n\u0000R\u0016\u0010]\u001a\n\u0018\u00010^j\u0004\u0018\u0001`_X\u0082\u000e¢\u0006\u0002\n\u0000R\u0011\u0010q\u001a\u00020\t8F¢\u0006\u0006\u001a\u0004\br\u0010sR\u000e\u0010{\u001a\u00020\tX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u009e\u0001\u001a\u00030\u009f\u0001X\u0082\u0004¢\u0006\u0002\n\u0000¨\u0006´\u0001"}, d2 = {"Lcom/shilapi/xcertplay/media/VideoDecoder;", "Ljava/io/Closeable;", "streamType", "", "surface", "Landroid/view/Surface;", "width", "height", "preferSoftwareHevcDecoder", "", "requestKeyFrame", "Lkotlin/Function0;", "", "report", "Lkotlin/Function1;", "", "statsLabel", "pacingDelayNanos", "", "onExit", "operatingRate", "vendorLowLatency", "dedicatedOutputThread", "framesAtOnce", "lowLatencyDecoderFirst", "mtkDecoderTuningEnabled", "<init>", "(ILandroid/view/Surface;IIZLkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function1;Ljava/lang/String;JLkotlin/jvm/functions/Function1;IZZZZZ)V", "pacer", "Lcom/shilapi/xcertplay/media/FramePacer;", "pacingDelay", "Lcom/shilapi/xcertplay/media/PacingDelay;", "queuedPresentationUs", "", "queuedAtNanos", "queuedPaced", "", "queuedBeforePause", "recentPacedSlots", "", "queuedSlot", "lastQueuedNanos", "inputSizeHint", "resumedAtNanos", "lastQueuedLocalNanos", "queue", "Lcom/shilapi/xcertplay/media/VideoDecodeQueue;", "running", "decoder", "Landroid/media/MediaCodec;", "outputSurface", "frameProcessor", "Lcom/zcplay/plugin/sdk/VideoSurfaceProcessor;", "appliedSurfaceHookToken", "lastObservedSurfaceHookToken", "pluginRegistryListener", "parking", "Lcom/shilapi/xcertplay/media/ParkingOutput;", "lastConfig", "Lcom/shilapi/xcertplay/media/VideoJob$Config;", "renderedFrameLogged", "configuredRate", "maximumMtkMode", "Lcom/shilapi/xcertplay/media/MtkDecoderMode;", "configuredMtkMode", "configuredMtkCodec2LowLatency", "configuredVendorLowLatency", "lowLatencyDecoderRefused", "startedLowLatency", "startedPictureOrder", "submittedFrameLogged", "duplicateConfigLogged", "failureReports", "referenceChain", "Lcom/shilapi/xcertplay/media/VideoReferenceChain;", "backlogRecovery", "Lcom/shilapi/xcertplay/media/VideoBacklogRecovery;", "lastKeyFrameRequestNs", "stats", "Lcom/shilapi/xcertplay/media/VideoStats;", "liveReceived", "Ljava/util/concurrent/atomic/AtomicLong;", "liveRendered", "liveDecodeNanos", "liveDecodeSamples", "liveCounters", "Lcom/shilapi/xcertplay/media/LiveVideoCounters;", "thread", "Ljava/lang/Thread;", "outputThread", "outputLock", "Ljava/lang/Object;", "dequeuing", "outputFailure", "Ljava/lang/Exception;", "Lkotlin/Exception;", "start", "configure", "codec", "Lcom/shilapi/xcertplay/airplay/VideoCodec;", "codecData", "", "submit", "nalus", "senderNanos", "arrivalNanos", "setSurface", "requestDetach", "Lcom/shilapi/xcertplay/media/SurfaceDetachRequest;", "park", "awaitDetach", "request", "deadlineNanos", "exited", "getExited", "()Z", "awaitExitUntil", "refreshPicture", "close", "run", "onJobFailure", "stage", "error", "videoOutputLowPriority", "syncVideoWorkerPriority", "visible", "runOutput", "configureDecoder", "config", "dropOperatingRate", "reason", "dropMtkTuning", "dropMtkCodec2LowLatency", "buildFormat", "Landroid/media/MediaFormat;", "mime", "csd", "", "attempt", "Lcom/shilapi/xcertplay/media/DecoderAttempt;", "mtkMode", "tryConfigure", "Lcom/shilapi/xcertplay/media/VideoDecoder$ConfiguredVideoDecoder;", "atOnce", "findLowLatencyDecoder", "listsPictureOrder", "softwareDecoderName", "createDecoder", "localTimeOf", "frame", "Lcom/shilapi/xcertplay/media/VideoJob$Frame;", "detach", "changeSurface", "feed", "receivedNs", "presentNs", "recover", "requestKeyFrameIfDue", "drainBufferInfo", "Landroid/media/MediaCodec$BufferInfo;", "queuedSlotOf", "presentationUs", "drainOutput", "handleOutput", "index", "info", "logOutputFormat", "format", "reportFailure", "context", "", "releaseDecoder", "releaseDecoderAtCurrentPriority", "reconfigureForSurfaceHooks", "closeFrameProcessor", "awaitNotDequeuing", "joinUninterruptibly", "timeoutMillis", "ConfiguredVideoDecoder", "Companion", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class VideoDecoder implements Closeable {
 
@@ -135,7 +134,6 @@ public final class VideoDecoder implements Closeable {
     private static final Companion Companion = new Companion(null);
     private static final byte[] START_CODE = {0, 0, 0, 1};
 
-    /* JADX INFO: compiled from: VideoDecoder.kt */
     @Metadata(k = VideoDecoder.PAUSE_HELD_FRAMES, mv = {2, 2, 0}, xi = 48)
     public static final /* synthetic */ class WhenMappings {
         public static final /* synthetic */ int[] $EnumSwitchMapping$0;
@@ -158,7 +156,6 @@ public final class VideoDecoder implements Closeable {
         }
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
     public VideoDecoder(int i, Surface surface, int i2, int i3, boolean z, Function0<Unit> function0, Function1<? super String, Unit> function1, String str, long j, Function1<? super VideoDecoder, Unit> function2, int i4, boolean z2, boolean z3, boolean z4, boolean z5, boolean z6) {
         MtkDecoderMode mtkDecoderMode;
         Intrinsics.checkNotNullParameter(function0, "requestKeyFrame");
@@ -252,13 +249,11 @@ public final class VideoDecoder implements Closeable {
         } : function2, (i5 & 1024) != 0 ? 0 : i4, (i5 & 2048) != 0 ? false : z2, (i5 & 4096) != 0 ? false : z3, (i5 & 8192) != 0 ? false : z4, (i5 & 16384) != 0 ? false : z5, (i5 & 32768) != 0 ? false : z6);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit _init_$lambda$0(VideoDecoder videoDecoder) {
         Intrinsics.checkNotNullParameter(videoDecoder, "it");
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit pluginRegistryListener$lambda$1(VideoDecoder videoDecoder) {
         String strVideoSurfaceHookToken = PluginRegistry.INSTANCE.videoSurfaceHookToken();
         if (videoDecoder.running && !Intrinsics.areEqual(strVideoSurfaceHookToken, videoDecoder.lastObservedSurfaceHookToken)) {
@@ -322,15 +317,12 @@ public final class VideoDecoder implements Closeable {
         return surfaceDetachRequest;
     }
 
-    /* JADX INFO: renamed from: com.shilapi.xcertplay.media.VideoDecoder$awaitDetach$1, reason: invalid class name */
-    /* JADX INFO: compiled from: VideoDecoder.kt */
     @Metadata(k = VideoDecoder.PAUSE_HELD_FRAMES, mv = {2, 2, 0}, xi = 48)
     static final /* synthetic */ class AnonymousClass1 extends FunctionReferenceImpl implements Function0<Boolean> {
         AnonymousClass1(Object obj) {
             super(0, obj, Thread.class, "isAlive", "isAlive()Z", 0);
         }
 
-        /* JADX INFO: renamed from: invoke, reason: merged with bridge method [inline-methods] */
         public final Boolean m9invoke() {
             return Boolean.valueOf(((Thread) this.receiver).isAlive());
         }
@@ -382,11 +374,6 @@ public final class VideoDecoder implements Closeable {
         this.thread.interrupt();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX WARN: Code duplicated, block: B:10:0x0019  */
-    /* JADX WARN: Code duplicated, block: B:58:0x009d A[Catch: LinkageError -> 0x0180, Exception -> 0x01ad, all -> 0x022c, InterruptedException -> 0x0293, TryCatch #5 {InterruptedException -> 0x0293, all -> 0x022c, blocks: (B:13:0x001f, B:15:0x0023, B:17:0x002b, B:22:0x003d, B:24:0x0043, B:26:0x0047, B:30:0x0050, B:32:0x005a, B:37:0x0064, B:42:0x006d, B:44:0x0075, B:45:0x007c, B:47:0x0080, B:85:0x0141, B:87:0x0145, B:89:0x0149, B:90:0x014c, B:92:0x0154, B:93:0x0159, B:95:0x0161, B:97:0x0165, B:99:0x0169, B:101:0x016d, B:104:0x0175, B:48:0x0088, B:50:0x008c, B:52:0x0090, B:54:0x0094, B:60:0x00a7, B:58:0x009d, B:61:0x00b3, B:63:0x00c1, B:65:0x00dc, B:66:0x00e2, B:67:0x00fb, B:69:0x00ff, B:70:0x010a, B:72:0x010e, B:73:0x0119, B:75:0x011d, B:77:0x0121, B:78:0x012d, B:80:0x0131, B:81:0x0135, B:83:0x0139, B:105:0x017a, B:106:0x017f, B:108:0x0181, B:111:0x0187, B:113:0x018d, B:117:0x0195, B:118:0x01ac, B:121:0x01b0, B:123:0x01b6, B:126:0x01bd), top: B:191:0x001f, outer: #0 }] */
-    /* JADX WARN: Code duplicated, block: B:61:0x00b3 A[Catch: LinkageError -> 0x0180, Exception -> 0x01ad, all -> 0x022c, InterruptedException -> 0x0293, TryCatch #5 {InterruptedException -> 0x0293, all -> 0x022c, blocks: (B:13:0x001f, B:15:0x0023, B:17:0x002b, B:22:0x003d, B:24:0x0043, B:26:0x0047, B:30:0x0050, B:32:0x005a, B:37:0x0064, B:42:0x006d, B:44:0x0075, B:45:0x007c, B:47:0x0080, B:85:0x0141, B:87:0x0145, B:89:0x0149, B:90:0x014c, B:92:0x0154, B:93:0x0159, B:95:0x0161, B:97:0x0165, B:99:0x0169, B:101:0x016d, B:104:0x0175, B:48:0x0088, B:50:0x008c, B:52:0x0090, B:54:0x0094, B:60:0x00a7, B:58:0x009d, B:61:0x00b3, B:63:0x00c1, B:65:0x00dc, B:66:0x00e2, B:67:0x00fb, B:69:0x00ff, B:70:0x010a, B:72:0x010e, B:73:0x0119, B:75:0x011d, B:77:0x0121, B:78:0x012d, B:80:0x0131, B:81:0x0135, B:83:0x0139, B:105:0x017a, B:106:0x017f, B:108:0x0181, B:111:0x0187, B:113:0x018d, B:117:0x0195, B:118:0x01ac, B:121:0x01b0, B:123:0x01b6, B:126:0x01bd), top: B:191:0x001f, outer: #0 }] */
-    /* JADX WARN: Code duplicated, block: B:66:0x00e2 A[Catch: LinkageError -> 0x0180, Exception -> 0x01ad, all -> 0x022c, InterruptedException -> 0x0293, TryCatch #5 {InterruptedException -> 0x0293, all -> 0x022c, blocks: (B:13:0x001f, B:15:0x0023, B:17:0x002b, B:22:0x003d, B:24:0x0043, B:26:0x0047, B:30:0x0050, B:32:0x005a, B:37:0x0064, B:42:0x006d, B:44:0x0075, B:45:0x007c, B:47:0x0080, B:85:0x0141, B:87:0x0145, B:89:0x0149, B:90:0x014c, B:92:0x0154, B:93:0x0159, B:95:0x0161, B:97:0x0165, B:99:0x0169, B:101:0x016d, B:104:0x0175, B:48:0x0088, B:50:0x008c, B:52:0x0090, B:54:0x0094, B:60:0x00a7, B:58:0x009d, B:61:0x00b3, B:63:0x00c1, B:65:0x00dc, B:66:0x00e2, B:67:0x00fb, B:69:0x00ff, B:70:0x010a, B:72:0x010e, B:73:0x0119, B:75:0x011d, B:77:0x0121, B:78:0x012d, B:80:0x0131, B:81:0x0135, B:83:0x0139, B:105:0x017a, B:106:0x017f, B:108:0x0181, B:111:0x0187, B:113:0x018d, B:117:0x0195, B:118:0x01ac, B:121:0x01b0, B:123:0x01b6, B:126:0x01bd), top: B:191:0x001f, outer: #0 }] */
     public final void run() {
         boolean z;
         SurfaceDetachRequest request;
@@ -600,7 +587,6 @@ public final class VideoDecoder implements Closeable {
         Result.constructor-impl(Unit.INSTANCE);
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     private final void fpOpOnJobFailure(String str, Exception exc) throws NoWhenBranchMatchedException {
         if (this.running) {
             DiagnosticLog.e(TAG, "video decoder job failed: " + str, exc);
@@ -635,7 +621,6 @@ public final class VideoDecoder implements Closeable {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void fpRunOut() {
         MediaCodec mediaCodec;
         int iDequeueOutputBuffer;
@@ -721,7 +706,6 @@ public final class VideoDecoder implements Closeable {
         }
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     private final void fpConfigureUnpacker(VideoJob.Config config) throws NoWhenBranchMatchedException {
         List listListOfNotNull;
         String strFpLookupLowLatencyUnpacker;
@@ -937,7 +921,6 @@ public final class VideoDecoder implements Closeable {
         this.operatingRate = 0;
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     private final void fpOpDropMtkTuning(String str) throws NoWhenBranchMatchedException {
         MtkDecoderMode mtkDecoderMode = this.configuredMtkMode;
         if (mtkDecoderMode == MtkDecoderMode.NONE) {
@@ -984,7 +967,6 @@ public final class VideoDecoder implements Closeable {
         return mediaFormatCreateVideoFormat;
     }
 
-    /* JADX INFO: compiled from: VideoDecoder.kt */
     @Metadata(d1 = {"\u0000.\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0018\u0002\n\u0002\b\r\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0010\b\n\u0002\b\u0002\b\u0082\b\u0018\u00002\u00020\u0001B\u001f\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\u0006\u0010\u0006\u001a\u00020\u0007¢\u0006\u0004\b\b\u0010\tJ\t\u0010\u0010\u001a\u00020\u0003HÆ\u0003J\t\u0010\u0011\u001a\u00020\u0005HÆ\u0003J\t\u0010\u0012\u001a\u00020\u0007HÆ\u0003J'\u0010\u0013\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u00052\b\b\u0002\u0010\u0006\u001a\u00020\u0007HÆ\u0001J\u0013\u0010\u0014\u001a\u00020\u00152\b\u0010\u0016\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010\u0017\u001a\u00020\u0018HÖ\u0001J\t\u0010\u0019\u001a\u00020\u0005HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\n\u0010\u000bR\u0011\u0010\u0004\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\f\u0010\rR\u0011\u0010\u0006\u001a\u00020\u0007¢\u0006\b\n\u0000\u001a\u0004\b\u000e\u0010\u000f¨\u0006\u001a"}, d2 = {"Lcom/shilapi/xcertplay/media/VideoDecoder$ConfiguredVideoDecoder;", "", "codec", "Landroid/media/MediaCodec;", "codecName", "", "mtkMode", "Lcom/shilapi/xcertplay/media/MtkDecoderMode;", "<init>", "(Landroid/media/MediaCodec;Ljava/lang/String;Lcom/shilapi/xcertplay/media/MtkDecoderMode;)V", "getCodec", "()Landroid/media/MediaCodec;", "getCodecName", "()Ljava/lang/String;", "getMtkMode", "()Lcom/shilapi/xcertplay/media/MtkDecoderMode;", "component1", "component2", "component3", "copy", "equals", "", "other", "hashCode", "", "toString", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static final /* data */ class ConfiguredVideoDecoder {
         private final MediaCodec codec;
@@ -1004,17 +986,14 @@ public final class VideoDecoder implements Closeable {
             return configuredVideoDecoder.copy(mediaCodec, str, mtkDecoderMode);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final MediaCodec getCodec() {
             return this.codec;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final String getCodecName() {
             return this.codecName;
         }
 
-        /* JADX INFO: renamed from: component3, reason: from getter */
         public final MtkDecoderMode getMtkMode() {
             return this.mtkMode;
         }
@@ -1074,32 +1053,6 @@ public final class VideoDecoder implements Closeable {
         return videoDecoder.fpAttemptConfigure(str, list, surface, decoderAttempt, z);
     }
 
-    /* JADX WARN: Code duplicated, block: B:102:0x0161  */
-    /* JADX WARN: Code duplicated, block: B:103:0x0162  */
-    /* JADX WARN: Code duplicated, block: B:106:0x016b A[Catch: Exception -> 0x0180, TryCatch #7 {Exception -> 0x0180, blocks: (B:88:0x0128, B:93:0x014c, B:96:0x0153, B:100:0x0159, B:104:0x0163, B:106:0x016b, B:111:0x0176, B:92:0x0142, B:89:0x0133), top: B:163:0x0128, inners: #2 }] */
-    /* JADX WARN: Code duplicated, block: B:108:0x0171  */
-    /* JADX WARN: Code duplicated, block: B:109:0x0174  */
-    /* JADX WARN: Code duplicated, block: B:138:0x01cd A[Catch: all -> 0x01d9, TryCatch #11 {all -> 0x01d9, blocks: (B:136:0x01c5, B:138:0x01cd, B:140:0x01d4), top: B:171:0x01c5 }] */
-    /* JADX WARN: Code duplicated, block: B:139:0x01d3  */
-    /* JADX WARN: Code duplicated, block: B:146:0x01ec  */
-    /* JADX WARN: Code duplicated, block: B:149:0x00cf A[EXC_TOP_SPLITTER, SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:14:0x002d A[Catch: Exception -> 0x01aa, TRY_ENTER, TRY_LEAVE, TryCatch #4 {Exception -> 0x01aa, blocks: (B:7:0x0017, B:14:0x002d), top: B:157:0x0017 }] */
-    /* JADX WARN: Code duplicated, block: B:167:0x0086 A[EXC_TOP_SPLITTER, SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:22:0x0051  */
-    /* JADX WARN: Code duplicated, block: B:26:0x0058  */
-    /* JADX WARN: Code duplicated, block: B:27:0x005a  */
-    /* JADX WARN: Code duplicated, block: B:31:0x0065  */
-    /* JADX WARN: Code duplicated, block: B:47:0x00a1  */
-    /* JADX WARN: Code duplicated, block: B:49:0x00a4 A[Catch: Exception -> 0x009c, TRY_LEAVE, TryCatch #9 {Exception -> 0x009c, blocks: (B:39:0x0086, B:41:0x008c, B:49:0x00a4, B:52:0x00ae, B:54:0x00b2, B:57:0x00b9), top: B:167:0x0086 }] */
-    /* JADX WARN: Code duplicated, block: B:52:0x00ae A[Catch: Exception -> 0x009c, TRY_ENTER, TryCatch #9 {Exception -> 0x009c, blocks: (B:39:0x0086, B:41:0x008c, B:49:0x00a4, B:52:0x00ae, B:54:0x00b2, B:57:0x00b9), top: B:167:0x0086 }] */
-    /* JADX WARN: Code duplicated, block: B:59:0x00be A[Catch: Exception -> 0x018d, TRY_ENTER, TryCatch #3 {Exception -> 0x018d, blocks: (B:36:0x007c, B:50:0x00a8, B:60:0x00c2, B:61:0x00c9, B:59:0x00be), top: B:155:0x007c }] */
-    /* JADX WARN: Code duplicated, block: B:79:0x010c A[ADDED_TO_REGION] */
-    /* JADX WARN: Code duplicated, block: B:83:0x0116  */
-    /* JADX WARN: Code duplicated, block: B:85:0x0119 A[Catch: Exception -> 0x00e4, TRY_LEAVE, TryCatch #13 {Exception -> 0x00e4, blocks: (B:67:0x00dc, B:80:0x010e, B:85:0x0119), top: B:175:0x00dc }] */
-    /* JADX WARN: Code duplicated, block: B:95:0x0152  */
-    /* JADX WARN: Code duplicated, block: B:98:0x0157  */
-    /* JADX WARN: Code duplicated, block: B:99:0x0158  */
-    /* JADX WARN: Instruction removed from duplicated block: B:146:0x01ec, please report this as an issue */
     private final ConfiguredVideoDecoder fpAttemptConfigure(String str, List<byte[]> list, Surface surface, DecoderAttempt decoderAttempt, boolean z) {
         DecoderAttempt decoderAttempt2;
         long jNanoTime;
@@ -1933,7 +1886,6 @@ public final class VideoDecoder implements Closeable {
         }
     }
 
-    /* JADX WARN: Code duplicated, block: B:16:0x001c  */
     private final void fpOpChangeSurface(Surface surface) {
         boolean z;
         synchronized (this.outputLock) {
@@ -2027,7 +1979,6 @@ public final class VideoDecoder implements Closeable {
         }
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     static /* synthetic */ void feed$default(VideoDecoder videoDecoder, byte[] bArr, long j, long j2, int i, Object obj) throws NoWhenBranchMatchedException {
         if ((i & 4) != 0) {
             j2 = 0;
@@ -2035,7 +1986,6 @@ public final class VideoDecoder implements Closeable {
         videoDecoder.feed(bArr, j, j2);
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     private final void feed(byte[] nalus, long receivedNs, long presentNs) throws NoWhenBranchMatchedException {
         byte[] annexB = MediaCodecSupport.INSTANCE.toAnnexB(nalus);
         VideoJob.Config config = this.lastConfig;
@@ -2138,7 +2088,6 @@ public final class VideoDecoder implements Closeable {
         recover("video frame exceeded codec input capacity");
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit feed$lambda$50(VideoDecoder videoDecoder, MediaCodec mediaCodec) {
         if (videoDecoder.outputThread == null) {
             videoDecoder.drainOutput(mediaCodec);
@@ -2146,7 +2095,6 @@ public final class VideoDecoder implements Closeable {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final int feed$lambda$51(MediaCodec mediaCodec) {
         return mediaCodec.dequeueInputBuffer(10000L);
     }
@@ -2378,7 +2326,6 @@ public final class VideoDecoder implements Closeable {
         fpShutSliceProcessor();
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     private final void fpOpReconfigureForSurfaceHooks() throws NoWhenBranchMatchedException {
         String strVideoSurfaceHookToken = PluginRegistry.INSTANCE.videoSurfaceHookToken();
         this.lastObservedSurfaceHookToken = strVideoSurfaceHookToken;
@@ -2465,7 +2412,6 @@ public final class VideoDecoder implements Closeable {
         }
     }
 
-    /* JADX INFO: compiled from: VideoDecoder.kt */
     @Metadata(d1 = {"\u0000(\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\t\n\u0002\b\b\n\u0002\u0010\u0012\n\u0002\b\u0003\b\u0082\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003R\u000e\u0010\u0004\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0007X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\tX\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\n\u001a\u00020\tX\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u000b\u001a\u00020\tX\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\f\u001a\u00020\tX\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\r\u001a\u00020\tX\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u000e\u001a\u00020\tX\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u000f\u001a\u00020\tX\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0010\u001a\u00020\u0007X\u0086T¢\u0006\u0002\n\u0000R\u0011\u0010\u0011\u001a\u00020\u0012¢\u0006\b\n\u0000\u001a\u0004\b\u0013\u0010\u0014¨\u0006\u0015"}, d2 = {"Lcom/shilapi/xcertplay/media/VideoDecoder$Companion;", "", "<init>", "()V", "TAG", "", "MAX_INPUT_SIZE", "", "OUTPUT_TIMEOUT_US", "", "OUTPUT_IDLE_WAIT_MS", "OUTPUT_EXIT_WAIT_MS", "INPUT_TIMEOUT_US", "MAX_PACING_AHEAD_NS", "STILL_GAP_NS", "SENDER_PAUSE_NS", "PAUSE_HELD_FRAMES", "START_CODE", "", "getSTART_CODE", "()[B", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static final class Companion {
         public /* synthetic */ Companion(DefaultConstructorMarker defaultConstructorMarker) {

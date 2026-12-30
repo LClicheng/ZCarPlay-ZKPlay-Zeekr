@@ -1,11 +1,9 @@
 package com.shilapi.xcertplay.airplay;
 
-/* JADX INFO: compiled from: CarPlayNativeProfile.kt */
 @kotlin.Metadata(d1 = {"\u0000\"\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0012\n\u0002\b\u0002\n\u0002\u0010\b\n\u0002\b\u0003\bÀ\u0002\u0018\u00002\u00020\u0001:\u0001\fB\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0010\u0010\u0004\u001a\u0004\u0018\u00010\u00052\u0006\u0010\u0006\u001a\u00020\u0007J\"\u0010\b\u001a\u0004\u0018\u00010\u00052\u0006\u0010\u0006\u001a\u00020\u00072\u0006\u0010\t\u001a\u00020\n2\u0006\u0010\u000b\u001a\u00020\nH\u0002¨\u0006\r"}, d2 = {"Lcom/shilapi/xcertplay/airplay/BufferedCookieMetadata;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "parse", "Lcom/shilapi/xcertplay/airplay/BufferedCookieMetadata$Format;", "bytes", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "aac", "start", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "end", "Format", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class BufferedCookieMetadata {
     public static final com.shilapi.xcertplay.airplay.BufferedCookieMetadata INSTANCE = new com.shilapi.xcertplay.airplay.BufferedCookieMetadata();
 
-    /* JADX INFO: compiled from: CarPlayNativeProfile.kt */
     @kotlin.Metadata(d1 = {"\u0000 \n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\b\n\u0002\b\r\n\u0002\u0010\u000b\n\u0002\b\u0004\b\u0086\b\u0018\u00002\u00020\u0001B\u001f\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\u0006\u0010\u0006\u001a\u00020\u0005¢\u0006\u0004\b\u0007\u0010\bJ\t\u0010\u000e\u001a\u00020\u0003HÆ\u0003J\t\u0010\u000f\u001a\u00020\u0005HÆ\u0003J\t\u0010\u0010\u001a\u00020\u0005HÆ\u0003J'\u0010\u0011\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u00052\b\b\u0002\u0010\u0006\u001a\u00020\u0005HÆ\u0001J\u0013\u0010\u0012\u001a\u00020\u00132\b\u0010\u0014\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010\u0015\u001a\u00020\u0005HÖ\u0001J\t\u0010\u0016\u001a\u00020\u0003HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\t\u0010\nR\u0011\u0010\u0004\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\u000b\u0010\fR\u0011\u0010\u0006\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\r\u0010\f¨\u0006\u0017"}, d2 = {"Lcom/shilapi/xcertplay/airplay/BufferedCookieMetadata$Format;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "codec", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "channels", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "sampleRate", "<init>", "(Ljava/lang/String;II)V", "getCodec", "()Ljava/lang/String;", "getChannels", "()I", "getSampleRate", "component1", "component2", "component3", "copy", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", "hashCode", "toString", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final /* data */ class Format {
         private final int channels;
@@ -25,17 +23,14 @@ public final class BufferedCookieMetadata {
             return format.copy(str, i, i2);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final java.lang.String getCodec() {
             return this.codec;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final int getChannels() {
             return this.channels;
         }
 
-        /* JADX INFO: renamed from: component3, reason: from getter */
         public final int getSampleRate() {
             return this.sampleRate;
         }
@@ -87,9 +82,6 @@ public final class BufferedCookieMetadata {
     private BufferedCookieMetadata() {
     }
 
-    /* JADX WARN: Code duplicated, block: B:77:0x00fa A[LOOP:0: B:7:0x0014->B:77:0x00fa, LOOP_END] */
-    /* JADX WARN: Code duplicated, block: B:84:0x00f9 A[SYNTHETIC] */
-    /* JADX WARN: Failed to restore switch over string. Please report as a decompilation issue */
     public final com.shilapi.xcertplay.airplay.BufferedCookieMetadata.Format parse(byte[] bytes) {
         int i;
         int i2;

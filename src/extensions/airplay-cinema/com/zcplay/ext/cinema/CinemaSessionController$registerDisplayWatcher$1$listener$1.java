@@ -5,18 +5,15 @@ import kotlin.Metadata;
 import kotlin.jvm.functions.Function1;
 import kotlin.jvm.internal.Intrinsics;
 
-/* JADX INFO: compiled from: CinemaSessionController.kt */
 @Metadata(d1 = {"\u0000\u0019\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0002\n\u0000\n\u0002\u0010\b\n\u0002\b\u0003*\u0001\u0000\b\n\u0018\u00002\u00020\u0001J\u0010\u0010\u0002\u001a\u00020\u00032\u0006\u0010\u0004\u001a\u00020\u0005H\u0016J\u0010\u0010\u0006\u001a\u00020\u00032\u0006\u0010\u0004\u001a\u00020\u0005H\u0016J\u0010\u0010\u0007\u001a\u00020\u00032\u0006\u0010\u0004\u001a\u00020\u0005H\u0016¨\u0006\b"}, d2 = {"com/zcplay/ext/cinema/CinemaSessionController$registerDisplayWatcher$1$listener$1", "Landroid/hardware/display/DisplayManager$DisplayListener;", "onDisplayAdded", "", "displayId", "", "onDisplayRemoved", "onDisplayChanged", AirPlayCinemaExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class CinemaSessionController$registerDisplayWatcher$1$listener$1 implements DisplayManager.DisplayListener {
     final /* synthetic */ CinemaSessionController $this_runCatching;
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final CinemaUiState onDisplayAdded$lambda$0(CinemaUiState cinemaUiState) {
         Intrinsics.checkNotNullParameter(cinemaUiState, "it");
         return cinemaUiState;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final CinemaUiState onDisplayRemoved$lambda$1(CinemaUiState cinemaUiState) {
         Intrinsics.checkNotNullParameter(cinemaUiState, "it");
         return cinemaUiState;

@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay;
 
-/* JADX INFO: compiled from: SidePanelRestoreArrowView.kt */
 @kotlin.Metadata(d1 = {"\u0000T\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u0007\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\b\n\u0002\b\u0006\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0002\n\u0000\n\u0002\u0010\u000b\n\u0002\b\b\n\u0002\u0018\u0002\n\u0002\b\u0004\b\u0000\u0018\u0000 +2\u00020\u0001:\u0001+B\u000f\u0012\u0006\u0010\u0002\u001a\u00020\u0003¢\u0006\u0004\b\u0004\u0010\u0005J\u0012\u0010\u001a\u001a\u000e\u0012\u0004\u0012\u00020\u0014\u0012\u0004\u0012\u00020\u00140\u001bJ\u0010\u0010\u001c\u001a\u00020\u001d2\u0006\u0010\u001e\u001a\u00020\u001fH\u0014J0\u0010 \u001a\u00020\u001d2\u0006\u0010!\u001a\u00020\u001f2\u0006\u0010\"\u001a\u00020\u00142\u0006\u0010#\u001a\u00020\u00142\u0006\u0010$\u001a\u00020\u00142\u0006\u0010%\u001a\u00020\u0014H\u0014J\u0010\u0010&\u001a\u00020\u001d2\u0006\u0010'\u001a\u00020(H\u0014J\u0010\u0010)\u001a\u00020\u00072\u0006\u0010\u0013\u001a\u00020\u0007H\u0002J\u0010\u0010*\u001a\u00020\u00142\u0006\u0010\u0013\u001a\u00020\u0007H\u0002R\u000e\u0010\u0006\u001a\u00020\u0007X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\tX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\n\u001a\u00020\tX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u000b\u001a\u00020\tX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\f\u001a\u00020\rX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u000e\u001a\u00020\rX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u000f\u001a\u00020\u0010X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0011\u001a\u00020\u0010X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0012\u001a\u00020\u0010X\u0082\u0004¢\u0006\u0002\n\u0000R$\u0010\u0015\u001a\u00020\u00142\u0006\u0010\u0013\u001a\u00020\u0014@FX\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b\u0016\u0010\u0017\"\u0004\b\u0018\u0010\u0019¨\u0006,"}, d2 = {"Lcom/shilapi/xcertplay/SidePanelRestoreArrowView;", "Landroid/view/View;", "context", "Landroid/content/Context;", "<init>", "(Landroid/content/Context;)V", "density", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "pillPath", "Landroid/graphics/Path;", "borderPath", "chevronPath", "pillRect", "Landroid/graphics/RectF;", "borderRect", "fillPaint", "Landroid/graphics/Paint;", "borderPaint", "chevronPaint", "value", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "edge", "getEdge", "()I", "setEdge", "(I)V", "preferredSize", "Lkotlin/Pair;", "dispatchSetPressed", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "pressed", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "onLayout", "changed", "left", "top", "right", "bottom", "onDraw", "canvas", "Landroid/graphics/Canvas;", "dp", "dpInt", "Companion", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class SidePanelRestoreArrowView extends android.view.View {
 
@@ -51,7 +50,6 @@ public final class SidePanelRestoreArrowView extends android.view.View {
     private final android.graphics.Path pillPath;
     private final android.graphics.RectF pillRect;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
     public SidePanelRestoreArrowView(android.content.Context context) {
         super(context);
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(context, "context");
@@ -81,7 +79,6 @@ public final class SidePanelRestoreArrowView extends android.view.View {
         setContentDescription(context.getString(com.shilapi.xcertplay.host.R.string.side_panel_show));
     }
 
-    /* JADX INFO: renamed from: fpFetchEdge, reason: from getter */
     public final int getEdge() {
         return this.edge;
     }
@@ -174,7 +171,6 @@ public final class SidePanelRestoreArrowView extends android.view.View {
         return java.lang.Math.round(value * this.density);
     }
 
-    /* JADX INFO: compiled from: SidePanelRestoreArrowView.kt */
     @kotlin.Metadata(d1 = {"\u0000\u001c\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\u0007\n\u0002\b\u0006\n\u0002\u0010\b\n\u0002\b\u0006\b\u0082\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003R\u000e\u0010\u0004\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0007\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\t\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\n\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u000b\u001a\u00020\fX\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\r\u001a\u00020\fX\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u000e\u001a\u00020\fX\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u000f\u001a\u00020\fX\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0010\u001a\u00020\fX\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0011\u001a\u00020\fX\u0086T¢\u0006\u0002\n\u0000¨\u0006\u0012"}, d2 = {"Lcom/shilapi/xcertplay/SidePanelRestoreArrowView$Companion;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "HIT_SIZE_DP", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "PILL_WIDTH_DP", "PILL_HEIGHT_DP", "PILL_RADIUS_DP", "CHEVRON_HALF_DEPTH_DP", "CHEVRON_HALF_SPAN_DP", "FILL_COLOR_NORMAL", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "FILL_COLOR_PRESSED", "BORDER_COLOR_NORMAL", "BORDER_COLOR_PRESSED", "CHEVRON_COLOR_NORMAL", "CHEVRON_COLOR_PRESSED", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static final class Companion {
         public /* synthetic */ Companion(kotlin.jvm.internal.DefaultConstructorMarker defaultConstructorMarker) {

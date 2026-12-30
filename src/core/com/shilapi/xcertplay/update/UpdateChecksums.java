@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.update;
 
-/* JADX INFO: compiled from: UpdateChecksums.kt */
 @kotlin.Metadata(d1 = {"\u00004\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010$\n\u0002\u0010\u000e\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0002\b\u0005\bÀ\u0002\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J!\u0010\u0006\u001a\u000e\u0012\u0004\u0012\u00020\b\u0012\u0004\u0012\u00020\b0\u00072\u0006\u0010\t\u001a\u00020\bH\u0000¢\u0006\u0002\b\nJ\u0015\u0010\u000b\u001a\u00020\b2\u0006\u0010\f\u001a\u00020\rH\u0000¢\u0006\u0002\b\u000eJ\u0015\u0010\u000b\u001a\u00020\b2\u0006\u0010\u000f\u001a\u00020\u0010H\u0000¢\u0006\u0002\b\u000eJ1\u0010\u0011\u001a\u00020\u00122\u0012\u0010\u0013\u001a\u000e\u0012\u0004\u0012\u00020\b\u0012\u0004\u0012\u00020\b0\u00072\u0006\u0010\u0014\u001a\u00020\b2\u0006\u0010\u0015\u001a\u00020\bH\u0000¢\u0006\u0002\b\u0016R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082\u0004¢\u0006\u0002\n\u0000¨\u0006\u0017"}, d2 = {"Lcom/shilapi/xcertplay/update/UpdateChecksums;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "LINE", "Lkotlin/text/Regex;", "parse", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "text", "parse$common", "sha256Hex", "file", "Ljava/io/File;", "sha256Hex$common", "source", "Ljava/io/InputStream;", "matches", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "expected", "fileName", "actualHex", "matches$common", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class UpdateChecksums {
     public static final com.shilapi.xcertplay.update.UpdateChecksums INSTANCE = new com.shilapi.xcertplay.update.UpdateChecksums();
@@ -18,7 +17,6 @@ public final class UpdateChecksums {
         }));
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Pair parse$lambda$1(java.lang.String str) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, "line");
         kotlin.text.MatchResult matchResultFind$default = kotlin.text.Regex.find$default(LINE, kotlin.text.StringsKt.trim(str).toString(), 0, 2, (java.lang.Object) null);
@@ -68,7 +66,6 @@ public final class UpdateChecksums {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final java.lang.CharSequence sha256Hex$lambda$3(byte b) {
         java.lang.String str = java.lang.String.format("%02x", java.util.Arrays.copyOf(new java.lang.Object[]{java.lang.Byte.valueOf(b)}, 1));
         kotlin.jvm.internal.Intrinsics.checkNotNullExpressionValue(str, "format(...)");

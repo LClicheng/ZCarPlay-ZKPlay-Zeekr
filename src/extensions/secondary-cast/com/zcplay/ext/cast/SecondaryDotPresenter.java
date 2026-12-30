@@ -24,7 +24,6 @@ import kotlin.jvm.internal.Intrinsics;
 import kotlin.math.MathKt;
 import kotlin.ranges.RangesKt;
 
-/* JADX INFO: compiled from: SecondaryBoardManager.kt */
 @Metadata(d1 = {"\u00004\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\u0010\b\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\bÀ\u0002\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J*\u0010\t\u001a\u00020\n2\u0006\u0010\u000b\u001a\u00020\f2\u0006\u0010\r\u001a\u00020\u00062\u0012\u0010\u000e\u001a\u000e\u0012\u0004\u0012\u00020\u0006\u0012\u0004\u0012\u00020\n0\u000fJ\u000e\u0010\u0010\u001a\u00020\n2\u0006\u0010\r\u001a\u00020\u0006J\u0006\u0010\u0011\u001a\u00020\nR*\u0010\u0004\u001a\u001e\u0012\u0004\u0012\u00020\u0006\u0012\u0004\u0012\u00020\u00070\u0005j\u000e\u0012\u0004\u0012\u00020\u0006\u0012\u0004\u0012\u00020\u0007`\bX\u0082\u0004¢\u0006\u0002\n\u0000¨\u0006\u0012"}, d2 = {"Lcom/zcplay/ext/cast/SecondaryDotPresenter;", "", "<init>", "()V", "shown", "Ljava/util/LinkedHashMap;", "", "Landroid/app/Presentation;", "Lkotlin/collections/LinkedHashMap;", "show", "", "hostActivity", "Landroid/app/Activity;", "displayId", "onTap", "Lkotlin/Function1;", "hide", "hideAll", SecondaryCastExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class SecondaryDotPresenter {
     public static final SecondaryDotPresenter INSTANCE = new SecondaryDotPresenter();
@@ -103,7 +102,6 @@ public final class SecondaryDotPresenter {
         return MathKt.roundToInt(i * f);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void show$lambda$5$lambda$2$lambda$1(Function1 function1, int i, View view) {
         function1.invoke(Integer.valueOf(i));
     }

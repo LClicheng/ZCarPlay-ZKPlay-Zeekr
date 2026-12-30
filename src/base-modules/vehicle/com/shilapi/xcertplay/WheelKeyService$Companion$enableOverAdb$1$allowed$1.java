@@ -6,7 +6,6 @@ import kotlin.jvm.functions.Function1;
 import kotlin.jvm.internal.FunctionReferenceImpl;
 import kotlin.jvm.internal.Intrinsics;
 
-/* JADX INFO: compiled from: WheelKeyService.kt */
 @Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
 final /* synthetic */ class WheelKeyService$Companion$enableOverAdb$1$allowed$1 extends FunctionReferenceImpl implements Function1<String, String> {
     WheelKeyService$Companion$enableOverAdb$1$allowed$1(Object obj) {

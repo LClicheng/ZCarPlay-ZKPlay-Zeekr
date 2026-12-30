@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay;
 
-/* JADX INFO: compiled from: CarPlayFloatingFolderCoordinator.kt */
 @kotlin.Metadata(d1 = {"\u0000ì\u0001\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0007\n\u0000\n\u0002\u0010\b\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\u0010\u000e\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0010\u000b\n\u0002\b\b\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\t\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\t\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0018\n\u0002\u0010 \n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b%\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\t\n\u0002\u0018\u0002\n\u0002\b\u0012\b\u0000\u0018\u0000 µ\u00012\u00020\u0001:\u0002µ\u0001B%\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\f\u0010\u0006\u001a\b\u0012\u0004\u0012\u00020\b0\u0007¢\u0006\u0004\b\t\u0010\nJ\b\u0010\u000f\u001a\u00020\u0010H\u0002J\u0010\u0010\u0011\u001a\u00020\u00122\u0006\u0010\u0013\u001a\u00020\u0012H\u0002J\u0010\u0010\u0014\u001a\u00020\u00102\u0006\u0010\u0013\u001a\u00020\u0010H\u0002J4\u0010L\u001a\u0004\u0018\u00010\u00172\u0006\u0010M\u001a\u00020N2\u0006\u0010O\u001a\u00020\u00012\f\u0010P\u001a\b\u0012\u0004\u0012\u00020\u00120\u00072\f\u0010Q\u001a\b\u0012\u0004\u0012\u00020\u00120\u0007J\u0006\u0010R\u001a\u00020\bJ\u0006\u0010S\u001a\u00020\bJ\u0006\u0010T\u001a\u00020&J\u0006\u0010U\u001a\u00020\bJN\u0010V\u001a\u00020\b2\u0006\u0010W\u001a\u00020\u00122\u0006\u0010X\u001a\u00020\u00122\u0006\u0010Y\u001a\u00020\u00122\u0006\u0010Z\u001a\u00020&2\u0006\u0010[\u001a\u00020\u00122\u0006\u0010\\\u001a\u00020\u00122\u0006\u0010]\u001a\u00020\u00122\u0006\u0010^\u001a\u00020&2\u0006\u0010_\u001a\u00020&J\u0010\u0010`\u001a\u00020&2\b\u0010a\u001a\u0004\u0018\u00010\u0017J\u0018\u0010b\u001a\u00020\u00122\b\u0010a\u001a\u0004\u0018\u00010\u00172\u0006\u0010c\u001a\u00020\u0012J\u0006\u0010d\u001a\u00020\bJ\b\u0010e\u001a\u00020\bH\u0002J\u0016\u0010f\u001a\b\u0012\u0004\u0012\u00020\u00180g2\u0006\u0010h\u001a\u00020iH\u0002J)\u0010j\u001a\u00020&2\u0006\u0010k\u001a\u00020l2\u0012\u0010m\u001a\u000e\u0012\u0004\u0012\u00020l\u0012\u0004\u0012\u00020&0nH\u0000¢\u0006\u0002\boJ\u0015\u0010p\u001a\u00020\b2\u0006\u0010q\u001a\u00020rH\u0000¢\u0006\u0002\bsJ4\u0010t\u001a\u00020\b2\u0006\u0010u\u001a\u00020\u00102\u0006\u0010v\u001a\u00020\u00102\b\u0010w\u001a\u0004\u0018\u00010\u00172\b\u0010x\u001a\u0004\u0018\u00010\u00172\u0006\u0010y\u001a\u00020&H\u0002J\b\u0010z\u001a\u00020\bH\u0002J\u001a\u0010{\u001a\u0004\u0018\u00010\u00182\u0006\u0010|\u001a\u00020\u00102\u0006\u0010}\u001a\u00020\u0010H\u0002J/\u0010~\u001a\u0004\u0018\u00010=2\u0006\u0010\u007f\u001a\u00020\u00102\u0007\u0010\u0080\u0001\u001a\u00020\u00102\b\u0010w\u001a\u0004\u0018\u00010\u00172\b\u0010x\u001a\u0004\u0018\u00010\u0017H\u0002J\u001a\u0010\u0081\u0001\u001a\u00020\b2\u0007\u0010\u0082\u0001\u001a\u00020\u00182\u0006\u0010O\u001a\u00020=H\u0002J\u001a\u0010\u0083\u0001\u001a\u00020\b2\u0007\u0010\u0084\u0001\u001a\u00020\u00172\u0006\u0010O\u001a\u00020=H\u0002J\u0012\u0010\u0085\u0001\u001a\u00020\u001b2\u0007\u0010\u0086\u0001\u001a\u00020\u0017H\u0002J\u0012\u0010\u0087\u0001\u001a\u00020\b2\u0007\u0010\u0086\u0001\u001a\u00020\u0017H\u0002J\t\u0010\u0088\u0001\u001a\u00020\bH\u0002J\u0012\u0010\u0089\u0001\u001a\u00020\b2\u0007\u0010\u008a\u0001\u001a\u00020\u0018H\u0002J-\u0010\u008b\u0001\u001a\u00020\b2\u0007\u0010\u0086\u0001\u001a\u00020\u00172\u0007\u0010\u008a\u0001\u001a\u00020\u00182\u0007\u0010\u008c\u0001\u001a\u00020\u00102\u0007\u0010\u008d\u0001\u001a\u00020\u0010H\u0002J\u001b\u0010\u008e\u0001\u001a\u00020\b2\u0007\u0010\u008c\u0001\u001a\u00020\u00102\u0007\u0010\u008d\u0001\u001a\u00020\u0010H\u0002J$\u0010\u008f\u0001\u001a\u00020\b2\u0007\u0010\u008c\u0001\u001a\u00020\u00102\u0007\u0010\u008d\u0001\u001a\u00020\u00102\u0007\u0010\u0090\u0001\u001a\u00020&H\u0002J\t\u0010\u0091\u0001\u001a\u00020\bH\u0002J\u0012\u0010\u0095\u0001\u001a\u00020\b2\u0007\u0010\u0086\u0001\u001a\u00020\u0017H\u0002J\u0012\u0010\u0096\u0001\u001a\u00020\b2\u0007\u0010\u0086\u0001\u001a\u00020\u0017H\u0002J/\u0010\u0097\u0001\u001a\u00030\u0098\u00012\b\u0010\u0099\u0001\u001a\u00030\u009a\u00012\u0007\u0010\u009b\u0001\u001a\u00020\u00172\u0007\u0010\u009c\u0001\u001a\u00020&2\u0007\u0010\u009d\u0001\u001a\u00020&H\u0002J\u0012\u0010\u009e\u0001\u001a\u00020\b2\u0007\u0010\u0086\u0001\u001a\u00020\u0017H\u0002J\t\u0010\u009f\u0001\u001a\u00020\u0012H\u0002J\u001e\u0010 \u0001\u001a\u00020\u00122\r\u0010¡\u0001\u001a\b\u0012\u0004\u0012\u00020\u00180gH\u0000¢\u0006\u0003\b¢\u0001J\u0016\u0010£\u0001\u001a\u000f\u0012\u0004\u0012\u00020\u0012\u0012\u0004\u0012\u00020\u00120¤\u0001H\u0002J9\u0010¥\u0001\u001a\u000f\u0012\u0004\u0012\u00020\u0012\u0012\u0004\u0012\u00020\u00120¤\u00012\u0006\u0010h\u001a\u00020i2\u0007\u0010¦\u0001\u001a\u00020\u00122\u0007\u0010§\u0001\u001a\u00020\u00122\u0007\u0010¨\u0001\u001a\u00020\u0012H\u0002J\u0012\u0010©\u0001\u001a\u00020I2\u0007\u0010ª\u0001\u001a\u00020NH\u0002J(\u0010«\u0001\u001a\u000f\u0012\u0004\u0012\u00020\u0010\u0012\u0004\u0012\u00020\u00100¤\u00012\u0007\u0010\u008c\u0001\u001a\u00020\u00102\u0007\u0010\u008d\u0001\u001a\u00020\u0010H\u0002J#\u0010¬\u0001\u001a\u00020&2\u0007\u0010ª\u0001\u001a\u00020N2\u0006\u0010\u007f\u001a\u00020\u00102\u0007\u0010\u0080\u0001\u001a\u00020\u0010H\u0002J6\u0010\u00ad\u0001\u001a\u00020\b2\u0007\u0010ª\u0001\u001a\u00020N2\u0007\u0010®\u0001\u001a\u00020\u00122\u0007\u0010¯\u0001\u001a\u00020\u00122\u0007\u0010°\u0001\u001a\u00020\u00122\u0007\u0010±\u0001\u001a\u00020\u0012H\u0002J\u0012\u0010²\u0001\u001a\u00020\b2\u0007\u0010³\u0001\u001a\u00020NH\u0002J\t\u0010´\u0001\u001a\u00020\bH\u0002R\u000e\u0010\u0002\u001a\u00020\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\u0006\u001a\b\u0012\u0004\u0012\u00020\b0\u0007X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u000b\u001a\u00020\fX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\r\u001a\u00020\u000eX\u0082\u0004¢\u0006\u0002\n\u0000R*\u0010\u0015\u001a\u001e\u0012\u0004\u0012\u00020\u0017\u0012\u0004\u0012\u00020\u00180\u0016j\u000e\u0012\u0004\u0012\u00020\u0017\u0012\u0004\u0012\u00020\u0018`\u0019X\u0082\u0004¢\u0006\u0002\n\u0000R*\u0010\u001a\u001a\u001e\u0012\u0004\u0012\u00020\u0017\u0012\u0004\u0012\u00020\u001b0\u0016j\u000e\u0012\u0004\u0012\u00020\u0017\u0012\u0004\u0012\u00020\u001b`\u0019X\u0082\u0004¢\u0006\u0002\n\u0000R*\u0010\u001c\u001a\u001e\u0012\u0004\u0012\u00020\u0017\u0012\u0004\u0012\u00020\u00120\u001dj\u000e\u0012\u0004\u0012\u00020\u0017\u0012\u0004\u0012\u00020\u0012`\u001eX\u0082\u0004¢\u0006\u0002\n\u0000R\u001e\u0010\u001f\u001a\u0012\u0012\u0004\u0012\u00020\u00170 j\b\u0012\u0004\u0012\u00020\u0017`!X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\"\u001a\u00020\u0012X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010#\u001a\u00020\u0012X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010$\u001a\u00020\u0012X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010%\u001a\u00020&X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010'\u001a\u00020\u0012X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010(\u001a\u00020\u0012X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010)\u001a\u00020\u0012X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010*\u001a\u00020&X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010+\u001a\u00020&X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010,\u001a\u00020&X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010-\u001a\u0004\u0018\u00010\u0017X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010.\u001a\u0004\u0018\u00010/X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u00100\u001a\u0004\u0018\u000101X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u00102\u001a\u0004\u0018\u000103X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u00104\u001a\u0004\u0018\u00010\u0017X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u00105\u001a\u0004\u0018\u00010\u0017X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u00106\u001a\u0004\u0018\u00010\u0018X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00107\u001a\u00020\u0012X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00108\u001a\u00020\u0012X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00109\u001a\u00020\u0010X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010:\u001a\u00020\u0010X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010;\u001a\u00020&X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010<\u001a\u0004\u0018\u00010=X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010>\u001a\u00020?X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010@\u001a\u00020&X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010A\u001a\u00020\u0017X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010B\u001a\u00020CX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010D\u001a\u00020CX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010E\u001a\u00020CX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010F\u001a\u00020CX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010G\u001a\u00020CX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010H\u001a\u00020IX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010J\u001a\u00020KX\u0082\u0004¢\u0006\u0002\n\u0000R\u0019\u0010\u0092\u0001\u001a\u0004\u0018\u0001018@X\u0080\u0004¢\u0006\b\u001a\u0006\b\u0093\u0001\u0010\u0094\u0001¨\u0006¶\u0001"}, d2 = {"Lcom/shilapi/xcertplay/CarPlayFloatingFolderCoordinator;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "activity", "Landroid/app/Activity;", "container", "Lcom/shilapi/xcertplay/CarPlayPluginFolderContainer;", "requestHostRelayout", "Lkotlin/Function0;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Landroid/app/Activity;Lcom/shilapi/xcertplay/CarPlayPluginFolderContainer;Lkotlin/jvm/functions/Function0;)V", "store", "Lcom/shilapi/xcertplay/CarPlayFloatingFolderStore;", "uiHandler", "Landroid/os/Handler;", "density", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "dp", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "v", "dpF", "entries", "Ljava/util/LinkedHashMap;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Lcom/shilapi/xcertplay/FloatingPluginItemEntry;", "Lkotlin/collections/LinkedHashMap;", "folderButtons", "Lcom/shilapi/xcertplay/FloatingFolderButtonView;", "assignedDockOffsets", "Ljava/util/HashMap;", "Lkotlin/collections/HashMap;", "previouslyFolderedItems", "Ljava/util/HashSet;", "Lkotlin/collections/HashSet;", "viewportW", "viewportH", "dockEdge", "rightHandDrive", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "dockEdgeInsetPx", "dockButtonSizePx", "dockStackGapPx", "nightMode", "sessionVisible", "destroyed", "openFolderId", "openPopupBackdrop", "Landroid/widget/FrameLayout;", "openPopupCard", "Lcom/shilapi/xcertplay/FloatingFolderPopupCardView;", "dragOutGhost", "Lcom/shilapi/xcertplay/FloatingDragGhostView;", "dragOutItemId", "dragOutSourceFolderId", "trackedDragEntry", "trackedDownLeftPx", "trackedDownTopPx", "trackedDownX", "trackedDownY", "trackedConfirmedDrag", "activeHoverTarget", "Lcom/shilapi/xcertplay/FolderDropTarget;", "hoverStartedUptimeMs", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "hoverMergeReady", "hoverLabelText", "haloFillPaint", "Landroid/graphics/Paint;", "haloStrokePaint", "hintBgPaint", "hintStrokePaint", "hintTextPaint", "hintRect", "Landroid/graphics/RectF;", "preDrawListener", "Landroid/view/ViewTreeObserver$OnPreDrawListener;", "registerPluginOverlay", "overlayView", "Landroid/view/View;", "target", "floatingWidthCb", "floatingHeightCb", "clearPluginOverlays", "onDestroy", "onBackPressed", "invalidateFolderThumbnails", "prepareLayoutPass", "viewWidth", "viewHeight", "edgeGravity", "rhd", "edgeInsetPx", "buttonSizePx", "stackGapPx", "darkMode", "visible", "isItemActivelyFoldered", "itemId", "claimDockSlotIfAnchor", "cursorOffsetPx", "commitLayoutPass", "enforceFolderMemberSuppression", "activeMembersOf", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "folder", "Lcom/shilapi/xcertplay/FloatingFolderRecord;", "handleContainerDispatchTouch", "ev", "Landroid/view/MotionEvent;", "superDispatch", "Lkotlin/Function1;", "handleContainerDispatchTouch$common", "drawOverlayDecorations", "canvas", "Landroid/graphics/Canvas;", "drawOverlayDecorations$common", "updateMergeHoverForDrag", "dragCenterX", "dragCenterY", "excludeItemId", "excludeFolderId", "draggingFolder", "clearHoverTarget", "findStandaloneEntryAt", "x", "y", "findBestDropTarget", "cx", "cy", "commitStandaloneMerge", "dragged", "commitFolderDropMerge", "draggedFolderId", "createFolderButtonView", "folderId", "openFolderPopup", "closeOpenFolder", "handleFolderItemClick", "entry", "startDragOutFromFolder", "rawX", "rawY", "moveDragOutFromFolder", "finishDragOutFromFolder", "commit", "clearDragOutGhost", "activePopupCardForTest", "getActivePopupCardForTest$common", "()Lcom/shilapi/xcertplay/FloatingFolderPopupCardView;", "showRenameFolderDialog", "refreshOpenPopupTitle", "makeDialogPill", "Landroid/widget/TextView;", "ui", "Lcom/shilapi/xcertplay/FolderUiScaler;", "label", "primary", "night", "positionOpenPopupCard", "resolvedFolderButtonSizePx", "resolvedMemberButtonSizePx", "members", "resolvedMemberButtonSizePx$common", "liveViewportSizePx", "Lkotlin/Pair;", "computeFolderButtonTopLeft", "liveW", "liveH", "btnSize", "buttonRectInContainer", "view", "rawToContainerCoords", "isPointInsideViewInContainer", "applyAbsoluteViewRect", "w", "h", "leftPx", "topPx", "demoteFolderButtonToBaseLayer", "btn", "removeAllFolderButtonViews", "Companion", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class CarPlayFloatingFolderCoordinator {
     private static final com.shilapi.xcertplay.CarPlayFloatingFolderCoordinator.Companion Companion = new com.shilapi.xcertplay.CarPlayFloatingFolderCoordinator.Companion(null);
@@ -106,12 +105,10 @@ public final class CarPlayFloatingFolderCoordinator {
         return kotlin.math.MathKt.roundToInt(v * density());
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final float dpF(float v) {
         return v * density();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean preDrawListener$lambda$5(com.shilapi.xcertplay.CarPlayFloatingFolderCoordinator carPlayFloatingFolderCoordinator) {
         if (carPlayFloatingFolderCoordinator.destroyed) {
             return true;
@@ -149,7 +146,6 @@ public final class CarPlayFloatingFolderCoordinator {
         return strFpLocateFloatCtrlEntryUid;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean registerPluginOverlay$lambda$8(com.shilapi.xcertplay.CarPlayFloatingFolderCoordinator carPlayFloatingFolderCoordinator, kotlin.jvm.functions.Function0 function0, kotlin.jvm.functions.Function0 function1) {
         java.lang.Object obj;
         java.lang.Object obj2;
@@ -416,7 +412,6 @@ public final class CarPlayFloatingFolderCoordinator {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void commitLayoutPass$lambda$12(com.shilapi.xcertplay.CarPlayFloatingFolderCoordinator carPlayFloatingFolderCoordinator) {
         if (carPlayFloatingFolderCoordinator.destroyed) {
             return;
@@ -457,8 +452,6 @@ public final class CarPlayFloatingFolderCoordinator {
         return arrayList;
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
-    /* JADX WARN: Code duplicated, block: B:24:0x005f  */
     public final boolean handleContainerDispatchTouch$common(android.view.MotionEvent ev, kotlin.jvm.functions.Function1<? super android.view.MotionEvent, java.lang.Boolean> superDispatch) throws org.json.JSONException, kotlin.NoWhenBranchMatchedException {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(ev, "ev");
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(superDispatch, "superDispatch");
@@ -674,7 +667,6 @@ public final class CarPlayFloatingFolderCoordinator {
         return folder;
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     private final void fpCommitStandaloneCombine(com.shilapi.xcertplay.FloatingPluginItemEntry floatingPluginItemEntry, com.shilapi.xcertplay.FolderDropTarget folderDropTarget) throws org.json.JSONException, kotlin.NoWhenBranchMatchedException {
         com.shilapi.xcertplay.FloatingFolderRecord floatingFolderRecordFpAppendEntryToFolder;
         kotlin.Pair<java.lang.Integer, java.lang.Integer> pairFpLiveViewportDimPx = fpLiveViewportDimPx();
@@ -711,7 +703,6 @@ public final class CarPlayFloatingFolderCoordinator {
         }
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     private final void fpCommitFolderDropCombine(java.lang.String str, com.shilapi.xcertplay.FolderDropTarget folderDropTarget) throws org.json.JSONException, kotlin.NoWhenBranchMatchedException {
         com.shilapi.xcertplay.FloatingFolderRecord floatingFolderRecordFpCombineFolders;
         if (folderDropTarget instanceof com.shilapi.xcertplay.FolderDropTarget.Standalone) {
@@ -776,7 +767,6 @@ public final class CarPlayFloatingFolderCoordinator {
         return floatingFolderButtonView;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void createFolderButtonView$lambda$29(com.shilapi.xcertplay.CarPlayFloatingFolderCoordinator carPlayFloatingFolderCoordinator, com.shilapi.xcertplay.FloatingFolderButtonView floatingFolderButtonView, java.lang.String str, android.view.View view) {
         if (carPlayFloatingFolderCoordinator.destroyed) {
             return;
@@ -795,7 +785,6 @@ public final class CarPlayFloatingFolderCoordinator {
         carPlayFloatingFolderCoordinator.fpEnterFolderPopup(str);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void createFolderButtonView$lambda$33(com.shilapi.xcertplay.CarPlayFloatingFolderCoordinator carPlayFloatingFolderCoordinator, kotlin.jvm.internal.Ref.BooleanRef booleanRef, com.shilapi.xcertplay.FloatingFolderButtonView floatingFolderButtonView, kotlin.jvm.internal.Ref.IntRef intRef, kotlin.jvm.internal.Ref.IntRef intRef2, kotlin.jvm.internal.Ref.IntRef intRef3, kotlin.jvm.internal.Ref.IntRef intRef4, kotlin.jvm.internal.Ref.FloatRef floatRef, kotlin.jvm.internal.Ref.FloatRef floatRef2, kotlin.jvm.internal.Ref.FloatRef floatRef3, kotlin.jvm.internal.Ref.FloatRef floatRef4) {
         int iFpResolvedFolderCtrlDimPx;
         int iFpResolvedFolderCtrlDimPx2;
@@ -843,8 +832,6 @@ public final class CarPlayFloatingFolderCoordinator {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     public static final boolean createFolderButtonView$lambda$39(com.shilapi.xcertplay.CarPlayFloatingFolderCoordinator carPlayFloatingFolderCoordinator, kotlin.jvm.internal.Ref.FloatRef floatRef, kotlin.jvm.internal.Ref.FloatRef floatRef2, kotlin.jvm.internal.Ref.FloatRef floatRef3, kotlin.jvm.internal.Ref.FloatRef floatRef4, kotlin.jvm.internal.Ref.BooleanRef booleanRef, com.shilapi.xcertplay.FloatingFolderButtonView floatingFolderButtonView, java.lang.Runnable runnable, kotlin.jvm.internal.Ref.FloatRef floatRef5, kotlin.jvm.internal.Ref.FloatRef floatRef6, kotlin.jvm.internal.Ref.IntRef intRef, kotlin.jvm.internal.Ref.IntRef intRef2, kotlin.jvm.internal.Ref.IntRef intRef3, kotlin.jvm.internal.Ref.IntRef intRef4, java.lang.String str, android.view.View view, android.view.MotionEvent motionEvent) throws org.json.JSONException, kotlin.NoWhenBranchMatchedException {
         boolean z = false;
         if (carPlayFloatingFolderCoordinator.destroyed || carPlayFloatingFolderCoordinator.openFolderId != null) {
@@ -1020,46 +1007,38 @@ public final class CarPlayFloatingFolderCoordinator {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit openFolderPopup$lambda$42(com.shilapi.xcertplay.CarPlayFloatingFolderCoordinator carPlayFloatingFolderCoordinator) {
         carPlayFloatingFolderCoordinator.fpShutEnterFolder();
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit openFolderPopup$lambda$43(com.shilapi.xcertplay.CarPlayFloatingFolderCoordinator carPlayFloatingFolderCoordinator, java.lang.String str) {
         carPlayFloatingFolderCoordinator.fpPresentRenameFolderModal(str);
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit openFolderPopup$lambda$44(com.shilapi.xcertplay.CarPlayFloatingFolderCoordinator carPlayFloatingFolderCoordinator, com.shilapi.xcertplay.FloatingPluginItemEntry floatingPluginItemEntry) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(floatingPluginItemEntry, "item");
         carPlayFloatingFolderCoordinator.fpProcessFolderEntryClick(floatingPluginItemEntry);
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit openFolderPopup$lambda$45(com.shilapi.xcertplay.CarPlayFloatingFolderCoordinator carPlayFloatingFolderCoordinator, java.lang.String str, com.shilapi.xcertplay.FloatingPluginItemEntry floatingPluginItemEntry, float f, float f2) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(floatingPluginItemEntry, "item");
         carPlayFloatingFolderCoordinator.fpLaunchDragOutFromFolder(str, floatingPluginItemEntry, f, f2);
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit openFolderPopup$lambda$46(com.shilapi.xcertplay.CarPlayFloatingFolderCoordinator carPlayFloatingFolderCoordinator, float f, float f2) {
         carPlayFloatingFolderCoordinator.fpOpMoveDragOutFromFolder(f, f2);
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     public static final kotlin.Unit openFolderPopup$lambda$47(com.shilapi.xcertplay.CarPlayFloatingFolderCoordinator carPlayFloatingFolderCoordinator, float f, float f2, boolean z) throws org.json.JSONException, kotlin.NoWhenBranchMatchedException {
         carPlayFloatingFolderCoordinator.fpOpFinishDragOutFromFolder(f, f2, z);
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void openFolderPopup$lambda$48(com.shilapi.xcertplay.CarPlayFloatingFolderCoordinator carPlayFloatingFolderCoordinator, java.lang.String str) {
         if (carPlayFloatingFolderCoordinator.destroyed || !kotlin.jvm.internal.Intrinsics.areEqual(carPlayFloatingFolderCoordinator.openFolderId, str)) {
             return;
@@ -1067,7 +1046,6 @@ public final class CarPlayFloatingFolderCoordinator {
         carPlayFloatingFolderCoordinator.fpPosEnterPopupTile(str);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void fpShutEnterFolder() {
         java.lang.Object obj;
         android.view.ViewPropertyAnimator viewPropertyAnimatorAnimate;
@@ -1147,7 +1125,6 @@ public final class CarPlayFloatingFolderCoordinator {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void handleFolderItemClick$lambda$54(com.shilapi.xcertplay.CarPlayFloatingFolderCoordinator carPlayFloatingFolderCoordinator) {
         if (carPlayFloatingFolderCoordinator.destroyed) {
             return;
@@ -1216,7 +1193,6 @@ public final class CarPlayFloatingFolderCoordinator {
         }
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     private final void fpOpFinishDragOutFromFolder(float f, float f2, boolean z) throws org.json.JSONException, kotlin.NoWhenBranchMatchedException {
         java.lang.String str = this.dragOutItemId;
         com.shilapi.xcertplay.FloatingFolderPopupCardView floatingFolderPopupCardView = this.openPopupCard;
@@ -1278,7 +1254,6 @@ public final class CarPlayFloatingFolderCoordinator {
         this.dragOutGhost = null;
     }
 
-    /* JADX INFO: renamed from: getActivePopupCardForTest$common, reason: from getter */
     public final com.shilapi.xcertplay.FloatingFolderPopupCardView getOpenPopupCard() {
         return this.openPopupCard;
     }
@@ -1458,20 +1433,17 @@ public final class CarPlayFloatingFolderCoordinator {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void showRenameFolderDialog$lambda$70$lambda$69(android.widget.EditText editText, java.lang.String str, android.view.View view) {
         editText.setText(str);
         editText.setSelection(str.length());
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void showRenameFolderDialog$lambda$78(com.shilapi.xcertplay.CarPlayFloatingFolderCoordinator carPlayFloatingFolderCoordinator, java.lang.String str, android.app.Dialog dialog, android.view.View view) throws org.json.JSONException {
         carPlayFloatingFolderCoordinator.store.fpOpRenameFolder(str, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO);
         carPlayFloatingFolderCoordinator.fpSyncEnterPopupHeading(str);
         dialog.dismiss();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void showRenameFolderDialog$lambda$80(com.shilapi.xcertplay.CarPlayFloatingFolderCoordinator carPlayFloatingFolderCoordinator, java.lang.String str, android.widget.EditText editText, android.app.Dialog dialog, android.view.View view) throws org.json.JSONException {
         com.shilapi.xcertplay.CarPlayFloatingFolderStore carPlayFloatingFolderStore = carPlayFloatingFolderCoordinator.store;
         android.text.Editable text = editText.getText();
@@ -1536,8 +1508,6 @@ public final class CarPlayFloatingFolderCoordinator {
         return textView;
     }
 
-    /* JADX WARN: Code duplicated, block: B:16:0x005a A[PHI: r5
-      0x005a: PHI (r5v12 java.lang.Integer) = (r5v3 java.lang.Integer), (r5v6 java.lang.Integer) binds: [B:15:0x0058, B:21:0x0072] A[DONT_GENERATE, DONT_INLINE]] */
     private final void fpPosEnterPopupTile(java.lang.String str) {
         com.shilapi.xcertplay.FloatingFolderButtonView floatingFolderButtonView;
         int iDp;
@@ -1678,8 +1648,6 @@ public final class CarPlayFloatingFolderCoordinator {
         return kotlin.ranges.RangesKt.coerceAtLeast(java.lang.Math.max(num2 != null ? num2.intValue() : 0, fpResolvedFolderCtrlDimPx()), dp(48));
     }
 
-    /* JADX WARN: Code duplicated, block: B:7:0x0022 A[PHI: r1
-      0x0022: PHI (r1v11 java.lang.Integer) = (r1v3 java.lang.Integer), (r1v6 java.lang.Integer) binds: [B:6:0x0020, B:12:0x0038] A[DONT_GENERATE, DONT_INLINE]] */
     private final kotlin.Pair<java.lang.Integer, java.lang.Integer> fpLiveViewportDimPx() {
         int iIntValue;
         int iIntValue2;
@@ -1745,8 +1713,6 @@ public final class CarPlayFloatingFolderCoordinator {
         return kotlin.TuplesKt.to(java.lang.Integer.valueOf(kotlin.ranges.RangesKt.coerceIn(iDp2, iDp, kotlin.ranges.RangesKt.coerceAtLeast((i - i3) - iDp, iDp))), java.lang.Integer.valueOf(kotlin.ranges.RangesKt.coerceIn(iIntValue, 0, kotlin.ranges.RangesKt.coerceAtLeast(i2 - i3, 0))));
     }
 
-    /* JADX WARN: Code duplicated, block: B:17:0x0044  */
-    /* JADX WARN: Code duplicated, block: B:33:0x0082  */
     private final android.graphics.RectF fpCtrlRectInContainer(android.view.View view) {
         int iFpResolvedFolderCtrlDimPx;
         int iFpResolvedFolderCtrlDimPx2;
@@ -1872,7 +1838,6 @@ public final class CarPlayFloatingFolderCoordinator {
         this.folderButtons.clear();
     }
 
-    /* JADX INFO: compiled from: CarPlayFloatingFolderCoordinator.kt */
     @kotlin.Metadata(d1 = {"\u0000\u0014\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\t\n\u0002\b\u0002\b\u0082\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003R\u000e\u0010\u0004\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000¨\u0006\u0007"}, d2 = {"Lcom/shilapi/xcertplay/CarPlayFloatingFolderCoordinator$Companion;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "LONG_PRESS_DRAG_MS", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "MERGE_DWELL_MS", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static final class Companion {
         public /* synthetic */ Companion(kotlin.jvm.internal.DefaultConstructorMarker defaultConstructorMarker) {

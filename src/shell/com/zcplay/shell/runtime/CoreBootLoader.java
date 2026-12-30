@@ -86,7 +86,6 @@ import org.json.JSONArray;
 import org.json.JSONException;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: CoreBootLoader.kt */
 @Metadata(d1 = {"\u0000Ì\u0002\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010 \n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u000b\n\u0002\b\u0006\n\u0002\u0010\b\n\u0002\b\n\n\u0002\u0010%\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010$\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\t\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\b\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0012\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0002\b\u0007\n\u0002\u0018\u0002\n\u0002\b\n\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0012\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0006\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0010\"\n\u0002\u0018\u0002\n\u0002\b\r\n\u0002\u0010!\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0010\t\n\u0002\b\u0006\n\u0002\u0018\u0002\n\u0002\b\u0006\n\u0002\u0018\u0002\n\u0002\b\n\bÆ\u0002\u0018\u00002\u00020\u0001:\u0002Þ\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0018\u00105\u001a\u0004\u0018\u00010\u00052\u0006\u00106\u001a\u00020\u00052\u0006\u00107\u001a\u00020\u001fJ\u0016\u0010G\u001a\u00020\u001f2\u0006\u0010H\u001a\u00020\u00142\u0006\u0010I\u001a\u00020\u0014JR\u0010J\u001a\u00020B2$\u0010K\u001a \u0012\u0004\u0012\u00020@\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u001f\u0012\u0004\u0012\u00020\u001f0?2$\u0010L\u001a \u0012\u0004\u0012\u00020@\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u0014\u0012\u0004\u0012\u00020B0?J~\u0010M\u001a\u00020B2$\u0010K\u001a \u0012\u0004\u0012\u00020@\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u001f\u0012\u0004\u0012\u00020\u001f0?2\u001e\u0010N\u001a\u001a\u0012\u0004\u0012\u00020@\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u001f0D20\u0010L\u001a,\u0012\u0004\u0012\u00020@\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u0014\u0012\u0004\u0012\u00020\u001f\u0012\u0004\u0012\u00020\u001f\u0012\u0004\u0012\u00020B0FJ\u001d\u0010O\u001a\u00020P2\u0006\u0010Q\u001a\u00020R2\u0006\u0010S\u001a\u00020\u0005H\u0000¢\u0006\u0002\bTJ \u0010U\u001a\u00020\u001f2\u0006\u0010V\u001a\u00020@2\u0006\u0010W\u001a\u00020P2\u0006\u0010X\u001a\u00020\u0005H\u0002J\u0010\u0010Y\u001a\u00020B2\u0006\u0010Z\u001a\u00020[H\u0002J\u0016\u0010\\\u001a\u00020]2\u0006\u0010V\u001a\u00020@2\u0006\u0010^\u001a\u00020_J;\u0010`\u001a\u00020B2\u0006\u0010a\u001a\u00020\u00052\u0006\u00106\u001a\u00020\u00052\u0006\u0010b\u001a\u00020\u001f2\u0006\u0010c\u001a\u00020\u001f2\f\u0010d\u001a\b\u0012\u0004\u0012\u00020\u001f0eH\u0000¢\u0006\u0002\bfJ\u000e\u0010g\u001a\u00020\u001f2\u0006\u00106\u001a\u00020\u0005J\u0012\u0010h\u001a\u000e\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u00050=J\u0016\u0010j\u001a\u00020\u00162\u0006\u0010k\u001a\u00020\u00162\u0006\u0010l\u001a\u00020mJ/\u0010n\u001a\u00020\u001f2\u0006\u0010o\u001a\u00020\u000e2\b\u0010p\u001a\u0004\u0018\u00010\u00052\u0006\u0010q\u001a\u00020\u00142\u0006\u0010r\u001a\u00020\u001fH\u0000¢\u0006\u0002\bsJ \u0010t\u001a\u00020\u001f2\u0006\u0010o\u001a\u00020\u000e2\u0006\u0010u\u001a\u00020\u00162\u0006\u0010v\u001a\u00020mH\u0002J\f\u0010w\u001a\b\u0012\u0004\u0012\u00020x0\u0010J\u0006\u0010y\u001a\u00020zJ\u0006\u0010{\u001a\u00020|J\u000e\u0010}\u001a\u00020B2\u0006\u0010~\u001a\u00020|J!\u0010\u007f\u001a\u00020B2\u0007\u0010\u0080\u0001\u001a\u00020\u00052\u0007\u0010\u0081\u0001\u001a\u00020\u00052\u0007\u0010\u0082\u0001\u001a\u00020\u0005J\u001d\u0010\u0083\u0001\u001a\u00020B2\u0007\u0010\u0084\u0001\u001a\u00020\f2\t\u0010\u0085\u0001\u001a\u0004\u0018\u00010\u0005H\u0002J\u0007\u0010\u0086\u0001\u001a\u00020BJ\u000f\u0010\u0087\u0001\u001a\u00020B2\u0006\u0010V\u001a\u00020@J\u0007\u0010\u0088\u0001\u001a\u00020\u001fJ\t\u0010\u0089\u0001\u001a\u0004\u0018\u00010xJ\t\u0010\u008a\u0001\u001a\u0004\u0018\u00010[J\u0007\u0010\u008b\u0001\u001a\u00020\u0005J\u0007\u0010\u008c\u0001\u001a\u00020\u001fJ\u0007\u0010\u008d\u0001\u001a\u00020\u001fJ(\u0010\u008e\u0001\u001a\u00030\u008f\u00012\b\u0010\u0090\u0001\u001a\u00030\u0091\u00012\u0007\u0010\u0092\u0001\u001a\u00020\u00052\u000b\b\u0002\u0010\u0093\u0001\u001a\u0004\u0018\u00010\u0005J\u0007\u0010\u0094\u0001\u001a\u00020\u001fJ4\u0010\u0095\u0001\u001a\u00030\u0096\u00012\t\b\u0002\u0010\u0097\u0001\u001a\u00020&2\u001f\b\u0002\u0010\u0098\u0001\u001a\u0018\u0012\u0004\u0012\u00020\u0005\u0012\u0005\u0012\u00030\u008f\u0001\u0012\u0004\u0012\u00020B\u0018\u00010\u0099\u0001J]\u0010\u009a\u0001\u001a\t\u0012\u0004\u0012\u00020\u001b0\u009b\u00012\u0006\u0010V\u001a\u00020@2\u0007\u0010\u009c\u0001\u001a\u00020\u00052\u0007\u0010\u009d\u0001\u001a\u00020\u00052\u0007\u0010\u009e\u0001\u001a\u00020_2\n\b\u0002\u0010\u009f\u0001\u001a\u00030 \u00012\n\b\u0002\u0010¡\u0001\u001a\u00030¢\u00012\t\b\u0002\u0010£\u0001\u001a\u00020\u001f¢\u0006\u0006\b¤\u0001\u0010¥\u0001JT\u0010¦\u0001\u001a\b\u0012\u0004\u0012\u00020\u00050\u00102\u0006\u0010V\u001a\u00020@2\u0007\u0010\u009d\u0001\u001a\u00020\u00052\n\b\u0002\u0010\u009f\u0001\u001a\u00030 \u00012\n\b\u0002\u0010¡\u0001\u001a\u00030¢\u00012\u001c\b\u0002\u0010§\u0001\u001a\u0015\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u0014\u0012\u0004\u0012\u00020\u001f0\u0099\u0001J\u000f\u0010ª\u0001\u001a\u00020B2\u0006\u00106\u001a\u00020\u0005J>\u0010«\u0001\u001a\u00020B2\u0007\u0010¬\u0001\u001a\u00020@2\u0007\u0010\u00ad\u0001\u001a\u00020\u00052\u000e\u0010®\u0001\u001a\t\u0012\u0004\u0012\u00020\u00050¯\u00012\u0013\u0010U\u001a\u000f\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u001f0°\u0001Jo\u0010±\u0001\u001a\b\u0012\u0004\u0012\u00020\u00050\u00102\u0006\u0010V\u001a\u00020@2\u0007\u0010\u009d\u0001\u001a\u00020\u00052\b\u0010\u009f\u0001\u001a\u00030 \u00012\b\u0010¡\u0001\u001a\u00030¢\u00012\u001a\u0010§\u0001\u001a\u0015\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u0014\u0012\u0004\u0012\u00020\u001f0\u0099\u00012\u0014\u0010²\u0001\u001a\u000f\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u001f0°\u00012\u0007\u0010³\u0001\u001a\u00020\u001fH\u0002J)\u0010´\u0001\u001a\u00020B2\u0006\u0010V\u001a\u00020@2\u0007\u0010\u009c\u0001\u001a\u00020\u00052\u0007\u0010µ\u0001\u001a\u00020\u0014H\u0000¢\u0006\u0003\b¶\u0001J*\u0010·\u0001\u001a\u00020B2\u0007\u0010¸\u0001\u001a\u00020\u00142\u0007\u0010\u009c\u0001\u001a\u00020\u00052\u0007\u0010µ\u0001\u001a\u00020\u0014H\u0000¢\u0006\u0003\b¹\u0001J\u0011\u0010º\u0001\u001a\u00020B2\u0006\u0010V\u001a\u00020@H\u0002J!\u0010»\u0001\u001a\b\u0012\u0004\u0012\u00020\u00050\u00102\u0006\u0010V\u001a\u00020@2\n\b\u0002\u0010\u009f\u0001\u001a\u00030 \u0001J[\u0010¼\u0001\u001a\b\u0012\u0004\u0012\u00020\u00050\u00102\u0006\u0010V\u001a\u00020@2\b\u0010\u009f\u0001\u001a\u00030 \u00012 \u0010½\u0001\u001a\u001b\u0012\u0004\u0012\u00020\u0005\u0012\u0011\u0012\u000f\u0012\n\u0012\b\u0012\u0004\u0012\u00020B0e0¾\u0001012\u0016\b\u0002\u0010²\u0001\u001a\u000f\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u001f0°\u0001H\u0002J\u0018\u0010¿\u0001\u001a\u00020B2\u0006\u0010V\u001a\u00020@2\u0007\u0010\u009c\u0001\u001a\u00020\u0005J)\u0010À\u0001\u001a\u00030Á\u00012\u0006\u0010V\u001a\u00020@2\u0006\u00106\u001a\u00020\u00052\u0006\u0010^\u001a\u00020_2\u0007\u0010Â\u0001\u001a\u00020\u0014J#\u0010Ä\u0001\u001a\u00020B2\u0006\u0010V\u001a\u00020@2\b\u0010Å\u0001\u001a\u00030Á\u00012\b\u0010Æ\u0001\u001a\u00030Ç\u0001J\u0017\u0010È\u0001\u001a\u0004\u0018\u00010\u001f2\u0006\u00106\u001a\u00020\u0005¢\u0006\u0003\u0010É\u0001J\u000f\u0010Ê\u0001\u001a\u00020B2\u0006\u00106\u001a\u00020\u0005J\u001c\u0010Ë\u0001\u001a\u00020\u00052\u0007\u0010Ì\u0001\u001a\u00020\u001b2\b\u0010\u009f\u0001\u001a\u00030 \u0001H\u0002J\u0013\u0010Í\u0001\u001a\u00030Î\u00012\u0007\u0010Ì\u0001\u001a\u00020\u001bH\u0002J\u0013\u0010Ï\u0001\u001a\u00030Ç\u00012\u0007\u0010Ð\u0001\u001a\u00020_H\u0002J\u0012\u0010Ñ\u0001\u001a\u00020\u00052\u0007\u0010\u009e\u0001\u001a\u00020_H\u0002J\u001e\u0010Ò\u0001\u001a\u0004\u0018\u00010\u00052\u0007\u0010Ó\u0001\u001a\u00020\u00052\n\b\u0002\u0010Ô\u0001\u001a\u00030Õ\u0001J\u0012\u0010Ö\u0001\u001a\u0004\u0018\u00010\u00142\u0007\u0010×\u0001\u001a\u00020\u0005J\u000f\u0010Ø\u0001\u001a\u00020\u00052\u0006\u0010V\u001a\u00020@J\u001e\u0010Ù\u0001\u001a\u000e\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u00050=2\u0007\u0010Ú\u0001\u001a\u00020\u0014H\u0002J\u0010\u0010Û\u0001\u001a\u00030 \u00012\u0006\u0010V\u001a\u00020@J\u000f\u0010Ü\u0001\u001a\u00020B2\u0006\u0010V\u001a\u00020@J\u0007\u0010Ý\u0001\u001a\u00020BR\u000e\u0010\u0004\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u0011\u0010\u0007\u001a\u00020\b¢\u0006\b\n\u0000\u001a\u0004\b\t\u0010\nR\u0010\u0010\u000b\u001a\u0004\u0018\u00010\fX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\r\u001a\u0004\u0018\u00010\u000eX\u0082\u000e¢\u0006\u0002\n\u0000R\u0014\u0010\u000f\u001a\b\u0012\u0004\u0012\u00020\u00110\u0010X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0012\u001a\u00020\u0005X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u0013\u001a\u0004\u0018\u00010\u0014X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u0015\u001a\u0004\u0018\u00010\u0016X\u0082\u000e¢\u0006\u0002\n\u0000R\"\u0010\u0018\u001a\u0004\u0018\u00010\u00162\b\u0010\u0017\u001a\u0004\u0018\u00010\u0016@BX\u0086\u000e¢\u0006\b\n\u0000\u001a\u0004\b\u0019\u0010\u001aR\"\u0010\u001c\u001a\u0004\u0018\u00010\u001b2\b\u0010\u0017\u001a\u0004\u0018\u00010\u001b@BX\u0086\u000e¢\u0006\b\n\u0000\u001a\u0004\b\u001d\u0010\u001eR\u001e\u0010 \u001a\u00020\u001f2\u0006\u0010\u0017\u001a\u00020\u001f@BX\u0086\u000e¢\u0006\b\n\u0000\u001a\u0004\b \u0010!R\u001e\u0010\"\u001a\u00020\u001f2\u0006\u0010\u0017\u001a\u00020\u001f@BX\u0086\u000e¢\u0006\b\n\u0000\u001a\u0004\b\"\u0010!R\u001e\u0010#\u001a\u00020\u00052\u0006\u0010\u0017\u001a\u00020\u0005@BX\u0086\u000e¢\u0006\b\n\u0000\u001a\u0004\b$\u0010%R\u001e\u0010'\u001a\u00020&2\u0006\u0010\u0017\u001a\u00020&@BX\u0086\u000e¢\u0006\b\n\u0000\u001a\u0004\b(\u0010)R\u001e\u0010*\u001a\u00020\u001f2\u0006\u0010\u0017\u001a\u00020\u001f@BX\u0086\u000e¢\u0006\b\n\u0000\u001a\u0004\b+\u0010!R\u0010\u0010,\u001a\u0004\u0018\u00010\u0005X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010-\u001a\u0004\u0018\u00010\u0005X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010.\u001a\u00020\u001fX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010/\u001a\u00020\u001fX\u0082\u000e¢\u0006\u0002\n\u0000R\u001a\u00100\u001a\u000e\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u001b01X\u0082\u0004¢\u0006\u0002\n\u0000R&\u00102\u001a\u001a\u0012\u0004\u0012\u00020\u0005\u0012\u0010\u0012\u000e\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u00050403X\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u00108\u001a\u000e\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u000503X\u0082\u0004¢\u0006\u0002\n\u0000RN\u00109\u001aB\u0012\f\u0012\n ;*\u0004\u0018\u00010\u00050\u0005\u0012\f\u0012\n ;*\u0004\u0018\u00010\u001f0\u001f ;* \u0012\f\u0012\n ;*\u0004\u0018\u00010\u00050\u0005\u0012\f\u0012\n ;*\u0004\u0018\u00010\u001f0\u001f\u0018\u00010:0:X\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010<\u001a\u000e\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u00050=X\u0082\u0004¢\u0006\u0002\n\u0000R.\u0010>\u001a\"\u0012\u0004\u0012\u00020@\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u001f\u0012\u0004\u0012\u00020\u001f\u0018\u00010?X\u0082\u000e¢\u0006\u0002\n\u0000R.\u0010A\u001a\"\u0012\u0004\u0012\u00020@\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u0014\u0012\u0004\u0012\u00020B\u0018\u00010?X\u0082\u000e¢\u0006\u0002\n\u0000R(\u0010C\u001a\u001c\u0012\u0004\u0012\u00020@\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u001f\u0018\u00010DX\u0082\u000e¢\u0006\u0002\n\u0000R:\u0010E\u001a.\u0012\u0004\u0012\u00020@\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u0014\u0012\u0004\u0012\u00020\u001f\u0012\u0004\u0012\u00020\u001f\u0012\u0004\u0012\u00020B\u0018\u00010FX\u0082\u000e¢\u0006\u0002\n\u0000R&\u0010i\u001a\u001a\u0012\u0004\u0012\u00020\u0005\u0012\u0010\u0012\u000e\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u00050=03X\u0082\u0004¢\u0006\u0002\n\u0000R\u0018\u0010¨\u0001\u001a\u000b\u0012\u0004\u0012\u00020B\u0018\u00010©\u0001X\u0082\u000e¢\u0006\u0002\n\u0000R\u001b\u0010Ã\u0001\u001a\u000e\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u001b01X\u0082\u0004¢\u0006\u0002\n\u0000¨\u0006ß\u0001"}, d2 = {"Lcom/zcplay/shell/runtime/CoreBootLoader;", "", "<init>", "()V", "SHELL_STORAGE_DIR", "", "EXT_NATIVE_CACHE_DIR", "verifier", "Lcom/zcplay/shell/runtime/ZkModSignatureVerifier;", "getVerifier", "()Lcom/zcplay/shell/runtime/ZkModSignatureVerifier;", "slotStore", "Lcom/zcplay/shell/runtime/AtomicSlotStore;", "foundationSlots", "Lcom/zcplay/shell/runtime/FoundationSlots;", "bootedFoundation", "", "Lcom/zcplay/shell/runtime/FoundationSlots$Slot;", "bootedFoundationReleaseSha256", "runtimeRootDir", "Ljava/io/File;", "shellClassLoader", "Ljava/lang/ClassLoader;", "value", "coreClassLoader", "getCoreClassLoader", "()Ljava/lang/ClassLoader;", "Lcom/zcplay/shell/api/LoadedModuleHandle;", "activeCoreHandle", "getActiveCoreHandle", "()Lcom/zcplay/shell/api/LoadedModuleHandle;", "", "isCoreReady", "()Z", "isInSafeMode", "safeModeReason", "getSafeModeReason", "()Ljava/lang/String;", "", "bundledCoreVersionCode", "getBundledCoreVersionCode", "()I", "allowBundledExtensions", "getAllowBundledExtensions", "lastSourceApkPath", "lastHostNativeLibDir", "bootstrapped", "healthCheckScheduled", "activeExtensions", "", "extensionNames", "Ljava/util/concurrent/ConcurrentHashMap;", "Lkotlin/Pair;", "extensionDisplayName", TtmlNode.ATTR_ID, LocalePreferences.CalendarType.CHINESE, "lastExtensionRestoreErrors", "processLoadedExtDirs", "Ljava/util/concurrent/ConcurrentHashMap$KeySetView;", "kotlin.jvm.PlatformType", "builtInExtensionIds", "", "accessCheck", "Lkotlin/Function4;", "Landroid/content/Context;", "stageBinding", "", "offlineCheck", "Lkotlin/Function3;", "stageV2", "Lkotlin/Function6;", "commitExtensionFile", "source", "target", "bindExtensionPolicy", "check", "stage", "bindExtensionPolicyV2", "offline", "identify", "Lcom/zcplay/shell/runtime/ExtensionIdentity;", "archive", "Lcom/zcplay/shell/runtime/DualEngineClassLoader$CheckedArchive;", "requested", "identify$shell_runtime", "permitted", "context", "identity", "sha", "checkDependencies", "descriptor", "Lcom/zcplay/shell/api/ModuleDescriptor;", "inspectExtension", "Lcom/zcplay/shell/runtime/ExtensionImportInfo;", "raw", "", "checkExtensionAccess", "module", "trial", "builtIn", "verify", "Lkotlin/Function0;", "checkExtensionAccess$shell_runtime", "isBuiltIn", "extensionRestoreErrors", "coreStringsCache", "bootstrapClassLoader", "baseClassLoader", "aInfo", "Landroid/content/pm/ApplicationInfo;", "seedBundledFoundation", "foundation", "apkPath", "workingDir", "useCachedResult", "seedBundledFoundation$shell_runtime", "tryBootFoundation", "parent", "info", "foundationStatus", "Lcom/zcplay/shell/api/ModuleSlotStatus;", "foundationInventory", "Lorg/json/JSONObject;", "foundationRemoteReceipts", "Lorg/json/JSONArray;", "acknowledgeFoundationReceipts", "delivered", "recordFoundationUpdateFailure", "attempt", NotificationCompat.CATEGORY_STATUS, "detail", "maybeSeedBundledCore", "store", "sourceApkPath", "markBootHealthy", "refreshBundledExtensionsFlag", "recordUnhandledCrash", "coreStatus", "activeCoreDescriptor", "activeCoreSha256", "hasBundledCore", "resetCorePackage", "installCorePackage", "Lcom/zcplay/shell/api/ModuleInstallResult;", "stream", "Ljava/io/InputStream;", "sourceLabel", "expectedSha256", "rollbackCore", "startCoreLanTransferServer", "Lcom/zcplay/shell/api/LanTransferHandle;", "preferredPort", "onCompleted", "Lkotlin/Function2;", "installAndLoadExtensionBytes", "Lkotlin/Result;", "extensionId", "deviceFingerprint", "rawZkModBytes", "host", "Lcom/zcplay/plugin/sdk/PluginRuntimeHost;", "keyProvider", "Lcom/zcplay/plugin/sdk/EncryptedExtensionVault$VaultKeyProvider;", "sealToVault", "installAndLoadExtensionBytes-bMdYcbs", "(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;[BLcom/zcplay/plugin/sdk/PluginRuntimeHost;Lcom/zcplay/plugin/sdk/EncryptedExtensionVault$VaultKeyProvider;Z)Ljava/lang/Object;", "loadAllSealedExtensions", "canLoad", "deferredExtensions", "Ljava/util/concurrent/FutureTask;", "awaitExtension", "startLocalExtensions", "app", "fingerprint", "defer", "", "Lkotlin/Function1;", "restoreSelected", "selected", "prune", "pruneStaleExtensionCacheDirs", "activeDir", "pruneStaleExtensionCacheDirs$shell_runtime", "pruneStaleExtensionCacheDirsInRoot", "cacheRootDir", "pruneStaleExtensionCacheDirsInRoot$shell_runtime", "pruneAllStaleExtensionCacheDirs", "bootstrapSelfBundledExtensions", "restoreAvailableExtensions", "sources", "", "removeExtension", "prepareTrial", "Lcom/zcplay/shell/runtime/CoreBootLoader$TrialCandidate;", "dir", "trialHandles", "attachTrial", "candidate", "deadline", "", "cinemaPlaybackActive", "(Ljava/lang/String;)Ljava/lang/Boolean;", "releaseTrial", "instantiateAndRegisterPlugin", "handle", "instantiatePlugin", "Lcom/zcplay/plugin/sdk/ZkExtensionPlugin;", "manifestCode", "bytes", "resolveCanonicalExtensionIdHint", "coreStringOverride", "key", "locale", "Ljava/util/Locale;", "coreAssetFile", "relativePath", "adbHelperClasspath", "loadStringJson", "file", "defaultPluginHost", "requestProcessRestart", "resetForTest", "TrialCandidate", "shell-runtime"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class CoreBootLoader {
     private static final String EXT_NATIVE_CACHE_DIR = "zcplay_ext_native_cache";
@@ -453,7 +452,6 @@ public final class CoreBootLoader {
         return ((Boolean) objM511constructorimpl).booleanValue();
     }
 
-    /* JADX WARN: Failed to restore switch over string. Please report as a decompilation issue */
     public final boolean seedBundledFoundation$shell_runtime(FoundationSlots foundation, String apkPath, File workingDir, boolean useCachedResult) throws IOException {
         Object next;
         ModuleDescriptor descriptor;
@@ -1025,36 +1023,6 @@ public final class CoreBootLoader {
         return coreBootLoader.installCorePackage(inputStream, str, str2);
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
-    /* JADX WARN: Type inference failed for: r0v22, types: [com.zcplay.shell.runtime.ZkModSignatureVerifier$Companion] */
-    /* JADX WARN: Type inference failed for: r12v0 */
-    /* JADX WARN: Type inference failed for: r12v11 */
-    /* JADX WARN: Type inference failed for: r12v12, types: [java.io.File] */
-    /* JADX WARN: Type inference failed for: r12v13 */
-    /* JADX WARN: Type inference failed for: r12v14 */
-    /* JADX WARN: Type inference failed for: r12v15 */
-    /* JADX WARN: Type inference failed for: r12v16 */
-    /* JADX WARN: Type inference failed for: r12v2, types: [java.io.File] */
-    /* JADX WARN: Type inference failed for: r12v3, types: [java.io.File] */
-    /* JADX WARN: Type inference failed for: r12v4 */
-    /* JADX WARN: Type inference failed for: r12v5 */
-    /* JADX WARN: Type inference failed for: r12v9 */
-    /* JADX WARN: Type inference failed for: r2v12, types: [com.zcplay.shell.runtime.ZkModPackageParser] */
-    /* JADX WARN: Type inference failed for: r2v13, types: [boolean] */
-    /* JADX WARN: Type inference failed for: r2v14 */
-    /* JADX WARN: Type inference failed for: r2v15 */
-    /* JADX WARN: Type inference failed for: r2v32, types: [com.zcplay.shell.runtime.ZkModSignatureVerifier$Companion] */
-    /* JADX WARN: Type inference failed for: r8v0, types: [java.io.File] */
-    /* JADX WARN: Type inference fix 'apply assigned field type' failed
-    java.lang.UnsupportedOperationException: ArgType.getObject(), call class: class jadx.core.dex.instructions.args.ArgType$UnknownArg
-    	at jadx.core.dex.instructions.args.ArgType.getObject(ArgType.java:596)
-    	at jadx.core.dex.attributes.nodes.ClassTypeVarsAttr.getTypeVarsMapFor(ClassTypeVarsAttr.java:35)
-    	at jadx.core.dex.nodes.utils.TypeUtils.replaceClassGenerics(TypeUtils.java:177)
-    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.insertExplicitUseCast(FixTypesVisitor.java:397)
-    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.tryFieldTypeWithNewCasts(FixTypesVisitor.java:359)
-    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.applyFieldType(FixTypesVisitor.java:309)
-    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.visit(FixTypesVisitor.java:94)
-     */
     public final synchronized ModuleInstallResult installCorePackage(InputStream stream, String sourceLabel, String expectedSha256) {
         ModuleInstallResult.Failed failed;
         ?? r12;
@@ -1249,7 +1217,6 @@ public final class CoreBootLoader {
         return zRollback;
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
     public static /* synthetic */ LanTransferHandle startCoreLanTransferServer$default(CoreBootLoader coreBootLoader, int i, Function2 function2, int i2, Object obj) {
         if ((i2 & 1) != 0) {
             i = 18765;
@@ -1318,7 +1285,6 @@ public final class CoreBootLoader {
         return false;
     }
 
-    /* JADX INFO: renamed from: installAndLoadExtensionBytes-bMdYcbs$default, reason: not valid java name */
     public static /* synthetic */ Object m499installAndLoadExtensionBytesbMdYcbs$default(CoreBootLoader coreBootLoader, Context context, String str, String str2, byte[] bArr, PluginRuntimeHost pluginRuntimeHost, EncryptedExtensionVault.VaultKeyProvider vaultKeyProvider, boolean z, int i, Object obj) {
         if ((i & 16) != 0) {
             pluginRuntimeHost = coreBootLoader.defaultPluginHost(context);
@@ -1330,14 +1296,6 @@ public final class CoreBootLoader {
         return coreBootLoader.m500installAndLoadExtensionBytesbMdYcbs(context, str, str2, bArr, pluginRuntimeHost2, vaultKeyProvider, (i & 64) != 0 ? true : z);
     }
 
-    /* JADX WARN: Code duplicated, block: B:136:0x020e A[EXC_TOP_SPLITTER, SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:141:? A[Catch: all -> 0x029d, SYNTHETIC, TryCatch #12 {all -> 0x029d, blocks: (B:5:0x002f, B:7:0x0038, B:9:0x003c, B:10:0x0040, B:12:0x0063, B:17:0x009f, B:20:0x00a6, B:23:0x00ba, B:25:0x00d4, B:27:0x00e2, B:73:0x01b1, B:75:0x01d8, B:76:0x01dd, B:85:0x01f8, B:86:0x01fd, B:88:0x0202, B:94:0x0228, B:96:0x022e, B:97:0x0236, B:93:0x021e, B:98:0x0237, B:99:0x0238, B:100:0x028c, B:102:0x028e, B:103:0x0291, B:105:0x0293, B:106:0x0296, B:16:0x0095, B:107:0x0297, B:108:0x029c, B:22:0x00b6, B:21:0x00ad, B:13:0x0089, B:90:0x020e), top: B:138:0x002f, outer: #2, inners: #4, #6, #7, #11 }] */
-    /* JADX WARN: Code duplicated, block: B:142:? A[Catch: all -> 0x029d, SYNTHETIC, TryCatch #12 {all -> 0x029d, blocks: (B:5:0x002f, B:7:0x0038, B:9:0x003c, B:10:0x0040, B:12:0x0063, B:17:0x009f, B:20:0x00a6, B:23:0x00ba, B:25:0x00d4, B:27:0x00e2, B:73:0x01b1, B:75:0x01d8, B:76:0x01dd, B:85:0x01f8, B:86:0x01fd, B:88:0x0202, B:94:0x0228, B:96:0x022e, B:97:0x0236, B:93:0x021e, B:98:0x0237, B:99:0x0238, B:100:0x028c, B:102:0x028e, B:103:0x0291, B:105:0x0293, B:106:0x0296, B:16:0x0095, B:107:0x0297, B:108:0x029c, B:22:0x00b6, B:21:0x00ad, B:13:0x0089, B:90:0x020e), top: B:138:0x002f, outer: #2, inners: #4, #6, #7, #11 }] */
-    /* JADX WARN: Code duplicated, block: B:85:0x01f8 A[Catch: all -> 0x029d, TryCatch #12 {all -> 0x029d, blocks: (B:5:0x002f, B:7:0x0038, B:9:0x003c, B:10:0x0040, B:12:0x0063, B:17:0x009f, B:20:0x00a6, B:23:0x00ba, B:25:0x00d4, B:27:0x00e2, B:73:0x01b1, B:75:0x01d8, B:76:0x01dd, B:85:0x01f8, B:86:0x01fd, B:88:0x0202, B:94:0x0228, B:96:0x022e, B:97:0x0236, B:93:0x021e, B:98:0x0237, B:99:0x0238, B:100:0x028c, B:102:0x028e, B:103:0x0291, B:105:0x0293, B:106:0x0296, B:16:0x0095, B:107:0x0297, B:108:0x029c, B:22:0x00b6, B:21:0x00ad, B:13:0x0089, B:90:0x020e), top: B:138:0x002f, outer: #2, inners: #4, #6, #7, #11 }] */
-    /* JADX WARN: Code duplicated, block: B:88:0x0202 A[Catch: all -> 0x029d, TRY_LEAVE, TryCatch #12 {all -> 0x029d, blocks: (B:5:0x002f, B:7:0x0038, B:9:0x003c, B:10:0x0040, B:12:0x0063, B:17:0x009f, B:20:0x00a6, B:23:0x00ba, B:25:0x00d4, B:27:0x00e2, B:73:0x01b1, B:75:0x01d8, B:76:0x01dd, B:85:0x01f8, B:86:0x01fd, B:88:0x0202, B:94:0x0228, B:96:0x022e, B:97:0x0236, B:93:0x021e, B:98:0x0237, B:99:0x0238, B:100:0x028c, B:102:0x028e, B:103:0x0291, B:105:0x0293, B:106:0x0296, B:16:0x0095, B:107:0x0297, B:108:0x029c, B:22:0x00b6, B:21:0x00ad, B:13:0x0089, B:90:0x020e), top: B:138:0x002f, outer: #2, inners: #4, #6, #7, #11 }] */
-    /* JADX WARN: Code duplicated, block: B:96:0x022e A[Catch: all -> 0x029d, TryCatch #12 {all -> 0x029d, blocks: (B:5:0x002f, B:7:0x0038, B:9:0x003c, B:10:0x0040, B:12:0x0063, B:17:0x009f, B:20:0x00a6, B:23:0x00ba, B:25:0x00d4, B:27:0x00e2, B:73:0x01b1, B:75:0x01d8, B:76:0x01dd, B:85:0x01f8, B:86:0x01fd, B:88:0x0202, B:94:0x0228, B:96:0x022e, B:97:0x0236, B:93:0x021e, B:98:0x0237, B:99:0x0238, B:100:0x028c, B:102:0x028e, B:103:0x0291, B:105:0x0293, B:106:0x0296, B:16:0x0095, B:107:0x0297, B:108:0x029c, B:22:0x00b6, B:21:0x00ad, B:13:0x0089, B:90:0x020e), top: B:138:0x002f, outer: #2, inners: #4, #6, #7, #11 }] */
-    /* JADX WARN: Code duplicated, block: B:98:0x0237 A[Catch: all -> 0x029d, TryCatch #12 {all -> 0x029d, blocks: (B:5:0x002f, B:7:0x0038, B:9:0x003c, B:10:0x0040, B:12:0x0063, B:17:0x009f, B:20:0x00a6, B:23:0x00ba, B:25:0x00d4, B:27:0x00e2, B:73:0x01b1, B:75:0x01d8, B:76:0x01dd, B:85:0x01f8, B:86:0x01fd, B:88:0x0202, B:94:0x0228, B:96:0x022e, B:97:0x0236, B:93:0x021e, B:98:0x0237, B:99:0x0238, B:100:0x028c, B:102:0x028e, B:103:0x0291, B:105:0x0293, B:106:0x0296, B:16:0x0095, B:107:0x0297, B:108:0x029c, B:22:0x00b6, B:21:0x00ad, B:13:0x0089, B:90:0x020e), top: B:138:0x002f, outer: #2, inners: #4, #6, #7, #11 }] */
-    /* JADX INFO: renamed from: installAndLoadExtensionBytes-bMdYcbs, reason: not valid java name */
     public final synchronized Object m500installAndLoadExtensionBytesbMdYcbs(Context context, String extensionId, String deviceFingerprint, byte[] rawZkModBytes, PluginRuntimeHost host, EncryptedExtensionVault.VaultKeyProvider keyProvider, boolean sealToVault) {
         Object objM511constructorimpl;
         Object objM511constructorimpl2;
@@ -1659,7 +1617,6 @@ public final class CoreBootLoader {
         return Unit.INSTANCE;
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
     public static /* synthetic */ List loadAllSealedExtensions$default(CoreBootLoader coreBootLoader, Context context, String str, PluginRuntimeHost pluginRuntimeHost, EncryptedExtensionVault.VaultKeyProvider vaultKeyProvider, Function2 function2, int i, Object obj) {
         if ((i & 4) != 0) {
             pluginRuntimeHost = coreBootLoader.defaultPluginHost(context);
@@ -1918,7 +1875,6 @@ public final class CoreBootLoader {
         }
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
     static /* synthetic */ List restoreAvailableExtensions$default(CoreBootLoader coreBootLoader, Context context, PluginRuntimeHost pluginRuntimeHost, Map map, Function1 function1, int i, Object obj) {
         if ((i & 8) != 0) {
             function1 = new Function1() { // from class: com.zcplay.shell.runtime.CoreBootLoader$$ExternalSyntheticLambda4
@@ -2012,58 +1968,6 @@ public final class CoreBootLoader {
         return Unit.INSTANCE;
     }
 
-    /* JADX WARN: Code duplicated, block: B:25:0x005e  */
-    /* JADX WARN: Code duplicated, block: B:27:0x0062  */
-    /* JADX WARN: Multi-variable type inference failed */
-    /* JADX WARN: Type inference failed for: r0v31, types: [com.zcplay.plugin.sdk.PluginRegistry] */
-    /* JADX WARN: Type inference failed for: r0v56, types: [android.content.SharedPreferences] */
-    /* JADX WARN: Type inference failed for: r0v65 */
-    /* JADX WARN: Type inference failed for: r0v66 */
-    /* JADX WARN: Type inference failed for: r0v70 */
-    /* JADX WARN: Type inference failed for: r10v11 */
-    /* JADX WARN: Type inference failed for: r10v12, types: [java.lang.Object, java.lang.String] */
-    /* JADX WARN: Type inference failed for: r10v18 */
-    /* JADX WARN: Type inference failed for: r10v22, types: [com.zcplay.plugin.sdk.PluginRegistry] */
-    /* JADX WARN: Type inference failed for: r13v1 */
-    /* JADX WARN: Type inference failed for: r13v2 */
-    /* JADX WARN: Type inference failed for: r13v6, types: [java.lang.Object] */
-    /* JADX WARN: Type inference failed for: r18v0, types: [com.zcplay.shell.runtime.CoreBootLoader] */
-    /* JADX WARN: Type inference failed for: r18v1 */
-    /* JADX WARN: Type inference failed for: r18v2 */
-    /* JADX WARN: Type inference failed for: r18v3 */
-    /* JADX WARN: Type inference failed for: r18v4 */
-    /* JADX WARN: Type inference failed for: r18v5 */
-    /* JADX WARN: Type inference failed for: r18v6 */
-    /* JADX WARN: Type inference failed for: r18v7 */
-    /* JADX WARN: Type inference failed for: r18v8 */
-    /* JADX WARN: Type inference failed for: r21v0, types: [java.util.Map, java.util.Map<java.lang.String, java.util.List<kotlin.jvm.functions.Function0<kotlin.Unit>>>] */
-    /* JADX WARN: Type inference failed for: r5v1 */
-    /* JADX WARN: Type inference failed for: r5v2, types: [java.lang.Object, java.lang.String, java.lang.Throwable] */
-    /* JADX WARN: Type inference failed for: r5v3 */
-    /* JADX WARN: Type inference failed for: r5v4 */
-    /* JADX WARN: Type inference failed for: r5v7 */
-    /* JADX WARN: Type inference failed for: r5v9 */
-    /* JADX WARN: Type inference failed for: r6v11 */
-    /* JADX WARN: Type inference failed for: r6v12 */
-    /* JADX WARN: Type inference failed for: r6v13 */
-    /* JADX WARN: Type inference failed for: r6v24 */
-    /* JADX WARN: Type inference failed for: r6v6, types: [java.io.Closeable] */
-    /* JADX WARN: Type inference failed for: r6v7 */
-    /* JADX WARN: Type inference failed for: r6v8, types: [java.io.Closeable] */
-    /* JADX WARN: Type inference failed for: r6v9, types: [java.io.Closeable] */
-    /* JADX WARN: Type inference failed for: r9v2 */
-    /* JADX WARN: Type inference failed for: r9v3, types: [java.lang.Object, java.lang.String] */
-    /* JADX WARN: Type inference failed for: r9v6 */
-    /* JADX WARN: Type inference fix 'apply assigned field type' failed
-    java.lang.UnsupportedOperationException: ArgType.getObject(), call class: class jadx.core.dex.instructions.args.ArgType$UnknownArg
-    	at jadx.core.dex.instructions.args.ArgType.getObject(ArgType.java:596)
-    	at jadx.core.dex.attributes.nodes.ClassTypeVarsAttr.getTypeVarsMapFor(ClassTypeVarsAttr.java:35)
-    	at jadx.core.dex.nodes.utils.TypeUtils.replaceClassGenerics(TypeUtils.java:177)
-    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.insertExplicitUseCast(FixTypesVisitor.java:397)
-    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.tryFieldTypeWithNewCasts(FixTypesVisitor.java:359)
-    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.applyFieldType(FixTypesVisitor.java:309)
-    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.visit(FixTypesVisitor.java:94)
-     */
     private final List<String> fpRecoverAvailableAddons(final Context context, final PluginRuntimeHost pluginRuntimeHost, Map<String, List<Function0<Unit>>> map, Function1<? super String, Boolean> function1) throws IOException {
         String str;
         Throwable th;
@@ -2276,11 +2180,6 @@ public final class CoreBootLoader {
         return Unit.INSTANCE;
     }
 
-    /* JADX WARN: Code duplicated, block: B:38:0x00dc A[Catch: all -> 0x0147, TryCatch #2 {, blocks: (B:3:0x0001, B:8:0x004c, B:11:0x0054, B:13:0x005d, B:15:0x0076, B:17:0x007c, B:19:0x0082, B:24:0x008f, B:26:0x00a8, B:28:0x00ae, B:37:0x00d9, B:36:0x00cf, B:38:0x00dc, B:39:0x00e5, B:41:0x00eb, B:46:0x010f, B:49:0x0116, B:55:0x0135, B:53:0x012a, B:45:0x0105, B:7:0x0042, B:4:0x0028, B:42:0x00f6, B:50:0x0118, B:30:0x00b4, B:32:0x00c4, B:33:0x00c7), top: B:66:0x0001, inners: #0, #1, #3, #4 }] */
-    /* JADX WARN: Code duplicated, block: B:41:0x00eb A[Catch: all -> 0x0147, TRY_LEAVE, TryCatch #2 {, blocks: (B:3:0x0001, B:8:0x004c, B:11:0x0054, B:13:0x005d, B:15:0x0076, B:17:0x007c, B:19:0x0082, B:24:0x008f, B:26:0x00a8, B:28:0x00ae, B:37:0x00d9, B:36:0x00cf, B:38:0x00dc, B:39:0x00e5, B:41:0x00eb, B:46:0x010f, B:49:0x0116, B:55:0x0135, B:53:0x012a, B:45:0x0105, B:7:0x0042, B:4:0x0028, B:42:0x00f6, B:50:0x0118, B:30:0x00b4, B:32:0x00c4, B:33:0x00c7), top: B:66:0x0001, inners: #0, #1, #3, #4 }] */
-    /* JADX WARN: Code duplicated, block: B:48:0x0115  */
-    /* JADX WARN: Code duplicated, block: B:73:0x0135 A[SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:75:0x00e5 A[SYNTHETIC] */
     public final synchronized void removeExtension(Context context, String extensionId) {
         Object objM511constructorimpl;
         Iterator it;
@@ -2454,7 +2353,6 @@ public final class CoreBootLoader {
         return StringsKt.startsWith$default(str2, new StringBuilder().append(str).append(File.separator).toString(), false, 2, (Object) null);
     }
 
-    /* JADX INFO: compiled from: CoreBootLoader.kt */
     @Metadata(d1 = {"\u0000\u0018\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0007\u0018\u00002\u00020\u0001B\u0019\b\u0000\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005¢\u0006\u0004\b\u0006\u0010\u0007R\u0014\u0010\u0002\u001a\u00020\u0003X\u0080\u0004¢\u0006\b\n\u0000\u001a\u0004\b\b\u0010\tR\u0014\u0010\u0004\u001a\u00020\u0005X\u0080\u0004¢\u0006\b\n\u0000\u001a\u0004\b\n\u0010\u000b¨\u0006\f"}, d2 = {"Lcom/zcplay/shell/runtime/CoreBootLoader$TrialCandidate;", "", "handle", "Lcom/zcplay/shell/api/LoadedModuleHandle;", "plugin", "Lcom/zcplay/plugin/sdk/ZkExtensionPlugin;", "<init>", "(Lcom/zcplay/shell/api/LoadedModuleHandle;Lcom/zcplay/plugin/sdk/ZkExtensionPlugin;)V", "getHandle$shell_runtime", "()Lcom/zcplay/shell/api/LoadedModuleHandle;", "getPlugin$shell_runtime", "()Lcom/zcplay/plugin/sdk/ZkExtensionPlugin;", "shell-runtime"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final class TrialCandidate {
         private final LoadedModuleHandle handle;
@@ -2467,12 +2365,10 @@ public final class CoreBootLoader {
             this.plugin = plugin;
         }
 
-        /* JADX INFO: renamed from: getHandle$shell_runtime, reason: from getter */
         public final LoadedModuleHandle getHandle() {
             return this.handle;
         }
 
-        /* JADX INFO: renamed from: getPlugin$shell_runtime, reason: from getter */
         public final ZkExtensionPlugin getPlugin() {
             return this.plugin;
         }
@@ -2845,7 +2741,6 @@ public final class CoreBootLoader {
                         }
                     }
                     listEmptyList = CollectionsKt.sortedWith(arrayList2, new Comparator() { // from class: com.zcplay.shell.runtime.CoreBootLoader$adbHelperClasspath$lambda$129$$inlined$sortedBy$1
-                        /* JADX WARN: Multi-variable type inference failed */
                         @Override // java.util.Comparator
                         public final int compare(T t, T t2) {
                             return ComparisonsKt.compareValues(((File) t).getName(), ((File) t2).getName());

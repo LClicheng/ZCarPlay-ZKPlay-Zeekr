@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay;
 
-/* JADX INFO: compiled from: CarPlayMediaBridge.kt */
 @kotlin.Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
 final /* synthetic */ class CarPlayMediaBridge$standard$1 extends kotlin.jvm.internal.AdaptedFunctionReference implements kotlin.jvm.functions.Function2<java.lang.Integer, java.lang.String, kotlin.Unit> {
     CarPlayMediaBridge$standard$1(java.lang.Object obj) {

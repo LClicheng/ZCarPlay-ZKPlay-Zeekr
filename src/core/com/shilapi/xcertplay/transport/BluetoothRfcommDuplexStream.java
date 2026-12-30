@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.transport;
 
-/* JADX INFO: compiled from: BluetoothRfcommDuplexStream.kt */
 @kotlin.Metadata(d1 = {"\u0000~\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u000e\n\u0002\u0010\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\u0010\u0012\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000b\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\t\n\u0002\b\u0006\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\r\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0011\u0018\u0000 H2\u00020\u0001:\u0001HB'\b\u0000\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0014\b\u0002\u0010\u0004\u001a\u000e\u0012\u0004\u0012\u00020\u0006\u0012\u0004\u0012\u00020\u00070\u0005¢\u0006\u0004\b\b\u0010\tB'\b\u0016\u0012\u0006\u0010\u0002\u001a\u00020\n\u0012\u0014\b\u0002\u0010\u0004\u001a\u000e\u0012\u0004\u0012\u00020\u0006\u0012\u0004\u0012\u00020\u00070\u0005¢\u0006\u0004\b\b\u0010\u000bJ\u0010\u0010'\u001a\u00020\u00072\u0006\u0010(\u001a\u00020\u0011H\u0016J\b\u0010)\u001a\u00020\u0007H\u0002J\u001a\u0010*\u001a\u0004\u0018\u00010\u00112\u0006\u0010+\u001a\u00020\u00132\u0006\u0010,\u001a\u00020\u001bH\u0016J\b\u0010-\u001a\u00020\u0007H\u0016J\b\u0010.\u001a\u00020\u0007H\u0002J\u0012\u0010/\u001a\u0004\u0018\u00010\u00112\u0006\u0010+\u001a\u00020\u0013H\u0002J\u0010\u00100\u001a\u00020\u00192\u0006\u00101\u001a\u00020\u0019H\u0002J/\u00102\u001a\u0002H3\"\b\b\u0000\u00103*\u0002042\u0006\u00105\u001a\u0002062\u000e\u00107\u001a\n\u0012\u0006\u0012\u0004\u0018\u0001H308H\u0002¢\u0006\u0002\u00109J\u0010\u0010:\u001a\u00020\u00072\u0006\u0010;\u001a\u00020\u0019H\u0002J\u0010\u0010<\u001a\u00020\u00072\u0006\u0010=\u001a\u00020\u0006H\u0002J\u0010\u0010>\u001a\u00020\u00072\u0006\u0010?\u001a\u00020\u0006H\u0002J\n\u0010@\u001a\u0004\u0018\u00010\u0019H\u0002J\b\u0010A\u001a\u00020\u0015H\u0002J\b\u0010B\u001a\u00020\u0015H\u0002J\b\u0010C\u001a\u00020\u0015H\u0002J\u0010\u0010D\u001a\u00020\u001b2\u0006\u0010,\u001a\u00020\u001bH\u0002J\u001a\u0010E\u001a\u00020\u00192\b\u0010F\u001a\u0004\u0018\u00010\u00192\u0006\u0010G\u001a\u00020\u0019H\u0002R\u000e\u0010\u0002\u001a\u00020\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010\u0004\u001a\u000e\u0012\u0004\u0012\u00020\u0006\u0012\u0004\u0012\u00020\u00070\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\f\u001a\u00020\rX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u000e\u001a\u00020\rX\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\u000f\u001a\b\u0012\u0004\u0012\u00020\u00110\u0010X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0012\u001a\u00020\u0013X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0014\u001a\u00020\u0015X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0016\u001a\u00020\u0015X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0017\u001a\u00020\u0015X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u0018\u001a\u0004\u0018\u00010\u0019X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u001a\u001a\u00020\u001bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u001c\u001a\u00020\u001bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u001d\u001a\u00020\u0015X\u0082\u000e¢\u0006\u0002\n\u0000R\u0011\u0010\u001e\u001a\u00020\u001b8F¢\u0006\u0006\u001a\u0004\b\u001f\u0010 R\u000e\u0010!\u001a\u00020\"X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010#\u001a\u00020$X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010%\u001a\u00020&X\u0082\u0004¢\u0006\u0002\n\u0000¨\u0006I"}, d2 = {"Lcom/shilapi/xcertplay/transport/BluetoothRfcommDuplexStream;", "Lcom/shilapi/xcertplay/transport/BlockingDuplexByteStream;", "socket", "Lcom/shilapi/xcertplay/transport/BluetoothRfcommSocketAccess;", "onDiagnostic", "Lkotlin/Function1;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Lcom/shilapi/xcertplay/transport/BluetoothRfcommSocketAccess;Lkotlin/jvm/functions/Function1;)V", "Landroid/bluetooth/BluetoothSocket;", "(Landroid/bluetooth/BluetoothSocket;Lkotlin/jvm/functions/Function1;)V", "lock", "Ljava/lang/Object;", "sendLock", "pending", "Ljava/util/ArrayDeque;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "pendingBytes", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "peerEnded", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "closed", "socketCloseStarted", "failure", "Ljava/io/IOException;", "readCalls", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "receivedBytes", "flushAllowed", "bytesReceived", "getBytesReceived", "()J", "input", "Ljava/io/InputStream;", "output", "Ljava/io/OutputStream;", "reader", "Ljava/lang/Thread;", "send", "data", "flushOutput", "recv", "maxBytes", "timeoutMillis", "close", "readLoop", "takePendingLocked", "fail", "io", "acquireStream", "T", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "operation", "Lcom/shilapi/xcertplay/transport/BluetoothRfcommStreamException$Operation;", "acquire", "Lkotlin/Function0;", "(Lcom/shilapi/xcertplay/transport/BluetoothRfcommStreamException$Operation;Lkotlin/jvm/functions/Function0;)Ljava/lang/Object;", "reportFailure", com.shilapi.xcertplay.MapEmbedService.KEY_ERROR, "reportReadTerminal", "result", "report", "message", "closeSocketOnce", "isClosed", "isStopping", "endedCleanly", "deadlineAfter", "combine", "first", "second", "Companion", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class BluetoothRfcommDuplexStream implements com.shilapi.xcertplay.transport.BlockingDuplexByteStream {
     private static final long CLOSE_JOIN_MILLIS = 1000;
@@ -26,7 +25,6 @@ public final class BluetoothRfcommDuplexStream implements com.shilapi.xcertplay.
     private final com.shilapi.xcertplay.transport.BluetoothRfcommSocketAccess socket;
     private boolean socketCloseStarted;
 
-    /* JADX WARN: Multi-variable type inference failed */
     public BluetoothRfcommDuplexStream(com.shilapi.xcertplay.transport.BluetoothRfcommSocketAccess bluetoothRfcommSocketAccess, kotlin.jvm.functions.Function1<? super java.lang.String, kotlin.Unit> function1) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(bluetoothRfcommSocketAccess, "socket");
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(function1, "onDiagnostic");
@@ -58,7 +56,6 @@ public final class BluetoothRfcommDuplexStream implements com.shilapi.xcertplay.
         } : function1));
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit _init_$lambda$0(java.lang.String str) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, com.shilapi.xcertplay.AppLocale.ITALIAN);
         return kotlin.Unit.INSTANCE;
@@ -72,13 +69,11 @@ public final class BluetoothRfcommDuplexStream implements com.shilapi.xcertplay.
         } : function1));
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit _init_$lambda$1(java.lang.String str) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, com.shilapi.xcertplay.AppLocale.ITALIAN);
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX WARN: 'this' call moved to the top of the method (can break code semantics) */
     public BluetoothRfcommDuplexStream(final android.bluetooth.BluetoothSocket bluetoothSocket, kotlin.jvm.functions.Function1<? super java.lang.String, kotlin.Unit> function1) {
         this(new com.shilapi.xcertplay.transport.BluetoothRfcommSocketAccess() { // from class: com.shilapi.xcertplay.transport.BluetoothRfcommDuplexStream.3
             @Override // com.shilapi.xcertplay.transport.BluetoothRfcommSocketAccess
@@ -215,7 +210,6 @@ public final class BluetoothRfcommDuplexStream implements com.shilapi.xcertplay.
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void fpScanLoop() {
         java.io.IOException bluetoothRfcommStreamException;
         java.io.IOException iOExceptionFpShutPipeOnce;
@@ -515,7 +509,6 @@ public final class BluetoothRfcommDuplexStream implements com.shilapi.xcertplay.
         return first;
     }
 
-    /* JADX INFO: compiled from: BluetoothRfcommDuplexStream.kt */
     @kotlin.Metadata(d1 = {"\u0000\"\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\b\n\u0002\b\u0002\n\u0002\u0010\t\n\u0002\b\u0002\n\u0002\u0010\u0012\n\u0000\b\u0082\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0007\u001a\u00020\bX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\t\u001a\u00020\bX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\n\u001a\u00020\u000bX\u0082\u0004¢\u0006\u0002\n\u0000¨\u0006\f"}, d2 = {"Lcom/shilapi/xcertplay/transport/BluetoothRfcommDuplexStream$Companion;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "READ_CHUNK_BYTES", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "MAX_PENDING_BYTES", "CLOSE_JOIN_MILLIS", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "NANOS_PER_MILLISECOND", "EMPTY", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static final class Companion {
         public /* synthetic */ Companion(kotlin.jvm.internal.DefaultConstructorMarker defaultConstructorMarker) {

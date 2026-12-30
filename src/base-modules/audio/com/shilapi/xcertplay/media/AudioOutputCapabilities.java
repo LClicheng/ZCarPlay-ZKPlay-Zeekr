@@ -47,7 +47,6 @@ import kotlin.jvm.internal.DefaultConstructorMarker;
 import kotlin.jvm.internal.Intrinsics;
 import kotlin.text.StringsKt;
 
-/* JADX INFO: compiled from: AudioOutputCapabilities.kt */
 @Metadata(d1 = {"\u0000\u009a\u0001\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\b\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0002\b\u0003\n\u0002\u0010 \n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\u0010\u0002\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\b\n\u0002\u0010\"\n\u0002\b\u0003\n\u0002\u0010\t\n\u0002\b\u0007\bÆ\u0002\u0018\u00002\u00020\u0001:\u0006DEFGHIB\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\f\u0010\u001c\u001a\b\u0012\u0004\u0012\u00020\u001e0\u001dJ\f\u0010\u001f\u001a\b\u0012\u0004\u0012\u00020\u001e0\u001dJ*\u0010(\u001a\n\u0012\u0006\u0012\u0004\u0018\u00010\u00150)2\u0006\u0010*\u001a\u00020\u00152\u0012\u0010+\u001a\u000e\u0012\u0004\u0012\u00020\u0019\u0012\u0004\u0012\u00020-0,J\u001c\u0010.\u001a\b\u0012\u0004\u0012\u00020\u001e0\u001d2\u000e\b\u0002\u0010/\u001a\b\u0012\u0004\u0012\u00020\u00150\u001dJ$\u00100\u001a\u00020-2\u0006\u00101\u001a\u0002022\u0014\b\u0002\u0010+\u001a\u000e\u0012\u0004\u0012\u00020\u0019\u0012\u0004\u0012\u00020-0,J'\u00103\u001a\u00020-2\u0006\u00104\u001a\u00020\u000e2\u0006\u00105\u001a\u0002062\b\b\u0002\u00107\u001a\u00020$H\u0000¢\u0006\u0002\b8J\u0015\u00109\u001a\u00020-2\u0006\u00104\u001a\u00020\u000eH\u0000¢\u0006\u0002\b:J\u0015\u0010;\u001a\u00020-2\u0006\u00104\u001a\u00020\u000eH\u0000¢\u0006\u0002\b<J\f\u0010=\u001a\b\u0012\u0004\u0012\u00020\u00190\u001dR\u001e\u0010\u0006\u001a\u00020\u00052\u0006\u0010\u0004\u001a\u00020\u0005@BX\u0086\u000e¢\u0006\b\n\u0000\u001a\u0004\b\u0007\u0010\bR\u0010\u0010\t\u001a\u0004\u0018\u00010\nX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u000b\u001a\u0004\u0018\u00010\nX\u0082\u000e¢\u0006\u0002\n\u0000R*\u0010\f\u001a\u001e\u0012\u0004\u0012\u00020\u000e\u0012\u0004\u0012\u00020\n0\rj\u000e\u0012\u0004\u0012\u00020\u000e\u0012\u0004\u0012\u00020\n`\u000fX\u0082\u0004¢\u0006\u0002\n\u0000R\u0013\u0010\u0010\u001a\u0004\u0018\u00010\u00118F¢\u0006\u0006\u001a\u0004\b\u0012\u0010\u0013R\u0011\u0010\u0014\u001a\u00020\u00158F¢\u0006\u0006\u001a\u0004\b\u0016\u0010\u0017R\u0011\u0010\u0018\u001a\u00020\u00198F¢\u0006\u0006\u001a\u0004\b\u001a\u0010\u001bR\u000e\u0010 \u001a\u00020!X\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010\"\u001a\u000e\u0012\u0004\u0012\u00020\u000e\u0012\u0004\u0012\u00020$0#X\u0082\u0004¢\u0006\u0002\n\u0000R\u0016\u0010%\u001a\n '*\u0004\u0018\u00010&0&X\u0082\u0004¢\u0006\u0002\n\u0000R\u0017\u0010>\u001a\b\u0012\u0004\u0012\u00020\u00190?¢\u0006\b\n\u0000\u001a\u0004\b@\u0010AR\u000e\u0010B\u001a\u00020CX\u0082T¢\u0006\u0002\n\u0000¨\u0006J"}, d2 = {"Lcom/shilapi/xcertplay/media/AudioOutputCapabilities;", "", "<init>", "()V", "value", "Lcom/shilapi/xcertplay/media/AudioOutputCapabilities$Snapshot;", "snapshot", "getSnapshot", "()Lcom/shilapi/xcertplay/media/AudioOutputCapabilities$Snapshot;", "activeMedia", "Lcom/shilapi/xcertplay/media/AudioOutputCapabilities$ActiveMedia;", "mediaRoutedSpeech", "playingMedia", "Ljava/util/LinkedHashMap;", "Landroid/media/AudioTrack;", "Lkotlin/collections/LinkedHashMap;", "currentMedia", "Lcom/shilapi/xcertplay/media/AudioOutputCapabilities$MediaPlayback;", "getCurrentMedia", "()Lcom/shilapi/xcertplay/media/AudioOutputCapabilities$MediaPlayback;", "activeOutputChannels", "", "getActiveOutputChannels", "()I", "activeInput", "", "getActiveInput", "()Ljava/lang/String;", "manualMusicLayouts", "", "Lcom/shilapi/xcertplay/media/AudioOutputCapabilities$Layout;", "manualApacLayouts", "probing", "Ljava/util/concurrent/atomic/AtomicBoolean;", "activeTracks", "Ljava/util/concurrent/ConcurrentHashMap;", "", "worker", "Ljava/util/concurrent/ExecutorService;", "kotlin.jvm.PlatformType", "requestMusicPlaybackRoute", "Ljava/util/concurrent/Future;", "mediaChannel", "report", "Lkotlin/Function1;", "", "candidates", "deviceMasks", "request", "context", "Landroid/content/Context;", "playing", "track", "source", "Lcom/shilapi/xcertplay/airplay/AudioFormat;", "audibleSpeech", "playing$shared", "trackOpened", "trackOpened$shared", "trackClosed", "trackClosed$shared", "reportLines", "DOLBY_MIMES", "", "getDOLBY_MIMES", "()Ljava/util/Set;", "MEDIA_ROUTED_SPEECH_IDLE_MILLIS", "", "Layout", "DolbyDecoder", "AacDecoder", "Snapshot", "MediaPlayback", "ActiveMedia", "shared"}, k = 1, mv = {2, 2, 0}, xi = AudioRenderer.NAVIGATION_AUDIBLE_PEAK_MIN)
 public final class AudioOutputCapabilities {
     private static final long MEDIA_ROUTED_SPEECH_IDLE_MILLIS = 3000;
@@ -66,7 +65,6 @@ public final class AudioOutputCapabilities {
     });
     private static final Set<String> DOLBY_MIMES = SetsKt.setOf(new String[]{"audio/ac3", "audio/eac3", "audio/eac3-joc"});
 
-    /* JADX INFO: compiled from: AudioOutputCapabilities.kt */
     @Metadata(d1 = {"\u0000 \n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0002\b\f\n\u0002\u0010\u000b\n\u0002\b\u0004\b\u0086\b\u0018\u00002\u00020\u0001B\u0017\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005¢\u0006\u0004\b\u0006\u0010\u0007J\t\u0010\u000e\u001a\u00020\u0003HÆ\u0003J\t\u0010\u000f\u001a\u00020\u0005HÆ\u0003J\u001d\u0010\u0010\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u0005HÆ\u0001J\u0013\u0010\u0011\u001a\u00020\u00122\b\u0010\u0013\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010\u0014\u001a\u00020\u0003HÖ\u0001J\t\u0010\u0015\u001a\u00020\u0005HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\b\u0010\tR\u0011\u0010\u0004\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\n\u0010\u000bR\u0011\u0010\f\u001a\u00020\u00038F¢\u0006\u0006\u001a\u0004\b\r\u0010\t¨\u0006\u0016"}, d2 = {"Lcom/shilapi/xcertplay/media/AudioOutputCapabilities$Layout;", "", "mask", "", "label", "", "<init>", "(ILjava/lang/String;)V", "getMask", "()I", "getLabel", "()Ljava/lang/String;", "channels", "getChannels", "component1", "component2", "copy", "equals", "", "other", "hashCode", "toString", "shared"}, k = 1, mv = {2, 2, 0}, xi = AudioRenderer.NAVIGATION_AUDIBLE_PEAK_MIN)
     public static final /* data */ class Layout {
         private final String label;
@@ -82,12 +80,10 @@ public final class AudioOutputCapabilities {
             return layout.copy(i, str);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final int getMask() {
             return this.mask;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final String getLabel() {
             return this.label;
         }
@@ -138,7 +134,6 @@ public final class AudioOutputCapabilities {
     private AudioOutputCapabilities() {
     }
 
-    /* JADX INFO: compiled from: AudioOutputCapabilities.kt */
     @Metadata(d1 = {"\u0000\"\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\u000e\n\u0002\b\u0002\n\u0002\u0010\b\n\u0002\b\f\n\u0002\u0010\u000b\n\u0002\b\u0004\b\u0086\b\u0018\u00002\u00020\u0001B\u001f\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0003\u0012\u0006\u0010\u0005\u001a\u00020\u0006¢\u0006\u0004\b\u0007\u0010\bJ\t\u0010\u000e\u001a\u00020\u0003HÆ\u0003J\t\u0010\u000f\u001a\u00020\u0003HÆ\u0003J\t\u0010\u0010\u001a\u00020\u0006HÆ\u0003J'\u0010\u0011\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u00032\b\b\u0002\u0010\u0005\u001a\u00020\u0006HÆ\u0001J\u0013\u0010\u0012\u001a\u00020\u00132\b\u0010\u0014\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010\u0015\u001a\u00020\u0006HÖ\u0001J\t\u0010\u0016\u001a\u00020\u0003HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\t\u0010\nR\u0011\u0010\u0004\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u000b\u0010\nR\u0011\u0010\u0005\u001a\u00020\u0006¢\u0006\b\n\u0000\u001a\u0004\b\f\u0010\r¨\u0006\u0017"}, d2 = {"Lcom/shilapi/xcertplay/media/AudioOutputCapabilities$DolbyDecoder;", "", "mime", "", "name", "configuredChannels", "", "<init>", "(Ljava/lang/String;Ljava/lang/String;I)V", "getMime", "()Ljava/lang/String;", "getName", "getConfiguredChannels", "()I", "component1", "component2", "component3", "copy", "equals", "", "other", "hashCode", "toString", "shared"}, k = 1, mv = {2, 2, 0}, xi = AudioRenderer.NAVIGATION_AUDIBLE_PEAK_MIN)
     public static final /* data */ class DolbyDecoder {
         private final int configuredChannels;
@@ -158,17 +153,14 @@ public final class AudioOutputCapabilities {
             return dolbyDecoder.copy(str, str2, i);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final String getMime() {
             return this.mime;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final String getName() {
             return this.name;
         }
 
-        /* JADX INFO: renamed from: component3, reason: from getter */
         public final int getConfiguredChannels() {
             return this.configuredChannels;
         }
@@ -219,7 +211,6 @@ public final class AudioOutputCapabilities {
         }
     }
 
-    /* JADX INFO: compiled from: AudioOutputCapabilities.kt */
     @Metadata(d1 = {"\u0000 \n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\b\n\u0002\b\n\n\u0002\u0010\u000b\n\u0002\b\u0004\b\u0086\b\u0018\u00002\u00020\u0001B\u0017\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005¢\u0006\u0004\b\u0006\u0010\u0007J\t\u0010\f\u001a\u00020\u0003HÆ\u0003J\t\u0010\r\u001a\u00020\u0005HÆ\u0003J\u001d\u0010\u000e\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u0005HÆ\u0001J\u0013\u0010\u000f\u001a\u00020\u00102\b\u0010\u0011\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010\u0012\u001a\u00020\u0005HÖ\u0001J\t\u0010\u0013\u001a\u00020\u0003HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\b\u0010\tR\u0011\u0010\u0004\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\n\u0010\u000b¨\u0006\u0014"}, d2 = {"Lcom/shilapi/xcertplay/media/AudioOutputCapabilities$AacDecoder;", "", "name", "", "configuredChannels", "", "<init>", "(Ljava/lang/String;I)V", "getName", "()Ljava/lang/String;", "getConfiguredChannels", "()I", "component1", "component2", "copy", "equals", "", "other", "hashCode", "toString", "shared"}, k = 1, mv = {2, 2, 0}, xi = AudioRenderer.NAVIGATION_AUDIBLE_PEAK_MIN)
     public static final /* data */ class AacDecoder {
         private final int configuredChannels;
@@ -235,12 +226,10 @@ public final class AudioOutputCapabilities {
             return aacDecoder.copy(str, i);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final String getName() {
             return this.name;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final int getConfiguredChannels() {
             return this.configuredChannels;
         }
@@ -284,7 +273,6 @@ public final class AudioOutputCapabilities {
         }
     }
 
-    /* JADX INFO: compiled from: AudioOutputCapabilities.kt */
     @Metadata(d1 = {"\u00006\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010 \n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0002\b\f\n\u0002\u0010\b\n\u0002\b\n\n\u0002\u0010\u000e\n\u0000\b\u0086\b\u0018\u00002\u00020\u0001B;\u0012\f\u0010\u0002\u001a\b\u0012\u0004\u0012\u00020\u00040\u0003\u0012\f\u0010\u0005\u001a\b\u0012\u0004\u0012\u00020\u00060\u0003\u0012\u0006\u0010\u0007\u001a\u00020\b\u0012\u000e\b\u0002\u0010\t\u001a\b\u0012\u0004\u0012\u00020\n0\u0003¢\u0006\u0004\b\u000b\u0010\fJ\u000f\u0010\u0019\u001a\b\u0012\u0004\u0012\u00020\u00040\u0003HÆ\u0003J\u000f\u0010\u001a\u001a\b\u0012\u0004\u0012\u00020\u00060\u0003HÆ\u0003J\t\u0010\u001b\u001a\u00020\bHÆ\u0003J\u000f\u0010\u001c\u001a\b\u0012\u0004\u0012\u00020\n0\u0003HÆ\u0003JC\u0010\u001d\u001a\u00020\u00002\u000e\b\u0002\u0010\u0002\u001a\b\u0012\u0004\u0012\u00020\u00040\u00032\u000e\b\u0002\u0010\u0005\u001a\b\u0012\u0004\u0012\u00020\u00060\u00032\b\b\u0002\u0010\u0007\u001a\u00020\b2\u000e\b\u0002\u0010\t\u001a\b\u0012\u0004\u0012\u00020\n0\u0003HÆ\u0001J\u0013\u0010\u001e\u001a\u00020\b2\b\u0010\u001f\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010 \u001a\u00020\u0017HÖ\u0001J\t\u0010!\u001a\u00020\"HÖ\u0001R\u0017\u0010\u0002\u001a\b\u0012\u0004\u0012\u00020\u00040\u0003¢\u0006\b\n\u0000\u001a\u0004\b\r\u0010\u000eR\u0017\u0010\u0005\u001a\b\u0012\u0004\u0012\u00020\u00060\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u000f\u0010\u000eR\u0011\u0010\u0007\u001a\u00020\b¢\u0006\b\n\u0000\u001a\u0004\b\u0010\u0010\u0011R\u0017\u0010\t\u001a\b\u0012\u0004\u0012\u00020\n0\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0012\u0010\u000eR\u0013\u0010\u0013\u001a\u0004\u0018\u00010\u00048F¢\u0006\u0006\u001a\u0004\b\u0014\u0010\u0015R\u0017\u0010\u0016\u001a\b\u0012\u0004\u0012\u00020\u00170\u00038F¢\u0006\u0006\u001a\u0004\b\u0018\u0010\u000e¨\u0006#"}, d2 = {"Lcom/shilapi/xcertplay/media/AudioOutputCapabilities$Snapshot;", "", "layouts", "", "Lcom/shilapi/xcertplay/media/AudioOutputCapabilities$Layout;", "dolby", "Lcom/shilapi/xcertplay/media/AudioOutputCapabilities$DolbyDecoder;", "complete", "", "aac", "Lcom/shilapi/xcertplay/media/AudioOutputCapabilities$AacDecoder;", "<init>", "(Ljava/util/List;Ljava/util/List;ZLjava/util/List;)V", "getLayouts", "()Ljava/util/List;", "getDolby", "getComplete", "()Z", "getAac", "highest", "getHighest", "()Lcom/shilapi/xcertplay/media/AudioOutputCapabilities$Layout;", "multichannelAacChannels", "", "getMultichannelAacChannels", "component1", "component2", "component3", "component4", "copy", "equals", "other", "hashCode", "toString", "", "shared"}, k = 1, mv = {2, 2, 0}, xi = AudioRenderer.NAVIGATION_AUDIBLE_PEAK_MIN)
     public static final /* data */ class Snapshot {
         private final List<AacDecoder> aac;
@@ -292,7 +280,6 @@ public final class AudioOutputCapabilities {
         private final List<DolbyDecoder> dolby;
         private final List<Layout> layouts;
 
-        /* JADX WARN: Multi-variable type inference failed */
         public static /* synthetic */ Snapshot copy$default(Snapshot snapshot, List list, List list2, boolean z, List list3, int i, Object obj) {
             if ((i & 1) != 0) {
                 list = snapshot.layouts;
@@ -317,7 +304,6 @@ public final class AudioOutputCapabilities {
             return this.dolby;
         }
 
-        /* JADX INFO: renamed from: component3, reason: from getter */
         public final boolean getComplete() {
             return this.complete;
         }
@@ -409,14 +395,12 @@ public final class AudioOutputCapabilities {
         return snapshot;
     }
 
-    /* JADX INFO: compiled from: AudioOutputCapabilities.kt */
     @Metadata(d1 = {"\u0000(\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0018\u0002\n\u0002\b\t\n\u0002\u0010\u000e\n\u0002\b\u0007\n\u0002\u0010\u000b\n\u0002\b\u0004\b\u0086\b\u0018\u00002\u00020\u0001B\u001f\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\u0006\u0010\u0006\u001a\u00020\u0003¢\u0006\u0004\b\u0007\u0010\bJ\t\u0010\u0012\u001a\u00020\u0003HÆ\u0003J\t\u0010\u0013\u001a\u00020\u0005HÆ\u0003J\t\u0010\u0014\u001a\u00020\u0003HÆ\u0003J'\u0010\u0015\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u00052\b\b\u0002\u0010\u0006\u001a\u00020\u0003HÆ\u0001J\u0013\u0010\u0016\u001a\u00020\u00172\b\u0010\u0018\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010\u0019\u001a\u00020\u0003HÖ\u0001J\t\u0010\u001a\u001a\u00020\u000fHÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\t\u0010\nR\u0011\u0010\u0004\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\u000b\u0010\fR\u0011\u0010\u0006\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\r\u0010\nR\u0011\u0010\u000e\u001a\u00020\u000f8F¢\u0006\u0006\u001a\u0004\b\u0010\u0010\u0011¨\u0006\u001b"}, d2 = {"Lcom/shilapi/xcertplay/media/AudioOutputCapabilities$MediaPlayback;", "", "inputChannels", "", "inputCodec", "Lcom/shilapi/xcertplay/airplay/AudioCodecKind;", "outputChannels", "<init>", "(ILcom/shilapi/xcertplay/airplay/AudioCodecKind;I)V", "getInputChannels", "()I", "getInputCodec", "()Lcom/shilapi/xcertplay/airplay/AudioCodecKind;", "getOutputChannels", "codecLabel", "", "getCodecLabel", "()Ljava/lang/String;", "component1", "component2", "component3", "copy", "equals", "", "other", "hashCode", "toString", "shared"}, k = 1, mv = {2, 2, 0}, xi = AudioRenderer.NAVIGATION_AUDIBLE_PEAK_MIN)
     public static final /* data */ class MediaPlayback {
         private final int inputChannels;
         private final AudioCodecKind inputCodec;
         private final int outputChannels;
 
-        /* JADX INFO: compiled from: AudioOutputCapabilities.kt */
         @Metadata(k = 3, mv = {2, 2, 0}, xi = AudioRenderer.NAVIGATION_AUDIBLE_PEAK_MIN)
         public static final /* synthetic */ class WhenMappings {
             public static final /* synthetic */ int[] $EnumSwitchMapping$0;
@@ -468,17 +452,14 @@ public final class AudioOutputCapabilities {
             return mediaPlayback.copy(i, audioCodecKind, i2);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final int getInputChannels() {
             return this.inputChannels;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final AudioCodecKind getInputCodec() {
             return this.inputCodec;
         }
 
-        /* JADX INFO: renamed from: component3, reason: from getter */
         public final int getOutputChannels() {
             return this.outputChannels;
         }
@@ -526,7 +507,6 @@ public final class AudioOutputCapabilities {
             return this.outputChannels;
         }
 
-        /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
         public final String getCodecLabel() throws NoWhenBranchMatchedException {
             switch (WhenMappings.$EnumSwitchMapping$0[this.inputCodec.ordinal()]) {
                 case 1:
@@ -549,7 +529,6 @@ public final class AudioOutputCapabilities {
         }
     }
 
-    /* JADX INFO: compiled from: AudioOutputCapabilities.kt */
     @Metadata(d1 = {"\u00002\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\t\n\u0002\b\r\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0000\b\u0082\b\u0018\u00002\u00020\u0001B!\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\b\b\u0002\u0010\u0006\u001a\u00020\u0007¢\u0006\u0004\b\b\u0010\tJ\t\u0010\u0010\u001a\u00020\u0003HÆ\u0003J\t\u0010\u0011\u001a\u00020\u0005HÆ\u0003J\t\u0010\u0012\u001a\u00020\u0007HÆ\u0003J'\u0010\u0013\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u00052\b\b\u0002\u0010\u0006\u001a\u00020\u0007HÆ\u0001J\u0013\u0010\u0014\u001a\u00020\u00152\b\u0010\u0016\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010\u0017\u001a\u00020\u0018HÖ\u0001J\t\u0010\u0019\u001a\u00020\u001aHÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\n\u0010\u000bR\u0011\u0010\u0004\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\f\u0010\rR\u0011\u0010\u0006\u001a\u00020\u0007¢\u0006\b\n\u0000\u001a\u0004\b\u000e\u0010\u000f¨\u0006\u001b"}, d2 = {"Lcom/shilapi/xcertplay/media/AudioOutputCapabilities$ActiveMedia;", "", "track", "Landroid/media/AudioTrack;", "playback", "Lcom/shilapi/xcertplay/media/AudioOutputCapabilities$MediaPlayback;", "audibleAt", "", "<init>", "(Landroid/media/AudioTrack;Lcom/shilapi/xcertplay/media/AudioOutputCapabilities$MediaPlayback;J)V", "getTrack", "()Landroid/media/AudioTrack;", "getPlayback", "()Lcom/shilapi/xcertplay/media/AudioOutputCapabilities$MediaPlayback;", "getAudibleAt", "()J", "component1", "component2", "component3", "copy", "equals", "", "other", "hashCode", "", "toString", "", "shared"}, k = 1, mv = {2, 2, 0}, xi = AudioRenderer.NAVIGATION_AUDIBLE_PEAK_MIN)
     private static final /* data */ class ActiveMedia {
         private final long audibleAt;
@@ -569,17 +548,14 @@ public final class AudioOutputCapabilities {
             return activeMedia.copy(audioTrack, mediaPlayback, j);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final AudioTrack getTrack() {
             return this.track;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final MediaPlayback getPlayback() {
             return this.playback;
         }
 
-        /* JADX INFO: renamed from: component3, reason: from getter */
         public final long getAudibleAt() {
             return this.audibleAt;
         }
@@ -723,7 +699,6 @@ public final class AudioOutputCapabilities {
             }
         }
         return CollectionsKt.sortedWith(arrayList5, new Comparator() { // from class: com.shilapi.xcertplay.media.AudioOutputCapabilities$manualMusicLayouts$$inlined$sortedByDescending$1
-            /* JADX WARN: Multi-variable type inference failed */
             @Override // java.util.Comparator
             public final int compare(T t, T t2) {
                 return ComparisonsKt.compareValues(Integer.valueOf(((AudioOutputCapabilities.Layout) t2).getChannels()), Integer.valueOf(((AudioOutputCapabilities.Layout) t).getChannels()));
@@ -749,7 +724,6 @@ public final class AudioOutputCapabilities {
         return arrayList2;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Thread worker$lambda$9(Runnable runnable) {
         Thread thread = new Thread(runnable, "zcplay-audio-capabilities");
         thread.setDaemon(true);
@@ -768,7 +742,6 @@ public final class AudioOutputCapabilities {
         return futureSubmit;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Integer requestMusicPlaybackRoute$lambda$12(Function1 function1, int i) throws Throwable {
         AudioTrack track;
         Object obj;
@@ -799,7 +772,6 @@ public final class AudioOutputCapabilities {
         return mediaBusLayouts.fpFetchChLimit();
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
     public static /* synthetic */ List candidates$default(AudioOutputCapabilities audioOutputCapabilities, List list, int i, Object obj) {
         if ((i & 1) != 0) {
             list = CollectionsKt.emptyList();
@@ -869,7 +841,6 @@ public final class AudioOutputCapabilities {
             }
         }
         return CollectionsKt.sortedWith(arrayList4, new Comparator() { // from class: com.shilapi.xcertplay.media.AudioOutputCapabilities$candidates$$inlined$sortedByDescending$1
-            /* JADX WARN: Multi-variable type inference failed */
             @Override // java.util.Comparator
             public final int compare(T t, T t2) {
                 return ComparisonsKt.compareValues(Integer.valueOf(((AudioOutputCapabilities.Layout) t2).getChannels()), Integer.valueOf(((AudioOutputCapabilities.Layout) t).getChannels()));
@@ -877,7 +848,6 @@ public final class AudioOutputCapabilities {
         });
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
     public static /* synthetic */ void request$default(AudioOutputCapabilities audioOutputCapabilities, Context context, Function1 function1, int i, Object obj) {
         if ((i & 2) != 0) {
             function1 = new Function1() { // from class: com.shilapi.xcertplay.media.AudioOutputCapabilities$$ExternalSyntheticLambda2
@@ -889,7 +859,6 @@ public final class AudioOutputCapabilities {
         audioOutputCapabilities.request(context, function1);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit request$lambda$20(String str) {
         Intrinsics.checkNotNullParameter(str, "it");
         return Unit.INSTANCE;
@@ -925,13 +894,6 @@ public final class AudioOutputCapabilities {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX WARN: Code duplicated, block: B:190:0x050d A[Catch: all -> 0x0518, TryCatch #34 {all -> 0x0518, blocks: (B:188:0x0506, B:190:0x050d, B:192:0x0514), top: B:418:0x0506, outer: #20 }] */
-    /* JADX WARN: Code duplicated, block: B:191:0x0513  */
-    /* JADX WARN: Code duplicated, block: B:198:0x0529 A[Catch: all -> 0x0534, TryCatch #10 {all -> 0x0534, blocks: (B:196:0x0522, B:198:0x0529, B:200:0x0530), top: B:371:0x0522, outer: #20 }] */
-    /* JADX WARN: Code duplicated, block: B:199:0x052f  */
-    /* JADX WARN: Multi-variable type inference failed */
-    /* JADX WARN: Type inference failed for: r11v30, types: [android.media.MediaCrypto, android.view.Surface] */
     public static final void request$lambda$39(Context context, Function1 function1) {
         Object obj;
         String label;

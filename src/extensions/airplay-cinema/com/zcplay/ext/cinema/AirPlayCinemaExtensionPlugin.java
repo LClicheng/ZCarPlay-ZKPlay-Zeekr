@@ -31,7 +31,6 @@ import kotlin.jvm.internal.DefaultConstructorMarker;
 import kotlin.jvm.internal.Intrinsics;
 import kotlin.text.StringsKt;
 
-/* JADX INFO: compiled from: AirPlayCinemaExtensionPlugin.kt */
 @Metadata(d1 = {"\u0000\u008c\u0001\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010 \n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0010\b\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\u0018\u0000 12\u00020\u00012\u00020\u00022\u00020\u00032\u00020\u00042\u00020\u0005:\u00011B\u0007¢\u0006\u0004\b\u0006\u0010\u0007J\u0018\u0010\u0012\u001a\u00020\u00132\u0006\u0010\u0014\u001a\u00020\u00112\u0006\u0010\u0015\u001a\u00020\u0016H\u0016J\b\u0010\u0017\u001a\u00020\u0013H\u0016J \u0010\u0018\u001a\b\u0012\u0004\u0012\u00020\u001a0\u00192\u0006\u0010\u001b\u001a\u00020\u001c2\b\u0010\u001d\u001a\u0004\u0018\u00010\u001eH\u0016J \u0010\u001f\u001a\b\u0012\u0004\u0012\u00020\u001a0\u00192\u0006\u0010\u0014\u001a\u00020\u00112\b\u0010\u001d\u001a\u0004\u0018\u00010\u001eH\u0002J\u0018\u0010 \u001a\u00020!2\u0006\u0010\u001d\u001a\u00020\u001e2\u0006\u0010\"\u001a\u00020#H\u0016J\"\u0010$\u001a\u0004\u0018\u00010!2\u0006\u0010\u001d\u001a\u00020\u001e2\u0006\u0010%\u001a\u00020&2\u0006\u0010\"\u001a\u00020#H\u0016J\u001a\u0010'\u001a\u0004\u0018\u00010(2\u0006\u0010)\u001a\u00020\r2\u0006\u0010*\u001a\u00020+H\u0016J\u001a\u0010,\u001a\u0004\u0018\u00010-2\u0006\u0010.\u001a\u00020\r2\u0006\u0010/\u001a\u000200H\u0016R\u0014\u0010\b\u001a\u00020\tX\u0096\u0004¢\u0006\b\n\u0000\u001a\u0004\b\n\u0010\u000bR\u0014\u0010\f\u001a\u00020\rX\u0096D¢\u0006\b\n\u0000\u001a\u0004\b\u000e\u0010\u000fR\u0010\u0010\u0010\u001a\u0004\u0018\u00010\u0011X\u0082\u000e¢\u0006\u0002\n\u0000¨\u00062"}, d2 = {"Lcom/zcplay/ext/cinema/AirPlayCinemaExtensionPlugin;", "Lcom/zcplay/plugin/sdk/ZkExtensionPlugin;", "Lcom/zcplay/plugin/sdk/PluginSettingsContributor;", "Lcom/zcplay/plugin/sdk/VideoDisplayHook;", "Lcom/zcplay/plugin/sdk/UiContainerHook;", "Lcom/zcplay/plugin/sdk/BackgroundTaskHook;", "<init>", "()V", "meta", "Lcom/zcplay/plugin/sdk/PluginMeta;", "getMeta", "()Lcom/zcplay/plugin/sdk/PluginMeta;", "extensionId", "", "getExtensionId", "()Ljava/lang/String;", "runtimeHost", "Lcom/zcplay/plugin/sdk/PluginRuntimeHost;", "onPluginAttach", "", "host", "registry", "Lcom/zcplay/plugin/sdk/PluginRegistry;", "onPluginDetach", "contributeSettings", "", "Lcom/zcplay/plugin/sdk/PluginSettingsItem;", "anchor", "Lcom/zcplay/plugin/sdk/PluginSettingsAnchor;", "context", "Landroid/content/Context;", "buildSettingsItems", "createHomeCard", "Landroid/view/View;", "darkMode", "", "createSecondaryOverlayView", "displayId", "", "createActivityDelegate", "Lcom/zcplay/shell/api/ActivityDelegate;", "route", "activity", "Landroid/app/Activity;", "createServiceDelegate", "Lcom/zcplay/shell/api/ServiceDelegate;", "action", "service", "Landroid/app/Service;", "Companion", AirPlayCinemaExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class AirPlayCinemaExtensionPlugin implements ZkExtensionPlugin, PluginSettingsContributor, VideoDisplayHook, UiContainerHook, BackgroundTaskHook {
     public static final int CARPLAY_HOST_OVERLAY_DISPLAY_ID = -1001;
@@ -221,33 +220,28 @@ public final class AirPlayCinemaExtensionPlugin implements ZkExtensionPlugin, Pl
         return CollectionsKt.listOf(pluginSettingsItemArr);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit buildSettingsItems$lambda$9(Context context) {
         Intrinsics.checkNotNullParameter(context, "clickContext");
         CinemaSessionController.INSTANCE.fpEnterControlStage(context instanceof Activity ? (Activity) context : null);
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit buildSettingsItems$lambda$10(boolean z) {
         CinemaSessionController.INSTANCE.fpAssignBgReceiverEnabled(z);
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit buildSettingsItems$lambda$11(boolean z) {
         CinemaSessionController.INSTANCE.fpAssignSpatialEnabled(z);
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit buildSettingsItems$lambda$12(PluginRuntimeHost pluginRuntimeHost, Context context) {
         Intrinsics.checkNotNullParameter(context, "it");
         pluginRuntimeHost.openExtensionStore(CinemaAudioPipeline.SURROUND_UPMIX_EXTENSION_ID);
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit buildSettingsItems$lambda$13(CinemaPrefs cinemaPrefs, PluginRuntimeHost pluginRuntimeHost, String str) {
         Intrinsics.checkNotNullParameter(str, "raw");
         Integer intOrNull = StringsKt.toIntOrNull(str);
@@ -256,7 +250,6 @@ public final class AirPlayCinemaExtensionPlugin implements ZkExtensionPlugin, Pl
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit buildSettingsItems$lambda$15(CinemaPrefs cinemaPrefs, Context context) {
         Intrinsics.checkNotNullParameter(context, "clickContext");
         Activity activity = context instanceof Activity ? (Activity) context : null;
@@ -272,21 +265,18 @@ public final class AirPlayCinemaExtensionPlugin implements ZkExtensionPlugin, Pl
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit buildSettingsItems$lambda$15$lambda$14(String str) {
         Intrinsics.checkNotNullParameter(str, "newName");
         CinemaSessionController.INSTANCE.fpPatchNodeTag(str);
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit buildSettingsItems$lambda$16(CinemaPrefs cinemaPrefs, PluginRuntimeHost pluginRuntimeHost, boolean z) {
         cinemaPrefs.setOverlayEnabled(z);
         pluginRuntimeHost.notifySettingsChanged();
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit buildSettingsItems$lambda$17(String str) {
         Intrinsics.checkNotNullParameter(str, "raw");
         CinemaSessionController cinemaSessionController = CinemaSessionController.INSTANCE;
@@ -295,7 +285,6 @@ public final class AirPlayCinemaExtensionPlugin implements ZkExtensionPlugin, Pl
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit buildSettingsItems$lambda$18(boolean z) {
         CinemaSessionController.INSTANCE.fpAssignHevcFlipEnabled(z);
         return Unit.INSTANCE;

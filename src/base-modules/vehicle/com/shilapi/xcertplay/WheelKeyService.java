@@ -49,7 +49,6 @@ import kotlin.jvm.internal.Intrinsics;
 import kotlin.text.Regex;
 import kotlin.text.StringsKt;
 
-/* JADX INFO: compiled from: WheelKeyService.kt */
 @Metadata(d1 = {"\u0000Ú\u0001\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\u0010\b\n\u0002\u0010\u000b\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0010\u0000\n\u0002\b\u0006\n\u0002\u0018\u0002\n\u0002\b\u000b\n\u0002\b\u0003\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0007\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\t\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\b\u000f\n\u0002\u0018\u0002\n\u0002\b\u0003*\u0002GJ\u0018\u0000 \u007f2\u00020\u0001:\u0002~\u007fB\u0007¢\u0006\u0004\b\u0002\u0010\u0003J\b\u0010L\u001a\u00020'H\u0014J\u0012\u0010M\u001a\u00020\u00152\b\u0010N\u001a\u0004\u0018\u00010OH\u0016J\b\u0010P\u001a\u00020'H\u0016J\u0012\u0010Q\u001a\u00020'2\b\u0010R\u001a\u0004\u0018\u00010SH\u0016J\b\u0010T\u001a\u00020'H\u0016J\u0010\u0010U\u001a\u00020\u00152\u0006\u0010R\u001a\u00020VH\u0014J\u0018\u0010W\u001a\u00020'2\u0006\u0010R\u001a\u00020V2\u0006\u0010X\u001a\u00020\u0015H\u0002J\u0010\u0010Y\u001a\u00020\u00152\u0006\u0010R\u001a\u00020VH\u0002J\u0010\u0010Z\u001a\u00020\u00152\u0006\u0010R\u001a\u00020VH\u0002J\u000f\u0010[\u001a\u0004\u0018\u00010\u0014H\u0002¢\u0006\u0002\u0010\\J\b\u0010]\u001a\u00020^H\u0002J\u0010\u0010_\u001a\u00020\u00152\u0006\u0010`\u001a\u00020\u0014H\u0002J\n\u0010a\u001a\u0004\u0018\u000104H\u0002J\b\u0010b\u001a\u00020'H\u0002J$\u0010c\u001a\u0004\u0018\u00010d2\b\u0010e\u001a\u0004\u0018\u00010#2\u0006\u0010f\u001a\u00020\u00152\u0006\u0010g\u001a\u00020hH\u0002J\u001c\u0010i\u001a\u0004\u0018\u00010d2\b\u0010e\u001a\u0004\u0018\u00010#2\u0006\u0010f\u001a\u00020\u0015H\u0002J\u001c\u0010j\u001a\u0004\u0018\u00010d2\b\u0010e\u001a\u0004\u0018\u00010#2\u0006\u0010f\u001a\u00020\u0015H\u0002J\u0010\u0010k\u001a\u00020;2\u0006\u0010l\u001a\u00020mH\u0002J\b\u0010n\u001a\u00020'H\u0002J\b\u0010o\u001a\u00020'H\u0002J\b\u0010p\u001a\u00020'H\u0002J\b\u0010q\u001a\u00020'H\u0002J\u0010\u0010r\u001a\u00020'2\u0006\u0010s\u001a\u00020\u0015H\u0002J\u0012\u0010t\u001a\u00020'2\b\b\u0002\u0010u\u001a\u00020\u0015H\u0002J\b\u0010v\u001a\u00020'H\u0002J\b\u0010w\u001a\u00020'H\u0002J\b\u0010x\u001a\u00020'H\u0002J\u0010\u0010y\u001a\u00020'2\u0006\u0010z\u001a\u00020\u0015H\u0002J!\u0010{\u001a\u00020'2\u0017\u0010|\u001a\u0013\u0012\u0004\u0012\u00020\u0000\u0012\u0004\u0012\u00020'0\u0013¢\u0006\u0002\b}H\u0002R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0007X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\tX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\n\u001a\u00020\u000bX\u0082\u0004¢\u0006\u0002\n\u0000R\u001e\u0010\f\u001a\u0012\u0012\u0004\u0012\u00020\u000e0\rj\b\u0012\u0004\u0012\u00020\u000e`\u000fX\u0082\u0004¢\u0006\u0002\n\u0000R\u001e\u0010\u0010\u001a\u0012\u0012\u0004\u0012\u00020\u000e0\rj\b\u0012\u0004\u0012\u00020\u000e`\u000fX\u0082\u0004¢\u0006\u0002\n\u0000R\u001e\u0010\u0011\u001a\u0012\u0012\u0004\u0012\u00020\u000e0\rj\b\u0012\u0004\u0012\u00020\u000e`\u000fX\u0082\u0004¢\u0006\u0002\n\u0000R&\u0010\u0012\u001a\u000e\u0012\u0004\u0012\u00020\u0014\u0012\u0004\u0012\u00020\u00150\u0013X\u0080\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b\u0016\u0010\u0017\"\u0004\b\u0018\u0010\u0019R\u000e\u0010\u001a\u001a\u00020\u001bX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u001c\u001a\u00020\u0015X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u001d\u001a\u0004\u0018\u00010\u001eX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u001f\u001a\u0004\u0018\u00010\u001eX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010 \u001a\u00020!X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\"\u001a\u0004\u0018\u00010#X\u0082\u000e¢\u0006\u0002\n\u0000R\"\u0010$\u001a\u0016\u0012\u0004\u0012\u00020#\u0012\u0004\u0012\u00020&\u0012\u0004\u0012\u00020'\u0018\u00010%X\u0082\u000e¢\u0006\u0002\n\u0000R\u0016\u0010(\u001a\n\u0012\u0004\u0012\u00020'\u0018\u00010)X\u0082\u000e¢\u0006\u0002\n\u0000R\u001c\u0010*\u001a\u0010\u0012\u0004\u0012\u00020#\u0012\u0004\u0012\u00020'\u0018\u00010\u0013X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010+\u001a\u00020!X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010,\u001a\u00020!X\u0082\u0004¢\u0006\u0002\n\u0000R \u0010-\u001a\b\u0012\u0004\u0012\u00020.0)X\u0080\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b/\u00100\"\u0004\b1\u00102R\"\u00103\u001a\n\u0012\u0006\u0012\u0004\u0018\u0001040)X\u0080\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b5\u00100\"\u0004\b6\u00102R\"\u00107\u001a\n\u0012\u0006\u0012\u0004\u0018\u0001040)X\u0080\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b8\u00100\"\u0004\b9\u00102R&\u0010:\u001a\u000e\u0012\u0004\u0012\u00020;\u0012\u0004\u0012\u00020\u00150\u0013X\u0080\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b<\u0010\u0017\"\u0004\b=\u0010\u0019R \u0010>\u001a\b\u0012\u0004\u0012\u00020\u00150)X\u0080\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b?\u00100\"\u0004\b@\u00102R \u0010A\u001a\b\u0012\u0004\u0012\u00020\u00150)X\u0080\u000e¢\u0006\u000e\n\u0000\u001a\u0004\bB\u00100\"\u0004\bC\u00102R\u000e\u0010D\u001a\u00020!X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010E\u001a\u00020\u0015X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010F\u001a\u00020GX\u0082\u0004¢\u0006\u0004\n\u0002\u0010HR\u0010\u0010I\u001a\u00020JX\u0082\u0004¢\u0006\u0004\n\u0002\u0010K¨\u0006\u0080\u0001"}, d2 = {"Lcom/shilapi/xcertplay/WheelKeyService;", "Landroid/accessibilityservice/AccessibilityService;", "<init>", "()V", "keys", "Lcom/shilapi/xcertplay/WheelZoomKeys;", "navigationKeys", "Lcom/shilapi/xcertplay/NavigationWheelKeyPolicy;", "joystick", "Lcom/shilapi/xcertplay/WheelJoystick;", "siriKey", "Lcom/shilapi/xcertplay/WheelSiriKey;", "pluginConsumedPresses", "Ljava/util/HashSet;", "Lcom/shilapi/xcertplay/PhysicalWheelKey;", "Lkotlin/collections/HashSet;", "pluginLongPressNotified", "pluginLongPressSwallowRepeats", "sendMedia", "Lkotlin/Function1;", "", "", "getSendMedia$common", "()Lkotlin/jvm/functions/Function1;", "setSendMedia$common", "(Lkotlin/jvm/functions/Function1;)V", "handler", "Landroid/os/Handler;", "doubleSiriFirstPressWasInCall", "pendingDoubleSiri", "Lcom/shilapi/xcertplay/PendingServiceSiriDoublePress;", "delayedDoubleSiri", "requestDelayedSiri", "Ljava/lang/Runnable;", "learning", "Lcom/shilapi/xcertplay/WheelZoomSettings$Role;", "learnt", "Lkotlin/Function2;", "Lcom/shilapi/xcertplay/WheelKey;", "", "learningCancelled", "Lkotlin/Function0;", "learningRefused", "endLearning", "endTimedMode", "navigationPlayback", "Lcom/shilapi/xcertplay/media/NavigationPlaybackSnapshot;", "getNavigationPlayback$common", "()Lkotlin/jvm/functions/Function0;", "setNavigationPlayback$common", "(Lkotlin/jvm/functions/Function0;)V", "mapRoute", "", "getMapRoute$common", "setMapRoute$common", "session", "getSession$common", "setSession$common", "knob", "Lcom/shilapi/xcertplay/airplay/AirPlayKnobState;", "getKnob$common", "setKnob$common", "routeActive", "getRouteActive$common", "setRouteActive$common", "requestSiri", "getRequestSiri$common", "setRequestSiri$common", "joystickIdle", "routeSeen", "watchRoute", "com/shilapi/xcertplay/WheelKeyService$watchRoute$1", "Lcom/shilapi/xcertplay/WheelKeyService$watchRoute$1;", "pollEligibility", "com/shilapi/xcertplay/WheelKeyService$pollEligibility$1", "Lcom/shilapi/xcertplay/WheelKeyService$pollEligibility$1;", "onServiceConnected", "onUnbind", "intent", "Landroid/content/Intent;", "onDestroy", "onAccessibilityEvent", "event", "Landroid/view/accessibility/AccessibilityEvent;", "onInterrupt", "onKeyEvent", "Landroid/view/KeyEvent;", "recordPress", "kept", "handleKey", "navigationKey", "navigationStream", "()Ljava/lang/Integer;", "navigationGate", "Lcom/shilapi/xcertplay/WheelKeyService$NavigationGate;", "adjustNavigation", "delta", "eligibleRoute", "refreshEligibility", "siriPress", "Lcom/shilapi/xcertplay/WheelZoomKeys$Action;", "role", "calling", "eventTime", "", "mediaPress", "joystickPress", "knobState", "move", "Lcom/shilapi/xcertplay/WheelJoystick$Action;", "joystickEnded", "armJoystickTimers", "armJoystickIdle", "stopJoystickTimers", "announceJoystick", "on", "clearLearning", "notify", "settingsChanged", "clearDoubleSiri", "rearmTimedMode", "announce", "zoomOn", "onMain", "action", "Lkotlin/ExtensionFunctionType;", "NavigationGate", "Companion", "common"}, k = WheelKeyService.CRASH_RESET_PAUSE_SECONDS, mv = {2, 2, 0}, xi = 48)
 public final class WheelKeyService extends AccessibilityService {
     private static final int CRASH_RESET_PAUSE_SECONDS = 1;
@@ -74,7 +73,6 @@ public final class WheelKeyService extends AccessibilityService {
     private PendingServiceSiriDoublePress pendingDoubleSiri;
     private boolean routeSeen;
 
-    /* JADX INFO: renamed from: Companion, reason: from kotlin metadata */
     public static final Companion INSTANCE = new Companion(null);
     private static final AtomicBoolean restoring = new AtomicBoolean(false);
     private final WheelZoomKeys keys = new WheelZoomKeys();
@@ -171,7 +169,6 @@ public final class WheelKeyService extends AccessibilityService {
         }
     };
 
-    /* JADX INFO: compiled from: WheelKeyService.kt */
     @Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
     public static final /* synthetic */ class WhenMappings {
         public static final /* synthetic */ int[] $EnumSwitchMapping$0;
@@ -246,14 +243,12 @@ public final class WheelKeyService extends AccessibilityService {
         this.sendMedia = function1;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean sendMedia$lambda$0(int i) {
         CarPlayController controller;
         CarPlayBackgroundSession.Snapshot snapshot = CarPlayBackgroundSession.INSTANCE.snapshot();
         return (snapshot == null || (controller = snapshot.getController()) == null || controller.sendMediaButton(i) != CRASH_RESET_PAUSE_SECONDS) ? false : true;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void requestDelayedSiri$lambda$1(WheelKeyService wheelKeyService) {
         PendingServiceSiriDoublePress pendingServiceSiriDoublePress = wheelKeyService.delayedDoubleSiri;
         wheelKeyService.delayedDoubleSiri = null;
@@ -265,7 +260,6 @@ public final class WheelKeyService extends AccessibilityService {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void endTimedMode$lambda$3(WheelKeyService wheelKeyService) {
         wheelKeyService.fpSyncEligibility();
         if (!wheelKeyService.keys.timeOut() || wheelKeyService.fpEligibleCourse() == null) {
@@ -274,7 +268,6 @@ public final class WheelKeyService extends AccessibilityService {
         wheelKeyService.fpOpAnnounce(false);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final NavigationPlaybackSnapshot navigationPlayback$lambda$4() {
         return NavigationPlayback.INSTANCE.snapshot();
     }
@@ -288,7 +281,6 @@ public final class WheelKeyService extends AccessibilityService {
         this.navigationPlayback = function0;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Object mapRoute$lambda$5() {
         CarPlayController controller;
         CarPlayBackgroundSession.Snapshot snapshot = CarPlayBackgroundSession.INSTANCE.snapshot();
@@ -307,7 +299,6 @@ public final class WheelKeyService extends AccessibilityService {
         this.mapRoute = function0;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Object session$lambda$6() {
         CarPlayController controller;
         CarPlayBackgroundSession.Snapshot snapshot = CarPlayBackgroundSession.INSTANCE.snapshot();
@@ -326,7 +317,6 @@ public final class WheelKeyService extends AccessibilityService {
         this.session = function0;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean knob$lambda$7(AirPlayKnobState airPlayKnobState) {
         CarPlayController controller;
         Intrinsics.checkNotNullParameter(airPlayKnobState, "it");
@@ -343,7 +333,6 @@ public final class WheelKeyService extends AccessibilityService {
         this.knob = function1;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean routeActive$lambda$8() {
         return CarPlayGlance.INSTANCE.snapshot().getManeuverType() != null;
     }
@@ -357,7 +346,6 @@ public final class WheelKeyService extends AccessibilityService {
         this.routeActive = function0;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean requestSiri$lambda$9() {
         CarPlayController controller;
         CarPlayBackgroundSession.Snapshot snapshot = CarPlayBackgroundSession.INSTANCE.snapshot();
@@ -373,7 +361,6 @@ public final class WheelKeyService extends AccessibilityService {
         this.requestSiri = function0;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void joystickIdle$lambda$10(WheelKeyService wheelKeyService) {
         if (wheelKeyService.joystick.end()) {
             wheelKeyService.fpOpJoystickEnded();
@@ -437,7 +424,6 @@ public final class WheelKeyService extends AccessibilityService {
         settingsChanged();
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     @Override // android.accessibilityservice.AccessibilityService
     protected boolean onKeyEvent(KeyEvent event) throws NoWhenBranchMatchedException {
         Intrinsics.checkNotNullParameter(event, "event");
@@ -492,9 +478,6 @@ public final class WheelKeyService extends AccessibilityService {
         }
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
-    /* JADX WARN: Can't fix incorrect switch cases order, some code will duplicate */
-    /* JADX WARN: Code duplicated, block: B:168:0x02a2  */
     private final boolean fpProcessTok(final KeyEvent keyEvent) throws NoWhenBranchMatchedException {
         WheelZoomSettings.Role roleFpOpRoleOf;
         boolean z;
@@ -672,7 +655,6 @@ public final class WheelKeyService extends AccessibilityService {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final WheelZoomKeys.Action handleKey$lambda$18(WheelKeyService wheelKeyService, WheelZoomSettings.Role role, boolean z, KeyEvent keyEvent, WheelKey wheelKey) {
         WheelZoomKeys.Action action;
         WheelZoomSettings.Role role2 = wheelKeyService.learning;
@@ -725,7 +707,6 @@ public final class WheelKeyService extends AccessibilityService {
         return fpNavGate().getStream();
     }
 
-    /* JADX INFO: compiled from: WheelKeyService.kt */
     @Metadata(d1 = {"\u0000\u0018\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\b\n\u0002\b\b\b\u0002\u0018\u00002\u00020\u0001B\u001d\u0012\b\u0010\u0002\u001a\u0004\u0018\u00010\u0003\u0012\n\b\u0002\u0010\u0004\u001a\u0004\u0018\u00010\u0005¢\u0006\u0004\b\u0006\u0010\u0007R\u0013\u0010\u0002\u001a\u0004\u0018\u00010\u0003¢\u0006\b\n\u0000\u001a\u0004\b\b\u0010\tR\u0015\u0010\u0004\u001a\u0004\u0018\u00010\u0005¢\u0006\n\n\u0002\u0010\f\u001a\u0004\b\n\u0010\u000b¨\u0006\r"}, d2 = {"Lcom/shilapi/xcertplay/WheelKeyService$NavigationGate;", "", "closedBy", "", "stream", "", "<init>", "(Ljava/lang/String;Ljava/lang/Integer;)V", "getClosedBy", "()Ljava/lang/String;", "getStream", "()Ljava/lang/Integer;", "Ljava/lang/Integer;", "common"}, k = WheelKeyService.CRASH_RESET_PAUSE_SECONDS, mv = {2, 2, 0}, xi = 48)
     private static final class NavigationGate {
         private final String closedBy;
@@ -740,7 +721,6 @@ public final class WheelKeyService extends AccessibilityService {
             this(str, (i & 2) != 0 ? null : num);
         }
 
-        /* JADX INFO: renamed from: fpFetchClosedBy, reason: from getter */
         public final String getClosedBy() {
             return this.closedBy;
         }
@@ -791,7 +771,6 @@ public final class WheelKeyService extends AccessibilityService {
         return new NavigationGate("navigation audio stream " + legacyStreamType2 + " has no volume of its own", num, i, num);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final boolean fpAdjustNav(int i) {
         Integer numFpNavStream = fpNavStream();
         if (numFpNavStream != null) {
@@ -827,7 +806,6 @@ public final class WheelKeyService extends AccessibilityService {
         return false;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final int adjustNavigation$lambda$21(AudioManager audioManager, int i) {
         if (Build.VERSION.SDK_INT >= 28) {
             return audioManager.getStreamMinVolume(i);
@@ -842,7 +820,6 @@ public final class WheelKeyService extends AccessibilityService {
         return null;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void fpSyncEligibility() {
         WheelKeyService wheelKeyService = this;
         boolean zJoystick = WheelZoomSettings.INSTANCE.joystick(wheelKeyService);
@@ -875,7 +852,6 @@ public final class WheelKeyService extends AccessibilityService {
         return WheelZoomKeys.Action.CONSUME;
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     private final WheelZoomKeys.Action fpOpJoystickPress(WheelZoomSettings.Role role, boolean z) throws NoWhenBranchMatchedException {
         WheelKeyService wheelKeyService = this;
         if (!WheelZoomSettings.INSTANCE.joystick(wheelKeyService)) {
@@ -917,7 +893,6 @@ public final class WheelKeyService extends AccessibilityService {
         return new AirPlayKnobState(false, false, true, 0, 0, 0, 59, (DefaultConstructorMarker) null);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void fpOpJoystickEnded() {
         fpHaltJoystickTimers();
         fpOpAnnounceJoystick(false);
@@ -954,7 +929,6 @@ public final class WheelKeyService extends AccessibilityService {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void announceJoystick$lambda$22(boolean z, WheelKeyService wheelKeyService, String str) {
         if (z) {
             Toast.makeText(wheelKeyService, str + "\n" + wheelKeyService.getString(R.string.wheel_joystick_hint), CRASH_RESET_PAUSE_SECONDS).show();
@@ -963,7 +937,6 @@ public final class WheelKeyService extends AccessibilityService {
         Toast.makeText(wheelKeyService, str, 0).show();
     }
 
-    /* JADX INFO: Access modifiers changed from: package-private */
     public static /* synthetic */ void clearLearning$default(WheelKeyService wheelKeyService, boolean z, int i, Object obj) {
         if ((i & CRASH_RESET_PAUSE_SECONDS) != 0) {
             z = CRASH_RESET_PAUSE_SECONDS;
@@ -986,7 +959,6 @@ public final class WheelKeyService extends AccessibilityService {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void settingsChanged() {
         clearLearning$default(this, false, CRASH_RESET_PAUSE_SECONDS, null);
         this.pluginConsumedPresses.clear();
@@ -1024,19 +996,16 @@ public final class WheelKeyService extends AccessibilityService {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void announce$lambda$24(WheelKeyService wheelKeyService, boolean z) {
         Toast.makeText(wheelKeyService, z ? R.string.wheel_zoom_mode_on : R.string.wheel_zoom_mode_off, 0).show();
     }
 
-    /* JADX INFO: compiled from: WheelKeyService.kt */
     @Metadata(d1 = {"\u0000\u0080\u0001\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\t\n\u0002\b\u0007\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u001a\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0000\b\u0086\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0006\u0010\u0016\u001a\u00020\u0017J\u0015\u0010\u0018\u001a\u00020\u00172\u0006\u0010\u0019\u001a\u00020\u001aH\u0000¢\u0006\u0002\b\u001bJN\u0010\u001c\u001a\u00020\u00172\u0006\u0010\u001d\u001a\u00020\u001e2\u000e\b\u0002\u0010\u001f\u001a\b\u0012\u0004\u0012\u00020!0 2\u0014\b\u0002\u0010\"\u001a\u000e\u0012\u0004\u0012\u00020\u001e\u0012\u0004\u0012\u00020!0#2\u0018\u0010$\u001a\u0014\u0012\u0004\u0012\u00020\u001e\u0012\u0004\u0012\u00020&\u0012\u0004\u0012\u00020!0%J\u0006\u0010'\u001a\u00020!J\u0006\u0010(\u001a\u00020\u0017J\u0006\u0010)\u001a\u00020!J\u000e\u0010*\u001a\u00020\u00172\u0006\u0010+\u001a\u00020,J\u0018\u0010-\u001a\u00020.2\u0006\u0010+\u001a\u00020,2\b\b\u0002\u0010/\u001a\u00020\u0017J(\u00102\u001a\u0004\u0018\u00010\u00052\u0006\u00103\u001a\u00020\u00052\u0014\u00104\u001a\u0010\u0012\u0004\u0012\u00020\u0005\u0012\u0006\u0012\u0004\u0018\u00010\u00050#H\u0002J;\u00105\u001a\u00020\u00172\u0006\u0010+\u001a\u00020,2\u0014\u00104\u001a\u0010\u0012\u0004\u0012\u00020\u0005\u0012\u0006\u0012\u0004\u0018\u00010\u00050#2\u000e\b\u0002\u00106\u001a\b\u0012\u0004\u0012\u00020\u00170 H\u0000¢\u0006\u0002\b7J4\u00108\u001a\u00020\u00172\u0006\u0010+\u001a\u00020,2\u0014\u00104\u001a\u0010\u0012\u0004\u0012\u00020\u0005\u0012\u0006\u0012\u0004\u0018\u00010\u00050#2\f\u00106\u001a\b\u0012\u0004\u0012\u00020\u00170 H\u0002J\u0015\u00109\u001a\u00020\u00172\u0006\u0010+\u001a\u00020,H\u0000¢\u0006\u0002\b:J\u0015\u0010;\u001a\u00020\u00172\u0006\u0010+\u001a\u00020,H\u0000¢\u0006\u0002\b<J\u000e\u0010=\u001a\u00020!2\u0006\u0010+\u001a\u00020,Ja\u0010>\u001a\u00020!2\f\u00109\u001a\b\u0012\u0004\u0012\u00020\u00170 2\f\u0010?\u001a\b\u0012\u0004\u0012\u00020.0 2\u0012\u0010@\u001a\u000e\u0012\u0004\u0012\u00020\t\u0012\u0004\u0012\u00020!0#2\b\b\u0002\u0010A\u001a\u00020\u00072\u0018\u0010B\u001a\u0014\u0012\u0004\u0012\u00020\u0007\u0012\u0004\u0012\u00020.\u0012\u0004\u0012\u00020!0%H\u0000¢\u0006\u0002\bCJ \u0010D\u001a\u00020!2\u0006\u0010+\u001a\u00020,2\u0006\u0010E\u001a\u00020\u00072\u0006\u0010F\u001a\u00020.H\u0002J\u000e\u0010G\u001a\u00020\u00052\u0006\u0010+\u001a\u00020,J/\u0010H\u001a\u0012\u0012\u0006\u0012\u0004\u0018\u00010\u0005\u0012\u0004\u0012\u00020\u0005\u0018\u00010I2\b\u0010J\u001a\u0004\u0018\u00010\u00052\u0006\u0010K\u001a\u00020\u0005H\u0000¢\u0006\u0002\bLJ\u0010\u0010M\u001a\u00020N2\u0006\u0010+\u001a\u00020,H\u0002R\u000e\u0010\u0004\u001a\u00020\u0005X\u0080T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0007X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\tX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\n\u001a\u00020\tX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u000b\u001a\u00020\tX\u0080T¢\u0006\u0002\n\u0000R\u000e\u0010\f\u001a\u00020\tX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\r\u001a\u00020\tX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u000e\u001a\u00020\u0007X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u000f\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u0010\u0010\u0010\u001a\u0004\u0018\u00010\u0011X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u0012\u001a\u0004\u0018\u00010\u0013X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0014\u001a\u00020\u0015X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u00100\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u00101\u001a\u00020\u0007X\u0082T¢\u0006\u0002\n\u0000¨\u0006O"}, d2 = {"Lcom/shilapi/xcertplay/WheelKeyService$Companion;", "", "<init>", "()V", "TAG", "", "ZOOM_NOTE_SOURCE", "", "ELIGIBILITY_POLL_MILLIS", "", "ROUTE_CHECK_MILLIS", "LEARNING_TIMEOUT_MILLIS", "RESTORE_GRACE_MILLIS", "RESTORE_RETRY_MILLIS", "RESTORE_ATTEMPTS", "RESTORE_PREFS", "running", "Lcom/shilapi/xcertplay/WheelKeyService;", "lastObservedDoubleSiriEvent", "Lcom/shilapi/xcertplay/WheelKeyEventFingerprint;", "restoring", "Ljava/util/concurrent/atomic/AtomicBoolean;", "connected", "", "observedDoubleSiri", "event", "Landroid/view/KeyEvent;", "observedDoubleSiri$common", "learn", "role", "Lcom/shilapi/xcertplay/WheelZoomSettings$Role;", "cancelled", "Lkotlin/Function0;", "", "refused", "Lkotlin/Function1;", "done", "Lkotlin/Function2;", "Lcom/shilapi/xcertplay/WheelKey;", "cancelLearning", "isLearning", "settingsChanged", "enabledInSettings", "context", "Landroid/content/Context;", "enableOverAdb", "Lcom/shilapi/xcertplay/adb/LocalAdb$Access;", "mayAsk", "GRANT_EXIT", "CRASH_RESET_PAUSE_SECONDS", "checkedShell", "command", "shell", "applyServiceSettings", "shouldContinue", "applyServiceSettings$common", "applyServiceSettingsLocked", "needsRestore", "needsRestore$common", "wanted", "wanted$common", "restoreIfNeeded", "restoreWithRetries", "restore", "sleep", "attempts", "onAttempt", "restoreWithRetries$common", "recordRestore", "attempt", "access", "report", "allowedServices", "Lkotlin/Pair;", "current", "ours", "allowedServices$common", "component", "Landroid/content/ComponentName;", "common"}, k = WheelKeyService.CRASH_RESET_PAUSE_SECONDS, mv = {2, 2, 0}, xi = 48)
     public static final class Companion {
         public /* synthetic */ Companion(DefaultConstructorMarker defaultConstructorMarker) {
             this();
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final boolean applyServiceSettings$lambda$6() {
             return true;
         }
@@ -1053,7 +1022,6 @@ public final class WheelKeyService extends AccessibilityService {
             return WheelKeyService.running != null && Intrinsics.areEqual(WheelKeyService.lastObservedDoubleSiriEvent, WheelKeyEventFingerprint.INSTANCE.of(event));
         }
 
-        /* JADX WARN: Multi-variable type inference failed */
         public static /* synthetic */ boolean learn$default(Companion companion, WheelZoomSettings.Role role, Function0 function0, Function1 function1, Function2 function2, int i, Object obj) {
             if ((i & 2) != 0) {
                 function0 = new Function0() { // from class: com.shilapi.xcertplay.WheelKeyService$Companion$$ExternalSyntheticLambda2
@@ -1072,7 +1040,6 @@ public final class WheelKeyService extends AccessibilityService {
             return companion.learn(role, function0, function1, function2);
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final Unit learn$lambda$1(WheelZoomSettings.Role role) {
             Intrinsics.checkNotNullParameter(role, "it");
             return Unit.INSTANCE;
@@ -1096,7 +1063,6 @@ public final class WheelKeyService extends AccessibilityService {
             return true;
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final Unit cancelLearning$lambda$2(WheelKeyService wheelKeyService) {
             Intrinsics.checkNotNullParameter(wheelKeyService, "$this$onMain");
             WheelKeyService.clearLearning$default(wheelKeyService, false, WheelKeyService.CRASH_RESET_PAUSE_SECONDS, null);
@@ -1119,7 +1085,6 @@ public final class WheelKeyService extends AccessibilityService {
             return (wheelKeyService != null ? wheelKeyService.learning : null) != null;
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final Unit settingsChanged$lambda$3(WheelKeyService wheelKeyService) {
             Intrinsics.checkNotNullParameter(wheelKeyService, "$this$onMain");
             wheelKeyService.settingsChanged();
@@ -1191,7 +1156,6 @@ public final class WheelKeyService extends AccessibilityService {
             }
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final boolean enableOverAdb$lambda$5$lambda$4(boolean z, Context context) {
             return z || WheelKeyService.INSTANCE.wanted$common(context);
         }
@@ -1206,7 +1170,6 @@ public final class WheelKeyService extends AccessibilityService {
             return StringsKt.trim(CollectionsKt.joinToString$default(CollectionsKt.dropLast(listLines, WheelKeyService.CRASH_RESET_PAUSE_SECONDS), "\n", (CharSequence) null, (CharSequence) null, 0, (CharSequence) null, (Function1) null, 62, (Object) null)).toString();
         }
 
-        /* JADX WARN: Multi-variable type inference failed */
         public static /* synthetic */ boolean applyServiceSettings$common$default(Companion companion, Context context, Function1 function1, Function0 function0, int i, Object obj) {
             if ((i & 4) != 0) {
                 function0 = new Function0() { // from class: com.shilapi.xcertplay.WheelKeyService$Companion$$ExternalSyntheticLambda5
@@ -1283,7 +1246,6 @@ public final class WheelKeyService extends AccessibilityService {
             }
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final void restoreIfNeeded$lambda$12(final Context context) {
             try {
                 restoreWithRetries$common$default(WheelKeyService.INSTANCE, new Function0() { // from class: com.shilapi.xcertplay.WheelKeyService$Companion$$ExternalSyntheticLambda7
@@ -1307,21 +1269,18 @@ public final class WheelKeyService extends AccessibilityService {
             }
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final boolean restoreIfNeeded$lambda$12$lambda$9(Context context) {
             Companion companion = WheelKeyService.INSTANCE;
             Intrinsics.checkNotNull(context);
             return companion.needsRestore$common(context);
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final LocalAdb.Access restoreIfNeeded$lambda$12$lambda$10(Context context) {
             Companion companion = WheelKeyService.INSTANCE;
             Intrinsics.checkNotNull(context);
             return companion.fpActivateOverDbg(context, false);
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final Unit restoreIfNeeded$lambda$12$lambda$11(Context context, int i, LocalAdb.Access access) {
             Intrinsics.checkNotNullParameter(access, "access");
             DiagnosticLog.i(WheelKeyService.TAG, "wheel key service restore attempt=" + i + " adb=" + access + " bound=" + WheelKeyService.INSTANCE.connected());
@@ -1421,7 +1380,6 @@ public final class WheelKeyService extends AccessibilityService {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void fpOpOnMain(final Function1<? super WheelKeyService, Unit> function1) {
         if (Intrinsics.areEqual(Looper.myLooper(), Looper.getMainLooper())) {
             function1.invoke(this);

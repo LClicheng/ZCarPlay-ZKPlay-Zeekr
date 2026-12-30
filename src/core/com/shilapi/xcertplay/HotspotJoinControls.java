@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay;
 
-/* JADX INFO: compiled from: HotspotJoinControls.kt */
 @kotlin.Metadata(d1 = {"\u0000f\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u000e\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0006\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\b\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0003\b\u0000\u0018\u00002\u00020\u0001:\u0002'(Bo\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\f\u0010\u0004\u001a\b\u0012\u0004\u0012\u00020\u00060\u0005\u0012\b\b\u0002\u0010\u0007\u001a\u00020\b\u0012\u000e\b\u0002\u0010\t\u001a\b\u0012\u0004\u0012\u00020\n0\u0005\u0012\u0014\b\u0002\u0010\u000b\u001a\u000e\u0012\u0004\u0012\u00020\r\u0012\u0004\u0012\u00020\u000e0\f\u0012 \b\u0002\u0010\u000f\u001a\u001a\u0012\u0004\u0012\u00020\r\u0012\n\u0012\b\u0012\u0004\u0012\u00020\n0\u0005\u0012\u0004\u0012\u00020\u00110\u0010¢\u0006\u0004\b\u0012\u0010\u0013J\u0006\u0010\u001a\u001a\u00020\u0015J\b\u0010\u001b\u001a\u00020\nH\u0002J\u0010\u0010\u001c\u001a\u00020\n2\u0006\u0010\u001d\u001a\u00020\u001eH\u0002J\u0010\u0010\u001f\u001a\u00020\n2\u0006\u0010\u001d\u001a\u00020\u001eH\u0002J\u0006\u0010 \u001a\u00020\nJ\u0010\u0010!\u001a\u00020\"2\u0006\u0010#\u001a\u00020\"H\u0002J\u0010\u0010$\u001a\u00020\"2\u0006\u0010%\u001a\u00020&H\u0002R\u000e\u0010\u0002\u001a\u00020\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\u0004\u001a\b\u0012\u0004\u0012\u00020\u00060\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0007\u001a\u00020\bX\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\t\u001a\b\u0012\u0004\u0012\u00020\n0\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010\u000b\u001a\u000e\u0012\u0004\u0012\u00020\r\u0012\u0004\u0012\u00020\u000e0\fX\u0082\u0004¢\u0006\u0002\n\u0000R&\u0010\u000f\u001a\u001a\u0012\u0004\u0012\u00020\r\u0012\n\u0012\b\u0012\u0004\u0012\u00020\n0\u0005\u0012\u0004\u0012\u00020\u00110\u0010X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\u0014\u001a\u0004\u0018\u00010\u0015X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u0016\u001a\u0004\u0018\u00010\u0017X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0018\u001a\u00020\u0006X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0019\u001a\u00020\u0006X\u0082\u000e¢\u0006\u0002\n\u0000¨\u0006)"}, d2 = {"Lcom/shilapi/xcertplay/HotspotJoinControls;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "activity", "Landroid/app/Activity;", "sessionActive", "Lkotlin/Function0;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "backend", "Lcom/shilapi/xcertplay/HotspotJoinControls$Backend;", "beforeAction", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "labelFactory", "Lkotlin/Function1;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Landroid/widget/TextView;", "buttonFactory", "Lkotlin/Function2;", "Landroid/widget/Button;", "<init>", "(Landroid/app/Activity;Lkotlin/jvm/functions/Function0;Lcom/shilapi/xcertplay/HotspotJoinControls$Backend;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function2;)V", "root", "Landroid/widget/LinearLayout;", "result", "Lcom/shilapi/xcertplay/network/HotspotJoinRepair$Result;", "busy", "closed", "build", "display", "confirm", "action", "Lcom/shilapi/xcertplay/network/HotspotJoinRepair$Action;", "run", "close", "dp", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "value", "message", "code", "Lcom/shilapi/xcertplay/network/HotspotJoinRepair$Code;", "Backend", "AndroidBackend", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class HotspotJoinControls {
     private final android.app.Activity activity;
@@ -14,7 +13,6 @@ public final class HotspotJoinControls {
     private android.widget.LinearLayout root;
     private final kotlin.jvm.functions.Function0<java.lang.Boolean> sessionActive;
 
-    /* JADX INFO: compiled from: HotspotJoinControls.kt */
     @kotlin.Metadata(d1 = {"\u0000*\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\bf\u0018\u00002\u00020\u0001J\u001a\u0010\u0002\u001a\u00020\u00032\u0006\u0010\u0004\u001a\u00020\u00052\b\u0010\u0006\u001a\u0004\u0018\u00010\u0007H&J\u0016\u0010\b\u001a\u00020\t2\f\u0010\n\u001a\b\u0012\u0004\u0012\u00020\t0\u000bH&J\b\u0010\f\u001a\u00020\tH&¨\u0006\rÀ\u0006\u0003"}, d2 = {"Lcom/shilapi/xcertplay/HotspotJoinControls$Backend;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "run", "Lcom/shilapi/xcertplay/network/HotspotJoinRepair$Result;", "action", "Lcom/shilapi/xcertplay/network/HotspotJoinRepair$Action;", "token", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "execute", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "block", "Lkotlin/Function0;", "cancel", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public interface Backend {
         void cancel();
@@ -24,7 +22,6 @@ public final class HotspotJoinControls {
         com.shilapi.xcertplay.network.HotspotJoinRepair.Result run(com.shilapi.xcertplay.network.HotspotJoinRepair.Action action, java.lang.String token);
     }
 
-    /* JADX INFO: compiled from: HotspotJoinControls.kt */
     @kotlin.Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
     public static final /* synthetic */ class WhenMappings {
         public static final /* synthetic */ int[] $EnumSwitchMapping$0;
@@ -95,7 +92,6 @@ public final class HotspotJoinControls {
         }
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
     public HotspotJoinControls(android.app.Activity activity, kotlin.jvm.functions.Function0<java.lang.Boolean> function0, com.shilapi.xcertplay.HotspotJoinControls.Backend backend, kotlin.jvm.functions.Function0<kotlin.Unit> function1, kotlin.jvm.functions.Function1<? super java.lang.String, ? extends android.widget.TextView> function2, kotlin.jvm.functions.Function2<? super java.lang.String, ? super kotlin.jvm.functions.Function0<kotlin.Unit>, ? extends android.widget.Button> function3) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(activity, "activity");
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(function0, "sessionActive");
@@ -127,7 +123,6 @@ public final class HotspotJoinControls {
         } : function3);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final android.widget.TextView _init_$lambda$2(android.app.Activity activity, java.lang.String str) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, com.shilapi.xcertplay.AppLocale.ITALIAN);
         android.widget.TextView textView = new android.widget.TextView(activity);
@@ -136,7 +131,6 @@ public final class HotspotJoinControls {
         return textView;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final android.widget.Button _init_$lambda$5(android.app.Activity activity, java.lang.String str, final kotlin.jvm.functions.Function0 function0) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, "title");
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(function0, "click");
@@ -151,8 +145,6 @@ public final class HotspotJoinControls {
         return button;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX INFO: compiled from: HotspotJoinControls.kt */
     @kotlin.Metadata(d1 = {"\u0000F\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\b\u0002\u0018\u00002\u00020\u0001B\u000f\u0012\u0006\u0010\u0002\u001a\u00020\u0003¢\u0006\u0004\b\u0004\u0010\u0005J\u001a\u0010\r\u001a\u00020\u000e2\u0006\u0010\u000f\u001a\u00020\u00102\b\u0010\u0011\u001a\u0004\u0018\u00010\u0012H\u0016J\u0016\u0010\u0013\u001a\u00020\u00142\f\u0010\u0015\u001a\b\u0012\u0004\u0012\u00020\u00140\u0016H\u0016J\b\u0010\u0017\u001a\u00020\u0014H\u0016R\u0016\u0010\u0006\u001a\n \b*\u0004\u0018\u00010\u00070\u0007X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\t\u001a\u0004\u0018\u00010\nX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u000b\u001a\u00020\fX\u0082\u0004¢\u0006\u0002\n\u0000¨\u0006\u0018"}, d2 = {"Lcom/shilapi/xcertplay/HotspotJoinControls$AndroidBackend;", "Lcom/shilapi/xcertplay/HotspotJoinControls$Backend;", "activity", "Landroid/app/Activity;", "<init>", "(Landroid/app/Activity;)V", "app", "Landroid/content/Context;", "kotlin.jvm.PlatformType", "repair", "Lcom/shilapi/xcertplay/network/HotspotJoinRepair;", com.shilapi.xcertplay.network.WifiScanPauseSession.CANCELLED, "Ljava/util/concurrent/atomic/AtomicBoolean;", "run", "Lcom/shilapi/xcertplay/network/HotspotJoinRepair$Result;", "action", "Lcom/shilapi/xcertplay/network/HotspotJoinRepair$Action;", "token", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "execute", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "block", "Lkotlin/Function0;", "cancel", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     static final class AndroidBackend implements com.shilapi.xcertplay.HotspotJoinControls.Backend {
         private final android.content.Context app;
@@ -212,13 +204,6 @@ public final class HotspotJoinControls {
         return linearLayout;
     }
 
-    /* JADX WARN: Code duplicated, block: B:14:0x0039  */
-    /* JADX WARN: Code duplicated, block: B:15:0x003e  */
-    /* JADX WARN: Code duplicated, block: B:18:0x0043  */
-    /* JADX WARN: Code duplicated, block: B:25:0x005c  */
-    /* JADX WARN: Code duplicated, block: B:27:0x0062  */
-    /* JADX WARN: Code duplicated, block: B:30:0x0070  */
-    /* JADX WARN: Code duplicated, block: B:32:? A[RETURN, SYNTHETIC] */
     private final void display() {
         int iMessage;
         com.shilapi.xcertplay.network.HotspotJoinRepair.Result result;
@@ -353,25 +338,21 @@ public final class HotspotJoinControls {
         linearLayout.addView((android.view.View) objInvoke, layoutParams);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit display$lambda$11(com.shilapi.xcertplay.HotspotJoinControls hotspotJoinControls) {
         hotspotJoinControls.run(com.shilapi.xcertplay.network.HotspotJoinRepair.Action.CHECK);
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit display$lambda$12(com.shilapi.xcertplay.HotspotJoinControls hotspotJoinControls) {
         hotspotJoinControls.fpOpConfirm(com.shilapi.xcertplay.network.HotspotJoinRepair.Action.APPLY);
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit display$lambda$13(com.shilapi.xcertplay.HotspotJoinControls hotspotJoinControls) {
         hotspotJoinControls.fpOpConfirm(com.shilapi.xcertplay.network.HotspotJoinRepair.Action.RESTORE);
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit display$lambda$14(com.shilapi.xcertplay.HotspotJoinControls hotspotJoinControls) {
         hotspotJoinControls.backend.cancel();
         return kotlin.Unit.INSTANCE;
@@ -393,7 +374,6 @@ public final class HotspotJoinControls {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void run(final com.shilapi.xcertplay.network.HotspotJoinRepair.Action action) {
         if (this.busy || this.closed) {
             return;
@@ -412,7 +392,6 @@ public final class HotspotJoinControls {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit run$lambda$18(final com.shilapi.xcertplay.HotspotJoinControls hotspotJoinControls, com.shilapi.xcertplay.network.HotspotJoinRepair.Action action, java.lang.String str) {
         final com.shilapi.xcertplay.network.HotspotJoinRepair.Result result;
         if (hotspotJoinControls.closed) {
@@ -432,7 +411,6 @@ public final class HotspotJoinControls {
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void run$lambda$18$lambda$17(com.shilapi.xcertplay.HotspotJoinControls hotspotJoinControls, com.shilapi.xcertplay.network.HotspotJoinRepair.Result result) {
         if (hotspotJoinControls.closed) {
             return;

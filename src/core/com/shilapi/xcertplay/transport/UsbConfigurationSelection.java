@@ -1,11 +1,9 @@
 package com.shilapi.xcertplay.transport;
 
-/* JADX INFO: compiled from: UsbConfigurationSelection.kt */
 @kotlin.Metadata(d1 = {"\u00008\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010 \n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0002\n\u0002\b\u0002\bÀ\u0002\u0018\u00002\u00020\u0001:\u0001\u0012B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J^\u0010\u0004\u001a\u0004\u0018\u00010\u00052\u0006\u0010\u0006\u001a\u00020\u00072\f\u0010\b\u001a\b\u0012\u0004\u0012\u00020\u00070\t2\f\u0010\n\u001a\b\u0012\u0004\u0012\u00020\f0\u000b2\u000e\u0010\r\u001a\n\u0012\u0006\u0012\u0004\u0018\u00010\u00070\u000b2\u0012\u0010\u000e\u001a\u000e\u0012\u0004\u0012\u00020\u0007\u0012\u0004\u0012\u00020\f0\u000f2\f\u0010\u0010\u001a\b\u0012\u0004\u0012\u00020\u00110\u000b¨\u0006\u0013"}, d2 = {"Lcom/shilapi/xcertplay/transport/UsbConfigurationSelection;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "select", "Lcom/shilapi/xcertplay/transport/UsbConfigurationSelection$Outcome;", "target", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "interfaceIds", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "setConfiguration", "Lkotlin/Function0;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "activeConfiguration", "detach", "Lkotlin/Function1;", "reopen", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Outcome", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class UsbConfigurationSelection {
     public static final com.shilapi.xcertplay.transport.UsbConfigurationSelection INSTANCE = new com.shilapi.xcertplay.transport.UsbConfigurationSelection();
 
-    /* JADX INFO: compiled from: UsbConfigurationSelection.kt */
     @kotlin.Metadata(d1 = {"\u0000(\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000b\n\u0002\b\u0003\n\u0002\u0010 \n\u0002\b\u000f\n\u0002\u0010\u000e\n\u0002\b\f\b\u0086\b\u0018\u00002\u00020\u0001B9\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\b\u0010\u0006\u001a\u0004\u0018\u00010\u0003\u0012\b\u0010\u0007\u001a\u0004\u0018\u00010\u0003\u0012\f\u0010\b\u001a\b\u0012\u0004\u0012\u00020\u00030\t¢\u0006\u0004\b\n\u0010\u000bJ\u0006\u0010\u0018\u001a\u00020\u0019J\t\u0010\u001a\u001a\u00020\u0003HÆ\u0003J\t\u0010\u001b\u001a\u00020\u0005HÆ\u0003J\u0010\u0010\u001c\u001a\u0004\u0018\u00010\u0003HÆ\u0003¢\u0006\u0002\u0010\u0011J\u0010\u0010\u001d\u001a\u0004\u0018\u00010\u0003HÆ\u0003¢\u0006\u0002\u0010\u0011J\u000f\u0010\u001e\u001a\b\u0012\u0004\u0012\u00020\u00030\tHÆ\u0003JJ\u0010\u001f\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u00052\n\b\u0002\u0010\u0006\u001a\u0004\u0018\u00010\u00032\n\b\u0002\u0010\u0007\u001a\u0004\u0018\u00010\u00032\u000e\b\u0002\u0010\b\u001a\b\u0012\u0004\u0012\u00020\u00030\tHÆ\u0001¢\u0006\u0002\u0010 J\u0013\u0010!\u001a\u00020\u00052\b\u0010\"\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010#\u001a\u00020\u0003HÖ\u0001J\t\u0010$\u001a\u00020\u0019HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\f\u0010\rR\u0011\u0010\u0004\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\u000e\u0010\u000fR\u0015\u0010\u0006\u001a\u0004\u0018\u00010\u0003¢\u0006\n\n\u0002\u0010\u0012\u001a\u0004\b\u0010\u0010\u0011R\u0015\u0010\u0007\u001a\u0004\u0018\u00010\u0003¢\u0006\n\n\u0002\u0010\u0012\u001a\u0004\b\u0013\u0010\u0011R\u0017\u0010\b\u001a\b\u0012\u0004\u0012\u00020\u00030\t¢\u0006\b\n\u0000\u001a\u0004\b\u0014\u0010\u0015R\u0011\u0010\u0016\u001a\u00020\u00058F¢\u0006\u0006\u001a\u0004\b\u0017\u0010\u000f¨\u0006%"}, d2 = {"Lcom/shilapi/xcertplay/transport/UsbConfigurationSelection$Outcome;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "target", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "selected", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "before", "after", "detached", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(IZLjava/lang/Integer;Ljava/lang/Integer;Ljava/util/List;)V", "getTarget", "()I", "getSelected", "()Z", "getBefore", "()Ljava/lang/Integer;", "Ljava/lang/Integer;", "getAfter", "getDetached", "()Ljava/util/List;", "wrongConfiguration", "getWrongConfiguration", "diagnostic", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "component1", "component2", "component3", "component4", "component5", "copy", "(IZLjava/lang/Integer;Ljava/lang/Integer;Ljava/util/List;)Lcom/shilapi/xcertplay/transport/UsbConfigurationSelection$Outcome;", "equals", "other", "hashCode", "toString", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final /* data */ class Outcome {
         private final java.lang.Integer after;
@@ -14,7 +12,6 @@ public final class UsbConfigurationSelection {
         private final boolean selected;
         private final int target;
 
-        /* JADX WARN: Multi-variable type inference failed */
         public static /* synthetic */ com.shilapi.xcertplay.transport.UsbConfigurationSelection.Outcome copy$default(com.shilapi.xcertplay.transport.UsbConfigurationSelection.Outcome outcome, int i, boolean z, java.lang.Integer num, java.lang.Integer num2, java.util.List list, int i2, java.lang.Object obj) {
             if ((i2 & 1) != 0) {
                 i = outcome.target;
@@ -36,22 +33,18 @@ public final class UsbConfigurationSelection {
             return outcome.copy(i, z, num3, num2, list2);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final int getTarget() {
             return this.target;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final boolean getSelected() {
             return this.selected;
         }
 
-        /* JADX INFO: renamed from: component3, reason: from getter */
         public final java.lang.Integer getBefore() {
             return this.before;
         }
 
-        /* JADX INFO: renamed from: component4, reason: from getter */
         public final java.lang.Integer getAfter() {
             return this.after;
         }

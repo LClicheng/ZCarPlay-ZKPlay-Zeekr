@@ -26,7 +26,6 @@ import kotlin.jvm.internal.Intrinsics;
 import kotlin.math.MathKt;
 import kotlin.ranges.RangesKt;
 
-/* JADX INFO: compiled from: CinemaFloatingOverlayView.kt */
 @Metadata(d1 = {"\u0000x\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0007\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\b\n\u0002\b\r\n\u0002\u0018\u0002\n\u0002\b\r\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u0002\n\u0002\b\u001a\n\u0002\u0018\u0002\n\u0002\b\u0017\b\u0000\u0018\u0000 l2\u00020\u0001:\u0001lB\u001f\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\u0006\u0010\u0006\u001a\u00020\u0007¢\u0006\u0004\b\b\u0010\tJ\b\u0010\u0015\u001a\u00020\u0016H\u0002J(\u0010<\u001a\u00020;2\u0006\u0010=\u001a\u00020\u001a2\u0006\u0010>\u001a\u00020\u001a2\u0006\u0010?\u001a\u00020\u001a2\u0006\u0010@\u001a\u00020\u001aH\u0014J\u001e\u0010A\u001a\u00020;2\u0006\u0010\u001d\u001a\u00020\u001a2\u0006\u0010B\u001a\u00020\u00072\u0006\u0010C\u001a\u00020\u001aJ&\u0010A\u001a\u00020;2\u0006\u0010\u001d\u001a\u00020\u001a2\u0006\u0010B\u001a\u00020\u00072\u0006\u0010C\u001a\u00020\u001a2\u0006\u0010D\u001a\u00020\u001aJ.\u0010A\u001a\u00020;2\u0006\u0010\u001d\u001a\u00020\u001a2\u0006\u0010B\u001a\u00020\u00072\u0006\u0010C\u001a\u00020\u001a2\u0006\u0010D\u001a\u00020\u001a2\u0006\u0010E\u001a\u00020\u001aJ.\u0010F\u001a\u00020;2\u0006\u0010\u0019\u001a\u00020\u001a2\u0006\u0010\u001b\u001a\u00020\u001a2\u0006\u0010\u001c\u001a\u00020\u001a2\u0006\u0010G\u001a\u00020\u00072\u0006\u0010$\u001a\u00020\u0007J\u0006\u0010H\u001a\u00020\u001aJ\u0006\u0010I\u001a\u00020\u001aJ\b\u0010J\u001a\u00020;H\u0014J\u0006\u0010K\u001a\u00020;J\u0006\u0010L\u001a\u00020;J\u0006\u0010M\u001a\u00020\u0007J\u0006\u0010N\u001a\u00020;J\b\u0010O\u001a\u00020\u0007H\u0002J\b\u0010P\u001a\u00020;H\u0002J\u0010\u0010Q\u001a\u00020;2\u0006\u0010R\u001a\u00020\u0007H\u0002J\b\u0010S\u001a\u00020;H\u0014J\b\u0010T\u001a\u00020\u0007H\u0002J\u001c\u0010U\u001a\u000e\u0012\u0004\u0012\u00020\u001a\u0012\u0004\u0012\u00020\u001a0V2\u0006\u0010W\u001a\u00020\u001aH\u0002J\u0014\u0010X\u001a\u000e\u0012\u0004\u0012\u00020\u001a\u0012\u0004\u0012\u00020\u001a0VH\u0002JD\u0010Y\u001a\u000e\u0012\u0004\u0012\u00020\u001a\u0012\u0004\u0012\u00020\u001a0V2\u0006\u0010W\u001a\u00020\u001a2\u0006\u0010Z\u001a\u00020\u00072\u0006\u0010[\u001a\u00020\u001a2\u0006\u0010\\\u001a\u00020\u001a2\u0006\u0010]\u001a\u00020\u001a2\u0006\u0010^\u001a\u00020\u001aH\u0002J\u0014\u0010_\u001a\u000e\u0012\u0004\u0012\u00020\u001a\u0012\u0004\u0012\u00020\u00070VH\u0002J\u0014\u0010`\u001a\u000e\u0012\u0004\u0012\u00020\u001a\u0012\u0004\u0012\u00020\u00070VH\u0002J\b\u0010a\u001a\u00020\u0007H\u0002J\b\u0010b\u001a\u00020;H\u0002J(\u0010c\u001a\u00020;2\u0006\u0010]\u001a\u00020\u001a2\u0006\u0010^\u001a\u00020\u001a2\u0006\u0010d\u001a\u00020\u001a2\u0006\u0010e\u001a\u00020\u001aH\u0002J\b\u0010f\u001a\u00020;H\u0002J\b\u0010g\u001a\u00020;H\u0002J\u0010\u0010h\u001a\u00020;2\u0006\u0010i\u001a\u00020\u0007H\u0002J\u0010\u0010j\u001a\u00020\u001a2\u0006\u0010k\u001a\u00020\u001aH\u0002R\u000e\u0010\u0002\u001a\u00020\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\n\u001a\u00020\u0007X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u000b\u001a\u00020\fX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\r\u001a\u00020\u000eX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u000f\u001a\u00020\u0010X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0011\u001a\u00020\u0012X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0013\u001a\u00020\u0014X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0017\u001a\u00020\u0018X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0019\u001a\u00020\u001aX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u001b\u001a\u00020\u001aX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u001c\u001a\u00020\u001aX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u001d\u001a\u00020\u001aX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u001e\u001a\u00020\u0007X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u001f\u001a\u00020\u001aX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010 \u001a\u00020\u001aX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010!\u001a\u00020\u001aX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\"\u001a\u00020\u0007X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010#\u001a\u00020\u0007X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010$\u001a\u00020\u0007X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010%\u001a\u00020\u0007X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010&\u001a\u00020\u0007X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010'\u001a\u0004\u0018\u00010(X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010)\u001a\u00020\u0007X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010*\u001a\u00020\u0016X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010+\u001a\u00020\u0016X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010,\u001a\u00020\u0016X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010-\u001a\u00020\u0016X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010.\u001a\u00020\u0016X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010/\u001a\u00020\u0016X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00100\u001a\u00020\u001aX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00101\u001a\u00020\u001aX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00102\u001a\u00020\u001aX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00103\u001a\u00020\u001aX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00104\u001a\u00020\u0007X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00105\u001a\u000206X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u00107\u001a\u000208X\u0082\u0004¢\u0006\u0002\n\u0000R\u0016\u00109\u001a\n\u0012\u0004\u0012\u00020;\u0018\u00010:X\u0082\u000e¢\u0006\u0002\n\u0000¨\u0006m"}, d2 = {"Lcom/zcplay/ext/cinema/CinemaFloatingOverlayView;", "Landroid/widget/FrameLayout;", "activity", "Landroid/app/Activity;", "host", "Lcom/zcplay/plugin/sdk/PluginRuntimeHost;", "initialNight", "", "<init>", "(Landroid/app/Activity;Lcom/zcplay/plugin/sdk/PluginRuntimeHost;Z)V", "hostNight", "sp", "Landroid/content/SharedPreferences;", "prefs", "Lcom/zcplay/ext/cinema/CinemaPrefs;", "posStore", "Lcom/zcplay/ext/cinema/CinemaOverlayPositionStore;", "windowBoundsStore", "Lcom/zcplay/ext/cinema/CinemaWindowBoundsStore;", "uiHandler", "Landroid/os/Handler;", "currentDensity", "", "prefListener", "Landroid/content/SharedPreferences$OnSharedPreferenceChangeListener;", "viewportWidth", "", "viewportHeight", "reservedTopPx", "dockEdgeGravity", "dockRightHandDrive", "dockStackOffsetPx", "dockEdgeInsetPx", "dockButtonSizePx", "hostAnchorProvided", "hostDockSlotProvided", "sessionVisible", "expanded", "destroyed", "floatingWindow", "Lcom/zcplay/ext/cinema/CinemaFloatingWindowView;", "isDraggingButton", "downRawX", "downRawY", "lastRawX", "lastRawY", "dragStartRawX", "dragStartRawY", "dragStartLeftPx", "dragStartTopPx", "currentDragLeftPx", "currentDragTopPx", "movedBeforeLongPress", "longPressDragRunnable", "Ljava/lang/Runnable;", "button", "Lcom/zcplay/ext/cinema/CinemaFloatingButtonView;", "detachStateListener", "Lkotlin/Function0;", "", "onSizeChanged", "w", "h", "oldw", "oldh", "onHostDockAnchorChanged", "rightHandDrive", "stackOffsetPx", "edgeInsetPx", "buttonSizePx", "onHostLayoutChanged", "darkMode", "floatingButtonWidthPx", "floatingButtonHeightPx", "onAttachedToWindow", "onHostResume", "onHostPause", "onBackPressed", "onHostDestroy", "autoExpandForIncomingCast", "expandFloatingWindow", "collapseFloatingWindow", "stopPlayback", "onDetachedFromWindow", "isButtonAllowedNow", "resolvedButtonSizePx", "Lkotlin/Pair;", "edge", "liveOverlaySizePx", "computeDefaultButtonTopLeft", "rhd", "liveW", "liveH", "btnW", "btnH", "resolveActiveDockAnchor", "resolveFallbackDockAnchor", "occupiesDefaultDockSlot", "applyVisibilityAndPosition", "applyAbsoluteButtonPosition", "left", "top", "installButtonDragHandler", "enterButtonDragMode", "finishButtonDrag", "savePosition", "dp", "value", "Companion", AirPlayCinemaExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class CinemaFloatingOverlayView extends FrameLayout {
     private static final Companion Companion = new Companion(null);
@@ -72,7 +71,6 @@ public final class CinemaFloatingOverlayView extends FrameLayout {
     private int viewportWidth;
     private final CinemaWindowBoundsStore windowBoundsStore;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
     public CinemaFloatingOverlayView(Activity activity, PluginRuntimeHost pluginRuntimeHost, boolean z) {
         super(activity);
         Intrinsics.checkNotNullParameter(activity, "activity");
@@ -148,7 +146,6 @@ public final class CinemaFloatingOverlayView extends FrameLayout {
         return RangesKt.coerceAtLeast(getResources().getDisplayMetrics().density, 0.75f);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void prefListener$lambda$1(final CinemaFloatingOverlayView cinemaFloatingOverlayView, SharedPreferences sharedPreferences, String str) {
         cinemaFloatingOverlayView.uiHandler.post(new Runnable() { // from class: com.zcplay.ext.cinema.CinemaFloatingOverlayView$$ExternalSyntheticLambda1
             @Override // java.lang.Runnable
@@ -158,7 +155,6 @@ public final class CinemaFloatingOverlayView extends FrameLayout {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void prefListener$lambda$1$lambda$0(CinemaFloatingOverlayView cinemaFloatingOverlayView) {
         if (cinemaFloatingOverlayView.destroyed) {
             return;
@@ -166,7 +162,6 @@ public final class CinemaFloatingOverlayView extends FrameLayout {
         cinemaFloatingOverlayView.applyVisibilityAndPosition();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void _init_$lambda$4(CinemaFloatingOverlayView cinemaFloatingOverlayView, View view) {
         if (cinemaFloatingOverlayView.destroyed) {
             return;
@@ -185,7 +180,6 @@ public final class CinemaFloatingOverlayView extends FrameLayout {
         cinemaFloatingOverlayView.fpExpandFloatViewport();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit _init_$lambda$7(CinemaFloatingOverlayView cinemaFloatingOverlayView, CinemaUiState cinemaUiState) {
         Intrinsics.checkNotNullParameter(cinemaUiState, "state");
         if (!cinemaFloatingOverlayView.destroyed) {
@@ -209,7 +203,6 @@ public final class CinemaFloatingOverlayView extends FrameLayout {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void onSizeChanged$lambda$9(CinemaFloatingOverlayView cinemaFloatingOverlayView, int i, int i2) {
         if (cinemaFloatingOverlayView.destroyed) {
             return;
@@ -247,7 +240,6 @@ public final class CinemaFloatingOverlayView extends FrameLayout {
         applyVisibilityAndPosition();
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     public final void onHostLayoutChanged(int viewportWidth, int viewportHeight, int reservedTopPx, boolean darkMode, boolean sessionVisible) throws NoWhenBranchMatchedException {
         if (this.destroyed) {
             return;
@@ -284,7 +276,6 @@ public final class CinemaFloatingOverlayView extends FrameLayout {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void onHostLayoutChanged$lambda$10(CinemaFloatingOverlayView cinemaFloatingOverlayView) {
         CinemaSessionController.INSTANCE.fpOnFloatPeerPrimed(cinemaFloatingOverlayView);
     }
@@ -314,7 +305,6 @@ public final class CinemaFloatingOverlayView extends FrameLayout {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void onAttachedToWindow$lambda$11(CinemaFloatingOverlayView cinemaFloatingOverlayView) {
         CinemaSessionController.INSTANCE.fpOnFloatPeerPrimed(cinemaFloatingOverlayView);
     }
@@ -379,7 +369,6 @@ public final class CinemaFloatingOverlayView extends FrameLayout {
         this.uiHandler.removeCallbacksAndMessages(null);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final boolean fpSmartExpandForIncomingMirror() {
         if (this.destroyed || !this.prefs.getOverlayEnabled() || !this.sessionVisible || !isShown() || !isAttachedToWindow() || this.activity.isFinishing() || this.activity.isDestroyed()) {
             return false;
@@ -411,7 +400,6 @@ public final class CinemaFloatingOverlayView extends FrameLayout {
         CinemaSessionController.INSTANCE.fpOnFloatLayerOpened();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit expandFloatingWindow$lambda$14(CinemaFloatingOverlayView cinemaFloatingOverlayView) {
         cinemaFloatingOverlayView.fpCollapseFloatViewport(CinemaSessionController.INSTANCE.getUiState().fpFetchLivePanelUid() <= 0);
         return Unit.INSTANCE;
@@ -492,8 +480,6 @@ public final class CinemaFloatingOverlayView extends FrameLayout {
         return this.button.preferredSizePx();
     }
 
-    /* JADX WARN: Code duplicated, block: B:7:0x001e A[PHI: r1
-      0x001e: PHI (r1v10 java.lang.Integer) = (r1v2 java.lang.Integer), (r1v5 java.lang.Integer) binds: [B:6:0x001c, B:12:0x0034] A[DONT_GENERATE, DONT_INLINE]] */
     private final Pair<Integer, Integer> liveOverlaySizePx() {
         int iIntValue;
         int iIntValue2;
@@ -625,8 +611,6 @@ public final class CinemaFloatingOverlayView extends FrameLayout {
         return resolveFallbackDockAnchor();
     }
 
-    /* JADX WARN: Code duplicated, block: B:24:0x007d  */
-    /* JADX WARN: Code duplicated, block: B:25:0x007f  */
     private final Pair<Integer, Boolean> resolveFallbackDockAnchor() {
         Object obj;
         Object obj2;
@@ -884,7 +868,6 @@ public final class CinemaFloatingOverlayView extends FrameLayout {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean installButtonDragHandler$lambda$47(CinemaFloatingOverlayView cinemaFloatingOverlayView, View view, MotionEvent motionEvent) {
         int iDp;
         Integer num;
@@ -971,7 +954,6 @@ public final class CinemaFloatingOverlayView extends FrameLayout {
         return true;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void enterButtonDragMode() {
         int iDp;
         int iDp2;
@@ -1073,7 +1055,6 @@ public final class CinemaFloatingOverlayView extends FrameLayout {
         return MathKt.roundToInt(value * currentDensity());
     }
 
-    /* JADX INFO: compiled from: CinemaFloatingOverlayView.kt */
     @Metadata(d1 = {"\u0000\u0012\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\t\n\u0000\b\u0082\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003R\u000e\u0010\u0004\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000¨\u0006\u0006"}, d2 = {"Lcom/zcplay/ext/cinema/CinemaFloatingOverlayView$Companion;", "", "<init>", "()V", "LONG_PRESS_DRAG_MS", "", AirPlayCinemaExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static final class Companion {
         public /* synthetic */ Companion(DefaultConstructorMarker defaultConstructorMarker) {

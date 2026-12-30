@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.network;
 
-/* JADX INFO: compiled from: HotspotAddressRecovery.kt */
 @kotlin.Metadata(d1 = {"\u00006\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010 \n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\t\n\u0002\u0010\u0002\n\u0002\b\u0002\n\u0002\u0010\u000e\n\u0002\b\f\b\u0000\u0018\u00002\u00020\u0001Bc\u0012\u0012\u0010\u0002\u001a\u000e\u0012\n\u0012\b\u0012\u0004\u0012\u00020\u00050\u00040\u0003\u0012\f\u0010\u0006\u001a\b\u0012\u0004\u0012\u00020\u00070\u0003\u0012\u0012\u0010\b\u001a\u000e\u0012\u0004\u0012\u00020\n\u0012\u0004\u0012\u00020\u000b0\t\u0012\u000e\b\u0002\u0010\f\u001a\b\u0012\u0004\u0012\u00020\n0\u0003\u0012\u0014\b\u0002\u0010\r\u001a\u000e\u0012\u0004\u0012\u00020\u000e\u0012\u0004\u0012\u00020\u000b0\t¢\u0006\u0004\b\u000f\u0010\u0010J.\u0010\u0011\u001a\b\u0012\u0004\u0012\u00020\u00050\u00042\f\u0010\u0012\u001a\b\u0012\u0004\u0012\u00020\u00050\u00042\b\u0010\u0013\u001a\u0004\u0018\u00010\u000e2\b\b\u0002\u0010\u0014\u001a\u00020\nJ\u0010\u0010\u0015\u001a\u0004\u0018\u00010\u000e2\u0006\u0010\u0016\u001a\u00020\u0005J\b\u0010\u0017\u001a\u00020\u000bH\u0002J\u0010\u0010\u0018\u001a\u00020\u00072\u0006\u0010\u0019\u001a\u00020\u0005H\u0002R\u001a\u0010\u0002\u001a\u000e\u0012\n\u0012\b\u0012\u0004\u0012\u00020\u00050\u00040\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\u0006\u001a\b\u0012\u0004\u0012\u00020\u00070\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010\b\u001a\u000e\u0012\u0004\u0012\u00020\n\u0012\u0004\u0012\u00020\u000b0\tX\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\f\u001a\b\u0012\u0004\u0012\u00020\n0\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010\r\u001a\u000e\u0012\u0004\u0012\u00020\u000e\u0012\u0004\u0012\u00020\u000b0\tX\u0082\u0004¢\u0006\u0002\n\u0000¨\u0006\u001a"}, d2 = {"Lcom/shilapi/xcertplay/network/HotspotAddressRecovery;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "sample", "Lkotlin/Function0;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Ljava/net/InetAddress;", com.shilapi.xcertplay.network.WifiScanPauseSession.CANCELLED, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.network.WifiScanPauseMain.PAUSE, "Lkotlin/Function1;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "nowMillis", "log", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function1;)V", "awaitCandidates", "initial", "preferredFamily", "timeoutMillis", "nextFamily", "published", "checkActive", "scopedLinkLocal", "address", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class HotspotAddressRecovery {
     private final kotlin.jvm.functions.Function0<java.lang.Boolean> cancelled;
@@ -9,7 +8,6 @@ public final class HotspotAddressRecovery {
     private final kotlin.jvm.functions.Function1<java.lang.Long, kotlin.Unit> pause;
     private final kotlin.jvm.functions.Function0<java.util.List<java.net.InetAddress>> sample;
 
-    /* JADX WARN: Multi-variable type inference failed */
     public HotspotAddressRecovery(kotlin.jvm.functions.Function0<? extends java.util.List<? extends java.net.InetAddress>> function0, kotlin.jvm.functions.Function0<java.lang.Boolean> function1, kotlin.jvm.functions.Function1<? super java.lang.Long, kotlin.Unit> function2, kotlin.jvm.functions.Function0<java.lang.Long> function3, kotlin.jvm.functions.Function1<? super java.lang.String, kotlin.Unit> function4) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(function0, "sample");
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(function1, com.shilapi.xcertplay.network.WifiScanPauseSession.CANCELLED);
@@ -35,12 +33,10 @@ public final class HotspotAddressRecovery {
         } : function4);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final long _init_$lambda$0() {
         return java.lang.System.nanoTime() / ((long) 1000000);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit _init_$lambda$1(java.lang.String str) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, com.shilapi.xcertplay.AppLocale.ITALIAN);
         return kotlin.Unit.INSTANCE;
@@ -53,11 +49,6 @@ public final class HotspotAddressRecovery {
         return hotspotAddressRecovery.fpOpAwaitCandidates(list, str, j);
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
-    /* JADX WARN: Type inference failed for: r11v0, types: [java.lang.Object, java.util.List<? extends java.net.InetAddress>] */
-    /* JADX WARN: Type inference failed for: r11v10, types: [java.util.List] */
-    /* JADX WARN: Type inference failed for: r11v2, types: [java.util.List<java.net.InetAddress>] */
-    /* JADX WARN: Type inference failed for: r13v2 */
     public final java.util.List<java.net.InetAddress> fpOpAwaitCandidates(java.util.List<? extends java.net.InetAddress> list, java.lang.String str, long j) throws java.io.InterruptedIOException {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter((java.lang.Object) list, "initial");
         if (j < 0) {

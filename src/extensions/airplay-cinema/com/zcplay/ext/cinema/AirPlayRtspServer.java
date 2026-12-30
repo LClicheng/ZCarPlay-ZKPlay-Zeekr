@@ -47,7 +47,6 @@ import kotlin.text.MatchResult;
 import kotlin.text.Regex;
 import kotlin.text.StringsKt;
 
-/* JADX INFO: compiled from: AirPlayRtspServer.kt */
 @Metadata(d1 = {"\u0000\u008e\u0001\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u000e\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0011\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\u0012\n\u0002\b\f\b\u0000\u0018\u0000 J2\u00020\u0001:\u0003JKLBY\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\f\u0010\u0004\u001a\b\u0012\u0004\u0012\u00020\u00060\u0005\u0012\u0006\u0010\u0007\u001a\u00020\u0006\u0012\u0006\u0010\b\u001a\u00020\t\u0012\u0006\u0010\n\u001a\u00020\u000b\u0012\u000e\b\u0002\u0010\f\u001a\b\u0012\u0004\u0012\u00020\r0\u0005\u0012\u0012\u0010\u000e\u001a\u000e\u0012\u0004\u0012\u00020\u0006\u0012\u0004\u0012\u00020\u00100\u000f¢\u0006\u0004\b\u0011\u0010\u0012J\u0006\u0010)\u001a\u00020\rJ\u0010\u0010*\u001a\u00020\u00102\u0006\u0010+\u001a\u00020\u0016H\u0002J\u0010\u0010,\u001a\u00020\u00102\u0006\u0010-\u001a\u00020\u001bH\u0002J\u0018\u00100\u001a\u00020\r2\u0006\u00101\u001a\u00020\u00062\u0006\u00102\u001a\u00020\u0006H\u0002J!\u00103\u001a\u0002042\u0006\u00105\u001a\u0002062\n\u00107\u001a\u000608R\u00020\u0000H\u0000¢\u0006\u0002\b9J<\u0010:\u001a\u0002042\u0006\u0010;\u001a\u00020\u00062\"\u0010<\u001a\u001e\u0012\u0004\u0012\u00020\u0006\u0012\u0004\u0012\u00020\u00060=j\u000e\u0012\u0004\u0012\u00020\u0006\u0012\u0004\u0012\u00020\u0006`>2\u0006\u00105\u001a\u000206H\u0002JH\u0010?\u001a\u0002042\u0006\u0010;\u001a\u00020\u00062\"\u0010<\u001a\u001e\u0012\u0004\u0012\u00020\u0006\u0012\u0004\u0012\u00020\u00060=j\u000e\u0012\u0004\u0012\u00020\u0006\u0012\u0004\u0012\u00020\u0006`>2\u0006\u0010@\u001a\u00020A2\n\u00107\u001a\u000608R\u00020\u0000H\u0002JH\u0010B\u001a\u0002042\u0006\u0010;\u001a\u00020\u00062\"\u0010<\u001a\u001e\u0012\u0004\u0012\u00020\u0006\u0012\u0004\u0012\u00020\u00060=j\u000e\u0012\u0004\u0012\u00020\u0006\u0012\u0004\u0012\u00020\u0006`>2\u0006\u00105\u001a\u0002062\n\u00107\u001a\u000608R\u00020\u0000H\u0002JH\u0010C\u001a\u0002042\u0006\u0010;\u001a\u00020\u00062\"\u0010<\u001a\u001e\u0012\u0004\u0012\u00020\u0006\u0012\u0004\u0012\u00020\u00060=j\u000e\u0012\u0004\u0012\u00020\u0006\u0012\u0004\u0012\u00020\u0006`>2\u0006\u0010@\u001a\u00020A2\n\u00107\u001a\u000608R\u00020\u0000H\u0002JD\u0010D\u001a\u0002042\u0006\u0010;\u001a\u00020\u00062\"\u0010<\u001a\u001e\u0012\u0004\u0012\u00020\u0006\u0012\u0004\u0012\u00020\u00060=j\u000e\u0012\u0004\u0012\u00020\u0006\u0012\u0004\u0012\u00020\u0006`>2\u0006\u0010E\u001a\u00020\u00062\u0006\u0010F\u001a\u00020\u0006H\u0002J\u001a\u0010G\u001a\u0004\u0018\u00010\u00062\u0006\u0010F\u001a\u00020\u00062\u0006\u0010H\u001a\u00020\u0006H\u0002J\u0006\u0010I\u001a\u00020\u0010R\u000e\u0010\u0002\u001a\u00020\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\u0004\u001a\b\u0012\u0004\u0012\u00020\u00060\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0007\u001a\u00020\u0006X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\tX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\n\u001a\u00020\u000bX\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\f\u001a\b\u0012\u0004\u0012\u00020\r0\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010\u000e\u001a\u000e\u0012\u0004\u0012\u00020\u0006\u0012\u0004\u0012\u00020\u00100\u000fX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0013\u001a\u00020\u0014X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\u0015\u001a\u0004\u0018\u00010\u0016X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u0017\u001a\u0004\u0018\u00010\u0018X\u0082\u000e¢\u0006\u0002\n\u0000R\u0014\u0010\u0019\u001a\b\u0012\u0004\u0012\u00020\u001b0\u001aX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u001c\u001a\u00020\u001dX\u0082\u0004¢\u0006\u0002\n\u0000R\u001e\u0010\u001f\u001a\u00020\u00032\u0006\u0010\u001e\u001a\u00020\u0003@BX\u0086\u000e¢\u0006\b\n\u0000\u001a\u0004\b \u0010!R\u001e\u0010\"\u001a\u00020\u00062\u0006\u0010\u001e\u001a\u00020\u0006@BX\u0086\u000e¢\u0006\b\n\u0000\u001a\u0004\b#\u0010$R\u0011\u0010%\u001a\u00020\r8F¢\u0006\u0006\u001a\u0004\b%\u0010&R\u0011\u0010'\u001a\u00020\u00038F¢\u0006\u0006\u001a\u0004\b(\u0010!R\u0010\u0010.\u001a\u0004\u0018\u00010/X\u0082\u000e¢\u0006\u0002\n\u0000¨\u0006M"}, d2 = {"Lcom/zcplay/ext/cinema/AirPlayRtspServer;", "", "port", "", "deviceNameProvider", "Lkotlin/Function0;", "", "deviceMac", "identity", "Lcom/zcplay/ext/cinema/AirPlayIdentity;", "listener", "Lcom/zcplay/ext/cinema/AirPlayServerListener;", "hevcEnabledProvider", "", "onLog", "Lkotlin/Function1;", "", "<init>", "(ILkotlin/jvm/functions/Function0;Ljava/lang/String;Lcom/zcplay/ext/cinema/AirPlayIdentity;Lcom/zcplay/ext/cinema/AirPlayServerListener;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function1;)V", "running", "Ljava/util/concurrent/atomic/AtomicBoolean;", "serverSocket", "Ljava/net/ServerSocket;", "acceptThread", "Ljava/lang/Thread;", "clientSockets", "Ljava/util/concurrent/CopyOnWriteArrayList;", "Ljava/net/Socket;", "acceptedConnections", "Ljava/util/concurrent/atomic/AtomicInteger;", "value", "actualPort", "getActualPort", "()I", "lastBindError", "getLastBindError", "()Ljava/lang/String;", "isListening", "()Z", "totalAcceptedConnections", "getTotalAcceptedConnections", "start", "acceptLoop", "ss", "handleClientSocket", "socket", "mirrorOwner", "Lcom/zcplay/ext/cinema/AirPlayRtspServer$MirrorOwner;", "matchesPath", "cleanPath", "suffix", "routeRequest", "Lcom/zcplay/ext/cinema/RtspHttpResponse;", "req", "Lcom/zcplay/ext/cinema/RtspHttpRequest;", "state", "Lcom/zcplay/ext/cinema/AirPlayRtspServer$ConnectionState;", "routeRequest$ext_airplay_cinema", "handleGetInfo", "proto", "headers", "Ljava/util/LinkedHashMap;", "Lkotlin/collections/LinkedHashMap;", "handleFairPlaySetup", "body", "", "handleSetup", "handleTeardown", "handleScrub", "method", "query", "parseQueryParam", "key", "stop", "Companion", "MirrorOwner", "ConnectionState", AirPlayCinemaExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class AirPlayRtspServer {
     private static final int MAX_BODY_BYTES = 16777216;
@@ -67,16 +66,13 @@ public final class AirPlayRtspServer {
     private final AtomicBoolean running;
     private ServerSocket serverSocket;
 
-    /* JADX INFO: renamed from: Companion, reason: from kotlin metadata */
     public static final Companion INSTANCE = new Companion(null);
     private static final AtomicLong nextMirrorSessionId = new AtomicLong(0);
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean _init_$lambda$0() {
         return false;
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
     public AirPlayRtspServer(int i, Function0<String> function0, String str, AirPlayIdentity airPlayIdentity, AirPlayServerListener airPlayServerListener, Function0<Boolean> function1, Function1<? super String, Unit> function2) {
         Intrinsics.checkNotNullParameter(function0, "deviceNameProvider");
         Intrinsics.checkNotNullParameter(str, "deviceMac");
@@ -105,7 +101,6 @@ public final class AirPlayRtspServer {
         } : function1, function2);
     }
 
-    /* JADX INFO: compiled from: AirPlayRtspServer.kt */
     @Metadata(d1 = {"\u00002\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u0015\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0000\b\u0086\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u000e\u0010\b\u001a\u00020\t2\u0006\u0010\n\u001a\u00020\u0007J\u0010\u0010\u000b\u001a\u0004\u0018\u00010\f2\u0006\u0010\r\u001a\u00020\u000eJ\u0012\u0010\u000f\u001a\u0004\u0018\u00010\u00102\u0006\u0010\r\u001a\u00020\u000eH\u0002R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0007X\u0082T¢\u0006\u0002\n\u0000¨\u0006\u0011"}, d2 = {"Lcom/zcplay/ext/cinema/AirPlayRtspServer$Companion;", "", "<init>", "()V", "nextMirrorSessionId", "Ljava/util/concurrent/atomic/AtomicLong;", "MAX_BODY_BYTES", "", "candidatePorts", "", "preferredPort", "parseRequest", "Lcom/zcplay/ext/cinema/RtspHttpRequest;", "input", "Ljava/io/InputStream;", "readAsciiLine", "", AirPlayCinemaExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final class Companion {
         public /* synthetic */ Companion(DefaultConstructorMarker defaultConstructorMarker) {
@@ -212,12 +207,10 @@ public final class AirPlayRtspServer {
         }
     }
 
-    /* JADX INFO: renamed from: fpFetchActualEp, reason: from getter */
     public final int getActualPort() {
         return this.actualPort;
     }
 
-    /* JADX INFO: renamed from: fpFetchFinalWireFault, reason: from getter */
     public final String getLastBindError() {
         return this.lastBindError;
     }
@@ -231,9 +224,6 @@ public final class AirPlayRtspServer {
         return this.acceptedConnections.get();
     }
 
-    /* JADX WARN: Code duplicated, block: B:24:0x008b  */
-    /* JADX WARN: Code duplicated, block: B:29:0x0099  */
-    /* JADX WARN: Code duplicated, block: B:30:0x009c  */
     public final boolean start() {
         final ServerSocket serverSocket;
         String message;
@@ -311,7 +301,6 @@ public final class AirPlayRtspServer {
         return true;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void acceptLoop(ServerSocket ss) {
         while (this.running.get() && !ss.isClosed()) {
             try {
@@ -338,17 +327,11 @@ public final class AirPlayRtspServer {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void acceptLoop$lambda$5(AirPlayRtspServer airPlayRtspServer, Socket socket) {
         Intrinsics.checkNotNull(socket);
         airPlayRtspServer.fpProcessPeerPipe(socket);
     }
 
-    /* JADX WARN: Code duplicated, block: B:124:0x0163 A[SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:41:0x0166  */
-    /* JADX WARN: Code duplicated, block: B:74:0x01fa A[Catch: all -> 0x0251, TRY_LEAVE, TryCatch #0 {all -> 0x0251, blocks: (B:72:0x01f2, B:74:0x01fa), top: B:97:0x01f2 }] */
-    /* JADX WARN: Code duplicated, block: B:77:0x0226 A[ADDED_TO_REGION] */
-    /* JADX WARN: Instruction removed from duplicated block: B:74:0x01fa, please report this as an issue */
     private final void fpProcessPeerPipe(Socket socket) {
         boolean z;
         String str;
@@ -614,7 +597,6 @@ public final class AirPlayRtspServer {
         }
     }
 
-    /* JADX INFO: compiled from: AirPlayRtspServer.kt */
     @Metadata(d1 = {"\u0000.\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\t\n\u0002\b\r\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0010\b\n\u0002\b\u0002\b\u0082\b\u0018\u00002\u00020\u0001B!\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\b\u0010\u0004\u001a\u0004\u0018\u00010\u0005\u0012\u0006\u0010\u0006\u001a\u00020\u0007¢\u0006\u0004\b\b\u0010\tJ\t\u0010\u0010\u001a\u00020\u0003HÆ\u0003J\u000b\u0010\u0011\u001a\u0004\u0018\u00010\u0005HÆ\u0003J\t\u0010\u0012\u001a\u00020\u0007HÆ\u0003J)\u0010\u0013\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\n\b\u0002\u0010\u0004\u001a\u0004\u0018\u00010\u00052\b\b\u0002\u0010\u0006\u001a\u00020\u0007HÆ\u0001J\u0013\u0010\u0014\u001a\u00020\u00152\b\u0010\u0016\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010\u0017\u001a\u00020\u0018HÖ\u0001J\t\u0010\u0019\u001a\u00020\u0005HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\n\u0010\u000bR\u0013\u0010\u0004\u001a\u0004\u0018\u00010\u0005¢\u0006\b\n\u0000\u001a\u0004\b\f\u0010\rR\u0011\u0010\u0006\u001a\u00020\u0007¢\u0006\b\n\u0000\u001a\u0004\b\u000e\u0010\u000f¨\u0006\u001a"}, d2 = {"Lcom/zcplay/ext/cinema/AirPlayRtspServer$MirrorOwner;", "", "address", "Ljava/net/InetAddress;", "uuid", "", "id", "", "<init>", "(Ljava/net/InetAddress;Ljava/lang/String;J)V", "getAddress", "()Ljava/net/InetAddress;", "getUuid", "()Ljava/lang/String;", "getId", "()J", "component1", "component2", "component3", "copy", "equals", "", "other", "hashCode", "", "toString", AirPlayCinemaExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static final /* data */ class MirrorOwner {
         private final InetAddress address;
@@ -634,17 +616,14 @@ public final class AirPlayRtspServer {
             return mirrorOwner.copy(inetAddress, str, j);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final InetAddress getAddress() {
             return this.address;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final String getUuid() {
             return this.uuid;
         }
 
-        /* JADX INFO: renamed from: component3, reason: from getter */
         public final long getId() {
             return this.id;
         }
@@ -695,7 +674,6 @@ public final class AirPlayRtspServer {
         }
     }
 
-    /* JADX INFO: compiled from: AirPlayRtspServer.kt */
     @Metadata(d1 = {"\u0000X\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0007\n\u0002\u0010\u0012\n\u0002\b\u000b\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0010\u000b\n\u0002\b\u0005\n\u0002\u0010\t\n\u0002\b\u000b\n\u0002\u0010\u000e\n\u0002\b\u0006\n\u0002\u0010\u0002\n\u0002\b\b\b\u0080\u0004\u0018\u00002\u00020\u0001B\u0017\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005¢\u0006\u0004\b\u0006\u0010\u0007J\u0006\u0010B\u001a\u000201J\u0016\u0010C\u001a\u00020D2\u0006\u0010E\u001a\u0002012\u0006\u0010F\u001a\u000201J\u001a\u0010G\u001a\u00020D2\b\b\u0002\u0010H\u001a\u0002012\b\b\u0002\u0010I\u001a\u00020+J\u000e\u0010J\u001a\u00020D2\u0006\u0010K\u001a\u00020+R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\b\u0010\tR\u0011\u0010\u0004\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\n\u0010\u000bR\u001c\u0010\f\u001a\u0004\u0018\u00010\rX\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b\u000e\u0010\u000f\"\u0004\b\u0010\u0010\u0011R\u001c\u0010\u0012\u001a\u0004\u0018\u00010\rX\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b\u0013\u0010\u000f\"\u0004\b\u0014\u0010\u0011R\u001c\u0010\u0015\u001a\u0004\u0018\u00010\rX\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b\u0016\u0010\u000f\"\u0004\b\u0017\u0010\u0011R\u001c\u0010\u0018\u001a\u0004\u0018\u00010\u0019X\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b\u001a\u0010\u001b\"\u0004\b\u001c\u0010\u001dR\u001c\u0010\u001e\u001a\u0004\u0018\u00010\u001fX\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b \u0010!\"\u0004\b\"\u0010#R\u001c\u0010$\u001a\u0004\u0018\u00010%X\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b&\u0010'\"\u0004\b(\u0010)R\u001a\u0010*\u001a\u00020+X\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b,\u0010-\"\u0004\b.\u0010/R\u001a\u00100\u001a\u000201X\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b2\u00103\"\u0004\b4\u00105R\u001e\u00106\u001a\u0004\u0018\u000101X\u0086\u000e¢\u0006\u0010\n\u0002\u0010;\u001a\u0004\b7\u00108\"\u0004\b9\u0010:R\u001c\u0010<\u001a\u0004\u0018\u00010=X\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b>\u0010?\"\u0004\b@\u0010A¨\u0006L"}, d2 = {"Lcom/zcplay/ext/cinema/AirPlayRtspServer$ConnectionState;", "", "remoteAddr", "Ljava/net/InetAddress;", "pairVerify", "Lcom/zcplay/ext/cinema/PairVerifySession;", "<init>", "(Lcom/zcplay/ext/cinema/AirPlayRtspServer;Ljava/net/InetAddress;Lcom/zcplay/ext/cinema/PairVerifySession;)V", "getRemoteAddr", "()Ljava/net/InetAddress;", "getPairVerify", "()Lcom/zcplay/ext/cinema/PairVerifySession;", "fpKeyMsg164", "", "getFpKeyMsg164", "()[B", "setFpKeyMsg164", "([B)V", "sessionAesKey16", "getSessionAesKey16", "setSessionAesKey16", "sessionEiv16", "getSessionEiv16", "setSessionEiv16", "ntpResponder", "Lcom/zcplay/ext/cinema/AirPlayNtpResponder;", "getNtpResponder", "()Lcom/zcplay/ext/cinema/AirPlayNtpResponder;", "setNtpResponder", "(Lcom/zcplay/ext/cinema/AirPlayNtpResponder;)V", "mirrorReceiver", "Lcom/zcplay/ext/cinema/AirPlayMirrorReceiver;", "getMirrorReceiver", "()Lcom/zcplay/ext/cinema/AirPlayMirrorReceiver;", "setMirrorReceiver", "(Lcom/zcplay/ext/cinema/AirPlayMirrorReceiver;)V", "audioReceiver", "Lcom/zcplay/ext/cinema/AirPlayAudioReceiver;", "getAudioReceiver", "()Lcom/zcplay/ext/cinema/AirPlayAudioReceiver;", "setAudioReceiver", "(Lcom/zcplay/ext/cinema/AirPlayAudioReceiver;)V", "mirrorActive", "", "getMirrorActive", "()Z", "setMirrorActive", "(Z)V", "mirrorSessionId", "", "getMirrorSessionId", "()J", "setMirrorSessionId", "(J)V", "mirrorStreamId", "getMirrorStreamId", "()Ljava/lang/Long;", "setMirrorStreamId", "(Ljava/lang/Long;)V", "Ljava/lang/Long;", "sessionUuid", "", "getSessionUuid", "()Ljava/lang/String;", "setSessionUuid", "(Ljava/lang/String;)V", "audioMirrorId", "startMirror", "", "streamId", "sid", "endMirror", "expected", "notify", "cleanup", "notifyMirrorStop", AirPlayCinemaExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = 48)
     public final class ConnectionState {
         private volatile AirPlayAudioReceiver audioReceiver;
@@ -720,12 +698,10 @@ public final class AirPlayRtspServer {
             this.pairVerify = pairVerifySession;
         }
 
-        /* JADX INFO: renamed from: fpFetchPeerAddr, reason: from getter */
         public final InetAddress getRemoteAddr() {
             return this.remoteAddr;
         }
 
-        /* JADX INFO: renamed from: fpFetchPairConfirm, reason: from getter */
         public final PairVerifySession getPairVerify() {
             return this.pairVerify;
         }
@@ -734,7 +710,6 @@ public final class AirPlayRtspServer {
             this.fpKeyMsg164 = bArr;
         }
 
-        /* JADX INFO: renamed from: fpFetchFpTokPkt164, reason: from getter */
         public final byte[] getFpKeyMsg164() {
             return this.fpKeyMsg164;
         }
@@ -743,7 +718,6 @@ public final class AirPlayRtspServer {
             this.sessionAesKey16 = bArr;
         }
 
-        /* JADX INFO: renamed from: fpFetchSessAesTok16, reason: from getter */
         public final byte[] getSessionAesKey16() {
             return this.sessionAesKey16;
         }
@@ -752,7 +726,6 @@ public final class AirPlayRtspServer {
             this.sessionEiv16 = bArr;
         }
 
-        /* JADX INFO: renamed from: fpFetchSessEiv16, reason: from getter */
         public final byte[] getSessionEiv16() {
             return this.sessionEiv16;
         }
@@ -761,7 +734,6 @@ public final class AirPlayRtspServer {
             this.ntpResponder = airPlayNtpResponder;
         }
 
-        /* JADX INFO: renamed from: fpFetchNtpResponder, reason: from getter */
         public final AirPlayNtpResponder getNtpResponder() {
             return this.ntpResponder;
         }
@@ -770,7 +742,6 @@ public final class AirPlayRtspServer {
             this.mirrorReceiver = airPlayMirrorReceiver;
         }
 
-        /* JADX INFO: renamed from: fpFetchFlipReceiver, reason: from getter */
         public final AirPlayMirrorReceiver getMirrorReceiver() {
             return this.mirrorReceiver;
         }
@@ -779,7 +750,6 @@ public final class AirPlayRtspServer {
             this.audioReceiver = airPlayAudioReceiver;
         }
 
-        /* JADX INFO: renamed from: fpFetchSoundReceiver, reason: from getter */
         public final AirPlayAudioReceiver getAudioReceiver() {
             return this.audioReceiver;
         }
@@ -788,7 +758,6 @@ public final class AirPlayRtspServer {
             this.mirrorActive = z;
         }
 
-        /* JADX INFO: renamed from: fpFetchFlipLive, reason: from getter */
         public final boolean getMirrorActive() {
             return this.mirrorActive;
         }
@@ -797,7 +766,6 @@ public final class AirPlayRtspServer {
             this.mirrorSessionId = j;
         }
 
-        /* JADX INFO: renamed from: fpFetchFlipSessUid, reason: from getter */
         public final long getMirrorSessionId() {
             return this.mirrorSessionId;
         }
@@ -806,7 +774,6 @@ public final class AirPlayRtspServer {
             this.mirrorStreamId = l;
         }
 
-        /* JADX INFO: renamed from: fpFetchFlipStreamUid, reason: from getter */
         public final Long getMirrorStreamId() {
             return this.mirrorStreamId;
         }
@@ -815,7 +782,6 @@ public final class AirPlayRtspServer {
             this.sessionUuid = str;
         }
 
-        /* JADX INFO: renamed from: fpFetchSessUuid, reason: from getter */
         public final String getSessionUuid() {
             return this.sessionUuid;
         }
@@ -1097,7 +1063,6 @@ public final class AirPlayRtspServer {
         return new RtspHttpResponse(str3, 200, "OK", linkedHashMapLinkedMapOf, null, false, 48, null);
     }
 
-    /* JADX WARN: Code duplicated, block: B:32:0x0347  */
     private final RtspHttpResponse fpProcessFetchMeta(String str, LinkedHashMap<String, String> linkedHashMap, RtspHttpRequest rtspHttpRequest) {
         ArrayList arrayListListOf;
         String publicKeyHex = this.identity.getPublicKeyHex();
@@ -1142,11 +1107,6 @@ public final class AirPlayRtspServer {
         return new RtspHttpResponse(str, 200, "OK", linkedHashMap, CinemaBplist.INSTANCE.encode(linkedHashMapLinkedMapOf), false, 32, null);
     }
 
-    /* JADX WARN: Code duplicated, block: B:12:0x002f  */
-    /* JADX WARN: Code duplicated, block: B:14:0x0039  */
-    /* JADX WARN: Code duplicated, block: B:17:0x0087  */
-    /* JADX WARN: Code duplicated, block: B:19:0x008a  */
-    /* JADX WARN: Code duplicated, block: B:20:0x0092  */
     private final RtspHttpResponse fpProcessFairStreamSetup(String str, LinkedHashMap<String, String> linkedHashMap, byte[] bArr, ConnectionState connectionState) {
         byte[] bArrHandleSetup;
         byte[] bArr2;
@@ -1199,10 +1159,6 @@ public final class AirPlayRtspServer {
         return new RtspHttpResponse(str, 200, "OK", linkedHashMap, bArr2, false, 32, null);
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
-    /* JADX WARN: Type inference failed for: r13v14 */
-    /* JADX WARN: Type inference failed for: r13v2 */
-    /* JADX WARN: Type inference failed for: r13v3, types: [java.lang.Number] */
     private final RtspHttpResponse handleSetup(String proto, LinkedHashMap<String, String> headers, RtspHttpRequest req, final ConnectionState state) throws SocketException {
         ?? r13;
         Iterator it;
@@ -1405,7 +1361,6 @@ public final class AirPlayRtspServer {
         return new RtspHttpResponse(proto, 200, "OK", headers, CinemaBplist.INSTANCE.encode(linkedHashMap), false, 32, null);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit handleSetup$lambda$14(ConnectionState connectionState, long j, AirPlayRtspServer airPlayRtspServer, MirrorVideoConfig mirrorVideoConfig) {
         Intrinsics.checkNotNullParameter(mirrorVideoConfig, "it");
         if (connectionState.getMirrorSessionId() == j) {
@@ -1414,7 +1369,6 @@ public final class AirPlayRtspServer {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit handleSetup$lambda$15(ConnectionState connectionState, long j, AirPlayRtspServer airPlayRtspServer, byte[] bArr, int i, long j2, boolean z) {
         Intrinsics.checkNotNullParameter(bArr, "data");
         if (connectionState.getMirrorSessionId() == j) {
@@ -1423,13 +1377,11 @@ public final class AirPlayRtspServer {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit handleSetup$lambda$16(ConnectionState connectionState, long j) {
         ConnectionState.endMirror$default(connectionState, j, false, 2, null);
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit handleSetup$lambda$17(ConnectionState connectionState, Ref.ObjectRef objectRef, AirPlayRtspServer airPlayRtspServer, byte[] bArr, int i, int i2, int i3) {
         AirPlayAudioReceiver airPlayAudioReceiver;
         Intrinsics.checkNotNullParameter(bArr, "pcm");
@@ -1449,7 +1401,6 @@ public final class AirPlayRtspServer {
         return Unit.INSTANCE;
     }
 
-    /* JADX WARN: Code duplicated, block: B:49:0x0088  */
     private final RtspHttpResponse handleTeardown(String proto, LinkedHashMap<String, String> headers, byte[] body, ConnectionState state) {
         boolean z;
         boolean z2;

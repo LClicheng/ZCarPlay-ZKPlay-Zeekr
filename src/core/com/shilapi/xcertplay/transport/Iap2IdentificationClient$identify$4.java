@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.transport;
 
-/* JADX INFO: compiled from: Iap2IdentificationClient.kt */
 @kotlin.Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
 final /* synthetic */ class Iap2IdentificationClient$identify$4 extends kotlin.jvm.internal.FunctionReferenceImpl implements kotlin.jvm.functions.Function2<com.shilapi.xcertplay.iap2.wire.Iap2Frame, java.lang.Long, kotlin.Unit> {
     Iap2IdentificationClient$identify$4(java.lang.Object obj) {

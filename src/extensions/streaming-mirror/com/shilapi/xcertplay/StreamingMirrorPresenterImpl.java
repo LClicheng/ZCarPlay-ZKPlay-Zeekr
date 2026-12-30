@@ -67,7 +67,6 @@ import kotlin.jvm.internal.Intrinsics;
 import kotlin.ranges.RangesKt;
 import kotlin.text.StringsKt;
 
-/* JADX INFO: compiled from: StreamingMirrorPresenterImpl.kt */
 @Metadata(d1 = {"\u0000Ô\u0001\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\t\n\u0002\b\u0007\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\u0010 \n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u0002\n\u0002\b\u0002\n\u0002\u0010\u0014\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u000b\n\u0002\b\u0007\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010!\n\u0000\n\u0002\u0010#\n\u0002\b\u0004\n\u0002\u0010\u0007\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\b\t\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b>\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0002\b(\bÀ\u0002\u0018\u00002\u00020\u0001:\u000eÇ\u0001È\u0001É\u0001Ê\u0001Ë\u0001Ì\u0001Í\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0010\u0010 \u001a\u00020!2\u0006\u0010\"\u001a\u00020\u0005H\u0002J\u0006\u0010e\u001a\u00020!J\u000e\u0010f\u001a\u0002022\u0006\u0010g\u001a\u00020BJ\u000e\u0010h\u001a\u0002022\u0006\u0010g\u001a\u00020BJ\u0014\u0010i\u001a\b\u0012\u0004\u0012\u00020(0\u001b2\u0006\u0010g\u001a\u00020BJ\u0014\u0010j\u001a\b\u0012\u0004\u0012\u00020.0\u001b2\u0006\u0010g\u001a\u00020BJ\u0010\u0010k\u001a\u00020!2\u0006\u0010l\u001a\u00020DH\u0002J\u0016\u0010m\u001a\u0004\u0018\u00010D2\n\b\u0002\u0010n\u001a\u0004\u0018\u00010DH\u0002J\u0014\u0010o\u001a\u00020!2\f\u0010p\u001a\b\u0012\u0004\u0012\u00020!0;J\u0014\u0010q\u001a\u00020!2\f\u0010p\u001a\b\u0012\u0004\u0012\u00020!0;J\b\u0010r\u001a\u00020!H\u0002J\u0015\u0010s\u001a\u00020!2\u0006\u0010t\u001a\u00020RH\u0000¢\u0006\u0002\buJ\u0015\u0010v\u001a\u00020!2\u0006\u0010t\u001a\u00020RH\u0000¢\u0006\u0002\bwJ\u0015\u0010x\u001a\u00020\u001f2\u0006\u0010g\u001a\u00020BH\u0000¢\u0006\u0002\byJ\u0015\u0010z\u001a\u00020\u001f2\u0006\u0010g\u001a\u00020BH\u0000¢\u0006\u0002\b{J\u0015\u0010|\u001a\u0002022\u0006\u0010g\u001a\u00020BH\u0000¢\u0006\u0002\b}J\u0015\u0010~\u001a\u0002022\u0006\u0010g\u001a\u00020BH\u0000¢\u0006\u0002\b\u007fJ \u0010\u0080\u0001\u001a\u00020!2\u0006\u0010g\u001a\u00020B2\u0007\u0010\u0081\u0001\u001a\u00020\u001fH\u0000¢\u0006\u0003\b\u0082\u0001J\u001c\u0010\u0083\u0001\u001a\u0004\u0018\u00010\u001f2\u0006\u0010g\u001a\u00020BH\u0000¢\u0006\u0006\b\u0084\u0001\u0010\u0085\u0001J\u000f\u0010\u0086\u0001\u001a\u00020\u001fH\u0000¢\u0006\u0003\b\u0087\u0001J\u0017\u0010\u0088\u0001\u001a\u00020\u00052\u0006\u0010g\u001a\u00020BH\u0000¢\u0006\u0003\b\u0089\u0001J\u000f\u0010\u008a\u0001\u001a\u000202H\u0000¢\u0006\u0003\b\u008b\u0001J\u000f\u0010\u008c\u0001\u001a\u000202H\u0000¢\u0006\u0003\b\u008d\u0001J\u000f\u0010\u008e\u0001\u001a\u00020!H\u0000¢\u0006\u0003\b\u008f\u0001J\u0007\u0010\u0090\u0001\u001a\u000202J\u0007\u0010\u0094\u0001\u001a\u000202J\u001a\u0010\u0095\u0001\u001a\u00020!2\u0006\u0010l\u001a\u00020D2\t\b\u0002\u0010\u0096\u0001\u001a\u00020\u0007J\u000f\u0010\u0097\u0001\u001a\u00020!2\u0006\u0010l\u001a\u00020DJ)\u0010\u0098\u0001\u001a\u00020!2\u0006\u0010l\u001a\u00020@2\u0007\u0010\u0081\u0001\u001a\u00020\u001f2\u0007\u0010\u0099\u0001\u001a\u00020\u0005H\u0000¢\u0006\u0003\b\u009a\u0001J\u0017\u0010\u009b\u0001\u001a\u00020!2\u0006\u0010l\u001a\u00020@H\u0000¢\u0006\u0003\b\u009c\u0001J\u0018\u0010\u009d\u0001\u001a\u00020!2\u0007\u0010\u0081\u0001\u001a\u00020\u001fH\u0000¢\u0006\u0003\b\u009e\u0001J4\u0010\u009f\u0001\u001a\u00030 \u00012\u0006\u0010l\u001a\u00020D2\u0007\u0010\u0099\u0001\u001a\u00020\u00052\u0007\u0010\u0081\u0001\u001a\u00020\u001f2\u0007\u0010¡\u0001\u001a\u00020M2\u0007\u0010¢\u0001\u001a\u000202J5\u0010£\u0001\u001a\u0002022\u0006\u0010t\u001a\u00020D2\u0007\u0010\u0099\u0001\u001a\u00020\u00052\u0007\u0010\u0081\u0001\u001a\u00020\u001f2\u0007\u0010¡\u0001\u001a\u00020M2\u0007\u0010¢\u0001\u001a\u000202H\u0002JD\u0010¤\u0001\u001a\u00030 \u00012\u0006\u0010l\u001a\u00020D2\u0007\u0010\u0099\u0001\u001a\u00020\u00052\u0007\u0010\u0081\u0001\u001a\u00020\u001f2\u0007\u0010¡\u0001\u001a\u00020M2\u0007\u0010¢\u0001\u001a\u0002022\f\b\u0002\u0010¥\u0001\u001a\u0005\u0018\u00010¦\u0001H\u0002J\t\u0010§\u0001\u001a\u00020!H\u0002J\u0019\u0010¨\u0001\u001a\u00020!2\u0007\u0010¡\u0001\u001a\u00020M2\u0007\u0010¢\u0001\u001a\u000202J \u0010©\u0001\u001a\u00020!2\u0006\u0010g\u001a\u00020B2\u0007\u0010ª\u0001\u001a\u00020\u0005H\u0000¢\u0006\u0003\b«\u0001J\u001a\u0010¬\u0001\u001a\u00020!2\t\b\u0002\u0010\u00ad\u0001\u001a\u000202H\u0000¢\u0006\u0003\b®\u0001J\u0011\u0010¯\u0001\u001a\u0004\u0018\u00010\u0005H\u0000¢\u0006\u0003\b°\u0001J\t\u0010±\u0001\u001a\u0004\u0018\u00010DJ\u0012\u0010²\u0001\u001a\u0002022\t\u0010³\u0001\u001a\u0004\u0018\u00010\\J\u0012\u0010´\u0001\u001a\u0002022\t\u0010µ\u0001\u001a\u0004\u0018\u00010\\J\u0012\u0010¶\u0001\u001a\u00020!2\t\b\u0002\u0010\u00ad\u0001\u001a\u000202J\t\u0010·\u0001\u001a\u00020!H\u0002J&\u0010¸\u0001\u001a\u00020!2\u0007\u0010\u00ad\u0001\u001a\u0002022\u0007\u0010¹\u0001\u001a\u0002022\t\b\u0002\u0010º\u0001\u001a\u000202H\u0002J\u001b\u0010»\u0001\u001a\u00020!2\u0007\u0010¼\u0001\u001a\u00020B2\u0007\u0010½\u0001\u001a\u00020aH\u0002J\t\u0010¾\u0001\u001a\u00020!H\u0002J\u001b\u0010¿\u0001\u001a\u00020!2\u0007\u0010¼\u0001\u001a\u00020B2\u0007\u0010\u0081\u0001\u001a\u00020\u001fH\u0002JJ\u0010À\u0001\u001a\u00020\u001c2\r\u0010Á\u0001\u001a\b\u0012\u0004\u0012\u00020\u001c0\u001b2\t\b\u0002\u0010Â\u0001\u001a\u00020\u001f2\t\b\u0002\u0010Ã\u0001\u001a\u00020\u001f2\t\b\u0002\u0010Ä\u0001\u001a\u00020\u001f2\t\b\u0002\u0010Å\u0001\u001a\u00020\u001fH\u0000¢\u0006\u0003\bÆ\u0001R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0007X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\u0007X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\t\u001a\u00020\u0007X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\n\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u000b\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\f\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\r\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u001b\u0010\u000e\u001a\u00020\u000f8BX\u0082\u0084\u0002¢\u0006\f\n\u0004\b\u0012\u0010\u0013\u001a\u0004\b\u0010\u0010\u0011R\u001b\u0010\u0014\u001a\u00020\u00158BX\u0082\u0084\u0002¢\u0006\f\n\u0004\b\u0018\u0010\u0013\u001a\u0004\b\u0016\u0010\u0017R \u0010\u0019\u001a\u0014\u0012\u0004\u0012\u00020\u0005\u0012\n\u0012\b\u0012\u0004\u0012\u00020\u001c0\u001b0\u001aX\u0082\u0004¢\u0006\u0002\n\u0000R,\u0010\u001d\u001a \u0012\u0004\u0012\u00020\u0005\u0012\u0016\u0012\u0014\u0012\u0010\u0012\u000e\u0012\u0004\u0012\u00020\u001f\u0012\u0004\u0012\u00020\u001f0\u001e0\u001b0\u001aX\u0082\u0004¢\u0006\u0002\n\u0000R\u0011\u0010#\u001a\u00020$¢\u0006\b\n\u0000\u001a\u0004\b%\u0010&R\"\u0010'\u001a\n\u0012\u0004\u0012\u00020(\u0018\u00010\u001bX\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b)\u0010*\"\u0004\b+\u0010,R\"\u0010-\u001a\n\u0012\u0004\u0012\u00020.\u0018\u00010\u001bX\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b/\u0010*\"\u0004\b0\u0010,R\u001e\u00101\u001a\u0004\u0018\u000102X\u0086\u000e¢\u0006\u0010\n\u0002\u00107\u001a\u0004\b3\u00104\"\u0004\b5\u00106R\u000e\u00108\u001a\u00020\u0015X\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u00109\u001a\u000e\u0012\n\u0012\b\u0012\u0004\u0012\u00020!0;0:X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010<\u001a\u0004\u0018\u00010=X\u0082\u000e¢\u0006\u0002\n\u0000R\u0016\u0010>\u001a\n\u0012\u0004\u0012\u00020@\u0018\u00010?X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010A\u001a\u0004\u0018\u00010BX\u0082\u000e¢\u0006\u0002\n\u0000R\u0016\u0010C\u001a\n\u0012\u0004\u0012\u00020D\u0018\u00010?X\u0082\u000e¢\u0006\u0002\n\u0000R\u001a\u0010E\u001a\u000e\u0012\n\u0012\b\u0012\u0004\u0012\u00020D0?0FX\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010G\u001a\b\u0012\u0004\u0012\u00020\u001f0HX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010I\u001a\u000202X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010J\u001a\u0004\u0018\u00010\u0005X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010K\u001a\u00020\u001fX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010L\u001a\u00020MX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010N\u001a\u000202X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010O\u001a\u00020\u001fX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010P\u001a\u000202X\u0082\u000e¢\u0006\u0002\n\u0000R\u0016\u0010Q\u001a\n\u0012\u0004\u0012\u00020R\u0018\u00010?X\u0082\u000e¢\u0006\u0002\n\u0000R\u001a\u0010S\u001a\u000202X\u0080\u000e¢\u0006\u000e\n\u0000\u001a\u0004\bT\u0010U\"\u0004\bV\u0010WR\u001a\u0010X\u001a\u000202X\u0080\u000e¢\u0006\u000e\n\u0000\u001a\u0004\bY\u0010U\"\u0004\bZ\u0010WR\u0010\u0010[\u001a\u0004\u0018\u00010\\X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010]\u001a\u0004\u0018\u00010\\X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010^\u001a\u0004\u0018\u00010_X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010`\u001a\u0004\u0018\u00010aX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010b\u001a\u000202X\u0082\u000e¢\u0006\u0002\n\u0000R\u0016\u0010c\u001a\n\u0012\u0004\u0012\u00020(\u0018\u00010\u001bX\u0082\u000e¢\u0006\u0002\n\u0000R\u0016\u0010d\u001a\n\u0012\u0004\u0012\u00020.\u0018\u00010\u001bX\u0082\u000e¢\u0006\u0002\n\u0000R\u001d\u0010\u0091\u0001\u001a\u000202X\u0080\u000e¢\u0006\u0010\n\u0000\u001a\u0005\b\u0092\u0001\u0010U\"\u0005\b\u0093\u0001\u0010W¨\u0006Î\u0001"}, d2 = {"Lcom/shilapi/xcertplay/StreamingMirrorPresenterImpl;", "", "<init>", "()V", "TAG", "", "AUTO_START_DELAY_MS", "", "CAMERA_OPEN_TIMEOUT_MS", "PREEMPT_PROBE_INTERVAL_MS", "UI_PREFS_NAME", "KEY_ROTATION_DEG", "KEY_FILL_MODE", "KEY_LAST_SECONDARY_DISPLAY_ID", "sharedCameraThread", "Landroid/os/HandlerThread;", "getSharedCameraThread", "()Landroid/os/HandlerThread;", "sharedCameraThread$delegate", "Lkotlin/Lazy;", "sharedCameraHandler", "Landroid/os/Handler;", "getSharedCameraHandler", "()Landroid/os/Handler;", "sharedCameraHandler$delegate", "cachedOutputSizes", "Ljava/util/concurrent/ConcurrentHashMap;", "", "Landroid/util/Size;", "cachedFpsRanges", "Lkotlin/Pair;", "", "diagLog", "", "msg", "CROP_PRESETS", "", "getCROP_PRESETS", "()[F", "testCamerasOverride", "Lcom/shilapi/xcertplay/StreamingMirrorPresenterImpl$CameraOption;", "getTestCamerasOverride", "()Ljava/util/List;", "setTestCamerasOverride", "(Ljava/util/List;)V", "testDisplaysOverride", "Lcom/shilapi/xcertplay/StreamingMirrorPresenterImpl$DisplayOption;", "getTestDisplaysOverride", "setTestDisplaysOverride", "testCameraPermissionOverride", "", "getTestCameraPermissionOverride", "()Ljava/lang/Boolean;", "setTestCameraPermissionOverride", "(Ljava/lang/Boolean;)V", "Ljava/lang/Boolean;", "mainHandler", "stateListeners", "Ljava/util/concurrent/CopyOnWriteArrayList;", "Lkotlin/Function0;", "activePresentation", "Lcom/shilapi/xcertplay/StreamingMirrorPresenterImpl$MirrorPresentation;", "activeMirrorActivityRef", "Ljava/lang/ref/WeakReference;", "Lcom/shilapi/xcertplay/StreamingMirrorActivity;", "activeAppContext", "Landroid/content/Context;", "activePresentationOwnerRef", "Landroid/app/Activity;", "liveHostActivities", "", "activityRejectedDisplays", "", "activeOverlayBacked", "activeCameraId", "activeDisplayId", "activeCropScale", "", "activeHorizontalFlip", "activeRotationDegrees", "activeFillMode", "mainFloatingHostRef", "Lcom/shilapi/xcertplay/StreamingMirrorPresenterImpl$MainDisplayFloatingHost;", "mainFloatingPending", "getMainFloatingPending$ext_streaming_mirror", "()Z", "setMainFloatingPending$ext_streaming_mirror", "(Z)V", "forceClearQuickPauseOnHost", "getForceClearQuickPauseOnHost$ext_streaming_mirror", "setForceClearQuickPauseOnHost$ext_streaming_mirror", "pendingAutoStart", "Ljava/lang/Runnable;", "pendingActivityVerify", "displayListener", "Landroid/hardware/display/DisplayManager$DisplayListener;", "registeredDisplayManager", "Landroid/hardware/display/DisplayManager;", "handoffSuspended", "cachedCameras", "cachedDisplays", "invalidateDeviceCache", "hasCameraPermission", "context", "hasOverlayPermission", "listCameras", "listSecondaryDisplays", "registerHostActivity", "activity", "pickLiveHostActivity", "excluding", "addStateListener", "listener", "removeStateListener", "notifyStateChanged", "registerMainDisplayFloatingHost", "host", "registerMainDisplayFloatingHost$ext_streaming_mirror", "unregisterMainDisplayFloatingHost", "unregisterMainDisplayFloatingHost$ext_streaming_mirror", "loadRotationDegrees", "loadRotationDegrees$ext_streaming_mirror", "cycleRotationDegrees", "cycleRotationDegrees$ext_streaming_mirror", "loadFillMode", "loadFillMode$ext_streaming_mirror", "toggleFillMode", "toggleFillMode$ext_streaming_mirror", "saveLastSecondaryDisplayId", "displayId", "saveLastSecondaryDisplayId$ext_streaming_mirror", "resolvePreferredSecondaryDisplayId", "resolvePreferredSecondaryDisplayId$ext_streaming_mirror", "(Landroid/content/Context;)Ljava/lang/Integer;", "activeSecondaryDisplayId", "activeSecondaryDisplayId$ext_streaming_mirror", "activeSecondaryDisplayLabel", "activeSecondaryDisplayLabel$ext_streaming_mirror", "isSecondaryShowing", "isSecondaryShowing$ext_streaming_mirror", "isMainFloatingShowing", "isMainFloatingShowing$ext_streaming_mirror", "notifyMainFloatingStateChanged", "notifyMainFloatingStateChanged$ext_streaming_mirror", "isShowing", "pausedByQuickToggle", "getPausedByQuickToggle$ext_streaming_mirror", "setPausedByQuickToggle$ext_streaming_mirror", "isActiveOrStarting", "ensureStartedIfEnabled", "delayMs", "onActivityDestroyed", "onMirrorActivityAttached", "cameraId", "onMirrorActivityAttached$ext_streaming_mirror", "onMirrorActivityDetached", "onMirrorActivityDetached$ext_streaming_mirror", "onActivityDisplayRejected", "onActivityDisplayRejected$ext_streaming_mirror", "start", "Lcom/shilapi/xcertplay/StreamingMirrorPresenterImpl$StartResult;", "cropScale", "horizontalFlip", "tryStartMirrorActivity", "startPresentationFallback", "preResolvedDisplay", "Landroid/view/Display;", "applyPresentationToActiveTargets", "updateTransform", "switchCameraLive", "newCameraId", "switchCameraLive$ext_streaming_mirror", "stopSecondaryOnly", "stopService", "stopSecondaryOnly$ext_streaming_mirror", "currentMirrorCameraId", "currentMirrorCameraId$ext_streaming_mirror", "currentPresentationHostActivity", "suspendCameraKeepWindowForHandoff", "onReleased", "resumeCameraAfterHandoff", "onFirstFrameReady", "stop", "stopPresentationOnly", "stopInternal", "keepDisplayWatcher", "closeMainFloating", "registerDisplayWatcher", "app", "dm", "unregisterDisplayWatcher", "maybeRecoverDisplay", "selectBestPreviewSize", "available", "preferredWidth", "preferredHeight", "viewW", "viewH", "selectBestPreviewSize$ext_streaming_mirror", "MainDisplayFloatingHost", "CameraFacing", "CameraOption", "DisplayOption", "StartResult", "MirrorCameraController", "MirrorPresentation", "ext-streaming-mirror"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class StreamingMirrorPresenterImpl {
     private static final long AUTO_START_DELAY_MS = 550;
@@ -103,14 +102,12 @@ public final class StreamingMirrorPresenterImpl {
     private static volatile List<DisplayOption> testDisplaysOverride;
     public static final StreamingMirrorPresenterImpl INSTANCE = new StreamingMirrorPresenterImpl();
 
-    /* JADX INFO: renamed from: sharedCameraThread$delegate, reason: from kotlin metadata */
     private static final Lazy sharedCameraThread = LazyKt.lazy(new Function0() { // from class: com.shilapi.xcertplay.StreamingMirrorPresenterImpl$$ExternalSyntheticLambda6
         public final Object invoke() {
             return StreamingMirrorPresenterImpl.sharedCameraThread_delegate$lambda$1();
         }
     });
 
-    /* JADX INFO: renamed from: sharedCameraHandler$delegate, reason: from kotlin metadata */
     private static final Lazy sharedCameraHandler = LazyKt.lazy(new Function0() { // from class: com.shilapi.xcertplay.StreamingMirrorPresenterImpl$$ExternalSyntheticLambda7
         public final Object invoke() {
             return StreamingMirrorPresenterImpl.sharedCameraHandler_delegate$lambda$2();
@@ -126,7 +123,6 @@ public final class StreamingMirrorPresenterImpl {
     private static int activeDisplayId = -1;
     private static float activeCropScale = 1.0f;
 
-    /* JADX INFO: compiled from: StreamingMirrorPresenterImpl.kt */
     @Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0010\u0010\n\u0002\b\u0007\b\u0086\u0081\u0002\u0018\u00002\b\u0012\u0004\u0012\u00020\u00000\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003j\u0002\b\u0004j\u0002\b\u0005j\u0002\b\u0006j\u0002\b\u0007¨\u0006\b"}, d2 = {"Lcom/shilapi/xcertplay/StreamingMirrorPresenterImpl$CameraFacing;", "", "<init>", "(Ljava/lang/String;I)V", "BACK", "FRONT", "EXTERNAL", "UNKNOWN", "ext-streaming-mirror"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public enum CameraFacing {
         BACK,
@@ -148,24 +144,20 @@ public final class StreamingMirrorPresenterImpl {
         return (HandlerThread) sharedCameraThread.getValue();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final HandlerThread sharedCameraThread_delegate$lambda$1() {
         HandlerThread handlerThread = new HandlerThread("zcarplay-mirror-camera", -1);
         handlerThread.start();
         return handlerThread;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final Handler getSharedCameraHandler() {
         return (Handler) sharedCameraHandler.getValue();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Handler sharedCameraHandler_delegate$lambda$2() {
         return new Handler(INSTANCE.getSharedCameraThread().getLooper());
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void diagLog(String msg) {
         Unit unit;
         DiagnosticLog.i(TAG, msg);
@@ -186,7 +178,6 @@ public final class StreamingMirrorPresenterImpl {
         }
     }
 
-    /* JADX INFO: compiled from: StreamingMirrorPresenterImpl.kt */
     @Metadata(d1 = {"\u0000.\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\u0007\n\u0002\b\u0002\n\u0002\u0010\b\n\u0002\b\u0002\n\u0002\u0010\u0002\n\u0002\b\u0007\b`\u0018\u00002\u00020\u0001J0\u0010\u0002\u001a\u00020\u00032\u0006\u0010\u0004\u001a\u00020\u00052\u0006\u0010\u0006\u001a\u00020\u00072\u0006\u0010\b\u001a\u00020\u00032\u0006\u0010\t\u001a\u00020\n2\u0006\u0010\u000b\u001a\u00020\u0003H&J\u0012\u0010\f\u001a\u00020\r2\b\b\u0002\u0010\u000e\u001a\u00020\u0003H&J\b\u0010\u000f\u001a\u00020\rH&J(\u0010\u0010\u001a\u00020\r2\u0006\u0010\u0006\u001a\u00020\u00072\u0006\u0010\b\u001a\u00020\u00032\u0006\u0010\t\u001a\u00020\n2\u0006\u0010\u000b\u001a\u00020\u0003H&J \u0010\u0011\u001a\u00020\r2\u0006\u0010\u0004\u001a\u00020\u00052\u0006\u0010\u0006\u001a\u00020\u00072\u0006\u0010\b\u001a\u00020\u0003H&J\b\u0010\u0012\u001a\u00020\u0003H&J\b\u0010\u0013\u001a\u00020\u0003H&¨\u0006\u0014À\u0006\u0003"}, d2 = {"Lcom/shilapi/xcertplay/StreamingMirrorPresenterImpl$MainDisplayFloatingHost;", "", "openOrUpdateMainFloatingWindow", "", "cameraId", "", "cropScale", "", "horizontalFlip", "rotationDegrees", "", "fillMode", "closeMainFloatingWindow", "", "markPaused", "releaseLocalCameraForSecondary", "updateMainFloatingTransform", "switchMainFloatingCamera", "isMainFloatingWindowShowing", "isHostReadyForMainFloating", "ext-streaming-mirror"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public interface MainDisplayFloatingHost {
         void closeMainFloatingWindow(boolean markPaused);
@@ -203,7 +194,6 @@ public final class StreamingMirrorPresenterImpl {
 
         void updateMainFloatingTransform(float cropScale, boolean horizontalFlip, int rotationDegrees, boolean fillMode);
 
-        /* JADX INFO: compiled from: StreamingMirrorPresenterImpl.kt */
         @Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
         public static final class DefaultImpls {
         }
@@ -219,7 +209,6 @@ public final class StreamingMirrorPresenterImpl {
         }
     }
 
-    /* JADX INFO: compiled from: StreamingMirrorPresenterImpl.kt */
     @Metadata(d1 = {"\u0000(\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0018\u0002\n\u0002\b\n\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0010\b\n\u0002\b\u0002\b\u0086\b\u0018\u00002\u00020\u0001B\u0017\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005¢\u0006\u0004\b\u0006\u0010\u0007J\t\u0010\f\u001a\u00020\u0003HÆ\u0003J\t\u0010\r\u001a\u00020\u0005HÆ\u0003J\u001d\u0010\u000e\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u0005HÆ\u0001J\u0013\u0010\u000f\u001a\u00020\u00102\b\u0010\u0011\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010\u0012\u001a\u00020\u0013HÖ\u0001J\t\u0010\u0014\u001a\u00020\u0003HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\b\u0010\tR\u0011\u0010\u0004\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\n\u0010\u000b¨\u0006\u0015"}, d2 = {"Lcom/shilapi/xcertplay/StreamingMirrorPresenterImpl$CameraOption;", "", "id", "", "facing", "Lcom/shilapi/xcertplay/StreamingMirrorPresenterImpl$CameraFacing;", "<init>", "(Ljava/lang/String;Lcom/shilapi/xcertplay/StreamingMirrorPresenterImpl$CameraFacing;)V", "getId", "()Ljava/lang/String;", "getFacing", "()Lcom/shilapi/xcertplay/StreamingMirrorPresenterImpl$CameraFacing;", "component1", "component2", "copy", "equals", "", "other", "hashCode", "", "toString", "ext-streaming-mirror"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final /* data */ class CameraOption {
         private final CameraFacing facing;
@@ -235,12 +224,10 @@ public final class StreamingMirrorPresenterImpl {
             return cameraOption.copy(str, cameraFacing);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final String getId() {
             return this.id;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final CameraFacing getFacing() {
             return this.facing;
         }
@@ -286,7 +273,6 @@ public final class StreamingMirrorPresenterImpl {
         }
     }
 
-    /* JADX INFO: compiled from: StreamingMirrorPresenterImpl.kt */
     @Metadata(d1 = {"\u0000 \n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0002\b\u0010\n\u0002\u0010\u000b\n\u0002\b\u0004\b\u0086\b\u0018\u00002\u00020\u0001B'\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\u0006\u0010\u0006\u001a\u00020\u0003\u0012\u0006\u0010\u0007\u001a\u00020\u0003¢\u0006\u0004\b\b\u0010\tJ\t\u0010\u0010\u001a\u00020\u0003HÆ\u0003J\t\u0010\u0011\u001a\u00020\u0005HÆ\u0003J\t\u0010\u0012\u001a\u00020\u0003HÆ\u0003J\t\u0010\u0013\u001a\u00020\u0003HÆ\u0003J1\u0010\u0014\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u00052\b\b\u0002\u0010\u0006\u001a\u00020\u00032\b\b\u0002\u0010\u0007\u001a\u00020\u0003HÆ\u0001J\u0013\u0010\u0015\u001a\u00020\u00162\b\u0010\u0017\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010\u0018\u001a\u00020\u0003HÖ\u0001J\t\u0010\u0019\u001a\u00020\u0005HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\n\u0010\u000bR\u0011\u0010\u0004\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\f\u0010\rR\u0011\u0010\u0006\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u000e\u0010\u000bR\u0011\u0010\u0007\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u000f\u0010\u000b¨\u0006\u001a"}, d2 = {"Lcom/shilapi/xcertplay/StreamingMirrorPresenterImpl$DisplayOption;", "", "displayId", "", "name", "", "width", "height", "<init>", "(ILjava/lang/String;II)V", "getDisplayId", "()I", "getName", "()Ljava/lang/String;", "getWidth", "getHeight", "component1", "component2", "component3", "component4", "copy", "equals", "", "other", "hashCode", "toString", "ext-streaming-mirror"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final /* data */ class DisplayOption {
         private final int displayId;
@@ -310,22 +296,18 @@ public final class StreamingMirrorPresenterImpl {
             return displayOption.copy(i, str, i2, i3);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final int getDisplayId() {
             return this.displayId;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final String getName() {
             return this.name;
         }
 
-        /* JADX INFO: renamed from: component3, reason: from getter */
         public final int getWidth() {
             return this.width;
         }
 
-        /* JADX INFO: renamed from: component4, reason: from getter */
         public final int getHeight() {
             return this.height;
         }
@@ -379,7 +361,6 @@ public final class StreamingMirrorPresenterImpl {
         }
     }
 
-    /* JADX INFO: compiled from: StreamingMirrorPresenterImpl.kt */
     @Metadata(d1 = {"\u0000 \n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\u000e\n\u0002\b\f\n\u0002\u0010\b\n\u0002\b\u0002\b\u0086\b\u0018\u00002\u00020\u0001B\u001b\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\n\b\u0002\u0010\u0004\u001a\u0004\u0018\u00010\u0005¢\u0006\u0004\b\u0006\u0010\u0007J\t\u0010\f\u001a\u00020\u0003HÆ\u0003J\u000b\u0010\r\u001a\u0004\u0018\u00010\u0005HÆ\u0003J\u001f\u0010\u000e\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\n\b\u0002\u0010\u0004\u001a\u0004\u0018\u00010\u0005HÆ\u0001J\u0013\u0010\u000f\u001a\u00020\u00032\b\u0010\u0010\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010\u0011\u001a\u00020\u0012HÖ\u0001J\t\u0010\u0013\u001a\u00020\u0005HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\b\u0010\tR\u0013\u0010\u0004\u001a\u0004\u0018\u00010\u0005¢\u0006\b\n\u0000\u001a\u0004\b\n\u0010\u000b¨\u0006\u0014"}, d2 = {"Lcom/shilapi/xcertplay/StreamingMirrorPresenterImpl$StartResult;", "", "started", "", "errorCode", "", "<init>", "(ZLjava/lang/String;)V", "getStarted", "()Z", "getErrorCode", "()Ljava/lang/String;", "component1", "component2", "copy", "equals", "other", "hashCode", "", "toString", "ext-streaming-mirror"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final /* data */ class StartResult {
         private final String errorCode;
@@ -395,12 +376,10 @@ public final class StreamingMirrorPresenterImpl {
             return startResult.copy(z, str);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final boolean getStarted() {
             return this.started;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final String getErrorCode() {
             return this.errorCode;
         }
@@ -591,8 +570,6 @@ public final class StreamingMirrorPresenterImpl {
         }
     }
 
-    /* JADX WARN: Code duplicated, block: B:46:0x00c6 A[Catch: all -> 0x00eb, TryCatch #1 {all -> 0x00eb, blocks: (B:8:0x000f, B:10:0x001f, B:13:0x0025, B:15:0x002a, B:17:0x0041, B:19:0x004c, B:20:0x004f, B:21:0x0052, B:22:0x0074, B:24:0x007a, B:29:0x0096, B:32:0x009d, B:34:0x00a1, B:37:0x00a9, B:39:0x00af, B:41:0x00b9, B:47:0x00db, B:46:0x00c6, B:28:0x008c, B:48:0x00e4, B:25:0x0080), top: B:59:0x000f, inners: #0 }] */
-    /* JADX WARN: Instruction removed from duplicated block: B:46:0x00c6, please report this as an issue */
     public final List<DisplayOption> listSecondaryDisplays(Context context) {
         Object obj;
         Object obj2;
@@ -622,7 +599,6 @@ public final class StreamingMirrorPresenterImpl {
                 }
             }
             List<Display> listSortedWith = CollectionsKt.sortedWith(arrayList, new Comparator() { // from class: com.shilapi.xcertplay.StreamingMirrorPresenterImpl$listSecondaryDisplays$lambda$18$$inlined$sortedBy$1
-                /* JADX WARN: Multi-variable type inference failed */
                 @Override // java.util.Comparator
                 public final int compare(T t, T t2) {
                     return ComparisonsKt.compareValues(Integer.valueOf(((Display) t).getDisplayId()), Integer.valueOf(((Display) t2).getDisplayId()));
@@ -681,7 +657,6 @@ public final class StreamingMirrorPresenterImpl {
         list.add(new WeakReference<>(activity));
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean registerHostActivity$lambda$19(Activity activity, WeakReference weakReference) {
         Activity activity2;
         Intrinsics.checkNotNullParameter(weakReference, "it");
@@ -724,7 +699,6 @@ public final class StreamingMirrorPresenterImpl {
         return (Activity) next;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean pickLiveHostActivity$lambda$20(WeakReference weakReference) {
         Activity activity;
         Activity activity2;
@@ -1056,7 +1030,6 @@ public final class StreamingMirrorPresenterImpl {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void ensureStartedIfEnabled$lambda$38(WeakReference weakReference) {
         StreamingMirrorPresenterImpl streamingMirrorPresenterImpl = INSTANCE;
         pendingAutoStart = null;
@@ -1107,7 +1080,6 @@ public final class StreamingMirrorPresenterImpl {
         INSTANCE.start(activity, strLoadStreamingMirrorCameraId, iResolveMirrorDisplayId, AirPlayPersistence.INSTANCE.loadStreamingMirrorCropScale(activity2), AirPlayPersistence.INSTANCE.loadStreamingMirrorFlip(activity2));
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean onActivityDestroyed$lambda$39(Activity activity, WeakReference weakReference) {
         Intrinsics.checkNotNullParameter(weakReference, "it");
         return weakReference.get() == null || weakReference.get() == activity;
@@ -1190,7 +1162,6 @@ public final class StreamingMirrorPresenterImpl {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void onActivityDisplayRejected$lambda$41(Activity activity, String str, int i) {
         if (activity.isFinishing() || activity.isDestroyed()) {
             return;
@@ -1324,7 +1295,6 @@ public final class StreamingMirrorPresenterImpl {
         return startPresentationFallback(activity, cameraId, displayId, cropScale, horizontalFlip, display);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void start$lambda$46(int i) {
         StreamingMirrorPresenterImpl streamingMirrorPresenterImpl = INSTANCE;
         pendingActivityVerify = null;
@@ -1375,8 +1345,6 @@ public final class StreamingMirrorPresenterImpl {
         return streamingMirrorPresenterImpl.startPresentationFallback(activity, str, i, f, z, display);
     }
 
-    /* JADX WARN: Code duplicated, block: B:47:0x00f9  */
-    /* JADX WARN: Instruction removed from duplicated block: B:47:0x00f9, please report this as an issue */
     private final StartResult startPresentationFallback(Activity activity, String cameraId, int displayId, float cropScale, boolean horizontalFlip, Display preResolvedDisplay) {
         Display display;
         boolean z;
@@ -1634,7 +1602,6 @@ public final class StreamingMirrorPresenterImpl {
         stopInternal(stopService, false, true);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void stopPresentationOnly() {
         handoffSuspended = false;
         MirrorPresentation mirrorPresentation = activePresentation;
@@ -1784,7 +1751,6 @@ public final class StreamingMirrorPresenterImpl {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void maybeRecoverDisplay(Context app, int displayId) {
         if (displayId > 0 && AirPlayPersistence.INSTANCE.loadStreamingMirrorEnabled(app) && !pausedByQuickToggle && displayId == AirPlayPersistence.INSTANCE.loadStreamingMirrorDisplayId(app) && !isShowing()) {
             String strLoadStreamingMirrorCameraId = AirPlayPersistence.INSTANCE.loadStreamingMirrorCameraId(app);
@@ -1818,7 +1784,6 @@ public final class StreamingMirrorPresenterImpl {
         }
     }
 
-    /* JADX INFO: compiled from: StreamingMirrorPresenterImpl.kt */
     @Metadata(d1 = {"\u0000¯\u0001\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\u0007\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\b\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0007\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0010\t\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\b\u001b\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\b\u000e*\u0001D\b\u0000\u0018\u00002\u00020\u0001B\u0083\u0001\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\u0006\u0010\u0006\u001a\u00020\u0007\u0012\u0006\u0010\b\u001a\u00020\t\u0012\u0006\u0010\n\u001a\u00020\u000b\u0012\u0006\u0010\f\u001a\u00020\r\u0012\b\b\u0002\u0010\u000e\u001a\u00020\u000f\u0012\b\b\u0002\u0010\u0010\u001a\u00020\u000b\u0012\u001c\b\u0002\u0010\u0011\u001a\u0016\u0012\u0004\u0012\u00020\u000f\u0012\u0004\u0012\u00020\u000f\u0012\u0004\u0012\u00020\u0013\u0018\u00010\u0012\u0012\u0018\b\u0002\u0010\u0014\u001a\u0012\u0012\u0006\u0012\u0004\u0018\u00010\u0007\u0012\u0004\u0012\u00020\u0013\u0018\u00010\u0015¢\u0006\u0004\b\u0016\u0010\u0017J\u0006\u0010G\u001a\u00020\u0013J\u001e\u0010H\u001a\u00020\u00132\u0006\u0010I\u001a\u00020\u00072\u0006\u0010J\u001a\u00020\t2\u0006\u0010K\u001a\u00020\u000bJ\u0006\u0010L\u001a\u00020\u0013J\u0010\u0010M\u001a\u00020\u00132\b\u0010N\u001a\u0004\u0018\u000102J\u0010\u0010O\u001a\u00020\u000b2\b\u0010P\u001a\u0004\u0018\u000102J\u0016\u0010Q\u001a\u00020\u00132\u0006\u0010J\u001a\u00020\t2\u0006\u0010K\u001a\u00020\u000bJ&\u0010R\u001a\u00020\u00132\u0006\u0010J\u001a\u00020\t2\u0006\u0010K\u001a\u00020\u000b2\u0006\u0010S\u001a\u00020\u000f2\u0006\u0010T\u001a\u00020\u000bJ\u0006\u0010U\u001a\u00020#J\b\u0010V\u001a\u00020\u0013H\u0002J\b\u0010W\u001a\u00020\u0013H\u0002J\b\u0010Y\u001a\u00020\u0013H\u0002J\u0010\u0010Z\u001a\u00020\u00132\u0006\u0010[\u001a\u000200H\u0002J\u0010\u0010\\\u001a\u00020\u00132\u0006\u0010[\u001a\u000200H\u0002J%\u0010]\u001a\u00020#2\u0006\u0010^\u001a\u00020_2\u0006\u0010`\u001a\u00020\u000f2\u0006\u0010a\u001a\u00020\u000fH\u0000¢\u0006\u0002\bbJ \u0010c\u001a\n\u0012\u0004\u0012\u00020\u000f\u0018\u00010d2\u0006\u0010^\u001a\u00020_2\u0006\u0010e\u001a\u00020\u0007H\u0002J\u0018\u0010f\u001a\u00020\u00132\u0006\u0010`\u001a\u00020\u000f2\u0006\u0010a\u001a\u00020\u000fH\u0002J\u0012\u0010g\u001a\u00020\u00132\b\u0010h\u001a\u0004\u0018\u00010\u0007H\u0002J(\u0010i\u001a\u00020\u00132\u0006\u0010j\u001a\u00020\u00072\u0006\u0010k\u001a\u00020\u001f2\u0006\u0010`\u001a\u00020\u000f2\u0006\u0010a\u001a\u00020\u000fH\u0003J8\u0010l\u001a\u00020\u00132\u0006\u0010m\u001a\u0002062\u0006\u0010k\u001a\u00020\u001f2\u000e\u0010n\u001a\n\u0012\u0004\u0012\u00020\u000f\u0018\u00010d2\u0006\u0010o\u001a\u00020\u000f2\u0006\u0010j\u001a\u00020\u0007H\u0002J\b\u0010p\u001a\u00020\u0013H\u0002J\u0012\u0010q\u001a\u00020\u00132\n\b\u0002\u0010N\u001a\u0004\u0018\u000102R\u000e\u0010\u0002\u001a\u00020\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\f\u001a\u00020\rX\u0082\u0004¢\u0006\u0002\n\u0000R\"\u0010\u0011\u001a\u0016\u0012\u0004\u0012\u00020\u000f\u0012\u0004\u0012\u00020\u000f\u0012\u0004\u0012\u00020\u0013\u0018\u00010\u0012X\u0082\u0004¢\u0006\u0002\n\u0000R\u001e\u0010\u0014\u001a\u0012\u0012\u0006\u0012\u0004\u0018\u00010\u0007\u0012\u0004\u0012\u00020\u0013\u0018\u00010\u0015X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0018\u001a\u00020\u0019X\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\u001a\u001a\u00020\u00198BX\u0082\u0004¢\u0006\u0006\u001a\u0004\b\u001b\u0010\u001cR\u000e\u0010\u001d\u001a\u00020\u0007X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u001e\u001a\u0004\u0018\u00010\u001fX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010 \u001a\u00020\u000fX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010!\u001a\u00020\u000fX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\"\u001a\u00020#X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010$\u001a\u00020\tX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010%\u001a\u00020\u000bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010&\u001a\u00020\u000fX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010'\u001a\u00020\u000bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010(\u001a\u00020\u000bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010)\u001a\u00020\u000bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010*\u001a\u00020+X\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010,\u001a\u00020\u000f8BX\u0082\u0004¢\u0006\u0006\u001a\u0004\b-\u0010.R\u000e\u0010/\u001a\u000200X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u00101\u001a\u0004\u0018\u000102X\u0082\u000e¢\u0006\u0002\n\u0000R\u0012\u00103\u001a\u0004\u0018\u00010\u000fX\u0082\u000e¢\u0006\u0004\n\u0002\u00104R\u0010\u00105\u001a\u0004\u0018\u000106X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u00107\u001a\u0004\u0018\u000108X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u00109\u001a\u0004\u0018\u00010:X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010;\u001a\u00020\u000bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010<\u001a\u000200X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010=\u001a\u00020>X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010?\u001a\u000200X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010@\u001a\u000200X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010A\u001a\u0004\u0018\u00010BX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010C\u001a\u00020DX\u0082\u0004¢\u0006\u0004\n\u0002\u0010ER\u000e\u0010F\u001a\u000202X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010X\u001a\u0004\u0018\u000102X\u0082\u000e¢\u0006\u0002\n\u0000¨\u0006r"}, d2 = {"Lcom/shilapi/xcertplay/StreamingMirrorPresenterImpl$MirrorCameraController;", "", "appContext", "Landroid/content/Context;", "textureView", "Landroid/view/TextureView;", "initialCameraId", "", "initialCropScale", "", "initialHorizontalFlip", "", "config", "Lcom/shilapi/xcertplay/media/StreamingMirrorPluginManager$MirrorRuntimeConfig;", "initialRotationDegrees", "", "initialFillMode", "onPreviewSizeChanged", "Lkotlin/Function2;", "", "onCameraStatusChanged", "Lkotlin/Function1;", "<init>", "(Landroid/content/Context;Landroid/view/TextureView;Ljava/lang/String;FZLcom/shilapi/xcertplay/media/StreamingMirrorPluginManager$MirrorRuntimeConfig;IZLkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function1;)V", "uiHandler", "Landroid/os/Handler;", "camHandler", "getCamHandler", "()Landroid/os/Handler;", "desiredCameraId", "activeSurfaceTexture", "Landroid/graphics/SurfaceTexture;", "activeViewW", "activeViewH", "previewSize", "Landroid/util/Size;", "cropScale", "horizontalFlip", "rotationDegrees", "fillMode", "closed", "suspendedForHandoff", "cameraSequence", "Ljava/util/concurrent/atomic/AtomicInteger;", "cameraGeneration", "getCameraGeneration", "()I", "lastFrameAtMs", "", "pendingFirstFrameCallback", "Ljava/lang/Runnable;", "streamingGeneration", "Ljava/lang/Integer;", "cameraDevice", "Landroid/hardware/camera2/CameraDevice;", "captureSession", "Landroid/hardware/camera2/CameraCaptureSession;", "previewSurface", "Landroid/view/Surface;", "opening", "openingStartedAtMs", "preemptReason", "Lcom/shilapi/xcertplay/MirrorPreemptReason;", "lastPreemptProbeAtMs", "reconnectDelayMs", "availabilityCallback", "Landroid/hardware/camera2/CameraManager$AvailabilityCallback;", "watchdogTick", "com/shilapi/xcertplay/StreamingMirrorPresenterImpl$MirrorCameraController$watchdogTick$1", "Lcom/shilapi/xcertplay/StreamingMirrorPresenterImpl$MirrorCameraController$watchdogTick$1;", "reopenRunnable", "attach", "switchCamera", "newCameraId", "newCropScale", "newHorizontalFlip", "ensureCameraHealthy", "pauseCameraForHandoff", "onReleased", "resumeCameraAfterHandoff", "onFirstFrameReady", "updateTransform", "updatePresentation", "newRotationDegrees", "newFillMode", "currentPreviewSize", "registerAvailabilityCallbackLocked", "unregisterAvailabilityCallbackLocked", "pendingRecovery", "cancelRecovery", "scheduleRecovery", "delayMs", "scheduleReopenOnCamThread", "choosePreviewSize", "cm", "Landroid/hardware/camera2/CameraManager;", "viewW", "viewH", "choosePreviewSize$ext_streaming_mirror", "chooseFpsRangeLocked", "Landroid/util/Range;", "targetCamId", "applyTransform", "notifyCameraStatus", "message", "openCameraLocked", "requestedCamId", "surfaceTexture", "startPreviewLocked", "camera", "fpsRange", "openGen", "closeCameraLocked", "release", "ext-streaming-mirror"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final class MirrorCameraController {
         private volatile SurfaceTexture activeSurfaceTexture;
@@ -1855,8 +1820,6 @@ public final class StreamingMirrorPresenterImpl {
         private final Handler uiHandler;
         private final StreamingMirrorPresenterImpl$MirrorCameraController$watchdogTick$1 watchdogTick;
 
-        /* JADX WARN: Multi-variable type inference failed */
-        /* JADX WARN: Type inference failed for: r2v10, types: [com.shilapi.xcertplay.StreamingMirrorPresenterImpl$MirrorCameraController$watchdogTick$1] */
         public MirrorCameraController(Context context, TextureView textureView, String str, float f, boolean z, StreamingMirrorPluginManager.MirrorRuntimeConfig mirrorRuntimeConfig, int i, boolean z2, Function2<? super Integer, ? super Integer, Unit> function2, Function1<? super String, Unit> function1) {
             Intrinsics.checkNotNullParameter(context, "appContext");
             Intrinsics.checkNotNullParameter(textureView, "textureView");
@@ -1928,17 +1891,14 @@ public final class StreamingMirrorPresenterImpl {
             mirrorCameraController.closeCameraLocked();
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public final Handler getCamHandler() {
             return StreamingMirrorPresenterImpl.INSTANCE.getSharedCameraHandler();
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public final int getCameraGeneration() {
             return this.cameraSequence.get();
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final void reopenRunnable$lambda$0(MirrorCameraController mirrorCameraController) {
             SurfaceTexture surfaceTexture;
             if (mirrorCameraController.closed || mirrorCameraController.suspendedForHandoff || (surfaceTexture = mirrorCameraController.activeSurfaceTexture) == null) {
@@ -1975,7 +1935,6 @@ public final class StreamingMirrorPresenterImpl {
             scheduleReopenOnCamThread(0L);
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final void attach$lambda$1(MirrorCameraController mirrorCameraController) {
             if (mirrorCameraController.closed) {
                 return;
@@ -2002,7 +1961,6 @@ public final class StreamingMirrorPresenterImpl {
             });
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final void switchCamera$lambda$2(MirrorCameraController mirrorCameraController) {
             if (mirrorCameraController.closed) {
                 return;
@@ -2033,7 +1991,6 @@ public final class StreamingMirrorPresenterImpl {
             });
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final void ensureCameraHealthy$lambda$3(MirrorCameraController mirrorCameraController) {
             if (mirrorCameraController.closed || mirrorCameraController.suspendedForHandoff || mirrorCameraController.activeSurfaceTexture == null) {
                 return;
@@ -2075,7 +2032,6 @@ public final class StreamingMirrorPresenterImpl {
             }
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final void pauseCameraForHandoff$lambda$5(MirrorCameraController mirrorCameraController, Runnable runnable) {
             mirrorCameraController.unregisterAvailabilityCallbackLocked();
             mirrorCameraController.closeCameraLocked();
@@ -2116,7 +2072,6 @@ public final class StreamingMirrorPresenterImpl {
             return false;
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final void resumeCameraAfterHandoff$lambda$6(MirrorCameraController mirrorCameraController) {
             if (mirrorCameraController.closed || mirrorCameraController.suspendedForHandoff) {
                 return;
@@ -2129,7 +2084,6 @@ public final class StreamingMirrorPresenterImpl {
             mirrorCameraController.scheduleReopenOnCamThread(0L);
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final void resumeCameraAfterHandoff$lambda$7(MirrorCameraController mirrorCameraController) {
             if (mirrorCameraController.closed || mirrorCameraController.suspendedForHandoff) {
                 return;
@@ -2157,7 +2111,6 @@ public final class StreamingMirrorPresenterImpl {
             });
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final void updatePresentation$lambda$8(MirrorCameraController mirrorCameraController) {
             if (mirrorCameraController.closed || mirrorCameraController.textureView.getWidth() <= 0 || mirrorCameraController.textureView.getHeight() <= 0) {
                 return;
@@ -2165,7 +2118,6 @@ public final class StreamingMirrorPresenterImpl {
             mirrorCameraController.applyTransform(mirrorCameraController.textureView.getWidth(), mirrorCameraController.textureView.getHeight());
         }
 
-        /* JADX INFO: renamed from: currentPreviewSize, reason: from getter */
         public final Size getPreviewSize() {
             return this.previewSize;
         }
@@ -2233,7 +2185,6 @@ public final class StreamingMirrorPresenterImpl {
             }
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public final void cancelRecovery() {
             Runnable runnable = this.pendingRecovery;
             if (runnable != null) {
@@ -2242,7 +2193,6 @@ public final class StreamingMirrorPresenterImpl {
             this.pendingRecovery = null;
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public final void scheduleRecovery(long delayMs) {
             if (this.closed || this.suspendedForHandoff || this.pendingRecovery != null || this.opening || this.cameraDevice != null) {
                 return;
@@ -2259,7 +2209,6 @@ public final class StreamingMirrorPresenterImpl {
             getCamHandler().postDelayed(runnable, delayMs);
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final void scheduleRecovery$lambda$12(MirrorCameraController mirrorCameraController, int i, String str) {
             SurfaceTexture surfaceTexture;
             mirrorCameraController.pendingRecovery = null;
@@ -2269,7 +2218,6 @@ public final class StreamingMirrorPresenterImpl {
             mirrorCameraController.openCameraLocked(str, surfaceTexture, RangesKt.coerceAtLeast(mirrorCameraController.activeViewW, 1), RangesKt.coerceAtLeast(mirrorCameraController.activeViewH, 1));
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public final void scheduleReopenOnCamThread(long delayMs) {
             if (this.closed || this.suspendedForHandoff) {
                 return;
@@ -2343,7 +2291,6 @@ public final class StreamingMirrorPresenterImpl {
             return (Range) (Result.isFailure-impl(obj) ? null : obj);
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public final void applyTransform(int viewW, int viewH) {
             if (viewW <= 0 || viewH <= 0) {
                 return;
@@ -2359,7 +2306,6 @@ public final class StreamingMirrorPresenterImpl {
             this.textureView.setTransform(matrix);
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public final void notifyCameraStatus(final String message) {
             final Function1<String, Unit> function1 = this.onCameraStatusChanged;
             if (function1 == null) {
@@ -2373,7 +2319,6 @@ public final class StreamingMirrorPresenterImpl {
             });
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final void notifyCameraStatus$lambda$18(MirrorCameraController mirrorCameraController, Function1 function1, String str) {
             if (mirrorCameraController.closed) {
                 return;
@@ -2563,7 +2508,6 @@ public final class StreamingMirrorPresenterImpl {
             }
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final void openCameraLocked$lambda$20$lambda$19(MirrorCameraController mirrorCameraController, Function2 function2, int i, int i2) {
             if (mirrorCameraController.closed) {
                 return;
@@ -2571,7 +2515,6 @@ public final class StreamingMirrorPresenterImpl {
             function2.invoke(Integer.valueOf(i), Integer.valueOf(i2));
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final void openCameraLocked$lambda$21(MirrorCameraController mirrorCameraController) {
             if (mirrorCameraController.closed || mirrorCameraController.textureView.getWidth() <= 0 || mirrorCameraController.textureView.getHeight() <= 0) {
                 return;
@@ -2579,7 +2522,6 @@ public final class StreamingMirrorPresenterImpl {
             mirrorCameraController.applyTransform(mirrorCameraController.textureView.getWidth(), mirrorCameraController.textureView.getHeight());
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public final void startPreviewLocked(final CameraDevice camera, final SurfaceTexture surfaceTexture, final Range<Integer> fpsRange, final int openGen, String requestedCamId) {
             final MirrorCameraController mirrorCameraController;
             final String str;
@@ -2698,7 +2640,6 @@ public final class StreamingMirrorPresenterImpl {
             }
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public final void closeCameraLocked() {
             Unit unit;
             Unit unit2;
@@ -2787,7 +2728,6 @@ public final class StreamingMirrorPresenterImpl {
             });
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final void release$lambda$30(MirrorCameraController mirrorCameraController, Runnable runnable) {
             mirrorCameraController.unregisterAvailabilityCallbackLocked();
             mirrorCameraController.closeCameraLocked();
@@ -2865,7 +2805,6 @@ public final class StreamingMirrorPresenterImpl {
             }
         }
         final Comparator comparator = new Comparator() { // from class: com.shilapi.xcertplay.StreamingMirrorPresenterImpl$selectBestPreviewSize$$inlined$compareBy$1
-            /* JADX WARN: Multi-variable type inference failed */
             @Override // java.util.Comparator
             public final int compare(T t, T t2) {
                 Size size6 = (Size) t;
@@ -2874,7 +2813,6 @@ public final class StreamingMirrorPresenterImpl {
             }
         };
         Size size6 = (Size) CollectionsKt.minWithOrNull(arrayList4, new Comparator() { // from class: com.shilapi.xcertplay.StreamingMirrorPresenterImpl$selectBestPreviewSize$$inlined$thenByDescending$1
-            /* JADX WARN: Multi-variable type inference failed */
             @Override // java.util.Comparator
             public final int compare(T t, T t2) {
                 int iCompare = comparator.compare(t, t2);
@@ -2889,8 +2827,6 @@ public final class StreamingMirrorPresenterImpl {
         return size6 == null ? new Size(preferredWidth, preferredHeight) : size6;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX INFO: compiled from: StreamingMirrorPresenterImpl.kt */
     @Metadata(d1 = {"\u0000V\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\u0007\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\b\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\f\b\u0002\u0018\u00002\u00020\u0001BW\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0003\u0012\u0006\u0010\u0005\u001a\u00020\u0006\u0012\u0006\u0010\u0007\u001a\u00020\b\u0012\u0006\u0010\t\u001a\u00020\n\u0012\u0006\u0010\u000b\u001a\u00020\f\u0012\u0006\u0010\r\u001a\u00020\u000e\u0012\u0006\u0010\u000f\u001a\u00020\f\u0012\u0006\u0010\u0010\u001a\u00020\f\u0012\u0006\u0010\u0011\u001a\u00020\u0012¢\u0006\u0004\b\u0013\u0010\u0014J\u0012\u0010\u0017\u001a\u00020\u00182\b\u0010\u0019\u001a\u0004\u0018\u00010\u001aH\u0014J\u0006\u0010\u001b\u001a\u00020\u0018J\u0010\u0010\u001c\u001a\u00020\f2\b\u0010\u001d\u001a\u0004\u0018\u00010\u001eJ\u0010\u0010\u001f\u001a\u00020\f2\b\u0010 \u001a\u0004\u0018\u00010\u001eJ\u0016\u0010!\u001a\u00020\u00182\u0006\u0010\"\u001a\u00020\n2\u0006\u0010#\u001a\u00020\fJ&\u0010$\u001a\u00020\u00182\u0006\u0010\"\u001a\u00020\n2\u0006\u0010#\u001a\u00020\f2\u0006\u0010%\u001a\u00020\u000e2\u0006\u0010&\u001a\u00020\fJ\u001e\u0010'\u001a\u00020\u00182\u0006\u0010(\u001a\u00020\b2\u0006\u0010\"\u001a\u00020\n2\u0006\u0010#\u001a\u00020\fJ\b\u0010)\u001a\u00020\u0018H\u0016R\u000e\u0010\u0004\u001a\u00020\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0007\u001a\u00020\bX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\t\u001a\u00020\nX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u000b\u001a\u00020\fX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\r\u001a\u00020\u000eX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u000f\u001a\u00020\fX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0010\u001a\u00020\fX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0011\u001a\u00020\u0012X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\u0015\u001a\u0004\u0018\u00010\u0016X\u0082\u000e¢\u0006\u0002\n\u0000¨\u0006*"}, d2 = {"Lcom/shilapi/xcertplay/StreamingMirrorPresenterImpl$MirrorPresentation;", "Landroid/app/Presentation;", "context", "Landroid/content/Context;", "appContext", "display", "Landroid/view/Display;", "cameraId", "", "initialCropScale", "", "initialHorizontalFlip", "", "initialRotationDegrees", "", "initialFillMode", "overlayWindow", "config", "Lcom/shilapi/xcertplay/media/StreamingMirrorPluginManager$MirrorRuntimeConfig;", "<init>", "(Landroid/content/Context;Landroid/content/Context;Landroid/view/Display;Ljava/lang/String;FZIZZLcom/shilapi/xcertplay/media/StreamingMirrorPluginManager$MirrorRuntimeConfig;)V", "controller", "Lcom/shilapi/xcertplay/StreamingMirrorPresenterImpl$MirrorCameraController;", "onCreate", "", "savedInstanceState", "Landroid/os/Bundle;", "ensureCameraHealthy", "pauseCameraForHandoff", "onReleased", "Ljava/lang/Runnable;", "resumeCameraAfterHandoff", "onFirstFrameReady", "updateTransform", "newCropScale", "newHorizontalFlip", "updatePresentation", "newRotationDegrees", "newFillMode", "switchCamera", "newCameraId", "dismiss", "ext-streaming-mirror"}, k = 1, mv = {2, 2, 0}, xi = 48)
     static final class MirrorPresentation extends Presentation {
         private final Context appContext;
@@ -2903,7 +2839,6 @@ public final class StreamingMirrorPresenterImpl {
         private final int initialRotationDegrees;
         private final boolean overlayWindow;
 
-        /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
         public MirrorPresentation(Context context, Context context2, Display display, String str, float f, boolean z, int i, boolean z2, boolean z3, StreamingMirrorPluginManager.MirrorRuntimeConfig mirrorRuntimeConfig) {
             super(context, display);
             Intrinsics.checkNotNullParameter(context, "context");

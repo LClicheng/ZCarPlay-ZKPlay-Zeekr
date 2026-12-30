@@ -1,10 +1,8 @@
 package com.shilapi.xcertplay;
 
-/* JADX INFO: compiled from: AppAppearance.kt */
 @kotlin.Metadata(d1 = {"\u0000,\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\b\n\u0002\b\u0006\n\u0002\u0018\u0002\n\u0002\b\u0002\u001a?\u0010\u0000\u001a\u00020\u00012\u0006\u0010\u0002\u001a\u00020\u00032\u0006\u0010\u0004\u001a\u00020\u00052\u0006\u0010\u0006\u001a\u00020\u00072\u0006\u0010\b\u001a\u00020\u00012\u0006\u0010\t\u001a\u00020\n2\b\u0010\u000b\u001a\u0004\u0018\u00010\u0001H\u0000¢\u0006\u0002\u0010\f\u001a\u0018\u0010\r\u001a\u00020\u00012\u0006\u0010\u000e\u001a\u00020\u00012\u0006\u0010\u000f\u001a\u00020\u0001H\u0000\u001a\u001d\u0010\u0010\u001a\u00020\u0001*\u00020\u00112\n\b\u0002\u0010\u000b\u001a\u0004\u0018\u00010\u0001H\u0000¢\u0006\u0002\u0010\u0012¨\u0006\u0013"}, d2 = {"resolveAppNight", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "appearance", "Lcom/shilapi/xcertplay/AppAppearance;", "carPlayMode", "Lcom/shilapi/xcertplay/CarPlayNightMode;", "schedule", "Lcom/shilapi/xcertplay/CarPlayNightSchedule;", "systemNight", "minuteOfDay", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "hostNight", "(Lcom/shilapi/xcertplay/AppAppearance;Lcom/shilapi/xcertplay/CarPlayNightMode;Lcom/shilapi/xcertplay/CarPlayNightSchedule;ZILjava/lang/Boolean;)Z", "shouldDeferAppearanceRender", "windowKeyLearning", "serviceKeyLearning", "resolveAppNightNow", "Landroid/content/Context;", "(Landroid/content/Context;Ljava/lang/Boolean;)Z", "common"}, k = 2, mv = {2, 2, 0}, xi = 48)
 public final class AppAppearanceKt {
 
-    /* JADX INFO: compiled from: AppAppearance.kt */
     @kotlin.Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
     public static final /* synthetic */ class WhenMappings {
         public static final /* synthetic */ int[] $EnumSwitchMapping$0;
@@ -54,7 +52,6 @@ public final class AppAppearanceKt {
         return z || z2;
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     public static final boolean fpLocateClientDark(com.shilapi.xcertplay.AppAppearance appAppearance, com.shilapi.xcertplay.CarPlayNightMode carPlayNightMode, com.shilapi.xcertplay.CarPlayNightSchedule carPlayNightSchedule, boolean z, int i, java.lang.Boolean bool) throws kotlin.NoWhenBranchMatchedException {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(appAppearance, "appearance");
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(carPlayNightMode, "carPlayMode");

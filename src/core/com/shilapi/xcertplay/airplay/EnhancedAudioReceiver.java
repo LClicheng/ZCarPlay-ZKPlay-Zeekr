@@ -1,11 +1,9 @@
 package com.shilapi.xcertplay.airplay;
 
-/* JADX INFO: compiled from: EnhancedAudioReceiver.kt */
 @kotlin.Metadata(d1 = {"\u0000t\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0012\n\u0000\n\u0002\u0010 \n\u0002\u0010\b\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\u0010\u000e\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010$\n\u0002\u0010\u0007\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\u0010\t\n\u0002\u0018\u0002\n\u0002\b\f\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0010\u0000\n\u0002\b\u0007\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0005\b\u0000\u0018\u0000 92\u00020\u0001:\u0003789Bm\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\f\u0010\u0004\u001a\b\u0012\u0004\u0012\u00020\u00060\u0005\u0012\u0006\u0010\u0007\u001a\u00020\u0006\u0012\u0006\u0010\b\u001a\u00020\u0006\u0012\u0012\u0010\t\u001a\u000e\u0012\u0004\u0012\u00020\u000b\u0012\u0004\u0012\u00020\f0\n\u0012\n\b\u0002\u0010\r\u001a\u0004\u0018\u00010\u000e\u0012\b\b\u0002\u0010\u000f\u001a\u00020\u0006\u0012\u0014\b\u0002\u0010\u0010\u001a\u000e\u0012\u0004\u0012\u00020\u0006\u0012\u0004\u0012\u00020\u00120\u0011¢\u0006\u0004\b\u0013\u0010\u0014J\u001c\u0010&\u001a\u00020\f2\u0014\u0010'\u001a\u0010\u0012\u0004\u0012\u00020\u000b\u0012\u0006\u0012\u0004\u0018\u00010(0\u0011J\u0018\u0010)\u001a\u00020\f2\u0006\u0010*\u001a\u00020\u00172\u0006\u0010+\u001a\u00020\u0003H\u0002J\u001e\u0010,\u001a\u0004\u0018\u00010\u00032\b\u0010-\u001a\u0004\u0018\u00010\u00032\b\u0010.\u001a\u0004\u0018\u00010\u0003H\u0002J\u000e\u0010/\u001a\u0002002\u0006\u00101\u001a\u000202J\b\u00103\u001a\u00020\fH\u0016J\u0010\u00104\u001a\u0002052\u0006\u00106\u001a\u00020\u0003H\u0002R\u0014\u0010\u0004\u001a\b\u0012\u0004\u0012\u00020\u00060\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\u0006X\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010\t\u001a\u000e\u0012\u0004\u0012\u00020\u000b\u0012\u0004\u0012\u00020\f0\nX\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\r\u001a\u0004\u0018\u00010\u000eX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u000f\u001a\u00020\u0006X\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010\u0010\u001a\u000e\u0012\u0004\u0012\u00020\u0006\u0012\u0004\u0012\u00020\u00120\u0011X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0002\u001a\u00020\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R*\u0010\u0015\u001a\u001e\u0012\u0004\u0012\u00020\u0017\u0012\u0004\u0012\u00020\u00030\u0016j\u000e\u0012\u0004\u0012\u00020\u0017\u0012\u0004\u0012\u00020\u0003`\u0018X\u0082\u0004¢\u0006\u0002\n\u0000R\u0012\u0010\u0019\u001a\u0004\u0018\u00010\u0017X\u0082\u000e¢\u0006\u0004\n\u0002\u0010\u001aR\u000e\u0010\u001b\u001a\u00020\u0006X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u001c\u001a\u00020\u0006X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u001d\u001a\u00020\u0006X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u001e\u001a\u0004\u0018\u00010\u0003X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u001f\u001a\u00020\u0006X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010 \u001a\u00020\u0017X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010!\u001a\u00020\u0006X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\"\u001a\u00020\u0017X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010#\u001a\u00020\u0006X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010$\u001a\u00020%X\u0082\u000e¢\u0006\u0002\n\u0000¨\u0006:"}, d2 = {"Lcom/shilapi/xcertplay/airplay/EnhancedAudioReceiver;", "Ljava/io/Closeable;", "key", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "offered", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "initialIndex", "setupSamples", "log", "Lkotlin/Function1;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "probe", "Lcom/shilapi/xcertplay/airplay/MediaFormatProbeStream;", "apacSessionChannels", "soundCheckTargets", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "([BLjava/util/List;IILkotlin/jvm/functions/Function1;Lcom/shilapi/xcertplay/airplay/MediaFormatProbeStream;ILjava/util/Map;)V", "cookies", "Ljava/util/LinkedHashMap;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Lkotlin/collections/LinkedHashMap;", "currentCookieId", "Ljava/lang/Long;", "cookieMisses", "evictions", "selectedIndex", "currentCookie", "failures", "opened", "emptyPackets", "lastReport", "lastFormat", "closed", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "remember", "body", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "cacheCookie", "id", "cookie", "selectCookie", "idBytes", "inline", "read", "Lcom/shilapi/xcertplay/airplay/EnhancedAudioReceiver$Packet;", "input", "Ljava/io/DataInputStream;", "close", "parse", "Lcom/shilapi/xcertplay/airplay/EnhancedAudioReceiver$Metadata;", "data", "Packet", "Metadata", "Companion", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class EnhancedAudioReceiver implements java.io.Closeable {
     private static final int COOKIE_LIMIT = 16;
 
-    /* JADX INFO: renamed from: Companion, reason: from kotlin metadata */
     public static final com.shilapi.xcertplay.airplay.EnhancedAudioReceiver.Companion INSTANCE = new com.shilapi.xcertplay.airplay.EnhancedAudioReceiver.Companion(null);
     private static final int EMPTY_PACKET_LOG_LIMIT = 12;
     private final int apacSessionChannels;
@@ -28,7 +26,6 @@ public final class EnhancedAudioReceiver implements java.io.Closeable {
     private final int setupSamples;
     private final java.util.Map<java.lang.Integer, java.lang.Float> soundCheckTargets;
 
-    /* JADX WARN: Multi-variable type inference failed */
     public EnhancedAudioReceiver(byte[] bArr, java.util.List<java.lang.Integer> list, int i, int i2, kotlin.jvm.functions.Function1<? super java.lang.String, kotlin.Unit> function1, com.shilapi.xcertplay.airplay.MediaFormatProbeStream mediaFormatProbeStream, int i3, java.util.Map<java.lang.Integer, java.lang.Float> map) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(bArr, "key");
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(list, "offered");
@@ -52,7 +49,6 @@ public final class EnhancedAudioReceiver implements java.io.Closeable {
         this(bArr, list, i, i2, function1, (i4 & 32) != 0 ? null : mediaFormatProbeStream, (i4 & 64) != 0 ? 0 : i3, (i4 & 128) != 0 ? kotlin.collections.MapsKt.emptyMap() : map);
     }
 
-    /* JADX INFO: compiled from: EnhancedAudioReceiver.kt */
     @kotlin.Metadata(d1 = {"\u00002\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\t\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0012\n\u0002\b\u0013\n\u0002\u0010\u000b\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0000\b\u0086\b\u0018\u00002\u00020\u0001B/\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\u0006\u0010\u0006\u001a\u00020\u0007\u0012\u0006\u0010\b\u001a\u00020\t\u0012\u0006\u0010\n\u001a\u00020\u0005¢\u0006\u0004\b\u000b\u0010\fJ\t\u0010\u0016\u001a\u00020\u0003HÆ\u0003J\t\u0010\u0017\u001a\u00020\u0005HÆ\u0003J\t\u0010\u0018\u001a\u00020\u0007HÆ\u0003J\t\u0010\u0019\u001a\u00020\tHÆ\u0003J\t\u0010\u001a\u001a\u00020\u0005HÆ\u0003J;\u0010\u001b\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u00052\b\b\u0002\u0010\u0006\u001a\u00020\u00072\b\b\u0002\u0010\b\u001a\u00020\t2\b\b\u0002\u0010\n\u001a\u00020\u0005HÆ\u0001J\u0013\u0010\u001c\u001a\u00020\u001d2\b\u0010\u001e\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010\u001f\u001a\u00020\u0005HÖ\u0001J\t\u0010 \u001a\u00020!HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\r\u0010\u000eR\u0011\u0010\u0004\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\u000f\u0010\u0010R\u0011\u0010\u0006\u001a\u00020\u0007¢\u0006\b\n\u0000\u001a\u0004\b\u0011\u0010\u0012R\u0011\u0010\b\u001a\u00020\t¢\u0006\b\n\u0000\u001a\u0004\b\u0013\u0010\u0014R\u0011\u0010\n\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\u0015\u0010\u0010¨\u0006\""}, d2 = {"Lcom/shilapi/xcertplay/airplay/EnhancedAudioReceiver$Packet;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "timestamp", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "sequence", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "format", "Lcom/shilapi/xcertplay/airplay/AudioFormat;", "rtp", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "samples", "<init>", "(JILcom/shilapi/xcertplay/airplay/AudioFormat;[BI)V", "getTimestamp", "()J", "getSequence", "()I", "getFormat", "()Lcom/shilapi/xcertplay/airplay/AudioFormat;", "getRtp", "()[B", "getSamples", "component1", "component2", "component3", "component4", "component5", "copy", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", "hashCode", "toString", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final /* data */ class Packet {
         private final com.shilapi.xcertplay.airplay.AudioFormat format;
@@ -84,27 +80,22 @@ public final class EnhancedAudioReceiver implements java.io.Closeable {
             return packet.copy(j2, i4, audioFormat2, bArr2, i2);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final long getTimestamp() {
             return this.timestamp;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final int getSequence() {
             return this.sequence;
         }
 
-        /* JADX INFO: renamed from: component3, reason: from getter */
         public final com.shilapi.xcertplay.airplay.AudioFormat getFormat() {
             return this.format;
         }
 
-        /* JADX INFO: renamed from: component4, reason: from getter */
         public final byte[] getRtp() {
             return this.rtp;
         }
 
-        /* JADX INFO: renamed from: component5, reason: from getter */
         public final int getSamples() {
             return this.samples;
         }
@@ -250,20 +241,6 @@ public final class EnhancedAudioReceiver implements java.io.Closeable {
         return this.currentCookie;
     }
 
-    /* JADX WARN: Code duplicated, block: B:177:0x054e  */
-    /* JADX WARN: Code duplicated, block: B:178:0x0557  */
-    /* JADX WARN: Code duplicated, block: B:180:0x055a  */
-    /* JADX WARN: Code duplicated, block: B:181:0x0562 A[DONT_INVERT] */
-    /* JADX WARN: Code duplicated, block: B:182:0x0564  */
-    /* JADX WARN: Code duplicated, block: B:183:0x0569 A[DONT_INVERT] */
-    /* JADX WARN: Code duplicated, block: B:184:0x056b  */
-    /* JADX WARN: Code duplicated, block: B:185:0x056d  */
-    /* JADX WARN: Code duplicated, block: B:187:0x0571  */
-    /* JADX WARN: Code duplicated, block: B:188:0x0574 A[DONT_INVERT] */
-    /* JADX WARN: Code duplicated, block: B:189:0x0576  */
-    /* JADX WARN: Code duplicated, block: B:190:0x057f  */
-    /* JADX WARN: Code duplicated, block: B:91:0x0282  */
-    /* JADX WARN: Multi-variable type inference failed */
     public final com.shilapi.xcertplay.airplay.EnhancedAudioReceiver.Packet read(java.io.DataInputStream input) throws java.io.IOException {
         int i;
         int i2;
@@ -639,14 +616,12 @@ public final class EnhancedAudioReceiver implements java.io.Closeable {
         this.cookies.clear();
     }
 
-    /* JADX INFO: compiled from: EnhancedAudioReceiver.kt */
     @kotlin.Metadata(d1 = {"\u00002\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010$\n\u0002\u0010\b\n\u0002\u0010\u0012\n\u0000\n\u0002\u0010 \n\u0002\u0010\t\n\u0002\b\u000e\n\u0002\u0010\u000b\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0000\b\u0082\b\u0018\u00002\u00020\u0001B1\u0012\u0012\u0010\u0002\u001a\u000e\u0012\u0004\u0012\u00020\u0004\u0012\u0004\u0012\u00020\u00050\u0003\u0012\f\u0010\u0006\u001a\b\u0012\u0004\u0012\u00020\b0\u0007\u0012\u0006\u0010\t\u001a\u00020\u0005¢\u0006\u0004\b\n\u0010\u000bJ\u0015\u0010\u0012\u001a\u000e\u0012\u0004\u0012\u00020\u0004\u0012\u0004\u0012\u00020\u00050\u0003HÆ\u0003J\u000f\u0010\u0013\u001a\b\u0012\u0004\u0012\u00020\b0\u0007HÆ\u0003J\t\u0010\u0014\u001a\u00020\u0005HÆ\u0003J9\u0010\u0015\u001a\u00020\u00002\u0014\b\u0002\u0010\u0002\u001a\u000e\u0012\u0004\u0012\u00020\u0004\u0012\u0004\u0012\u00020\u00050\u00032\u000e\b\u0002\u0010\u0006\u001a\b\u0012\u0004\u0012\u00020\b0\u00072\b\b\u0002\u0010\t\u001a\u00020\u0005HÆ\u0001J\u0013\u0010\u0016\u001a\u00020\u00172\b\u0010\u0018\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010\u0019\u001a\u00020\u0004HÖ\u0001J\t\u0010\u001a\u001a\u00020\u001bHÖ\u0001R\u001d\u0010\u0002\u001a\u000e\u0012\u0004\u0012\u00020\u0004\u0012\u0004\u0012\u00020\u00050\u0003¢\u0006\b\n\u0000\u001a\u0004\b\f\u0010\rR\u0017\u0010\u0006\u001a\b\u0012\u0004\u0012\u00020\b0\u0007¢\u0006\b\n\u0000\u001a\u0004\b\u000e\u0010\u000fR\u0011\u0010\t\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\u0010\u0010\u0011¨\u0006\u001c"}, d2 = {"Lcom/shilapi/xcertplay/airplay/EnhancedAudioReceiver$Metadata;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "fields", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "tagIds", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "audio", "<init>", "(Ljava/util/Map;Ljava/util/List;[B)V", "getFields", "()Ljava/util/Map;", "getTagIds", "()Ljava/util/List;", "getAudio", "()[B", "component1", "component2", "component3", "copy", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", "hashCode", "toString", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static final /* data */ class Metadata {
         private final byte[] audio;
         private final java.util.Map<java.lang.Integer, byte[]> fields;
         private final java.util.List<java.lang.Long> tagIds;
 
-        /* JADX WARN: Multi-variable type inference failed */
         public static /* synthetic */ com.shilapi.xcertplay.airplay.EnhancedAudioReceiver.Metadata copy$default(com.shilapi.xcertplay.airplay.EnhancedAudioReceiver.Metadata metadata, java.util.Map map, java.util.List list, byte[] bArr, int i, java.lang.Object obj) {
             if ((i & 1) != 0) {
                 map = metadata.fields;
@@ -668,7 +643,6 @@ public final class EnhancedAudioReceiver implements java.io.Closeable {
             return this.tagIds;
         }
 
-        /* JADX INFO: renamed from: component3, reason: from getter */
         public final byte[] getAudio() {
             return this.audio;
         }
@@ -760,7 +734,6 @@ public final class EnhancedAudioReceiver implements java.io.Closeable {
         throw new java.io.IOException("Enhanced audio metadata integer overflow");
     }
 
-    /* JADX INFO: compiled from: EnhancedAudioReceiver.kt */
     @kotlin.Metadata(d1 = {"\u0000.\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\b\n\u0002\b\u0002\n\u0002\u0010\t\n\u0000\n\u0002\u0010\u0012\n\u0002\b\u0007\n\u0002\u0010$\n\u0002\u0010\u000e\n\u0002\b\u0002\b\u0086\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0010\u0010\u0007\u001a\u00020\b2\u0006\u0010\t\u001a\u00020\nH\u0002J\u0010\u0010\u000b\u001a\u00020\u00052\u0006\u0010\t\u001a\u00020\nH\u0002J\u0016\u0010\f\u001a\u00020\b2\u0006\u0010\r\u001a\u00020\b2\u0006\u0010\u000e\u001a\u00020\u0005J\u0010\u0010\u000f\u001a\u00020\u00052\b\u0010\t\u001a\u0004\u0018\u00010\nJ#\u0010\u0010\u001a\u0004\u0018\u00010\b2\u0014\u0010\u0011\u001a\u0010\u0012\u0004\u0012\u00020\u0013\u0012\u0006\u0012\u0004\u0018\u00010\u00010\u0012¢\u0006\u0002\u0010\u0014R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000¨\u0006\u0015"}, d2 = {"Lcom/shilapi/xcertplay/airplay/EnhancedAudioReceiver$Companion;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "COOKIE_LIMIT", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "EMPTY_PACKET_LOG_LIMIT", "unsigned", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "bytes", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "checkedInt", "mediaTimeToRtp", "value", "scale", "trimFramesAt48k", "controlTime", "body", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "(Ljava/util/Map;)Ljava/lang/Long;", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final class Companion {
         public /* synthetic */ Companion(kotlin.jvm.internal.DefaultConstructorMarker defaultConstructorMarker) {
@@ -770,7 +743,6 @@ public final class EnhancedAudioReceiver implements java.io.Closeable {
         private Companion() {
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public final long fpOpUnsigned(byte[] bArr) throws java.io.IOException {
             int length = bArr.length;
             if (1 > length || length >= 9) {
@@ -783,7 +755,6 @@ public final class EnhancedAudioReceiver implements java.io.Closeable {
             return j;
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public final int fpOpCheckedInt(byte[] bArr) throws java.io.IOException {
             long jFpOpUnsigned = fpOpUnsigned(bArr);
             if (0 > jFpOpUnsigned || jFpOpUnsigned >= 2147483648L) {

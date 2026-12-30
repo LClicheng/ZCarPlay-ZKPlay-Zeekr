@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay;
 
-/* JADX INFO: compiled from: CarPlayVideoActivity.kt */
 @kotlin.Metadata(d1 = {"\u0000y\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\u000e\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\b\u0003\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0006\n\u0002\u0010\t\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0010\b\n\u0002\b\u0004\n\u0002\u0010\u0003\n\u0002\b\u0006*\u0001\u001a\b\u0007\u0018\u0000 72\u00020\u0001:\u00017B\u0007¢\u0006\u0004\b\u0002\u0010\u0003J\u0012\u0010\u001c\u001a\u00020\u001d2\b\u0010\u001e\u001a\u0004\u0018\u00010\u001fH\u0014J\b\u0010 \u001a\u00020\tH\u0002J\b\u0010!\u001a\u00020\u001dH\u0002J\b\u0010\"\u001a\u00020\u001dH\u0002J\b\u0010#\u001a\u00020\u001dH\u0002J\u0010\u0010$\u001a\u00020\u00142\u0006\u0010%\u001a\u00020&H\u0002J\u0006\u0010'\u001a\u00020(J\u0006\u0010)\u001a\u00020\u001dJ\u0006\u0010*\u001a\u00020\u001dJ\u000e\u0010+\u001a\u00020\u001d2\u0006\u0010,\u001a\u00020-J\u0006\u0010.\u001a\u00020\u001dJ\b\u0010/\u001a\u00020\u001dH\u0002J\u0010\u00100\u001a\u00020\u00142\u0006\u00101\u001a\u000202H\u0002J\b\u00103\u001a\u00020\u0014H\u0002J\b\u00104\u001a\u00020\u001dH\u0014J\u0010\u00105\u001a\u00020-2\u0006\u00106\u001a\u00020-H\u0002R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0007X\u0082.¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\tX\u0082.¢\u0006\u0002\n\u0000R\u000e\u0010\n\u001a\u00020\u000bX\u0082.¢\u0006\u0002\n\u0000R\u000e\u0010\f\u001a\u00020\rX\u0082.¢\u0006\u0002\n\u0000R\u000e\u0010\u000e\u001a\u00020\rX\u0082.¢\u0006\u0002\n\u0000R\u000e\u0010\u000f\u001a\u00020\u0010X\u0082.¢\u0006\u0002\n\u0000R\u000e\u0010\u0011\u001a\u00020\u0012X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u0013\u001a\u0004\u0018\u00010\u0014X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0015\u001a\u00020\u0012X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0016\u001a\u00020\u0012X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0017\u001a\u00020\u0018X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\u0019\u001a\u00020\u001aX\u0082\u0004¢\u0006\u0004\n\u0002\u0010\u001b¨\u00068"}, d2 = {"Lcom/shilapi/xcertplay/CarPlayVideoActivity;", "Landroid/app/Activity;", "<init>", "()V", "main", "Landroid/os/Handler;", "player", "Landroidx/media3/exoplayer/ExoPlayer;", "controls", "Landroid/view/View;", "playPause", "Landroid/widget/ImageView;", "position", "Landroid/widget/TextView;", "length", "timeBar", "Landroid/widget/SeekBar;", "scrubbing", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "loadedUrl", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "prepared", "encryptionLogged", "hideControls", "Ljava/lang/Runnable;", "tick", "com/shilapi/xcertplay/CarPlayVideoActivity$tick$1", "Lcom/shilapi/xcertplay/CarPlayVideoActivity$tick$1;", "onCreate", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "savedInstanceState", "Landroid/os/Bundle;", "controlBar", "showControls", "updatePlayPause", "updateTime", "time", "millis", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "state", "Lcom/shilapi/xcertplay/airplay/VideoInCar$PlayerState;", "load", "applyRate", "skip", "deltaMillis", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "applySeek", "logEncryption", "causes", com.shilapi.xcertplay.MapEmbedService.KEY_ERROR, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "playbackNetworkSummary", "onDestroy", "dp", "value", "Companion", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class CarPlayVideoActivity extends android.app.Activity {
 
@@ -38,7 +37,6 @@ public final class CarPlayVideoActivity extends android.app.Activity {
         }
     };
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void hideControls$lambda$0(com.shilapi.xcertplay.CarPlayVideoActivity carPlayVideoActivity) {
         android.view.View view = carPlayVideoActivity.controls;
         if (view == null) {
@@ -311,25 +309,21 @@ public final class CarPlayVideoActivity extends android.app.Activity {
         return imageView;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void controlBar$round$lambda$10$lambda$9(kotlin.jvm.functions.Function0 function0, com.shilapi.xcertplay.CarPlayVideoActivity carPlayVideoActivity, android.view.View view) {
         function0.invoke();
         carPlayVideoActivity.fpPresentControls();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit controlBar$lambda$11() {
         com.shilapi.xcertplay.CarPlayVideo.INSTANCE.fpAssignPlaying(!com.shilapi.xcertplay.CarPlayVideo.INSTANCE.getPlaying());
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit controlBar$lambda$15$lambda$12(com.shilapi.xcertplay.CarPlayVideoActivity carPlayVideoActivity) {
         carPlayVideoActivity.skip(-10000);
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit controlBar$lambda$15$lambda$14(com.shilapi.xcertplay.CarPlayVideoActivity carPlayVideoActivity) {
         carPlayVideoActivity.skip(com.shilapi.xcertplay.CarPlayVideo.SKIP_MILLIS);
         return kotlin.Unit.INSTANCE;
@@ -343,12 +337,10 @@ public final class CarPlayVideoActivity extends android.app.Activity {
         return textView;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void controlBar$lambda$23$lambda$22(com.shilapi.xcertplay.CarPlayVideoActivity carPlayVideoActivity, android.view.View view) {
         carPlayVideoActivity.hideControls.run();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void fpPresentControls() {
         fpPatchStreamHold();
         fpPatchClk();
@@ -385,7 +377,6 @@ public final class CarPlayVideoActivity extends android.app.Activity {
         imageView2.setContentDescription(getString(playing ? com.shilapi.xcertplay.host.R.string.video_pause : com.shilapi.xcertplay.host.R.string.video_play));
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void fpPatchClk() {
         java.lang.String strTime;
         java.lang.String strTime2;
@@ -481,7 +472,6 @@ public final class CarPlayVideoActivity extends android.app.Activity {
         textView3.setText(time(exoPlayer2.getCurrentPosition()));
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final java.lang.String time(long millis) {
         long jCoerceAtLeast = kotlin.ranges.RangesKt.coerceAtLeast(millis / ((long) 1000), 0L);
         if (jCoerceAtLeast >= 3600) {
@@ -632,7 +622,6 @@ public final class CarPlayVideoActivity extends android.app.Activity {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void fpTraceEncryption() {
         java.lang.String str;
         java.lang.String scheme;
@@ -697,13 +686,11 @@ public final class CarPlayVideoActivity extends android.app.Activity {
         com.shilapi.xcertplay.DiagnosticLog.i("DiPlay-Video", "HLS encryption aes128KeyScheme=" + scheme + " sampleAesSchemeType=" + str2 + " drmUuids=" + arrayList + " sessionKeys=" + arrayList4 + " segments=" + hlsMediaPlaylist.segments.size());
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final java.lang.Throwable causes$lambda$33(java.lang.Throwable th) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(th, com.shilapi.xcertplay.AppLocale.ITALIAN);
         return th.getCause();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final java.lang.String fpOpCauses(java.lang.Throwable th) {
         return kotlin.sequences.SequencesKt.joinToString$default(kotlin.sequences.SequencesKt.take(kotlin.sequences.SequencesKt.generateSequence(th, new kotlin.jvm.functions.Function1() { // from class: com.shilapi.xcertplay.CarPlayVideoActivity$$ExternalSyntheticLambda3
             public final java.lang.Object invoke(java.lang.Object obj) {
@@ -716,7 +703,6 @@ public final class CarPlayVideoActivity extends android.app.Activity {
         }, 30, (java.lang.Object) null);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final java.lang.CharSequence causes$lambda$34(java.lang.Throwable th) {
         java.lang.String strReplace;
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(th, com.shilapi.xcertplay.AppLocale.ITALIAN);
@@ -792,7 +778,6 @@ public final class CarPlayVideoActivity extends android.app.Activity {
         return kotlin.math.MathKt.roundToInt(value * getResources().getDisplayMetrics().density);
     }
 
-    /* JADX INFO: compiled from: CarPlayVideoActivity.kt */
     @kotlin.Metadata(d1 = {"\u0000\u001a\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\t\n\u0002\b\u0002\b\u0082\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003R\u000e\u0010\u0004\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0007X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\u0007X\u0086T¢\u0006\u0002\n\u0000¨\u0006\t"}, d2 = {"Lcom/shilapi/xcertplay/CarPlayVideoActivity$Companion;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "TAG", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "CONTROLS_MILLIS", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "TICK_MILLIS", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static final class Companion {
         public /* synthetic */ Companion(kotlin.jvm.internal.DefaultConstructorMarker defaultConstructorMarker) {

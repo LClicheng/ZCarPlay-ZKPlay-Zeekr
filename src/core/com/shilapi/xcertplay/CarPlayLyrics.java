@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay;
 
-/* JADX INFO: compiled from: CarPlayLyrics.kt */
 @kotlin.Metadata(d1 = {"\u0000\u0088\u0001\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u000e\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\t\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0012\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010 \n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0002\b\u0004\n\u0002\u0010\"\n\u0002\b\u000b\n\u0002\u0018\u0002\n\u0002\b\u0016\b\u0000\u0018\u0000 [2\u00060\u0001j\u0002`\u0002:\u0003YZ[BÔ\u0002\u0012\u0006\u0010\u0003\u001a\u00020\u0004\u0012O\u0010\u0005\u001aK\u0012\u0013\u0012\u00110\u0007¢\u0006\f\b\b\u0012\b\b\t\u0012\u0004\b\b(\n\u0012\u0013\u0012\u00110\u0007¢\u0006\f\b\b\u0012\b\b\t\u0012\u0004\b\b(\u000b\u0012\u0015\u0012\u0013\u0018\u00010\f¢\u0006\f\b\b\u0012\b\b\t\u0012\u0004\b\b(\r\u0012\u0006\u0012\u0004\u0018\u00010\u00070\u0006\u0012\b\b\u0002\u0010\u000e\u001a\u00020\u000f\u0012\u000e\b\u0002\u0010\u0010\u001a\b\u0012\u0004\u0012\u00020\f0\u0011\u0012\u0014\b\u0002\u0010\u0012\u001a\u000e\u0012\u0004\u0012\u00020\u0007\u0012\u0004\u0012\u00020\u00140\u0013\u0012\b\b\u0002\u0010\u0015\u001a\u00020\u0016\u0012\b\b\u0002\u0010\u0017\u001a\u00020\u0018\u0012O\b\u0002\u0010\u0019\u001aI\u0012\u0015\u0012\u0013\u0018\u00010\u0007¢\u0006\f\b\b\u0012\b\b\t\u0012\u0004\b\b(\u001a\u0012\u0013\u0012\u00110\u0007¢\u0006\f\b\b\u0012\b\b\t\u0012\u0004\b\b(\n\u0012\u0013\u0012\u00110\u0007¢\u0006\f\b\b\u0012\b\b\t\u0012\u0004\b\b(\u000b\u0012\u0004\u0012\u00020\u00140\u0006\u0012\u000e\b\u0002\u0010\u001b\u001a\b\u0012\u0004\u0012\u00020\u00070\u0011\u0012M\u0010\u001c\u001aI\u0012\u0015\u0012\u0013\u0018\u00010\u0007¢\u0006\f\b\b\u0012\b\b\t\u0012\u0004\b\b(\u001a\u0012\u0013\u0012\u00110\u0007¢\u0006\f\b\b\u0012\b\b\t\u0012\u0004\b\b(\u001d\u0012\u0013\u0012\u00110\u0007¢\u0006\f\b\b\u0012\b\b\t\u0012\u0004\b\b(\u001e\u0012\u0004\u0012\u00020\u00140\u0006¢\u0006\u0004\b\u001f\u0010 J\u000e\u0010;\u001a\u0002052\u0006\u0010<\u001a\u00020\u0007J)\u0010=\u001a\u00020\u00142\b\u0010\u001a\u001a\u0004\u0018\u00010\u00072\u0006\u0010\u001d\u001a\u00020\u00072\n\b\u0002\u0010>\u001a\u0004\u0018\u00010\f¢\u0006\u0002\u0010?J;\u0010@\u001a\u00020\u00142\u0006\u0010\n\u001a\u00020\u00072\u0006\u0010\u000b\u001a\u00020\u00072\b\u0010\r\u001a\u0004\u0018\u00010\f2\n\b\u0002\u0010\u001a\u001a\u0004\u0018\u00010\u00072\b\b\u0002\u0010A\u001a\u00020\u0007¢\u0006\u0002\u0010BJ\b\u0010C\u001a\u00020\u0014H\u0016J\u0016\u0010D\u001a\b\u0012\u0004\u0012\u00020\u00070/2\u0006\u0010\n\u001a\u00020\u0007H\u0002J2\u0010E\u001a\u0014\u0012\u0010\u0012\u000e\u0012\u0004\u0012\u00020\u0007\u0012\u0004\u0012\u00020\u00070F0/2\u0006\u0010\n\u001a\u00020\u00072\u0006\u0010\u000b\u001a\u00020\u00072\u0006\u0010A\u001a\u00020\u0007H\u0002J\u001f\u0010G\u001a\u00020\u00142\u0006\u0010H\u001a\u00020+2\b\u0010\r\u001a\u0004\u0018\u00010\fH\u0002¢\u0006\u0002\u0010IJG\u0010J\u001a\u00020\u00142\u0006\u0010K\u001a\u00020-2\u0006\u0010L\u001a\u00020\u00072\u0006\u0010\n\u001a\u00020\u00072\u0006\u0010\u000b\u001a\u00020\u00072\u0006\u0010A\u001a\u00020\u00072\b\u0010\r\u001a\u0004\u0018\u00010\f2\u0006\u0010M\u001a\u00020-H\u0002¢\u0006\u0002\u0010NJ!\u0010O\u001a\u00020\u00142\b\u0010P\u001a\u0004\u0018\u00010\u00072\b\u0010\r\u001a\u0004\u0018\u00010\fH\u0002¢\u0006\u0002\u0010QJ\b\u0010R\u001a\u00020\u0014H\u0002J\u001e\u0010S\u001a\u00020\u00142\f\u0010T\u001a\b\u0012\u0004\u0012\u0002000/2\u0006\u0010<\u001a\u00020\u0007H\u0002J\n\u0010U\u001a\u0004\u0018\u00010\u0007H\u0002J\u0016\u0010V\u001a\u00020\u00142\f\u0010W\u001a\b\u0012\u0004\u0012\u00020\u00140\u0011H\u0002J\u0016\u0010X\u001a\u00020\u00142\f\u0010W\u001a\b\u0012\u0004\u0012\u00020\u00140\u0011H\u0002R\u000e\u0010\u0003\u001a\u00020\u0004X\u0082\u0004¢\u0006\u0002\n\u0000RW\u0010\u0005\u001aK\u0012\u0013\u0012\u00110\u0007¢\u0006\f\b\b\u0012\b\b\t\u0012\u0004\b\b(\n\u0012\u0013\u0012\u00110\u0007¢\u0006\f\b\b\u0012\b\b\t\u0012\u0004\b\b(\u000b\u0012\u0015\u0012\u0013\u0018\u00010\f¢\u0006\f\b\b\u0012\b\b\t\u0012\u0004\b\b(\r\u0012\u0006\u0012\u0004\u0018\u00010\u00070\u0006X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u000e\u001a\u00020\u000fX\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\u0010\u001a\b\u0012\u0004\u0012\u00020\f0\u0011X\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010\u0012\u001a\u000e\u0012\u0004\u0012\u00020\u0007\u0012\u0004\u0012\u00020\u00140\u0013X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0015\u001a\u00020\u0016X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0017\u001a\u00020\u0018X\u0082\u0004¢\u0006\u0002\n\u0000RU\u0010\u0019\u001aI\u0012\u0015\u0012\u0013\u0018\u00010\u0007¢\u0006\f\b\b\u0012\b\b\t\u0012\u0004\b\b(\u001a\u0012\u0013\u0012\u00110\u0007¢\u0006\f\b\b\u0012\b\b\t\u0012\u0004\b\b(\n\u0012\u0013\u0012\u00110\u0007¢\u0006\f\b\b\u0012\b\b\t\u0012\u0004\b\b(\u000b\u0012\u0004\u0012\u00020\u00140\u0006X\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\u001b\u001a\b\u0012\u0004\u0012\u00020\u00070\u0011X\u0082\u0004¢\u0006\u0002\n\u0000RU\u0010\u001c\u001aI\u0012\u0015\u0012\u0013\u0018\u00010\u0007¢\u0006\f\b\b\u0012\b\b\t\u0012\u0004\b\b(\u001a\u0012\u0013\u0012\u00110\u0007¢\u0006\f\b\b\u0012\b\b\t\u0012\u0004\b\b(\u001d\u0012\u0013\u0012\u00110\u0007¢\u0006\f\b\b\u0012\b\b\t\u0012\u0004\b\b(\u001e\u0012\u0004\u0012\u00020\u00140\u0006X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010!\u001a\u0004\u0018\u00010\u0007X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\"\u001a\u0004\u0018\u00010\u0007X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010#\u001a\u00020\u0007X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010$\u001a\u00020\u0007X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010%\u001a\u0004\u0018\u00010\u0007X\u0082\u000e¢\u0006\u0002\n\u0000R\u0012\u0010&\u001a\u0004\u0018\u00010\fX\u0082\u000e¢\u0006\u0004\n\u0002\u0010'R\u0010\u0010(\u001a\u0004\u0018\u00010\u0007X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010)\u001a\u00020\fX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010*\u001a\u0004\u0018\u00010+X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010,\u001a\u00020-X\u0082\u000e¢\u0006\u0002\n\u0000R\u0014\u0010.\u001a\b\u0012\u0004\u0012\u0002000/X\u0082\u000e¢\u0006\u0002\n\u0000R\u001e\u00101\u001a\u0012\u0012\u0004\u0012\u00020002j\b\u0012\u0004\u0012\u000200`3X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u00104\u001a\u000205X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u001e\u001a\u00020\u0007X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00106\u001a\u00020\u0007X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00107\u001a\u00020\fX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00108\u001a\u000205X\u0082\u000e¢\u0006\u0002\n\u0000R\u0014\u00109\u001a\b\u0012\u0004\u0012\u00020\u00070:X\u0082\u000e¢\u0006\u0002\n\u0000¨\u0006\\"}, d2 = {"Lcom/shilapi/xcertplay/CarPlayLyrics;", "Ljava/lang/AutoCloseable;", "Lkotlin/AutoCloseable;", "cache", "Lcom/shilapi/xcertplay/LyricCache;", "fetch", "Lkotlin/Function3;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Lkotlin/ParameterName;", "name", "title", "artist", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "durationMillis", "executor", "Ljava/util/concurrent/ScheduledExecutorService;", "elapsedRealtime", "Lkotlin/Function0;", "log", "Lkotlin/Function1;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "lookupExecutor", "Ljava/util/concurrent/ExecutorService;", "positionClock", "Lcom/shilapi/xcertplay/PlaybackPositionClock;", "onCanonicalTrack", "mediaId", "lastMatchedArtist", "publish", "line", "lrc", "<init>", "(Lcom/shilapi/xcertplay/LyricCache;Lkotlin/jvm/functions/Function3;Ljava/util/concurrent/ScheduledExecutorService;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function1;Ljava/util/concurrent/ExecutorService;Lcom/shilapi/xcertplay/PlaybackPositionClock;Lkotlin/jvm/functions/Function3;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function3;)V", "songKey", "songTitle", "songArtist", "songAlbum", "songMediaId", "songDurationMillis", "Ljava/lang/Long;", "initialWireTitle", "trackStartedAt", "pendingSecondary", "Lcom/shilapi/xcertplay/CarPlayLyrics$SecondaryCandidate;", "generation", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "lines", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Lcom/shilapi/xcertplay/LyricLine;", "liveLines", "Ljava/util/ArrayList;", "Lkotlin/collections/ArrayList;", "lookupCompleted", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "shownLine", "lastRequestAt", "closed", "lyricTitles", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "isLyricText", "text", "onLiveLyric", "positionMillis", "(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Long;)V", "onTrack", "album", "(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Long;Ljava/lang/String;Ljava/lang/String;)V", "close", "observedCandidateLines", "secondaryQueries", "Lkotlin/Pair;", "promoteSecondaryCandidate", "candidate", "(Lcom/shilapi/xcertplay/CarPlayLyrics$SecondaryCandidate;Ljava/lang/Long;)V", "load", "current", "key", "attempt", "(ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Long;I)V", "applyLyrics", "found", "(Ljava/lang/String;Ljava/lang/Long;)V", "publishLiveLyrics", "show", "next", "currentLine", "post", "action", "guarded", "SecondaryCandidate", "LookupOutcome", "Companion", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class CarPlayLyrics implements java.lang.AutoCloseable {
     public static final long LIVE_FALLBACK_DELAY_MILLIS = 900;
@@ -39,11 +38,9 @@ public final class CarPlayLyrics implements java.lang.AutoCloseable {
     private java.lang.String songTitle;
     private long trackStartedAt;
 
-    /* JADX INFO: renamed from: Companion, reason: from kotlin metadata */
     public static final com.shilapi.xcertplay.CarPlayLyrics.Companion INSTANCE = new com.shilapi.xcertplay.CarPlayLyrics.Companion(null);
     private static final java.util.List<java.lang.String> SECONDARY_CREDIT_SEPARATORS = kotlin.collections.CollectionsKt.listOf(new java.lang.String[]{" · ", " - ", " — ", " – ", "-"});
 
-    /* JADX WARN: Multi-variable type inference failed */
     public CarPlayLyrics(com.shilapi.xcertplay.LyricCache lyricCache, kotlin.jvm.functions.Function3<? super java.lang.String, ? super java.lang.String, ? super java.lang.Long, java.lang.String> function3, java.util.concurrent.ScheduledExecutorService scheduledExecutorService, kotlin.jvm.functions.Function0<java.lang.Long> function0, kotlin.jvm.functions.Function1<? super java.lang.String, kotlin.Unit> function1, java.util.concurrent.ExecutorService executorService, com.shilapi.xcertplay.PlaybackPositionClock playbackPositionClock, kotlin.jvm.functions.Function3<? super java.lang.String, ? super java.lang.String, ? super java.lang.String, kotlin.Unit> function4, kotlin.jvm.functions.Function0<java.lang.String> function2, kotlin.jvm.functions.Function3<? super java.lang.String, ? super java.lang.String, ? super java.lang.String, kotlin.Unit> function5) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(lyricCache, "cache");
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(function3, "fetch");
@@ -76,8 +73,6 @@ public final class CarPlayLyrics implements java.lang.AutoCloseable {
         this.lyricTitles = kotlin.collections.SetsKt.emptySet();
     }
 
-    /* JADX INFO: renamed from: com.shilapi.xcertplay.CarPlayLyrics$1, reason: invalid class name */
-    /* JADX INFO: compiled from: CarPlayLyrics.kt */
     @kotlin.Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
     static final /* synthetic */ class AnonymousClass1 extends kotlin.jvm.internal.FunctionReferenceImpl implements kotlin.jvm.functions.Function0<java.lang.Long> {
         public static final com.shilapi.xcertplay.CarPlayLyrics.AnonymousClass1 INSTANCE = new com.shilapi.xcertplay.CarPlayLyrics.AnonymousClass1();
@@ -86,13 +81,11 @@ public final class CarPlayLyrics implements java.lang.AutoCloseable {
             super(0, android.os.SystemClock.class, "elapsedRealtime", "elapsedRealtime()J", 0);
         }
 
-        /* JADX INFO: renamed from: invoke, reason: merged with bridge method [inline-methods] */
         public final java.lang.Long m146invoke() {
             return java.lang.Long.valueOf(android.os.SystemClock.elapsedRealtime());
         }
     }
 
-    /* JADX WARN: Illegal instructions before constructor call */
     public /* synthetic */ CarPlayLyrics(com.shilapi.xcertplay.LyricCache lyricCache, kotlin.jvm.functions.Function3 function3, java.util.concurrent.ScheduledExecutorService scheduledExecutorService, kotlin.jvm.functions.Function0 function0, kotlin.jvm.functions.Function1 function1, java.util.concurrent.ExecutorService executorService, com.shilapi.xcertplay.PlaybackPositionClock playbackPositionClock, kotlin.jvm.functions.Function3 function4, kotlin.jvm.functions.Function0 function2, kotlin.jvm.functions.Function3 function5, int i, kotlin.jvm.internal.DefaultConstructorMarker defaultConstructorMarker) {
         java.util.concurrent.ScheduledExecutorService scheduledExecutorServiceFpOpNewExecutor = (i & 4) != 0 ? INSTANCE.fpOpNewExecutor() : scheduledExecutorService;
         kotlin.jvm.functions.Function0 function6 = (i & 8) != 0 ? com.shilapi.xcertplay.CarPlayLyrics.AnonymousClass1.INSTANCE : function0;
@@ -111,20 +104,17 @@ public final class CarPlayLyrics implements java.lang.AutoCloseable {
         } : function2, function5);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit _init_$lambda$0(java.lang.String str) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, com.shilapi.xcertplay.AppLocale.ITALIAN);
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit _init_$lambda$1(java.lang.String str, java.lang.String str2, java.lang.String str3) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str2, "<unused var>");
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str3, "<unused var>");
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: compiled from: CarPlayLyrics.kt */
     @kotlin.Metadata(d1 = {"\u0000.\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\u000e\n\u0002\b\u0003\n\u0002\u0010 \n\u0002\u0018\u0002\n\u0002\b\u000e\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0010\b\n\u0002\b\u0002\b\u0082\b\u0018\u00002\u00020\u0001B-\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0003\u0012\u0006\u0010\u0005\u001a\u00020\u0003\u0012\f\u0010\u0006\u001a\b\u0012\u0004\u0012\u00020\b0\u0007¢\u0006\u0004\b\t\u0010\nJ\t\u0010\u0011\u001a\u00020\u0003HÆ\u0003J\t\u0010\u0012\u001a\u00020\u0003HÆ\u0003J\t\u0010\u0013\u001a\u00020\u0003HÆ\u0003J\u000f\u0010\u0014\u001a\b\u0012\u0004\u0012\u00020\b0\u0007HÆ\u0003J7\u0010\u0015\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u00032\b\b\u0002\u0010\u0005\u001a\u00020\u00032\u000e\b\u0002\u0010\u0006\u001a\b\u0012\u0004\u0012\u00020\b0\u0007HÆ\u0001J\u0013\u0010\u0016\u001a\u00020\u00172\b\u0010\u0018\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010\u0019\u001a\u00020\u001aHÖ\u0001J\t\u0010\u001b\u001a\u00020\u0003HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u000b\u0010\fR\u0011\u0010\u0004\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\r\u0010\fR\u0011\u0010\u0005\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u000e\u0010\fR\u0017\u0010\u0006\u001a\b\u0012\u0004\u0012\u00020\b0\u0007¢\u0006\b\n\u0000\u001a\u0004\b\u000f\u0010\u0010¨\u0006\u001c"}, d2 = {"Lcom/shilapi/xcertplay/CarPlayLyrics$SecondaryCandidate;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "canonicalTitle", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "canonicalArtist", "lrc", "parsed", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Lcom/shilapi/xcertplay/LyricLine;", "<init>", "(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/util/List;)V", "getCanonicalTitle", "()Ljava/lang/String;", "getCanonicalArtist", "getLrc", "getParsed", "()Ljava/util/List;", "component1", "component2", "component3", "component4", "copy", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", "hashCode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "toString", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static final /* data */ class SecondaryCandidate {
         private final java.lang.String canonicalArtist;
@@ -132,7 +122,6 @@ public final class CarPlayLyrics implements java.lang.AutoCloseable {
         private final java.lang.String lrc;
         private final java.util.List<com.shilapi.xcertplay.LyricLine> parsed;
 
-        /* JADX WARN: Multi-variable type inference failed */
         public static /* synthetic */ com.shilapi.xcertplay.CarPlayLyrics.SecondaryCandidate copy$default(com.shilapi.xcertplay.CarPlayLyrics.SecondaryCandidate secondaryCandidate, java.lang.String str, java.lang.String str2, java.lang.String str3, java.util.List list, int i, java.lang.Object obj) {
             if ((i & 1) != 0) {
                 str = secondaryCandidate.canonicalTitle;
@@ -149,17 +138,14 @@ public final class CarPlayLyrics implements java.lang.AutoCloseable {
             return secondaryCandidate.copy(str, str2, str3, list);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final java.lang.String getCanonicalTitle() {
             return this.canonicalTitle;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final java.lang.String getCanonicalArtist() {
             return this.canonicalArtist;
         }
 
-        /* JADX INFO: renamed from: component3, reason: from getter */
         public final java.lang.String getLrc() {
             return this.lrc;
         }
@@ -223,7 +209,6 @@ public final class CarPlayLyrics implements java.lang.AutoCloseable {
         }
     }
 
-    /* JADX INFO: compiled from: CarPlayLyrics.kt */
     @kotlin.Metadata(d1 = {"\u0000(\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0018\u0002\n\u0002\b\n\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0010\b\n\u0002\b\u0002\b\u0082\b\u0018\u00002\u00020\u0001B\u001b\u0012\b\u0010\u0002\u001a\u0004\u0018\u00010\u0003\u0012\b\u0010\u0004\u001a\u0004\u0018\u00010\u0005¢\u0006\u0004\b\u0006\u0010\u0007J\u000b\u0010\f\u001a\u0004\u0018\u00010\u0003HÆ\u0003J\u000b\u0010\r\u001a\u0004\u0018\u00010\u0005HÆ\u0003J!\u0010\u000e\u001a\u00020\u00002\n\b\u0002\u0010\u0002\u001a\u0004\u0018\u00010\u00032\n\b\u0002\u0010\u0004\u001a\u0004\u0018\u00010\u0005HÆ\u0001J\u0013\u0010\u000f\u001a\u00020\u00102\b\u0010\u0011\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010\u0012\u001a\u00020\u0013HÖ\u0001J\t\u0010\u0014\u001a\u00020\u0003HÖ\u0001R\u0013\u0010\u0002\u001a\u0004\u0018\u00010\u0003¢\u0006\b\n\u0000\u001a\u0004\b\b\u0010\tR\u0013\u0010\u0004\u001a\u0004\u0018\u00010\u0005¢\u0006\b\n\u0000\u001a\u0004\b\n\u0010\u000b¨\u0006\u0015"}, d2 = {"Lcom/shilapi/xcertplay/CarPlayLyrics$LookupOutcome;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "primary", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "secondary", "Lcom/shilapi/xcertplay/CarPlayLyrics$SecondaryCandidate;", "<init>", "(Ljava/lang/String;Lcom/shilapi/xcertplay/CarPlayLyrics$SecondaryCandidate;)V", "getPrimary", "()Ljava/lang/String;", "getSecondary", "()Lcom/shilapi/xcertplay/CarPlayLyrics$SecondaryCandidate;", "component1", "component2", "copy", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", "hashCode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "toString", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static final /* data */ class LookupOutcome {
         private final java.lang.String primary;
@@ -239,12 +224,10 @@ public final class CarPlayLyrics implements java.lang.AutoCloseable {
             return lookupOutcome.copy(str, secondaryCandidate);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final java.lang.String getPrimary() {
             return this.primary;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final com.shilapi.xcertplay.CarPlayLyrics.SecondaryCandidate getSecondary() {
             return this.secondary;
         }
@@ -310,7 +293,6 @@ public final class CarPlayLyrics implements java.lang.AutoCloseable {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit onLiveLyric$lambda$9(java.lang.String str, java.lang.String str2, final com.shilapi.xcertplay.CarPlayLyrics carPlayLyrics, java.lang.Long l) throws java.security.NoSuchAlgorithmException {
         long jLongValue;
         java.lang.String string = kotlin.text.StringsKt.trim(str).toString();
@@ -389,13 +371,11 @@ public final class CarPlayLyrics implements java.lang.AutoCloseable {
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean onLiveLyric$lambda$9$lambda$4(long j, com.shilapi.xcertplay.LyricLine lyricLine) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(lyricLine, com.shilapi.xcertplay.AppLocale.ITALIAN);
         return lyricLine.getTimeMillis() >= j;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void onLiveLyric$lambda$9$lambda$8(final com.shilapi.xcertplay.CarPlayLyrics carPlayLyrics, final int i) {
         carPlayLyrics.fpOpGuarded(new kotlin.jvm.functions.Function0() { // from class: com.shilapi.xcertplay.CarPlayLyrics$$ExternalSyntheticLambda12
             public final java.lang.Object invoke() {
@@ -404,7 +384,6 @@ public final class CarPlayLyrics implements java.lang.AutoCloseable {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit onLiveLyric$lambda$9$lambda$8$lambda$7(int i, com.shilapi.xcertplay.CarPlayLyrics carPlayLyrics) {
         if (i == carPlayLyrics.generation && carPlayLyrics.lines.isEmpty() && !carPlayLyrics.liveLines.isEmpty()) {
             carPlayLyrics.fpOpPublishLiveLyrics();
@@ -434,11 +413,6 @@ public final class CarPlayLyrics implements java.lang.AutoCloseable {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX WARN: Code duplicated, block: B:22:0x004f  */
-    /* JADX WARN: Code duplicated, block: B:32:0x0076 A[DONT_INVERT] */
-    /* JADX WARN: Code duplicated, block: B:33:0x0078  */
-    /* JADX WARN: Code duplicated, block: B:34:0x007b  */
     public static final kotlin.Unit onTrack$lambda$17(final java.lang.String str, final java.lang.String str2, java.lang.Long l, final com.shilapi.xcertplay.CarPlayLyrics carPlayLyrics, java.lang.String str3, java.lang.String str4) {
         boolean zAreEqual;
         java.lang.Long l2;
@@ -526,7 +500,6 @@ public final class CarPlayLyrics implements java.lang.AutoCloseable {
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void onTrack$lambda$17$lambda$14(final com.shilapi.xcertplay.CarPlayLyrics carPlayLyrics, final int i, final java.lang.String str, final java.lang.String str2, final java.lang.String str3) {
         carPlayLyrics.fpOpGuarded(new kotlin.jvm.functions.Function0() { // from class: com.shilapi.xcertplay.CarPlayLyrics$$ExternalSyntheticLambda9
             public final java.lang.Object invoke() {
@@ -535,8 +508,6 @@ public final class CarPlayLyrics implements java.lang.AutoCloseable {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     public static final kotlin.Unit onTrack$lambda$17$lambda$14$lambda$13(int i, com.shilapi.xcertplay.CarPlayLyrics carPlayLyrics, java.lang.String str, java.lang.String str2, java.lang.String str3) throws kotlin.NoWhenBranchMatchedException {
         if (i == carPlayLyrics.generation) {
             carPlayLyrics.load(i, str, str2, str3, carPlayLyrics.songAlbum, carPlayLyrics.songDurationMillis, 0);
@@ -544,7 +515,6 @@ public final class CarPlayLyrics implements java.lang.AutoCloseable {
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void onTrack$lambda$17$lambda$16(final com.shilapi.xcertplay.CarPlayLyrics carPlayLyrics, final int i) {
         carPlayLyrics.fpOpGuarded(new kotlin.jvm.functions.Function0() { // from class: com.shilapi.xcertplay.CarPlayLyrics$$ExternalSyntheticLambda3
             public final java.lang.Object invoke() {
@@ -553,7 +523,6 @@ public final class CarPlayLyrics implements java.lang.AutoCloseable {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit onTrack$lambda$17$lambda$16$lambda$15(int i, com.shilapi.xcertplay.CarPlayLyrics carPlayLyrics) {
         if (i == carPlayLyrics.generation && carPlayLyrics.lines.isEmpty() && !carPlayLyrics.liveLines.isEmpty()) {
             carPlayLyrics.fpOpPublishLiveLyrics();
@@ -658,7 +627,6 @@ public final class CarPlayLyrics implements java.lang.AutoCloseable {
         this.onCanonicalTrack.invoke(this.songMediaId, secondaryCandidate.fpFetchCanonicalHeading(), secondaryCandidate.fpFetchCanonicalArtist());
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     private final void load(final int current, final java.lang.String key, final java.lang.String title, final java.lang.String artist, final java.lang.String album, final java.lang.Long durationMillis, final int attempt) throws kotlin.NoWhenBranchMatchedException {
         java.lang.String strFpFetchLrc;
         final kotlin.jvm.functions.Function2 function2 = new kotlin.jvm.functions.Function2() { // from class: com.shilapi.xcertplay.CarPlayLyrics$$ExternalSyntheticLambda0
@@ -708,7 +676,6 @@ public final class CarPlayLyrics implements java.lang.AutoCloseable {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final java.util.concurrent.ScheduledFuture load$lambda$23(final com.shilapi.xcertplay.CarPlayLyrics carPlayLyrics, final int i, final java.lang.String str, final java.lang.String str2, final java.lang.String str3, final java.lang.String str4, final java.lang.Long l, long j, final int i2) {
         return carPlayLyrics.executor.schedule(new java.lang.Runnable() { // from class: com.shilapi.xcertplay.CarPlayLyrics$$ExternalSyntheticLambda17
             @Override // java.lang.Runnable
@@ -718,7 +685,6 @@ public final class CarPlayLyrics implements java.lang.AutoCloseable {
         }, j, java.util.concurrent.TimeUnit.MILLISECONDS);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void load$lambda$23$lambda$22(final com.shilapi.xcertplay.CarPlayLyrics carPlayLyrics, final int i, final java.lang.String str, final java.lang.String str2, final java.lang.String str3, final java.lang.String str4, final java.lang.Long l, final int i2) {
         carPlayLyrics.fpOpGuarded(new kotlin.jvm.functions.Function0() { // from class: com.shilapi.xcertplay.CarPlayLyrics$$ExternalSyntheticLambda8
             public final java.lang.Object invoke() {
@@ -727,8 +693,6 @@ public final class CarPlayLyrics implements java.lang.AutoCloseable {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     public static final kotlin.Unit load$lambda$23$lambda$22$lambda$21(int i, com.shilapi.xcertplay.CarPlayLyrics carPlayLyrics, java.lang.String str, java.lang.String str2, java.lang.String str3, java.lang.String str4, java.lang.Long l, int i2) throws kotlin.NoWhenBranchMatchedException {
         if (i == carPlayLyrics.generation) {
             carPlayLyrics.load(i, str, str2, str3, str4, l, i2);
@@ -736,7 +700,6 @@ public final class CarPlayLyrics implements java.lang.AutoCloseable {
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void load$lambda$34(final com.shilapi.xcertplay.CarPlayLyrics carPlayLyrics, final java.lang.String str, java.lang.String str2, final java.lang.Long l, java.util.List list, java.lang.String str3, final int i, final java.lang.String str4, final int i2, final kotlin.jvm.functions.Function2 function2) {
         java.lang.Object obj;
         java.lang.String str5;
@@ -807,7 +770,6 @@ public final class CarPlayLyrics implements java.lang.AutoCloseable {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit load$lambda$34$lambda$33(int i, com.shilapi.xcertplay.CarPlayLyrics carPlayLyrics, java.lang.Object obj, java.lang.Long l, java.lang.String str, java.lang.String str2, int i2, kotlin.jvm.functions.Function2 function2) throws java.security.NoSuchAlgorithmException {
         if (i != carPlayLyrics.generation) {
             return kotlin.Unit.INSTANCE;
@@ -962,7 +924,6 @@ public final class CarPlayLyrics implements java.lang.AutoCloseable {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void fpOpGuarded(kotlin.jvm.functions.Function0<kotlin.Unit> function0) {
         if (this.closed) {
             return;
@@ -974,7 +935,6 @@ public final class CarPlayLyrics implements java.lang.AutoCloseable {
         }
     }
 
-    /* JADX INFO: compiled from: CarPlayLyrics.kt */
     @kotlin.Metadata(d1 = {"\u0000V\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\t\n\u0002\b\u0004\n\u0002\u0010\b\n\u0002\b\u0003\n\u0002\u0010 \n\u0002\u0010\u000e\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\b\u0086\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\b\u0010\u0010\u001a\u00020\u0011H\u0002J\b\u0010\u0012\u001a\u00020\u0013H\u0002Jr\u0010\u0014\u001a\u00020\u00152\u0006\u0010\u0016\u001a\u00020\u00172\u0012\u0010\u0018\u001a\u000e\u0012\u0004\u0012\u00020\u000f\u0012\u0004\u0012\u00020\u001a0\u00192\b\b\u0002\u0010\u001b\u001a\u00020\u001c2\"\b\u0002\u0010\u001d\u001a\u001c\u0012\u0006\u0012\u0004\u0018\u00010\u000f\u0012\u0004\u0012\u00020\u000f\u0012\u0004\u0012\u00020\u000f\u0012\u0004\u0012\u00020\u001a0\u001e2 \u0010\u001f\u001a\u001c\u0012\u0006\u0012\u0004\u0018\u00010\u000f\u0012\u0004\u0012\u00020\u000f\u0012\u0004\u0012\u00020\u000f\u0012\u0004\u0012\u00020\u001a0\u001eR\u000e\u0010\u0004\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0007\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\t\u001a\u00020\nX\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u000b\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\f\u001a\u00020\nX\u0082T¢\u0006\u0002\n\u0000R\u0014\u0010\r\u001a\b\u0012\u0004\u0012\u00020\u000f0\u000eX\u0082\u0004¢\u0006\u0002\n\u0000¨\u0006 "}, d2 = {"Lcom/shilapi/xcertplay/CarPlayLyrics$Companion;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "SETTLE_MILLIS", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "LIVE_FALLBACK_DELAY_MILLIS", "RETRY_MILLIS", "NO_LYRICS_RETRY_MILLIS", "MAX_RETRIES", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "REQUEST_GAP_MILLIS", "MAX_LIVE_LINES", "SECONDARY_CREDIT_SEPARATORS", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "newLookupExecutor", "Ljava/util/concurrent/ExecutorService;", "newExecutor", "Ljava/util/concurrent/ScheduledExecutorService;", "create", "Lcom/shilapi/xcertplay/CarPlayLyrics;", "context", "Landroid/content/Context;", "log", "Lkotlin/Function1;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "positionClock", "Lcom/shilapi/xcertplay/PlaybackPositionClock;", "onCanonicalTrack", "Lkotlin/Function3;", "publish", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final class Companion {
         public /* synthetic */ Companion(kotlin.jvm.internal.DefaultConstructorMarker defaultConstructorMarker) {
@@ -984,7 +944,6 @@ public final class CarPlayLyrics implements java.lang.AutoCloseable {
         private Companion() {
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public final java.util.concurrent.ExecutorService fpOpNewLookupExecutor() {
             return new java.util.concurrent.ThreadPoolExecutor(1, 1, 0L, java.util.concurrent.TimeUnit.MILLISECONDS, new java.util.concurrent.ArrayBlockingQueue(1), new java.util.concurrent.ThreadFactory() { // from class: com.shilapi.xcertplay.CarPlayLyrics$Companion$$ExternalSyntheticLambda4
                 @Override // java.util.concurrent.ThreadFactory
@@ -994,14 +953,12 @@ public final class CarPlayLyrics implements java.lang.AutoCloseable {
             }, new java.util.concurrent.ThreadPoolExecutor.DiscardOldestPolicy());
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final java.lang.Thread newLookupExecutor$lambda$1(java.lang.Runnable runnable) {
             java.lang.Thread thread = new java.lang.Thread(runnable, "zcplay-lyric-lookup");
             thread.setDaemon(true);
             return thread;
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public final java.util.concurrent.ScheduledExecutorService fpOpNewExecutor() {
             java.util.concurrent.ScheduledExecutorService scheduledExecutorServiceNewSingleThreadScheduledExecutor = java.util.concurrent.Executors.newSingleThreadScheduledExecutor(new java.util.concurrent.ThreadFactory() { // from class: com.shilapi.xcertplay.CarPlayLyrics$Companion$$ExternalSyntheticLambda3
                 @Override // java.util.concurrent.ThreadFactory
@@ -1013,14 +970,12 @@ public final class CarPlayLyrics implements java.lang.AutoCloseable {
             return scheduledExecutorServiceNewSingleThreadScheduledExecutor;
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final java.lang.Thread newExecutor$lambda$3(java.lang.Runnable runnable) {
             java.lang.Thread thread = new java.lang.Thread(runnable, "diplay-lyrics");
             thread.setDaemon(true);
             return thread;
         }
 
-        /* JADX WARN: Multi-variable type inference failed */
         public static /* synthetic */ com.shilapi.xcertplay.CarPlayLyrics create$default(com.shilapi.xcertplay.CarPlayLyrics.Companion companion, android.content.Context context, kotlin.jvm.functions.Function1 function1, com.shilapi.xcertplay.PlaybackPositionClock playbackPositionClock, kotlin.jvm.functions.Function3 function3, kotlin.jvm.functions.Function3 function4, int i, java.lang.Object obj) {
             if ((i & 4) != 0) {
                 playbackPositionClock = new com.shilapi.xcertplay.PlaybackPositionClock(null, 1, null);
@@ -1036,7 +991,6 @@ public final class CarPlayLyrics implements java.lang.AutoCloseable {
             return companion.create(context, function1, playbackPositionClock2, function3, function4);
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final kotlin.Unit create$lambda$4(java.lang.String str, java.lang.String str2, java.lang.String str3) {
             kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str2, "<unused var>");
             kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str3, "<unused var>");
@@ -1066,7 +1020,6 @@ public final class CarPlayLyrics implements java.lang.AutoCloseable {
             }, null, null, log, null, positionClock, onCanonicalTrack, new com.shilapi.xcertplay.CarPlayLyrics$Companion$create$2(atomicReference), publish, 44, null);
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final java.net.HttpURLConnection create$lambda$5(android.net.ConnectivityManager connectivityManager, java.net.URL url) throws java.io.IOException {
             java.net.URLConnection uRLConnectionOpenConnection;
             kotlin.jvm.internal.Intrinsics.checkNotNullParameter(url, "url");
@@ -1078,7 +1031,6 @@ public final class CarPlayLyrics implements java.lang.AutoCloseable {
             return (java.net.HttpURLConnection) uRLConnectionOpenConnection;
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final java.lang.String create$lambda$6(java.util.concurrent.atomic.AtomicReference atomicReference, com.shilapi.xcertplay.DomesticLyricClient domesticLyricClient, com.shilapi.xcertplay.LrcLibClient lrcLibClient, java.lang.String str, java.lang.String str2, java.lang.Long l) throws java.lang.Throwable {
             boolean z;
             kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, "title");

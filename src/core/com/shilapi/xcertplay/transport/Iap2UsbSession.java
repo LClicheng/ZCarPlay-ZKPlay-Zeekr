@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.transport;
 
-/* JADX INFO: compiled from: IphoneUsbHost.kt */
 @kotlin.Metadata(d1 = {"\u0000z\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\u0010\u000e\n\u0002\u0010\u0002\n\u0002\b\u0003\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\u0012\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\t\n\u0002\b\u0007\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\u0003\n\u0002\b\u0003\u0018\u0000 02\u00020\u0001:\u00010B7\b\u0000\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\u0006\u0010\u0006\u001a\u00020\u0005\u0012\u0014\b\u0002\u0010\u0007\u001a\u000e\u0012\u0004\u0012\u00020\t\u0012\u0004\u0012\u00020\n0\b¢\u0006\u0004\b\u000b\u0010\fJ\u0016\u0010\u001b\u001a\u00020\n2\u0006\u0010\u001c\u001a\u00020\u001d2\u0006\u0010\u001e\u001a\u00020\u001fJ\u0010\u0010\"\u001a\u0004\u0018\u00010\u001d2\u0006\u0010\u001e\u001a\u00020#J\b\u0010$\u001a\u00020\nH\u0016J\b\u0010%\u001a\u00020\nH\u0002J\b\u0010&\u001a\u00020\nH\u0002J\u001a\u0010'\u001a\u0004\u0018\u00010\u001d2\u0006\u0010(\u001a\u00020\u00162\u0006\u0010)\u001a\u00020!H\u0002J\u001c\u0010*\u001a\u00020+2\u0006\u0010,\u001a\u00020\t2\n\b\u0002\u0010-\u001a\u0004\u0018\u00010.H\u0002J\u0010\u0010/\u001a\u00020\t2\u0006\u0010\u001e\u001a\u00020#H\u0002R\u000e\u0010\u0002\u001a\u00020\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010\u0007\u001a\u000e\u0012\u0004\u0012\u00020\t\u0012\u0004\u0012\u00020\n0\bX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\r\u001a\u00020\u000eX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u000f\u001a\u00020\u000eX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0010\u001a\u00020\u000eX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0011\u001a\u00020\u0012X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u0013\u001a\u0004\u0018\u00010\u0014X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u0015\u001a\u0004\u0018\u00010\u0016X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0017\u001a\u00020\u0018X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0019\u001a\u00020\u001aX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010 \u001a\u00020!X\u0082\u0004¢\u0006\u0002\n\u0000¨\u00061"}, d2 = {"Lcom/shilapi/xcertplay/transport/Iap2UsbSession;", "Ljava/io/Closeable;", "connection", "Landroid/hardware/usb/UsbDeviceConnection;", "outEndpoint", "Landroid/hardware/usb/UsbEndpoint;", "inEndpoint", "onDiagnostic", "Lkotlin/Function1;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Landroid/hardware/usb/UsbDeviceConnection;Landroid/hardware/usb/UsbEndpoint;Landroid/hardware/usb/UsbEndpoint;Lkotlin/jvm/functions/Function1;)V", "stateLock", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "readLock", "writeLock", "closed", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "failure", "Lcom/shilapi/xcertplay/transport/IphoneUsbException;", "pendingRead", "Landroid/hardware/usb/UsbRequest;", "readQueuePolicy", "Lcom/shilapi/xcertplay/transport/UsbReadQueuePolicy;", "requests", "Lcom/shilapi/xcertplay/transport/UsbRequestQueue;", "write", "data", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "timeoutMillis", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "directReadBuffer", "Ljava/nio/ByteBuffer;", "read", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "close", "checkOpen", "checkOpenLocked", "drainTimedOutRead", "request", "buffer", "failSession", "Lcom/shilapi/xcertplay/transport/IphoneUsbException$DeviceUnavailable;", "message", "cause", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "requestDiagnostics", "Companion", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class Iap2UsbSession implements java.io.Closeable {
 
@@ -24,7 +23,6 @@ public final class Iap2UsbSession implements java.io.Closeable {
     private final java.lang.Object stateLock;
     private final java.lang.Object writeLock;
 
-    /* JADX WARN: Multi-variable type inference failed */
     public Iap2UsbSession(android.hardware.usb.UsbDeviceConnection usbDeviceConnection, android.hardware.usb.UsbEndpoint usbEndpoint, android.hardware.usb.UsbEndpoint usbEndpoint2, kotlin.jvm.functions.Function1<? super java.lang.String, kotlin.Unit> function1) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(usbDeviceConnection, "connection");
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(usbEndpoint, "outEndpoint");
@@ -52,7 +50,6 @@ public final class Iap2UsbSession implements java.io.Closeable {
         } : function1);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit _init_$lambda$0(java.lang.String str) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, com.shilapi.xcertplay.AppLocale.ITALIAN);
         return kotlin.Unit.INSTANCE;
@@ -171,7 +168,6 @@ public final class Iap2UsbSession implements java.io.Closeable {
         return bArrFpDrainTimedOutScan;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean read$lambda$9$lambda$5$lambda$4(com.shilapi.xcertplay.transport.Iap2UsbSession iap2UsbSession, android.hardware.usb.UsbRequest usbRequest, java.nio.ByteBuffer byteBuffer) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(byteBuffer, com.shilapi.xcertplay.AppLocale.ITALIAN);
         return iap2UsbSession.requests.queue(usbRequest, byteBuffer);
@@ -200,7 +196,6 @@ public final class Iap2UsbSession implements java.io.Closeable {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void checkOpenLocked() throws com.shilapi.xcertplay.transport.IphoneUsbException {
         com.shilapi.xcertplay.transport.IphoneUsbException iphoneUsbException = this.failure;
         if (iphoneUsbException != null) {
@@ -257,7 +252,6 @@ public final class Iap2UsbSession implements java.io.Closeable {
         return "api=" + android.os.Build.VERSION.SDK_INT + " endpoint=" + com.shilapi.xcertplay.transport.IphoneUsbHostKt.fpDescribeBusEndpoint(this.inEndpoint) + " timeoutMs=" + j;
     }
 
-    /* JADX INFO: compiled from: IphoneUsbHost.kt */
     @kotlin.Metadata(d1 = {"\u0000\u0018\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\b\n\u0000\n\u0002\u0010\t\n\u0000\b\u0082\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003R\u000e\u0010\u0004\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0007X\u0086T¢\u0006\u0002\n\u0000¨\u0006\b"}, d2 = {"Lcom/shilapi/xcertplay/transport/Iap2UsbSession$Companion;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "USBMUX_READ_CHUNK_BYTES", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "CANCEL_DRAIN_TIMEOUT_MILLIS", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static final class Companion {
         public /* synthetic */ Companion(kotlin.jvm.internal.DefaultConstructorMarker defaultConstructorMarker) {

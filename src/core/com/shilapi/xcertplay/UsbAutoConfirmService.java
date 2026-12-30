@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay;
 
-/* JADX INFO: compiled from: UsbAutoConfirmService.kt */
 @kotlin.Metadata(d1 = {"\u0000J\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\t\n\u0000\n\u0002\u0010\b\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\u0018\u0000 \u00192\u00020\u0001:\u0001\u0019B\u0007¢\u0006\u0004\b\u0002\u0010\u0003J\u0012\u0010\r\u001a\u00020\u000e2\b\u0010\u000f\u001a\u0004\u0018\u00010\u0010H\u0016J\b\u0010\u0011\u001a\u00020\u000eH\u0016J.\u0010\u0012\u001a\u00020\u00132\u0006\u0010\u0014\u001a\u00020\u00152\b\b\u0002\u0010\u0016\u001a\u00020\u00072\u0012\u0010\u0017\u001a\u000e\u0012\u0004\u0012\u00020\u0015\u0012\u0004\u0012\u00020\u00130\u0018H\u0002R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082\u000e¢\u0006\u0002\n\u0000R\u0012\u0010\u0006\u001a\u0004\u0018\u00010\u0007X\u0082\u000e¢\u0006\u0004\n\u0002\u0010\bR\u001e\u0010\t\u001a\u0012\u0012\u0004\u0012\u00020\u00070\nj\b\u0012\u0004\u0012\u00020\u0007`\u000bX\u0082\u0004¢\u0006\u0002\n\u0000R\u0012\u0010\f\u001a\u0004\u0018\u00010\u0007X\u0082\u000e¢\u0006\u0004\n\u0002\u0010\b¨\u0006\u001a"}, d2 = {"Lcom/shilapi/xcertplay/UsbAutoConfirmService;", "Landroid/accessibilityservice/AccessibilityService;", "<init>", "()V", "lastClickTime", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "lastConfirmedWindowId", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Ljava/lang/Integer;", "usbWindowIds", "Ljava/util/LinkedHashSet;", "Lkotlin/collections/LinkedHashSet;", "ignoredWindowId", "onAccessibilityEvent", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "event", "Landroid/view/accessibility/AccessibilityEvent;", "onInterrupt", "visit", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "node", "Landroid/view/accessibility/AccessibilityNodeInfo;", "depth", "action", "Lkotlin/Function1;", "Companion", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class UsbAutoConfirmService extends android.accessibilityservice.AccessibilityService {
     private static final java.lang.String ALERT_ACTIVITY_CLASS = "android.app.Dialog";
@@ -10,7 +9,6 @@ public final class UsbAutoConfirmService extends android.accessibilityservice.Ac
     private java.lang.Integer ignoredWindowId;
     private java.lang.Integer lastConfirmedWindowId;
 
-    /* JADX INFO: renamed from: Companion, reason: from kotlin metadata */
     public static final com.shilapi.xcertplay.UsbAutoConfirmService.Companion INSTANCE = new com.shilapi.xcertplay.UsbAutoConfirmService.Companion(null);
     private static final java.util.Set<java.lang.String> SYSTEM_PACKAGES = kotlin.collections.SetsKt.setOf(new java.lang.String[]{"com.android.systemui", "android"});
     private static final java.util.Set<java.lang.String> USB_ACTIVITIES = kotlin.collections.SetsKt.setOf(new java.lang.String[]{"com.android.systemui.usb.UsbPermissionActivity", "com.android.systemui.usb.UsbConfirmActivity", "com.android.systemui.usb.UsbDialogActivity"});
@@ -114,7 +112,6 @@ public final class UsbAutoConfirmService extends android.accessibilityservice.Ac
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean onAccessibilityEvent$lambda$2(java.util.List list, android.view.accessibility.AccessibilityNodeInfo accessibilityNodeInfo) {
         java.lang.String string;
         java.lang.String string2;
@@ -131,7 +128,6 @@ public final class UsbAutoConfirmService extends android.accessibilityservice.Ac
         return false;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean onAccessibilityEvent$lambda$3(android.view.accessibility.AccessibilityNodeInfo accessibilityNodeInfo) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(accessibilityNodeInfo, "node");
         if (!accessibilityNodeInfo.isCheckable() || accessibilityNodeInfo.isChecked() || !accessibilityNodeInfo.isEnabled()) {
@@ -143,7 +139,6 @@ public final class UsbAutoConfirmService extends android.accessibilityservice.Ac
         return companion.isAlwaysUseCheckbox$common(viewIdResourceName, className != null ? className.toString() : null) && accessibilityNodeInfo.performAction(16);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean onAccessibilityEvent$lambda$4(android.view.accessibility.AccessibilityNodeInfo accessibilityNodeInfo) {
         java.lang.String string;
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(accessibilityNodeInfo, "node");
@@ -203,7 +198,6 @@ public final class UsbAutoConfirmService extends android.accessibilityservice.Ac
         return false;
     }
 
-    /* JADX INFO: compiled from: UsbAutoConfirmService.kt */
     @kotlin.Metadata(d1 = {"\u0000F\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\t\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\"\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0002\b\f\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010 \n\u0002\u0018\u0002\n\u0002\b\u0002\b\u0086\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J!\u0010\u0012\u001a\u00020\u00132\b\u0010\u0014\u001a\u0004\u0018\u00010\u00052\b\u0010\u0015\u001a\u0004\u0018\u00010\u0005H\u0000¢\u0006\u0002\b\u0016J!\u0010\u0017\u001a\u00020\u00132\b\u0010\u0018\u001a\u0004\u0018\u00010\u00052\b\u0010\u0015\u001a\u0004\u0018\u00010\u0005H\u0000¢\u0006\u0002\b\u0019J\u001d\u0010\u001a\u001a\u00020\u00132\u0006\u0010\u001b\u001a\u00020\u00052\u0006\u0010\u001c\u001a\u00020\u0005H\u0000¢\u0006\u0002\b\u001dJ\u000e\u0010\u001e\u001a\u00020\u00132\u0006\u0010\u001f\u001a\u00020 J\u000e\u0010$\u001a\u00020\u00132\u0006\u0010\u001f\u001a\u00020 R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0007X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\tX\u0082T¢\u0006\u0002\n\u0000R\u0014\u0010\n\u001a\b\u0012\u0004\u0012\u00020\u00050\u000bX\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\f\u001a\b\u0012\u0004\u0012\u00020\u00050\u000bX\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\r\u001a\b\u0012\u0004\u0012\u00020\u00050\u000bX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u000e\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u0014\u0010\u000f\u001a\b\u0012\u0004\u0012\u00020\u00050\u000bX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0010\u001a\u00020\u0011X\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010!\u001a\b\u0012\u0004\u0012\u00020#0\"X\u0082\u0004¢\u0006\u0002\n\u0000¨\u0006%"}, d2 = {"Lcom/shilapi/xcertplay/UsbAutoConfirmService$Companion;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "TAG", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "DEBOUNCE_MILLIS", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "MAX_TRACKED_USB_WINDOWS", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "SYSTEM_PACKAGES", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "USB_ACTIVITIES", "ALWAYS_USE_VIEW_IDS", "ALERT_ACTIVITY_CLASS", "CONFIRM_LABELS", "USB_DEVICE_WORDS", "Lkotlin/text/Regex;", "isSystemUsbWindow", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "pkg", "className", "isSystemUsbWindow$common", "isAlwaysUseCheckbox", "viewIdResourceName", "isAlwaysUseCheckbox$common", "isTargetPrompt", "text", "appLabel", "isTargetPrompt$common", "isEnabled", "context", "Landroid/content/Context;", "ACCESSIBILITY_SCREENS", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Landroid/content/ComponentName;", "openSettings", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final class Companion {
         public /* synthetic */ Companion(kotlin.jvm.internal.DefaultConstructorMarker defaultConstructorMarker) {

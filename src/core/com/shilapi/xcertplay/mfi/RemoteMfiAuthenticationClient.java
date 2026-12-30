@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.mfi;
 
-/* JADX INFO: compiled from: RemoteMfiAuthenticationClient.kt */
 @kotlin.Metadata(d1 = {"\u0000\\\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0002\b\u0002\n\u0002\u0010\b\n\u0002\b\u0007\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u0012\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\r\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\n\u0018\u0000 82\u00020\u0001:\u0003678B9\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\n\b\u0002\u0010\u0004\u001a\u0004\u0018\u00010\u0003\u0012\b\b\u0002\u0010\u0005\u001a\u00020\u0006\u0012\b\b\u0002\u0010\u0007\u001a\u00020\u0006\u0012\b\b\u0002\u0010\b\u001a\u00020\u0006¢\u0006\u0004\b\t\u0010\nJ\u0006\u0010\u0011\u001a\u00020\u0012J\b\u0010\u0013\u001a\u00020\u0006H\u0016J\u0010\u0010\u0018\u001a\u00020\u00192\u0006\u0010\u001a\u001a\u00020\u0006H\u0016J\b\u0010\u001b\u001a\u00020\u001cH\u0016J\u0010\u0010\u001d\u001a\u00020\u00192\u0006\u0010\u001e\u001a\u00020\u0019H\u0016J\b\u0010\u001f\u001a\u00020\u0010H\u0002J\u0010\u0010 \u001a\u00020\u001c2\u0006\u0010!\u001a\u00020\u0019H\u0002J\u0018\u0010\"\u001a\u00020\u00062\u0006\u0010#\u001a\u00020\u00192\u0006\u0010$\u001a\u00020\u0006H\u0002J*\u0010%\u001a\u00020\u00032\u0006\u0010&\u001a\u00020\u00032\u0006\u0010'\u001a\u00020\u00032\b\u0010(\u001a\u0004\u0018\u00010\u00032\u0006\u0010)\u001a\u00020*H\u0002J\"\u0010+\u001a\u00020,2\u0006\u0010&\u001a\u00020\u00032\u0006\u0010'\u001a\u00020\u00032\b\u0010(\u001a\u0004\u0018\u00010\u0003H\u0002J\u0010\u0010-\u001a\u00020\u00032\u0006\u0010.\u001a\u00020/H\u0002J\u0018\u00100\u001a\u00020\u00192\u0006\u0010!\u001a\u00020\u00032\u0006\u00101\u001a\u00020\u0003H\u0002J\u0010\u00102\u001a\u00020\u00192\u0006\u00103\u001a\u00020\u0003H\u0002J\u0010\u00104\u001a\u00020*2\u0006\u00105\u001a\u00020\u0006H\u0002R\u000e\u0010\u0005\u001a\u00020\u0006X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0007\u001a\u00020\u0006X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\u0006X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u000b\u001a\u00020\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\f\u001a\u0004\u0018\u00010\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\r\u001a\u00020\u000eX\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\u000f\u001a\u0004\u0018\u00010\u0010X\u0082\u000e¢\u0006\u0002\n\u0000R\u0014\u0010\u0014\u001a\u00020\u00158VX\u0096\u0004¢\u0006\u0006\u001a\u0004\b\u0016\u0010\u0017¨\u00069"}, d2 = {"Lcom/shilapi/xcertplay/mfi/RemoteMfiAuthenticationClient;", "Lcom/shilapi/xcertplay/mfi/MfiAuthenticator;", "serverAddress", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "token", "connectTimeoutMillis", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "readTimeoutMillis", "maximumAttempts", "<init>", "(Ljava/lang/String;Ljava/lang/String;III)V", "baseAddress", "bearerToken", "operationLock", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "certificateInfo", "Lcom/shilapi/xcertplay/mfi/RemoteMfiAuthenticationClient$CertificateInfo;", "reset", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "protocolMajor", "certificateType", "Lcom/shilapi/xcertplay/mfi/MfiCertificateType;", "getCertificateType", "()Lcom/shilapi/xcertplay/mfi/MfiCertificateType;", "readCertificate", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "maximumOutputLength", "baaCertificates", "Lcom/shilapi/xcertplay/mfi/BaaCertificatePair;", "signChallenge", "challenge", "loadCertificateInfo", "parseBaaCertificatePackage", "encoded", "readU32", "bytes", "offset", "request", "method", "path", "requestBody", "retry", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "execute", "Lcom/shilapi/xcertplay/mfi/RemoteMfiAuthenticationClient$HttpResponse;", "readUtf8Limited", "input", "Ljava/io/InputStream;", "decodeBase64", "field", "decodeSha256", "hex", "isRetryable", "statusCode", "CertificateInfo", "HttpResponse", "Companion", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class RemoteMfiAuthenticationClient implements com.shilapi.xcertplay.mfi.MfiAuthenticator {
     private static final int BAA_PACKAGE_HEADER_BYTES = 8;
@@ -25,7 +24,6 @@ public final class RemoteMfiAuthenticationClient implements com.shilapi.xcertpla
     private final java.lang.Object operationLock;
     private final int readTimeoutMillis;
 
-    /* JADX INFO: renamed from: Companion, reason: from kotlin metadata */
     public static final com.shilapi.xcertplay.mfi.RemoteMfiAuthenticationClient.Companion INSTANCE = new com.shilapi.xcertplay.mfi.RemoteMfiAuthenticationClient.Companion(null);
     private static final kotlin.text.Regex IPV4_LITERAL = new kotlin.text.Regex("(0|[1-9]\\d{0,2})(\\.(0|[1-9]\\d{0,2})){3}");
 
@@ -72,7 +70,6 @@ public final class RemoteMfiAuthenticationClient implements com.shilapi.xcertpla
         this(str, (i4 & 2) != 0 ? null : str2, (i4 & 4) != 0 ? 5000 : i, (i4 & 8) != 0 ? 10000 : i2, (i4 & 16) != 0 ? 2 : i3);
     }
 
-    /* JADX INFO: compiled from: RemoteMfiAuthenticationClient.kt */
     @kotlin.Metadata(d1 = {"\u00004\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u0012\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0012\n\u0002\u0010\u000b\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0000\b\u0082\b\u0018\u00002\u00020\u0001B1\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\u0006\u0010\u0006\u001a\u00020\u0007\u0012\u0006\u0010\b\u001a\u00020\u0007\u0012\b\u0010\t\u001a\u0004\u0018\u00010\n¢\u0006\u0004\b\u000b\u0010\fJ\t\u0010\u0016\u001a\u00020\u0003HÆ\u0003J\t\u0010\u0017\u001a\u00020\u0005HÆ\u0003J\t\u0010\u0018\u001a\u00020\u0007HÆ\u0003J\t\u0010\u0019\u001a\u00020\u0007HÆ\u0003J\u000b\u0010\u001a\u001a\u0004\u0018\u00010\nHÆ\u0003J=\u0010\u001b\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u00052\b\b\u0002\u0010\u0006\u001a\u00020\u00072\b\b\u0002\u0010\b\u001a\u00020\u00072\n\b\u0002\u0010\t\u001a\u0004\u0018\u00010\nHÆ\u0001J\u0013\u0010\u001c\u001a\u00020\u001d2\b\u0010\u001e\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010\u001f\u001a\u00020\u0005HÖ\u0001J\t\u0010 \u001a\u00020!HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\r\u0010\u000eR\u0011\u0010\u0004\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\u000f\u0010\u0010R\u0011\u0010\u0006\u001a\u00020\u0007¢\u0006\b\n\u0000\u001a\u0004\b\u0011\u0010\u0012R\u0011\u0010\b\u001a\u00020\u0007¢\u0006\b\n\u0000\u001a\u0004\b\u0013\u0010\u0012R\u0013\u0010\t\u001a\u0004\u0018\u00010\n¢\u0006\b\n\u0000\u001a\u0004\b\u0014\u0010\u0015¨\u0006\""}, d2 = {"Lcom/shilapi/xcertplay/mfi/RemoteMfiAuthenticationClient$CertificateInfo;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "type", "Lcom/shilapi/xcertplay/mfi/MfiCertificateType;", "protocolMajor", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "wireCertificate", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "iap2Certificate", "baaCertificates", "Lcom/shilapi/xcertplay/mfi/BaaCertificatePair;", "<init>", "(Lcom/shilapi/xcertplay/mfi/MfiCertificateType;I[B[BLcom/shilapi/xcertplay/mfi/BaaCertificatePair;)V", "getType", "()Lcom/shilapi/xcertplay/mfi/MfiCertificateType;", "getProtocolMajor", "()I", "getWireCertificate", "()[B", "getIap2Certificate", "getBaaCertificates", "()Lcom/shilapi/xcertplay/mfi/BaaCertificatePair;", "component1", "component2", "component3", "component4", "component5", "copy", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", "hashCode", "toString", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static final /* data */ class CertificateInfo {
         private final com.shilapi.xcertplay.mfi.BaaCertificatePair baaCertificates;
@@ -102,27 +99,22 @@ public final class RemoteMfiAuthenticationClient implements com.shilapi.xcertpla
             return certificateInfo.copy(mfiCertificateType, i, bArr3, bArr2, baaCertificatePair2);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final com.shilapi.xcertplay.mfi.MfiCertificateType getType() {
             return this.type;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final int getProtocolMajor() {
             return this.protocolMajor;
         }
 
-        /* JADX INFO: renamed from: component3, reason: from getter */
         public final byte[] getWireCertificate() {
             return this.wireCertificate;
         }
 
-        /* JADX INFO: renamed from: component4, reason: from getter */
         public final byte[] getIap2Certificate() {
             return this.iap2Certificate;
         }
 
-        /* JADX INFO: renamed from: component5, reason: from getter */
         public final com.shilapi.xcertplay.mfi.BaaCertificatePair getBaaCertificates() {
             return this.baaCertificates;
         }
@@ -187,7 +179,6 @@ public final class RemoteMfiAuthenticationClient implements com.shilapi.xcertpla
         }
     }
 
-    /* JADX INFO: compiled from: RemoteMfiAuthenticationClient.kt */
     @kotlin.Metadata(d1 = {"\u0000 \n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0002\b\n\n\u0002\u0010\u000b\n\u0002\b\u0004\b\u0082\b\u0018\u00002\u00020\u0001B\u0017\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005¢\u0006\u0004\b\u0006\u0010\u0007J\t\u0010\f\u001a\u00020\u0003HÆ\u0003J\t\u0010\r\u001a\u00020\u0005HÆ\u0003J\u001d\u0010\u000e\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u0005HÆ\u0001J\u0013\u0010\u000f\u001a\u00020\u00102\b\u0010\u0011\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010\u0012\u001a\u00020\u0003HÖ\u0001J\t\u0010\u0013\u001a\u00020\u0005HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\b\u0010\tR\u0011\u0010\u0004\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\n\u0010\u000b¨\u0006\u0014"}, d2 = {"Lcom/shilapi/xcertplay/mfi/RemoteMfiAuthenticationClient$HttpResponse;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "statusCode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "body", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(ILjava/lang/String;)V", "getStatusCode", "()I", "getBody", "()Ljava/lang/String;", "component1", "component2", "copy", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", "hashCode", "toString", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static final /* data */ class HttpResponse {
         private final java.lang.String body;
@@ -203,12 +194,10 @@ public final class RemoteMfiAuthenticationClient implements com.shilapi.xcertpla
             return httpResponse.copy(i, str);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final int getStatusCode() {
             return this.statusCode;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final java.lang.String getBody() {
             return this.body;
         }
@@ -405,15 +394,6 @@ public final class RemoteMfiAuthenticationClient implements com.shilapi.xcertpla
         return (bytes[offset + 3] & 255) | ((bytes[offset] & 255) << 24) | ((bytes[offset + 1] & 255) << 16) | ((bytes[offset + 2] & 255) << 8);
     }
 
-    /* JADX WARN: Code duplicated, block: B:21:0x003c A[Catch: IOException -> 0x006b, TryCatch #0 {IOException -> 0x006b, blocks: (B:7:0x000b, B:11:0x001b, B:13:0x0020, B:15:0x002e, B:22:0x0051, B:24:0x005e, B:27:0x006a, B:21:0x003c), top: B:36:0x000b }] */
-    /* JADX WARN: Instruction removed from duplicated block: B:21:0x003c, please report this as an issue */
-    /* JADX WARN: Multi-variable type inference failed */
-    /* JADX WARN: Type inference failed for: r2v0 */
-    /* JADX WARN: Type inference failed for: r2v1 */
-    /* JADX WARN: Type inference failed for: r2v10 */
-    /* JADX WARN: Type inference failed for: r2v3, types: [java.io.IOException] */
-    /* JADX WARN: Type inference failed for: r2v5 */
-    /* JADX WARN: Type inference failed for: r2v9 */
     private final java.lang.String request(java.lang.String method, java.lang.String path, java.lang.String requestBody, boolean retry) throws com.shilapi.xcertplay.mfi.RemoteMfiHttpException, com.shilapi.xcertplay.mfi.RemoteMfiException {
         int i = retry ? this.maximumAttempts : 1;
         int i2 = 0;
@@ -569,7 +549,6 @@ public final class RemoteMfiAuthenticationClient implements com.shilapi.xcertpla
         throw new com.shilapi.xcertplay.mfi.MfiInvalidDataException("certificateSha256 must contain 64 hexadecimal characters", null, 2, null);
     }
 
-    /* JADX INFO: compiled from: RemoteMfiAuthenticationClient.kt */
     @kotlin.Metadata(d1 = {"\u0000*\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0002\b\u0002\n\u0002\u0010\u000b\n\u0002\b\u0007\n\u0002\u0010\b\n\u0002\b\n\b\u0086\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0012\u0010\u0006\u001a\u0004\u0018\u00010\u00072\u0006\u0010\b\u001a\u00020\u0007H\u0002J\u0017\u0010\t\u001a\u00020\n2\b\u0010\u000b\u001a\u0004\u0018\u00010\u0007H\u0000¢\u0006\u0002\b\fR\u000e\u0010\u0004\u001a\u00020\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\r\u001a\u00020\u0007X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u000e\u001a\u00020\u0007X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u000f\u001a\u00020\u0007X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0010\u001a\u00020\u0007X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0011\u001a\u00020\u0012X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0013\u001a\u00020\u0012X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0014\u001a\u00020\u0012X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0015\u001a\u00020\u0012X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0016\u001a\u00020\u0012X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0017\u001a\u00020\u0012X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0018\u001a\u00020\u0012X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0019\u001a\u00020\u0012X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u001a\u001a\u00020\u0012X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u001b\u001a\u00020\u0012X\u0082T¢\u0006\u0002\n\u0000¨\u0006\u001c"}, d2 = {"Lcom/shilapi/xcertplay/mfi/RemoteMfiAuthenticationClient$Companion;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "IPV4_LITERAL", "Lkotlin/text/Regex;", "hostOf", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "address", "isPrivateNetworkHost", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "host", "isPrivateNetworkHost$shared", "CERTIFICATE_PATH", "SIGN_PATH", "RESET_PATH", "JSON_CONTENT_TYPE", "DEFAULT_CONNECT_TIMEOUT_MILLIS", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "DEFAULT_READ_TIMEOUT_MILLIS", "DEFAULT_MAXIMUM_ATTEMPTS", "MINIMUM_CHALLENGE_BYTES", "MAXIMUM_CHALLENGE_BYTES", "MAXIMUM_RESPONSE_BYTES", "MAXIMUM_HTTP_BODY_BYTES", "SHA256_BYTES", "SHA256_HEX_LENGTH", "BAA_PACKAGE_HEADER_BYTES", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final class Companion {
         public /* synthetic */ Companion(kotlin.jvm.internal.DefaultConstructorMarker defaultConstructorMarker) {
@@ -579,7 +558,6 @@ public final class RemoteMfiAuthenticationClient implements com.shilapi.xcertpla
         private Companion() {
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public final java.lang.String fpPeerOf(java.lang.String str) {
             java.lang.Object obj;
             try {

@@ -56,7 +56,6 @@ import kotlin.ranges.RangesKt;
 import kotlin.text.Charsets;
 import kotlin.text.StringsKt;
 
-/* JADX INFO: compiled from: CinemaSourcesDialog.kt */
 @Metadata(d1 = {"\u0000Ð\u0001\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0010 \n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0010\b\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0010$\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\"\n\u0000\n\u0002\u0010\u0002\n\u0002\b\t\n\u0002\u0010%\n\u0000\n\u0002\u0018\u0002\n\u0002\b\b\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0006\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\b\n\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u000b\n\u0002\u0018\u0002\n\u0002\b\r\n\u0002\u0018\u0002\n\u0002\b\b\b\u0000\u0018\u0000 \u0085\u00012\u00020\u0001:\n\u0081\u0001\u0082\u0001\u0083\u0001\u0084\u0001\u0085\u0001BI\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u001e\u0010\u0004\u001a\u001a\u0012\u0004\u0012\u00020\u0006\u0012\n\u0012\b\u0012\u0004\u0012\u00020\u00060\u0007\u0012\u0004\u0012\u00020\b0\u0005\u0012\b\b\u0002\u0010\t\u001a\u00020\b\u0012\u000e\b\u0002\u0010\n\u001a\b\u0012\u0004\u0012\u00020\b0\u000b¢\u0006\u0004\b\f\u0010\rJ\u0010\u0010M\u001a\u0002042\b\b\u0002\u0010N\u001a\u00020\bJ\b\u0010O\u001a\u000204H\u0002J\u0012\u0010P\u001a\u0002042\b\u0010Q\u001a\u0004\u0018\u00010RH\u0002J\b\u0010S\u001a\u000204H\u0002J\u0006\u0010T\u001a\u000204J\u000e\u0010U\u001a\u0002042\u0006\u0010V\u001a\u00020WJ\b\u0010X\u001a\u000204H\u0002J\b\u0010Y\u001a\u000204H\u0002J\u0010\u0010Z\u001a\u0002042\u0006\u0010[\u001a\u00020\bH\u0002J\b\u0010\\\u001a\u000204H\u0002J\b\u0010]\u001a\u000204H\u0002J\b\u0010^\u001a\u000204H\u0002J2\u0010_\u001a\u0002042\u0006\u0010`\u001a\u00020&2\f\u0010a\u001a\b\u0012\u0004\u0012\u00020b0\u00072\u0012\u0010c\u001a\u000e\u0012\u0004\u0012\u00020\u001e\u0012\u0004\u0012\u0002040dH\u0002J\u0010\u0010e\u001a\u0002042\u0006\u0010Q\u001a\u00020RH\u0002JP\u0010f\u001a\u0002042\u0006\u0010`\u001a\u00020&2\u0006\u0010g\u001a\u00020&2\u0006\u0010h\u001a\u00020&2\u0006\u0010i\u001a\u00020&2\b\b\u0002\u0010j\u001a\u00020\b2\b\b\u0002\u0010k\u001a\u00020\b2\u0012\u0010l\u001a\u000e\u0012\u0004\u0012\u00020&\u0012\u0004\u0012\u0002040dH\u0002J\u0006\u0010m\u001a\u000204J\b\u0010n\u001a\u000204H\u0002J\u0016\u0010q\u001a\u0002042\f\u0010r\u001a\b\u0012\u0004\u0012\u00020\u00060\u0007H\u0002J\b\u0010s\u001a\u000204H\u0002J\u0010\u0010t\u001a\u00020\b2\u0006\u0010u\u001a\u00020\u0006H\u0002J\u0010\u0010v\u001a\u0002042\u0006\u0010u\u001a\u00020\u0006H\u0002J\u001e\u0010w\u001a\u0002042\u0006\u0010x\u001a\u00020&2\f\u0010i\u001a\b\u0012\u0004\u0012\u00020\u00010\u000bH\u0002J\u000e\u0010y\u001a\b\u0012\u0004\u0012\u00020\u00060\u0007H\u0002J\b\u0010z\u001a\u000204H\u0002J\b\u0010{\u001a\u000204H\u0002J\u0010\u0010|\u001a\u00020&2\u0006\u0010}\u001a\u00020~H\u0002J\u0011\u0010\u007f\u001a\u0002042\u0007\u0010\u0080\u0001\u001a\u00020&H\u0002R\u000e\u0010\u0002\u001a\u00020\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R&\u0010\u0004\u001a\u001a\u0012\u0004\u0012\u00020\u0006\u0012\n\u0012\b\u0012\u0004\u0012\u00020\u00060\u0007\u0012\u0004\u0012\u00020\b0\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\t\u001a\u00020\bX\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\n\u001a\b\u0012\u0004\u0012\u00020\b0\u000bX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u000e\u001a\u00020\u000fX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0010\u001a\u00020\bX\u0082\u0004¢\u0006\u0002\n\u0000R\u0016\u0010\u0011\u001a\n \u0013*\u0004\u0018\u00010\u00120\u0012X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0014\u001a\u00020\u0015X\u0082\u0004¢\u0006\u0002\n\u0000R\u0016\u0010\u0016\u001a\n \u0013*\u0004\u0018\u00010\u00170\u0017X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\u0018\u001a\u0004\u0018\u00010\u0019X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u001a\u001a\u0004\u0018\u00010\u0019X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u001b\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u001c\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u001d\u001a\u00020\u001eX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u001f\u001a\u0004\u0018\u00010\u0017X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010 \u001a\u00020\u001eX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010!\u001a\u00020\u001eX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\"\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010#\u001a\u00020$X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010%\u001a\u0004\u0018\u00010&X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010'\u001a\u0004\u0018\u00010&X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010(\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010)\u001a\u00020*X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010+\u001a\u00020&X\u0082\u000e¢\u0006\u0002\n\u0000R\u0014\u0010,\u001a\b\u0012\u0004\u0012\u00020\u00060\u0007X\u0082\u000e¢\u0006\u0002\n\u0000R\u0014\u0010-\u001a\b\u0012\u0004\u0012\u00020\u00060\u0007X\u0082\u000e¢\u0006\u0002\n\u0000R2\u0010.\u001a&\u0012\u001c\u0012\u001a\u0012\u0004\u0012\u00020&\u0012\u0010\u0012\u000e\u0012\u0004\u0012\u00020&\u0012\u0004\u0012\u00020&0/00\u0012\u0004\u0012\u00020&0/X\u0082\u000e¢\u0006\u0002\n\u0000R,\u00101\u001a \u0012\u001c\u0012\u001a\u0012\u0004\u0012\u00020&\u0012\u0010\u0012\u000e\u0012\u0004\u0012\u00020&\u0012\u0004\u0012\u00020&0/0002X\u0082\u000e¢\u0006\u0002\n\u0000R\u0016\u00103\u001a\n\u0012\u0004\u0012\u000204\u0018\u00010\u000bX\u0082\u000e¢\u0006\u0002\n\u0000R(\u00105\u001a\u001c\u0012\u0004\u0012\u00020&\u0012\u0010\u0012\u000e\u0012\u0004\u0012\u00020&\u0012\u0004\u0012\u00020&0/\u0018\u000100X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00106\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00107\u001a\u00020\u001eX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00108\u001a\u00020&X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00109\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010:\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010;\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010<\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u001a\u0010=\u001a\u000e\u0012\u0004\u0012\u00020&\u0012\u0004\u0012\u00020&0>X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010?\u001a\u00020@X\u0082.¢\u0006\u0002\n\u0000R\u000e\u0010A\u001a\u00020@X\u0082.¢\u0006\u0002\n\u0000R\u000e\u0010B\u001a\u00020@X\u0082.¢\u0006\u0002\n\u0000R\u000e\u0010C\u001a\u00020@X\u0082.¢\u0006\u0002\n\u0000R\u000e\u0010D\u001a\u00020@X\u0082.¢\u0006\u0002\n\u0000R\u000e\u0010E\u001a\u00020@X\u0082.¢\u0006\u0002\n\u0000R\u000e\u0010F\u001a\u00020@X\u0082.¢\u0006\u0002\n\u0000R\u000e\u0010G\u001a\u00020@X\u0082.¢\u0006\u0002\n\u0000R\u000e\u0010H\u001a\u00020IX\u0082.¢\u0006\u0002\n\u0000R\u0012\u0010J\u001a\u00060KR\u00020\u0000X\u0082.¢\u0006\u0002\n\u0000R\u000e\u0010L\u001a\u00020@X\u0082.¢\u0006\u0002\n\u0000R\u000e\u0010o\u001a\u00020pX\u0082\u0004¢\u0006\u0002\n\u0000¨\u0006\u0086\u0001"}, d2 = {"Lcom/zcplay/ext/cinema/CinemaSourcesDialog;", "", "activity", "Landroid/app/Activity;", "onPlay", "Lkotlin/Function2;", "Lcom/zcplay/ext/cinema/CinemaChannel;", "", "", "floating", "night", "Lkotlin/Function0;", "<init>", "(Landroid/app/Activity;Lkotlin/jvm/functions/Function2;ZLkotlin/jvm/functions/Function0;)V", "library", "Lcom/zcplay/ext/cinema/CinemaSourceLibrary;", "zh", "sourcePrefs", "Landroid/content/SharedPreferences;", "kotlin.jvm.PlatformType", "handler", "Landroid/os/Handler;", "worker", "Ljava/util/concurrent/ExecutorService;", "dialog", "Lcom/zcplay/ext/cinema/CinemaPanel;", "childDialog", "closed", "busy", "checkBatch", "", "checker", "checkedCount", "checkTotal", "skipUnavailable", "state", "Lcom/zcplay/ext/cinema/CinemaSourceSnapshot;", "sourceId", "", "group", "favoritesOnly", "availability", "Lcom/zcplay/ext/cinema/CinemaAvailability;", "query", "rows", "allChannels", "sourceNames", "", "Lkotlin/Pair;", "favorites", "", "detachState", "", "currentKey", "playing", "checkSuccess", "checkSummary", "compact", "pendingReload", "resetScroll", "refreshPending", "drafts", "", "status", "Landroid/widget/TextView;", "selectSource", "selectGroup", "favoriteFilter", "searchFilter", "checkButton", "availabilityButton", "skipButton", "list", "Landroid/widget/ListView;", "adapter", "Lcom/zcplay/ext/cinema/CinemaSourcesDialog$ChannelAdapter;", "empty", "show", "loadSnapshot", "clearFilters", "select", "source", "Lcom/zcplay/ext/cinema/CinemaSource;", "showAvailability", "close", "onDocument", "uri", "Landroid/net/Uri;", "showImportOptions", "openDocument", "showAddressInput", "import", "showSources", "showGroups", "showManage", "choose", "title", "options", "Lcom/zcplay/ext/cinema/CinemaPanelOption;", "onSelection", "Lkotlin/Function1;", "showSourceActions", "showInput", "hint", "initial", "action", "multiline", "allowEmpty", "submit", "reloadAfterHostResume", "updateActions", "refreshChecks", "Ljava/lang/Runnable;", "verifyChannels", "channels", "cancelChecks", "permitted", "channel", "play", "runWork", "busyText", "baseChannels", "updateStatus", "render", "importMessage", "result", "Lcom/zcplay/ext/cinema/CinemaPlaylist;", "toast", "message", "ImportResult", "Loaded", "ChannelRow", "ChannelAdapter", "Companion", AirPlayCinemaExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class CinemaSourcesDialog {
     public static final String IMPORTED_DOCUMENT = "imported_document_id";
@@ -114,7 +113,6 @@ public final class CinemaSourcesDialog {
     private final ExecutorService worker;
     private final boolean zh;
 
-    /* JADX WARN: Multi-variable type inference failed */
     public CinemaSourcesDialog(Activity activity, Function2<? super CinemaChannel, ? super List<CinemaChannel>, Boolean> function2, boolean z, Function0<Boolean> function0) {
         Intrinsics.checkNotNullParameter(activity, "activity");
         Intrinsics.checkNotNullParameter(function2, "onPlay");
@@ -155,7 +153,6 @@ public final class CinemaSourcesDialog {
         } : function0);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean _init_$lambda$0(Activity activity) {
         return CinemaTheme.INSTANCE.isNight(activity);
     }
@@ -382,43 +379,36 @@ public final class CinemaSourcesDialog {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit show$lambda$1(CinemaSourcesDialog cinemaSourcesDialog) {
         cinemaSourcesDialog.fpPresentIngestOptions();
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit show$lambda$2(CinemaSourcesDialog cinemaSourcesDialog) {
         cinemaSourcesDialog.fpPresentManage();
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit show$lambda$3(CinemaSourcesDialog cinemaSourcesDialog) {
         cinemaSourcesDialog.fpPresentAddrIn(false);
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit show$lambda$4(CinemaPanel cinemaPanel) {
         cinemaPanel.dismiss();
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit show$lambda$5(CinemaSourcesDialog cinemaSourcesDialog) {
         cinemaSourcesDialog.fpPresentSources();
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit show$lambda$6(CinemaSourcesDialog cinemaSourcesDialog) {
         cinemaSourcesDialog.fpPresentGroups();
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit show$lambda$7(CinemaSourcesDialog cinemaSourcesDialog) {
         cinemaSourcesDialog.favoritesOnly = !cinemaSourcesDialog.favoritesOnly;
         cinemaSourcesDialog.group = null;
@@ -427,7 +417,6 @@ public final class CinemaSourcesDialog {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit show$lambda$9(final CinemaSourcesDialog cinemaSourcesDialog) {
         boolean z = cinemaSourcesDialog.zh;
         showInput$default(cinemaSourcesDialog, z ? "搜索频道或分组" : "Search channels or groups", z ? "输入关键词" : "Enter a keyword", cinemaSourcesDialog.query, z ? "搜索" : "Search", false, true, new Function1() { // from class: com.zcplay.ext.cinema.CinemaSourcesDialog$$ExternalSyntheticLambda26
@@ -438,7 +427,6 @@ public final class CinemaSourcesDialog {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit show$lambda$9$lambda$8(CinemaSourcesDialog cinemaSourcesDialog, String str) {
         Intrinsics.checkNotNullParameter(str, "it");
         cinemaSourcesDialog.query = str;
@@ -448,7 +436,6 @@ public final class CinemaSourcesDialog {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void show$lambda$13$lambda$12(CinemaSourcesDialog cinemaSourcesDialog, AdapterView adapterView, View view, int i, long j) {
         CinemaChannel cinemaChannel;
         if (cinemaSourcesDialog.busy || (cinemaChannel = (CinemaChannel) CollectionsKt.getOrNull(cinemaSourcesDialog.rows, i)) == null) {
@@ -457,7 +444,6 @@ public final class CinemaSourcesDialog {
         cinemaSourcesDialog.play(cinemaChannel);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void show$lambda$15$lambda$14(CinemaSourcesDialog cinemaSourcesDialog, View view) {
         if (cinemaSourcesDialog.state.getSources().isEmpty() && !cinemaSourcesDialog.favoritesOnly) {
             cinemaSourcesDialog.fpPresentIngestOptions();
@@ -469,7 +455,6 @@ public final class CinemaSourcesDialog {
         cinemaSourcesDialog.render();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit show$lambda$17(CinemaSourcesDialog cinemaSourcesDialog) {
         if (cinemaSourcesDialog.checker != null) {
             cinemaSourcesDialog.fpAbortChecks();
@@ -482,13 +467,11 @@ public final class CinemaSourcesDialog {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit show$lambda$18(CinemaSourcesDialog cinemaSourcesDialog) {
         cinemaSourcesDialog.fpPresentAvailability();
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit show$lambda$21(CinemaSourcesDialog cinemaSourcesDialog) {
         cinemaSourcesDialog.skipUnavailable = !cinemaSourcesDialog.skipUnavailable;
         CinemaChannel cinemaChannelFpLiveNetCh = CinemaSessionController.INSTANCE.fpLiveNetCh();
@@ -508,25 +491,6 @@ public final class CinemaSourcesDialog {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX WARN: Code duplicated, block: B:37:0x0090  */
-    /* JADX WARN: Code duplicated, block: B:39:0x0094  */
-    /* JADX WARN: Code duplicated, block: B:40:0x0097  */
-    /* JADX WARN: Code duplicated, block: B:42:0x009b  */
-    /* JADX WARN: Code duplicated, block: B:46:0x00ac  */
-    /* JADX WARN: Code duplicated, block: B:48:0x00b0  */
-    /* JADX WARN: Code duplicated, block: B:49:0x00b3  */
-    /* JADX WARN: Code duplicated, block: B:51:0x00b7  */
-    /* JADX WARN: Code duplicated, block: B:55:0x00c6  */
-    /* JADX WARN: Code duplicated, block: B:57:0x00d2  */
-    /* JADX WARN: Code duplicated, block: B:58:0x00d4  */
-    /* JADX WARN: Code duplicated, block: B:61:0x00e1  */
-    /* JADX WARN: Code duplicated, block: B:62:0x00e3  */
-    /* JADX WARN: Code duplicated, block: B:65:0x00f4  */
-    /* JADX WARN: Code duplicated, block: B:66:0x00f9  */
-    /* JADX WARN: Code duplicated, block: B:71:0x010d  */
-    /* JADX WARN: Code duplicated, block: B:74:0x0112  */
-    /* JADX WARN: Code duplicated, block: B:76:0x011a  */
     public static final Unit show$lambda$22(CinemaSourcesDialog cinemaSourcesDialog, CinemaPanel cinemaPanel, TextView textView, TextView textView2, TextView textView3, TextView textView4, int i, int i2, TextView textView5) {
         CharSequence charSequence;
         String str;
@@ -872,7 +836,6 @@ public final class CinemaSourcesDialog {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit show$lambda$23(CinemaSourcesDialog cinemaSourcesDialog, CinemaPanel cinemaPanel) {
         if (cinemaSourcesDialog.dialog == cinemaPanel) {
             cinemaSourcesDialog.fpAbortChecks();
@@ -890,7 +853,6 @@ public final class CinemaSourcesDialog {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit show$lambda$24(Ref.LongRef longRef, CinemaSourcesDialog cinemaSourcesDialog, CinemaUiState cinemaUiState) {
         Intrinsics.checkNotNullParameter(cinemaUiState, "info");
         if (cinemaUiState.fpFetchOriginRevision() > longRef.element) {
@@ -967,7 +929,6 @@ public final class CinemaSourcesDialog {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit showAvailability$lambda$27(CinemaSourcesDialog cinemaSourcesDialog, int i) {
         cinemaSourcesDialog.availability = (CinemaAvailability) CinemaAvailability.getEntries().get(i);
         cinemaSourcesDialog.resetScroll = true;
@@ -1010,7 +971,6 @@ public final class CinemaSourcesDialog {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Object onDocument$lambda$28(CinemaSourcesDialog cinemaSourcesDialog, Uri uri) throws FileNotFoundException {
         String str;
         CinemaDocumentImport cinemaDocumentImportFpIngestTheaterPlaylistDocument = CinemaPlaylistDocumentDelegateKt.fpIngestTheaterPlaylistDocument(cinemaSourcesDialog.activity, uri);
@@ -1038,7 +998,6 @@ public final class CinemaSourcesDialog {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit showImportOptions$lambda$33(final CinemaSourcesDialog cinemaSourcesDialog, int i) {
         if (i == 0) {
             cinemaSourcesDialog.fpPresentAddrIn(true);
@@ -1057,7 +1016,6 @@ public final class CinemaSourcesDialog {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit showImportOptions$lambda$33$lambda$32(final CinemaSourcesDialog cinemaSourcesDialog, final String str) {
         Intrinsics.checkNotNullParameter(str, "raw");
         cinemaSourcesDialog.fpOpRunWork(cinemaSourcesDialog.zh ? "正在解析源列表…" : "Reading playlist…", new Function0() { // from class: com.zcplay.ext.cinema.CinemaSourcesDialog$$ExternalSyntheticLambda6
@@ -1068,7 +1026,6 @@ public final class CinemaSourcesDialog {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Object showImportOptions$lambda$33$lambda$32$lambda$31(String str, CinemaSourcesDialog cinemaSourcesDialog) {
         byte[] bytes = str.getBytes(Charsets.UTF_8);
         Intrinsics.checkNotNullExpressionValue(bytes, "getBytes(...)");
@@ -1132,10 +1089,6 @@ public final class CinemaSourcesDialog {
         }, 48, null);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX WARN: Code duplicated, block: B:17:0x006f  */
-    /* JADX WARN: Code duplicated, block: B:19:0x0073  */
-    /* JADX WARN: Code duplicated, block: B:20:0x0076  */
     public static final Unit showAddressInput$lambda$40(final CinemaSourcesDialog cinemaSourcesDialog, final boolean z, String str) {
         String str2;
         Intrinsics.checkNotNullParameter(str, "raw");
@@ -1183,7 +1136,6 @@ public final class CinemaSourcesDialog {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Object showAddressInput$lambda$40$lambda$38(URL url, boolean z, CinemaSourcesDialog cinemaSourcesDialog) throws IOException {
         CinemaPlaylistReader cinemaPlaylistReader = CinemaPlaylistReader.INSTANCE;
         String externalForm = url.toExternalForm();
@@ -1230,7 +1182,6 @@ public final class CinemaSourcesDialog {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit showSources$lambda$42(CinemaSourcesDialog cinemaSourcesDialog, List list, int i) {
         cinemaSourcesDialog.select((CinemaSource) CollectionsKt.getOrNull(list, i - 1));
         return Unit.INSTANCE;
@@ -1261,7 +1212,6 @@ public final class CinemaSourcesDialog {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit showGroups$lambda$46(CinemaSourcesDialog cinemaSourcesDialog, List list, int i) {
         cinemaSourcesDialog.group = (String) CollectionsKt.getOrNull(list, i - 1);
         cinemaSourcesDialog.fpPurgeFilters();
@@ -1269,9 +1219,6 @@ public final class CinemaSourcesDialog {
         return Unit.INSTANCE;
     }
 
-    /* JADX WARN: Code duplicated, block: B:23:0x0058  */
-    /* JADX WARN: Code duplicated, block: B:25:0x005c  */
-    /* JADX WARN: Code duplicated, block: B:26:0x005f  */
     private final void fpPresentManage() {
         String host;
         final List<CinemaSource> sources = this.state.getSources();
@@ -1308,7 +1255,6 @@ public final class CinemaSourcesDialog {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit showManage$lambda$49(CinemaSourcesDialog cinemaSourcesDialog, List list, int i) {
         cinemaSourcesDialog.fpPresentOriginActions((CinemaSource) list.get(i));
         return Unit.INSTANCE;
@@ -1372,7 +1318,6 @@ public final class CinemaSourcesDialog {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit showSourceActions$lambda$50(CinemaSourcesDialog cinemaSourcesDialog, CinemaSource cinemaSource) {
         cinemaSourcesDialog.select(cinemaSource);
         return Unit.INSTANCE;
@@ -1386,7 +1331,6 @@ public final class CinemaSourcesDialog {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Object showSourceActions$lambda$56$refresh$lambda$52(String str, CinemaSourcesDialog cinemaSourcesDialog, CinemaSource cinemaSource) {
         CinemaPlaylist cinemaPlaylist = (CinemaPlaylist) CinemaPlaylistReader.INSTANCE.fpScanPeer(str, CinemaSourcesDialog$showSourceActions$2$refresh$1$parsed$1.INSTANCE).getSecond();
         if (cinemaPlaylist.fpVerifyHls() || cinemaPlaylist.getChannels().isEmpty()) {
@@ -1395,13 +1339,11 @@ public final class CinemaSourcesDialog {
         return new ImportResult(cinemaSourcesDialog.library.refresh(cinemaSource.getId(), cinemaPlaylist.getChannels(), str), cinemaSourcesDialog.fpIngestPacket(cinemaPlaylist));
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit showSourceActions$lambda$56$lambda$53(String str, CinemaSourcesDialog cinemaSourcesDialog, CinemaSource cinemaSource) {
         showSourceActions$lambda$56$refresh(cinemaSourcesDialog, cinemaSource, str);
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit showSourceActions$lambda$56$lambda$55(final CinemaSourcesDialog cinemaSourcesDialog, String str, final CinemaSource cinemaSource) {
         boolean z = cinemaSourcesDialog.zh;
         showInput$default(cinemaSourcesDialog, z ? "编辑订阅地址" : "Edit subscription URL", "https://…", str, z ? "验证并保存" : "Verify & save", false, false, new Function1() { // from class: com.zcplay.ext.cinema.CinemaSourcesDialog$$ExternalSyntheticLambda50
@@ -1412,14 +1354,12 @@ public final class CinemaSourcesDialog {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit showSourceActions$lambda$56$lambda$55$lambda$54(CinemaSourcesDialog cinemaSourcesDialog, CinemaSource cinemaSource, String str) {
         Intrinsics.checkNotNullParameter(str, "it");
         showSourceActions$lambda$56$refresh(cinemaSourcesDialog, cinemaSource, str);
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit showSourceActions$lambda$59(final CinemaSourcesDialog cinemaSourcesDialog, final CinemaSource cinemaSource) {
         boolean z = cinemaSourcesDialog.zh;
         showInput$default(cinemaSourcesDialog, z ? "重命名源" : "Rename source", z ? "源名称" : "Source name", cinemaSource.getName(), cinemaSourcesDialog.zh ? "保存" : "Save", false, false, new Function1() { // from class: com.zcplay.ext.cinema.CinemaSourcesDialog$$ExternalSyntheticLambda1
@@ -1430,7 +1370,6 @@ public final class CinemaSourcesDialog {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit showSourceActions$lambda$59$lambda$58(final CinemaSourcesDialog cinemaSourcesDialog, final CinemaSource cinemaSource, final String str) {
         Intrinsics.checkNotNullParameter(str, "name");
         cinemaSourcesDialog.fpOpRunWork(cinemaSourcesDialog.zh ? "正在保存…" : "Saving…", new Function0() { // from class: com.zcplay.ext.cinema.CinemaSourcesDialog$$ExternalSyntheticLambda21
@@ -1441,13 +1380,11 @@ public final class CinemaSourcesDialog {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Object showSourceActions$lambda$59$lambda$58$lambda$57(CinemaSourcesDialog cinemaSourcesDialog, CinemaSource cinemaSource, String str) {
         cinemaSourcesDialog.library.rename(cinemaSource.getId(), str);
         return cinemaSourcesDialog.zh ? "已保存" : "Saved";
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit showSourceActions$lambda$63(final CinemaSourcesDialog cinemaSourcesDialog, final CinemaSource cinemaSource) {
         final CinemaPanel cinemaPanel = new CinemaPanel(cinemaSourcesDialog.activity, (cinemaSourcesDialog.zh ? "移除 " : "Remove ") + cinemaSource.getName() + (cinemaSourcesDialog.zh ? "？" : "?"), ((Boolean) cinemaSourcesDialog.night.invoke()).booleanValue(), 0, null, 24, null);
         cinemaPanel.getContent().addView(CinemaPanel.label$default(cinemaPanel, cinemaSourcesDialog.zh ? "已收藏的频道将保留。" : "Your favorite channels will be kept.", 15.0f, false, true, 4, null));
@@ -1465,13 +1402,11 @@ public final class CinemaSourcesDialog {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit showSourceActions$lambda$63$lambda$60(CinemaPanel cinemaPanel) {
         cinemaPanel.dismiss();
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit showSourceActions$lambda$63$lambda$62(CinemaPanel cinemaPanel, final CinemaSourcesDialog cinemaSourcesDialog, final CinemaSource cinemaSource) {
         cinemaPanel.dismiss();
         cinemaSourcesDialog.fpAbortChecks();
@@ -1484,13 +1419,11 @@ public final class CinemaSourcesDialog {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Object showSourceActions$lambda$63$lambda$62$lambda$61(CinemaSourcesDialog cinemaSourcesDialog, CinemaSource cinemaSource) {
         cinemaSourcesDialog.library.remove(cinemaSource.getId());
         return cinemaSourcesDialog.zh ? "已移除" : "Removed";
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit showSourceActions$lambda$65(LinkedHashMap linkedHashMap, int i) {
         Collection collectionValues = linkedHashMap.values();
         Intrinsics.checkNotNullExpressionValue(collectionValues, "<get-values>(...)");
@@ -1576,20 +1509,17 @@ public final class CinemaSourcesDialog {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit showInput$lambda$67(CinemaPanel cinemaPanel) {
         cinemaPanel.dismiss();
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit showInput$lambda$68(CinemaPanel cinemaPanel, Function1 function1) {
         cinemaPanel.dismiss();
         function1.invoke("");
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit showInput$lambda$70(CinemaSourcesDialog cinemaSourcesDialog, EditText editText) {
         ClipData.Item itemAt;
         ClipboardManager clipboardManager = (ClipboardManager) cinemaSourcesDialog.activity.getSystemService(ClipboardManager.class);
@@ -1611,7 +1541,6 @@ public final class CinemaSourcesDialog {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit showInput$lambda$71(EditText editText, boolean z, CinemaSourcesDialog cinemaSourcesDialog, String str, String str2, String str3, CinemaPanel cinemaPanel, Function1 function1) {
         String string = StringsKt.trim(editText.getText().toString()).toString();
         if (StringsKt.isBlank(string) && !z) {
@@ -1628,7 +1557,6 @@ public final class CinemaSourcesDialog {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void showInput$lambda$72(CinemaPanel cinemaPanel, CinemaSourcesDialog cinemaSourcesDialog, EditText editText) {
         InputMethodManager inputMethodManager;
         if (!cinemaPanel.isShowing() || (inputMethodManager = (InputMethodManager) cinemaSourcesDialog.activity.getSystemService(InputMethodManager.class)) == null) {
@@ -1653,12 +1581,10 @@ public final class CinemaSourcesDialog {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Object reloadAfterHostResume$lambda$73() {
         return "";
     }
 
-    /* JADX WARN: Code duplicated, block: B:30:0x005a  */
     private final void fpPatchActions() {
         TextView textView;
         Object next;
@@ -1884,7 +1810,6 @@ public final class CinemaSourcesDialog {
         cinemaPanel.fpCommitOpLook(textView, z);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void refreshChecks$lambda$76(CinemaSourcesDialog cinemaSourcesDialog) {
         CinemaPanel cinemaPanel;
         cinemaSourcesDialog.refreshPending = false;
@@ -1904,7 +1829,6 @@ public final class CinemaSourcesDialog {
         channelAdapter.notifyDataSetChanged();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void fpConfirmChannels(List<CinemaChannel> list) {
         if (this.busy) {
             return;
@@ -1952,7 +1876,6 @@ public final class CinemaSourcesDialog {
         executorServiceNewFixedThreadPool.shutdown();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void verifyChannels$lambda$80$lambda$79(List list, AtomicInteger atomicInteger, final CinemaSourcesDialog cinemaSourcesDialog, final int i) {
         final CinemaChannel cinemaChannel;
         final CinemaChannelCheck cinemaChannelCheck;
@@ -1979,7 +1902,6 @@ public final class CinemaSourcesDialog {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void verifyChannels$lambda$80$lambda$79$lambda$78(CinemaSourcesDialog cinemaSourcesDialog, int i, CinemaChannel cinemaChannel, CinemaChannelCheck cinemaChannelCheck) {
         String str;
         if (cinemaSourcesDialog.closed || i != cinemaSourcesDialog.checkBatch) {
@@ -2040,7 +1962,6 @@ public final class CinemaSourcesDialog {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void play(CinemaChannel channel) {
         List listPlus = CollectionsKt.plus(CollectionsKt.listOf(channel), CinemaChannelHealthKt.fpTheaterDegradeChannels(channel, CollectionsKt.plus(this.allChannels, this.state.fpFetchFavorites()), this.rows, this.skipUnavailable));
         ArrayList arrayList = new ArrayList();
@@ -2071,7 +1992,6 @@ public final class CinemaSourcesDialog {
         toast(this.zh ? "播放界面暂未就绪，请重试" : "Player not ready. Try again.");
     }
 
-    /* JADX INFO: compiled from: CinemaSourcesDialog.kt */
     @Metadata(d1 = {"\u0000(\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0002\b\n\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0010\b\n\u0002\b\u0002\b\u0082\b\u0018\u00002\u00020\u0001B\u0017\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005¢\u0006\u0004\b\u0006\u0010\u0007J\t\u0010\f\u001a\u00020\u0003HÆ\u0003J\t\u0010\r\u001a\u00020\u0005HÆ\u0003J\u001d\u0010\u000e\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u0005HÆ\u0001J\u0013\u0010\u000f\u001a\u00020\u00102\b\u0010\u0011\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010\u0012\u001a\u00020\u0013HÖ\u0001J\t\u0010\u0014\u001a\u00020\u0005HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\b\u0010\tR\u0011\u0010\u0004\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\n\u0010\u000b¨\u0006\u0015"}, d2 = {"Lcom/zcplay/ext/cinema/CinemaSourcesDialog$ImportResult;", "", "source", "Lcom/zcplay/ext/cinema/CinemaSource;", "message", "", "<init>", "(Lcom/zcplay/ext/cinema/CinemaSource;Ljava/lang/String;)V", "getSource", "()Lcom/zcplay/ext/cinema/CinemaSource;", "getMessage", "()Ljava/lang/String;", "component1", "component2", "copy", "equals", "", "other", "hashCode", "", "toString", AirPlayCinemaExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static final /* data */ class ImportResult {
         private final String message;
@@ -2087,12 +2007,10 @@ public final class CinemaSourcesDialog {
             return importResult.copy(cinemaSource, str);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final CinemaSource getSource() {
             return this.source;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final String getMessage() {
             return this.message;
         }
@@ -2138,7 +2056,6 @@ public final class CinemaSourcesDialog {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void fpOpRunWork(String str, final Function0<? extends Object> function0) {
         if (this.closed) {
             return;
@@ -2171,7 +2088,6 @@ public final class CinemaSourcesDialog {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void runWork$lambda$94(final CinemaSourcesDialog cinemaSourcesDialog, Function0 function0, final CinemaPanel cinemaPanel) {
         final Object obj;
         try {
@@ -2209,7 +2125,6 @@ public final class CinemaSourcesDialog {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void runWork$lambda$94$lambda$93(CinemaSourcesDialog cinemaSourcesDialog, Object obj, CinemaPanel cinemaPanel) {
         String message;
         String strFpTheaterState;
@@ -2311,7 +2226,6 @@ public final class CinemaSourcesDialog {
         }
     }
 
-    /* JADX INFO: compiled from: CinemaSourcesDialog.kt */
     @Metadata(d1 = {"\u0000<\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010 \n\u0002\u0018\u0002\n\u0000\n\u0002\u0010$\n\u0002\u0018\u0002\n\u0002\u0010\u000e\n\u0002\b\u0010\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0010\b\n\u0002\b\u0002\b\u0082\b\u0018\u00002\u00020\u0001BQ\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0001\u0012\f\u0010\u0005\u001a\b\u0012\u0004\u0012\u00020\u00070\u0006\u0012*\u0010\b\u001a&\u0012\u001c\u0012\u001a\u0012\u0004\u0012\u00020\u000b\u0012\u0010\u0012\u000e\u0012\u0004\u0012\u00020\u000b\u0012\u0004\u0012\u00020\u000b0\t0\n\u0012\u0004\u0012\u00020\u000b0\t¢\u0006\u0004\b\f\u0010\rJ\t\u0010\u0016\u001a\u00020\u0003HÆ\u0003J\t\u0010\u0017\u001a\u00020\u0001HÆ\u0003J\u000f\u0010\u0018\u001a\b\u0012\u0004\u0012\u00020\u00070\u0006HÆ\u0003J-\u0010\u0019\u001a&\u0012\u001c\u0012\u001a\u0012\u0004\u0012\u00020\u000b\u0012\u0010\u0012\u000e\u0012\u0004\u0012\u00020\u000b\u0012\u0004\u0012\u00020\u000b0\t0\n\u0012\u0004\u0012\u00020\u000b0\tHÆ\u0003J[\u0010\u001a\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u00012\u000e\b\u0002\u0010\u0005\u001a\b\u0012\u0004\u0012\u00020\u00070\u00062,\b\u0002\u0010\b\u001a&\u0012\u001c\u0012\u001a\u0012\u0004\u0012\u00020\u000b\u0012\u0010\u0012\u000e\u0012\u0004\u0012\u00020\u000b\u0012\u0004\u0012\u00020\u000b0\t0\n\u0012\u0004\u0012\u00020\u000b0\tHÆ\u0001J\u0013\u0010\u001b\u001a\u00020\u001c2\b\u0010\u001d\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010\u001e\u001a\u00020\u001fHÖ\u0001J\t\u0010 \u001a\u00020\u000bHÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u000e\u0010\u000fR\u0011\u0010\u0004\u001a\u00020\u0001¢\u0006\b\n\u0000\u001a\u0004\b\u0010\u0010\u0011R\u0017\u0010\u0005\u001a\b\u0012\u0004\u0012\u00020\u00070\u0006¢\u0006\b\n\u0000\u001a\u0004\b\u0012\u0010\u0013R5\u0010\b\u001a&\u0012\u001c\u0012\u001a\u0012\u0004\u0012\u00020\u000b\u0012\u0010\u0012\u000e\u0012\u0004\u0012\u00020\u000b\u0012\u0004\u0012\u00020\u000b0\t0\n\u0012\u0004\u0012\u00020\u000b0\t¢\u0006\b\n\u0000\u001a\u0004\b\u0014\u0010\u0015¨\u0006!"}, d2 = {"Lcom/zcplay/ext/cinema/CinemaSourcesDialog$Loaded;", "", "snapshot", "Lcom/zcplay/ext/cinema/CinemaSourceSnapshot;", "outcome", "channels", "", "Lcom/zcplay/ext/cinema/CinemaChannel;", "names", "", "Lkotlin/Pair;", "", "<init>", "(Lcom/zcplay/ext/cinema/CinemaSourceSnapshot;Ljava/lang/Object;Ljava/util/List;Ljava/util/Map;)V", "getSnapshot", "()Lcom/zcplay/ext/cinema/CinemaSourceSnapshot;", "getOutcome", "()Ljava/lang/Object;", "getChannels", "()Ljava/util/List;", "getNames", "()Ljava/util/Map;", "component1", "component2", "component3", "component4", "copy", "equals", "", "other", "hashCode", "", "toString", AirPlayCinemaExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static final /* data */ class Loaded {
         private final List<CinemaChannel> channels;
@@ -2319,7 +2233,6 @@ public final class CinemaSourcesDialog {
         private final Object outcome;
         private final CinemaSourceSnapshot snapshot;
 
-        /* JADX WARN: Multi-variable type inference failed */
         public static /* synthetic */ Loaded copy$default(Loaded loaded, CinemaSourceSnapshot cinemaSourceSnapshot, Object obj, List list, Map map, int i, Object obj2) {
             if ((i & 1) != 0) {
                 cinemaSourceSnapshot = loaded.snapshot;
@@ -2336,12 +2249,10 @@ public final class CinemaSourcesDialog {
             return loaded.copy(cinemaSourceSnapshot, obj, list, map);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final CinemaSourceSnapshot getSnapshot() {
             return this.snapshot;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final Object getOutcome() {
             return this.outcome;
         }
@@ -2524,8 +2435,6 @@ public final class CinemaSourcesDialog {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX INFO: compiled from: CinemaSourcesDialog.kt */
     @Metadata(d1 = {"\u0000\u001a\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\f\b\u0082\u0004\u0018\u00002\u00020\u0001B\u000f\u0012\u0006\u0010\u0002\u001a\u00020\u0003¢\u0006\u0004\b\u0004\u0010\u0005R\u0011\u0010\u0006\u001a\u00020\u0007¢\u0006\b\n\u0000\u001a\u0004\b\b\u0010\tR\u0011\u0010\n\u001a\u00020\u0007¢\u0006\b\n\u0000\u001a\u0004\b\u000b\u0010\tR\u0011\u0010\f\u001a\u00020\u0001¢\u0006\b\n\u0000\u001a\u0004\b\r\u0010\u000eR\u0011\u0010\u000f\u001a\u00020\u0007¢\u0006\b\n\u0000\u001a\u0004\b\u0010\u0010\tR\u0011\u0010\u0011\u001a\u00020\u0007¢\u0006\b\n\u0000\u001a\u0004\b\u0012\u0010\t¨\u0006\u0013"}, d2 = {"Lcom/zcplay/ext/cinema/CinemaSourcesDialog$ChannelRow;", "Landroid/widget/LinearLayout;", "panel", "Lcom/zcplay/ext/cinema/CinemaPanel;", "<init>", "(Lcom/zcplay/ext/cinema/CinemaSourcesDialog;Lcom/zcplay/ext/cinema/CinemaPanel;)V", "title", "Landroid/widget/TextView;", "getTitle", "()Landroid/widget/TextView;", "detail", "getDetail", "tapArea", "getTapArea", "()Landroid/widget/LinearLayout;", "verify", "getVerify", "star", "getStar", AirPlayCinemaExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = 48)
     final class ChannelRow extends LinearLayout {
         private final TextView detail;
@@ -2535,7 +2444,6 @@ public final class CinemaSourcesDialog {
         private final TextView title;
         private final TextView verify;
 
-        /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
         public ChannelRow(CinemaSourcesDialog cinemaSourcesDialog, CinemaPanel cinemaPanel) {
             super(cinemaSourcesDialog.activity);
             Intrinsics.checkNotNullParameter(cinemaPanel, "panel");
@@ -2586,24 +2494,19 @@ public final class CinemaSourcesDialog {
             return this.detail;
         }
 
-        /* JADX INFO: renamed from: fpFetchTapArea, reason: from getter */
         public final LinearLayout getTapArea() {
             return this.tapArea;
         }
 
-        /* JADX INFO: renamed from: fpFetchConfirm, reason: from getter */
         public final TextView getVerify() {
             return this.verify;
         }
 
-        /* JADX INFO: renamed from: fpFetchStar, reason: from getter */
         public final TextView getStar() {
             return this.star;
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX INFO: compiled from: CinemaSourcesDialog.kt */
     @Metadata(d1 = {"\u00004\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\b\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\t\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\b\u0082\u0004\u0018\u00002\u00020\u0001B\u000f\u0012\u0006\u0010\u0002\u001a\u00020\u0003¢\u0006\u0004\b\u0004\u0010\u0005J\b\u0010\u0006\u001a\u00020\u0007H\u0016J\u0010\u0010\b\u001a\u00020\t2\u0006\u0010\n\u001a\u00020\u0007H\u0016J\u0010\u0010\u000b\u001a\u00020\f2\u0006\u0010\n\u001a\u00020\u0007H\u0016J\"\u0010\r\u001a\u00020\u000e2\u0006\u0010\n\u001a\u00020\u00072\b\u0010\u000f\u001a\u0004\u0018\u00010\u000e2\u0006\u0010\u0010\u001a\u00020\u0011H\u0016R\u000e\u0010\u0002\u001a\u00020\u0003X\u0082\u0004¢\u0006\u0002\n\u0000¨\u0006\u0012"}, d2 = {"Lcom/zcplay/ext/cinema/CinemaSourcesDialog$ChannelAdapter;", "Landroid/widget/BaseAdapter;", "panel", "Lcom/zcplay/ext/cinema/CinemaPanel;", "<init>", "(Lcom/zcplay/ext/cinema/CinemaSourcesDialog;Lcom/zcplay/ext/cinema/CinemaPanel;)V", "getCount", "", "getItem", "Lcom/zcplay/ext/cinema/CinemaChannel;", "position", "getItemId", "", "getView", "Landroid/view/View;", "convertView", "parent", "Landroid/view/ViewGroup;", AirPlayCinemaExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = 48)
     final class ChannelAdapter extends BaseAdapter {
         private final CinemaPanel panel;
@@ -2630,8 +2533,6 @@ public final class CinemaSourcesDialog {
             return (CinemaChannel) this.this$0.rows.get(position);
         }
 
-        /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
-        /* JADX WARN: Code duplicated, block: B:42:0x0104  */
         @Override // android.widget.Adapter
         public View getView(int position, View convertView, ViewGroup parent) throws NoWhenBranchMatchedException {
             String str;
@@ -2739,12 +2640,10 @@ public final class CinemaSourcesDialog {
             return channelRow;
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final void getView$lambda$1(CinemaSourcesDialog cinemaSourcesDialog, CinemaChannel cinemaChannel, View view) {
             cinemaSourcesDialog.fpConfirmChannels(CollectionsKt.listOf(cinemaChannel));
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final void getView$lambda$2(CinemaSourcesDialog cinemaSourcesDialog, CinemaChannel cinemaChannel, View view) {
             if (!cinemaSourcesDialog.busy) {
                 cinemaSourcesDialog.play(cinemaChannel);
@@ -2753,7 +2652,6 @@ public final class CinemaSourcesDialog {
             }
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final void getView$lambda$4(final CinemaSourcesDialog cinemaSourcesDialog, final CinemaChannel cinemaChannel, View view) {
             cinemaSourcesDialog.fpOpRunWork(cinemaSourcesDialog.zh ? "正在保存收藏…" : "Saving favorites…", new Function0() { // from class: com.zcplay.ext.cinema.CinemaSourcesDialog$ChannelAdapter$$ExternalSyntheticLambda0
                 public final Object invoke() {
@@ -2762,7 +2660,6 @@ public final class CinemaSourcesDialog {
             });
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final Object getView$lambda$4$lambda$3(CinemaSourcesDialog cinemaSourcesDialog, CinemaChannel cinemaChannel) {
             cinemaSourcesDialog.library.fpFlipFavorite(cinemaChannel);
             return "";
@@ -2782,7 +2679,6 @@ public final class CinemaSourcesDialog {
         return str2 + size + str3 + str;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void toast(String message) {
         Toast.makeText(this.activity, message, 0).show();
     }

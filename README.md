@@ -9,13 +9,13 @@
 
   <p>
     <img src="https://img.shields.io/badge/Platform-Android%2010%2B%20Head%20Unit-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Platform" />
-    <img src="https://img.shields.io/badge/App-ZCarPlay%20v1.0.9-0D9488?style=flat-square" alt="App Version" />
+    <img src="https://img.shields.io/badge/App-ZCarPlay%20v1.0.10-0D9488?style=flat-square" alt="App Version" />
     <img src="https://img.shields.io/badge/Extensions-10%20Built--in-2563EB?style=flat-square" alt="Extensions" />
-    <img src="https://img.shields.io/badge/UI-Aurora%20Liquid%20Carbon-16A34A?style=flat-square" alt="Aurora UI" />
+    <img src="https://img.shields.io/badge/License-GPL--3.0-16A34A?style=flat-square" alt="License GPL-3.0" />
   </p>
 
   <p>
-    🌐 <strong>官方网站</strong>：<a href="https://zeekrplay.cyou/">https://zeekrplay.cyou</a>（含全球 CDN 极速下载与版本发布说明）
+    🌐 <strong>官方网站</strong>：<a href="https://zeekrplay.cyou/">https://zeekrplay.cyou</a>（最新安装包下载、图文安装教程与版本说明）
   </p>
 
   <p>
@@ -35,15 +35,11 @@
 
   <p>
     <a href="https://zeekrplay.cyou/">
-      <img src="https://img.shields.io/badge/%E5%AE%98%E6%96%B9%E7%BD%91%E7%AB%99%20%C2%B7%20CDN%20%E6%9E%81%E9%80%9F%E4%B8%8B%E8%BD%BD-zeekrplay.cyou-0D9488?style=for-the-badge&logo=cloudflare&logoColor=white" alt="官方网站 CDN 极速下载" />
+      <img src="https://img.shields.io/badge/%E5%AE%98%E6%96%B9%E7%BD%91%E7%AB%99%20%C2%B7%20%E8%8E%B7%E5%8F%96%E6%9C%80%E6%96%B0%E5%AE%89%E8%A3%85%E5%8C%85-zeekrplay.cyou-0D9488?style=for-the-badge" alt="前往官方网站获取最新安装包" />
     </a>
     &nbsp;
-    <a href="https://zeekrplay.cyou/latest.apk">
-      <img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20CDN%20%E7%9B%B4%E9%93%BE%E4%B8%8B%E8%BD%BD-ZCarPlay%20v1.0.9-16A34A?style=for-the-badge&logo=android&logoColor=white" alt="直接下载最新 APK" />
-    </a>
-    &nbsp;
-    <a href="https://gitlab.com/oox0241/ZCarPlay-ZKPlay-Zeekr/-/raw/main/ZCarPlay-v1.0.9.apk?inline=false">
-      <img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20GitLab%20%E5%A4%87%E7%94%A8%E4%B8%8B%E8%BD%BD-v1.0.9-2563EB?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab 备用直链下载" />
+    <a href="./CHANGELOG.md">
+      <img src="https://img.shields.io/badge/%E6%9B%B4%E6%96%B0%E6%97%A5%E5%BF%97-v1.0.10-2563EB?style=for-the-badge" alt="查看更新日志" />
     </a>
   </p>
 
@@ -63,7 +59,7 @@
 
 - **极氪 8295 车机深度适配**：适配极氪 **001 / 007 / 007GT / 009 / 7X / 9X / X / MIX** 等主流座舱平台，只读对接车机原生车辆信号通道，提供精准轮速、档位、电量、续航、胎压与仪表投射体验。
 - **通用 Android 10+ / AAOS 车机兼容**：其他 Android 10 及以上车机同样支持无线 / 有线 CarPlay、AirPlay 影院与座舱声学扩展（车辆总线按需自动降级为标准 AAOS 接口）。
-- **免 CarPlay 盒子 · 单包直装**：无需外接硬件盒子、无需 Root 或越狱，通过 ZEELoad 或 ADB 安装单个 APK 即可开箱使用。
+- **免 CarPlay 盒子 · 单包直装**：无需外接硬件盒子、无需 Root 或越狱，前往官网获取安装包后按教程安装即可开箱使用。
 
 ---
 
@@ -131,41 +127,23 @@
 
 ## 🚀 快速安装指南
 
-### 第一步：获取安装包
+### 第一步：前往官网获取安装包
 
-- **官方网站（推荐，含全球 CDN 加速）**：👉 [**https://zeekrplay.cyou**](https://zeekrplay.cyou/)（永久最新包直链：[`latest.apk`](https://zeekrplay.cyou/latest.apk)）
-- **GitLab 备用一键直链下载**：👉 [**点击直接下载 `ZCarPlay-v1.0.9.apk`**](https://gitlab.com/oox0241/ZCarPlay-ZKPlay-Zeekr/-/raw/main/ZCarPlay-v1.0.9.apk?inline=false)
-- **查看发布版本与标签记录**：前往本仓库 [**Tags / 版本发布页**](https://gitlab.com/oox0241/ZCarPlay-ZKPlay-Zeekr/-/tags)（或直接使用仓库根目录的 [`ZCarPlay-v1.0.9.apk`](./ZCarPlay-v1.0.9.apk)）
+> 本代码仓库仅托管源码、变更日志与校验清单，不托管二进制安装包。
+
+- **官方网站（统一发布入口）**：👉 [**https://zeekrplay.cyou**](https://zeekrplay.cyou/)
+- **版本更新说明**：查看本仓库 [`CHANGELOG.md`](./CHANGELOG.md)
+- **完整性校验**：从官网下载安装包后，可对照本仓库 [`SHA256SUMS.txt`](./SHA256SUMS.txt) 核对 SHA-256 哈希值
 
 > 💡 后续有新版本发布时，应用内会提示前往官方网站 **[https://zeekrplay.cyou](https://zeekrplay.cyou/)** 获取最新安装包（不在应用内静默下载或强制安装）。
 
-下载后可对照 [`SHA256SUMS.txt`](./SHA256SUMS.txt) 校验安装包完整性。
-
 ### 第二步：安装到车机
 
-#### 方式 A：免 Root 免 ADB 侧载（推荐 — ZEELoad 便携包 / AI 一键辅助）
-
-官网已直接提供整理好的 **ZEELoad（极载）Windows / macOS 安装包** 与保姆级图文教程（含 Windows 关闭防火墙、macOS 互联网共享热点完整路径）：
-- **Windows 便携免配版（内置 Python 3.12 + mitmproxy + WinDivert）**：[`ZEELoad-Windows-x64.zip`](https://zeekrplay.cyou/downloads/ZEELoad-Windows-x64.zip)
-- **macOS 一键脚本版**：[`ZEELoad-macOS.zip`](https://zeekrplay.cyou/downloads/ZEELoad-macOS.zip)
-- **开源上游仓库**：[ZEELoad (`jxza/Z`)](https://github.com/jxza/Z) · [备用镜像 (`lsyhsxn/ZEELoad`)](https://github.com/lsyhsxn/ZEELoad)
-
-> 💡 **不会配环境 / 不想自己折腾？直接把下面提示词发给 AI（WorkBuddy / ChatGPT / Claude / Cursor / Codex）一步步带你装！**
->
-> **Windows 用户复制发送给 AI：**
-> ```text
-> 我是 Windows 电脑，想把极氪车机软件 ZCarPlay-v1.0.9.apk 安装到我的极氪车机上。我已经从官网 https://zeekrplay.cyou/ 下载了 ZCarPlay-v1.0.9.apk 和免装环境的便携包 ZEELoad-Windows-x64.zip（解压后有 ZEELoad.bat、sideload.bat、selftest.bat 和 使用教程-Windows.md）。请你一步步指导我操作（或直接帮我执行）：1）检查完整解压路径；2）临时关闭 Windows Defender 防火墙（域/专用/公用）以及代理软件的 TUN 模式；3）打开 Windows 移动热点并让极氪车机连上；4）以管理员权限运行 ZEELoad.bat 选择透明重定向模式并加载 ZCarPlay-v1.0.9.apk；5）指导我在车机应用商店点开任意已装应用触发「更新」完成替换安装，并在安装结束后提醒我恢复防火墙。
-> ```
->
-> **macOS 用户复制发送给 AI：**
-> ```text
-> 我是 macOS 电脑，想把极氪车机软件 ZCarPlay-v1.0.9.apk 安装到我的极氪车机上。我已经从官网 https://zeekrplay.cyou/ 下载了 ZCarPlay-v1.0.9.apk 和 ZEELoad-macOS.zip（解压后有 一键侧载安装.command、检查环境.command、停止并恢复.command 和 使用教程-macOS.md）。请你一步步带我操作（能自动执行的命令直接帮我跑）：1）解除下载目录的 quarantine 隔离属性；2）检查/创建 Python 3.12+ 虚拟环境并安装 mitmproxy>=12.3；3）确认电脑通过有线网口或 iPhone USB 联网，指导我在「系统设置 → 通用 → 共享 → 互联网共享」开启 Wi-Fi 热点并关闭防火墙与代理 TUN 模式；4）运行 一键侧载安装.command 载入 ZCarPlay-v1.0.9.apk；5）指导我在车机应用商店触发更新完成安装，最后运行 停止并恢复.command 清理 pf 规则。
-> ```
-
-#### 方式 B：已开启车机 ADB 的进阶用户
+- **免 Root 车机安装（推荐）**：请前往官方网站 [**https://zeekrplay.cyou**](https://zeekrplay.cyou/) 查看完整的 Windows / macOS 图文安装说明与常见问题指引。
+- **已开启 ADB 的车机**：下载安装包并完成哈希校验后，直接执行：
 
 ```bash
-adb install -r ZCarPlay-v1.0.9.apk
+adb install -r ZCarPlay-v1.0.10.apk
 ```
 
 ---
@@ -185,8 +163,8 @@ ZCarPlay/
 ├── assets/
 │   ├── banner.svg                    # 项目矢量头图
 │   └── icon.png                      # ZCarPlay 应用图标（512px）
-├── ZCarPlay-v1.0.9.apk               # 全扩展整合成品安装包（14.81 MB）
-├── SHA256SUMS.txt                    # 安装包 SHA-256 校验清单
+├── LICENSE                           # GNU GPL-3.0 开源协议
+├── SHA256SUMS.txt                    # 官网发布包 SHA-256 校验清单
 ├── CHANGELOG.md                      # 版本变更记录
 ├── README.md                         # 项目文档
 └── src/                              # 业务源码
@@ -201,9 +179,9 @@ ZCarPlay/
 ## ❓ 常见问题
 
 <details>
-<summary><b>Q1：从旧版本升级到 ZCarPlay v1.0.9 需要卸载吗？</b></summary>
+<summary><b>Q1：从旧版本升级到 ZCarPlay v1.0.10 需要卸载吗？</b></summary>
 
-不需要。`ZCarPlay v1.0.9` 延续原正式版签名，旧版本直接覆盖安装即可升级为全新 `ZCarPlay` 图标与界面；少量个性化偏好（如手动热点 IP、仪表导航、通话路由、转向补盲等）首次升级后按需重新确认一次即可。若此前装过其他签名版本导致安装冲突，请先卸载后再安装。
+不需要。`ZCarPlay v1.0.10` 延续原正式版签名，旧版本直接覆盖安装即可升级为全新 `ZCarPlay` 图标与界面；少量个性化偏好（如手动热点 IP、仪表导航、通话路由、转向补盲等）首次升级后按需重新确认一次即可。若此前装过其他签名版本导致安装冲突，请先卸载后再安装。
 </details>
 
 <details>
@@ -220,14 +198,13 @@ ZCarPlay/
 
 ---
 
-## 🌐 English Summary & Search Guide
+## 🌐 English Summary
 
-**ZCarPlay (ZKPlay / ZeekrPlay)** is an all-in-one wired & 5GHz wireless **Apple CarPlay APK** suite built for **Zeekr** head units (**Zeekr 001 / Zeekr 007 / Zeekr 007GT / Zeekr 009 / Zeekr 7X / Zeekr 9X / Zeekr X / Zeekr MIX**, Qualcomm Snapdragon **8295** / Android 10+ / AAOS) — boxless (no external CarPlay dongle), no root, single APK ready out of the box via ZEELoad or ADB.
+**ZCarPlay** is an open-source wired & 5GHz wireless Apple CarPlay suite tailored for Zeekr Qualcomm 8295 and Android 10+ / AAOS head units, adapted from [`shilapi/xcertplay`](https://github.com/shilapi/xcertplay) (GPL-3.0).
 
-- **Wireless & Wired CarPlay + Native Wheel-Speed Navigation (`$PASCD`)**: Read-only vehicle bus integration for accurate tunnel/garage GPS navigation, cluster map projection, steering wheel keys, and live vehicle telemetry sidebar.
-- **10 Built-in Hot-Toggleable Extensions**: 7.1.4 Surround Upmix, 10-band Parametric Car DSP EQ with SVC, Native Dolby Atmos (APAC / E-AC-3 JOC), Turn-Signal Blind-Spot Camera, 1080p Streaming Rearview Mirror, AirPlay Cinema & DLNA, Secondary-Screen Casting, Performance Telemetry, and Speed-Unlimited Exterior Megaphone.
-- **Official Website & Global CDN Download**: [https://zeekrplay.cyou](https://zeekrplay.cyou/)
-- **Keywords**: `ZCarPlay`, `ZKPlay`, `ZeekrPlay`, `Zeekr CarPlay`, `Zeekr 001 CarPlay`, `Zeekr 007 CarPlay`, `Zeekr 7X CarPlay`, `Zeekr 009 CarPlay`, `Zeekr 8295 CarPlay`, `Wireless CarPlay APK`, `AAOS CarPlay`, `极氪 CarPlay`, `极氪无线 CarPlay`, `极氪免盒子 CarPlay`, `极氪 8295 CarPlay`, `极氪转向补盲`, `极氪流媒体后视镜`
+- **Wireless & Wired CarPlay + Native Wheel-Speed Navigation (`$PASCD`)**: Read-only vehicle bus integration for tunnel/garage GPS navigation, cluster map projection, steering wheel keys, and a live vehicle telemetry sidebar.
+- **10 Built-in Hot-Toggleable Extensions**: 7.1.4 Surround Upmix, 10-band Parametric Car DSP EQ with SVC, Native Dolby Atmos (APAC / E-AC-3 JOC), Turn-Signal Blind-Spot Camera, 1080p Streaming Rearview Mirror, AirPlay Cinema & DLNA, Secondary-Screen Casting, Performance Telemetry, and Exterior Megaphone.
+- **Official Website & Installation Guide**: [https://zeekrplay.cyou](https://zeekrplay.cyou/)
 
 ---
 
@@ -236,8 +213,16 @@ ZCarPlay/
 - **只读与诊断说明**：所有车辆总线读取均为只读操作；在开启诊断上报时，应用会采集运行状态、崩溃与进程关键诊断日志（日志文本自动脱敏 MAC/IP/VIN/口令/令牌/手机号/邮箱/设备名等字段），并附带车型识别信息（含 VIN、IHU ID、Android ID、只读系统属性与相关系统包版本），仅用于车型兼容性适配与稳定性修复。
 - **行车安全**：请在驻车安全环境下完成安装与设置，行车过程中请严格遵守交通法规并专注驾驶；因使用本项目产生的任何风险由使用者自行承担。
 
-## 📄 许可与商标声明
+## 📄 开源协议、上游致谢与商标声明
 
-- **非商业使用**：本项目仅供个人学习、技术研究与自用，禁止任何形式的收费分发、二次打包倒卖或商业用途。
-- **商标归属**：Apple、CarPlay、AirPlay、Dolby Atmos、Zeekr（极氪）等名称与商标归各自权利人所有，本项目与上述厂商无任何官方关联。
-- **第三方组件**：项目中涉及的第三方开源组件（如 lwIP、Speex、AndroidX Media3 等）均遵循其各自原有开源协议。
+- **开源协议**：本项目遵循 **GNU General Public License v3.0（GPL-3.0）** 开源协议，完整条款详见 [`LICENSE`](./LICENSE)。
+- **上游项目致谢**：核心 CarPlay 协议栈与底层传输框架基于开源项目 **[shilapi/xcertplay](https://github.com/shilapi/xcertplay)**（GPL-3.0）进行车机深度适配与功能扩展；同时致谢其上游参考项目 [LIVI](https://github.com/f-io/LIVI) 与 [showcase](https://github.com/amineross/showcase)。
+- **第三方开源组件**：项目使用或集成的第三方开源组件均遵循其各自原有开源协议：
+  - **lwIP**（BSD-3-Clause）— 有线 USB NCM 轻量化 TCP/IP 协议栈
+  - **Speex / SpeexDSP**（BSD-3-Clause）— 车载通话回声消除（AEC）
+  - **AndroidX / Jetpack & Media3**（Apache-2.0）— 音视频解码播放与 Android 兼容层
+  - **Bouncy Castle**（MIT / Bouncy Castle License）— ASN.1 / X.509 证书解析与加密组件
+  - **Concentus**（BSD-3-Clause）— Opus 音频解码
+  - **ZXing**（Apache-2.0）— 配网与投屏二维码生成
+  - **Kotlin Standard Library & kotlinx.coroutines**（Apache-2.0）— Kotlin 运行时与协程库
+- **商标与非官方声明**：Apple、CarPlay、AirPlay、Dolby Atmos、Zeekr（极氪）等名称与商标归各自权利人所有，本项目为独立社区开源适配项目，与上述厂商无任何官方关联。

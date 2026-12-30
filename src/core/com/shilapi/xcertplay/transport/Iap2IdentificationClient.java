@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.transport;
 
-/* JADX INFO: compiled from: Iap2IdentificationClient.kt */
 @kotlin.Metadata(d1 = {"\u00000\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\t\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u000e\n\u0002\b\u0002\u0018\u0000 \u000f2\u00020\u0001:\u0001\u000fB\u000f\u0012\u0006\u0010\u0002\u001a\u00020\u0003¢\u0006\u0004\b\u0004\u0010\u0005J.\u0010\u0006\u001a\u00020\u00072\u0006\u0010\b\u001a\u00020\t2\b\b\u0002\u0010\n\u001a\u00020\u000b2\u0014\b\u0002\u0010\f\u001a\u000e\u0012\u0004\u0012\u00020\u000e\u0012\u0004\u0012\u00020\u00070\rR\u000e\u0010\u0002\u001a\u00020\u0003X\u0082\u0004¢\u0006\u0002\n\u0000¨\u0006\u0010"}, d2 = {"Lcom/shilapi/xcertplay/transport/Iap2IdentificationClient;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "session", "Lcom/shilapi/xcertplay/iap2/session/Iap2Session;", "<init>", "(Lcom/shilapi/xcertplay/iap2/session/Iap2Session;)V", "identify", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "config", "Lcom/shilapi/xcertplay/transport/Iap2IdentificationConfig;", "timeoutMillis", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "onProgress", "Lkotlin/Function1;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Companion", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class Iap2IdentificationClient {
     private static final int ACCESSORY_WIFI_CONFIGURATION_INFORMATION = 22275;
@@ -17,7 +16,6 @@ public final class Iap2IdentificationClient {
     private static final int STOP_LOCATION_INFORMATION = 65532;
     private final com.shilapi.xcertplay.iap2.session.Iap2Session session;
 
-    /* JADX INFO: renamed from: Companion, reason: from kotlin metadata */
     public static final com.shilapi.xcertplay.transport.Iap2IdentificationClient.Companion INSTANCE = new com.shilapi.xcertplay.transport.Iap2IdentificationClient.Companion(null);
     private static final int POWER_SOURCE_UPDATE = 44547;
     private static final int CARPLAY_START_SESSION = 17153;
@@ -33,7 +31,6 @@ public final class Iap2IdentificationClient {
         this.session = iap2Session;
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
     public static /* synthetic */ void identify$default(com.shilapi.xcertplay.transport.Iap2IdentificationClient iap2IdentificationClient, com.shilapi.xcertplay.transport.Iap2IdentificationConfig iap2IdentificationConfig, long j, kotlin.jvm.functions.Function1 function1, int i, java.lang.Object obj) throws com.shilapi.xcertplay.transport.Iap2IdentificationException, com.shilapi.xcertplay.transport.IphoneUsbException {
         if ((i & 2) != 0) {
             j = 10000;
@@ -48,7 +45,6 @@ public final class Iap2IdentificationClient {
         iap2IdentificationClient.fpOpIdentify(iap2IdentificationConfig, j, function1);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit identify$lambda$0(java.lang.String str) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, com.shilapi.xcertplay.AppLocale.ITALIAN);
         return kotlin.Unit.INSTANCE;
@@ -60,7 +56,6 @@ public final class Iap2IdentificationClient {
         INSTANCE.exchange$shared(new com.shilapi.xcertplay.transport.Iap2IdentificationClient$identify$2(this.session), new com.shilapi.xcertplay.transport.Iap2IdentificationClient$identify$3(this.session), new com.shilapi.xcertplay.transport.Iap2IdentificationClient$identify$4(this.session), iap2IdentificationConfig, j, function1);
     }
 
-    /* JADX INFO: compiled from: Iap2IdentificationClient.kt */
     @kotlin.Metadata(d1 = {"\u0000n\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\t\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\u000e\n\u0002\b\u0002\n\u0002\u0010\b\n\u0002\b\b\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010 \n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\"\n\u0002\b\u0006\n\u0002\u0010\u0015\n\u0002\b\f\b\u0086\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003Ju\u0010\u0004\u001a\u00020\u00052\u0012\u0010\u0006\u001a\u000e\u0012\u0004\u0012\u00020\b\u0012\u0004\u0012\u00020\t0\u00072\u0014\u0010\n\u001a\u0010\u0012\u0004\u0012\u00020\b\u0012\u0006\u0012\u0004\u0018\u00010\u000b0\u00072\u0018\u0010\f\u001a\u0014\u0012\u0004\u0012\u00020\u000b\u0012\u0004\u0012\u00020\b\u0012\u0004\u0012\u00020\u00050\r2\u0006\u0010\u000e\u001a\u00020\u000f2\u0006\u0010\u0010\u001a\u00020\b2\u0012\u0010\u0011\u001a\u000e\u0012\u0004\u0012\u00020\u0012\u0012\u0004\u0012\u00020\u00050\u0007H\u0000¢\u0006\u0002\b\u0013J\u0015\u0010\u001d\u001a\u00020\u001e2\u0006\u0010\u001f\u001a\u00020\u000bH\u0000¢\u0006\u0002\b J \u0010!\u001a\u0004\u0018\u00010\"2\f\u0010#\u001a\b\u0012\u0004\u0012\u00020%0$2\u0006\u0010&\u001a\u00020\u0015H\u0002J\u0019\u0010'\u001a\n\u0012\u0004\u0012\u00020\u0015\u0018\u00010(*\u00020\u001eH\u0000¢\u0006\u0002\b)J\u001e\u0010*\u001a\u00020\u000b2\u0006\u0010\u000e\u001a\u00020\u000f2\u000e\b\u0002\u0010+\u001a\b\u0012\u0004\u0012\u00020\u00150(J\u0010\u0010,\u001a\u00020\b2\u0006\u0010-\u001a\u00020\bH\u0002R\u000e\u0010\u0014\u001a\u00020\u0015X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0016\u001a\u00020\u0015X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0017\u001a\u00020\u0015X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0018\u001a\u00020\u0015X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0019\u001a\u00020\bX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u001a\u001a\u00020\bX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u001b\u001a\u00020\bX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u001c\u001a\u00020\u0015X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010.\u001a\u00020/X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u00100\u001a\u00020/X\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u00101\u001a\b\u0012\u0004\u0012\u00020\u00150(X\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u00102\u001a\b\u0012\u0004\u0012\u00020\u00150(X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u00103\u001a\u00020\u0015X\u0082T¢\u0006\u0002\n\u0000R\u000e\u00104\u001a\u00020\u0015X\u0082T¢\u0006\u0002\n\u0000R\u000e\u00105\u001a\u00020\u0015X\u0082T¢\u0006\u0002\n\u0000R\u000e\u00106\u001a\u00020\u0015X\u0082T¢\u0006\u0002\n\u0000R\u000e\u00107\u001a\u00020\u0015X\u0082T¢\u0006\u0002\n\u0000R\u000e\u00108\u001a\u00020\u0015X\u0082T¢\u0006\u0002\n\u0000R\u000e\u00109\u001a\u00020\u0015X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010:\u001a\u00020/X\u0082\u0004¢\u0006\u0002\n\u0000¨\u0006;"}, d2 = {"Lcom/shilapi/xcertplay/transport/Iap2IdentificationClient$Companion;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "exchange", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "awaitReady", "Lkotlin/Function1;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "recv", "Lcom/shilapi/xcertplay/iap2/wire/Iap2Frame;", "send", "Lkotlin/Function2;", "config", "Lcom/shilapi/xcertplay/transport/Iap2IdentificationConfig;", "timeoutMillis", "onProgress", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "exchange$shared", "START_IDENTIFICATION", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "IDENTIFICATION_INFORMATION", "IDENTIFICATION_ACCEPTED", "IDENTIFICATION_REJECTED", "DEFAULT_TIMEOUT_MILLIS", "MAXIMUM_TIMEOUT_MILLIS", "NANOS_PER_MILLISECOND", "MAX_REJECTED_MESSAGE_IDS", "identificationRejection", "Lcom/shilapi/xcertplay/transport/Iap2IdentificationException$Rejected;", "frame", "identificationRejection$shared", "rejectedMessageList", "Lcom/shilapi/xcertplay/transport/Iap2RejectedMessageList;", "parameters", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Lcom/shilapi/xcertplay/iap2/wire/Iap2Parameter;", "id", "omittableMessages", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "omittableMessages$shared", "identificationInformation", "omitted", "remainingMillis", "deadlineNanos", "MESSAGES_SENT_BY_ACCESSORY", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "MESSAGES_RECEIVED_FROM_PHONE", "MESSAGE_LIST_PARAMETERS", "AUTHENTICATION_MESSAGES", "POWER_SOURCE_UPDATE", "CARPLAY_AVAILABILITY", "CARPLAY_START_SESSION", "ACCESSORY_WIFI_CONFIGURATION_INFORMATION", "LOCATION_INFORMATION", "START_LOCATION_INFORMATION", "STOP_LOCATION_INFORMATION", "WIRELESS_PHONE_MESSAGES", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final class Companion {
         public /* synthetic */ Companion(kotlin.jvm.internal.DefaultConstructorMarker defaultConstructorMarker) {
@@ -199,7 +194,6 @@ public final class Iap2IdentificationClient {
             return null;
         }
 
-        /* JADX WARN: Multi-variable type inference failed */
         public static /* synthetic */ com.shilapi.xcertplay.iap2.wire.Iap2Frame identificationInformation$default(com.shilapi.xcertplay.transport.Iap2IdentificationClient.Companion companion, com.shilapi.xcertplay.transport.Iap2IdentificationConfig iap2IdentificationConfig, java.util.Set set, int i, java.lang.Object obj) {
             if ((i & 2) != 0) {
                 set = kotlin.collections.SetsKt.emptySet();
@@ -302,7 +296,6 @@ public final class Iap2IdentificationClient {
             return iap2BodyBuilderOf.build();
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final kotlin.Unit identificationInformation$lambda$15$lambda$9(com.shilapi.xcertplay.transport.Iap2IdentificationConfig iap2IdentificationConfig, com.shilapi.xcertplay.iap2.body.Iap2BodyBuilder iap2BodyBuilder) {
             kotlin.jvm.internal.Intrinsics.checkNotNullParameter(iap2BodyBuilder, "$this$group");
             iap2BodyBuilder.u8(0, 1);
@@ -311,7 +304,6 @@ public final class Iap2IdentificationClient {
             return kotlin.Unit.INSTANCE;
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final kotlin.Unit identificationInformation$lambda$15$lambda$10(com.shilapi.xcertplay.transport.Iap2IdentificationConfig iap2IdentificationConfig, com.shilapi.xcertplay.iap2.body.Iap2BodyBuilder iap2BodyBuilder) {
             kotlin.jvm.internal.Intrinsics.checkNotNullParameter(iap2BodyBuilder, "$this$group");
             iap2BodyBuilder.u16(0, 0);
@@ -322,7 +314,6 @@ public final class Iap2IdentificationClient {
             return kotlin.Unit.INSTANCE;
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final kotlin.Unit identificationInformation$lambda$15$lambda$11(com.shilapi.xcertplay.transport.Iap2WirelessIdentification iap2WirelessIdentification, com.shilapi.xcertplay.iap2.body.Iap2BodyBuilder iap2BodyBuilder) {
             kotlin.jvm.internal.Intrinsics.checkNotNullParameter(iap2BodyBuilder, "$this$group");
             iap2BodyBuilder.u16(0, 0);
@@ -334,7 +325,6 @@ public final class Iap2IdentificationClient {
             return kotlin.Unit.INSTANCE;
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final kotlin.Unit identificationInformation$lambda$15$lambda$12(com.shilapi.xcertplay.transport.Iap2WirelessIdentification iap2WirelessIdentification, com.shilapi.xcertplay.iap2.body.Iap2BodyBuilder iap2BodyBuilder) {
             kotlin.jvm.internal.Intrinsics.checkNotNullParameter(iap2BodyBuilder, "$this$group");
             iap2BodyBuilder.u16(0, 1);
@@ -346,7 +336,6 @@ public final class Iap2IdentificationClient {
             return kotlin.Unit.INSTANCE;
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final kotlin.Unit identificationInformation$lambda$15$lambda$13(com.shilapi.xcertplay.transport.Iap2IdentificationConfig iap2IdentificationConfig, com.shilapi.xcertplay.iap2.body.Iap2BodyBuilder iap2BodyBuilder) {
             kotlin.jvm.internal.Intrinsics.checkNotNullParameter(iap2BodyBuilder, "$this$group");
             iap2BodyBuilder.u16(0, 0);
@@ -359,7 +348,6 @@ public final class Iap2IdentificationClient {
             return kotlin.Unit.INSTANCE;
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final kotlin.Unit identificationInformation$lambda$15$lambda$14(com.shilapi.xcertplay.iap2.body.Iap2BodyBuilder iap2BodyBuilder) {
             kotlin.jvm.internal.Intrinsics.checkNotNullParameter(iap2BodyBuilder, "$this$group");
             iap2BodyBuilder.u16(0, 42);

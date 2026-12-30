@@ -1,10 +1,8 @@
 package com.shilapi.xcertplay.transport;
 
-/* JADX INFO: compiled from: Iap2IdentificationClient.kt */
 @kotlin.Metadata(d1 = {"\u0000\"\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0002\u0010\u001c\n\u0002\u0010\b\n\u0000\u001a\u001c\u0010\u0000\u001a\u00020\u0001*\u00020\u00012\u0006\u0010\u0002\u001a\u00020\u00032\u0006\u0010\u0004\u001a\u00020\u0005H\u0000\u001a\u0012\u0010\u0006\u001a\u00020\u0007*\b\u0012\u0004\u0012\u00020\t0\bH\u0002¨\u0006\n"}, d2 = {"forWirelessLink", "Lcom/shilapi/xcertplay/transport/Iap2IdentificationConfig;", "role", "Lcom/shilapi/xcertplay/transport/Iap2WirelessLinkRole;", "wirelessIdentification", "Lcom/shilapi/xcertplay/transport/Iap2WirelessIdentification;", "hexadecimalIds", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "shared"}, k = 2, mv = {2, 2, 0}, xi = 48)
 public final class Iap2IdentificationClientKt {
 
-    /* JADX INFO: compiled from: Iap2IdentificationClient.kt */
     @kotlin.Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
     public static final /* synthetic */ class WhenMappings {
         public static final /* synthetic */ int[] $EnumSwitchMapping$0;
@@ -23,7 +21,6 @@ public final class Iap2IdentificationClientKt {
         }
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     public static final com.shilapi.xcertplay.transport.Iap2IdentificationConfig fpForRadioLink(com.shilapi.xcertplay.transport.Iap2IdentificationConfig iap2IdentificationConfig, com.shilapi.xcertplay.transport.Iap2WirelessLinkRole iap2WirelessLinkRole, com.shilapi.xcertplay.transport.Iap2WirelessIdentification iap2WirelessIdentification) throws kotlin.NoWhenBranchMatchedException {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(iap2IdentificationConfig, "<this>");
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(iap2WirelessLinkRole, "role");
@@ -39,7 +36,6 @@ public final class Iap2IdentificationClientKt {
         throw new kotlin.NoWhenBranchMatchedException();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final java.lang.String fpOpHexadecimalIds(java.lang.Iterable<java.lang.Integer> iterable) {
         return kotlin.collections.CollectionsKt.joinToString$default(iterable, (java.lang.CharSequence) null, "[", "]", 0, (java.lang.CharSequence) null, new kotlin.jvm.functions.Function1() { // from class: com.shilapi.xcertplay.transport.Iap2IdentificationClientKt$$ExternalSyntheticLambda0
             public final java.lang.Object invoke(java.lang.Object obj) {
@@ -48,7 +44,6 @@ public final class Iap2IdentificationClientKt {
         }, 25, (java.lang.Object) null);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final java.lang.CharSequence hexadecimalIds$lambda$0(int i) {
         java.lang.String string = java.lang.Integer.toString(i, kotlin.text.CharsKt.checkRadix(16));
         kotlin.jvm.internal.Intrinsics.checkNotNullExpressionValue(string, "toString(...)");

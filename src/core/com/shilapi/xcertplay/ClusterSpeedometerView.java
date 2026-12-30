@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay;
 
-/* JADX INFO: compiled from: ClusterSpeedometerView.kt */
 @kotlin.Metadata(d1 = {"\u0000f\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\b\n\u0002\u0010\u0002\n\u0002\u0018\u0002\n\u0002\b\b\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\u000b\n\u0002\b\u0003\n\u0002\u0010\t\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\t\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\b\u0010\n\u0002\u0018\u0002\n\u0000\b\u0000\u0018\u00002\u00020\u0001B9\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012(\b\u0002\u0010\u0004\u001a\"\u0012\u0012\u0012\u0010\u0012\u0006\u0012\u0004\u0018\u00010\u0006\u0012\u0004\u0012\u00020\u00070\u0005\u0012\n\u0012\b\u0012\u0004\u0012\u00020\u00070\b0\u0005¢\u0006\u0004\b\t\u0010\nJ\b\u0010 \u001a\u00020\u0007H\u0002J\b\u0010!\u001a\u00020\u0007H\u0014J\b\u0010\"\u001a\u00020\u0007H\u0014J\b\u0010#\u001a\u00020\u0007H\u0002J\u001e\u0010/\u001a\u00020\u00072\u0006\u0010$\u001a\u00020\u00062\u0006\u0010%\u001a\u00020\u00062\u0006\u0010&\u001a\u00020\u0006J\u000e\u00100\u001a\u00020\u00072\u0006\u00101\u001a\u00020\u0006J\u0015\u00102\u001a\u00020\u00072\b\u00103\u001a\u0004\u0018\u00010\u0006¢\u0006\u0002\u00104J\b\u00105\u001a\u00020\u0007H\u0002J\u0010\u00106\u001a\u00020\u00062\u0006\u00107\u001a\u00020\u0018H\u0002J\b\u00108\u001a\u00020\u0007H\u0002J\b\u00109\u001a\u00020\u0007H\u0002J\u0018\u0010:\u001a\u00020\u00072\u0006\u0010;\u001a\u00020\u00062\u0006\u0010<\u001a\u00020\u0006H\u0014J\u0010\u0010=\u001a\u00020\u00072\u0006\u0010>\u001a\u00020?H\u0014R.\u0010\u0004\u001a\"\u0012\u0012\u0012\u0010\u0012\u0006\u0012\u0004\u0018\u00010\u0006\u0012\u0004\u0012\u00020\u00070\u0005\u0012\n\u0012\b\u0012\u0004\u0012\u00020\u00070\b0\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u0012\u0010\u000b\u001a\u0004\u0018\u00010\u0006X\u0082\u000e¢\u0006\u0004\n\u0002\u0010\fR\u0016\u0010\r\u001a\n\u0012\u0004\u0012\u00020\u0007\u0018\u00010\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u0016\u0010\u000e\u001a\n\u0012\u0004\u0012\u00020\u0007\u0018\u00010\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u0016\u0010\u000f\u001a\n\u0012\u0004\u0012\u00020\u0007\u0018\u00010\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u0010\u001a\u0004\u0018\u00010\u0011X\u0082\u000e¢\u0006\u0002\n\u0000R\u0012\u0010\u0012\u001a\u0004\u0018\u00010\u0006X\u0082\u000e¢\u0006\u0004\n\u0002\u0010\fR\u000e\u0010\u0013\u001a\u00020\u0014X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0015\u001a\u00020\u0006X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0016\u001a\u00020\u0006X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0017\u001a\u00020\u0018X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0019\u001a\u00020\u001aX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u001b\u001a\u00020\u0006X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u001c\u001a\u00020\u001dX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u001e\u001a\u00020\u001fX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010$\u001a\u00020\u0006X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010%\u001a\u00020\u0006X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010&\u001a\u00020\u0006X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010'\u001a\u00020\u0006X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010(\u001a\u00020)X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010*\u001a\u00020)X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010+\u001a\u00020)X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010,\u001a\u00020)X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010-\u001a\u00020.X\u0082\u0004¢\u0006\u0002\n\u0000¨\u0006@"}, d2 = {"Lcom/shilapi/xcertplay/ClusterSpeedometerView;", "Landroid/view/View;", "context", "Landroid/content/Context;", "observeSpeed", "Lkotlin/Function1;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Lkotlin/Function0;", "<init>", "(Landroid/content/Context;Lkotlin/jvm/functions/Function1;)V", "speedKmh", "Ljava/lang/Integer;", "stopObservingSettings", "stopObservingSpeed", "stopObservingArtwork", "albumArtwork", "Landroid/graphics/Bitmap;", "albumColor", "useAlbumColor", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "previousBackgroundColor", "targetBackgroundColor", "backgroundChangedAt", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "colorEvaluator", "Landroid/animation/ArgbEvaluator;", "readingGeneration", "main", "Landroid/os/Handler;", "expireSpeed", "Ljava/lang/Runnable;", "stopSpeed", "onAttachedToWindow", "onDetachedFromWindow", "applySettings", "xPercent", "yPercent", "sizePercent", "opacityPercent", "backgroundPaint", "Landroid/graphics/Paint;", "strokePaint", "speedPaint", "unitPaint", "rect", "Landroid/graphics/RectF;", "setLayout", "setOpacity", "percent", "setSpeedKmh", "speed", "(Ljava/lang/Integer;)V", "stopArtwork", "backgroundColor", "now", "updateBackgroundTarget", "applyPalette", "onMeasure", "widthMeasureSpec", "heightMeasureSpec", "onDraw", "canvas", "Landroid/graphics/Canvas;", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class ClusterSpeedometerView extends android.view.View {
     private android.graphics.Bitmap albumArtwork;
@@ -36,13 +35,11 @@ public final class ClusterSpeedometerView extends android.view.View {
         } : function1);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.jvm.functions.Function0 _init_$lambda$0(kotlin.jvm.functions.Function1 function1) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(function1, "changed");
         return com.shilapi.xcertplay.VehicleTelemetry.INSTANCE.observeSpeed(function1);
     }
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
     public ClusterSpeedometerView(android.content.Context context, kotlin.jvm.functions.Function1<? super kotlin.jvm.functions.Function1<? super java.lang.Integer, kotlin.Unit>, ? extends kotlin.jvm.functions.Function0<kotlin.Unit>> function1) {
         super(context);
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(context, "context");
@@ -108,7 +105,6 @@ public final class ClusterSpeedometerView extends android.view.View {
         fpCommitPrefs();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit onAttachedToWindow$lambda$2(com.shilapi.xcertplay.ClusterSpeedometerView clusterSpeedometerView) {
         clusterSpeedometerView.fpCommitPrefs();
         return kotlin.Unit.INSTANCE;
@@ -176,7 +172,6 @@ public final class ClusterSpeedometerView extends android.view.View {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit applySettings$lambda$5(com.shilapi.xcertplay.ClusterSpeedometerView clusterSpeedometerView, com.shilapi.xcertplay.ClusterMusicState.Snapshot snapshot) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(snapshot, "snapshot");
         if (clusterSpeedometerView.albumArtwork != snapshot.getArtwork()) {
@@ -197,7 +192,6 @@ public final class ClusterSpeedometerView extends android.view.View {
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit applySettings$lambda$7(final com.shilapi.xcertplay.ClusterSpeedometerView clusterSpeedometerView, final int i, final java.lang.Integer num) {
         final long jElapsedRealtime = android.os.SystemClock.elapsedRealtime();
         clusterSpeedometerView.main.post(new java.lang.Runnable() { // from class: com.shilapi.xcertplay.ClusterSpeedometerView$$ExternalSyntheticLambda5
@@ -209,7 +203,6 @@ public final class ClusterSpeedometerView extends android.view.View {
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void applySettings$lambda$7$lambda$6(int i, com.shilapi.xcertplay.ClusterSpeedometerView clusterSpeedometerView, long j, java.lang.Integer num) {
         if (i == clusterSpeedometerView.readingGeneration && clusterSpeedometerView.isAttachedToWindow()) {
             clusterSpeedometerView.main.removeCallbacks(clusterSpeedometerView.expireSpeed);

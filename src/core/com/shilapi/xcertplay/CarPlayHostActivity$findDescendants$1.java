@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay;
 
-/* JADX INFO: compiled from: CarPlayHostActivity.kt */
 @kotlin.Metadata(d1 = {"\u0000\u000e\n\u0000\n\u0002\u0010\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\u0010\u0000\u001a\u00020\u0001*\b\u0012\u0004\u0012\u00020\u00030\u0002H\n"}, d2 = {"<anonymous>", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Lkotlin/sequences/SequenceScope;", "Landroid/view/View;"}, k = 3, mv = {2, 2, 0}, xi = 48)
 @kotlin.coroutines.jvm.internal.DebugMetadata(c = "com.shilapi.xcertplay.CarPlayHostActivity$findDescendants$1", f = "CarPlayHostActivity.kt", i = {0, 1, 1}, l = {3456, 3458}, m = "invokeSuspend", n = {"$this$sequence", "$this$sequence", "index"}, s = {"L$0", "L$0", "I$0"})
 final class CarPlayHostActivity$findDescendants$1 extends kotlin.coroutines.jvm.internal.RestrictedSuspendLambda implements kotlin.jvm.functions.Function2<kotlin.sequences.SequenceScope<? super android.view.View>, kotlin.coroutines.Continuation<? super kotlin.Unit>, java.lang.Object> {
@@ -11,7 +10,6 @@ final class CarPlayHostActivity$findDescendants$1 extends kotlin.coroutines.jvm.
     int label;
     final /* synthetic */ com.shilapi.xcertplay.CarPlayHostActivity this$0;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
     CarPlayHostActivity$findDescendants$1(android.view.View view, com.shilapi.xcertplay.CarPlayHostActivity carPlayHostActivity, kotlin.coroutines.Continuation<? super com.shilapi.xcertplay.CarPlayHostActivity$findDescendants$1> continuation) {
         super(2, continuation);
         this.$root = view;
@@ -28,20 +26,6 @@ final class CarPlayHostActivity$findDescendants$1 extends kotlin.coroutines.jvm.
         return create(sequenceScope, continuation).invokeSuspend(kotlin.Unit.INSTANCE);
     }
 
-    /* JADX WARN: Code duplicated, block: B:17:0x004a  */
-    /* JADX WARN: Code restructure failed: missing block: B:11:0x0036, code lost:
-    
-        if (r0.yield(r8.$root, (kotlin.coroutines.Continuation) r8) == r1) goto L19;
-     */
-    /* JADX WARN: Code restructure failed: missing block: B:18:0x006c, code lost:
-    
-        if (r0.yieldAll(r9.fpLookupDescendants(r6), (kotlin.coroutines.Continuation) r8) == r1) goto L19;
-     */
-    /* JADX WARN: Code restructure failed: missing block: B:19:0x006e, code lost:
-    
-        return r1;
-     */
-    /* JADX WARN: Unsupported multi-entry loop pattern (BACK_EDGE: B:18:0x006c -> B:20:0x006f). Please report as a decompilation issue!!! */
     /*
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument

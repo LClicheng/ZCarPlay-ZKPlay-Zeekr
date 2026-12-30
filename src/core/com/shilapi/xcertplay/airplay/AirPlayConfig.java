@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.airplay;
 
-/* JADX INFO: compiled from: AirPlayConfig.kt */
 @kotlin.Metadata(d1 = {"\u0000<\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\u000e\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\b\n\u0002\b\t\n\u0002\u0010 \n\u0002\u0018\u0002\n\u0002\b\b\n\u0002\u0018\u0002\n\u0002\b@\b\u0086\b\u0018\u00002\u00020\u0001B\u0093\u0002\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0003\u0012\u0006\u0010\u0005\u001a\u00020\u0003\u0012\u0006\u0010\u0006\u001a\u00020\u0003\u0012\u0006\u0010\u0007\u001a\u00020\b\u0012\n\b\u0002\u0010\t\u001a\u0004\u0018\u00010\b\u0012\b\b\u0002\u0010\n\u001a\u00020\u000b\u0012\b\b\u0002\u0010\f\u001a\u00020\r\u0012\b\b\u0002\u0010\u000e\u001a\u00020\r\u0012\b\b\u0002\u0010\u000f\u001a\u00020\u000b\u0012\b\b\u0002\u0010\u0010\u001a\u00020\u000b\u0012\b\b\u0002\u0010\u0011\u001a\u00020\u000b\u0012\b\b\u0002\u0010\u0012\u001a\u00020\u000b\u0012\b\b\u0002\u0010\u0013\u001a\u00020\u0003\u0012\b\b\u0002\u0010\u0014\u001a\u00020\u0003\u0012\b\b\u0002\u0010\u0015\u001a\u00020\u0003\u0012\u000e\b\u0002\u0010\u0016\u001a\b\u0012\u0004\u0012\u00020\u00180\u0017\u0012\b\b\u0002\u0010\u0019\u001a\u00020\u000b\u0012\b\b\u0002\u0010\u001a\u001a\u00020\u000b\u0012\b\b\u0002\u0010\u001b\u001a\u00020\u000b\u0012\b\b\u0002\u0010\u001c\u001a\u00020\u000b\u0012\u000e\b\u0002\u0010\u001d\u001a\b\u0012\u0004\u0012\u00020\r0\u0017\u0012\u000e\b\u0002\u0010\u001e\u001a\b\u0012\u0004\u0012\u00020\r0\u0017\u0012\u000e\b\u0002\u0010\u001f\u001a\b\u0012\u0004\u0012\u00020\r0\u0017\u0012\n\b\u0002\u0010 \u001a\u0004\u0018\u00010!¢\u0006\u0004\b\"\u0010#J\t\u0010C\u001a\u00020\u0003HÆ\u0003J\t\u0010D\u001a\u00020\u0003HÆ\u0003J\t\u0010E\u001a\u00020\u0003HÆ\u0003J\t\u0010F\u001a\u00020\u0003HÆ\u0003J\t\u0010G\u001a\u00020\bHÆ\u0003J\u000b\u0010H\u001a\u0004\u0018\u00010\bHÆ\u0003J\t\u0010I\u001a\u00020\u000bHÆ\u0003J\t\u0010J\u001a\u00020\rHÆ\u0003J\t\u0010K\u001a\u00020\rHÆ\u0003J\t\u0010L\u001a\u00020\u000bHÆ\u0003J\t\u0010M\u001a\u00020\u000bHÆ\u0003J\t\u0010N\u001a\u00020\u000bHÆ\u0003J\t\u0010O\u001a\u00020\u000bHÆ\u0003J\t\u0010P\u001a\u00020\u0003HÆ\u0003J\t\u0010Q\u001a\u00020\u0003HÆ\u0003J\t\u0010R\u001a\u00020\u0003HÆ\u0003J\u000f\u0010S\u001a\b\u0012\u0004\u0012\u00020\u00180\u0017HÆ\u0003J\t\u0010T\u001a\u00020\u000bHÆ\u0003J\t\u0010U\u001a\u00020\u000bHÆ\u0003J\t\u0010V\u001a\u00020\u000bHÆ\u0003J\t\u0010W\u001a\u00020\u000bHÆ\u0003J\u000f\u0010X\u001a\b\u0012\u0004\u0012\u00020\r0\u0017HÆ\u0003J\u000f\u0010Y\u001a\b\u0012\u0004\u0012\u00020\r0\u0017HÆ\u0003J\u000f\u0010Z\u001a\b\u0012\u0004\u0012\u00020\r0\u0017HÆ\u0003J\u000b\u0010[\u001a\u0004\u0018\u00010!HÆ\u0003J\u009f\u0002\u0010\\\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u00032\b\b\u0002\u0010\u0005\u001a\u00020\u00032\b\b\u0002\u0010\u0006\u001a\u00020\u00032\b\b\u0002\u0010\u0007\u001a\u00020\b2\n\b\u0002\u0010\t\u001a\u0004\u0018\u00010\b2\b\b\u0002\u0010\n\u001a\u00020\u000b2\b\b\u0002\u0010\f\u001a\u00020\r2\b\b\u0002\u0010\u000e\u001a\u00020\r2\b\b\u0002\u0010\u000f\u001a\u00020\u000b2\b\b\u0002\u0010\u0010\u001a\u00020\u000b2\b\b\u0002\u0010\u0011\u001a\u00020\u000b2\b\b\u0002\u0010\u0012\u001a\u00020\u000b2\b\b\u0002\u0010\u0013\u001a\u00020\u00032\b\b\u0002\u0010\u0014\u001a\u00020\u00032\b\b\u0002\u0010\u0015\u001a\u00020\u00032\u000e\b\u0002\u0010\u0016\u001a\b\u0012\u0004\u0012\u00020\u00180\u00172\b\b\u0002\u0010\u0019\u001a\u00020\u000b2\b\b\u0002\u0010\u001a\u001a\u00020\u000b2\b\b\u0002\u0010\u001b\u001a\u00020\u000b2\b\b\u0002\u0010\u001c\u001a\u00020\u000b2\u000e\b\u0002\u0010\u001d\u001a\b\u0012\u0004\u0012\u00020\r0\u00172\u000e\b\u0002\u0010\u001e\u001a\b\u0012\u0004\u0012\u00020\r0\u00172\u000e\b\u0002\u0010\u001f\u001a\b\u0012\u0004\u0012\u00020\r0\u00172\n\b\u0002\u0010 \u001a\u0004\u0018\u00010!HÆ\u0001J\u0013\u0010]\u001a\u00020\u000b2\b\u0010^\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010_\u001a\u00020\rHÖ\u0001J\t\u0010`\u001a\u00020\u0003HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b$\u0010%R\u0011\u0010\u0004\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b&\u0010%R\u0011\u0010\u0005\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b'\u0010%R\u0011\u0010\u0006\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b(\u0010%R\u0011\u0010\u0007\u001a\u00020\b¢\u0006\b\n\u0000\u001a\u0004\b)\u0010*R\u0013\u0010\t\u001a\u0004\u0018\u00010\b¢\u0006\b\n\u0000\u001a\u0004\b+\u0010*R\u0011\u0010\n\u001a\u00020\u000b¢\u0006\b\n\u0000\u001a\u0004\b,\u0010-R\u0011\u0010\f\u001a\u00020\r¢\u0006\b\n\u0000\u001a\u0004\b.\u0010/R\u0011\u0010\u000e\u001a\u00020\r¢\u0006\b\n\u0000\u001a\u0004\b0\u0010/R\u0011\u0010\u000f\u001a\u00020\u000b¢\u0006\b\n\u0000\u001a\u0004\b1\u0010-R\u0011\u0010\u0010\u001a\u00020\u000b¢\u0006\b\n\u0000\u001a\u0004\b2\u0010-R\u0011\u0010\u0011\u001a\u00020\u000b¢\u0006\b\n\u0000\u001a\u0004\b3\u0010-R\u0011\u0010\u0012\u001a\u00020\u000b¢\u0006\b\n\u0000\u001a\u0004\b4\u0010-R\u0011\u0010\u0013\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b5\u0010%R\u0011\u0010\u0014\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b6\u0010%R\u0011\u0010\u0015\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b7\u0010%R\u0017\u0010\u0016\u001a\b\u0012\u0004\u0012\u00020\u00180\u0017¢\u0006\b\n\u0000\u001a\u0004\b8\u00109R\u0011\u0010\u0019\u001a\u00020\u000b¢\u0006\b\n\u0000\u001a\u0004\b:\u0010-R\u0011\u0010\u001a\u001a\u00020\u000b¢\u0006\b\n\u0000\u001a\u0004\b;\u0010-R\u0011\u0010\u001b\u001a\u00020\u000b¢\u0006\b\n\u0000\u001a\u0004\b<\u0010-R\u0011\u0010\u001c\u001a\u00020\u000b¢\u0006\b\n\u0000\u001a\u0004\b=\u0010-R\u0017\u0010\u001d\u001a\b\u0012\u0004\u0012\u00020\r0\u0017¢\u0006\b\n\u0000\u001a\u0004\b>\u00109R\u0017\u0010\u001e\u001a\b\u0012\u0004\u0012\u00020\r0\u0017¢\u0006\b\n\u0000\u001a\u0004\b?\u00109R\u0017\u0010\u001f\u001a\b\u0012\u0004\u0012\u00020\r0\u0017¢\u0006\b\n\u0000\u001a\u0004\b@\u00109R\u0013\u0010 \u001a\u0004\u0018\u00010!¢\u0006\b\n\u0000\u001a\u0004\bA\u0010B¨\u0006a"}, d2 = {"Lcom/shilapi/xcertplay/airplay/AirPlayConfig;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "deviceName", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "deviceId", "btMac", "sourceVersion", "main", "Lcom/shilapi/xcertplay/airplay/AirPlayDisplayConfig;", "cluster", "rightHandDrive", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "port", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "entertainmentSampleRate", "hevc", "disableAudioOutput", "microphone", "microphoneOpus", "manufacturer", "model", "oemLabel", "icons", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Lcom/shilapi/xcertplay/airplay/AirPlayIcon;", "videoInCar", "mainBufferedAudio", "speechWithout8And16Khz", "callAtCallRate", "dolbyAudioFormats", "apacAudioFormats", "multichannelAacChannels", "mediaFormatProbe", "Lcom/shilapi/xcertplay/airplay/MediaFormatProbe;", "<init>", "(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/shilapi/xcertplay/airplay/AirPlayDisplayConfig;Lcom/shilapi/xcertplay/airplay/AirPlayDisplayConfig;ZIIZZZZLjava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/util/List;ZZZZLjava/util/List;Ljava/util/List;Ljava/util/List;Lcom/shilapi/xcertplay/airplay/MediaFormatProbe;)V", "getDeviceName", "()Ljava/lang/String;", "getDeviceId", "getBtMac", "getSourceVersion", "getMain", "()Lcom/shilapi/xcertplay/airplay/AirPlayDisplayConfig;", "getCluster", "getRightHandDrive", "()Z", "getPort", "()I", "getEntertainmentSampleRate", "getHevc", "getDisableAudioOutput", "getMicrophone", "getMicrophoneOpus", "getManufacturer", "getModel", "getOemLabel", "getIcons", "()Ljava/util/List;", "getVideoInCar", "getMainBufferedAudio", "getSpeechWithout8And16Khz", "getCallAtCallRate", "getDolbyAudioFormats", "getApacAudioFormats", "getMultichannelAacChannels", "getMediaFormatProbe", "()Lcom/shilapi/xcertplay/airplay/MediaFormatProbe;", "component1", "component2", "component3", "component4", "component5", "component6", "component7", "component8", "component9", "component10", "component11", "component12", "component13", "component14", "component15", "component16", "component17", "component18", "component19", "component20", "component21", "component22", "component23", "component24", "component25", "copy", "equals", "other", "hashCode", "toString", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final /* data */ class AirPlayConfig {
     private final java.util.List<java.lang.Integer> apacAudioFormats;
@@ -29,7 +28,6 @@ public final /* data */ class AirPlayConfig {
     private final boolean speechWithout8And16Khz;
     private final boolean videoInCar;
 
-    /* JADX WARN: Multi-variable type inference failed */
     public static /* synthetic */ com.shilapi.xcertplay.airplay.AirPlayConfig copy$default(com.shilapi.xcertplay.airplay.AirPlayConfig airPlayConfig, java.lang.String str, java.lang.String str2, java.lang.String str3, java.lang.String str4, com.shilapi.xcertplay.airplay.AirPlayDisplayConfig airPlayDisplayConfig, com.shilapi.xcertplay.airplay.AirPlayDisplayConfig airPlayDisplayConfig2, boolean z, int i, int i2, boolean z2, boolean z3, boolean z4, boolean z5, java.lang.String str5, java.lang.String str6, java.lang.String str7, java.util.List list, boolean z6, boolean z7, boolean z8, boolean z9, java.util.List list2, java.util.List list3, java.util.List list4, com.shilapi.xcertplay.airplay.MediaFormatProbe mediaFormatProbe, int i3, java.lang.Object obj) {
         com.shilapi.xcertplay.airplay.MediaFormatProbe mediaFormatProbe2;
         java.util.List list5;
@@ -68,42 +66,34 @@ public final /* data */ class AirPlayConfig {
         return airPlayConfig.copy(str13, str9, str10, str11, airPlayDisplayConfig3, airPlayDisplayConfig4, z10, i4, i5, z11, z12, z13, z14, str12, str14, str15, list6, z15, z16, z17, z18, list7, list8, list5, mediaFormatProbe2);
     }
 
-    /* JADX INFO: renamed from: component1, reason: from getter */
     public final java.lang.String getDeviceName() {
         return this.deviceName;
     }
 
-    /* JADX INFO: renamed from: component10, reason: from getter */
     public final boolean getHevc() {
         return this.hevc;
     }
 
-    /* JADX INFO: renamed from: component11, reason: from getter */
     public final boolean getDisableAudioOutput() {
         return this.disableAudioOutput;
     }
 
-    /* JADX INFO: renamed from: component12, reason: from getter */
     public final boolean getMicrophone() {
         return this.microphone;
     }
 
-    /* JADX INFO: renamed from: component13, reason: from getter */
     public final boolean getMicrophoneOpus() {
         return this.microphoneOpus;
     }
 
-    /* JADX INFO: renamed from: component14, reason: from getter */
     public final java.lang.String getManufacturer() {
         return this.manufacturer;
     }
 
-    /* JADX INFO: renamed from: component15, reason: from getter */
     public final java.lang.String getModel() {
         return this.model;
     }
 
-    /* JADX INFO: renamed from: component16, reason: from getter */
     public final java.lang.String getOemLabel() {
         return this.oemLabel;
     }
@@ -112,27 +102,22 @@ public final /* data */ class AirPlayConfig {
         return this.icons;
     }
 
-    /* JADX INFO: renamed from: component18, reason: from getter */
     public final boolean getVideoInCar() {
         return this.videoInCar;
     }
 
-    /* JADX INFO: renamed from: component19, reason: from getter */
     public final boolean getMainBufferedAudio() {
         return this.mainBufferedAudio;
     }
 
-    /* JADX INFO: renamed from: component2, reason: from getter */
     public final java.lang.String getDeviceId() {
         return this.deviceId;
     }
 
-    /* JADX INFO: renamed from: component20, reason: from getter */
     public final boolean getSpeechWithout8And16Khz() {
         return this.speechWithout8And16Khz;
     }
 
-    /* JADX INFO: renamed from: component21, reason: from getter */
     public final boolean getCallAtCallRate() {
         return this.callAtCallRate;
     }
@@ -149,42 +134,34 @@ public final /* data */ class AirPlayConfig {
         return this.multichannelAacChannels;
     }
 
-    /* JADX INFO: renamed from: component25, reason: from getter */
     public final com.shilapi.xcertplay.airplay.MediaFormatProbe getMediaFormatProbe() {
         return this.mediaFormatProbe;
     }
 
-    /* JADX INFO: renamed from: component3, reason: from getter */
     public final java.lang.String getBtMac() {
         return this.btMac;
     }
 
-    /* JADX INFO: renamed from: component4, reason: from getter */
     public final java.lang.String getSourceVersion() {
         return this.sourceVersion;
     }
 
-    /* JADX INFO: renamed from: component5, reason: from getter */
     public final com.shilapi.xcertplay.airplay.AirPlayDisplayConfig getMain() {
         return this.main;
     }
 
-    /* JADX INFO: renamed from: component6, reason: from getter */
     public final com.shilapi.xcertplay.airplay.AirPlayDisplayConfig getCluster() {
         return this.cluster;
     }
 
-    /* JADX INFO: renamed from: component7, reason: from getter */
     public final boolean getRightHandDrive() {
         return this.rightHandDrive;
     }
 
-    /* JADX INFO: renamed from: component8, reason: from getter */
     public final int getPort() {
         return this.port;
     }
 
-    /* JADX INFO: renamed from: component9, reason: from getter */
     public final int getEntertainmentSampleRate() {
         return this.entertainmentSampleRate;
     }

@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay;
 
-/* JADX INFO: compiled from: CarPlayBlackCornerOverlay.kt */
 @kotlin.Metadata(d1 = {"\u0000D\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\b\n\u0002\b\u0006\n\u0002\u0010\u0002\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0002\b\u0002\b\u0000\u0018\u0000 \u001e2\u00020\u0001:\u0001\u001eB\u000f\u0012\u0006\u0010\u0002\u001a\u00020\u0003¢\u0006\u0004\b\u0004\u0010\u0005J\u000e\u0010\u0016\u001a\u00020\u00172\u0006\u0010\u0018\u001a\u00020\tJ\u0010\u0010\u0019\u001a\u00020\u00172\b\u0010\u001a\u001a\u0004\u0018\u00010\u000eJ\u0010\u0010\u001b\u001a\u00020\u00172\u0006\u0010\u001c\u001a\u00020\u001dH\u0014R\u000e\u0010\u0006\u001a\u00020\u0007X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\tX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\n\u001a\u00020\u000bX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\f\u001a\u00020\u0007X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\r\u001a\u0004\u0018\u00010\u000eX\u0082\u000e¢\u0006\u0002\n\u0000R$\u0010\u0011\u001a\u00020\u00102\u0006\u0010\u000f\u001a\u00020\u0010@FX\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b\u0012\u0010\u0013\"\u0004\b\u0014\u0010\u0015¨\u0006\u001f"}, d2 = {"Lcom/shilapi/xcertplay/CarPlayBlackCornerOverlay;", "Landroid/view/View;", "context", "Landroid/content/Context;", "<init>", "(Landroid/content/Context;)V", "paint", "Landroid/graphics/Paint;", "content", "Landroid/graphics/RectF;", "ring", "Landroid/graphics/Path;", "bitmapPaint", "iphoneMask", "Lcom/shilapi/xcertplay/IphoneCornerMask;", "value", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "radiusDp", "getRadiusDp", "()I", "setRadiusDp", "(I)V", "setContentBounds", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "bounds", "setIphoneMask", "mask", "onDraw", "canvas", "Landroid/graphics/Canvas;", "Companion", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class CarPlayBlackCornerOverlay extends android.view.View {
     public static final int IPHONE_MASK = -1;
@@ -12,11 +11,9 @@ public final class CarPlayBlackCornerOverlay extends android.view.View {
     private int radiusDp;
     private final android.graphics.Path ring;
 
-    /* JADX INFO: renamed from: Companion, reason: from kotlin metadata */
     public static final com.shilapi.xcertplay.CarPlayBlackCornerOverlay.Companion INSTANCE = new com.shilapi.xcertplay.CarPlayBlackCornerOverlay.Companion(null);
     private static final java.util.List<java.lang.Integer> RADII_DP = kotlin.collections.CollectionsKt.listOf(new java.lang.Integer[]{0, 12, 24, 36, 48, -1});
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
     public CarPlayBlackCornerOverlay(android.content.Context context) {
         super(context);
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(context, "context");
@@ -29,7 +26,6 @@ public final class CarPlayBlackCornerOverlay extends android.view.View {
         this.bitmapPaint = new android.graphics.Paint(3);
     }
 
-    /* JADX INFO: renamed from: fpFetchRadiusDp, reason: from getter */
     public final int getRadiusDp() {
         return this.radiusDp;
     }
@@ -103,7 +99,6 @@ public final class CarPlayBlackCornerOverlay extends android.view.View {
         canvas.drawPath(this.ring, this.paint);
     }
 
-    /* JADX INFO: compiled from: CarPlayBlackCornerOverlay.kt */
     @kotlin.Metadata(d1 = {"\u0000\u001c\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\b\n\u0002\b\u0002\n\u0002\u0010 \n\u0002\b\u0003\b\u0086\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003R\u000e\u0010\u0004\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u0017\u0010\u0007\u001a\b\u0012\u0004\u0012\u00020\u00050\b¢\u0006\b\n\u0000\u001a\u0004\b\t\u0010\n¨\u0006\u000b"}, d2 = {"Lcom/shilapi/xcertplay/CarPlayBlackCornerOverlay$Companion;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "MAX_RADIUS_DP", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "IPHONE_MASK", "RADII_DP", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "getRADII_DP", "()Ljava/util/List;", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final class Companion {
         public /* synthetic */ Companion(kotlin.jvm.internal.DefaultConstructorMarker defaultConstructorMarker) {

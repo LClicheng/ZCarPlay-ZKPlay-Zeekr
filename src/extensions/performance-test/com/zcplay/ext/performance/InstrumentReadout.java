@@ -19,7 +19,6 @@ import kotlin.text.StringsKt;
 import org.json.JSONArray;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: InstrumentReadout.kt */
 @Metadata(d1 = {"\u0000H\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\b\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0007\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0002\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0000\b\u0000\u0018\u00002\u00020\u0001B\u0019\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\b\b\u0002\u0010\u0004\u001a\u00020\u0005¢\u0006\u0004\b\u0006\u0010\u0007J\b\u0010\u0016\u001a\u00020\u0017H\u0014J\u0010\u0010\u0018\u001a\u00020\u00172\b\u0010\u0019\u001a\u0004\u0018\u00010\u0011J\u0010\u0010\u001a\u001a\u00020\u00172\u0006\u0010\u001b\u001a\u00020\u001cH\u0014R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\tX\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\n\u001a\u0004\u0018\u00010\u000bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\f\u001a\u00020\rX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u000e\u001a\u00020\u0005X\u0082D¢\u0006\u0002\n\u0000R\u000e\u0010\u000f\u001a\u00020\u0005X\u0082D¢\u0006\u0002\n\u0000R\u000e\u0010\u0010\u001a\u00020\u0011X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0012\u001a\u00020\u0011X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0013\u001a\u00020\u0011X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0014\u001a\u00020\u0015X\u0082\u0004¢\u0006\u0002\n\u0000¨\u0006\u001d"}, d2 = {"Lcom/zcplay/ext/performance/InstrumentReadout;", "Landroid/view/View;", "context", "Landroid/content/Context;", "previewId", "", "<init>", "(Landroid/content/Context;I)V", "ink", "Landroid/graphics/Paint;", "glowShader", "Landroid/graphics/RadialGradient;", "glowW", "", "white", "accent", "event", "", "value", "caption", "tick", "Ljava/lang/Runnable;", "onDetachedFromWindow", "", "update", "frame", "onDraw", "c", "Landroid/graphics/Canvas;", "ext-performance"}, k = SoundProfile.ELECTRIC, mv = {SoundProfile.V8, SoundProfile.V8, SoundProfile.FLAT6}, xi = 48)
 public final class InstrumentReadout extends View {
     private final int accent;
@@ -33,7 +32,6 @@ public final class InstrumentReadout extends View {
     private String value;
     private final int white;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
     public InstrumentReadout(Context context, int i) {
         String str;
         super(context);
@@ -70,9 +68,6 @@ public final class InstrumentReadout extends View {
         super.onDetachedFromWindow();
     }
 
-    /* JADX WARN: Code duplicated, block: B:62:0x0119 A[DONT_INVERT] */
-    /* JADX WARN: Code duplicated, block: B:63:0x011b  */
-    /* JADX WARN: Code duplicated, block: B:64:0x0122  */
     public final void update(String frame) {
         String str;
         String strUpdate$number;

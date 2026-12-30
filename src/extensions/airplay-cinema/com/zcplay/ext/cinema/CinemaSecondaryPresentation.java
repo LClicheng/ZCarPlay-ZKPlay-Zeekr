@@ -34,11 +34,9 @@ import kotlin.jvm.internal.Intrinsics;
 import kotlin.ranges.RangesKt;
 import kotlin.text.StringsKt;
 
-/* JADX INFO: compiled from: CinemaSecondaryPresentation.kt */
 @Metadata(d1 = {"\u0000p\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u000e\n\u0002\u0010\u0002\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0012\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0002\b\u0002\b\u0000\u0018\u0000 -2\u00020\u0001:\u0001-B3\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\u0006\u0010\u0006\u001a\u00020\u0007\u0012\u0012\u0010\b\u001a\u000e\u0012\u0004\u0012\u00020\n\u0012\u0004\u0012\u00020\u000b0\t¢\u0006\u0004\b\f\u0010\rJ\u0012\u0010$\u001a\u00020\u000b2\b\u0010%\u001a\u0004\u0018\u00010&H\u0014J\b\u0010'\u001a\u00020\u000bH\u0014J\b\u0010(\u001a\u00020\u000bH\u0014J\b\u0010)\u001a\u00020\u000bH\u0016J\u0010\u0010*\u001a\u00020\u000b2\u0006\u0010+\u001a\u00020,H\u0002R\u000e\u0010\u0006\u001a\u00020\u0007X\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010\b\u001a\u000e\u0012\u0004\u0012\u00020\n\u0012\u0004\u0012\u00020\u000b0\tX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u000e\u001a\u00020\u0007X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u000f\u001a\u00020\u0010X\u0082\u0004¢\u0006\u0002\n\u0000R\u0016\u0010\u0011\u001a\n\u0012\u0004\u0012\u00020\u000b\u0018\u00010\u0012X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u0013\u001a\u0004\u0018\u00010\u0014X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u0015\u001a\u0004\u0018\u00010\u0016X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0017\u001a\u00020\u0007X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0018\u001a\u00020\u0007X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0019\u001a\u00020\u001aX\u0082.¢\u0006\u0002\n\u0000R\u000e\u0010\u001b\u001a\u00020\u001cX\u0082.¢\u0006\u0002\n\u0000R\u000e\u0010\u001d\u001a\u00020\u001eX\u0082.¢\u0006\u0002\n\u0000R\u000e\u0010\u001f\u001a\u00020 X\u0082.¢\u0006\u0002\n\u0000R\u000e\u0010!\u001a\u00020\u001eX\u0082.¢\u0006\u0002\n\u0000R\u000e\u0010\"\u001a\u00020\u001eX\u0082.¢\u0006\u0002\n\u0000R\u000e\u0010#\u001a\u00020\u001eX\u0082.¢\u0006\u0002\n\u0000¨\u0006."}, d2 = {"Lcom/zcplay/ext/cinema/CinemaSecondaryPresentation;", "Landroid/app/Presentation;", "context", "Landroid/content/Context;", "display", "Landroid/view/Display;", "overlayWindow", "", "onLog", "Lkotlin/Function1;", "", "", "<init>", "(Landroid/content/Context;Landroid/view/Display;ZLkotlin/jvm/functions/Function1;)V", "zh", "uiHandler", "Landroid/os/Handler;", "detachStateListener", "Lkotlin/Function0;", "activeSurface", "Landroid/view/Surface;", "lastPhotoIdentity", "", "claimedDimProjection", "destroyed", "textureView", "Lcom/zcplay/ext/cinema/AspectRatioTextureView;", "photoView", "Landroid/widget/ImageView;", "bannerPill", "Landroid/widget/TextView;", "standbyContainer", "Landroid/widget/LinearLayout;", "standbyTitleText", "standbySubText", "standbyStatusText", "onCreate", "savedInstanceState", "Landroid/os/Bundle;", "onStart", "onStop", "dismiss", "renderState", "state", "Lcom/zcplay/ext/cinema/CinemaUiState;", "Companion", AirPlayCinemaExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class CinemaSecondaryPresentation extends Presentation {
 
-    /* JADX INFO: renamed from: Companion, reason: from kotlin metadata */
     public static final Companion INSTANCE = new Companion(null);
     private Surface activeSurface;
     private TextView bannerPill;
@@ -61,8 +59,6 @@ public final class CinemaSecondaryPresentation extends Presentation {
         return (int) (i * f);
     }
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    /* JADX WARN: Multi-variable type inference failed */
     public CinemaSecondaryPresentation(Context context, Display display, boolean z, Function1<? super String, Unit> function1) {
         super(context, display);
         Intrinsics.checkNotNullParameter(context, "context");
@@ -209,12 +205,10 @@ public final class CinemaSecondaryPresentation extends Presentation {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit onCreate$lambda$10(final CinemaSecondaryPresentation cinemaSecondaryPresentation, final CinemaUiState cinemaUiState) {
         Intrinsics.checkNotNullParameter(cinemaUiState, "state");
         if (!cinemaSecondaryPresentation.destroyed) {
             cinemaSecondaryPresentation.uiHandler.post(new Runnable() { // from class: com.zcplay.ext.cinema.CinemaSecondaryPresentation$$ExternalSyntheticLambda0
-                /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
                 @Override // java.lang.Runnable
                 public final void run() throws NoWhenBranchMatchedException {
                     CinemaSecondaryPresentation.onCreate$lambda$10$lambda$9(this.f$0, cinemaUiState);
@@ -224,8 +218,6 @@ public final class CinemaSecondaryPresentation extends Presentation {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     public static final void onCreate$lambda$10$lambda$9(CinemaSecondaryPresentation cinemaSecondaryPresentation, CinemaUiState cinemaUiState) throws NoWhenBranchMatchedException {
         if (cinemaSecondaryPresentation.destroyed) {
             return;
@@ -332,7 +324,6 @@ public final class CinemaSecondaryPresentation extends Presentation {
         super.dismiss();
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     private final void renderState(CinemaUiState state) throws NoWhenBranchMatchedException {
         Object obj;
         String deviceName;
@@ -507,7 +498,6 @@ public final class CinemaSecondaryPresentation extends Presentation {
         aspectRatioTextureView.fpAssignVisualPresentation(state.getVideoWidth(), state.getVideoHeight(), state.fpFetchVisualRotationDegrees(), state.fpFetchVisualScaleProfile());
     }
 
-    /* JADX INFO: compiled from: CinemaSecondaryPresentation.kt */
     @Metadata(d1 = {"\u0000\u0018\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0000\b\u0086\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u000e\u0010\u0004\u001a\u00020\u00052\u0006\u0010\u0006\u001a\u00020\u0007¨\u0006\b"}, d2 = {"Lcom/zcplay/ext/cinema/CinemaSecondaryPresentation$Companion;", "", "<init>", "()V", "hasOverlayPermission", "", "context", "Landroid/content/Context;", AirPlayCinemaExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final class Companion {
         public /* synthetic */ Companion(DefaultConstructorMarker defaultConstructorMarker) {

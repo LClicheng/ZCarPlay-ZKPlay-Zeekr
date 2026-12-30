@@ -1,12 +1,10 @@
 package com.shilapi.xcertplay.settings;
 
-/* JADX INFO: compiled from: ZCarPlayDuckingControl.kt */
 @kotlin.Metadata(d1 = {"\u0000@\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0002\b\u0002\n\u0002\u0010\b\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0003\b\u0000\u0018\u00002\u00020\u0001BC\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\u0006\u0010\u0006\u001a\u00020\u0007\u0012\u0006\u0010\b\u001a\u00020\u0007\u0012\u0006\u0010\t\u001a\u00020\n\u0012\u0012\u0010\u000b\u001a\u000e\u0012\u0004\u0012\u00020\n\u0012\u0004\u0012\u00020\r0\f¢\u0006\u0004\b\u000e\u0010\u000fR\u0011\u0010\u0010\u001a\u00020\u0011¢\u0006\b\n\u0000\u001a\u0004\b\u0012\u0010\u0013R\u0011\u0010\u0014\u001a\u00020\u0015¢\u0006\b\n\u0000\u001a\u0004\b\u0016\u0010\u0017¨\u0006\u0018"}, d2 = {"Lcom/shilapi/xcertplay/settings/ZCarPlayDuckingControl;", "Landroid/widget/LinearLayout;", "context", "Landroid/content/Context;", "palette", "Lcom/shilapi/xcertplay/DiPlayPalette;", "title", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "description", "initialPercent", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "save", "Lkotlin/Function1;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Landroid/content/Context;Lcom/shilapi/xcertplay/DiPlayPalette;Ljava/lang/String;Ljava/lang/String;ILkotlin/jvm/functions/Function1;)V", "percentage", "Landroid/widget/TextView;", "getPercentage", "()Landroid/widget/TextView;", "slider", "Landroid/widget/SeekBar;", "getSlider", "()Landroid/widget/SeekBar;", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class ZCarPlayDuckingControl extends android.widget.LinearLayout {
     private final android.widget.TextView percentage;
     private final android.widget.SeekBar slider;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
     public ZCarPlayDuckingControl(android.content.Context context, com.shilapi.xcertplay.DiPlayPalette diPlayPalette, final java.lang.String str, java.lang.String str2, int i, final kotlin.jvm.functions.Function1<? super java.lang.Integer, kotlin.Unit> function1) {
         super(context);
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(context, "context");
@@ -76,12 +74,10 @@ public final class ZCarPlayDuckingControl extends android.widget.LinearLayout {
         });
     }
 
-    /* JADX INFO: renamed from: fpFetchPercentage, reason: from getter */
     public final android.widget.TextView getPercentage() {
         return this.percentage;
     }
 
-    /* JADX INFO: renamed from: fpFetchSlider, reason: from getter */
     public final android.widget.SeekBar getSlider() {
         return this.slider;
     }

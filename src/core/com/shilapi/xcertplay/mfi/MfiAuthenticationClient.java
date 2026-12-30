@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.mfi;
 
-/* JADX INFO: compiled from: MfiAuthenticationClient.kt */
 @kotlin.Metadata(d1 = {"\u0000F\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\b\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0010\u0012\n\u0002\b\b\n\u0002\u0010\u0002\n\u0002\b\u000b\n\u0002\u0010\u000e\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\t\n\u0002\b\u0006\u0018\u0000 /2\u00020\u0001:\u0001/B\u0017\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005¢\u0006\u0004\b\u0006\u0010\u0007J\b\u0010\u000e\u001a\u00020\u0005H\u0016J\u0010\u0010\u000f\u001a\u00020\u00102\u0006\u0010\u0011\u001a\u00020\u0005H\u0016J\u0010\u0010\u0012\u001a\u00020\u00102\u0006\u0010\u0013\u001a\u00020\u0010H\u0016J\u000f\u0010\u0014\u001a\u0004\u0018\u00010\u0005H\u0002¢\u0006\u0002\u0010\u0015J\u0010\u0010\u0016\u001a\u00020\u00052\u0006\u0010\u0017\u001a\u00020\u0005H\u0002J\u0018\u0010\u0018\u001a\u00020\u00192\u0006\u0010\u0017\u001a\u00020\u00052\u0006\u0010\u001a\u001a\u00020\u0005H\u0002J\u0010\u0010\u001b\u001a\u00020\u00052\u0006\u0010\u0017\u001a\u00020\u0005H\u0002J\u0018\u0010\u001c\u001a\u00020\u00102\u0006\u0010\u0017\u001a\u00020\u00052\u0006\u0010\u001d\u001a\u00020\u0005H\u0002J\u0010\u0010\u001e\u001a\u00020\u00192\u0006\u0010\u0017\u001a\u00020\u0005H\u0002J\u0010\u0010\u001f\u001a\u00020\u00192\u0006\u0010\u0017\u001a\u00020\u0005H\u0002J\u0018\u0010 \u001a\u00020\u00192\u0006\u0010\u0017\u001a\u00020\u00052\u0006\u0010!\u001a\u00020\u0010H\u0002J)\u0010\"\u001a\u0002H#\"\u0004\b\u0000\u0010#2\u0006\u0010$\u001a\u00020%2\f\u0010&\u001a\b\u0012\u0004\u0012\u0002H#0'H\u0002¢\u0006\u0002\u0010(J\u0010\u0010)\u001a\u00020*2\u0006\u0010+\u001a\u00020*H\u0002J\u0010\u0010,\u001a\u00020\u00192\u0006\u0010-\u001a\u00020*H\u0002J\u0010\u0010.\u001a\u00020\u00192\u0006\u0010+\u001a\u00020*H\u0002R\u000e\u0010\u0002\u001a\u00020\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u0011\u0010\u0004\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\b\u0010\tR\u0014\u0010\n\u001a\u00020\u000bX\u0096\u0004¢\u0006\b\n\u0000\u001a\u0004\b\f\u0010\r¨\u00060"}, d2 = {"Lcom/shilapi/xcertplay/mfi/MfiAuthenticationClient;", "Lcom/shilapi/xcertplay/mfi/MfiAuthenticator;", "transport", "Lcom/shilapi/xcertplay/transport/I2cTransport;", "address7Bit", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Lcom/shilapi/xcertplay/transport/I2cTransport;I)V", "getAddress7Bit", "()I", "certificateType", "Lcom/shilapi/xcertplay/mfi/MfiCertificateType;", "getCertificateType", "()Lcom/shilapi/xcertplay/mfi/MfiCertificateType;", "protocolMajor", "readCertificate", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "maximumOutputLength", "signChallenge", "challenge", "bestEffortErrorCode", "()Ljava/lang/Integer;", "readUnsignedBigEndianShort", "register", "writeUnsignedBigEndianShort", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "value", "readByte", "readRegister", "length", "selectRegister", "selectRegisterOnce", "writeRegister", "data", "retryIo", "T", "operation", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "action", "Lkotlin/Function0;", "(Ljava/lang/String;Lkotlin/jvm/functions/Function0;)Ljava/lang/Object;", "deadlineAfter", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "millis", "sleepMicros", "micros", "sleepMillis", "Companion", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class MfiAuthenticationClient implements com.shilapi.xcertplay.mfi.MfiAuthenticator {
     private static final int AUTH_CONTROL_STATUS_REGISTER = 16;
@@ -48,7 +47,6 @@ public final class MfiAuthenticationClient implements com.shilapi.xcertplay.mfi.
         return super.baaCertificates();
     }
 
-    /* JADX INFO: renamed from: fpFetchAddr7Bit, reason: from getter */
     public final int getAddress7Bit() {
         return this.address7Bit;
     }
@@ -167,7 +165,6 @@ public final class MfiAuthenticationClient implements com.shilapi.xcertplay.mfi.
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final byte[] readRegister$lambda$7(com.shilapi.xcertplay.mfi.MfiAuthenticationClient mfiAuthenticationClient, int i, int i2) throws com.shilapi.xcertplay.transport.I2cTransportException, com.shilapi.xcertplay.mfi.MfiInvalidDataException {
         mfiAuthenticationClient.fpSelectEnrollOnce(i);
         byte[] bArrTransaction = mfiAuthenticationClient.transport.transaction(mfiAuthenticationClient.address7Bit, new byte[0], i2);
@@ -191,7 +188,6 @@ public final class MfiAuthenticationClient implements com.shilapi.xcertplay.mfi.
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit selectRegister$lambda$8(com.shilapi.xcertplay.mfi.MfiAuthenticationClient mfiAuthenticationClient, int i) throws com.shilapi.xcertplay.mfi.MfiInvalidDataException {
         mfiAuthenticationClient.fpSelectEnrollOnce(i);
         return kotlin.Unit.INSTANCE;
@@ -219,7 +215,6 @@ public final class MfiAuthenticationClient implements com.shilapi.xcertplay.mfi.
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit writeRegister$lambda$9(com.shilapi.xcertplay.mfi.MfiAuthenticationClient mfiAuthenticationClient, byte[] bArr, int i) throws com.shilapi.xcertplay.mfi.MfiInvalidDataException {
         if (!(mfiAuthenticationClient.transport.transaction(mfiAuthenticationClient.address7Bit, bArr, 0).length == 0)) {
             java.lang.String string = java.lang.Integer.toString(i, kotlin.text.CharsKt.checkRadix(16));

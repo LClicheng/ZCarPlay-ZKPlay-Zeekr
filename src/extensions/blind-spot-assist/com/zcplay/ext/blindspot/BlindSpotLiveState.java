@@ -4,7 +4,6 @@ import kotlin.Metadata;
 import kotlin.jvm.internal.DefaultConstructorMarker;
 import kotlin.jvm.internal.Intrinsics;
 
-/* JADX INFO: compiled from: BlindSpotSignalMonitor.kt */
 @Metadata(d1 = {"\u0000:\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0007\n\u0000\n\u0002\u0010\u000b\n\u0002\b\u0003\n\u0002\u0010\t\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u001d\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0000\b\u0080\b\u0018\u00002\u00020\u0001Ba\u0012\b\b\u0002\u0010\u0002\u001a\u00020\u0003\u0012\b\b\u0002\u0010\u0004\u001a\u00020\u0005\u0012\b\b\u0002\u0010\u0006\u001a\u00020\u0007\u0012\b\b\u0002\u0010\b\u001a\u00020\u0007\u0012\b\b\u0002\u0010\t\u001a\u00020\u0007\u0012\b\b\u0002\u0010\n\u001a\u00020\u000b\u0012\b\b\u0002\u0010\f\u001a\u00020\u000b\u0012\b\b\u0002\u0010\r\u001a\u00020\u000b\u0012\b\b\u0002\u0010\u000e\u001a\u00020\u000f¢\u0006\u0004\b\u0010\u0010\u0011J\t\u0010 \u001a\u00020\u0003HÆ\u0003J\t\u0010!\u001a\u00020\u0005HÆ\u0003J\t\u0010\"\u001a\u00020\u0007HÆ\u0003J\t\u0010#\u001a\u00020\u0007HÆ\u0003J\t\u0010$\u001a\u00020\u0007HÆ\u0003J\t\u0010%\u001a\u00020\u000bHÆ\u0003J\t\u0010&\u001a\u00020\u000bHÆ\u0003J\t\u0010'\u001a\u00020\u000bHÆ\u0003J\t\u0010(\u001a\u00020\u000fHÆ\u0003Jc\u0010)\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u00052\b\b\u0002\u0010\u0006\u001a\u00020\u00072\b\b\u0002\u0010\b\u001a\u00020\u00072\b\b\u0002\u0010\t\u001a\u00020\u00072\b\b\u0002\u0010\n\u001a\u00020\u000b2\b\b\u0002\u0010\f\u001a\u00020\u000b2\b\b\u0002\u0010\r\u001a\u00020\u000b2\b\b\u0002\u0010\u000e\u001a\u00020\u000fHÆ\u0001J\u0013\u0010*\u001a\u00020\u00072\b\u0010+\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010,\u001a\u00020-HÖ\u0001J\t\u0010.\u001a\u00020/HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0012\u0010\u0013R\u0011\u0010\u0004\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\u0014\u0010\u0015R\u0011\u0010\u0006\u001a\u00020\u0007¢\u0006\b\n\u0000\u001a\u0004\b\u0016\u0010\u0017R\u0011\u0010\b\u001a\u00020\u0007¢\u0006\b\n\u0000\u001a\u0004\b\u0018\u0010\u0017R\u0011\u0010\t\u001a\u00020\u0007¢\u0006\b\n\u0000\u001a\u0004\b\u0019\u0010\u0017R\u0011\u0010\n\u001a\u00020\u000b¢\u0006\b\n\u0000\u001a\u0004\b\u001a\u0010\u001bR\u0011\u0010\f\u001a\u00020\u000b¢\u0006\b\n\u0000\u001a\u0004\b\u001c\u0010\u001bR\u0011\u0010\r\u001a\u00020\u000b¢\u0006\b\n\u0000\u001a\u0004\b\u001d\u0010\u001bR\u0011\u0010\u000e\u001a\u00020\u000f¢\u0006\b\n\u0000\u001a\u0004\b\u001e\u0010\u001f¨\u00060"}, d2 = {"Lcom/zcplay/ext/blindspot/BlindSpotLiveState;", "", "activeSide", "Lcom/zcplay/ext/blindspot/BlindSpotSide;", "speedKmh", "", "speedKnown", "", "lowSpeedPipActive", "hazardSuppressed", "nextTickAtMs", "", "turnSignalAtMs", "lastLampOnMs", "speedSource", "Lcom/zcplay/ext/blindspot/BlindSpotSpeedSource;", "<init>", "(Lcom/zcplay/ext/blindspot/BlindSpotSide;FZZZJJJLcom/zcplay/ext/blindspot/BlindSpotSpeedSource;)V", "getActiveSide", "()Lcom/zcplay/ext/blindspot/BlindSpotSide;", "getSpeedKmh", "()F", "getSpeedKnown", "()Z", "getLowSpeedPipActive", "getHazardSuppressed", "getNextTickAtMs", "()J", "getTurnSignalAtMs", "getLastLampOnMs", "getSpeedSource", "()Lcom/zcplay/ext/blindspot/BlindSpotSpeedSource;", "component1", "component2", "component3", "component4", "component5", "component6", "component7", "component8", "component9", "copy", "equals", "other", "hashCode", "", "toString", "", BlindSpotExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final /* data */ class BlindSpotLiveState {
     private final BlindSpotSide activeSide;
@@ -58,47 +57,38 @@ public final /* data */ class BlindSpotLiveState {
         return blindSpotLiveState.copy(blindSpotSide, f, z5, z2, z4, j6, j5, j4, blindSpotSpeedSource2);
     }
 
-    /* JADX INFO: renamed from: component1, reason: from getter */
     public final BlindSpotSide getActiveSide() {
         return this.activeSide;
     }
 
-    /* JADX INFO: renamed from: component2, reason: from getter */
     public final float getSpeedKmh() {
         return this.speedKmh;
     }
 
-    /* JADX INFO: renamed from: component3, reason: from getter */
     public final boolean getSpeedKnown() {
         return this.speedKnown;
     }
 
-    /* JADX INFO: renamed from: component4, reason: from getter */
     public final boolean getLowSpeedPipActive() {
         return this.lowSpeedPipActive;
     }
 
-    /* JADX INFO: renamed from: component5, reason: from getter */
     public final boolean getHazardSuppressed() {
         return this.hazardSuppressed;
     }
 
-    /* JADX INFO: renamed from: component6, reason: from getter */
     public final long getNextTickAtMs() {
         return this.nextTickAtMs;
     }
 
-    /* JADX INFO: renamed from: component7, reason: from getter */
     public final long getTurnSignalAtMs() {
         return this.turnSignalAtMs;
     }
 
-    /* JADX INFO: renamed from: component8, reason: from getter */
     public final long getLastLampOnMs() {
         return this.lastLampOnMs;
     }
 
-    /* JADX INFO: renamed from: component9, reason: from getter */
     public final BlindSpotSpeedSource getSpeedSource() {
         return this.speedSource;
     }

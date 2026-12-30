@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.media;
 
-/* JADX INFO: compiled from: D8$$SyntheticClass */
 public final /* synthetic */ class ExtensionOutcomes$$ExternalSyntheticLambda1 implements java.lang.Runnable {
     public final /* synthetic */ com.shilapi.xcertplay.media.ExtensionOutcomes f$0;
     public final /* synthetic */ android.content.Context f$1;

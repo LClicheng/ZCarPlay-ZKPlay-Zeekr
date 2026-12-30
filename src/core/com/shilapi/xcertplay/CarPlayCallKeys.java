@@ -1,11 +1,9 @@
 package com.shilapi.xcertplay;
 
-/* JADX INFO: compiled from: CarPlayCallKeys.kt */
 @kotlin.Metadata(d1 = {"\u0000&\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\b\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\bÀ\u0002\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J*\u0010\u0004\u001a\u00020\u00052\u0006\u0010\u0006\u001a\u00020\u00072\u0006\u0010\b\u001a\u00020\t2\u0006\u0010\n\u001a\u00020\u00052\n\b\u0002\u0010\u000b\u001a\u0004\u0018\u00010\f¨\u0006\r"}, d2 = {"Lcom/shilapi/xcertplay/CarPlayCallKeys;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "onKey", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "context", "Landroid/content/Context;", "keyCode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "down", "controller", "Lcom/shilapi/xcertplay/orchestration/CarPlayController;", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class CarPlayCallKeys {
     public static final com.shilapi.xcertplay.CarPlayCallKeys INSTANCE = new com.shilapi.xcertplay.CarPlayCallKeys();
 
-    /* JADX INFO: compiled from: CarPlayCallKeys.kt */
     @kotlin.Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
     public static final /* synthetic */ class WhenMappings {
         public static final /* synthetic */ int[] $EnumSwitchMapping$0;
@@ -43,7 +41,6 @@ public final class CarPlayCallKeys {
         return carPlayCallKeys.onKey(context, i, z, carPlayController);
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     public final boolean onKey(android.content.Context context, int keyCode, boolean down, com.shilapi.xcertplay.orchestration.CarPlayController controller) throws kotlin.NoWhenBranchMatchedException {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(context, "context");
         boolean z = false;

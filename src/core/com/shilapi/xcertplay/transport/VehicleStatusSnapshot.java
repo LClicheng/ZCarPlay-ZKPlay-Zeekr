@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.transport;
 
-/* JADX INFO: compiled from: Iap2VehicleStatus.kt */
 @kotlin.Metadata(d1 = {"\u0000*\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\u0006\n\u0000\n\u0002\u0010\t\n\u0002\b\u001e\n\u0002\u0010\u000e\n\u0000\b\u0086\b\u0018\u00002\u00020\u0001BE\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\u0006\u0010\u0006\u001a\u00020\u0007\u0012\b\u0010\b\u001a\u0004\u0018\u00010\t\u0012\b\u0010\n\u001a\u0004\u0018\u00010\t\u0012\u0006\u0010\u000b\u001a\u00020\u0003\u0012\b\b\u0002\u0010\f\u001a\u00020\u0005¢\u0006\u0004\b\r\u0010\u000eJ\t\u0010\u001b\u001a\u00020\u0003HÆ\u0003J\t\u0010\u001c\u001a\u00020\u0005HÆ\u0003J\t\u0010\u001d\u001a\u00020\u0007HÆ\u0003J\u0010\u0010\u001e\u001a\u0004\u0018\u00010\tHÆ\u0003¢\u0006\u0002\u0010\u0016J\u0010\u0010\u001f\u001a\u0004\u0018\u00010\tHÆ\u0003¢\u0006\u0002\u0010\u0016J\t\u0010 \u001a\u00020\u0003HÆ\u0003J\t\u0010!\u001a\u00020\u0005HÆ\u0003JX\u0010\"\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u00052\b\b\u0002\u0010\u0006\u001a\u00020\u00072\n\b\u0002\u0010\b\u001a\u0004\u0018\u00010\t2\n\b\u0002\u0010\n\u001a\u0004\u0018\u00010\t2\b\b\u0002\u0010\u000b\u001a\u00020\u00032\b\b\u0002\u0010\f\u001a\u00020\u0005HÆ\u0001¢\u0006\u0002\u0010#J\u0013\u0010$\u001a\u00020\u00052\b\u0010%\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010&\u001a\u00020\u0003HÖ\u0001J\t\u0010'\u001a\u00020(HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u000f\u0010\u0010R\u0011\u0010\u0004\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\u0011\u0010\u0012R\u0011\u0010\u0006\u001a\u00020\u0007¢\u0006\b\n\u0000\u001a\u0004\b\u0013\u0010\u0014R\u0015\u0010\b\u001a\u0004\u0018\u00010\t¢\u0006\n\n\u0002\u0010\u0017\u001a\u0004\b\u0015\u0010\u0016R\u0015\u0010\n\u001a\u0004\u0018\u00010\t¢\u0006\n\n\u0002\u0010\u0017\u001a\u0004\b\u0018\u0010\u0016R\u0011\u0010\u000b\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0019\u0010\u0010R\u0011\u0010\f\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\u001a\u0010\u0012¨\u0006)"}, d2 = {"Lcom/shilapi/xcertplay/transport/VehicleStatusSnapshot;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "rangeKm", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "rangeWarning", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "batteryPercent", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "currentChargeWh", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "maxChargeWh", "maxRangeKm", "charging", "<init>", "(IZDLjava/lang/Long;Ljava/lang/Long;IZ)V", "getRangeKm", "()I", "getRangeWarning", "()Z", "getBatteryPercent", "()D", "getCurrentChargeWh", "()Ljava/lang/Long;", "Ljava/lang/Long;", "getMaxChargeWh", "getMaxRangeKm", "getCharging", "component1", "component2", "component3", "component4", "component5", "component6", "component7", "copy", "(IZDLjava/lang/Long;Ljava/lang/Long;IZ)Lcom/shilapi/xcertplay/transport/VehicleStatusSnapshot;", "equals", "other", "hashCode", "toString", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final /* data */ class VehicleStatusSnapshot {
     private final double batteryPercent;
@@ -37,37 +36,30 @@ public final /* data */ class VehicleStatusSnapshot {
         return vehicleStatusSnapshot.copy(i, z, d2, l, l2, i2, z2);
     }
 
-    /* JADX INFO: renamed from: component1, reason: from getter */
     public final int getRangeKm() {
         return this.rangeKm;
     }
 
-    /* JADX INFO: renamed from: component2, reason: from getter */
     public final boolean getRangeWarning() {
         return this.rangeWarning;
     }
 
-    /* JADX INFO: renamed from: component3, reason: from getter */
     public final double getBatteryPercent() {
         return this.batteryPercent;
     }
 
-    /* JADX INFO: renamed from: component4, reason: from getter */
     public final java.lang.Long getCurrentChargeWh() {
         return this.currentChargeWh;
     }
 
-    /* JADX INFO: renamed from: component5, reason: from getter */
     public final java.lang.Long getMaxChargeWh() {
         return this.maxChargeWh;
     }
 
-    /* JADX INFO: renamed from: component6, reason: from getter */
     public final int getMaxRangeKm() {
         return this.maxRangeKm;
     }
 
-    /* JADX INFO: renamed from: component7, reason: from getter */
     public final boolean getCharging() {
         return this.charging;
     }

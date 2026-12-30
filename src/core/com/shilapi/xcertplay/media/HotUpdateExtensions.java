@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.media;
 
-/* JADX INFO: compiled from: HotUpdateExtensions.kt */
 @kotlin.Metadata(d1 = {"\u0000\u009a\u0001\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0002\b\u000e\n\u0002\u0010\t\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010 \n\u0000\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0010\u0012\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0006\n\u0002\u0010\u0002\n\u0002\b\u0002\n\u0002\u0010\"\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0010\n\u0002\u0018\u0002\n\u0002\b\u0015\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0006\n\u0002\u0018\u0002\n\u0002\b\f\n\u0002\u0018\u0002\bÆ\u0002\u0018\u00002\u00020\u0001:\u0006rstuvwB\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0010\u0010\u0016\u001a\u00020\u00172\u0006\u0010\u0018\u001a\u00020\u0019H\u0002J\u0014\u0010\u001a\u001a\b\u0012\u0004\u0012\u00020\u00050\u001b2\u0006\u0010\u0018\u001a\u00020\u0019J\u0016\u0010\u001c\u001a\u00020\u001d2\u0006\u0010\u0018\u001a\u00020\u00192\u0006\u0010\u001e\u001a\u00020\u0005J\u001a\u0010\u001f\u001a\u0004\u0018\u00010 2\u0006\u0010\u0018\u001a\u00020\u00192\u0006\u0010\u001e\u001a\u00020\u0005H\u0002J\u0016\u0010!\u001a\u00020\"2\u0006\u0010\u0018\u001a\u00020\u00192\u0006\u0010\u001e\u001a\u00020\u0005J\u0016\u0010#\u001a\u00020$2\u0006\u0010\u0018\u001a\u00020\u00192\u0006\u0010%\u001a\u00020&J\u001e\u0010'\u001a\u00020\"2\u0006\u0010\u0018\u001a\u00020\u00192\u0006\u0010(\u001a\u00020$2\u0006\u0010%\u001a\u00020&J\u0016\u0010)\u001a\u00020\u001d2\u0006\u0010*\u001a\u00020\u00192\u0006\u0010+\u001a\u00020\u0005J\u0016\u0010,\u001a\u00020-2\u0006\u0010*\u001a\u00020\u00192\u0006\u0010+\u001a\u00020\u0005J\u0016\u0010.\u001a\u00020-2\u0006\u0010*\u001a\u00020\u00192\u0006\u0010+\u001a\u00020\u0005J\u0014\u0010/\u001a\b\u0012\u0004\u0012\u00020\u0005002\u0006\u0010*\u001a\u00020\u0019J\u000e\u00101\u001a\u00020\u001d2\u0006\u00102\u001a\u00020\u0005J\u0006\u00103\u001a\u00020\u0005J\u0016\u00104\u001a\u0002052\u0006\u0010*\u001a\u00020\u00192\u0006\u0010+\u001a\u00020\u0005JL\u00106\u001a\u00020\"2\u0006\u0010*\u001a\u00020\u00192\u0006\u0010+\u001a\u00020\u00052\u0006\u00107\u001a\u00020\u00052\u0014\b\u0002\u00108\u001a\u000e\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020-092\u0016\b\u0002\u0010:\u001a\u0010\u0012\u0004\u0012\u00020;\u0012\u0004\u0012\u00020-\u0018\u000109J\u008c\u0001\u0010<\u001a\u00020\"2\u0006\u0010*\u001a\u00020\u00192\u0006\u0010+\u001a\u00020\u00052\u0006\u00107\u001a\u00020\u00052\n\b\u0002\u0010=\u001a\u0004\u0018\u00010\u00052\b\b\u0002\u0010>\u001a\u00020\u00142\n\b\u0002\u0010?\u001a\u0004\u0018\u00010\u00052\u0014\b\u0002\u00108\u001a\u000e\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020-092\u0016\b\u0002\u0010:\u001a\u0010\u0012\u0004\u0012\u00020;\u0012\u0004\u0012\u00020-\u0018\u0001092\b\b\u0002\u0010@\u001a\u00020\u00052\b\b\u0002\u0010A\u001a\u00020\u00052\b\b\u0002\u0010B\u001a\u00020\u0005JL\u0010C\u001a\u00020\"2\u0006\u0010*\u001a\u00020\u00192\u0006\u0010+\u001a\u00020\u00052\u0006\u0010%\u001a\u00020&2\u0014\b\u0002\u00108\u001a\u000e\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020-092\u0016\b\u0002\u0010:\u001a\u0010\u0012\u0004\u0012\u00020;\u0012\u0004\u0012\u00020-\u0018\u000109J,\u0010D\u001a\u00020\u001d2\u0006\u0010*\u001a\u00020\u00192\u0006\u0010+\u001a\u00020\u00052\u0014\b\u0002\u00108\u001a\u000e\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020-09JP\u0010E\u001a\u00020\"2\u0006\u0010\u0018\u001a\u00020\u00192\u0006\u0010+\u001a\u00020\u00052\u0006\u0010F\u001a\u00020\u00172\u0006\u0010B\u001a\u00020\u00052\b\u0010G\u001a\u0004\u0018\u00010\u00052\b\u0010H\u001a\u0004\u0018\u00010\u00052\u0012\u00108\u001a\u000e\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020-09H\u0002JF\u0010I\u001a\u00020\"2\u0006\u0010\u0018\u001a\u00020\u00192\u0006\u0010+\u001a\u00020\u00052\u0006\u0010J\u001a\u00020 2\u0006\u0010K\u001a\u00020L2\b\u0010H\u001a\u0004\u0018\u00010\u00052\u0012\u00108\u001a\u000e\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020-09H\u0002J\u0010\u0010M\u001a\u00020\u001d2\u0006\u0010F\u001a\u00020\u0017H\u0002J\u0015\u0010N\u001a\u00020 2\u0006\u0010O\u001a\u00020\u0005H\u0000¢\u0006\u0002\bPJ^\u0010Q\u001a\u00020\"2\u0006\u0010\u0018\u001a\u00020\u00192\u0006\u0010+\u001a\u00020\u00052\u0006\u0010F\u001a\u00020\u00172\u0006\u0010K\u001a\u00020L2\b\u0010H\u001a\u0004\u0018\u00010\u00052\u0012\u00108\u001a\u000e\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020-092\u0016\b\u0002\u0010:\u001a\u0010\u0012\u0004\u0012\u00020;\u0012\u0004\u0012\u00020-\u0018\u000109H\u0002JV\u0010R\u001a\u00020\"2\u0006\u0010\u0018\u001a\u00020\u00192\u0006\u0010+\u001a\u00020\u00052\u0006\u0010S\u001a\u00020\u00172\b\u0010T\u001a\u0004\u0018\u00010\u00052\u0012\u00108\u001a\u000e\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020-092\u0016\b\u0002\u0010:\u001a\u0010\u0012\u0004\u0012\u00020;\u0012\u0004\u0012\u00020-\u0018\u000109H\u0002JF\u0010U\u001a\u00020\"2\u0006\u0010\u0018\u001a\u00020\u00192\u0006\u0010+\u001a\u00020\u00052\u0006\u0010V\u001a\u00020\u00172\u0006\u0010K\u001a\u00020L2\b\u0010H\u001a\u0004\u0018\u00010\u00052\u0012\u00108\u001a\u000e\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020-09H\u0002JZ\u0010W\u001a\u00020\"2\u0006\u0010\u0018\u001a\u00020\u00192\u0006\u0010+\u001a\u00020\u00052\u0006\u0010X\u001a\u00020\u00172\b\u0010Y\u001a\u0004\u0018\u00010\u00052\b\u0010Z\u001a\u0004\u0018\u00010\u00052\u0006\u0010K\u001a\u00020L2\b\u0010H\u001a\u0004\u0018\u00010\u00052\u0012\u00108\u001a\u000e\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020-09H\u0002J?\u0010[\u001a\u0004\u0018\u00010\u00172\u0006\u0010\u0018\u001a\u00020\u00192\u0006\u00107\u001a\u00020\u00052\u0006\u0010\\\u001a\u00020\u00142\u0016\b\u0002\u0010:\u001a\u0010\u0012\u0004\u0012\u00020;\u0012\u0004\u0012\u00020-\u0018\u000109H\u0000¢\u0006\u0002\b]J\u0018\u0010^\u001a\u00020 2\u0006\u0010%\u001a\u00020&2\u0006\u0010_\u001a\u00020\u0014H\u0002J\u0018\u0010`\u001a\u00020\u00172\u0006\u0010\u0018\u001a\u00020\u00192\u0006\u0010+\u001a\u00020\u0005H\u0002J\u0018\u0010a\u001a\n c*\u0004\u0018\u00010b0b2\u0006\u0010\u0018\u001a\u00020\u0019H\u0002J\u0018\u0010d\u001a\u00020\u00052\u0006\u0010\u0018\u001a\u00020\u00192\u0006\u0010e\u001a\u00020fH\u0002J\u0016\u0010g\u001a\u00020-2\u0006\u0010\u0018\u001a\u00020\u00192\u0006\u0010e\u001a\u00020fJ\u000e\u0010h\u001a\u00020-2\u0006\u0010\u0018\u001a\u00020\u0019J\u001d\u0010i\u001a\u00020\u001d2\u0006\u0010\u0018\u001a\u00020\u00192\u0006\u0010e\u001a\u00020fH\u0000¢\u0006\u0002\bjJ\u0016\u0010k\u001a\u00020\u001d2\u0006\u0010\u0018\u001a\u00020\u00192\u0006\u0010e\u001a\u00020fJ\u001a\u0010l\u001a\u0004\u0018\u00010m2\u0006\u0010\u0018\u001a\u00020\u00192\u0006\u0010+\u001a\u00020\u0005H\u0002JD\u0010n\u001a\u00020-2\u0006\u0010\u0018\u001a\u00020\u00192\u0006\u0010+\u001a\u00020\u00052\b\u0010Y\u001a\u0004\u0018\u00010\u00052\u0006\u0010o\u001a\u00020\u00052\u0006\u0010p\u001a\u00020\u00142\u0006\u0010K\u001a\u00020L2\b\u0010H\u001a\u0004\u0018\u00010\u0005H\u0002J\u0018\u0010q\u001a\u00020-2\u0006\u0010\u0018\u001a\u00020\u00192\u0006\u0010+\u001a\u00020\u0005H\u0002R\u000e\u0010\u0004\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0007\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\t\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\n\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u000b\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\f\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\r\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u000e\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u000f\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0010\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0011\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0012\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0013\u001a\u00020\u0014X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0015\u001a\u00020\u0014X\u0082T¢\u0006\u0002\n\u0000¨\u0006x²\u0006\n\u0010y\u001a\u00020zX\u008a\u0084\u0002"}, d2 = {"Lcom/shilapi/xcertplay/media/HotUpdateExtensions;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "ID_SPATIAL_AUDIO_DOLBY", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "ID_MUSIC_SURROUND_UPMIX", "ID_STREAMING_MIRROR", "ID_VEHICLE_TELEMETRY", "ID_SECONDARY_CAST", "ID_CAR_DSP_EQ", "ID_AIRPLAY_CINEMA", "ID_PERFORMANCE_TEST", "ID_BLIND_SPOT_ASSIST", "ID_MEGAPHONE", "ID_AUTO", "RECORD_FILE", "STORE_PREFS", "KEY_USER_REMOVED_EXTS", "MAX_MANIFEST_BYTES", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "MAX_PACKAGE_BYTES", "waitingRoot", "Ljava/io/File;", "app", "Landroid/content/Context;", "pendingIds", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "discardPending", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "id", "pendingBytes", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "retryPending", "Lcom/shilapi/xcertplay/media/HotUpdateExtensions$UpdateResult;", "previewLocal", "Lcom/shilapi/xcertplay/media/HotUpdateExtensions$LocalPreview;", "input", "Ljava/io/InputStream;", "installPreviewed", "preview", "isUserRemoved", "context", "extId", "markUserRemoved", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "clearUserRemoved", "legacyV2PayloadExtensionIds", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "isValidHotUpdateUrl", "value", "currentProcessAbi", "status", "Lcom/shilapi/xcertplay/media/HotUpdateExtensions$ExtensionStatus;", "importFromUrl", "url", "report", "Lkotlin/Function1;", "onProgress", "Lcom/shilapi/xcertplay/media/HotUpdateExtensions$ImportProgress;", "importFromUrlWithLicense", "expectedPackageSha256", "expiresAtEpochMs", "recordSourceUrl", "activationPolicy", "boundAppVersion", "transportSeedHex", "importFromStream", "remove", "installEncryptedZkModFile", "file", "expectedRawSha256", "sourceUrl", "installRawZkModBytes", "rawZkMod", "sourceType", "Lcom/shilapi/xcertplay/media/HotUpdateExtensions$SourceType;", "isZkModZip", "hexToBytes", "hex", "hexToBytes$shared", "installDownloadedOrLocalFile", "installJsonManifest", "manifestFile", "manifestUrl", "installZipPackage", "zipFile", "installBinaryFile", "binaryFile", "version", "expectedSha256", "downloadHttpsFile", "maxBytes", "downloadHttpsFile$shared", "readBounded", "limit", "recordFile", "resumePrefs", "Landroid/content/SharedPreferences;", "kotlin.jvm.PlatformType", "restoreTag", "tk", "Lcom/shilapi/xcertplay/media/ExtensionStoreClient$DownloadTicket;", "recordRestored", "finishRestore", "checkpointMatches", "checkpointMatches$shared", "restoredEarlier", "readRecord", "Lorg/json/JSONObject;", "writeRecord", "sha256", "bytes", "clearRecord", "SourceType", "ExtensionStatus", "ImportProgress", "UpdateResult", "LocalPreview", "DownloadError", "shared", "receipt", "Lcom/shilapi/xcertplay/media/ExtensionDeviceBinding$PolicySnapshot;"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class HotUpdateExtensions {
     public static final java.lang.String ID_AIRPLAY_CINEMA = "airplay_cinema";
@@ -21,7 +20,6 @@ public final class HotUpdateExtensions {
     private static final java.lang.String RECORD_FILE = "record.json";
     private static final java.lang.String STORE_PREFS = "zcplay_ext_store";
 
-    /* JADX INFO: compiled from: HotUpdateExtensions.kt */
     @kotlin.Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0010\u0010\n\u0002\b\u0005\b\u0086\u0081\u0002\u0018\u00002\b\u0012\u0004\u0012\u00020\u00000\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003j\u0002\b\u0004j\u0002\b\u0005¨\u0006\u0006"}, d2 = {"Lcom/shilapi/xcertplay/media/HotUpdateExtensions$SourceType;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Ljava/lang/String;I)V", "LOCAL_FILE", "REMOTE_URL", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public enum SourceType {
         LOCAL_FILE,
@@ -41,7 +39,6 @@ public final class HotUpdateExtensions {
     private HotUpdateExtensions() {
     }
 
-    /* JADX INFO: compiled from: HotUpdateExtensions.kt */
     @kotlin.Metadata(d1 = {"\u0000(\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\u000b\n\u0002\b\u0006\n\u0002\u0010\t\n\u0002\b\"\n\u0002\u0010\b\n\u0002\b\u0002\b\u0086\b\u0018\u00002\u00020\u0001Bk\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\u0006\u0010\u0006\u001a\u00020\u0005\u0012\u0006\u0010\u0007\u001a\u00020\u0005\u0012\b\u0010\b\u001a\u0004\u0018\u00010\u0003\u0012\b\u0010\t\u001a\u0004\u0018\u00010\u0003\u0012\b\u0010\n\u001a\u0004\u0018\u00010\u0003\u0012\u0006\u0010\u000b\u001a\u00020\f\u0012\b\b\u0002\u0010\r\u001a\u00020\f\u0012\b\b\u0002\u0010\u000e\u001a\u00020\u0003\u0012\b\b\u0002\u0010\u000f\u001a\u00020\u0003¢\u0006\u0004\b\u0010\u0010\u0011J\t\u0010 \u001a\u00020\u0003HÆ\u0003J\t\u0010!\u001a\u00020\u0005HÆ\u0003J\t\u0010\"\u001a\u00020\u0005HÆ\u0003J\t\u0010#\u001a\u00020\u0005HÆ\u0003J\u000b\u0010$\u001a\u0004\u0018\u00010\u0003HÆ\u0003J\u000b\u0010%\u001a\u0004\u0018\u00010\u0003HÆ\u0003J\u000b\u0010&\u001a\u0004\u0018\u00010\u0003HÆ\u0003J\t\u0010'\u001a\u00020\fHÆ\u0003J\t\u0010(\u001a\u00020\fHÆ\u0003J\t\u0010)\u001a\u00020\u0003HÆ\u0003J\t\u0010*\u001a\u00020\u0003HÆ\u0003J}\u0010+\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u00052\b\b\u0002\u0010\u0006\u001a\u00020\u00052\b\b\u0002\u0010\u0007\u001a\u00020\u00052\n\b\u0002\u0010\b\u001a\u0004\u0018\u00010\u00032\n\b\u0002\u0010\t\u001a\u0004\u0018\u00010\u00032\n\b\u0002\u0010\n\u001a\u0004\u0018\u00010\u00032\b\b\u0002\u0010\u000b\u001a\u00020\f2\b\b\u0002\u0010\r\u001a\u00020\f2\b\b\u0002\u0010\u000e\u001a\u00020\u00032\b\b\u0002\u0010\u000f\u001a\u00020\u0003HÆ\u0001J\u0013\u0010,\u001a\u00020\u00052\b\u0010-\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010.\u001a\u00020/HÖ\u0001J\t\u00100\u001a\u00020\u0003HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0012\u0010\u0013R\u0011\u0010\u0004\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\u0014\u0010\u0015R\u0011\u0010\u0006\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\u0016\u0010\u0015R\u0011\u0010\u0007\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\u0017\u0010\u0015R\u0013\u0010\b\u001a\u0004\u0018\u00010\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0018\u0010\u0013R\u0013\u0010\t\u001a\u0004\u0018\u00010\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0019\u0010\u0013R\u0013\u0010\n\u001a\u0004\u0018\u00010\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u001a\u0010\u0013R\u0011\u0010\u000b\u001a\u00020\f¢\u0006\b\n\u0000\u001a\u0004\b\u001b\u0010\u001cR\u0011\u0010\r\u001a\u00020\f¢\u0006\b\n\u0000\u001a\u0004\b\u001d\u0010\u001cR\u0011\u0010\u000e\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u001e\u0010\u0013R\u0011\u0010\u000f\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u001f\u0010\u0013¨\u00061"}, d2 = {"Lcom/shilapi/xcertplay/media/HotUpdateExtensions$ExtensionStatus;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "id", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "installed", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "bundled", "deviceBound", "version", "sha256Prefix", "sourceUrl", "bytes", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "expiresAtEpochMs", "activationPolicy", "boundAppVersion", "<init>", "(Ljava/lang/String;ZZZLjava/lang/String;Ljava/lang/String;Ljava/lang/String;JJLjava/lang/String;Ljava/lang/String;)V", "getId", "()Ljava/lang/String;", "getInstalled", "()Z", "getBundled", "getDeviceBound", "getVersion", "getSha256Prefix", "getSourceUrl", "getBytes", "()J", "getExpiresAtEpochMs", "getActivationPolicy", "getBoundAppVersion", "component1", "component2", "component3", "component4", "component5", "component6", "component7", "component8", "component9", "component10", "component11", "copy", "equals", "other", "hashCode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "toString", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final /* data */ class ExtensionStatus {
         private final java.lang.String activationPolicy;
@@ -63,57 +60,46 @@ public final class HotUpdateExtensions {
             return extensionStatus.copy(str, (i & 2) != 0 ? extensionStatus.installed : z, (i & 4) != 0 ? extensionStatus.bundled : z2, (i & 8) != 0 ? extensionStatus.deviceBound : z3, (i & 16) != 0 ? extensionStatus.version : str2, (i & 32) != 0 ? extensionStatus.sha256Prefix : str3, (i & 64) != 0 ? extensionStatus.sourceUrl : str4, (i & 128) != 0 ? extensionStatus.bytes : j, (i & com.shilapi.xcertplay.transport.Ntb16Codec.MAX_ENTRIES_PER_BLOCK) != 0 ? extensionStatus.expiresAtEpochMs : j2, (i & com.shilapi.xcertplay.IphoneCornerMask.MAX_SIDE) != 0 ? extensionStatus.activationPolicy : str5, (i & 1024) != 0 ? extensionStatus.boundAppVersion : str6);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final java.lang.String getId() {
             return this.id;
         }
 
-        /* JADX INFO: renamed from: component10, reason: from getter */
         public final java.lang.String getActivationPolicy() {
             return this.activationPolicy;
         }
 
-        /* JADX INFO: renamed from: component11, reason: from getter */
         public final java.lang.String getBoundAppVersion() {
             return this.boundAppVersion;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final boolean getInstalled() {
             return this.installed;
         }
 
-        /* JADX INFO: renamed from: component3, reason: from getter */
         public final boolean getBundled() {
             return this.bundled;
         }
 
-        /* JADX INFO: renamed from: component4, reason: from getter */
         public final boolean getDeviceBound() {
             return this.deviceBound;
         }
 
-        /* JADX INFO: renamed from: component5, reason: from getter */
         public final java.lang.String getVersion() {
             return this.version;
         }
 
-        /* JADX INFO: renamed from: component6, reason: from getter */
         public final java.lang.String getSha256Prefix() {
             return this.sha256Prefix;
         }
 
-        /* JADX INFO: renamed from: component7, reason: from getter */
         public final java.lang.String getSourceUrl() {
             return this.sourceUrl;
         }
 
-        /* JADX INFO: renamed from: component8, reason: from getter */
         public final long getBytes() {
             return this.bytes;
         }
 
-        /* JADX INFO: renamed from: component9, reason: from getter */
         public final long getExpiresAtEpochMs() {
             return this.expiresAtEpochMs;
         }
@@ -216,7 +202,6 @@ public final class HotUpdateExtensions {
         }
     }
 
-    /* JADX INFO: compiled from: HotUpdateExtensions.kt */
     @kotlin.Metadata(d1 = {"\u0000&\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\t\n\u0002\b\u0010\n\u0002\u0010\u000b\n\u0002\b\u0004\b\u0086\b\u0018\u00002\u00020\u0001B+\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\b\b\u0002\u0010\u0006\u001a\u00020\u0007\u0012\b\b\u0002\u0010\b\u001a\u00020\u0007¢\u0006\u0004\b\t\u0010\nJ\t\u0010\u0012\u001a\u00020\u0003HÆ\u0003J\t\u0010\u0013\u001a\u00020\u0005HÆ\u0003J\t\u0010\u0014\u001a\u00020\u0007HÆ\u0003J\t\u0010\u0015\u001a\u00020\u0007HÆ\u0003J1\u0010\u0016\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u00052\b\b\u0002\u0010\u0006\u001a\u00020\u00072\b\b\u0002\u0010\b\u001a\u00020\u0007HÆ\u0001J\u0013\u0010\u0017\u001a\u00020\u00182\b\u0010\u0019\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010\u001a\u001a\u00020\u0003HÖ\u0001J\t\u0010\u001b\u001a\u00020\u0005HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u000b\u0010\fR\u0011\u0010\u0004\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\r\u0010\u000eR\u0011\u0010\u0006\u001a\u00020\u0007¢\u0006\b\n\u0000\u001a\u0004\b\u000f\u0010\u0010R\u0011\u0010\b\u001a\u00020\u0007¢\u0006\b\n\u0000\u001a\u0004\b\u0011\u0010\u0010¨\u0006\u001c"}, d2 = {"Lcom/shilapi/xcertplay/media/HotUpdateExtensions$ImportProgress;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "percent", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "stage", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "downloadedBytes", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "totalBytes", "<init>", "(ILjava/lang/String;JJ)V", "getPercent", "()I", "getStage", "()Ljava/lang/String;", "getDownloadedBytes", "()J", "getTotalBytes", "component1", "component2", "component3", "component4", "copy", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", "hashCode", "toString", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final /* data */ class ImportProgress {
         private final long downloadedBytes;
@@ -241,22 +226,18 @@ public final class HotUpdateExtensions {
             return importProgress.copy(i, str, j, j3);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final int getPercent() {
             return this.percent;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final java.lang.String getStage() {
             return this.stage;
         }
 
-        /* JADX INFO: renamed from: component3, reason: from getter */
         public final long getDownloadedBytes() {
             return this.downloadedBytes;
         }
 
-        /* JADX INFO: renamed from: component4, reason: from getter */
         public final long getTotalBytes() {
             return this.totalBytes;
         }
@@ -314,7 +295,6 @@ public final class HotUpdateExtensions {
         }
     }
 
-    /* JADX INFO: compiled from: HotUpdateExtensions.kt */
     @kotlin.Metadata(d1 = {"\u0000\u0016\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\b6\u0018\u00002\u00020\u0001:\u0002\u0004\u0005B\t\b\u0004¢\u0006\u0004\b\u0002\u0010\u0003\u0082\u0001\u0002\u0006\u0007¨\u0006\b"}, d2 = {"Lcom/shilapi/xcertplay/media/HotUpdateExtensions$UpdateResult;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "Success", "Error", "Lcom/shilapi/xcertplay/media/HotUpdateExtensions$UpdateResult$Error;", "Lcom/shilapi/xcertplay/media/HotUpdateExtensions$UpdateResult$Success;", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static abstract class UpdateResult {
         public /* synthetic */ UpdateResult(kotlin.jvm.internal.DefaultConstructorMarker defaultConstructorMarker) {
@@ -324,7 +304,6 @@ public final class HotUpdateExtensions {
         private UpdateResult() {
         }
 
-        /* JADX INFO: compiled from: HotUpdateExtensions.kt */
         @kotlin.Metadata(d1 = {"\u0000.\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0002\b\u0003\n\u0002\u0010\t\n\u0000\n\u0002\u0010\u000b\n\u0002\b\u0012\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0002\b\u0002\b\u0086\b\u0018\u00002\u00020\u0001B1\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\b\u0010\u0004\u001a\u0004\u0018\u00010\u0003\u0012\u0006\u0010\u0005\u001a\u00020\u0003\u0012\u0006\u0010\u0006\u001a\u00020\u0007\u0012\u0006\u0010\b\u001a\u00020\t¢\u0006\u0004\b\n\u0010\u000bJ\t\u0010\u0014\u001a\u00020\u0003HÆ\u0003J\u000b\u0010\u0015\u001a\u0004\u0018\u00010\u0003HÆ\u0003J\t\u0010\u0016\u001a\u00020\u0003HÆ\u0003J\t\u0010\u0017\u001a\u00020\u0007HÆ\u0003J\t\u0010\u0018\u001a\u00020\tHÆ\u0003J=\u0010\u0019\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\n\b\u0002\u0010\u0004\u001a\u0004\u0018\u00010\u00032\b\b\u0002\u0010\u0005\u001a\u00020\u00032\b\b\u0002\u0010\u0006\u001a\u00020\u00072\b\b\u0002\u0010\b\u001a\u00020\tHÆ\u0001J\u0013\u0010\u001a\u001a\u00020\t2\b\u0010\u001b\u001a\u0004\u0018\u00010\u001cHÖ\u0003J\t\u0010\u001d\u001a\u00020\u001eHÖ\u0001J\t\u0010\u001f\u001a\u00020\u0003HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\f\u0010\rR\u0013\u0010\u0004\u001a\u0004\u0018\u00010\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u000e\u0010\rR\u0011\u0010\u0005\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u000f\u0010\rR\u0011\u0010\u0006\u001a\u00020\u0007¢\u0006\b\n\u0000\u001a\u0004\b\u0010\u0010\u0011R\u0011\u0010\b\u001a\u00020\t¢\u0006\b\n\u0000\u001a\u0004\b\u0012\u0010\u0013¨\u0006 "}, d2 = {"Lcom/shilapi/xcertplay/media/HotUpdateExtensions$UpdateResult$Success;", "Lcom/shilapi/xcertplay/media/HotUpdateExtensions$UpdateResult;", "id", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "version", "sha256Prefix", "bytes", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "restartRequired", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;JZ)V", "getId", "()Ljava/lang/String;", "getVersion", "getSha256Prefix", "getBytes", "()J", "getRestartRequired", "()Z", "component1", "component2", "component3", "component4", "component5", "copy", "equals", "other", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "hashCode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "toString", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
         public static final /* data */ class Success extends com.shilapi.xcertplay.media.HotUpdateExtensions.UpdateResult {
             private final long bytes;
@@ -354,27 +333,22 @@ public final class HotUpdateExtensions {
                 return success.copy(str, str2, str4, j, z2);
             }
 
-            /* JADX INFO: renamed from: component1, reason: from getter */
             public final java.lang.String getId() {
                 return this.id;
             }
 
-            /* JADX INFO: renamed from: component2, reason: from getter */
             public final java.lang.String getVersion() {
                 return this.version;
             }
 
-            /* JADX INFO: renamed from: component3, reason: from getter */
             public final java.lang.String getSha256Prefix() {
                 return this.sha256Prefix;
             }
 
-            /* JADX INFO: renamed from: component4, reason: from getter */
             public final long getBytes() {
                 return this.bytes;
             }
 
-            /* JADX INFO: renamed from: component5, reason: from getter */
             public final boolean getRestartRequired() {
                 return this.restartRequired;
             }
@@ -426,7 +400,6 @@ public final class HotUpdateExtensions {
                 return this.restartRequired;
             }
 
-            /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
             public Success(java.lang.String str, java.lang.String str2, java.lang.String str3, long j, boolean z) {
                 super(null);
                 kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, "id");
@@ -439,7 +412,6 @@ public final class HotUpdateExtensions {
             }
         }
 
-        /* JADX INFO: compiled from: HotUpdateExtensions.kt */
         @kotlin.Metadata(d1 = {"\u0000&\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0002\b\u0007\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0002\b\u0002\b\u0086\b\u0018\u00002\u00020\u0001B\u000f\u0012\u0006\u0010\u0002\u001a\u00020\u0003¢\u0006\u0004\b\u0004\u0010\u0005J\t\u0010\b\u001a\u00020\u0003HÆ\u0003J\u0013\u0010\t\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u0003HÆ\u0001J\u0013\u0010\n\u001a\u00020\u000b2\b\u0010\f\u001a\u0004\u0018\u00010\rHÖ\u0003J\t\u0010\u000e\u001a\u00020\u000fHÖ\u0001J\t\u0010\u0010\u001a\u00020\u0003HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0006\u0010\u0007¨\u0006\u0011"}, d2 = {"Lcom/shilapi/xcertplay/media/HotUpdateExtensions$UpdateResult$Error;", "Lcom/shilapi/xcertplay/media/HotUpdateExtensions$UpdateResult;", "reason", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Ljava/lang/String;)V", "getReason", "()Ljava/lang/String;", "component1", "copy", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "hashCode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "toString", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
         public static final /* data */ class Error extends com.shilapi.xcertplay.media.HotUpdateExtensions.UpdateResult {
             private final java.lang.String reason;
@@ -451,7 +423,6 @@ public final class HotUpdateExtensions {
                 return error.copy(str);
             }
 
-            /* JADX INFO: renamed from: component1, reason: from getter */
             public final java.lang.String getReason() {
                 return this.reason;
             }
@@ -476,7 +447,6 @@ public final class HotUpdateExtensions {
                 return "Error(reason=" + this.reason + ")";
             }
 
-            /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
             public Error(java.lang.String str) {
                 super(null);
                 kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, "reason");
@@ -523,13 +493,11 @@ public final class HotUpdateExtensions {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit retryPending$lambda$0(java.lang.String str) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, com.shilapi.xcertplay.AppLocale.ITALIAN);
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: compiled from: HotUpdateExtensions.kt */
     @kotlin.Metadata(d1 = {"\u0000&\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\u000e\n\u0002\b\u0004\n\u0002\u0010\u000b\n\u0002\b\u0005\n\u0002\u0010$\n\u0002\u0010\b\n\u0002\b\u001f\b\u0086\b\u0018\u00002\u00020\u0001Bc\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0003\u0012\u0006\u0010\u0005\u001a\u00020\u0003\u0012\u0006\u0010\u0006\u001a\u00020\u0003\u0012\u0006\u0010\u0007\u001a\u00020\b\u0012\u0006\u0010\t\u001a\u00020\b\u0012\u0006\u0010\n\u001a\u00020\b\u0012\u0006\u0010\u000b\u001a\u00020\u0003\u0012\u0006\u0010\f\u001a\u00020\u0003\u0012\u0012\u0010\r\u001a\u000e\u0012\u0004\u0012\u00020\u0003\u0012\u0004\u0012\u00020\u000f0\u000e¢\u0006\u0004\b\u0010\u0010\u0011J\t\u0010\u001f\u001a\u00020\u0003HÆ\u0003J\t\u0010 \u001a\u00020\u0003HÆ\u0003J\t\u0010!\u001a\u00020\u0003HÆ\u0003J\t\u0010\"\u001a\u00020\u0003HÆ\u0003J\t\u0010#\u001a\u00020\bHÆ\u0003J\t\u0010$\u001a\u00020\bHÆ\u0003J\t\u0010%\u001a\u00020\bHÆ\u0003J\t\u0010&\u001a\u00020\u0003HÆ\u0003J\t\u0010'\u001a\u00020\u0003HÆ\u0003J\u0015\u0010(\u001a\u000e\u0012\u0004\u0012\u00020\u0003\u0012\u0004\u0012\u00020\u000f0\u000eHÆ\u0003Jy\u0010)\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u00032\b\b\u0002\u0010\u0005\u001a\u00020\u00032\b\b\u0002\u0010\u0006\u001a\u00020\u00032\b\b\u0002\u0010\u0007\u001a\u00020\b2\b\b\u0002\u0010\t\u001a\u00020\b2\b\b\u0002\u0010\n\u001a\u00020\b2\b\b\u0002\u0010\u000b\u001a\u00020\u00032\b\b\u0002\u0010\f\u001a\u00020\u00032\u0014\b\u0002\u0010\r\u001a\u000e\u0012\u0004\u0012\u00020\u0003\u0012\u0004\u0012\u00020\u000f0\u000eHÆ\u0001J\u0013\u0010*\u001a\u00020\b2\b\u0010+\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010,\u001a\u00020\u000fHÖ\u0001J\t\u0010-\u001a\u00020\u0003HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0012\u0010\u0013R\u0011\u0010\u0004\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0014\u0010\u0013R\u0011\u0010\u0005\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0015\u0010\u0013R\u0011\u0010\u0006\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0016\u0010\u0013R\u0011\u0010\u0007\u001a\u00020\b¢\u0006\b\n\u0000\u001a\u0004\b\u0017\u0010\u0018R\u0011\u0010\t\u001a\u00020\b¢\u0006\b\n\u0000\u001a\u0004\b\u0019\u0010\u0018R\u0011\u0010\n\u001a\u00020\b¢\u0006\b\n\u0000\u001a\u0004\b\u001a\u0010\u0018R\u0011\u0010\u000b\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u001b\u0010\u0013R\u0011\u0010\f\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u001c\u0010\u0013R\u001d\u0010\r\u001a\u000e\u0012\u0004\u0012\u00020\u0003\u0012\u0004\u0012\u00020\u000f0\u000e¢\u0006\b\n\u0000\u001a\u0004\b\u001d\u0010\u001e¨\u0006."}, d2 = {"Lcom/shilapi/xcertplay/media/HotUpdateExtensions$LocalPreview;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "id", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "name", "nameEn", "version", "free", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "self", "authorized", "digest", "module", "dependencies", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ZZZLjava/lang/String;Ljava/lang/String;Ljava/util/Map;)V", "getId", "()Ljava/lang/String;", "getName", "getNameEn", "getVersion", "getFree", "()Z", "getSelf", "getAuthorized", "getDigest", "getModule", "getDependencies", "()Ljava/util/Map;", "component1", "component2", "component3", "component4", "component5", "component6", "component7", "component8", "component9", "component10", "copy", "equals", "other", "hashCode", "toString", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final /* data */ class LocalPreview {
         private final boolean authorized;
@@ -543,7 +511,6 @@ public final class HotUpdateExtensions {
         private final boolean self;
         private final java.lang.String version;
 
-        /* JADX WARN: Multi-variable type inference failed */
         public static /* synthetic */ com.shilapi.xcertplay.media.HotUpdateExtensions.LocalPreview copy$default(com.shilapi.xcertplay.media.HotUpdateExtensions.LocalPreview localPreview, java.lang.String str, java.lang.String str2, java.lang.String str3, java.lang.String str4, boolean z, boolean z2, boolean z3, java.lang.String str5, java.lang.String str6, java.util.Map map, int i, java.lang.Object obj) {
             if ((i & 1) != 0) {
                 str = localPreview.id;
@@ -584,7 +551,6 @@ public final class HotUpdateExtensions {
             return localPreview.copy(str, str2, str3, str4, z5, z6, z4, str8, str7, map2);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final java.lang.String getId() {
             return this.id;
         }
@@ -593,42 +559,34 @@ public final class HotUpdateExtensions {
             return this.dependencies;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final java.lang.String getName() {
             return this.name;
         }
 
-        /* JADX INFO: renamed from: component3, reason: from getter */
         public final java.lang.String getNameEn() {
             return this.nameEn;
         }
 
-        /* JADX INFO: renamed from: component4, reason: from getter */
         public final java.lang.String getVersion() {
             return this.version;
         }
 
-        /* JADX INFO: renamed from: component5, reason: from getter */
         public final boolean getFree() {
             return this.free;
         }
 
-        /* JADX INFO: renamed from: component6, reason: from getter */
         public final boolean getSelf() {
             return this.self;
         }
 
-        /* JADX INFO: renamed from: component7, reason: from getter */
         public final boolean getAuthorized() {
             return this.authorized;
         }
 
-        /* JADX INFO: renamed from: component8, reason: from getter */
         public final java.lang.String getDigest() {
             return this.digest;
         }
 
-        /* JADX INFO: renamed from: component9, reason: from getter */
         public final java.lang.String getModule() {
             return this.module;
         }
@@ -748,7 +706,6 @@ public final class HotUpdateExtensions {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit installPreviewed$lambda$1(java.lang.String str) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, com.shilapi.xcertplay.AppLocale.ITALIAN);
         return kotlin.Unit.INSTANCE;
@@ -877,17 +834,6 @@ public final class HotUpdateExtensions {
         return (java.lang.String) objFirst;
     }
 
-    /* JADX WARN: Code duplicated, block: B:116:0x01c5  */
-    /* JADX WARN: Code duplicated, block: B:125:0x01dd  */
-    /* JADX WARN: Code duplicated, block: B:180:0x0295  */
-    /* JADX WARN: Code duplicated, block: B:189:0x02ad  */
-    /* JADX WARN: Code duplicated, block: B:244:0x0366  */
-    /* JADX WARN: Code duplicated, block: B:253:0x037e  */
-    /* JADX WARN: Code duplicated, block: B:317:0x045b A[PHI: r9
-      0x045b: PHI (r9v7 java.lang.String) = (r9v1 java.lang.String), (r9v9 java.lang.String) binds: [B:323:0x046e, B:315:0x0458] A[DONT_GENERATE, DONT_INLINE]] */
-    /* JADX WARN: Code duplicated, block: B:318:0x045d  */
-    /* JADX WARN: Code duplicated, block: B:52:0x00eb  */
-    /* JADX WARN: Code duplicated, block: B:61:0x0103  */
     public final com.shilapi.xcertplay.media.HotUpdateExtensions.ExtensionStatus status(android.content.Context context, final java.lang.String extId) {
         java.lang.Object next;
         java.lang.String str;
@@ -1215,7 +1161,6 @@ public final class HotUpdateExtensions {
         return new com.shilapi.xcertplay.media.HotUpdateExtensions.ExtensionStatus(extId, z15, zFpVerifySelf, z16, str, strTake, strOptString2, length, jFpFetchExpiry, str10, version);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final com.shilapi.xcertplay.media.ExtensionDeviceBinding.PolicySnapshot status$lambda$4(android.content.Context context, java.lang.String str) {
         return com.shilapi.xcertplay.media.ExtensionDeviceBinding.INSTANCE.fpScanPolicy(context, str);
     }
@@ -1224,7 +1169,6 @@ public final class HotUpdateExtensions {
         return (com.shilapi.xcertplay.media.ExtensionDeviceBinding.PolicySnapshot) lazy.getValue();
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
     public static /* synthetic */ com.shilapi.xcertplay.media.HotUpdateExtensions.UpdateResult importFromUrl$default(com.shilapi.xcertplay.media.HotUpdateExtensions hotUpdateExtensions, android.content.Context context, java.lang.String str, java.lang.String str2, kotlin.jvm.functions.Function1 function1, kotlin.jvm.functions.Function1 function2, int i, java.lang.Object obj) {
         if ((i & 8) != 0) {
             function1 = new kotlin.jvm.functions.Function1() { // from class: com.shilapi.xcertplay.media.HotUpdateExtensions$$ExternalSyntheticLambda1
@@ -1240,7 +1184,6 @@ public final class HotUpdateExtensions {
         return hotUpdateExtensions.fpIngestFromUri(context, str, str2, function3, function2);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit importFromUrl$lambda$27(java.lang.String str) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, com.shilapi.xcertplay.AppLocale.ITALIAN);
         return kotlin.Unit.INSTANCE;
@@ -1254,7 +1197,6 @@ public final class HotUpdateExtensions {
         return importFromUrlWithLicense$default(this, context, str, str2, null, 0L, str2, function1, function2, null, null, null, 1792, null);
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
     public static /* synthetic */ com.shilapi.xcertplay.media.HotUpdateExtensions.UpdateResult importFromUrlWithLicense$default(com.shilapi.xcertplay.media.HotUpdateExtensions hotUpdateExtensions, android.content.Context context, java.lang.String str, java.lang.String str2, java.lang.String str3, long j, java.lang.String str4, kotlin.jvm.functions.Function1 function1, kotlin.jvm.functions.Function1 function2, java.lang.String str5, java.lang.String str6, java.lang.String str7, int i, java.lang.Object obj) {
         if ((i & 8) != 0) {
             str3 = null;
@@ -1287,51 +1229,11 @@ public final class HotUpdateExtensions {
         return hotUpdateExtensions.fpIngestFromUriWithLicense(context, str, str2, str3, j, str4, function1, function2, str5, str6, str7);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit importFromUrlWithLicense$lambda$28(java.lang.String str) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, com.shilapi.xcertplay.AppLocale.ITALIAN);
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX WARN: Code duplicated, block: B:109:0x0282 A[PHI: r1 r3 r12 r14
-      0x0282: PHI (r1v6 java.lang.String) = (r1v49 java.lang.String), (r1v50 java.lang.String) binds: [B:108:0x0280, B:114:0x02af] A[DONT_GENERATE, DONT_INLINE]
-      0x0282: PHI (r3v5 com.shilapi.xcertplay.media.HotUpdateExtensions$UpdateResult$Error) = 
-      (r3v3 com.shilapi.xcertplay.media.HotUpdateExtensions$UpdateResult$Error)
-      (r3v7 com.shilapi.xcertplay.media.HotUpdateExtensions$UpdateResult$Error)
-     binds: [B:108:0x0280, B:114:0x02af] A[DONT_GENERATE, DONT_INLINE]
-      0x0282: PHI (r12v5 java.lang.String) = (r12v3 java.lang.String), (r12v6 java.lang.String) binds: [B:108:0x0280, B:114:0x02af] A[DONT_GENERATE, DONT_INLINE]
-      0x0282: PHI (r14v5 java.io.File) = (r14v3 java.io.File), (r14v6 java.io.File) binds: [B:108:0x0280, B:114:0x02af] A[DONT_GENERATE, DONT_INLINE]] */
-    /* JADX WARN: Multi-variable type inference failed */
-    /* JADX WARN: Type inference failed for: r13v0, types: [java.lang.String] */
-    /* JADX WARN: Type inference failed for: r13v1 */
-    /* JADX WARN: Type inference failed for: r13v10 */
-    /* JADX WARN: Type inference failed for: r13v11 */
-    /* JADX WARN: Type inference failed for: r13v12 */
-    /* JADX WARN: Type inference failed for: r13v2 */
-    /* JADX WARN: Type inference failed for: r13v3 */
-    /* JADX WARN: Type inference failed for: r13v4 */
-    /* JADX WARN: Type inference failed for: r13v5 */
-    /* JADX WARN: Type inference failed for: r13v7 */
-    /* JADX WARN: Type inference failed for: r13v8 */
-    /* JADX WARN: Type inference failed for: r13v9 */
-    /* JADX WARN: Type inference failed for: r1v0, types: [com.shilapi.xcertplay.media.HotUpdateExtensions] */
-    /* JADX WARN: Type inference failed for: r1v1 */
-    /* JADX WARN: Type inference failed for: r1v5 */
-    /* JADX WARN: Type inference failed for: r1v51 */
-    /* JADX WARN: Type inference failed for: r1v52 */
-    /* JADX WARN: Type inference failed for: r1v53 */
-    /* JADX WARN: Type inference failed for: r33v1, types: [java.lang.String] */
-    /* JADX WARN: Type inference failed for: r33v4, types: [java.lang.String] */
-    /* JADX WARN: Type inference fix 'apply assigned field type' failed
-    java.lang.UnsupportedOperationException: ArgType.getObject(), call class: class jadx.core.dex.instructions.args.ArgType$UnknownArg
-    	at jadx.core.dex.instructions.args.ArgType.getObject(ArgType.java:596)
-    	at jadx.core.dex.attributes.nodes.ClassTypeVarsAttr.getTypeVarsMapFor(ClassTypeVarsAttr.java:35)
-    	at jadx.core.dex.nodes.utils.TypeUtils.replaceClassGenerics(TypeUtils.java:177)
-    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.insertExplicitUseCast(FixTypesVisitor.java:397)
-    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.tryFieldTypeWithNewCasts(FixTypesVisitor.java:359)
-    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.applyFieldType(FixTypesVisitor.java:309)
-    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.visit(FixTypesVisitor.java:94)
-     */
     public final com.shilapi.xcertplay.media.HotUpdateExtensions.UpdateResult fpIngestFromUriWithLicense(android.content.Context context, java.lang.String str, java.lang.String str2, java.lang.String str3, long j, java.lang.String str4, kotlin.jvm.functions.Function1<? super java.lang.String, kotlin.Unit> function1, kotlin.jvm.functions.Function1<? super com.shilapi.xcertplay.media.HotUpdateExtensions.ImportProgress, kotlin.Unit> function2, java.lang.String str5, java.lang.String str6, java.lang.String str7) throws java.lang.Throwable {
         com.shilapi.xcertplay.media.HotUpdateExtensions.UpdateResult.Error error;
         java.lang.String str8;
@@ -1514,7 +1416,6 @@ public final class HotUpdateExtensions {
         return error;
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
     public static /* synthetic */ com.shilapi.xcertplay.media.HotUpdateExtensions.UpdateResult importFromStream$default(com.shilapi.xcertplay.media.HotUpdateExtensions hotUpdateExtensions, android.content.Context context, java.lang.String str, java.io.InputStream inputStream, kotlin.jvm.functions.Function1 function1, kotlin.jvm.functions.Function1 function2, int i, java.lang.Object obj) {
         if ((i & 8) != 0) {
             function1 = new kotlin.jvm.functions.Function1() { // from class: com.shilapi.xcertplay.media.HotUpdateExtensions$$ExternalSyntheticLambda0
@@ -1530,18 +1431,11 @@ public final class HotUpdateExtensions {
         return hotUpdateExtensions.fpIngestFromStream(context, str, inputStream, function3, function2);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit importFromStream$lambda$30(java.lang.String str) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, com.shilapi.xcertplay.AppLocale.ITALIAN);
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX WARN: Code duplicated, block: B:55:0x0103 A[PHI: r1 r2
-      0x0103: PHI (r1v8 java.io.File) = (r1v7 java.io.File), (r1v9 java.io.File) binds: [B:54:0x0101, B:57:0x0112] A[DONT_GENERATE, DONT_INLINE]
-      0x0103: PHI (r2v4 com.shilapi.xcertplay.media.HotUpdateExtensions$UpdateResult$Error) = 
-      (r2v3 com.shilapi.xcertplay.media.HotUpdateExtensions$UpdateResult$Error)
-      (r2v7 com.shilapi.xcertplay.media.HotUpdateExtensions$UpdateResult$Error)
-     binds: [B:54:0x0101, B:57:0x0112] A[DONT_GENERATE, DONT_INLINE]] */
     public final com.shilapi.xcertplay.media.HotUpdateExtensions.UpdateResult fpIngestFromStream(android.content.Context context, java.lang.String str, java.io.InputStream inputStream, kotlin.jvm.functions.Function1<? super java.lang.String, kotlin.Unit> function1, kotlin.jvm.functions.Function1<? super com.shilapi.xcertplay.media.HotUpdateExtensions.ImportProgress, kotlin.Unit> function2) throws java.lang.Throwable {
         java.lang.Exception e;
         com.shilapi.xcertplay.media.HotUpdateExtensions.UpdateResult.Error error;
@@ -1655,7 +1549,6 @@ public final class HotUpdateExtensions {
         }
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
     public static /* synthetic */ boolean remove$default(com.shilapi.xcertplay.media.HotUpdateExtensions hotUpdateExtensions, android.content.Context context, java.lang.String str, kotlin.jvm.functions.Function1 function1, int i, java.lang.Object obj) {
         if ((i & 4) != 0) {
             function1 = new kotlin.jvm.functions.Function1() { // from class: com.shilapi.xcertplay.media.HotUpdateExtensions$$ExternalSyntheticLambda3
@@ -1667,7 +1560,6 @@ public final class HotUpdateExtensions {
         return hotUpdateExtensions.remove(context, str, function1);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit remove$lambda$32(java.lang.String str) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, com.shilapi.xcertplay.AppLocale.ITALIAN);
         return kotlin.Unit.INSTANCE;
@@ -1745,7 +1637,6 @@ public final class HotUpdateExtensions {
         return fpDeployPlainZkModBytes(context, str, bArr2, com.shilapi.xcertplay.media.HotUpdateExtensions.SourceType.REMOTE_URL, str4, function1);
     }
 
-    /* JADX WARN: Code duplicated, block: B:35:0x0164  */
     private final com.shilapi.xcertplay.media.HotUpdateExtensions.UpdateResult fpDeployPlainZkModBytes(android.content.Context context, java.lang.String str, byte[] bArr, com.shilapi.xcertplay.media.HotUpdateExtensions.SourceType sourceType, java.lang.String str2, kotlin.jvm.functions.Function1<? super java.lang.String, kotlin.Unit> function1) {
         java.lang.String simpleName;
         java.lang.String strFpPublicNodeUid = com.shilapi.xcertplay.media.ExtensionDeviceBinding.INSTANCE.fpPublicNodeUid(context);
@@ -1851,7 +1742,6 @@ public final class HotUpdateExtensions {
         return bArr;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final com.shilapi.xcertplay.media.HotUpdateExtensions.UpdateResult fpDeployDownloadedOrNativeBlob(android.content.Context context, java.lang.String str, java.io.File file, com.shilapi.xcertplay.media.HotUpdateExtensions.SourceType sourceType, java.lang.String str2, kotlin.jvm.functions.Function1<? super java.lang.String, kotlin.Unit> function1, kotlin.jvm.functions.Function1<? super com.shilapi.xcertplay.media.HotUpdateExtensions.ImportProgress, kotlin.Unit> function2) {
         byte[] bArr = new byte[4];
         java.io.FileInputStream fileInputStream = new java.io.FileInputStream(file);
@@ -1905,7 +1795,6 @@ public final class HotUpdateExtensions {
         }
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
     static /* synthetic */ com.shilapi.xcertplay.media.HotUpdateExtensions.UpdateResult installJsonManifest$default(com.shilapi.xcertplay.media.HotUpdateExtensions hotUpdateExtensions, android.content.Context context, java.lang.String str, java.io.File file, java.lang.String str2, kotlin.jvm.functions.Function1 function1, kotlin.jvm.functions.Function1 function2, int i, java.lang.Object obj) {
         if ((i & 32) != 0) {
             function2 = null;
@@ -2009,8 +1898,6 @@ public final class HotUpdateExtensions {
         throw th;
     }
 
-    /* JADX WARN: Code duplicated, block: B:107:0x0202  */
-    /* JADX WARN: Multi-variable type inference failed */
     private final com.shilapi.xcertplay.media.HotUpdateExtensions.UpdateResult fpDeployZipPackage(android.content.Context context, java.lang.String str, java.io.File file, com.shilapi.xcertplay.media.HotUpdateExtensions.SourceType sourceType, java.lang.String str2, kotlin.jvm.functions.Function1<? super java.lang.String, kotlin.Unit> function1) throws java.io.IOException {
         java.lang.Object obj;
         java.lang.String string;
@@ -2214,7 +2101,6 @@ public final class HotUpdateExtensions {
         }
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     private final com.shilapi.xcertplay.media.HotUpdateExtensions.UpdateResult fpDeployBinaryBlob(android.content.Context context, java.lang.String str, java.io.File file, java.lang.String str2, java.lang.String str3, com.shilapi.xcertplay.media.HotUpdateExtensions.SourceType sourceType, java.lang.String str4, kotlin.jvm.functions.Function1<? super java.lang.String, kotlin.Unit> function1) throws kotlin.NoWhenBranchMatchedException, java.security.NoSuchAlgorithmException {
         java.io.File file2;
         java.lang.String strSha256Hex = com.shilapi.xcertplay.media.ExtensionDeviceBinding.INSTANCE.sha256Hex(file);
@@ -2284,12 +2170,10 @@ public final class HotUpdateExtensions {
         return new com.shilapi.xcertplay.media.HotUpdateExtensions.UpdateResult.Error("signed-extension-required");
     }
 
-    /* JADX INFO: compiled from: HotUpdateExtensions.kt */
     @kotlin.Metadata(d1 = {"\u0000\u0016\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0002\b\u0005\b\u0002\u0018\u00002\u00060\u0001j\u0002`\u0002B\u000f\u0012\u0006\u0010\u0003\u001a\u00020\u0004¢\u0006\u0004\b\u0005\u0010\u0006R\u0011\u0010\u0003\u001a\u00020\u0004¢\u0006\b\n\u0000\u001a\u0004\b\u0007\u0010\b¨\u0006\t"}, d2 = {"Lcom/shilapi/xcertplay/media/HotUpdateExtensions$DownloadError;", "Ljava/lang/Exception;", "Lkotlin/Exception;", "reason", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Ljava/lang/String;)V", "getReason", "()Ljava/lang/String;", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static final class DownloadError extends java.lang.Exception {
         private final java.lang.String reason;
 
-        /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
         public DownloadError(java.lang.String str) {
             super(str);
             kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, "reason");
@@ -2301,7 +2185,6 @@ public final class HotUpdateExtensions {
         }
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
     public static /* synthetic */ java.io.File downloadHttpsFile$shared$default(com.shilapi.xcertplay.media.HotUpdateExtensions hotUpdateExtensions, android.content.Context context, java.lang.String str, long j, kotlin.jvm.functions.Function1 function1, int i, java.lang.Object obj) {
         if ((i & 8) != 0) {
             function1 = null;
@@ -2365,7 +2248,6 @@ public final class HotUpdateExtensions {
         return 0 <= jCurrentTimeMillis && jCurrentTimeMillis < 86400000;
     }
 
-    /* JADX WARN: Code duplicated, block: B:16:0x004a  */
     public final boolean fpOpRestoredEarlier(android.content.Context context, com.shilapi.xcertplay.media.ExtensionStoreClient.DownloadTicket downloadTicket) {
         java.lang.Object obj;
         boolean z;

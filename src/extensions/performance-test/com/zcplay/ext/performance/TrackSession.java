@@ -35,7 +35,6 @@ import kotlin.jvm.internal.DefaultConstructorMarker;
 import kotlin.jvm.internal.Intrinsics;
 import kotlin.ranges.RangesKt;
 
-/* JADX INFO: compiled from: Sampling.kt */
 @Metadata(d1 = {"\u0000º\u0001\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u000e\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0006\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u000e\n\u0002\u0010\b\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\b\u000e\n\u0002\u0018\u0002\n\u0002\b\t\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\b\u0000\u0018\u00002\u00060\u0001j\u0002`\u00022\u00020\u00032\u00020\u0004Bk\u0012\u0006\u0010\u0005\u001a\u00020\u0006\u0012\u0006\u0010\u0007\u001a\u00020\b\u0012\u0006\u0010\t\u001a\u00020\n\u0012\u0006\u0010\u000b\u001a\u00020\f\u0012\u0016\b\u0002\u0010\r\u001a\u0010\u0012\u0004\u0012\u00020\u000f\u0012\u0004\u0012\u00020\u0010\u0018\u00010\u000e\u0012\u0010\b\u0002\u0010\u0011\u001a\n\u0012\u0006\u0012\u0004\u0018\u00010\u00130\u0012\u0012\u0018\u0010\u0014\u001a\u0014\u0012\u0004\u0012\u00020\u0016\u0012\u0004\u0012\u00020\f\u0012\u0004\u0012\u00020\u00100\u0015¢\u0006\u0004\b\u0017\u0010\u0018J\u0006\u0010J\u001a\u00020\u0010J\b\u0010K\u001a\u00020\fH\u0002J\b\u0010L\u001a\u00020\u0010H\u0002J\u0018\u0010M\u001a\u00020\u00102\u0006\u0010N\u001a\u00020O2\u0006\u0010P\u001a\u00020(H\u0016J\u0010\u0010Q\u001a\u00020\u00102\u0006\u0010N\u001a\u00020OH\u0016J\u0010\u0010R\u001a\u00020\u00102\u0006\u0010S\u001a\u00020*H\u0016J\u0010\u0010T\u001a\u00020\u00102\u0006\u0010U\u001a\u00020\u0016H\u0016J\u0010\u0010V\u001a\u00020\u00102\u0006\u0010U\u001a\u00020\u0016H\u0016J$\u0010W\u001a\u00020\u00102\b\u0010U\u001a\u0004\u0018\u00010\u00162\u0006\u0010X\u001a\u00020;2\b\u0010\"\u001a\u0004\u0018\u00010YH\u0017J\b\u0010Z\u001a\u00020\u0010H\u0002J\b\u0010[\u001a\u00020\u0010H\u0002J\u0006\u0010\\\u001a\u00020\u0010J\u0006\u0010]\u001a\u00020\u0010J\u0014\u0010^\u001a\u0010\u0012\u0004\u0012\u00020`\u0012\u0004\u0012\u00020`\u0018\u00010_J\u0006\u0010a\u001a\u00020&J\u0006\u0010b\u001a\u00020cJ\b\u0010d\u001a\u00020\u0010H\u0016R\u000e\u0010\u0005\u001a\u00020\u0006X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0007\u001a\u00020\bX\u0082\u0004¢\u0006\u0002\n\u0000R\u0011\u0010\t\u001a\u00020\n¢\u0006\b\n\u0000\u001a\u0004\b\u0019\u0010\u001aR\u000e\u0010\u000b\u001a\u00020\fX\u0082\u0004¢\u0006\u0002\n\u0000R\u001c\u0010\r\u001a\u0010\u0012\u0004\u0012\u00020\u000f\u0012\u0004\u0012\u00020\u0010\u0018\u00010\u000eX\u0082\u0004¢\u0006\u0002\n\u0000R\u0016\u0010\u0011\u001a\n\u0012\u0006\u0012\u0004\u0018\u00010\u00130\u0012X\u0082\u0004¢\u0006\u0002\n\u0000R \u0010\u0014\u001a\u0014\u0012\u0004\u0012\u00020\u0016\u0012\u0004\u0012\u00020\f\u0012\u0004\u0012\u00020\u00100\u0015X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u001b\u001a\u00020\u001cX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u001d\u001a\u00020\u001eX\u0082\u0004¢\u0006\u0002\n\u0000R\u0016\u0010\u001f\u001a\n !*\u0004\u0018\u00010 0 X\u0082\u0004¢\u0006\u0002\n\u0000R\u0016\u0010\"\u001a\n !*\u0004\u0018\u00010 0 X\u0082\u0004¢\u0006\u0002\n\u0000R\u0016\u0010#\u001a\n !*\u0004\u0018\u00010$0$X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010%\u001a\u00020&X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010'\u001a\u0004\u0018\u00010(X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010)\u001a\u0004\u0018\u00010*X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010+\u001a\u00020,X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010-\u001a\u00020\fX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010.\u001a\u00020\fX\u0082\u000e¢\u0006\u0002\n\u0000R\u001e\u00100\u001a\u00020&2\u0006\u0010/\u001a\u00020&@BX\u0086\u000e¢\u0006\b\n\u0000\u001a\u0004\b1\u00102R\u0016\u00103\u001a\n\u0018\u00010\u0001j\u0004\u0018\u0001`\u0002X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00104\u001a\u00020\fX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00105\u001a\u00020&X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00106\u001a\u00020&X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00107\u001a\u00020&X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00108\u001a\u00020&X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00109\u001a\u00020&X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010:\u001a\u00020;X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010<\u001a\u00020;X\u0082\u000e¢\u0006\u0002\n\u0000R\u0012\u0010=\u001a\u0004\u0018\u00010&X\u0082\u000e¢\u0006\u0004\n\u0002\u0010>R\u000e\u0010?\u001a\u00020@X\u0082\u000e¢\u0006\u0002\n\u0000R\u0012\u0010A\u001a\u0004\u0018\u00010&X\u0082\u000e¢\u0006\u0004\n\u0002\u0010>R\u0012\u0010B\u001a\u0004\u0018\u00010&X\u0082\u000e¢\u0006\u0004\n\u0002\u0010>R\u0012\u0010C\u001a\u0004\u0018\u00010&X\u0082\u000e¢\u0006\u0004\n\u0002\u0010>R\u0012\u0010D\u001a\u0004\u0018\u00010&X\u0082\u000e¢\u0006\u0004\n\u0002\u0010>R\u000e\u0010E\u001a\u00020\fX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010F\u001a\u00020\fX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010G\u001a\u00020\fX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010H\u001a\u00020\fX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010I\u001a\u00020\fX\u0082\u000e¢\u0006\u0002\n\u0000¨\u0006e"}, d2 = {"Lcom/zcplay/ext/performance/TrackSession;", "Ljava/lang/AutoCloseable;", "Lkotlin/AutoCloseable;", "Landroid/content/ServiceConnection;", "Landroid/location/LocationListener;", "app", "Landroid/content/Context;", "vehicle", "Lcom/zcplay/plugin/sdk/VehicleTelemetryController;", "target", "Lcom/zcplay/ext/performance/Target;", "fractionalPedals", "", "onDriveSignal", "Lkotlin/Function1;", "Lcom/zcplay/ext/performance/DriveSnapshot;", "", "sound", "Lkotlin/Function0;", "Lcom/zcplay/ext/performance/EngineSoundPlayer;", "send", "Lkotlin/Function2;", "", "<init>", "(Landroid/content/Context;Lcom/zcplay/plugin/sdk/VehicleTelemetryController;Lcom/zcplay/ext/performance/Target;ZLkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function2;)V", "getTarget", "()Lcom/zcplay/ext/performance/Target;", "engine", "Lcom/zcplay/ext/performance/RaceEngine;", "closed", "Ljava/util/concurrent/atomic/AtomicBoolean;", "speed", "Ljava/util/concurrent/ScheduledExecutorService;", "kotlin.jvm.PlatformType", "extras", "loc", "Landroid/location/LocationManager;", "created", "", "service", "Landroid/os/IBinder;", "position", "Landroid/location/Location;", "aux", "Lcom/zcplay/ext/performance/Reading;", "finishRequested", "markStartRequested", "value", "heartbeat", "getHeartbeat", "()D", "lease", "bound", "lastDispatch", "lastData", "lastSlow", "lastGearRead", "lastPoll", "extrasTick", "", "pedalTick", "temp", "Ljava/lang/Double;", "gear", "Lcom/zcplay/ext/performance/GearState;", "lastX", "lastY", "prevX", "prevY", "xLive", "yLive", "thValid", "brValid", "rebindScheduled", "open", "bindCarService", "scheduleRebind", "onServiceConnected", "name", "Landroid/content/ComponentName;", "binder", "onServiceDisconnected", "onLocationChanged", "location", "onProviderEnabled", "provider", "onProviderDisabled", "onStatusChanged", "status", "Landroid/os/Bundle;", "readExtras", "sample", "finish", "markStartLine", "capturedStageCandidate", "Lkotlin/Pair;", "Lcom/zcplay/ext/performance/GateLine;", "capturedDistanceM", "currentPhase", "Lcom/zcplay/ext/performance/Phase;", "close", "ext-performance"}, k = SoundProfile.ELECTRIC, mv = {SoundProfile.V8, SoundProfile.V8, SoundProfile.FLAT6}, xi = 48)
 public final class TrackSession implements AutoCloseable, ServiceConnection, LocationListener {
     private final Context app;
@@ -88,7 +87,6 @@ public final class TrackSession implements AutoCloseable, ServiceConnection, Loc
     public void onStatusChanged(String provider, int status, Bundle extras) {
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
     public TrackSession(Context context, VehicleTelemetryController vehicleTelemetryController, Target target, boolean z, Function1<? super DriveSnapshot, Unit> function1, Function0<EngineSoundPlayer> function0, Function2<? super String, ? super Boolean, Unit> function2) {
         Intrinsics.checkNotNullParameter(context, "app");
         Intrinsics.checkNotNullParameter(vehicleTelemetryController, "vehicle");
@@ -139,21 +137,18 @@ public final class TrackSession implements AutoCloseable, ServiceConnection, Loc
         } : anonymousClass1, function2);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Thread speed$lambda$1(Runnable runnable) {
         Thread thread = new Thread(runnable, "zkperf-speed");
         thread.setDaemon(true);
         return thread;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Thread extras$lambda$3(Runnable runnable) {
         Thread thread = new Thread(runnable, "zkperf-extras");
         thread.setDaemon(true);
         return thread;
     }
 
-    /* JADX INFO: renamed from: fpFetchHeartbeat, reason: from getter */
     public final double getHeartbeat() {
         return this.heartbeat;
     }
@@ -210,7 +205,6 @@ public final class TrackSession implements AutoCloseable, ServiceConnection, Loc
         }, 0L, 20L, TimeUnit.MILLISECONDS);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void open$lambda$10(TrackSession trackSession) {
         if (trackSession.closed.get()) {
             return;
@@ -225,7 +219,6 @@ public final class TrackSession implements AutoCloseable, ServiceConnection, Loc
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void open$lambda$13(TrackSession trackSession) {
         Object obj;
         if (trackSession.closed.get() || trackSession.engine.getTerminal()) {
@@ -274,7 +267,6 @@ public final class TrackSession implements AutoCloseable, ServiceConnection, Loc
         }, 500L, TimeUnit.MILLISECONDS);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void scheduleRebind$lambda$16(TrackSession trackSession) {
         trackSession.rebindScheduled = false;
         if (trackSession.closed.get() || trackSession.service != null) {
@@ -322,10 +314,6 @@ public final class TrackSession implements AutoCloseable, ServiceConnection, Loc
         this.position = null;
     }
 
-    /* JADX WARN: Code duplicated, block: B:114:0x01ce  */
-    /* JADX WARN: Code duplicated, block: B:123:0x01f0  */
-    /* JADX WARN: Code duplicated, block: B:132:0x020e  */
-    /* JADX WARN: Code duplicated, block: B:98:0x0188  */
     private final void fpScanExtras() {
         Double d;
         Double dValueOf;
@@ -473,10 +461,6 @@ public final class TrackSession implements AutoCloseable, ServiceConnection, Loc
         return Double.valueOf(f.floatValue());
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
-    /* JADX WARN: Code duplicated, block: B:42:0x00d1  */
-    /* JADX WARN: Code duplicated, block: B:64:0x0142  */
-    /* JADX WARN: Code duplicated, block: B:67:0x014e  */
     private final void sample() throws NoWhenBranchMatchedException {
         Fix fix;
         Double dValueOf;

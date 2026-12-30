@@ -21,7 +21,6 @@ import kotlin.jvm.functions.Function1;
 import kotlin.jvm.functions.Function3;
 import kotlin.jvm.internal.Intrinsics;
 
-/* JADX INFO: compiled from: Sampling.kt */
 @Metadata(d1 = {"\u0000t\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\t\n\u0002\u0010\u0006\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\b\n\u0002\b\u0006\n\u0002\u0018\u0002\n\u0002\b\u0006\n\u0002\u0018\u0002\n\u0002\b\u0005\b\u0000\u0018\u00002\u00060\u0001j\u0002`\u00022\u00020\u0003B]\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\u0006\u0010\u0006\u001a\u00020\u0007\u0012\f\u0010\b\u001a\b\u0012\u0004\u0012\u00020\n0\t\u0012\"\u0010\u000b\u001a\u001e\u0012\u0004\u0012\u00020\r\u0012\u0006\u0012\u0004\u0018\u00010\u000e\u0012\u0006\u0012\u0004\u0018\u00010\u000e\u0012\u0004\u0012\u00020\u000f0\f\u0012\u0012\u0010\u0010\u001a\u000e\u0012\u0004\u0012\u00020\u0012\u0012\u0004\u0012\u00020\u000f0\u0011¢\u0006\u0004\b\u0013\u0010\u0014J\u0006\u0010*\u001a\u00020\nJ\u0018\u0010+\u001a\u00020\u000f2\u0006\u0010,\u001a\u00020-2\u0006\u0010.\u001a\u00020\u001bH\u0016J\u0010\u0010/\u001a\u00020\u000f2\u0006\u0010,\u001a\u00020-H\u0016J\b\u00100\u001a\u00020\u000fH\u0002J\b\u00101\u001a\u00020\u000fH\u0016R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0007X\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\b\u001a\b\u0012\u0004\u0012\u00020\n0\tX\u0082\u0004¢\u0006\u0002\n\u0000R*\u0010\u000b\u001a\u001e\u0012\u0004\u0012\u00020\r\u0012\u0006\u0012\u0004\u0018\u00010\u000e\u0012\u0006\u0012\u0004\u0018\u00010\u000e\u0012\u0004\u0012\u00020\u000f0\fX\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010\u0010\u001a\u000e\u0012\u0004\u0012\u00020\u0012\u0012\u0004\u0012\u00020\u000f0\u0011X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0015\u001a\u00020\u0016X\u0082\u0004¢\u0006\u0002\n\u0000R\u0016\u0010\u0017\u001a\n \u0019*\u0004\u0018\u00010\u00180\u0018X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\u001a\u001a\u0004\u0018\u00010\u001bX\u0082\u000e¢\u0006\u0002\n\u0000R\u0016\u0010\u001c\u001a\n\u0018\u00010\u0001j\u0004\u0018\u0001`\u0002X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u001d\u001a\u00020\nX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u001e\u001a\u00020\u001fX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010 \u001a\u00020\nX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010!\u001a\u00020\nX\u0082\u000e¢\u0006\u0002\n\u0000R\u0012\u0010\"\u001a\u0004\u0018\u00010\u000eX\u0082\u000e¢\u0006\u0004\n\u0002\u0010#R\u000e\u0010$\u001a\u00020\rX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010%\u001a\u00020&X\u0082\u000e¢\u0006\u0002\n\u0000R\u0012\u0010'\u001a\u0004\u0018\u00010\u000eX\u0082\u000e¢\u0006\u0004\n\u0002\u0010#R\u000e\u0010(\u001a\u00020\u000eX\u0082\u000e¢\u0006\u0002\n\u0000R\u0012\u0010)\u001a\u0004\u0018\u00010\u000eX\u0082\u000e¢\u0006\u0004\n\u0002\u0010#¨\u00062"}, d2 = {"Lcom/zcplay/ext/performance/BackgroundSoundSampler;", "Ljava/lang/AutoCloseable;", "Lkotlin/AutoCloseable;", "Landroid/content/ServiceConnection;", "app", "Landroid/content/Context;", "vehicle", "Lcom/zcplay/plugin/sdk/VehicleTelemetryController;", "fractionalPedalsProvider", "Lkotlin/Function0;", "", "onPedals", "Lkotlin/Function3;", "", "", "", "onSignal", "Lkotlin/Function1;", "Lcom/zcplay/ext/performance/DriveSnapshot;", "<init>", "(Landroid/content/Context;Lcom/zcplay/plugin/sdk/VehicleTelemetryController;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function3;Lkotlin/jvm/functions/Function1;)V", "closed", "Ljava/util/concurrent/atomic/AtomicBoolean;", "exec", "Ljava/util/concurrent/ScheduledExecutorService;", "kotlin.jvm.PlatformType", "service", "Landroid/os/IBinder;", "lease", "bound", "tick", "", "thValid", "brValid", "lastBrake", "Ljava/lang/Double;", "lastBrakeTime", "lastGear", "Lcom/zcplay/ext/performance/GearState;", "prevSpeed", "prevSpeedAt", "estLonG", "start", "onServiceConnected", "name", "Landroid/content/ComponentName;", "binder", "onServiceDisconnected", "poll", "close", "ext-performance"}, k = SoundProfile.ELECTRIC, mv = {SoundProfile.V8, SoundProfile.V8, SoundProfile.FLAT6}, xi = 48)
 public final class BackgroundSoundSampler implements AutoCloseable, ServiceConnection {
     private final Context app;
@@ -44,7 +43,6 @@ public final class BackgroundSoundSampler implements AutoCloseable, ServiceConne
     private int tick;
     private final VehicleTelemetryController vehicle;
 
-    /* JADX WARN: Multi-variable type inference failed */
     public BackgroundSoundSampler(Context context, VehicleTelemetryController vehicleTelemetryController, Function0<Boolean> function0, Function3<? super Long, ? super Double, ? super Double, Unit> function3, Function1<? super DriveSnapshot, Unit> function1) {
         Intrinsics.checkNotNullParameter(context, "app");
         Intrinsics.checkNotNullParameter(vehicleTelemetryController, "vehicle");
@@ -67,7 +65,6 @@ public final class BackgroundSoundSampler implements AutoCloseable, ServiceConne
         this.lastGear = GearState.UNKNOWN;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Thread exec$lambda$1(Runnable runnable) {
         Thread thread = new Thread(runnable, "zkperf-bgsound");
         thread.setDaemon(true);
@@ -138,7 +135,6 @@ public final class BackgroundSoundSampler implements AutoCloseable, ServiceConne
         return false;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void start$lambda$6(BackgroundSoundSampler backgroundSoundSampler) {
         if (backgroundSoundSampler.closed.get()) {
             return;
@@ -178,7 +174,6 @@ public final class BackgroundSoundSampler implements AutoCloseable, ServiceConne
         }, 600L, TimeUnit.MILLISECONDS);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void onServiceDisconnected$lambda$9(BackgroundSoundSampler backgroundSoundSampler) {
         Object obj;
         if (backgroundSoundSampler.closed.get() || backgroundSoundSampler.service != null) {

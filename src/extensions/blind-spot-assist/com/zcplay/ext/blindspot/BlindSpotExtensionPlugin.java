@@ -35,7 +35,6 @@ import kotlin.jvm.internal.DefaultConstructorMarker;
 import kotlin.jvm.internal.Intrinsics;
 import kotlin.text.StringsKt;
 
-/* JADX INFO: compiled from: BlindSpotExtensionPlugin.kt */
 @Metadata(d1 = {"\u0000x\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010 \n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0004\u0018\u0000 -2\u00020\u00012\u00020\u00022\u00020\u00032\u00020\u0004:\u0001-B\u0007¢\u0006\u0004\b\u0005\u0010\u0006J\u0018\u0010\u0011\u001a\u00020\u00122\u0006\u0010\u0013\u001a\u00020\u00102\u0006\u0010\u0014\u001a\u00020\u0015H\u0016J\b\u0010\u0016\u001a\u00020\u0012H\u0016J \u0010\u0017\u001a\b\u0012\u0004\u0012\u00020\u00190\u00182\u0006\u0010\u001a\u001a\u00020\u001b2\b\u0010\u001c\u001a\u0004\u0018\u00010\u001dH\u0016J\u0016\u0010\u001e\u001a\b\u0012\u0004\u0012\u00020\u00190\u00182\u0006\u0010\u001f\u001a\u00020\u001dH\u0002J\"\u0010 \u001a\u0004\u0018\u00010!2\u0006\u0010\u001c\u001a\u00020\u001d2\u0006\u0010\"\u001a\u00020#2\u0006\u0010$\u001a\u00020%H\u0016J\u001a\u0010&\u001a\u0004\u0018\u00010'2\u0006\u0010(\u001a\u00020\f2\u0006\u0010)\u001a\u00020*H\u0016J\u0018\u0010+\u001a\u00020\u00122\u0006\u0010\u001c\u001a\u00020\u001d2\u0006\u0010,\u001a\u00020%H\u0002R\u0014\u0010\u0007\u001a\u00020\bX\u0096\u0004¢\u0006\b\n\u0000\u001a\u0004\b\t\u0010\nR\u0014\u0010\u000b\u001a\u00020\fX\u0096D¢\u0006\b\n\u0000\u001a\u0004\b\r\u0010\u000eR\u0010\u0010\u000f\u001a\u0004\u0018\u00010\u0010X\u0082\u000e¢\u0006\u0002\n\u0000¨\u0006."}, d2 = {"Lcom/zcplay/ext/blindspot/BlindSpotExtensionPlugin;", "Lcom/zcplay/plugin/sdk/ZkExtensionPlugin;", "Lcom/zcplay/plugin/sdk/PluginSettingsContributor;", "Lcom/zcplay/plugin/sdk/VideoDisplayHook;", "Lcom/zcplay/plugin/sdk/BackgroundTaskHook;", "<init>", "()V", "meta", "Lcom/zcplay/plugin/sdk/PluginMeta;", "getMeta", "()Lcom/zcplay/plugin/sdk/PluginMeta;", "extensionId", "", "getExtensionId", "()Ljava/lang/String;", "runtimeHost", "Lcom/zcplay/plugin/sdk/PluginRuntimeHost;", "onPluginAttach", "", "host", "registry", "Lcom/zcplay/plugin/sdk/PluginRegistry;", "onPluginDetach", "contributeSettings", "", "Lcom/zcplay/plugin/sdk/PluginSettingsItem;", "anchor", "Lcom/zcplay/plugin/sdk/PluginSettingsAnchor;", "context", "Landroid/content/Context;", "buildSettingsItems", "ctx", "createSecondaryOverlayView", "Landroid/view/View;", "displayId", "", "darkMode", "", "createServiceDelegate", "Lcom/zcplay/shell/api/ServiceDelegate;", "action", "service", "Landroid/app/Service;", "requestCameraPermissionIfPossible", "zh", "Companion", BlindSpotExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class BlindSpotExtensionPlugin implements ZkExtensionPlugin, PluginSettingsContributor, VideoDisplayHook, BackgroundTaskHook {
     public static final int CARPLAY_HOST_OVERLAY_DISPLAY_ID = -1001;
@@ -397,7 +396,6 @@ public final class BlindSpotExtensionPlugin implements ZkExtensionPlugin, Plugin
         return CollectionsKt.listOfNotNull(pluginSettingsItemArr);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit buildSettingsItems$lambda$16(Context context, BlindSpotExtensionPlugin blindSpotExtensionPlugin, boolean z, boolean z2) {
         if (z2 && !BlindSpotDeviceScanner.INSTANCE.hasCameraPermission(context)) {
             blindSpotExtensionPlugin.fpReqLensGrantIfPossible(context, z);
@@ -407,7 +405,6 @@ public final class BlindSpotExtensionPlugin implements ZkExtensionPlugin, Plugin
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit buildSettingsItems$lambda$24(final BlindSpotExtensionPlugin blindSpotExtensionPlugin, boolean z, Context context) {
         Object obj;
         Intrinsics.checkNotNullParameter(context, "clickCtx");
@@ -464,7 +461,6 @@ public final class BlindSpotExtensionPlugin implements ZkExtensionPlugin, Plugin
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit buildSettingsItems$lambda$24$lambda$20$lambda$18(Activity activity, BlindSpotExtensionPlugin blindSpotExtensionPlugin, Set set, Boolean bool, boolean z) {
         Intrinsics.checkNotNullParameter(set, "ids");
         BlindSpotPrefs.INSTANCE.fpStoreDisplays(activity, set, bool, z);
@@ -476,7 +472,6 @@ public final class BlindSpotExtensionPlugin implements ZkExtensionPlugin, Plugin
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit buildSettingsItems$lambda$24$lambda$20$lambda$19(BlindSpotExtensionPlugin blindSpotExtensionPlugin) {
         PluginRuntimeHost pluginRuntimeHost = blindSpotExtensionPlugin.runtimeHost;
         if (pluginRuntimeHost != null) {
@@ -485,7 +480,6 @@ public final class BlindSpotExtensionPlugin implements ZkExtensionPlugin, Plugin
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit buildSettingsItems$lambda$27(BlindSpotExtensionPlugin blindSpotExtensionPlugin, boolean z, BlindSpotDisplayOption blindSpotDisplayOption, Context context) {
         Object obj;
         Intrinsics.checkNotNullParameter(context, "clickCtx");
@@ -509,7 +503,6 @@ public final class BlindSpotExtensionPlugin implements ZkExtensionPlugin, Plugin
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit buildSettingsItems$lambda$34(final BlindSpotExtensionPlugin blindSpotExtensionPlugin, boolean z, Context context) {
         Object obj;
         Intrinsics.checkNotNullParameter(context, "clickCtx");
@@ -557,7 +550,6 @@ public final class BlindSpotExtensionPlugin implements ZkExtensionPlugin, Plugin
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit buildSettingsItems$lambda$34$lambda$30$lambda$28(Activity activity, BlindSpotExtensionPlugin blindSpotExtensionPlugin, String str) {
         Intrinsics.checkNotNullParameter(str, "camId");
         BlindSpotPrefs.INSTANCE.fpStoreLhLensUid(activity, str);
@@ -569,7 +561,6 @@ public final class BlindSpotExtensionPlugin implements ZkExtensionPlugin, Plugin
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit buildSettingsItems$lambda$34$lambda$30$lambda$29(BlindSpotExtensionPlugin blindSpotExtensionPlugin) {
         PluginRuntimeHost pluginRuntimeHost = blindSpotExtensionPlugin.runtimeHost;
         if (pluginRuntimeHost != null) {
@@ -578,7 +569,6 @@ public final class BlindSpotExtensionPlugin implements ZkExtensionPlugin, Plugin
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit buildSettingsItems$lambda$41(final BlindSpotExtensionPlugin blindSpotExtensionPlugin, boolean z, Context context) {
         Object obj;
         Intrinsics.checkNotNullParameter(context, "clickCtx");
@@ -626,7 +616,6 @@ public final class BlindSpotExtensionPlugin implements ZkExtensionPlugin, Plugin
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit buildSettingsItems$lambda$41$lambda$37$lambda$35(Activity activity, BlindSpotExtensionPlugin blindSpotExtensionPlugin, String str) {
         Intrinsics.checkNotNullParameter(str, "camId");
         BlindSpotPrefs.INSTANCE.fpStoreRhLensUid(activity, str);
@@ -638,7 +627,6 @@ public final class BlindSpotExtensionPlugin implements ZkExtensionPlugin, Plugin
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit buildSettingsItems$lambda$41$lambda$37$lambda$36(BlindSpotExtensionPlugin blindSpotExtensionPlugin) {
         PluginRuntimeHost pluginRuntimeHost = blindSpotExtensionPlugin.runtimeHost;
         if (pluginRuntimeHost != null) {
@@ -647,21 +635,18 @@ public final class BlindSpotExtensionPlugin implements ZkExtensionPlugin, Plugin
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit buildSettingsItems$lambda$42(Context context, boolean z) {
         BlindSpotPrefs.INSTANCE.fpStoreFisheyeDewarp(context, z);
         BlindSpotController.INSTANCE.fpSyncSpec(false);
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit buildSettingsItems$lambda$43(Context context, boolean z) {
         BlindSpotPrefs.INSTANCE.fpStoreLowVelPip(context, z);
         BlindSpotController.INSTANCE.fpSyncSpec(false);
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit buildSettingsItems$lambda$44(Context context, String str) {
         Intrinsics.checkNotNullParameter(str, "raw");
         Integer intOrNull = StringsKt.toIntOrNull(str);
@@ -670,14 +655,12 @@ public final class BlindSpotExtensionPlugin implements ZkExtensionPlugin, Plugin
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit buildSettingsItems$lambda$45(Context context, boolean z) {
         BlindSpotPrefs.INSTANCE.fpStorePresentLensLabels(context, z);
         BlindSpotController.INSTANCE.fpSyncSpec(false);
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit buildSettingsItems$lambda$46(Context context, String str) {
         Intrinsics.checkNotNullParameter(str, "raw");
         Long longOrNull = StringsKt.toLongOrNull(str);
@@ -686,21 +669,18 @@ public final class BlindSpotExtensionPlugin implements ZkExtensionPlugin, Plugin
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit buildSettingsItems$lambda$47(Context context, boolean z) {
         BlindSpotPrefs.INSTANCE.fpStoreDashFit169(context, z);
         BlindSpotController.INSTANCE.fpSyncSpec(false);
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit buildSettingsItems$lambda$48(Context context, boolean z) {
         BlindSpotPrefs.INSTANCE.fpStoreHazardShield(context, z);
         BlindSpotController.INSTANCE.fpSyncSpec(false);
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit buildSettingsItems$lambda$53(BlindSpotExtensionPlugin blindSpotExtensionPlugin, boolean z, Context context) {
         Object obj;
         String str;

@@ -1,23 +1,19 @@
 package com.shilapi.xcertplay.hud;
 
-/* JADX INFO: compiled from: CarPlayCallWatchOwnership.kt */
 @kotlin.Metadata(d1 = {"\u0000:\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0010\u0002\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u000e\n\u0002\u0010 \n\u0002\b\u0007\b\u0000\u0018\u0000 &2\u00020\u0001:\u0001&B\u0011\u0012\b\b\u0002\u0010\u0002\u001a\u00020\u0003¢\u0006\u0004\b\u0004\u0010\u0005J\"\u0010\b\u001a\u00020\t2\u0006\u0010\n\u001a\u00020\u000b2\u0012\u0010\f\u001a\u000e\u0012\u0004\u0012\u00020\u0003\u0012\u0004\u0012\u00020\t0\rJ\"\u0010\u000e\u001a\u00020\u000f2\u0006\u0010\n\u001a\u00020\u000b2\u0012\u0010\f\u001a\u000e\u0012\u0004\u0012\u00020\u0003\u0012\u0004\u0012\u00020\t0\rJ\u001c\u0010\u0010\u001a\u00020\u000f2\u0006\u0010\n\u001a\u00020\u000b2\f\u0010\f\u001a\b\u0012\u0004\u0012\u00020\t0\u0011J\u001c\u0010\u0012\u001a\u00020\u000f2\u0006\u0010\n\u001a\u00020\u000b2\f\u0010\f\u001a\b\u0012\u0004\u0012\u00020\t0\u0011J,\u0010\u0013\u001a\u00020\u000f2\u0006\u0010\n\u001a\u00020\u000b2\u0006\u0010\u0014\u001a\u00020\u000b2\u0014\b\u0002\u0010\u0015\u001a\u000e\u0012\u0004\u0012\u00020\u000b\u0012\u0004\u0012\u00020\u000f0\rJ\u001e\u0010\u0016\u001a\u00020\u000f2\u0006\u0010\n\u001a\u00020\u000b2\u0006\u0010\u0014\u001a\u00020\u000b2\u0006\u0010\u0017\u001a\u00020\u000bJ*\u0010\u0018\u001a\u00020\u000f2\u0006\u0010\n\u001a\u00020\u000b2\u0006\u0010\u0014\u001a\u00020\u000b2\u0012\u0010\u0015\u001a\u000e\u0012\u0004\u0012\u00020\u000b\u0012\u0004\u0012\u00020\u000f0\rJ>\u0010\u0019\u001a\u00020\u000f2\u0006\u0010\n\u001a\u00020\u000b2\u0006\u0010\u0014\u001a\u00020\u000b2\u0012\u0010\u0015\u001a\u000e\u0012\u0004\u0012\u00020\u000b\u0012\u0004\u0012\u00020\u000f0\r2\u0012\u0010\f\u001a\u000e\u0012\u0004\u0012\u00020\u0003\u0012\u0004\u0012\u00020\t0\rJ\u000e\u0010\u001a\u001a\u00020\u000f2\u0006\u0010\n\u001a\u00020\u000bJ\u001c\u0010\u001b\u001a\u00020\u000f2\u0006\u0010\n\u001a\u00020\u000b2\f\u0010\f\u001a\b\u0012\u0004\u0012\u00020\t0\u0011J\u0016\u0010\u001c\u001a\u00020\t2\u0006\u0010\n\u001a\u00020\u000b2\u0006\u0010\u0017\u001a\u00020\u000bJ,\u0010\u001d\u001a\u00020\u000f2\u0006\u0010\u001e\u001a\u00020\u00032\u0006\u0010\u0014\u001a\u00020\u000b2\u0012\u0010\u0015\u001a\u000e\u0012\u0004\u0012\u00020\u000b\u0012\u0004\u0012\u00020\u000f0\rH\u0002J\u0016\u0010\u001f\u001a\b\u0012\u0004\u0012\u00020\u000b0 2\u0006\u0010\u001e\u001a\u00020\u0003H\u0002J\u0010\u0010!\u001a\u00020\u00032\u0006\u0010\u001e\u001a\u00020\u0003H\u0002J\u0010\u0010\u001e\u001a\u00020\u00032\u0006\u0010\n\u001a\u00020\u000bH\u0002J\u000e\u0010\"\u001a\u0004\u0018\u00010\u000b*\u00020\u0003H\u0002J!\u0010#\u001a\u0002H$\"\u0004\b\u0000\u0010$2\f\u0010\f\u001a\b\u0012\u0004\u0012\u0002H$0\u0011H\u0002¢\u0006\u0002\u0010%R\u000e\u0010\u0002\u001a\u00020\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0007\u001a\u00020\u0003X\u0082\u0004¢\u0006\u0002\n\u0000¨\u0006'"}, d2 = {"Lcom/shilapi/xcertplay/hud/CarPlayCallWatchOwnership;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "directory", "Ljava/io/File;", "<init>", "(Ljava/io/File;)V", "owner", "lock", "claim", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "path", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "action", "Lkotlin/Function1;", "update", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "retire", "Lkotlin/Function0;", "retireOrRetry", "prepare", "appPid", "alive", "markWatcherReady", "watcherPid", "watcherReady", "claimReady", "cancelPrepared", "retireStaged", "clearWatcherReady", "watcherReadyLocked", "token", "parts", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "ready", "readTextOrNull", "locked", "T", "(Lkotlin/jvm/functions/Function0;)Ljava/lang/Object;", "Companion", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class CarPlayCallWatchOwnership {
 
-    /* JADX INFO: renamed from: Companion, reason: from kotlin metadata */
     public static final com.shilapi.xcertplay.hud.CarPlayCallWatchOwnership.Companion INSTANCE = new com.shilapi.xcertplay.hud.CarPlayCallWatchOwnership.Companion(null);
     private static final java.lang.Object processLock = new java.lang.Object();
     private final java.io.File directory;
     private final java.io.File lock;
     private final java.io.File owner;
 
-    /* JADX WARN: Illegal instructions before constructor call */
     public CarPlayCallWatchOwnership() {
         java.io.File file = null;
         this(file, 1, file);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean prepare$lambda$4(java.lang.String str) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, com.shilapi.xcertplay.AppLocale.ITALIAN);
         return true;
@@ -44,7 +40,6 @@ public final class CarPlayCallWatchOwnership {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit claim$lambda$0(com.shilapi.xcertplay.hud.CarPlayCallWatchOwnership carPlayCallWatchOwnership, java.lang.String str, kotlin.jvm.functions.Function1 function1) throws java.io.IOException {
         java.io.File file = carPlayCallWatchOwnership.token(str);
         kotlin.io.FilesKt.writeText$default(file, "cleanup 0", (java.nio.charset.Charset) null, 2, (java.lang.Object) null);
@@ -66,7 +61,6 @@ public final class CarPlayCallWatchOwnership {
         })).booleanValue();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean update$lambda$1(com.shilapi.xcertplay.hud.CarPlayCallWatchOwnership carPlayCallWatchOwnership, java.lang.String str, kotlin.jvm.functions.Function1 function1) throws java.io.IOException {
         java.io.File file = carPlayCallWatchOwnership.token(str);
         if (!kotlin.jvm.internal.Intrinsics.areEqual(carPlayCallWatchOwnership.fpScanCopyOrNull(carPlayCallWatchOwnership.owner), file.getPath())) {
@@ -86,7 +80,6 @@ public final class CarPlayCallWatchOwnership {
         })).booleanValue();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean retire$lambda$2(com.shilapi.xcertplay.hud.CarPlayCallWatchOwnership carPlayCallWatchOwnership, java.lang.String str, kotlin.jvm.functions.Function0 function0) throws java.io.IOException {
         java.io.File file = carPlayCallWatchOwnership.token(str);
         boolean zAreEqual = kotlin.jvm.internal.Intrinsics.areEqual(carPlayCallWatchOwnership.fpScanCopyOrNull(carPlayCallWatchOwnership.owner), file.getPath());
@@ -118,7 +111,6 @@ public final class CarPlayCallWatchOwnership {
         return ((java.lang.Boolean) obj).booleanValue();
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
     public static /* synthetic */ boolean prepare$default(com.shilapi.xcertplay.hud.CarPlayCallWatchOwnership carPlayCallWatchOwnership, java.lang.String str, java.lang.String str2, kotlin.jvm.functions.Function1 function1, int i, java.lang.Object obj) {
         if ((i & 4) != 0) {
             function1 = new kotlin.jvm.functions.Function1() { // from class: com.shilapi.xcertplay.hud.CarPlayCallWatchOwnership$$ExternalSyntheticLambda4
@@ -141,7 +133,6 @@ public final class CarPlayCallWatchOwnership {
         })).booleanValue();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean prepare$lambda$5(java.lang.String str, com.shilapi.xcertplay.hud.CarPlayCallWatchOwnership carPlayCallWatchOwnership, java.lang.String str2, kotlin.jvm.functions.Function1 function1) throws java.io.IOException {
         if (!new kotlin.text.Regex("[0-9]+").matches(str)) {
             throw new java.lang.IllegalArgumentException("Failed requirement.".toString());
@@ -186,7 +177,6 @@ public final class CarPlayCallWatchOwnership {
         })).booleanValue();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean markWatcherReady$lambda$6(com.shilapi.xcertplay.hud.CarPlayCallWatchOwnership carPlayCallWatchOwnership, java.lang.String str, java.lang.String str2, java.lang.String str3) throws java.io.IOException {
         java.io.File file = carPlayCallWatchOwnership.token(str);
         if (!kotlin.jvm.internal.Intrinsics.areEqual(carPlayCallWatchOwnership.fpScanCopyOrNull(carPlayCallWatchOwnership.owner), file.getPath()) || !kotlin.jvm.internal.Intrinsics.areEqual(kotlin.collections.CollectionsKt.getOrNull(carPlayCallWatchOwnership.parts(file), 2), str2)) {
@@ -210,7 +200,6 @@ public final class CarPlayCallWatchOwnership {
         })).booleanValue();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean watcherReady$lambda$7(com.shilapi.xcertplay.hud.CarPlayCallWatchOwnership carPlayCallWatchOwnership, java.lang.String str, java.lang.String str2, kotlin.jvm.functions.Function1 function1) {
         return carPlayCallWatchOwnership.fpWatcherPrimedLocked(carPlayCallWatchOwnership.token(str), str2, function1);
     }
@@ -227,7 +216,6 @@ public final class CarPlayCallWatchOwnership {
         })).booleanValue();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean claimReady$lambda$8(com.shilapi.xcertplay.hud.CarPlayCallWatchOwnership carPlayCallWatchOwnership, java.lang.String str, java.lang.String str2, kotlin.jvm.functions.Function1 function1, kotlin.jvm.functions.Function1 function2) throws java.io.IOException {
         java.io.File file = carPlayCallWatchOwnership.token(str);
         if (!carPlayCallWatchOwnership.fpWatcherPrimedLocked(file, str2, function1) || kotlin.jvm.internal.Intrinsics.areEqual(kotlin.collections.CollectionsKt.firstOrNull(carPlayCallWatchOwnership.parts(file)), "cleanup")) {
@@ -247,7 +235,6 @@ public final class CarPlayCallWatchOwnership {
         })).booleanValue();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean cancelPrepared$lambda$9(com.shilapi.xcertplay.hud.CarPlayCallWatchOwnership carPlayCallWatchOwnership, java.lang.String str) throws java.io.IOException {
         java.io.File file = carPlayCallWatchOwnership.token(str);
         if (file.exists() && !kotlin.jvm.internal.Intrinsics.areEqual(kotlin.collections.CollectionsKt.firstOrNull(carPlayCallWatchOwnership.parts(file)), "prepared")) {
@@ -274,7 +261,6 @@ public final class CarPlayCallWatchOwnership {
         })).booleanValue();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean retireStaged$lambda$10(com.shilapi.xcertplay.hud.CarPlayCallWatchOwnership carPlayCallWatchOwnership, java.lang.String str, kotlin.jvm.functions.Function0 function0) throws java.io.IOException {
         java.io.File file = carPlayCallWatchOwnership.token(str);
         boolean zAreEqual = kotlin.jvm.internal.Intrinsics.areEqual(carPlayCallWatchOwnership.fpScanCopyOrNull(carPlayCallWatchOwnership.owner), file.getPath());
@@ -305,7 +291,6 @@ public final class CarPlayCallWatchOwnership {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit clearWatcherReady$lambda$11(com.shilapi.xcertplay.hud.CarPlayCallWatchOwnership carPlayCallWatchOwnership, java.lang.String str, java.lang.String str2) throws java.io.IOException {
         java.lang.String string;
         java.util.List listSplit$default;
@@ -404,7 +389,6 @@ public final class CarPlayCallWatchOwnership {
         return t;
     }
 
-    /* JADX INFO: compiled from: CarPlayCallWatchOwnership.kt */
     @kotlin.Metadata(d1 = {"\u0000\u0014\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0004\n\u0002\u0010\u000e\n\u0002\b\u0002\b\u0086\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u000e\u0010\u0005\u001a\u00020\u00062\u0006\u0010\u0007\u001a\u00020\u0006R\u000e\u0010\u0004\u001a\u00020\u0001X\u0082\u0004¢\u0006\u0002\n\u0000¨\u0006\b"}, d2 = {"Lcom/shilapi/xcertplay/hud/CarPlayCallWatchOwnership$Companion;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "processLock", "newToken", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "packageName", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final class Companion {
         public /* synthetic */ Companion(kotlin.jvm.internal.DefaultConstructorMarker defaultConstructorMarker) {

@@ -12,6 +12,7 @@ Thumbs.db
 build/
 out/
 dist/
+*.apk
 *.idsig
 *.log
 *.tmp
@@ -20,5 +21,6 @@ dist/
 *.keystore
 *.jks
 *.pk8
+*.p7b
 *.p12
 local.properties

@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay;
 
-/* JADX INFO: compiled from: CarPlayRemoteKeys.kt */
 @kotlin.Metadata(d1 = {"\u0000@\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\b\n\u0002\b\u0002\n\u0002\u0010\u000b\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0002\b\u0002\bÀ\u0002\u0018\u00002\u00020\u0001:\u0001\u001bB\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u000e\u0010\u0007\u001a\u00020\b2\u0006\u0010\t\u001a\u00020\u0005J\u0016\u0010\n\u001a\u00020\b2\u0006\u0010\u000b\u001a\u00020\f2\u0006\u0010\r\u001a\u00020\bJ\u0018\u0010\u000e\u001a\u00020\b2\u0006\u0010\u000b\u001a\u00020\f2\b\u0010\u000f\u001a\u0004\u0018\u00010\u0010J/\u0010\u0011\u001a\u00020\b2\u0006\u0010\u000b\u001a\u00020\f2\u0018\u0010\u0012\u001a\u0014\u0012\u0004\u0012\u00020\u0014\u0012\u0004\u0012\u00020\b\u0012\u0004\u0012\u00020\b0\u0013H\u0000¢\u0006\u0002\b\u0015J2\u0010\u0016\u001a\u00020\b2\u0006\u0010\u000b\u001a\u00020\f2\u0018\u0010\u0012\u001a\u0014\u0012\u0004\u0012\u00020\u0014\u0012\u0004\u0012\u00020\b\u0012\u0004\u0012\u00020\b0\u00132\u0006\u0010\u0017\u001a\u00020\u0005H\u0002J2\u0010\u0018\u001a\u00020\b2\u0006\u0010\u000b\u001a\u00020\f2\u0018\u0010\u0012\u001a\u0014\u0012\u0004\u0012\u00020\u0014\u0012\u0004\u0012\u00020\b\u0012\u0004\u0012\u00020\b0\u00132\u0006\u0010\u0019\u001a\u00020\u001aH\u0002R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000¨\u0006\u001c"}, d2 = {"Lcom/shilapi/xcertplay/CarPlayRemoteKeys;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "WHEEL_STEP", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "HELD_REPEAT_INTERVAL", "isProtectedNavigationKey", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "keyCode", "fromExternalController", "event", "Landroid/view/KeyEvent;", "enabled", "dispatch", "controller", "Lcom/shilapi/xcertplay/orchestration/CarPlayController;", "dispatchToKnob", "sendKnob", "Lkotlin/Function2;", "Lcom/shilapi/xcertplay/airplay/AirPlayKnobState;", "dispatchToKnob$common", "dispatchWheel", "delta", "dispatchButton", "button", "Lcom/shilapi/xcertplay/CarPlayRemoteKeys$Button;", "Button", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class CarPlayRemoteKeys {
     private static final int HELD_REPEAT_INTERVAL = 3;
@@ -75,7 +74,6 @@ public final class CarPlayRemoteKeys {
         return device == null || !device.isVirtual();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean dispatch$lambda$0(com.shilapi.xcertplay.orchestration.CarPlayController carPlayController, com.shilapi.xcertplay.airplay.AirPlayKnobState airPlayKnobState, boolean z) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(airPlayKnobState, "state");
         return carPlayController != null && carPlayController.sendKnob(airPlayKnobState, z);
@@ -90,8 +88,6 @@ public final class CarPlayRemoteKeys {
         });
     }
 
-    /* JADX WARN: Code duplicated, block: B:6:0x0016  */
-    /* JADX WARN: Code duplicated, block: B:7:0x001c  */
     public final boolean dispatchToKnob$common(android.view.KeyEvent event, kotlin.jvm.functions.Function2<? super com.shilapi.xcertplay.airplay.AirPlayKnobState, ? super java.lang.Boolean, java.lang.Boolean> sendKnob) {
         java.lang.Integer num;
         com.shilapi.xcertplay.CarPlayRemoteKeys.Button button;
@@ -165,7 +161,6 @@ public final class CarPlayRemoteKeys {
         return true;
     }
 
-    /* JADX INFO: compiled from: CarPlayRemoteKeys.kt */
     @kotlin.Metadata(d1 = {"\u0000\u0018\n\u0002\u0018\u0002\n\u0002\u0010\u0010\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0000\b\u0082\u0081\u0002\u0018\u00002\b\u0012\u0004\u0012\u00020\u00000\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u000e\u0010\u0006\u001a\u00020\u00072\u0006\u0010\b\u001a\u00020\tj\u0002\b\u0004j\u0002\b\u0005¨\u0006\n"}, d2 = {"Lcom/shilapi/xcertplay/CarPlayRemoteKeys$Button;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Ljava/lang/String;I)V", "SELECT", "BACK", "state", "Lcom/shilapi/xcertplay/airplay/AirPlayKnobState;", "down", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     private enum Button {
         SELECT,
@@ -173,7 +168,6 @@ public final class CarPlayRemoteKeys {
 
         private static final /* synthetic */ kotlin.enums.EnumEntries $ENTRIES = kotlin.enums.EnumEntriesKt.enumEntries(values());
 
-        /* JADX INFO: compiled from: CarPlayRemoteKeys.kt */
         @kotlin.Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
         public static final /* synthetic */ class WhenMappings {
             public static final /* synthetic */ int[] $EnumSwitchMapping$0;
@@ -196,7 +190,6 @@ public final class CarPlayRemoteKeys {
             return $ENTRIES;
         }
 
-        /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
         public final com.shilapi.xcertplay.airplay.AirPlayKnobState state(boolean down) throws kotlin.NoWhenBranchMatchedException {
             int i = com.shilapi.xcertplay.CarPlayRemoteKeys.Button.WhenMappings.$EnumSwitchMapping$0[ordinal()];
             if (i == 1) {

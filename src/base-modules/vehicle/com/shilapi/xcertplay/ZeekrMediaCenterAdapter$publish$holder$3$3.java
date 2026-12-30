@@ -5,7 +5,6 @@ import kotlin.Unit;
 import kotlin.jvm.functions.Function2;
 import kotlin.jvm.internal.FunctionReferenceImpl;
 
-/* JADX INFO: compiled from: ZeekrMediaCenterAdapter.kt */
 @Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
 final /* synthetic */ class ZeekrMediaCenterAdapter$publish$holder$3$3 extends FunctionReferenceImpl implements Function2<Integer, Integer, Unit> {
     ZeekrMediaCenterAdapter$publish$holder$3$3(Object obj) {

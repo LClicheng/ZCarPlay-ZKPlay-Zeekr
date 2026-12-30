@@ -1,11 +1,9 @@
 package com.shilapi.xcertplay;
 
-/* JADX INFO: compiled from: MapEmbedService.kt */
 @kotlin.Metadata(d1 = {"\u0000b\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0007\u0018\u0000 )2\u00020\u0001:\u0002()B\u0007¢\u0006\u0004\b\u0002\u0010\u0003J\b\u0010\u0014\u001a\u00020\u0013H\u0016J\u0010\u0010\u0015\u001a\u00020\n2\u0006\u0010\u0016\u001a\u00020\u0017H\u0016J\b\u0010\u0018\u001a\u00020\u0013H\u0016J\b\u0010\u0019\u001a\u00020\u0013H\u0002J\u0010\u0010\u001a\u001a\u00020\u00132\u0006\u0010\u001b\u001a\u00020\u001cH\u0002J(\u0010\u001d\u001a\u00020\u00132\u0006\u0010\u001e\u001a\u00020\u00072\u0006\u0010\u001f\u001a\u00020 2\u0006\u0010!\u001a\u00020\u000e2\u0006\u0010\"\u001a\u00020#H\u0002J \u0010$\u001a\u00020\u00132\u0006\u0010\u001e\u001a\u00020\u00072\u0006\u0010\u001f\u001a\u00020 2\u0006\u0010%\u001a\u00020 H\u0002J \u0010&\u001a\u00020\u00132\u0006\u0010\u001e\u001a\u00020\u00072\u0006\u0010'\u001a\u00020\u000e2\u0006\u0010\"\u001a\u00020#H\u0002R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0007X\u0082\u0004¢\u0006\u0002\n\u0000R2\u0010\b\u001a&\u0012\u0004\u0012\u00020\n\u0012\b\u0012\u00060\u000bR\u00020\u00000\tj\u0012\u0012\u0004\u0012\u00020\n\u0012\b\u0012\u00060\u000bR\u00020\u0000`\fX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\r\u001a\u00020\u000eX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u000f\u001a\u00020\u0010X\u0082\u000e¢\u0006\u0002\n\u0000R\u0016\u0010\u0011\u001a\n\u0012\u0004\u0012\u00020\u0013\u0018\u00010\u0012X\u0082\u000e¢\u0006\u0002\n\u0000¨\u0006*"}, d2 = {"Lcom/shilapi/xcertplay/MapEmbedService;", "Landroid/app/Service;", "<init>", "()V", "main", "Landroid/os/Handler;", "messenger", "Landroid/os/Messenger;", "embeds", "Ljava/util/HashMap;", "Landroid/os/IBinder;", "Lcom/shilapi/xcertplay/MapEmbedService$Embed;", "Lkotlin/collections/HashMap;", "nextId", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "destroyed", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "stopObservingSharing", "Lkotlin/Function0;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "onCreate", "onBind", "intent", "Landroid/content/Intent;", "onDestroy", "revokeSharing", "handle", "message", "Landroid/os/Message;", "attach", "client", "caller", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "uid", "data", "Landroid/os/Bundle;", "refuse", com.shilapi.xcertplay.MapEmbedService.KEY_ERROR, "send", "what", "Embed", "Companion", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class MapEmbedService extends android.app.Service {
     public static final java.lang.String ACTION = "com.shihab.diplay.action.EMBED_MAP";
 
-    /* JADX INFO: renamed from: Companion, reason: from kotlin metadata */
     public static final com.shilapi.xcertplay.MapEmbedService.Companion INSTANCE = new com.shilapi.xcertplay.MapEmbedService.Companion(null);
     public static final java.lang.String ERROR_BAD_REQUEST = "bad_request";
     public static final java.lang.String ERROR_DISABLED = "disabled";
@@ -40,7 +38,6 @@ public final class MapEmbedService extends android.app.Service {
     }));
     private final java.util.HashMap<android.os.IBinder, com.shilapi.xcertplay.MapEmbedService.Embed> embeds = new java.util.HashMap<>();
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean messenger$lambda$0(com.shilapi.xcertplay.MapEmbedService mapEmbedService, android.os.Message message) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(message, com.shilapi.xcertplay.AppLocale.ITALIAN);
         mapEmbedService.handle(message);
@@ -57,7 +54,6 @@ public final class MapEmbedService extends android.app.Service {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit onCreate$lambda$2(final com.shilapi.xcertplay.MapEmbedService mapEmbedService, boolean z) {
         if (!z) {
             if (kotlin.jvm.internal.Intrinsics.areEqual(android.os.Looper.myLooper(), mapEmbedService.main.getLooper())) {
@@ -100,7 +96,6 @@ public final class MapEmbedService extends android.app.Service {
         super.onDestroy();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void fpOpRevokeSharing() {
         if (this.destroyed) {
             return;
@@ -228,7 +223,6 @@ public final class MapEmbedService extends android.app.Service {
         fpOpRefuse(client, caller, ERROR_TOO_MANY);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void attach$lambda$9$lambda$8(final com.shilapi.xcertplay.MapEmbedService mapEmbedService, final android.os.Messenger messenger) {
         mapEmbedService.main.post(new java.lang.Runnable() { // from class: com.shilapi.xcertplay.MapEmbedService$$ExternalSyntheticLambda4
             @Override // java.lang.Runnable
@@ -238,7 +232,6 @@ public final class MapEmbedService extends android.app.Service {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void attach$lambda$9$lambda$8$lambda$7(com.shilapi.xcertplay.MapEmbedService mapEmbedService, android.os.Messenger messenger) {
         com.shilapi.xcertplay.MapEmbedService.Embed embedRemove = mapEmbedService.embeds.remove(messenger.getBinder());
         if (embedRemove != null) {
@@ -254,7 +247,6 @@ public final class MapEmbedService extends android.app.Service {
         send(messenger, MSG_ERROR, bundle);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void send(android.os.Messenger client, int what, android.os.Bundle data) {
         try {
             android.os.Message messageObtain = android.os.Message.obtain((android.os.Handler) null, what);
@@ -268,8 +260,6 @@ public final class MapEmbedService extends android.app.Service {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX INFO: compiled from: MapEmbedService.kt */
     @kotlin.Metadata(d1 = {"\u0000l\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0007\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0006\b\u0083\u0004\u0018\u00002\u00020\u0001BG\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\u0006\u0010\u0006\u001a\u00020\u0007\u0012\u0006\u0010\b\u001a\u00020\t\u0012\u0006\u0010\n\u001a\u00020\u000b\u0012\u0006\u0010\f\u001a\u00020\r\u0012\u0006\u0010\u000e\u001a\u00020\u0007\u0012\u0006\u0010\u000f\u001a\u00020\u0007¢\u0006\u0004\b\u0010\u0010\u0011J\u0016\u0010)\u001a\u00020 2\u0006\u0010\u000e\u001a\u00020\u00072\u0006\u0010\u000f\u001a\u00020\u0007J\u0006\u0010*\u001a\u00020 J\u0006\u0010+\u001a\u00020 R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u0011\u0010\u0006\u001a\u00020\u0007¢\u0006\b\n\u0000\u001a\u0004\b\u0012\u0010\u0013R\u000e\u0010\b\u001a\u00020\tX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0014\u001a\u00020\u0015X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0016\u001a\u00020\u0017X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u0018\u001a\u0004\u0018\u00010\u0019X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u001a\u001a\u00020\u001bX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u001c\u001a\u00020\u001dX\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\u001e\u001a\b\u0012\u0004\u0012\u00020 0\u001fX\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010!\u001a\u000e\u0012\u0004\u0012\u00020\u0017\u0012\u0004\u0012\u00020 0\"X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010#\u001a\u00020$X\u0082\u0004¢\u0006\u0002\n\u0000R\u0013\u0010%\u001a\u0004\u0018\u00010&8F¢\u0006\u0006\u001a\u0004\b'\u0010(¨\u0006,"}, d2 = {"Lcom/shilapi/xcertplay/MapEmbedService$Embed;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "context", "Landroid/content/Context;", "client", "Landroid/os/Messenger;", "uid", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "key", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.MapEmbedService.KEY_HOST_TOKEN, "Landroid/os/IBinder;", "display", "Landroid/view/Display;", com.shilapi.xcertplay.MapEmbedService.KEY_WIDTH, com.shilapi.xcertplay.MapEmbedService.KEY_HEIGHT, "<init>", "(Lcom/shilapi/xcertplay/MapEmbedService;Landroid/content/Context;Landroid/os/Messenger;ILjava/lang/String;Landroid/os/IBinder;Landroid/view/Display;II)V", "getUid", "()I", "host", "Landroid/view/SurfaceControlViewHost;", "released", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "surface", "Landroid/view/Surface;", "waiting", "Landroid/widget/TextView;", "video", "Landroid/view/TextureView;", "aspectListener", "Lkotlin/Function0;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "streamListener", "Lkotlin/Function1;", "root", "Landroid/widget/FrameLayout;", com.shilapi.xcertplay.MapEmbedService.KEY_SURFACE_PACKAGE, "Landroid/view/SurfaceControlViewHost$SurfacePackage;", "getSurfacePackage", "()Landroid/view/SurfaceControlViewHost$SurfacePackage;", "resize", "release", "sharingDisabled", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     final class Embed {
         private final kotlin.jvm.functions.Function0<kotlin.Unit> aspectListener;
@@ -339,7 +329,6 @@ public final class MapEmbedService extends android.app.Service {
             return this.uid;
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final kotlin.Unit aspectListener$lambda$2(com.shilapi.xcertplay.MapEmbedService.Embed embed) {
             if (!embed.released) {
                 com.shilapi.xcertplay.MapEmbedService.Companion companion = com.shilapi.xcertplay.MapEmbedService.INSTANCE;
@@ -349,7 +338,6 @@ public final class MapEmbedService extends android.app.Service {
             return kotlin.Unit.INSTANCE;
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final kotlin.Unit streamListener$lambda$4(com.shilapi.xcertplay.MapEmbedService.Embed embed, com.shilapi.xcertplay.MapEmbedService mapEmbedService, boolean z) {
             embed.waiting.setVisibility(z ? 8 : 0);
             android.os.Messenger messenger = embed.client;
@@ -360,7 +348,6 @@ public final class MapEmbedService extends android.app.Service {
             return kotlin.Unit.INSTANCE;
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final void root$lambda$6$lambda$5(android.content.Context context, android.view.View view) {
             context.startActivity(com.shilapi.xcertplay.CarPlayScreen.INSTANCE.intent(context).addFlags(268435456));
         }
@@ -416,7 +403,6 @@ public final class MapEmbedService extends android.app.Service {
         }
     }
 
-    /* JADX INFO: compiled from: MapEmbedService.kt */
     @kotlin.Metadata(d1 = {"\u0000.\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\t\n\u0000\n\u0002\u0010\b\n\u0002\b\u0014\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0004\b\u0086\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J%\u0010\u001d\u001a\u00020\u001e2\u0006\u0010\u001f\u001a\u00020 2\u0006\u0010!\u001a\u00020\t2\u0006\u0010\"\u001a\u00020\tH\u0000¢\u0006\u0002\b#R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0007X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\tX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\n\u001a\u00020\tX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u000b\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\f\u001a\u00020\tX\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\r\u001a\u00020\tX\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u000e\u001a\u00020\tX\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u000f\u001a\u00020\tX\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0010\u001a\u00020\tX\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0011\u001a\u00020\tX\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0012\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0013\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0014\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0015\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0016\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0017\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0018\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0019\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u001a\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u001b\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u001c\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000¨\u0006$"}, d2 = {"Lcom/shilapi/xcertplay/MapEmbedService$Companion;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "TAG", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "RELEASE_DELAY_MILLIS", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "MAX_EMBEDS_PER_UID", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "MAX_EMBEDS", "ACTION", "MSG_ATTACH", "MSG_RESIZE", "MSG_DETACH", "MSG_ATTACHED", "MSG_STREAM_STATE", "MSG_ERROR", "KEY_HOST_TOKEN", "KEY_DISPLAY_ID", "KEY_WIDTH", "KEY_HEIGHT", "KEY_SURFACE_PACKAGE", "KEY_STREAM_ACTIVE", "KEY_ERROR", "ERROR_DISABLED", "ERROR_UNSUPPORTED", "ERROR_BAD_REQUEST", "ERROR_TOO_MANY", "cropToFill", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "view", "Landroid/view/TextureView;", com.shilapi.xcertplay.MapEmbedService.KEY_WIDTH, com.shilapi.xcertplay.MapEmbedService.KEY_HEIGHT, "cropToFill$common", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final class Companion {
         public /* synthetic */ Companion(kotlin.jvm.internal.DefaultConstructorMarker defaultConstructorMarker) {

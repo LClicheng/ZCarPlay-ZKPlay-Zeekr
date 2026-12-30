@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.backup;
 
-/* JADX INFO: compiled from: SettingsBackupCodec.kt */
 @kotlin.Metadata(d1 = {"\u0000l\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\"\n\u0000\n\u0002\u0010 \n\u0002\b\u0004\n\u0002\u0010$\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0012\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\t\n\u0002\b\u0002\n\u0002\u0010\u0007\n\u0002\b\u0006\bÆ\u0002\u0018\u00002\u00020\u0001:\u0002+,B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0016\u0010\u0012\u001a\u00020\u00132\u0006\u0010\u0014\u001a\u00020\u00152\u0006\u0010\u0016\u001a\u00020\u0005J\u0016\u0010\u0017\u001a\u00020\u00182\u0006\u0010\u0014\u001a\u00020\u00152\u0006\u0010\u0019\u001a\u00020\u0013J*\u0010\u001a\u001a\u00020\u001b2\u0006\u0010\u001c\u001a\u00020\u001d2\u0006\u0010\u001e\u001a\u00020\u00052\b\u0010\u001f\u001a\u0004\u0018\u00010\u00012\u0006\u0010 \u001a\u00020!H\u0002J\"\u0010\"\u001a\u00020\u001b2\u0006\u0010\u001c\u001a\u00020\u001d2\u0006\u0010\u001e\u001a\u00020\u00052\b\u0010\u001f\u001a\u0004\u0018\u00010\u0001H\u0002J\u0019\u0010#\u001a\u0004\u0018\u00010$2\b\u0010\u001f\u001a\u0004\u0018\u00010\u0001H\u0002¢\u0006\u0002\u0010%J\u0019\u0010&\u001a\u0004\u0018\u00010'2\b\u0010\u001f\u001a\u0004\u0018\u00010\u0001H\u0002¢\u0006\u0002\u0010(J\u001a\u0010)\u001a\n\u0012\u0004\u0012\u00020\u0005\u0018\u00010\t2\b\u0010\u001f\u001a\u0004\u0018\u00010\u0001H\u0002J\u0010\u0010*\u001a\u00020\u00012\u0006\u0010\u001f\u001a\u00020\u0001H\u0002R\u000e\u0010\u0004\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0007X\u0086T¢\u0006\u0002\n\u0000R\u0014\u0010\b\u001a\b\u0012\u0004\u0012\u00020\u00050\tX\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\n\u001a\b\u0012\u0004\u0012\u00020\u00050\u000bX\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\f\u001a\b\u0012\u0004\u0012\u00020\u00050\tX\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\r\u001a\b\u0012\u0004\u0012\u00020\u00050\tX\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\u000e\u001a\b\u0012\u0004\u0012\u00020\u00050\tX\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010\u000f\u001a\u000e\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u00110\u0010X\u0082\u0004¢\u0006\u0002\n\u0000¨\u0006-"}, d2 = {"Lcom/shilapi/xcertplay/backup/SettingsBackupCodec;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "FORMAT", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "VERSION", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "AIRPLAY_KEYS", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "AIRPLAY_PREFIXES", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "DIPLAY_KEYS", "PICTURE_KEYS", "CAR_HOTSPOT_KEYS", "FILES", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Lcom/shilapi/xcertplay/backup/SettingsBackupCodec$Policy$Allow;", "export", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "context", "Landroid/content/Context;", "appVersion", "import", "Lcom/shilapi/xcertplay/backup/SettingsImportOutcome;", "document", "storeTyped", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "editor", "Landroid/content/SharedPreferences$Editor;", "key", "value", "type", "Lcom/shilapi/xcertplay/backup/SettingsBackupCodec$KeyType;", "inferred", "integral", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "(Ljava/lang/Object;)Ljava/lang/Long;", "decimal", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "(Ljava/lang/Object;)Ljava/lang/Float;", "stringSet", "jsonValue", "KeyType", "Policy", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class SettingsBackupCodec {
     private static final java.util.Set<java.lang.String> AIRPLAY_KEYS;
@@ -13,7 +12,6 @@ public final class SettingsBackupCodec {
     private static final java.util.Set<java.lang.String> PICTURE_KEYS;
     public static final int VERSION = 1;
 
-    /* JADX INFO: compiled from: SettingsBackupCodec.kt */
     @kotlin.Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0010\u0010\n\u0002\b\u0005\b\u0082\u0081\u0002\u0018\u00002\b\u0012\u0004\u0012\u00020\u00000\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003j\u0002\b\u0004j\u0002\b\u0005¨\u0006\u0006"}, d2 = {"Lcom/shilapi/xcertplay/backup/SettingsBackupCodec$KeyType;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Ljava/lang/String;I)V", "BOOLEAN", "INT", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     private enum KeyType {
         BOOLEAN,
@@ -26,7 +24,6 @@ public final class SettingsBackupCodec {
         }
     }
 
-    /* JADX INFO: compiled from: SettingsBackupCodec.kt */
     @kotlin.Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
     public static final /* synthetic */ class WhenMappings {
         public static final /* synthetic */ int[] $EnumSwitchMapping$0;
@@ -80,21 +77,18 @@ public final class SettingsBackupCodec {
         FILES = kotlin.collections.MapsKt.mapOf(pairArr);
     }
 
-    /* JADX INFO: compiled from: SettingsBackupCodec.kt */
     @kotlin.Metadata(d1 = {"\u0000\"\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\br\u0018\u00002\u00020\u0001:\u0001\bJ\u0010\u0010\u0002\u001a\u00020\u00032\u0006\u0010\u0004\u001a\u00020\u0005H&J\u0012\u0010\u0006\u001a\u0004\u0018\u00010\u00072\u0006\u0010\u0004\u001a\u00020\u0005H&\u0082\u0001\u0001\t¨\u0006\nÀ\u0006\u0003"}, d2 = {"Lcom/shilapi/xcertplay/backup/SettingsBackupCodec$Policy;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "includes", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "key", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "typeOf", "Lcom/shilapi/xcertplay/backup/SettingsBackupCodec$KeyType;", "Allow", "Lcom/shilapi/xcertplay/backup/SettingsBackupCodec$Policy$Allow;", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     private interface Policy {
         boolean includes(java.lang.String key);
 
         com.shilapi.xcertplay.backup.SettingsBackupCodec.KeyType typeOf(java.lang.String key);
 
-        /* JADX INFO: compiled from: SettingsBackupCodec.kt */
         @kotlin.Metadata(d1 = {"\u0000<\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\"\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010 \n\u0000\n\u0002\u0010$\n\u0002\u0018\u0002\n\u0002\b\t\n\u0002\u0010\u000b\n\u0002\b\b\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0002\b\u0002\b\u0086\b\u0018\u00002\u00020\u0001B;\u0012\f\u0010\u0002\u001a\b\u0012\u0004\u0012\u00020\u00040\u0003\u0012\u000e\b\u0002\u0010\u0005\u001a\b\u0012\u0004\u0012\u00020\u00040\u0006\u0012\u0014\b\u0002\u0010\u0007\u001a\u000e\u0012\u0004\u0012\u00020\u0004\u0012\u0004\u0012\u00020\t0\b¢\u0006\u0004\b\n\u0010\u000bJ\u0010\u0010\u0012\u001a\u00020\u00132\u0006\u0010\u0014\u001a\u00020\u0004H\u0016J\u0012\u0010\u0015\u001a\u0004\u0018\u00010\t2\u0006\u0010\u0014\u001a\u00020\u0004H\u0016J\u000f\u0010\u0016\u001a\b\u0012\u0004\u0012\u00020\u00040\u0003HÆ\u0003J\u000f\u0010\u0017\u001a\b\u0012\u0004\u0012\u00020\u00040\u0006HÆ\u0003J\u0015\u0010\u0018\u001a\u000e\u0012\u0004\u0012\u00020\u0004\u0012\u0004\u0012\u00020\t0\bHÆ\u0003J?\u0010\u0019\u001a\u00020\u00002\u000e\b\u0002\u0010\u0002\u001a\b\u0012\u0004\u0012\u00020\u00040\u00032\u000e\b\u0002\u0010\u0005\u001a\b\u0012\u0004\u0012\u00020\u00040\u00062\u0014\b\u0002\u0010\u0007\u001a\u000e\u0012\u0004\u0012\u00020\u0004\u0012\u0004\u0012\u00020\t0\bHÆ\u0001J\u0013\u0010\u001a\u001a\u00020\u00132\b\u0010\u001b\u001a\u0004\u0018\u00010\u001cHÖ\u0003J\t\u0010\u001d\u001a\u00020\u001eHÖ\u0001J\t\u0010\u001f\u001a\u00020\u0004HÖ\u0001R\u0017\u0010\u0002\u001a\b\u0012\u0004\u0012\u00020\u00040\u0003¢\u0006\b\n\u0000\u001a\u0004\b\f\u0010\rR\u0017\u0010\u0005\u001a\b\u0012\u0004\u0012\u00020\u00040\u0006¢\u0006\b\n\u0000\u001a\u0004\b\u000e\u0010\u000fR\u001d\u0010\u0007\u001a\u000e\u0012\u0004\u0012\u00020\u0004\u0012\u0004\u0012\u00020\t0\b¢\u0006\b\n\u0000\u001a\u0004\b\u0010\u0010\u0011¨\u0006 "}, d2 = {"Lcom/shilapi/xcertplay/backup/SettingsBackupCodec$Policy$Allow;", "Lcom/shilapi/xcertplay/backup/SettingsBackupCodec$Policy;", "keys", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "prefixes", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "types", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Lcom/shilapi/xcertplay/backup/SettingsBackupCodec$KeyType;", "<init>", "(Ljava/util/Set;Ljava/util/List;Ljava/util/Map;)V", "getKeys", "()Ljava/util/Set;", "getPrefixes", "()Ljava/util/List;", "getTypes", "()Ljava/util/Map;", "includes", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "key", "typeOf", "component1", "component2", "component3", "copy", "equals", "other", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "hashCode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "toString", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
         public static final /* data */ class Allow implements com.shilapi.xcertplay.backup.SettingsBackupCodec.Policy {
             private final java.util.Set<java.lang.String> keys;
             private final java.util.List<java.lang.String> prefixes;
             private final java.util.Map<java.lang.String, com.shilapi.xcertplay.backup.SettingsBackupCodec.KeyType> types;
 
-            /* JADX WARN: Multi-variable type inference failed */
             public static /* synthetic */ com.shilapi.xcertplay.backup.SettingsBackupCodec.Policy.Allow copy$default(com.shilapi.xcertplay.backup.SettingsBackupCodec.Policy.Allow allow, java.util.Set set, java.util.List list, java.util.Map map, int i, java.lang.Object obj) {
                 if ((i & 1) != 0) {
                     set = allow.keys;
@@ -146,7 +140,6 @@ public final class SettingsBackupCodec {
                 return "Allow(keys=" + this.keys + ", prefixes=" + this.prefixes + ", types=" + this.types + ")";
             }
 
-            /* JADX WARN: Multi-variable type inference failed */
             public Allow(java.util.Set<java.lang.String> set, java.util.List<java.lang.String> list, java.util.Map<java.lang.String, ? extends com.shilapi.xcertplay.backup.SettingsBackupCodec.KeyType> map) {
                 kotlin.jvm.internal.Intrinsics.checkNotNullParameter(set, "keys");
                 kotlin.jvm.internal.Intrinsics.checkNotNullParameter(list, "prefixes");
@@ -250,10 +243,6 @@ public final class SettingsBackupCodec {
         return bytes;
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
-    /* JADX WARN: Code duplicated, block: B:48:0x00ef  */
-    /* JADX WARN: Code duplicated, block: B:88:0x0177  */
-    /* JADX INFO: renamed from: import, reason: not valid java name */
     public final com.shilapi.xcertplay.backup.SettingsImportOutcome m493import(android.content.Context context, byte[] document) throws kotlin.NoWhenBranchMatchedException {
         java.lang.Object obj;
         int iOptInt;
@@ -382,7 +371,6 @@ public final class SettingsBackupCodec {
         return new com.shilapi.xcertplay.backup.SettingsImportOutcome(i2, length, false);
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     private final boolean fpRepoTyped(android.content.SharedPreferences.Editor editor, java.lang.String str, java.lang.Object obj, com.shilapi.xcertplay.backup.SettingsBackupCodec.KeyType keyType) throws kotlin.NoWhenBranchMatchedException {
         int i = com.shilapi.xcertplay.backup.SettingsBackupCodec.WhenMappings.$EnumSwitchMapping$0[keyType.ordinal()];
         if (i == 1) {

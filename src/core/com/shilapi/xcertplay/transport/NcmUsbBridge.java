@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.transport;
 
-/* JADX INFO: compiled from: NcmUsbBridge.kt */
 @kotlin.Metadata(d1 = {"\u0000º\u0001\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010 \n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0012\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u000e\n\u0002\u0010\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0007\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\b\n\u0002\b\u0006\n\u0002\u0010\t\n\u0002\b\u0006\n\u0002\u0018\u0002\n\u0002\b\f\n\u0002\u0010\u0015\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0014\n\u0002\u0018\u0002\n\u0002\b\u000f\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\u0003\n\u0002\b\u0007\u0018\u0000 |2\u00020\u0001:\u0001|Bu\b\u0000\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\u0006\u0010\u0006\u001a\u00020\u0005\u0012\b\u0010\u0007\u001a\u0004\u0018\u00010\u0005\u0012\f\u0010\b\u001a\b\u0012\u0004\u0012\u00020\n0\t\u0012\b\u0010\u000b\u001a\u0004\u0018\u00010\f\u0012\u0014\b\u0002\u0010\r\u001a\u000e\u0012\u0004\u0012\u00020\u000f\u0012\u0004\u0012\u00020\u00100\u000e\u0012\n\b\u0002\u0010\u0011\u001a\u0004\u0018\u00010\n\u0012\u000e\b\u0002\u0010\u0012\u001a\b\u0012\u0004\u0012\u00020\u00100\u0013¢\u0006\u0004\b\u0014\u0010\u0015J\u0006\u0010/\u001a\u00020\u0010J\u0016\u0010O\u001a\u00020\u00102\u0006\u0010P\u001a\u00020\f2\u0006\u0010Q\u001a\u00020#J&\u0010O\u001a\u00020\u00102\u0006\u0010P\u001a\u00020\f2\u0006\u0010R\u001a\u00020#2\u0006\u0010S\u001a\u00020#2\u0006\u0010Q\u001a\u00020#J\u0015\u0010T\u001a\u00020\u000f2\b\u0010U\u001a\u0004\u0018\u00010#¢\u0006\u0002\u0010VJ\u0016\u0010W\u001a\u00020\u001f2\u0006\u0010X\u001a\u00020#2\u0006\u0010Y\u001a\u00020*J\u0010\u0010Z\u001a\u0004\u0018\u00010\f2\u0006\u0010Q\u001a\u00020*J\b\u0010[\u001a\u00020\u0010H\u0016J\u0010\u0010\\\u001a\u00020\u00102\u0006\u0010]\u001a\u00020\u0005H\u0002J\u0014\u0010^\u001a\u00020\u000f*\u00020\f2\u0006\u0010_\u001a\u00020#H\u0002J5\u0010`\u001a\u00020\u001f2\u0006\u0010a\u001a\u00020*2\u001e\u0010b\u001a\u001a\u0012\u0004\u0012\u00020\f\u0012\u0004\u0012\u00020>\u0012\u0004\u0012\u00020#\u0012\u0004\u0012\u00020\u001f0cH\u0000¢\u0006\u0002\bdJ,\u0010e\u001a\u00020\u00102\"\b\u0002\u0010f\u001a\u001c\u0012\u0004\u0012\u00020\f\u0012\u0004\u0012\u00020>\u0012\u0004\u0012\u00020#\u0012\u0004\u0012\u00020\u0010\u0018\u00010cH\u0002J\u0010\u0010g\u001a\u00020\u001f2\u0006\u0010h\u001a\u00020\u000fH\u0002J\b\u0010i\u001a\u00020\u0010H\u0002J\u0010\u0010j\u001a\u00020\u001f2\u0006\u0010R\u001a\u00020#H\u0002J\u0010\u0010k\u001a\u00020\u00102\u0006\u0010l\u001a\u00020#H\u0002J\u0010\u0010m\u001a\u00020\u00102\u0006\u0010S\u001a\u00020#H\u0002J\u0010\u0010n\u001a\u00020\u00102\u0006\u0010P\u001a\u00020\fH\u0002J\b\u0010o\u001a\u00020\fH\u0002J\u0017\u0010p\u001a\u0004\u0018\u00010#2\u0006\u0010Q\u001a\u00020*H\u0002¢\u0006\u0002\u0010qJ\u001c\u0010r\u001a\u00020s2\u0006\u0010t\u001a\u00020\u000f2\n\b\u0002\u0010u\u001a\u0004\u0018\u00010vH\u0002J\b\u0010w\u001a\u00020\u0010H\u0002J\b\u0010x\u001a\u00020\u0010H\u0002J\u0018\u0010y\u001a\u00020#2\u0006\u0010z\u001a\u00020\f2\u0006\u0010R\u001a\u00020#H\u0002J\u0018\u0010{\u001a\u00020#2\u0006\u0010z\u001a\u00020\f2\u0006\u0010R\u001a\u00020#H\u0002R\u000e\u0010\u0002\u001a\u00020\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\u0007\u001a\u0004\u0018\u00010\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\b\u001a\b\u0012\u0004\u0012\u00020\n0\tX\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010\r\u001a\u000e\u0012\u0004\u0012\u00020\u000f\u0012\u0004\u0012\u00020\u00100\u000eX\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\u0011\u001a\u0004\u0018\u00010\nX\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\u0012\u001a\b\u0012\u0004\u0012\u00020\u00100\u0013X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\u0016\u001a\u0004\u0018\u00010\fX\u0082\u0004¢\u0006\u0002\n\u0000R\u0013\u0010\u0017\u001a\u0004\u0018\u00010\f8F¢\u0006\u0006\u001a\u0004\b\u0018\u0010\u0019R\u000e\u0010\u001a\u001a\u00020\u001bX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u001c\u001a\u00020\u001bX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u001d\u001a\u00020\u001bX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u001e\u001a\u00020\u001fX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010 \u001a\u0004\u0018\u00010!X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\"\u001a\u00020#X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010$\u001a\u00020\u001fX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010%\u001a\u00020\u001fX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010&\u001a\u00020#X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010'\u001a\u00020\u001fX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010(\u001a\u00020\u001fX\u0082\u000e¢\u0006\u0002\n\u0000R$\u0010+\u001a\u0004\u0018\u00010*2\b\u0010)\u001a\u0004\u0018\u00010*@BX\u0086\u000e¢\u0006\n\n\u0002\u0010.\u001a\u0004\b,\u0010-R\u0014\u00100\u001a\b\u0012\u0004\u0012\u00020\f01X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u00102\u001a\u00020#X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00103\u001a\u00020\fX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00104\u001a\u00020#X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00105\u001a\u00020#X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00106\u001a\u00020\fX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00107\u001a\u00020\u001fX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00108\u001a\u00020#X\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u00109\u001a\b\u0012\u0004\u0012\u00020*01X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010:\u001a\u00020#X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010;\u001a\u0004\u0018\u00010\u000fX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010<\u001a\u00020#X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010=\u001a\u00020>X\u0082\u0004¢\u0006\u0002\n\u0000R\u0016\u0010?\u001a\n A*\u0004\u0018\u00010@0@X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010B\u001a\u0004\u0018\u00010CX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010D\u001a\u00020\u001fX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010E\u001a\u00020FX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010G\u001a\u00020HX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010I\u001a\u00020JX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010K\u001a\u00020LX\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010M\u001a\u0004\u0018\u00010NX\u0082\u0004¢\u0006\u0002\n\u0000¨\u0006}"}, d2 = {"Lcom/shilapi/xcertplay/transport/NcmUsbBridge;", "Ljava/io/Closeable;", "connection", "Landroid/hardware/usb/UsbDeviceConnection;", "outEndpoint", "Landroid/hardware/usb/UsbEndpoint;", "inEndpoint", "statusEndpoint", "claimedInterfaces", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Landroid/hardware/usb/UsbInterface;", "descriptorHostMac", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "onDiagnostic", "Lkotlin/Function1;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "dataIdle", "onLinkStatusUp", "Lkotlin/Function0;", "<init>", "(Landroid/hardware/usb/UsbDeviceConnection;Landroid/hardware/usb/UsbEndpoint;Landroid/hardware/usb/UsbEndpoint;Landroid/hardware/usb/UsbEndpoint;Ljava/util/List;[BLkotlin/jvm/functions/Function1;Landroid/hardware/usb/UsbInterface;Lkotlin/jvm/functions/Function0;)V", "descriptorMac", "hostMac", "getHostMac", "()[B", "stateLock", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "readLock", "writeLock", "closed", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "failure", "Lcom/shilapi/xcertplay/transport/IphoneUsbException;", "sequence", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "loggedWriteTimeout", "bulkOutAccepted", "notReadyFrames", "inboundFrameSeen", "sessionStarting", "value", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "linkOpenedAtNanos", "getLinkOpenedAtNanos", "()Ljava/lang/Long;", "Ljava/lang/Long;", "notifySessionStarting", "frames", "Ljava/util/ArrayDeque;", "queuedBytes", "buffered", "bufferedOffset", "bufferedSize", "txNtbBuffer", "optionalShortPacketPad", "usbPacketSize", "resyncTimes", "resyncCount", "resyncReason", "resyncSkipped", "rxRanges", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "directReadBuffer", "Ljava/nio/ByteBuffer;", "kotlin.jvm.PlatformType", "readRequest", "Landroid/hardware/usb/UsbRequest;", "readQueued", "readQueuePolicy", "Lcom/shilapi/xcertplay/transport/UsbReadQueuePolicy;", "readRequests", "Lcom/shilapi/xcertplay/transport/UsbRequestQueue;", "traffic", "Lcom/shilapi/xcertplay/transport/NcmTrafficCounter;", "statusRunning", "Ljava/util/concurrent/atomic/AtomicBoolean;", "statusThread", "Ljava/lang/Thread;", "send", "frame", "timeoutMillis", "offset", "length", "trafficSummary", "airPlayPort", "(Ljava/lang/Integer;)Ljava/lang/String;", "connectionAttemptSince", "port", "sinceNanos", "recv", "close", "drainStatus", "endpoint", "hex", "limit", "recvBatch", "timeout", "consume", "Lkotlin/Function3;", "recvBatch$shared", "drainFrames", "batch", "resynchronize", "reason", "finishResync", "plausibleHeaderAt", "discard", "count", "appendBuffered", "enqueueFrame", "pollFrame", "readChunk", "(J)Ljava/lang/Integer;", "failSession", "Lcom/shilapi/xcertplay/transport/IphoneUsbException$DeviceUnavailable;", "message", "cause", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "checkOpen", "checkOpenLocked", "readU16", "source", "readU32", "Companion", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class NcmUsbBridge implements java.io.Closeable {
     private static final int CDC_CLASS_INTERFACE_IN = 161;
@@ -15,7 +14,6 @@ public final class NcmUsbBridge implements java.io.Closeable {
     private static final int CDC_SETUP_TIMEOUT_MILLIS = 200;
     private static final int CDC_SET_ETHERNET_PACKET_FILTER = 67;
 
-    /* JADX INFO: renamed from: Companion, reason: from kotlin metadata */
     public static final com.shilapi.xcertplay.transport.NcmUsbBridge.Companion INSTANCE = new com.shilapi.xcertplay.transport.NcmUsbBridge.Companion(null);
     public static final int INBOUND_ACTIVE_WRITE_TIMEOUT_MILLIS = 250;
     private static final int LOGGED_RESYNCS = 5;
@@ -82,7 +80,6 @@ public final class NcmUsbBridge implements java.io.Closeable {
     private final int usbPacketSize;
     private final java.lang.Object writeLock;
 
-    /* JADX WARN: Multi-variable type inference failed */
     public NcmUsbBridge(android.hardware.usb.UsbDeviceConnection usbDeviceConnection, android.hardware.usb.UsbEndpoint usbEndpoint, android.hardware.usb.UsbEndpoint usbEndpoint2, final android.hardware.usb.UsbEndpoint usbEndpoint3, java.util.List<? extends android.hardware.usb.UsbInterface> list, byte[] bArr, kotlin.jvm.functions.Function1<? super java.lang.String, kotlin.Unit> function1, android.hardware.usb.UsbInterface usbInterface, kotlin.jvm.functions.Function0<kotlin.Unit> function0) {
         byte[] bArrCopyOf;
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(usbDeviceConnection, "connection");
@@ -148,7 +145,6 @@ public final class NcmUsbBridge implements java.io.Closeable {
         } : function0);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit _init_$lambda$0(java.lang.String str) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, com.shilapi.xcertplay.AppLocale.ITALIAN);
         return kotlin.Unit.INSTANCE;
@@ -164,7 +160,6 @@ public final class NcmUsbBridge implements java.io.Closeable {
         return bArrCopyOf;
     }
 
-    /* JADX INFO: renamed from: fpFetchLinkOpenedAtNanos, reason: from getter */
     public final java.lang.Long getLinkOpenedAtNanos() {
         return this.linkOpenedAtNanos;
     }
@@ -342,7 +337,6 @@ public final class NcmUsbBridge implements java.io.Closeable {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void fpDrainState(android.hardware.usb.UsbEndpoint usbEndpoint) throws java.lang.InterruptedException {
         int iCoerceAtLeast = kotlin.ranges.RangesKt.coerceAtLeast(usbEndpoint.getMaxPacketSize(), 64);
         byte[] bArr = new byte[iCoerceAtLeast];
@@ -423,7 +417,6 @@ public final class NcmUsbBridge implements java.io.Closeable {
         }, 30, (java.lang.Object) null);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final java.lang.CharSequence hex$lambda$23(byte b) {
         java.lang.String str = java.lang.String.format("%02x", java.util.Arrays.copyOf(new java.lang.Object[]{java.lang.Integer.valueOf(b & 255)}, 1));
         kotlin.jvm.internal.Intrinsics.checkNotNullExpressionValue(str, "format(...)");
@@ -462,7 +455,6 @@ public final class NcmUsbBridge implements java.io.Closeable {
         return zBooleanValue;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit recvBatch$lambda$26$lambda$24(com.shilapi.xcertplay.transport.NcmUsbBridge ncmUsbBridge, kotlin.jvm.internal.Ref.BooleanRef booleanRef, kotlin.jvm.functions.Function3 function3, kotlin.jvm.internal.Ref.BooleanRef booleanRef2, byte[] bArr, int[] iArr, int i) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(bArr, "block");
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(iArr, "offsets");
@@ -475,7 +467,6 @@ public final class NcmUsbBridge implements java.io.Closeable {
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
     static /* synthetic */ void drainFrames$default(com.shilapi.xcertplay.transport.NcmUsbBridge ncmUsbBridge, kotlin.jvm.functions.Function3 function3, int i, java.lang.Object obj) throws com.shilapi.xcertplay.transport.IphoneUsbException.DeviceUnavailable {
         if ((i & 1) != 0) {
             function3 = null;
@@ -483,9 +474,6 @@ public final class NcmUsbBridge implements java.io.Closeable {
         ncmUsbBridge.fpOpDrainFrames(function3);
     }
 
-    /* JADX WARN: Code duplicated, block: B:41:0x00b4  */
-    /* JADX WARN: Code duplicated, block: B:54:0x00bc A[SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:56:0x0000 A[SYNTHETIC] */
     private final void fpOpDrainFrames(kotlin.jvm.functions.Function3<? super byte[], ? super int[], ? super java.lang.Integer, kotlin.Unit> function3) throws com.shilapi.xcertplay.transport.IphoneUsbException.DeviceUnavailable {
         boolean z;
         while (true) {
@@ -667,7 +655,6 @@ public final class NcmUsbBridge implements java.io.Closeable {
         return bArrRemoveFirst;
     }
 
-    /* JADX WARN: Code duplicated, block: B:24:0x00a3  */
     private final java.lang.Integer readChunk(long timeoutMillis) throws com.shilapi.xcertplay.transport.IphoneUsbException {
         final android.hardware.usb.UsbRequest usbRequest;
         com.shilapi.xcertplay.transport.UsbReadQueueResult usbReadQueueResultQueue;
@@ -755,7 +742,6 @@ public final class NcmUsbBridge implements java.io.Closeable {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean readChunk$lambda$30$lambda$29(com.shilapi.xcertplay.transport.NcmUsbBridge ncmUsbBridge, android.hardware.usb.UsbRequest usbRequest, java.nio.ByteBuffer byteBuffer) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(byteBuffer, com.shilapi.xcertplay.AppLocale.ITALIAN);
         return ncmUsbBridge.readRequests.queue(usbRequest, byteBuffer);
@@ -786,7 +772,6 @@ public final class NcmUsbBridge implements java.io.Closeable {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void checkOpenLocked() throws com.shilapi.xcertplay.transport.IphoneUsbException {
         com.shilapi.xcertplay.transport.IphoneUsbException iphoneUsbException = this.failure;
         if (iphoneUsbException != null) {
@@ -805,7 +790,6 @@ public final class NcmUsbBridge implements java.io.Closeable {
         return ((source[offset + 3] & 255) << 24) | (source[offset] & 255) | ((source[offset + 1] & 255) << 8) | ((source[offset + 2] & 255) << 16);
     }
 
-    /* JADX INFO: compiled from: NcmUsbBridge.kt */
     @kotlin.Metadata(d1 = {"\u0000T\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\b\n\u0002\b\u0004\n\u0002\u0010\t\n\u0002\b\u0018\n\u0002\u0018\u0002\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u000b\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0002\b\u0004\n\u0002\u0010\u0012\n\u0002\b\f\b\u0086\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J?\u0010 \u001a\u0004\u0018\u00010\u00052\b\b\u0002\u0010!\u001a\u00020\u00052\u0014\b\u0002\u0010\"\u001a\u000e\u0012\u0004\u0012\u00020\n\u0012\u0004\u0012\u00020$0#2\f\u0010%\u001a\b\u0012\u0004\u0012\u00020'0&H\u0000¢\u0006\u0004\b(\u0010)J<\u0010*\u001a\u00020+2\u0006\u0010,\u001a\u00020-2\u0006\u0010.\u001a\u00020/2\u0014\b\u0002\u00100\u001a\u000e\u0012\u0004\u0012\u000201\u0012\u0004\u0012\u00020$0#2\u000e\b\u0002\u00102\u001a\b\u0012\u0004\u0012\u00020$0&J,\u00103\u001a\u00020$2\u0006\u0010,\u001a\u00020-2\u0006\u00104\u001a\u00020\u00052\u0012\u00100\u001a\u000e\u0012\u0004\u0012\u000201\u0012\u0004\u0012\u00020$0#H\u0002J\u001a\u00105\u001a\u0004\u0018\u0001062\u0006\u0010,\u001a\u00020-2\u0006\u00104\u001a\u00020\u0005H\u0002J\u001f\u00107\u001a\u0004\u0018\u00010\u00052\u0006\u00108\u001a\u0002062\u0006\u00104\u001a\u00020\u0005H\u0002¢\u0006\u0002\u00109J\f\u0010:\u001a\u000201*\u000206H\u0002R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0007\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\t\u001a\u00020\nX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u000b\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\f\u001a\u00020\u0005X\u0080T¢\u0006\u0002\n\u0000R\u000e\u0010\r\u001a\u00020\nX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u000e\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u000f\u001a\u00020\nX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0010\u001a\u00020\nX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0011\u001a\u00020\u0005X\u0080T¢\u0006\u0002\n\u0000R\u000e\u0010\u0012\u001a\u00020\u0005X\u0080T¢\u0006\u0002\n\u0000R\u000e\u0010\u0013\u001a\u00020\u0005X\u0080T¢\u0006\u0002\n\u0000R\u000e\u0010\u0014\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0015\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0016\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0017\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0018\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0019\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u001a\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u001b\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u001c\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u001d\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u001e\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u001f\u001a\u00020\nX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010;\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010<\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010=\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010>\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010?\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010@\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010A\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000¨\u0006B"}, d2 = {"Lcom/shilapi/xcertplay/transport/NcmUsbBridge$Companion;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "READ_CHUNK_BYTES", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "USB_PACKET_SIZE", "NTH16_LENGTH", "MAX_RESYNCS_PER_WINDOW", "RESYNC_WINDOW_NANOS", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "LOGGED_RESYNCS", "USB_SETUP_ATTEMPTS", "USB_SETUP_RETRY_MILLIS", "STATUS_POLL_TIMEOUT_MILLIS", "STATUS_POLL_STARTUP_INTERVAL_MILLIS", "STATUS_POLL_INTERVAL_MILLIS", "NOT_READY_WRITE_TIMEOUT_MILLIS", "SESSION_STARTING_WRITE_TIMEOUT_MILLIS", "INBOUND_ACTIVE_WRITE_TIMEOUT_MILLIS", "CDC_NOTIFICATION_TYPE", "CDC_NOTIFY_NETWORK_CONNECTION", "CDC_NOTIFY_CONNECTION_SPEED_CHANGE", "CDC_CLASS_INTERFACE_IN", "CDC_CLASS_INTERFACE_OUT", "CDC_GET_NTB_PARAMETERS", "CDC_SET_ETHERNET_PACKET_FILTER", "CDC_PACKET_FILTER_DEFAULT", "CDC_SETUP_TIMEOUT_MILLIS", "MAX_QUEUED_FRAMES", "MAX_QUEUED_BYTES", "NANOS_PER_MILLISECOND", "retryUsbSetup", "attempts", com.shilapi.xcertplay.network.WifiScanPauseMain.PAUSE, "Lkotlin/Function1;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "action", "Lkotlin/Function0;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "retryUsbSetup$shared", "(ILkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function0;)Ljava/lang/Integer;", "open", "Lcom/shilapi/xcertplay/transport/NcmUsbBridge;", "connection", "Landroid/hardware/usb/UsbDeviceConnection;", "function", "Lcom/shilapi/xcertplay/transport/NcmFunctionDiscovery$NcmFunction;", "onDiagnostic", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "onLinkStatusUp", "initializeCdcNcm", "controlInterfaceId", "readNcmHostMac", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "ethernetMacStringIndex", "raw", "([BI)Ljava/lang/Integer;", "macString", "USB_INTERFACE_DESCRIPTOR_TYPE", "USB_REQUEST_GET_DESCRIPTOR", "USB_STRING_DESCRIPTOR_TYPE", "CDC_FUNCTIONAL_DESCRIPTOR_TYPE", "CDC_ETHERNET_SUBTYPE", "USB_ENGLISH_US", "USB_CONTROL_TIMEOUT_MILLIS", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final class Companion {
         public /* synthetic */ Companion(kotlin.jvm.internal.DefaultConstructorMarker defaultConstructorMarker) {
@@ -815,7 +799,6 @@ public final class NcmUsbBridge implements java.io.Closeable {
         private Companion() {
         }
 
-        /* JADX WARN: Multi-variable type inference failed */
         public static /* synthetic */ java.lang.Integer retryUsbSetup$shared$default(com.shilapi.xcertplay.transport.NcmUsbBridge.Companion companion, int i, kotlin.jvm.functions.Function1 function1, kotlin.jvm.functions.Function0 function0, int i2, java.lang.Object obj) {
             if ((i2 & 1) != 0) {
                 i = 5;
@@ -845,7 +828,6 @@ public final class NcmUsbBridge implements java.io.Closeable {
             return java.lang.Integer.valueOf(i);
         }
 
-        /* JADX WARN: Multi-variable type inference failed */
         public static /* synthetic */ com.shilapi.xcertplay.transport.NcmUsbBridge open$default(com.shilapi.xcertplay.transport.NcmUsbBridge.Companion companion, android.hardware.usb.UsbDeviceConnection usbDeviceConnection, com.shilapi.xcertplay.transport.NcmFunctionDiscovery.NcmFunction ncmFunction, kotlin.jvm.functions.Function1 function1, kotlin.jvm.functions.Function0 function0, int i, java.lang.Object obj) {
             if ((i & 4) != 0) {
                 function1 = new kotlin.jvm.functions.Function1() { // from class: com.shilapi.xcertplay.transport.NcmUsbBridge$Companion$$ExternalSyntheticLambda3
@@ -864,13 +846,11 @@ public final class NcmUsbBridge implements java.io.Closeable {
             return companion.open(usbDeviceConnection, ncmFunction, function1, function0);
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final kotlin.Unit open$lambda$0(java.lang.String str) {
             kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, com.shilapi.xcertplay.AppLocale.ITALIAN);
             return kotlin.Unit.INSTANCE;
         }
 
-        /* JADX WARN: Code duplicated, block: B:55:0x0236  */
         public final com.shilapi.xcertplay.transport.NcmUsbBridge open(android.hardware.usb.UsbDeviceConnection connection, com.shilapi.xcertplay.transport.NcmFunctionDiscovery.NcmFunction function, kotlin.jvm.functions.Function1<? super java.lang.String, kotlin.Unit> onDiagnostic, kotlin.jvm.functions.Function0<kotlin.Unit> onLinkStatusUp) throws java.lang.Throwable {
             java.util.ArrayList arrayList;
             java.lang.String strFpOpMacString;
@@ -972,17 +952,14 @@ public final class NcmUsbBridge implements java.io.Closeable {
             }
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final boolean open$lambda$2(android.hardware.usb.UsbDeviceConnection usbDeviceConnection, android.hardware.usb.UsbInterface usbInterface) {
             return usbDeviceConnection.claimInterface(usbInterface, true);
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final boolean open$lambda$3(android.hardware.usb.UsbDeviceConnection usbDeviceConnection, com.shilapi.xcertplay.transport.NcmFunctionDiscovery.NcmFunction ncmFunction) {
             return usbDeviceConnection.claimInterface(ncmFunction.getData(), true);
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final boolean open$lambda$4(android.hardware.usb.UsbDeviceConnection usbDeviceConnection, com.shilapi.xcertplay.transport.NcmFunctionDiscovery.NcmFunction ncmFunction) {
             return usbDeviceConnection.setInterface(ncmFunction.getData());
         }
@@ -1109,7 +1086,6 @@ public final class NcmUsbBridge implements java.io.Closeable {
             }, 30, (java.lang.Object) null);
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final java.lang.CharSequence macString$lambda$11(byte b) {
             java.lang.String str = java.lang.String.format("%02x", java.util.Arrays.copyOf(new java.lang.Object[]{java.lang.Integer.valueOf(b & 255)}, 1));
             kotlin.jvm.internal.Intrinsics.checkNotNullExpressionValue(str, "format(...)");

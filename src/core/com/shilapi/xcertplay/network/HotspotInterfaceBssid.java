@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.network;
 
-/* JADX INFO: compiled from: HotspotInterfaceBssid.kt */
 @kotlin.Metadata(d1 = {"\u0000 \n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0002\b\u0004\n\u0002\u0010 \n\u0002\u0010\u0012\n\u0002\b\u0005\bÀ\u0002\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0012\u0010\u0004\u001a\u0004\u0018\u00010\u00052\b\u0010\u0006\u001a\u0004\u0018\u00010\u0005J\u0010\u0010\u0007\u001a\u00020\u00052\b\u0010\u0006\u001a\u0004\u0018\u00010\u0005J\u001c\u0010\b\u001a\u00020\u00052\u0006\u0010\u0006\u001a\u00020\u00052\f\u0010\t\u001a\b\u0012\u0004\u0012\u00020\u000b0\nJ\u0016\u0010\f\u001a\u0004\u0018\u00010\u00052\f\u0010\r\u001a\b\u0012\u0004\u0012\u00020\u000b0\nJ\u0010\u0010\u000e\u001a\u0004\u0018\u00010\u00052\u0006\u0010\u000f\u001a\u00020\u000b¨\u0006\u0010"}, d2 = {"Lcom/shilapi/xcertplay/network/HotspotInterfaceBssid;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "read", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "interfaceName", "describe", "describeLinkLocal", "linkLocal", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "fromAddresses", "addresses", "decode", "address", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class HotspotInterfaceBssid {
     public static final com.shilapi.xcertplay.network.HotspotInterfaceBssid INSTANCE = new com.shilapi.xcertplay.network.HotspotInterfaceBssid();
@@ -109,14 +108,6 @@ public final class HotspotInterfaceBssid {
         return (java.lang.String) kotlin.collections.CollectionsKt.singleOrNull(kotlin.collections.CollectionsKt.distinct(arrayList));
     }
 
-    /* JADX WARN: Code duplicated, block: B:31:0x00ef  */
-    /* JADX WARN: Code duplicated, block: B:36:0x0100  */
-    /* JADX WARN: Code duplicated, block: B:39:0x010a  */
-    /* JADX WARN: Code duplicated, block: B:44:0x013d A[RETURN] */
-    /* JADX WARN: Code duplicated, block: B:45:0x013e  */
-    /* JADX WARN: Code duplicated, block: B:50:0x0117 A[SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:51:? A[LOOP:1: B:37:0x0104->B:51:?, LOOP_END, SYNTHETIC] */
-    /* JADX WARN: Multi-variable type inference failed */
     public final java.lang.String decode(byte[] address) {
         java.util.List listListOf;
         java.util.List list;
@@ -200,7 +191,6 @@ public final class HotspotInterfaceBssid {
         return null;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final java.lang.CharSequence decode$lambda$7(int i) {
         kotlin.jvm.internal.StringCompanionObject stringCompanionObject = kotlin.jvm.internal.StringCompanionObject.INSTANCE;
         java.lang.String str = java.lang.String.format(java.util.Locale.ROOT, "%02X", java.util.Arrays.copyOf(new java.lang.Object[]{java.lang.Integer.valueOf(i)}, 1));

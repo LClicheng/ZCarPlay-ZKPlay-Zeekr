@@ -1,13 +1,11 @@
 package com.shilapi.xcertplay.media;
 
-/* JADX INFO: compiled from: StreamingMirrorPluginManager.kt */
 @kotlin.Metadata(d1 = {"\u0000D\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0010\u0012\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0004\bÆ\u0002\u0018\u00002\u00020\u0001:\u0003\u001c\u001d\u001eB\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u000e\u0010\u000f\u001a\u00020\u00102\u0006\u0010\u0011\u001a\u00020\u0012J\u000e\u0010\u0013\u001a\u00020\r2\u0006\u0010\u0011\u001a\u00020\u0012J\u000e\u0010\u0014\u001a\u00020\r2\u0006\u0010\u0011\u001a\u00020\u0012J\u000e\u0010\u0015\u001a\u00020\r2\u0006\u0010\u0016\u001a\u00020\u0017J\u0010\u0010\u0018\u001a\u0004\u0018\u00010\u00192\u0006\u0010\u0011\u001a\u00020\u0012J\u000e\u0010\u001a\u001a\u00020\u001b2\u0006\u0010\u0011\u001a\u00020\u0012R\u000e\u0010\u0004\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u001c\u0010\u0006\u001a\u0004\u0018\u00010\u0007X\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b\b\u0010\t\"\u0004\b\n\u0010\u000bR\u0011\u0010\f\u001a\u00020\r8F¢\u0006\u0006\u001a\u0004\b\f\u0010\u000e¨\u0006\u001f"}, d2 = {"Lcom/shilapi/xcertplay/media/StreamingMirrorPluginManager;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "PROFILE_FORMAT", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "testModeOverride", "Lcom/shilapi/xcertplay/media/StreamingMirrorPluginManager$Mode;", "getTestModeOverride", "()Lcom/shilapi/xcertplay/media/StreamingMirrorPluginManager$Mode;", "setTestModeOverride", "(Lcom/shilapi/xcertplay/media/StreamingMirrorPluginManager$Mode;)V", "isBundled", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "()Z", "storedPayloadFile", "Ljava/io/File;", "context", "Landroid/content/Context;", "hasImportedPluginFile", "isInstalled", "validateProfile", "bytes", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "loadVerifiedProfile", "Lorg/json/JSONObject;", "loadRuntimeConfig", "Lcom/shilapi/xcertplay/media/StreamingMirrorPluginManager$MirrorRuntimeConfig;", "Mode", "HostMode", "MirrorRuntimeConfig", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class StreamingMirrorPluginManager {
     public static final com.shilapi.xcertplay.media.StreamingMirrorPluginManager INSTANCE = new com.shilapi.xcertplay.media.StreamingMirrorPluginManager();
     public static final java.lang.String PROFILE_FORMAT = "zcplay_mirror_v1";
     private static volatile com.shilapi.xcertplay.media.StreamingMirrorPluginManager.Mode testModeOverride;
 
-    /* JADX INFO: compiled from: StreamingMirrorPluginManager.kt */
     @kotlin.Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0010\u0010\n\u0002\b\u0006\b\u0086\u0081\u0002\u0018\u00002\b\u0012\u0004\u0012\u00020\u00000\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003j\u0002\b\u0004j\u0002\b\u0005j\u0002\b\u0006¨\u0006\u0007"}, d2 = {"Lcom/shilapi/xcertplay/media/StreamingMirrorPluginManager$HostMode;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Ljava/lang/String;I)V", "AUTO", "ACTIVITY", "PRESENTATION", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public enum HostMode {
         AUTO,
@@ -21,7 +19,6 @@ public final class StreamingMirrorPluginManager {
         }
     }
 
-    /* JADX INFO: compiled from: StreamingMirrorPluginManager.kt */
     @kotlin.Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0010\u0010\n\u0002\b\u0006\b\u0086\u0081\u0002\u0018\u00002\b\u0012\u0004\u0012\u00020\u00000\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003j\u0002\b\u0004j\u0002\b\u0005j\u0002\b\u0006¨\u0006\u0007"}, d2 = {"Lcom/shilapi/xcertplay/media/StreamingMirrorPluginManager$Mode;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Ljava/lang/String;I)V", "NONE", "BUNDLED", "EXTERNAL_PLUGIN", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public enum Mode {
         NONE,
@@ -38,7 +35,6 @@ public final class StreamingMirrorPluginManager {
     private StreamingMirrorPluginManager() {
     }
 
-    /* JADX INFO: compiled from: StreamingMirrorPluginManager.kt */
     @kotlin.Metadata(d1 = {"\u0000.\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\t\n\u0002\b\u0002\n\u0002\u0010\u000b\n\u0002\b\u0019\n\u0002\u0010\u000e\n\u0000\b\u0086\b\u0018\u00002\u00020\u0001BM\u0012\b\b\u0002\u0010\u0002\u001a\u00020\u0003\u0012\b\b\u0002\u0010\u0004\u001a\u00020\u0003\u0012\b\b\u0002\u0010\u0005\u001a\u00020\u0003\u0012\b\b\u0002\u0010\u0006\u001a\u00020\u0007\u0012\b\b\u0002\u0010\b\u001a\u00020\t\u0012\b\b\u0002\u0010\n\u001a\u00020\t\u0012\b\b\u0002\u0010\u000b\u001a\u00020\f¢\u0006\u0004\b\r\u0010\u000eJ\t\u0010\u001a\u001a\u00020\u0003HÆ\u0003J\t\u0010\u001b\u001a\u00020\u0003HÆ\u0003J\t\u0010\u001c\u001a\u00020\u0003HÆ\u0003J\t\u0010\u001d\u001a\u00020\u0007HÆ\u0003J\t\u0010\u001e\u001a\u00020\tHÆ\u0003J\t\u0010\u001f\u001a\u00020\tHÆ\u0003J\t\u0010 \u001a\u00020\fHÆ\u0003JO\u0010!\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u00032\b\b\u0002\u0010\u0005\u001a\u00020\u00032\b\b\u0002\u0010\u0006\u001a\u00020\u00072\b\b\u0002\u0010\b\u001a\u00020\t2\b\b\u0002\u0010\n\u001a\u00020\t2\b\b\u0002\u0010\u000b\u001a\u00020\fHÆ\u0001J\u0013\u0010\"\u001a\u00020\f2\b\u0010#\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010$\u001a\u00020\u0003HÖ\u0001J\t\u0010%\u001a\u00020&HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u000f\u0010\u0010R\u0011\u0010\u0004\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0011\u0010\u0010R\u0011\u0010\u0005\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0012\u0010\u0010R\u0011\u0010\u0006\u001a\u00020\u0007¢\u0006\b\n\u0000\u001a\u0004\b\u0013\u0010\u0014R\u0011\u0010\b\u001a\u00020\t¢\u0006\b\n\u0000\u001a\u0004\b\u0015\u0010\u0016R\u0011\u0010\n\u001a\u00020\t¢\u0006\b\n\u0000\u001a\u0004\b\u0017\u0010\u0016R\u0011\u0010\u000b\u001a\u00020\f¢\u0006\b\n\u0000\u001a\u0004\b\u0018\u0010\u0019¨\u0006'"}, d2 = {"Lcom/shilapi/xcertplay/media/StreamingMirrorPluginManager$MirrorRuntimeConfig;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "preferredWidth", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "preferredHeight", "maxFps", "hostMode", "Lcom/shilapi/xcertplay/media/StreamingMirrorPluginManager$HostMode;", "watchdogIntervalMs", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "frameStallThresholdMs", "swapFrontBackFacing", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(IIILcom/shilapi/xcertplay/media/StreamingMirrorPluginManager$HostMode;JJZ)V", "getPreferredWidth", "()I", "getPreferredHeight", "getMaxFps", "getHostMode", "()Lcom/shilapi/xcertplay/media/StreamingMirrorPluginManager$HostMode;", "getWatchdogIntervalMs", "()J", "getFrameStallThresholdMs", "getSwapFrontBackFacing", "()Z", "component1", "component2", "component3", "component4", "component5", "component6", "component7", "copy", "equals", "other", "hashCode", "toString", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final /* data */ class MirrorRuntimeConfig {
         private final long frameStallThresholdMs;
@@ -81,37 +77,30 @@ public final class StreamingMirrorPluginManager {
             return mirrorRuntimeConfig.copy(i, i2, i3, hostMode, j4, j3, z2);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final int getPreferredWidth() {
             return this.preferredWidth;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final int getPreferredHeight() {
             return this.preferredHeight;
         }
 
-        /* JADX INFO: renamed from: component3, reason: from getter */
         public final int getMaxFps() {
             return this.maxFps;
         }
 
-        /* JADX INFO: renamed from: component4, reason: from getter */
         public final com.shilapi.xcertplay.media.StreamingMirrorPluginManager.HostMode getHostMode() {
             return this.hostMode;
         }
 
-        /* JADX INFO: renamed from: component5, reason: from getter */
         public final long getWatchdogIntervalMs() {
             return this.watchdogIntervalMs;
         }
 
-        /* JADX INFO: renamed from: component6, reason: from getter */
         public final long getFrameStallThresholdMs() {
             return this.frameStallThresholdMs;
         }
 
-        /* JADX INFO: renamed from: component7, reason: from getter */
         public final boolean getSwapFrontBackFacing() {
             return this.swapFrontBackFacing;
         }
@@ -219,7 +208,6 @@ public final class StreamingMirrorPluginManager {
         return com.zcplay.plugin.sdk.PluginRegistry.INSTANCE.isExtensionLoaded(com.shilapi.xcertplay.media.HotUpdateExtensions.ID_STREAMING_MIRROR);
     }
 
-    /* JADX WARN: Code duplicated, block: B:15:0x0048  */
     public final boolean fpInspectProfile(byte[] bArr) {
         java.lang.Object obj;
         boolean z;

@@ -26,7 +26,6 @@ import kotlin.sequences.SequencesKt;
 import kotlin.text.Charsets;
 import kotlin.text.StringsKt;
 
-/* JADX INFO: compiled from: CinemaChannelHealth.kt */
 @Metadata(d1 = {"\u0000Y\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\t\n\u0000\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010$\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\b\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0004*\u0001\u0007\bÀ\u0002\u0018\u00002\u00020\u0001:\u0001\"B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0010\u0010\t\u001a\u0004\u0018\u00010\n2\u0006\u0010\u000b\u001a\u00020\fJ\u0016\u0010\r\u001a\u00020\u000e2\u0006\u0010\u000b\u001a\u00020\f2\u0006\u0010\u000f\u001a\u00020\nJ$\u0010\u0010\u001a\u00020\n2\u0006\u0010\u000b\u001a\u00020\f2\u0014\b\u0002\u0010\u0011\u001a\u000e\u0012\u0004\u0012\u00020\u0013\u0012\u0004\u0012\u00020\u000e0\u0012JP\u0010\u0014\u001a\u00020\u000e2\u0006\u0010\u0015\u001a\u00020\u00132\u0012\u0010\u0016\u001a\u000e\u0012\u0004\u0012\u00020\u0018\u0012\u0004\u0012\u00020\u00180\u00172\u0006\u0010\u0019\u001a\u00020\u001a2\u0006\u0010\u001b\u001a\u00020\u001c2\u0006\u0010\u001d\u001a\u00020\u00182\u0012\u0010\u0011\u001a\u000e\u0012\u0004\u0012\u00020\u0013\u0012\u0004\u0012\u00020\u000e0\u0012H\u0002J.\u0010\u001e\u001a\u0010\u0012\u0004\u0012\u00020\u0013\u0012\u0004\u0012\u00020\u001a\u0018\u00010\u001f2\u0006\u0010 \u001a\u00020\u00182\u0006\u0010!\u001a\u00020\u00132\u0006\u0010\u001b\u001a\u00020\u001cH\u0002R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u0010\u0010\u0006\u001a\u00020\u0007X\u0082\u0004¢\u0006\u0004\n\u0002\u0010\b¨\u0006#"}, d2 = {"Lcom/zcplay/ext/cinema/CinemaChannelHealth;", "", "<init>", "()V", "EXPIRY_MS", "", "checks", "com/zcplay/ext/cinema/CinemaChannelHealth$checks$1", "Lcom/zcplay/ext/cinema/CinemaChannelHealth$checks$1;", "get", "Lcom/zcplay/ext/cinema/CinemaChannelCheck;", "channel", "Lcom/zcplay/ext/cinema/CinemaChannel;", "put", "", "result", "check", "networkPolicy", "Lkotlin/Function1;", "Ljava/net/URL;", "probe", "url", "headers", "", "", "allowPlaylist", "", "depth", "", "stage", "nextHlsProbe", "Lkotlin/Pair;", "text", "base", "ProbeFailure", AirPlayCinemaExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class CinemaChannelHealth {
     private static final long EXPIRY_MS = 600000;
@@ -36,7 +35,6 @@ public final class CinemaChannelHealth {
     private CinemaChannelHealth() {
     }
 
-    /* JADX WARN: Code duplicated, block: B:11:0x002c  */
     public final synchronized CinemaChannelCheck get(CinemaChannel channel) {
         CinemaChannelCheck cinemaChannelCheck;
         Intrinsics.checkNotNullParameter(channel, "channel");
@@ -58,8 +56,6 @@ public final class CinemaChannelHealth {
         checks.put(channel.fpFetchBookmarkTok(), result);
     }
 
-    /* JADX INFO: renamed from: com.zcplay.ext.cinema.CinemaChannelHealth$check$1, reason: invalid class name */
-    /* JADX INFO: compiled from: CinemaChannelHealth.kt */
     @Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
     static final /* synthetic */ class AnonymousClass1 extends FunctionReferenceImpl implements Function1<URL, Unit> {
         public static final AnonymousClass1 INSTANCE = new AnonymousClass1();
@@ -79,7 +75,6 @@ public final class CinemaChannelHealth {
         }
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
     public static /* synthetic */ CinemaChannelCheck check$default(CinemaChannelHealth cinemaChannelHealth, CinemaChannel cinemaChannel, Function1 function1, int i, Object obj) {
         if ((i & 2) != 0) {
             function1 = AnonymousClass1.INSTANCE;
@@ -115,12 +110,10 @@ public final class CinemaChannelHealth {
         }
     }
 
-    /* JADX INFO: compiled from: CinemaChannelHealth.kt */
     @Metadata(d1 = {"\u0000\u0012\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0002\b\u0005\b\u0002\u0018\u00002\u00020\u0001B\u000f\u0012\u0006\u0010\u0002\u001a\u00020\u0003¢\u0006\u0004\b\u0004\u0010\u0005R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0006\u0010\u0007¨\u0006\b"}, d2 = {"Lcom/zcplay/ext/cinema/CinemaChannelHealth$ProbeFailure;", "Ljava/io/IOException;", "label", "", "<init>", "(Ljava/lang/String;)V", "getLabel", "()Ljava/lang/String;", AirPlayCinemaExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static final class ProbeFailure extends IOException {
         private final String label;
 
-        /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
         public ProbeFailure(String str) {
             super(str);
             Intrinsics.checkNotNullParameter(str, "label");

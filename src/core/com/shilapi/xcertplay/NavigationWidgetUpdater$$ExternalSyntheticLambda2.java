@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay;
 
-/* JADX INFO: compiled from: D8$$SyntheticClass */
 public final /* synthetic */ class NavigationWidgetUpdater$$ExternalSyntheticLambda2 implements java.lang.Runnable {
     public final /* synthetic */ com.shilapi.xcertplay.NavigationWidgetUpdater f$0;
 

@@ -23,11 +23,9 @@ import kotlin.jvm.functions.Function0;
 import kotlin.jvm.functions.Function1;
 import kotlin.jvm.internal.Intrinsics;
 
-/* JADX INFO: compiled from: FoundationCameraInput.kt */
 @Metadata(d1 = {"\u0000J\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0010 \n\u0002\u0010\u000e\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u0002\n\u0002\b\u0002\b\u0000\u0018\u00002\u00020\u0001:\u0001\u001bB\u000f\u0012\u0006\u0010\u0002\u001a\u00020\u0003¢\u0006\u0004\b\u0004\u0010\u0005J\u000e\u0010\u000f\u001a\b\u0012\u0004\u0012\u00020\u00110\u0010H\u0016J4\u0010\u0012\u001a\n\u0018\u00010\u0013j\u0004\u0018\u0001`\u00142\u0006\u0010\u0015\u001a\u00020\u00112\u0006\u0010\u0016\u001a\u00020\u00172\u0012\u0010\u0018\u001a\u000e\u0012\u0004\u0012\u00020\u0011\u0012\u0004\u0012\u00020\u001a0\u0019H\u0017R\u000e\u0010\u0002\u001a\u00020\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u0016\u0010\u0006\u001a\n \b*\u0004\u0018\u00010\u00070\u0007X\u0082\u0004¢\u0006\u0002\n\u0000R\u001b\u0010\t\u001a\u00020\n8BX\u0082\u0084\u0002¢\u0006\f\n\u0004\b\r\u0010\u000e\u001a\u0004\b\u000b\u0010\f¨\u0006\u001c"}, d2 = {"Lcom/shilapi/xcertplay/FoundationCameraInput;", "Lcom/zcplay/plugin/sdk/VehicleCameraInput;", "context", "Landroid/content/Context;", "<init>", "(Landroid/content/Context;)V", "manager", "Landroid/hardware/camera2/CameraManager;", "kotlin.jvm.PlatformType", "callbackHandler", "Landroid/os/Handler;", "getCallbackHandler", "()Landroid/os/Handler;", "callbackHandler$delegate", "Lkotlin/Lazy;", "cameraIds", "", "", "open", "Ljava/lang/AutoCloseable;", "Lkotlin/AutoCloseable;", "cameraId", "destination", "Landroid/view/Surface;", "onError", "Lkotlin/Function1;", "", "Capture", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class FoundationCameraInput implements VehicleCameraInput {
 
-    /* JADX INFO: renamed from: callbackHandler$delegate, reason: from kotlin metadata */
     private final Lazy callbackHandler;
     private final Context context;
     private final CameraManager manager;
@@ -47,7 +45,6 @@ public final class FoundationCameraInput implements VehicleCameraInput {
         return (Handler) this.callbackHandler.getValue();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Handler callbackHandler_delegate$lambda$1() {
         HandlerThread handlerThread = new HandlerThread("zcarplay-camera-input");
         handlerThread.start();
@@ -90,8 +87,6 @@ public final class FoundationCameraInput implements VehicleCameraInput {
         return null;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX INFO: compiled from: FoundationCameraInput.kt */
     @Metadata(d1 = {"\u0000J\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u000e\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0002\b\u0007\b\u0002\u0018\u00002\u00060\u0001j\u0002`\u0002B3\u0012\u0006\u0010\u0003\u001a\u00020\u0004\u0012\u0006\u0010\u0005\u001a\u00020\u0006\u0012\u0012\u0010\u0007\u001a\u000e\u0012\u0004\u0012\u00020\t\u0012\u0004\u0012\u00020\n0\b\u0012\u0006\u0010\u000b\u001a\u00020\f¢\u0006\u0004\b\r\u0010\u000eJ\u0010\u0010\u0015\u001a\u00020\u00162\u0006\u0010\u0017\u001a\u00020\tH\u0007J\u0010\u0010\u0018\u001a\u00020\n2\u0006\u0010\u0019\u001a\u00020\u0012H\u0002J\u0010\u0010\u001a\u001a\u00020\n2\u0006\u0010\u001b\u001a\u00020\tH\u0002J\b\u0010\u001c\u001a\u00020\nH\u0016R\u000e\u0010\u0003\u001a\u00020\u0004X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0005\u001a\u00020\u0006X\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010\u0007\u001a\u000e\u0012\u0004\u0012\u00020\t\u0012\u0004\u0012\u00020\n0\bX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u000b\u001a\u00020\fX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u000f\u001a\u00020\u0010X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\u0011\u001a\u0004\u0018\u00010\u0012X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u0013\u001a\u0004\u0018\u00010\u0014X\u0082\u000e¢\u0006\u0002\n\u0000¨\u0006\u001d"}, d2 = {"Lcom/shilapi/xcertplay/FoundationCameraInput$Capture;", "Ljava/lang/AutoCloseable;", "Lkotlin/AutoCloseable;", "manager", "Landroid/hardware/camera2/CameraManager;", "destination", "Landroid/view/Surface;", "onError", "Lkotlin/Function1;", "", "", "handler", "Landroid/os/Handler;", "<init>", "(Landroid/hardware/camera2/CameraManager;Landroid/view/Surface;Lkotlin/jvm/functions/Function1;Landroid/os/Handler;)V", "closed", "Ljava/util/concurrent/atomic/AtomicBoolean;", "device", "Landroid/hardware/camera2/CameraDevice;", "capture", "Landroid/hardware/camera2/CameraCaptureSession;", "start", "", "id", "configure", "camera", "fail", "reason", "close", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     static final class Capture implements AutoCloseable {
         private CameraCaptureSession capture;
@@ -102,7 +97,6 @@ public final class FoundationCameraInput implements VehicleCameraInput {
         private final CameraManager manager;
         private final Function1<String, Unit> onError;
 
-        /* JADX WARN: Multi-variable type inference failed */
         public Capture(CameraManager cameraManager, Surface surface, Function1<? super String, Unit> function1, Handler handler) {
             Intrinsics.checkNotNullParameter(cameraManager, "manager");
             Intrinsics.checkNotNullParameter(surface, "destination");
@@ -175,7 +169,6 @@ public final class FoundationCameraInput implements VehicleCameraInput {
             return Result.isSuccess-impl(obj);
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public final void configure(final CameraDevice camera) {
             Object obj;
             try {
@@ -239,7 +232,6 @@ public final class FoundationCameraInput implements VehicleCameraInput {
             }
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public final void fail(String reason) {
             if (!this.closed.get()) {
                 try {
@@ -267,7 +259,6 @@ public final class FoundationCameraInput implements VehicleCameraInput {
             }
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public static final void close$lambda$7(Capture capture) {
             Unit unit;
             Unit unit2;

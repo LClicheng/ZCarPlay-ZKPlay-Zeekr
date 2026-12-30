@@ -7,7 +7,6 @@ import kotlin.jvm.internal.Intrinsics;
 import kotlin.math.MathKt;
 import kotlin.ranges.RangesKt;
 
-/* JADX INFO: compiled from: PerformancePlugin.kt */
 @Metadata(d1 = {"\u0000\u001c\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\b\n\u0002\b\u0002\n\u0002\u0010 \n\u0000\n\u0002\u0010\u000e\n\u0000\u001a2\u0010\u0000\u001a\u00020\u00012\u0006\u0010\u0002\u001a\u00020\u00032\u0006\u0010\u0004\u001a\u00020\u00032\u000e\u0010\u0005\u001a\n\u0012\u0004\u0012\u00020\u0003\u0018\u00010\u00062\b\b\u0002\u0010\u0007\u001a\u00020\bH\u0000¨\u0006\t"}, d2 = {"clusterBounds", "Lcom/zcplay/ext/performance/Bounds;", "w", "", "h", "r", "", "fitMode", "", "ext-performance"}, k = SoundProfile.V8, mv = {SoundProfile.V8, SoundProfile.V8, SoundProfile.FLAT6}, xi = 48)
 public final class PerformancePluginKt {
     public static /* synthetic */ Bounds clusterBounds$default(int i, int i2, List list, String str, int i3, Object obj) {
@@ -17,7 +16,6 @@ public final class PerformancePluginKt {
         return fpDashBounds(i, i2, list, str);
     }
 
-    /* JADX WARN: Code duplicated, block: B:20:0x0067  */
     public static final Bounds fpDashBounds(int i, int i2, List<Integer> list, String str) {
         Intrinsics.checkNotNullParameter(str, "fitMode");
         if (i == 1920 && i2 == 720 && list != null && list.size() == 4) {

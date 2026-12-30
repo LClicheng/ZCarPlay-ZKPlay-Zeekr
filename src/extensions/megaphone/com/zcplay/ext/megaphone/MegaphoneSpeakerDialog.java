@@ -33,7 +33,6 @@ import kotlin.math.MathKt;
 import kotlin.ranges.RangesKt;
 import kotlin.text.StringsKt;
 
-/* JADX INFO: compiled from: MegaphoneSpeakerDialog.kt */
 @Metadata(d1 = {"\u0000B\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010 \n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0004\bÀ\u0002\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0016\u0010\u0004\u001a\u00020\u00052\u0006\u0010\u0006\u001a\u00020\u00072\u0006\u0010\b\u001a\u00020\tJ.\u0010\n\u001a\u00020\u000b2\u0006\u0010\f\u001a\u00020\r2\u001e\u0010\u000e\u001a\u001a\u0012\n\u0012\b\u0012\u0004\u0012\u00020\u00050\u0010\u0012\u0004\u0012\u00020\t\u0012\u0004\u0012\u00020\u000b0\u000fJ0\u0010\u0011\u001a\u00020\u00122\u0006\u0010\u0006\u001a\u00020\u00072\u0006\u0010\u0013\u001a\u00020\u00142\u0006\u0010\u0015\u001a\u00020\t2\u0006\u0010\u0016\u001a\u00020\u00052\u0006\u0010\u0017\u001a\u00020\tH\u0002¨\u0006\u0018"}, d2 = {"Lcom/zcplay/ext/megaphone/MegaphoneSpeakerDialog;", "", "<init>", "()V", "formatBadge", "", "context", "Landroid/content/Context;", "zh", "", "show", "", "activity", "Landroid/app/Activity;", "onSaved", "Lkotlin/Function2;", "", "makePillButton", "Landroid/widget/TextView;", "ui", "Lcom/zcplay/ext/megaphone/MegaphoneUiScaler;", "night", "label", "primary", "ext-megaphone"}, k = MegaphonePrefs.BOOST_NORMAL, mv = {MegaphonePrefs.BOOST_HIGH, MegaphonePrefs.BOOST_HIGH, 0}, xi = 48)
 public final class MegaphoneSpeakerDialog {
     public static final MegaphoneSpeakerDialog INSTANCE = new MegaphoneSpeakerDialog();
@@ -295,27 +294,6 @@ public final class MegaphoneSpeakerDialog {
         }
     }
 
-    /* JADX WARN: Code duplicated, block: B:21:0x0063  */
-    /* JADX WARN: Code duplicated, block: B:24:0x008d A[DONT_INVERT] */
-    /* JADX WARN: Code duplicated, block: B:25:0x008f  */
-    /* JADX WARN: Code duplicated, block: B:26:0x0092  */
-    /* JADX WARN: Code duplicated, block: B:30:0x00c1  */
-    /* JADX WARN: Code duplicated, block: B:32:0x00c8  */
-    /* JADX WARN: Code duplicated, block: B:33:0x00cc  */
-    /* JADX WARN: Code duplicated, block: B:37:0x011e  */
-    /* JADX WARN: Code duplicated, block: B:38:0x0121  */
-    /* JADX WARN: Code duplicated, block: B:41:0x0146  */
-    /* JADX WARN: Code duplicated, block: B:42:0x0150  */
-    /* JADX WARN: Code duplicated, block: B:44:0x016a  */
-    /* JADX WARN: Code duplicated, block: B:45:0x016e  */
-    /* JADX WARN: Code duplicated, block: B:54:0x0215  */
-    /* JADX WARN: Code duplicated, block: B:55:0x021c  */
-    /* JADX WARN: Code duplicated, block: B:58:0x024c A[DONT_INVERT] */
-    /* JADX WARN: Code duplicated, block: B:59:0x024e  */
-    /* JADX WARN: Code duplicated, block: B:60:0x0252  */
-    /* JADX WARN: Code duplicated, block: B:61:0x0256 A[DONT_INVERT] */
-    /* JADX WARN: Code duplicated, block: B:62:0x0258  */
-    /* JADX WARN: Code duplicated, block: B:63:0x025c  */
     private static final void show$rebuildRows$addOptionRow(Ref.IntRef intRef, final LinkedHashSet<String> linkedHashSet, final boolean z, final Activity activity, final LinearLayout linearLayout, final boolean z2, final MegaphoneUiScaler megaphoneUiScaler, final Ref.BooleanRef booleanRef, final Ref.ObjectRef<List<MegaphoneSpeakerOption>> objectRef, final Dialog dialog, final int i, final int i2, final Ref.BooleanRef booleanRef2, final int i3, final MegaphoneSpeakerOption megaphoneSpeakerOption) {
         String str;
         String str2;
@@ -610,7 +588,6 @@ public final class MegaphoneSpeakerDialog {
         linearLayout.addView(linearLayout5, new LinearLayout.LayoutParams(-1, -2));
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void show$rebuildRows$addOptionRow$lambda$20$lambda$19(Ref.BooleanRef booleanRef, LinkedHashSet linkedHashSet, MegaphoneSpeakerOption megaphoneSpeakerOption, Activity activity, boolean z, LinearLayout linearLayout, Ref.ObjectRef objectRef, Dialog dialog, int i, int i2, Ref.BooleanRef booleanRef2, int i3, MegaphoneUiScaler megaphoneUiScaler, boolean z2, View view) {
         booleanRef.element = false;
         if (linkedHashSet.contains(megaphoneSpeakerOption.getAddress())) {
@@ -625,19 +602,16 @@ public final class MegaphoneSpeakerDialog {
         show$rebuildRows(linearLayout, objectRef, dialog, i, i2, activity, linkedHashSet, booleanRef2, i3, z, megaphoneUiScaler, z2, booleanRef);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void show$rebuildRows$lambda$33$lambda$32(Ref.BooleanRef booleanRef, boolean z, LinearLayout linearLayout, Ref.ObjectRef objectRef, Dialog dialog, int i, int i2, Activity activity, LinkedHashSet linkedHashSet, int i3, boolean z2, MegaphoneUiScaler megaphoneUiScaler, boolean z3, Ref.BooleanRef booleanRef2, View view) {
         booleanRef.element = !z;
         show$rebuildRows(linearLayout, objectRef, dialog, i, i2, activity, linkedHashSet, booleanRef, i3, z2, megaphoneUiScaler, z3, booleanRef2);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void show$lambda$34(Ref.ObjectRef objectRef, AudioManager audioManager, LinearLayout linearLayout, Dialog dialog, int i, int i2, Activity activity, LinkedHashSet linkedHashSet, Ref.BooleanRef booleanRef, int i3, boolean z, MegaphoneUiScaler megaphoneUiScaler, boolean z2, Ref.BooleanRef booleanRef2, View view) {
         objectRef.element = MegaphoneSpeakerSet.INSTANCE.fpCatalogOutOptions(audioManager);
         show$rebuildRows(linearLayout, objectRef, dialog, i, i2, activity, linkedHashSet, booleanRef, i3, z, megaphoneUiScaler, z2, booleanRef2);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void show$lambda$35(LinkedHashSet linkedHashSet, Ref.BooleanRef booleanRef, Ref.BooleanRef booleanRef2, LinearLayout linearLayout, Ref.ObjectRef objectRef, Dialog dialog, int i, int i2, Activity activity, int i3, boolean z, MegaphoneUiScaler megaphoneUiScaler, boolean z2, View view) {
         linkedHashSet.clear();
         linkedHashSet.add(MegaphonePrefsKt.DEFAULT_OUTER_BUS_ADDRESS);
@@ -646,7 +620,6 @@ public final class MegaphoneSpeakerDialog {
         show$rebuildRows(linearLayout, objectRef, dialog, i, i2, activity, linkedHashSet, booleanRef2, i3, z, megaphoneUiScaler, z2, booleanRef);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void show$lambda$37(LinkedHashSet linkedHashSet, Ref.BooleanRef booleanRef, Function2 function2, Dialog dialog, View view) {
         List listListOf = linkedHashSet.isEmpty() ? CollectionsKt.listOf(MegaphonePrefsKt.DEFAULT_OUTER_BUS_ADDRESS) : CollectionsKt.toList(linkedHashSet);
         function2.invoke(listListOf, Boolean.valueOf((booleanRef.element || Intrinsics.areEqual(listListOf, CollectionsKt.listOf(MegaphonePrefsKt.DEFAULT_OUTER_BUS_ADDRESS))) ? false : true));

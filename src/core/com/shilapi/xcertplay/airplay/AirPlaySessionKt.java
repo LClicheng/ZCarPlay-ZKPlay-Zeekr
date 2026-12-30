@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.airplay;
 
-/* JADX INFO: compiled from: AirPlaySession.kt */
 @kotlin.Metadata(d1 = {"\u0000F\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\u0012\n\u0000\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010 \n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010$\n\u0002\b\u0002\n\u0002\u0010\t\n\u0002\b\u0002\u001a\u001e\u0010\u0002\u001a\u0004\u0018\u00010\u00032\b\u0010\u0004\u001a\u0004\u0018\u00010\u00052\b\b\u0002\u0010\u0006\u001a\u00020\u0007H\u0000\u001a$\u0010\b\u001a\b\u0012\u0004\u0012\u00020\u00010\t2\u0006\u0010\n\u001a\u00020\u000b2\f\u0010\f\u001a\b\u0012\u0002\b\u0003\u0018\u00010\tH\u0000\u001a\u001a\u0010\r\u001a\n\u0012\u0004\u0012\u00020\u0007\u0018\u00010\t2\b\u0010\u000e\u001a\u0004\u0018\u00010\u0005H\u0000\u001a\u0012\u0010\u000f\u001a\u00020\u00102\b\u0010\u0011\u001a\u0004\u0018\u00010\u0012H\u0000\u001a\f\u0010\u0013\u001a\u00020\u0001*\u00020\u0003H\u0002\u001a\"\u0010\u0014\u001a\u0012\u0012\u0004\u0012\u00020\u0001\u0012\u0006\u0012\u0004\u0018\u00010\u0005\u0018\u00010\u00152\b\u0010\u0004\u001a\u0004\u0018\u00010\u0005H\u0002\u001a\u0012\u0010\u0016\u001a\u00020\u00012\b\u0010\u0004\u001a\u0004\u0018\u00010\u0005H\u0002\u001a\u0019\u0010\u0017\u001a\u0004\u0018\u00010\u00182\b\u0010\u0004\u001a\u0004\u0018\u00010\u0005H\u0002¢\u0006\u0002\u0010\u0019\"\u000e\u0010\u0000\u001a\u00020\u0001X\u0080T¢\u0006\u0002\n\u0000¨\u0006\u001a"}, d2 = {"MAIN_BUFFERED_FEATURE", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "findIphoneCornerMask", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "value", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "depth", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "setupEnabledFeatures", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "config", "Lcom/shilapi/xcertplay/airplay/AirPlayConfig;", "proposed", "teardownStreamTypes", "body", "safeClose", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "closeable", "Ljava/io/Closeable;", "toHex", "asMap", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "string", "long", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "(Ljava/lang/Object;)Ljava/lang/Long;", "shared"}, k = 2, mv = {2, 2, 0}, xi = 48)
 public final class AirPlaySessionKt {
     public static final java.lang.String MAIN_BUFFERED_FEATURE = "mainBuffered";
@@ -76,7 +75,6 @@ public final class AirPlaySessionKt {
         return arrayList;
     }
 
-    /* JADX WARN: Code duplicated, block: B:23:0x0042  */
     public static final java.util.List<java.lang.Integer> fpOpTeardownStreamTypes(java.lang.Object obj) {
         kotlin.Pair pair;
         java.util.Map map = obj instanceof java.util.Map ? (java.util.Map) obj : null;
@@ -137,7 +135,6 @@ public final class AirPlaySessionKt {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final java.lang.String fpOpToHex(byte[] bArr) {
         return kotlin.collections.ArraysKt.joinToString$default(bArr, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, (java.lang.CharSequence) null, (java.lang.CharSequence) null, 0, (java.lang.CharSequence) null, new kotlin.jvm.functions.Function1() { // from class: com.shilapi.xcertplay.airplay.AirPlaySessionKt$$ExternalSyntheticLambda0
             public final java.lang.Object invoke(java.lang.Object obj) {
@@ -146,14 +143,12 @@ public final class AirPlaySessionKt {
         }, 30, (java.lang.Object) null);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final java.lang.CharSequence toHex$lambda$5(byte b) {
         java.lang.String str = java.lang.String.format("%02x", java.util.Arrays.copyOf(new java.lang.Object[]{java.lang.Integer.valueOf(b & 255)}, 1));
         kotlin.jvm.internal.Intrinsics.checkNotNullExpressionValue(str, "format(...)");
         return str;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final java.util.Map<java.lang.String, java.lang.Object> asMap(java.lang.Object obj) {
         java.util.Map map = obj instanceof java.util.Map ? (java.util.Map) obj : null;
         if (map == null) {
@@ -166,14 +161,11 @@ public final class AirPlaySessionKt {
         return linkedHashMap;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final java.lang.String string(java.lang.Object obj) {
         java.lang.String str = obj instanceof java.lang.String ? (java.lang.String) obj : null;
         return str == null ? com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO : str;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX INFO: renamed from: long, reason: not valid java name */
     public static final java.lang.Long m473long(java.lang.Object obj) {
         java.lang.Number number = obj instanceof java.lang.Number ? (java.lang.Number) obj : null;
         if (number != null) {

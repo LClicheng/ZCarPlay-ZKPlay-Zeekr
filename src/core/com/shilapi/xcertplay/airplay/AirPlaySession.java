@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.airplay;
 
-/* JADX INFO: compiled from: AirPlaySession.kt */
 @kotlin.Metadata(d1 = {"\u0000Â\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0010\b\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0010\u0002\n\u0000\n\u0002\u0010 \n\u0002\b\t\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0010\u0012\n\u0002\b\u0005\n\u0002\u0010\u000e\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\f\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\b\b\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\f\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0010\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0011\n\u0002\u0010$\n\u0002\b\u0002\n\u0002\u0010\t\n\u0000\n\u0002\u0018\u0002\n\u0002\b\n\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\b\u0011\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\b\u0015\u0018\u0000 ò\u00012\u00020\u0001:\u0004ñ\u0001ò\u0001BK\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\u0006\u0010\u0006\u001a\u00020\u0007\u0012\u0006\u0010\b\u001a\u00020\t\u0012\b\u0010\n\u001a\u0004\u0018\u00010\u000b\u0012\u0006\u0010\f\u001a\u00020\r\u0012\u0006\u0010\u000e\u001a\u00020\u000f\u0012\b\b\u0002\u0010\u0010\u001a\u00020\u0011¢\u0006\u0004\b\u0012\u0010\u0013J\b\u0010*\u001a\u00020+H\u0002J\b\u0010\u0088\u0001\u001a\u00030\u0089\u0001J\u0018\u0010\u008a\u0001\u001a\u00020+2\u0007\u0010\u008b\u0001\u001a\u00020KH\u0000¢\u0006\u0003\b\u008c\u0001J\u000f\u0010\u008d\u0001\u001a\u00020+H\u0000¢\u0006\u0003\b\u008e\u0001J\u0018\u0010\u008f\u0001\u001a\u00020+2\u0007\u0010\u008b\u0001\u001a\u00020KH\u0000¢\u0006\u0003\b\u0090\u0001J\u0007\u0010\u0091\u0001\u001a\u00020+J\t\u0010\u0092\u0001\u001a\u00020+H\u0016J\u0011\u0010\u0093\u0001\u001a\u0004\u0018\u00010\"H\u0000¢\u0006\u0003\b\u0094\u0001J\u0010\u0010\u0095\u0001\u001a\u00020\u00192\u0007\u0010\u0096\u0001\u001a\u00020\u0019J\t\u0010\u009c\u0001\u001a\u0004\u0018\u00010KJ&\u0010\u009d\u0001\u001a\u0019\u0012\u0004\u0012\u00020\u001c\u0012\u0006\u0012\u0004\u0018\u00010K\u0012\u0004\u0012\u00020\"\u0018\u00010\u009e\u0001H\u0000¢\u0006\u0003\b\u009f\u0001J\u0019\u0010 \u0001\u001a\u00020\u00192\u0007\u0010¡\u0001\u001a\u00020K2\u0007\u0010¢\u0001\u001a\u00020\u0019J!\u0010£\u0001\u001a\u00020\u00192\u0007\u0010¡\u0001\u001a\u00020K2\u0007\u0010¢\u0001\u001a\u00020\u0019H\u0000¢\u0006\u0003\b¤\u0001J\u001c\u0010¥\u0001\u001a\u00020\u00192\b\u0010¦\u0001\u001a\u00030\u009a\u00012\u0007\u0010¡\u0001\u001a\u00020KH\u0002J\t\u0010§\u0001\u001a\u00020+H\u0002J\t\u0010¨\u0001\u001a\u00020+H\u0002J\t\u0010©\u0001\u001a\u00020+H\u0002J\u0010\u0010ª\u0001\u001a\u00020\u00192\u0007\u0010«\u0001\u001a\u00020\u0019J\u0010\u0010¬\u0001\u001a\u00020\u00192\u0007\u0010\u00ad\u0001\u001a\u00020\u001cJ\u001f\u0010®\u0001\u001a\u00020\u00192\u0016\u0010¯\u0001\u001a\u0011\u0012\u0004\u0012\u00020K\u0012\u0006\u0012\u0004\u0018\u00010\"0°\u0001J)\u0010±\u0001\u001a\u00020\u00192\b\u0010²\u0001\u001a\u00030³\u00012\u0016\u0010\u008b\u0001\u001a\u0011\u0012\u0004\u0012\u00020K\u0012\u0006\u0012\u0004\u0018\u00010\"0°\u0001J\u0019\u0010´\u0001\u001a\u00030µ\u00012\u0007\u0010¶\u0001\u001a\u00020\u0019H\u0000¢\u0006\u0003\b·\u0001J,\u0010¹\u0001\u001a\u00020\u00192\u0016\u0010¯\u0001\u001a\u0011\u0012\u0004\u0012\u00020K\u0012\u0006\u0012\u0004\u0018\u00010\"0°\u00012\t\b\u0002\u0010º\u0001\u001a\u00020KH\u0002J&\u0010»\u0001\u001a\u00020\u00192\u0007\u0010¼\u0001\u001a\u00020E2\u0007\u0010½\u0001\u001a\u00020K2\t\b\u0002\u0010º\u0001\u001a\u00020KH\u0002J\u0017\u0010¾\u0001\u001a\u00020\u00192\u000e\u0010¿\u0001\u001a\t\u0012\u0005\u0012\u00030À\u00010-J\u0012\u0010Á\u0001\u001a\u00020\u00192\u0007\u0010Â\u0001\u001a\u00020EH\u0002J\u001c\u0010Ã\u0001\u001a\u00020+2\b\u0010Ä\u0001\u001a\u00030Å\u00012\t\b\u0002\u0010Æ\u0001\u001a\u00020\u0019J\u0010\u0010Ç\u0001\u001a\u00020\u00192\u0007\u0010È\u0001\u001a\u00020\u0019J\u0010\u0010É\u0001\u001a\u00020+2\u0007\u0010\u00ad\u0001\u001a\u00020\u001cJ\u0010\u0010Ê\u0001\u001a\u00020\u00192\u0007\u0010\u00ad\u0001\u001a\u00020\u001cJ\u0010\u0010Ë\u0001\u001a\u00020+2\u0007\u0010\u00ad\u0001\u001a\u00020\u001cJ\u0007\u0010Ì\u0001\u001a\u00020+J\u001c\u0010Í\u0001\u001a\u00020\u00192\u0007\u0010Î\u0001\u001a\u00020E2\n\b\u0002\u0010Ï\u0001\u001a\u00030³\u0001J\u0010\u0010Ð\u0001\u001a\u00020\u00192\u0007\u0010Ñ\u0001\u001a\u00020\u0019J\t\u0010Ò\u0001\u001a\u00020\u0019H\u0002J\u001b\u0010Ó\u0001\u001a\u00020\u00192\u0007\u0010Ô\u0001\u001a\u00020\u001c2\u0007\u0010Â\u0001\u001a\u00020EH\u0002J\t\u0010Õ\u0001\u001a\u00020+H\u0002J\u0014\u0010Ö\u0001\u001a\u00030×\u00012\b\u0010Ø\u0001\u001a\u00030Ù\u0001H\u0002J\t\u0010Ú\u0001\u001a\u00020+H\u0002J\u001d\u0010Û\u0001\u001a\u00020+2\u0007\u0010\u008b\u0001\u001a\u00020K2\t\b\u0002\u0010Ü\u0001\u001a\u00020\u0019H\u0002J\u001a\u0010Ý\u0001\u001a\u00020+2\u000e\u0010\u008b\u0001\u001a\t\u0012\u0004\u0012\u00020K0Þ\u0001H\u0082\bJ\u0014\u0010ß\u0001\u001a\u00030×\u00012\b\u0010Ø\u0001\u001a\u00030Ù\u0001H\u0002J\u001e\u0010à\u0001\u001a\n\u0012\u0006\u0012\u0004\u0018\u00010\"0-2\u000b\u0010á\u0001\u001a\u0006\u0012\u0002\b\u00030-H\u0002J\u0014\u0010â\u0001\u001a\u00030×\u00012\b\u0010Ø\u0001\u001a\u00030Ù\u0001H\u0002J\u0014\u0010ã\u0001\u001a\u00030×\u00012\b\u0010Ø\u0001\u001a\u00030Ù\u0001H\u0002J\u0012\u0010ä\u0001\u001a\u00020+2\u0007\u0010å\u0001\u001a\u00020EH\u0002J\u0012\u0010æ\u0001\u001a\u00020\u001c2\u0007\u0010ç\u0001\u001a\u00020\u001cH\u0002J\t\u0010è\u0001\u001a\u00020\u001cH\u0002J\u0011\u0010é\u0001\u001a\u00020+2\u0006\u0010\u0002\u001a\u00020qH\u0002J\t\u0010ê\u0001\u001a\u00020\u001cH\u0002J\t\u0010ë\u0001\u001a\u00020+H\u0002J\u0012\u0010ì\u0001\u001a\u00020+2\u0007\u0010í\u0001\u001a\u00020dH\u0002J\u0011\u0010î\u0001\u001a\u00020+2\u0006\u0010\u0002\u001a\u00020\u0003H\u0002J\"\u0010ï\u0001\u001a\u00020+2\u0007\u0010ð\u0001\u001a\u00020K2\u000e\u0010¼\u0001\u001a\t\u0012\u0004\u0012\u00020+0Þ\u0001H\u0002R\u000e\u0010\u0002\u001a\u00020\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0007X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\tX\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\n\u001a\u0004\u0018\u00010\u000bX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\f\u001a\u00020\rX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u000e\u001a\u00020\u000fX\u0082\u0004¢\u0006\u0002\n\u0000R\u0011\u0010\u0010\u001a\u00020\u0011¢\u0006\b\n\u0000\u001a\u0004\b\u0014\u0010\u0015R\u0010\u0010\u0016\u001a\u0004\u0018\u00010\u0017X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0018\u001a\u00020\u0019X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u001a\u001a\u00020\u0019X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u001b\u001a\u00020\u001cX\u0082\u000e¢\u0006\u0002\n\u0000R\u0014\u0010\u001d\u001a\u00020\u001eX\u0080\u0004¢\u0006\b\n\u0000\u001a\u0004\b\u001f\u0010 R\u000e\u0010!\u001a\u00020\"X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010#\u001a\u0004\u0018\u00010$X\u0082\u000e¢\u0006\u0002\n\u0000R\"\u0010'\u001a\u0004\u0018\u00010&2\b\u0010%\u001a\u0004\u0018\u00010&@BX\u0080\u000e¢\u0006\b\n\u0000\u001a\u0004\b(\u0010)R\u001a\u0010,\u001a\b\u0012\u0004\u0012\u00020\u001c0-8@X\u0080\u0004¢\u0006\u0006\u001a\u0004\b.\u0010/R\u001a\u00100\u001a\b\u0012\u0004\u0012\u00020\u001c0-8@X\u0080\u0004¢\u0006\u0006\u001a\u0004\b1\u0010/R\u001a\u00102\u001a\b\u0012\u0004\u0012\u00020\u001c0-8@X\u0080\u0004¢\u0006\u0006\u001a\u0004\b3\u0010/R\u001a\u00104\u001a\b\u0012\u0004\u0012\u00020\u001c0-8@X\u0080\u0004¢\u0006\u0006\u001a\u0004\b5\u0010/R\u0014\u00106\u001a\u000207X\u0080\u0004¢\u0006\b\n\u0000\u001a\u0004\b8\u00109R\u0014\u0010:\u001a\u00020;X\u0080\u0004¢\u0006\b\n\u0000\u001a\u0004\b<\u0010=R\u001c\u0010>\u001a\u0004\u0018\u00010?X\u0080\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b@\u0010A\"\u0004\bB\u0010CR\u001a\u0010D\u001a\u00020EX\u0080\u000e¢\u0006\u000e\n\u0000\u001a\u0004\bF\u0010G\"\u0004\bH\u0010IR\u001a\u0010J\u001a\u00020KX\u0080\u000e¢\u0006\u000e\n\u0000\u001a\u0004\bL\u0010M\"\u0004\bN\u0010OR$\u0010P\u001a\u0012\u0012\u0004\u0012\u00020\u001c0Qj\b\u0012\u0004\u0012\u00020\u001c`RX\u0080\u0004¢\u0006\b\n\u0000\u001a\u0004\bS\u0010TR\u001e\u0010U\u001a\u00020\u001c2\u0006\u0010%\u001a\u00020\u001c@BX\u0086\u000e¢\u0006\b\n\u0000\u001a\u0004\bV\u0010WR\u000e\u0010X\u001a\u00020\u001cX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010Y\u001a\u0004\u0018\u00010\"X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010Z\u001a\u00020\u0019X\u0082\u000e¢\u0006\u0002\n\u0000R\u0011\u0010[\u001a\u00020\u00198F¢\u0006\u0006\u001a\u0004\b\\\u0010]R\u000e\u0010^\u001a\u00020_X\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010`\u001a\u00020\u00198@X\u0080\u0004¢\u0006\u0006\u001a\u0004\ba\u0010]R\u000e\u0010b\u001a\u00020_X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010c\u001a\u0004\u0018\u00010dX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010e\u001a\u0004\u0018\u00010\u0003X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010f\u001a\u0004\u0018\u00010?X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010g\u001a\u00020\u001cX\u0082\u000e¢\u0006\u0002\n\u0000R\u0012\u0010h\u001a\u0004\u0018\u00010\u0019X\u0082\u000e¢\u0006\u0004\n\u0002\u0010iR\u000e\u0010j\u001a\u00020_X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010k\u001a\u00020_X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010l\u001a\u00020mX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010n\u001a\u00020oX\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010p\u001a\u0004\u0018\u00010qX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010r\u001a\u0004\u0018\u00010sX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010t\u001a\u00020\"X\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010u\u001a\b\u0012\u0004\u0012\u00020s0vX\u0082\u0004¢\u0006\u0002\n\u0000R\u0011\u0010w\u001a\u00020K¢\u0006\b\n\u0000\u001a\u0004\bx\u0010MR\u0013\u0010y\u001a\u0004\u0018\u00010z¢\u0006\b\n\u0000\u001a\u0004\b{\u0010|R\u0010\u0010}\u001a\u0004\u0018\u00010zX\u0082\u0004¢\u0006\u0002\n\u0000R\u0016\u0010~\u001a\u0004\u0018\u00010z8@X\u0080\u0004¢\u0006\u0006\u001a\u0004\b\u007f\u0010|R\u0015\u0010\u0080\u0001\u001a\u0004\u0018\u00010K8F¢\u0006\u0007\u001a\u0005\b\u0081\u0001\u0010MR\u0015\u0010\u0082\u0001\u001a\u0004\u0018\u00010E8F¢\u0006\u0007\u001a\u0005\b\u0083\u0001\u0010GR\u0013\u0010\u0084\u0001\u001a\u00020\u00198F¢\u0006\u0007\u001a\u0005\b\u0085\u0001\u0010]R\u0010\u0010\u0086\u0001\u001a\u00030\u0087\u0001X\u0082\u0004¢\u0006\u0002\n\u0000R\u000f\u0010\u0097\u0001\u001a\u00020\"X\u0082\u0004¢\u0006\u0002\n\u0000R\u000f\u0010\u0098\u0001\u001a\u00020\"X\u0082\u0004¢\u0006\u0002\n\u0000R\u0012\u0010\u0099\u0001\u001a\u0005\u0018\u00010\u009a\u0001X\u0082\u000e¢\u0006\u0002\n\u0000R\u0011\u0010\u009b\u0001\u001a\u0004\u0018\u00010KX\u0082\u000e¢\u0006\u0002\n\u0000R\u0011\u0010¸\u0001\u001a\u0004\u0018\u00010EX\u0082\u0004¢\u0006\u0002\n\u0000¨\u0006ó\u0001"}, d2 = {"Lcom/shilapi/xcertplay/airplay/AirPlaySession;", "Ljava/io/Closeable;", "socket", "Ljava/net/Socket;", "config", "Lcom/shilapi/xcertplay/airplay/AirPlayConfig;", "identity", "Lcom/shilapi/xcertplay/airplay/AirPlayIdentity;", "pairings", "Lcom/shilapi/xcertplay/airplay/PairingStore;", "mfi", "Lcom/shilapi/xcertplay/mfi/MfiAuthenticator;", "listener", "Lcom/shilapi/xcertplay/airplay/AirPlaySessionListener;", "media", "Lcom/shilapi/xcertplay/airplay/AirPlayMediaHandler;", "networkStack", "Lcom/shilapi/xcertplay/airplay/AirPlayNetworkStack;", "<init>", "(Ljava/net/Socket;Lcom/shilapi/xcertplay/airplay/AirPlayConfig;Lcom/shilapi/xcertplay/airplay/AirPlayIdentity;Lcom/shilapi/xcertplay/airplay/PairingStore;Lcom/shilapi/xcertplay/mfi/MfiAuthenticator;Lcom/shilapi/xcertplay/airplay/AirPlaySessionListener;Lcom/shilapi/xcertplay/airplay/AirPlayMediaHandler;Lcom/shilapi/xcertplay/airplay/AirPlayNetworkStack;)V", "getNetworkStack", "()Lcom/shilapi/xcertplay/airplay/AirPlayNetworkStack;", "configuredProbe", "Lcom/shilapi/xcertplay/airplay/MediaFormatProbe;", "probeChecked", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "mainBufferedNegotiated", "getAnchorLogs", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "speechState", "Lcom/shilapi/xcertplay/airplay/CarPlaySpeechState;", "getSpeechState$shared", "()Lcom/shilapi/xcertplay/airplay/CarPlaySpeechState;", "probeLock", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "probeTimer", "Ljava/util/Timer;", "value", "Lcom/shilapi/xcertplay/airplay/MediaFormatProbeReport;", "mediaFormatProbeReport", "getMediaFormatProbeReport$shared", "()Lcom/shilapi/xcertplay/airplay/MediaFormatProbeReport;", "activateMediaProbe", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "bufferedAudioFormats", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "getBufferedAudioFormats$shared", "()Ljava/util/List;", "multichannelAacFormats", "getMultichannelAacFormats$shared", "dolbyAudioFormats", "getDolbyAudioFormats$shared", "apacAudioFormats", "getApacAudioFormats$shared", "pairSetup", "Lcom/shilapi/xcertplay/airplay/PairSetup;", "getPairSetup$shared", "()Lcom/shilapi/xcertplay/airplay/PairSetup;", "pairVerify", "Lcom/shilapi/xcertplay/airplay/PairVerify;", "getPairVerify$shared", "()Lcom/shilapi/xcertplay/airplay/PairVerify;", "cipher", "Lcom/shilapi/xcertplay/airplay/ControlCipher;", "getCipher$shared", "()Lcom/shilapi/xcertplay/airplay/ControlCipher;", "setCipher$shared", "(Lcom/shilapi/xcertplay/airplay/ControlCipher;)V", "encBuf", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "getEncBuf$shared", "()[B", "setEncBuf$shared", "([B)V", "deviceBtMac", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "getDeviceBtMac$shared", "()Ljava/lang/String;", "setDeviceBtMac$shared", "(Ljava/lang/String;)V", "activeStreams", "Ljava/util/LinkedHashSet;", "Lkotlin/collections/LinkedHashSet;", "getActiveStreams$shared", "()Ljava/util/LinkedHashSet;", "clusterStream", "getClusterStream", "()I", "clusterStreamSetups", "mainScreenToken", "mainFrameRendered", "hasRenderedMainFrame", "getHasRenderedMainFrame", "()Z", "closed", "Ljava/util/concurrent/atomic/AtomicBoolean;", "isClosed", "isClosed$shared", "notified", "eventServer", "Ljava/net/ServerSocket;", "eventSocket", "eventCipher", "eventCseq", "pendingNightMode", "Ljava/lang/Boolean;", "firstTouchSendLogged", "touchSendFailureLogged", "touchSlots", "Lcom/shilapi/xcertplay/airplay/AirPlayTouchSlots;", "ntp", "Lcom/shilapi/xcertplay/airplay/NtpClock;", "keepAliveSocket", "Ljava/net/DatagramSocket;", "keepAliveThread", "Ljava/lang/Thread;", "eventWriteLock", "eventThreads", "Ljava/util/concurrent/CopyOnWriteArrayList;", "host", "getHost", "localAddress", "Ljava/net/InetAddress;", "getLocalAddress", "()Ljava/net/InetAddress;", "peerAddress", "remoteAddress", "getRemoteAddress$shared", "controllerId", "getControllerId", "sharedSecret", "getSharedSecret", "videoInCar", "getVideoInCar", "videoPlaybackAvailability", "Lcom/shilapi/xcertplay/airplay/VideoPlaybackAvailability;", "syncedNtp", "Ljava/math/BigInteger;", "logDebug", "message", "logDebug$shared", "videoFrameRendered", "videoFrameRendered$shared", "logTrace", "logTrace$shared", "start", "close", "mainScreenSessionToken", "mainScreenSessionToken$shared", "setClusterUiShown", "shown", "clusterContentLock", "clusterCommandLock", "clusterContent", "Lcom/shilapi/xcertplay/airplay/AirPlaySession$ClusterContent;", "requestedClusterUrl", "clusterUrl", "clusterContentRoute", "Lkotlin/Triple;", "clusterContentRoute$shared", "setClusterUrl", "url", "send", "restoreClusterUrl", "restoreClusterUrl$shared", "showClusterUrl", "content", "beginClusterContent", "clearClusterContent", "reapplyClusterContent", "changeMapZoomLevel", "zoomIn", "showViewArea", "index", "sendCommand", "command", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "sendRemoteControlMessage", "streamId", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "setVideoPlaybackAllowed", "Lcom/shilapi/xcertplay/airplay/VideoPlaybackDelivery;", "allowed", "setVideoPlaybackAllowed$shared", "touchBplistScratch", "sendCommandLocked", "extraHeaders", "sendCommandBodyLocked", "body", "typeForLog", "sendTouch", "contacts", "Lcom/shilapi/xcertplay/airplay/AirPlayContact;", "sendTouchHidReport", "report", "sendKnob", "state", "Lcom/shilapi/xcertplay/airplay/AirPlayKnobState;", "momentary", "sendKnobSelect", "down", "sendMedia", "sendMediaReport", "sendTelephony", "invokeSiri", "sendIapMessage", "data", "timeoutMillis", "setNightMode", "night", "sendPendingNightModeLocked", "sendHidReport", "uid", "runControl", "handle", "Lcom/shilapi/xcertplay/airplay/RtspMessage$Response;", "request", "Lcom/shilapi/xcertplay/airplay/RtspMessage$Request;", "notifySetupResponseSent", "debugLog", "uiVisible", "trace", "Lkotlin/Function0;", "handleSetup", "handleStreams", "streams", "handleCommand", "handleTeardown", "notifyCornerMask", "png", "openTiming", "peerPort", "openKeepAlive", "runKeepAlive", "openEvent", "teardown", "acceptEvent", "server", "runEventRead", "spawnEvent", "name", "ClusterContent", "Companion", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class AirPlaySession implements java.io.Closeable {
 
@@ -176,12 +175,10 @@ public final class AirPlaySession implements java.io.Closeable {
         return this.networkStack;
     }
 
-    /* JADX INFO: renamed from: getSpeechState$shared, reason: from getter */
     public final com.shilapi.xcertplay.airplay.CarPlaySpeechState getSpeechState() {
         return this.speechState;
     }
 
-    /* JADX INFO: renamed from: getMediaFormatProbeReport$shared, reason: from getter */
     public final com.shilapi.xcertplay.airplay.MediaFormatProbeReport getMediaFormatProbeReport() {
         return this.mediaFormatProbeReport;
     }
@@ -250,17 +247,14 @@ public final class AirPlaySession implements java.io.Closeable {
         return com.shilapi.xcertplay.airplay.AirPlayConfigKt.fpFetchSessApacSoundFormats(this.config);
     }
 
-    /* JADX INFO: renamed from: getPairSetup$shared, reason: from getter */
     public final com.shilapi.xcertplay.airplay.PairSetup getPairSetup() {
         return this.pairSetup;
     }
 
-    /* JADX INFO: renamed from: getPairVerify$shared, reason: from getter */
     public final com.shilapi.xcertplay.airplay.PairVerify getPairVerify() {
         return this.pairVerify;
     }
 
-    /* JADX INFO: renamed from: getCipher$shared, reason: from getter */
     public final com.shilapi.xcertplay.airplay.ControlCipher getCipher() {
         return this.cipher;
     }
@@ -269,7 +263,6 @@ public final class AirPlaySession implements java.io.Closeable {
         this.cipher = controlCipher;
     }
 
-    /* JADX INFO: renamed from: getEncBuf$shared, reason: from getter */
     public final byte[] getEncBuf() {
         return this.encBuf;
     }
@@ -279,7 +272,6 @@ public final class AirPlaySession implements java.io.Closeable {
         this.encBuf = bArr;
     }
 
-    /* JADX INFO: renamed from: getDeviceBtMac$shared, reason: from getter */
     public final java.lang.String getDeviceBtMac() {
         return this.deviceBtMac;
     }
@@ -293,7 +285,6 @@ public final class AirPlaySession implements java.io.Closeable {
         return this.activeStreams;
     }
 
-    /* JADX INFO: renamed from: fpFetchDashStream, reason: from getter */
     public final int getClusterStream() {
         return this.clusterStream;
     }
@@ -341,7 +332,6 @@ public final class AirPlaySession implements java.io.Closeable {
         return this.config.fpFetchVisualInAuto();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean videoPlaybackAvailability$lambda$4(com.shilapi.xcertplay.airplay.AirPlaySession airPlaySession, boolean z) {
         return airPlaySession.sendCommand(kotlin.collections.MapsKt.linkedMapOf(new kotlin.Pair[]{kotlin.TuplesKt.to("type", "setVideoPlaybackAllowed"), kotlin.TuplesKt.to("params", kotlin.collections.MapsKt.linkedMapOf(new kotlin.Pair[]{kotlin.TuplesKt.to("videoPlaybackAllowed", java.lang.Boolean.valueOf(z))}))}));
     }
@@ -449,7 +439,6 @@ public final class AirPlaySession implements java.io.Closeable {
         }
     }
 
-    /* JADX INFO: compiled from: AirPlaySession.kt */
     @kotlin.Metadata(d1 = {"\u0000 \n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0002\b\u0002\n\u0002\u0010\u000b\n\u0002\b\u0017\b\u0082\b\u0018\u00002\u00020\u0001B7\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\b\u0010\u0004\u001a\u0004\u0018\u00010\u0005\u0012\b\u0010\u0006\u001a\u0004\u0018\u00010\u0005\u0012\b\b\u0002\u0010\u0007\u001a\u00020\b\u0012\b\b\u0002\u0010\t\u001a\u00020\u0001¢\u0006\u0004\b\n\u0010\u000bJ\t\u0010\u0015\u001a\u00020\u0003HÆ\u0003J\u000b\u0010\u0016\u001a\u0004\u0018\u00010\u0005HÆ\u0003J\u000b\u0010\u0017\u001a\u0004\u0018\u00010\u0005HÆ\u0003J\t\u0010\u0018\u001a\u00020\bHÆ\u0003J\t\u0010\u0019\u001a\u00020\u0001HÆ\u0003J?\u0010\u001a\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\n\b\u0002\u0010\u0004\u001a\u0004\u0018\u00010\u00052\n\b\u0002\u0010\u0006\u001a\u0004\u0018\u00010\u00052\b\b\u0002\u0010\u0007\u001a\u00020\b2\b\b\u0002\u0010\t\u001a\u00020\u0001HÆ\u0001J\u0013\u0010\u001b\u001a\u00020\b2\b\u0010\u001c\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010\u001d\u001a\u00020\u0003HÖ\u0001J\t\u0010\u001e\u001a\u00020\u0005HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\f\u0010\rR\u0013\u0010\u0004\u001a\u0004\u0018\u00010\u0005¢\u0006\b\n\u0000\u001a\u0004\b\u000e\u0010\u000fR\u0013\u0010\u0006\u001a\u0004\u0018\u00010\u0005¢\u0006\b\n\u0000\u001a\u0004\b\u0010\u0010\u000fR\u0011\u0010\u0007\u001a\u00020\b¢\u0006\b\n\u0000\u001a\u0004\b\u0011\u0010\u0012R\u0011\u0010\t\u001a\u00020\u0001¢\u0006\b\n\u0000\u001a\u0004\b\u0013\u0010\u0014¨\u0006\u001f"}, d2 = {"Lcom/shilapi/xcertplay/airplay/AirPlaySession$ClusterContent;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "stream", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "requested", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "displayed", "shown", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "token", "<init>", "(ILjava/lang/String;Ljava/lang/String;ZLjava/lang/Object;)V", "getStream", "()I", "getRequested", "()Ljava/lang/String;", "getDisplayed", "getShown", "()Z", "getToken", "()Ljava/lang/Object;", "component1", "component2", "component3", "component4", "component5", "copy", "equals", "other", "hashCode", "toString", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static final /* data */ class ClusterContent {
         private final java.lang.String displayed;
@@ -479,27 +468,22 @@ public final class AirPlaySession implements java.io.Closeable {
             return clusterContent.copy(i, str, str3, z, obj3);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final int getStream() {
             return this.stream;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final java.lang.String getRequested() {
             return this.requested;
         }
 
-        /* JADX INFO: renamed from: component3, reason: from getter */
         public final java.lang.String getDisplayed() {
             return this.displayed;
         }
 
-        /* JADX INFO: renamed from: component4, reason: from getter */
         public final boolean getShown() {
             return this.shown;
         }
 
-        /* JADX INFO: renamed from: component5, reason: from getter */
         public final java.lang.Object getToken() {
             return this.token;
         }
@@ -601,7 +585,6 @@ public final class AirPlaySession implements java.io.Closeable {
         }
     }
 
-    /* JADX WARN: Code duplicated, block: B:29:0x0050  */
     public final boolean restoreClusterUrl$shared(java.lang.String url, boolean send) {
         java.lang.String str;
         com.shilapi.xcertplay.airplay.AirPlaySession.ClusterContent clusterContentCopy$default;
@@ -703,16 +686,6 @@ public final class AirPlaySession implements java.io.Closeable {
         return this.clusterStream > 0 && sendCommand(kotlin.collections.MapsKt.linkedMapOf(new kotlin.Pair[]{kotlin.TuplesKt.to("type", "changeMapZoomLevel"), kotlin.TuplesKt.to("params", kotlin.collections.MapsKt.linkedMapOf(new kotlin.Pair[]{kotlin.TuplesKt.to("uuid", com.shilapi.xcertplay.airplay.AirPlayInfoPlist.ALT_UUID), kotlin.TuplesKt.to("zoomDirection", java.lang.Integer.valueOf(!zoomIn ? 1 : 0))}))}));
     }
 
-    /* JADX WARN: Type inference fix 'apply assigned field type' failed
-    java.lang.UnsupportedOperationException: ArgType.getObject(), call class: class jadx.core.dex.instructions.args.ArgType$PrimitiveArg
-    	at jadx.core.dex.instructions.args.ArgType.getObject(ArgType.java:596)
-    	at jadx.core.dex.attributes.nodes.ClassTypeVarsAttr.getTypeVarsMapFor(ClassTypeVarsAttr.java:35)
-    	at jadx.core.dex.nodes.utils.TypeUtils.replaceClassGenerics(TypeUtils.java:177)
-    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.insertExplicitUseCast(FixTypesVisitor.java:397)
-    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.tryFieldTypeWithNewCasts(FixTypesVisitor.java:359)
-    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.applyFieldType(FixTypesVisitor.java:309)
-    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.visit(FixTypesVisitor.java:94)
-     */
     public final boolean fpPresentWidgetArea(int i) {
         com.shilapi.xcertplay.airplay.AirPlayInfoPlist airPlayInfoPlist = com.shilapi.xcertplay.airplay.AirPlayInfoPlist.INSTANCE;
         java.util.List<com.shilapi.xcertplay.airplay.AirPlayViewArea> listFpFetchWidgetAreas = this.config.getMain().fpFetchWidgetAreas();
@@ -956,17 +929,6 @@ public final class AirPlaySession implements java.io.Closeable {
         return sendCommand(kotlin.collections.MapsKt.linkedMapOf(new kotlin.Pair[]{kotlin.TuplesKt.to("type", "hidSendReport"), kotlin.TuplesKt.to("uuid", string), kotlin.TuplesKt.to("hidReport", bArr)}));
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX WARN: Code duplicated, block: B:137:0x03bf A[Catch: all -> 0x0402, TryCatch #2 {all -> 0x0402, blocks: (B:135:0x03b9, B:137:0x03bf, B:138:0x03c7, B:140:0x03e0), top: B:148:0x03b9 }] */
-    /* JADX WARN: Code duplicated, block: B:140:0x03e0 A[Catch: all -> 0x0402, TRY_LEAVE, TryCatch #2 {all -> 0x0402, blocks: (B:135:0x03b9, B:137:0x03bf, B:138:0x03c7, B:140:0x03e0), top: B:148:0x03b9 }] */
-    /* JADX WARN: Code duplicated, block: B:164:0x02af A[EXC_TOP_SPLITTER, SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:45:0x0143  */
-    /* JADX WARN: Code duplicated, block: B:81:0x0244 A[Catch: all -> 0x0361, Exception -> 0x0365, TryCatch #0 {all -> 0x0361, blocks: (B:61:0x01b8, B:75:0x01f5, B:79:0x023e, B:81:0x0244, B:83:0x024b, B:85:0x0272, B:87:0x0278, B:89:0x027f, B:90:0x02a1, B:92:0x02af, B:96:0x02df, B:98:0x02e3, B:102:0x02eb, B:104:0x02f2, B:106:0x02fa, B:95:0x02da, B:78:0x01fb, B:72:0x01eb, B:116:0x033c), top: B:146:0x01b8 }] */
-    /* JADX WARN: Code duplicated, block: B:82:0x0249  */
-    /* JADX WARN: Code duplicated, block: B:85:0x0272 A[Catch: all -> 0x0361, Exception -> 0x0365, TryCatch #0 {all -> 0x0361, blocks: (B:61:0x01b8, B:75:0x01f5, B:79:0x023e, B:81:0x0244, B:83:0x024b, B:85:0x0272, B:87:0x0278, B:89:0x027f, B:90:0x02a1, B:92:0x02af, B:96:0x02df, B:98:0x02e3, B:102:0x02eb, B:104:0x02f2, B:106:0x02fa, B:95:0x02da, B:78:0x01fb, B:72:0x01eb, B:116:0x033c), top: B:146:0x01b8 }] */
-    /* JADX WARN: Code duplicated, block: B:87:0x0278 A[Catch: all -> 0x0361, Exception -> 0x0365, TryCatch #0 {all -> 0x0361, blocks: (B:61:0x01b8, B:75:0x01f5, B:79:0x023e, B:81:0x0244, B:83:0x024b, B:85:0x0272, B:87:0x0278, B:89:0x027f, B:90:0x02a1, B:92:0x02af, B:96:0x02df, B:98:0x02e3, B:102:0x02eb, B:104:0x02f2, B:106:0x02fa, B:95:0x02da, B:78:0x01fb, B:72:0x01eb, B:116:0x033c), top: B:146:0x01b8 }] */
-    /* JADX WARN: Code duplicated, block: B:88:0x027d  */
-    /* JADX WARN: Instruction removed from duplicated block: B:140:0x03e0, please report this as an issue */
     public final void fpOpRunControl() throws java.lang.Throwable {
         java.lang.String str;
         java.lang.String str2;
@@ -1411,17 +1373,12 @@ public final class AirPlaySession implements java.io.Closeable {
         close();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit runControl$lambda$29(com.shilapi.xcertplay.airplay.AirPlaySession airPlaySession, java.lang.String str) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, com.shilapi.xcertplay.AppLocale.ITALIAN);
         debugLog$default(airPlaySession, str, false, 2, null);
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX WARN: Code duplicated, block: B:62:0x0138  */
-    /* JADX WARN: Code duplicated, block: B:64:0x013e  */
-    /* JADX WARN: Code duplicated, block: B:65:0x0141  */
-    /* JADX WARN: Failed to restore switch over string. Please report as a decompilation issue */
     private final com.shilapi.xcertplay.airplay.RtspMessage.Response handle(com.shilapi.xcertplay.airplay.RtspMessage.Request request) {
         int i;
         java.lang.String strValueOf;
@@ -1617,8 +1574,6 @@ public final class AirPlaySession implements java.io.Closeable {
         }
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
-    /* JADX WARN: Code duplicated, block: B:58:0x01fd  */
     private final com.shilapi.xcertplay.airplay.RtspMessage.Response handleSetup(com.shilapi.xcertplay.airplay.RtspMessage.Request request) throws kotlin.NoWhenBranchMatchedException {
         java.lang.Object objValueOf;
         try {
@@ -1938,7 +1893,6 @@ public final class AirPlaySession implements java.io.Closeable {
         return datagramSocketOpenDatagramSocket.getLocalPort();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void fpOpRunKeepAlive(java.net.DatagramSocket datagramSocket) {
         byte[] bArr = new byte[com.shilapi.xcertplay.IphoneCornerMask.MAX_SIDE];
         while (!this.closed.get()) {
@@ -1963,7 +1917,6 @@ public final class AirPlaySession implements java.io.Closeable {
         return serverSocketOpenServerSocket.getLocalPort();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit openEvent$lambda$47(com.shilapi.xcertplay.airplay.AirPlaySession airPlaySession, java.net.ServerSocket serverSocket) {
         airPlaySession.fpAcceptEvt(serverSocket);
         return kotlin.Unit.INSTANCE;
@@ -2030,7 +1983,6 @@ public final class AirPlaySession implements java.io.Closeable {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit acceptEvent$lambda$49(com.shilapi.xcertplay.airplay.AirPlaySession airPlaySession, java.net.InetAddress inetAddress) {
         debugLog$default(airPlaySession, "airplay event rejected sender outside the control session", false, 2, null);
         return kotlin.Unit.INSTANCE;
@@ -2150,7 +2102,6 @@ public final class AirPlaySession implements java.io.Closeable {
         thread.start();
     }
 
-    /* JADX INFO: compiled from: AirPlaySession.kt */
     @kotlin.Metadata(d1 = {"\u00004\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0002\b\u0004\n\u0002\u0010\b\n\u0002\b\u0007\n\u0002\u0010\"\n\u0002\b\u0004\n\u0002\u0010\t\n\u0002\b\u0003\n\u0002\u0010\u0012\n\u0002\b\u0002\b\u0082\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003R\u000e\u0010\u0004\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0007\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\t\u001a\u00020\nX\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u000b\u001a\u00020\nX\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\f\u001a\u00020\nX\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\r\u001a\u00020\nX\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u000e\u001a\u00020\nX\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u000f\u001a\u00020\nX\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0010\u001a\u00020\nX\u0086T¢\u0006\u0002\n\u0000R\u0014\u0010\u0011\u001a\b\u0012\u0004\u0012\u00020\u00050\u0012X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0013\u001a\u00020\nX\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0014\u001a\u00020\nX\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0015\u001a\u00020\nX\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0016\u001a\u00020\u0017X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0018\u001a\u00020\u0017X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0019\u001a\u00020\nX\u0086T¢\u0006\u0002\n\u0000R\u0010\u0010\u001a\u001a\u0004\u0018\u00010\u001bX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u001c\u001a\u00020\nX\u0082\u0004¢\u0006\u0002\n\u0000¨\u0006\u001d"}, d2 = {"Lcom/shilapi/xcertplay/airplay/AirPlaySession$Companion;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "TAG", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "PLIST_CONTENT_TYPE", "PAIRING_CONTENT_TYPE", "OCTET_CONTENT_TYPE", "STREAM_TYPE_MAIN_SCREEN", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "STREAM_TYPE_ALT_SCREEN", "STREAM_TYPE_MAIN_AUDIO", "STREAM_TYPE_ALT_AUDIO", "STREAM_TYPE_MAIN_HIGH_AUDIO", "STREAM_TYPE_DATA", "STREAM_TYPE_MAIN_BUFFERED_AUDIO", "BUFFERED_AUDIO_METHODS", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "READ_CHUNK_BYTES", "ZOOM_DIRECTION_IN", "ZOOM_DIRECTION_OUT", "EVENT_READY_POLL_MILLIS", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "NANOS_PER_MILLISECOND", "TOUCH_HID_REPORT_BYTES", "TOUCH_HID_BPLIST_TEMPLATE", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "TOUCH_HID_REPORT_OFFSET", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static final class Companion {
         public /* synthetic */ Companion(kotlin.jvm.internal.DefaultConstructorMarker defaultConstructorMarker) {
@@ -2161,7 +2112,6 @@ public final class AirPlaySession implements java.io.Closeable {
         }
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     static {
         int i;
         int length;

@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.settings;
 
-/* JADX INFO: compiled from: SettingsWidgets.kt */
 @kotlin.Metadata(d1 = {"\u0000x\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0010\u000e\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\b\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0006\n\u0002\u0010\u0007\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010 \n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\b\u0006\bÆ\u0002\u0018\u00002\u00020\u0001:\u0003567B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J&\u0010\u0004\u001a\u00020\u0005*\u00020\u00062\u0006\u0010\u0007\u001a\u00020\b2\u0006\u0010\t\u001a\u00020\n2\b\b\u0002\u0010\u000b\u001a\u00020\fH\u0002J \u0010\r\u001a\u00020\u00062\u0006\u0010\u0007\u001a\u00020\b2\u0006\u0010\u000e\u001a\u00020\u000f2\b\b\u0002\u0010\t\u001a\u00020\nJ8\u0010\u0010\u001a\u00020\u00052\u0006\u0010\u0011\u001a\u00020\u00122\u0006\u0010\u0013\u001a\u00020\u00142\u0006\u0010\u0015\u001a\u00020\u00142\u0006\u0010\u0016\u001a\u00020\u00142\u0006\u0010\u0017\u001a\u00020\u00142\b\b\u0002\u0010\u0018\u001a\u00020\fJ\u0018\u0010\u0019\u001a\u00020\u001a2\u0006\u0010\u001b\u001a\u00020\u00142\u0006\u0010\u001c\u001a\u00020\u0014H\u0002Jb\u0010\u001d\u001a\u00020\u001e2\u0006\u0010\u0007\u001a\u00020\b2\u0006\u0010\u001f\u001a\u00020\u000f2\u0006\u0010 \u001a\u00020\u000f2\u0006\u0010!\u001a\u00020\f2\b\b\u0002\u0010\t\u001a\u00020\n2\b\b\u0002\u0010\"\u001a\u00020\u000f2\b\b\u0002\u0010#\u001a\u00020\f2\b\b\u0002\u0010$\u001a\u00020%2\u0012\u0010&\u001a\u000e\u0012\u0004\u0012\u00020\f\u0012\u0004\u0012\u00020\u00050'Jg\u0010(\u001a\b\u0012\u0004\u0012\u0002H*0)\"\u0004\b\u0000\u0010*2\u0006\u0010\u0007\u001a\u00020\b2\u0006\u0010\u001f\u001a\u00020\u000f2\u0018\u0010+\u001a\u0014\u0012\u0010\u0012\u000e\u0012\u0004\u0012\u0002H*\u0012\u0004\u0012\u00020\u000f0-0,2\u0006\u0010.\u001a\u0002H*2\b\b\u0002\u0010\t\u001a\u00020\n2\u0012\u0010/\u001a\u000e\u0012\u0004\u0012\u0002H*\u0012\u0004\u0012\u00020\u00050'¢\u0006\u0002\u00100J4\u00101\u001a\u0002022\u0006\u0010\u0007\u001a\u00020\b2\u0006\u00103\u001a\u00020\u00142\b\b\u0002\u0010\t\u001a\u00020\n2\u0012\u00104\u001a\u000e\u0012\u0004\u0012\u00020\u0014\u0012\u0004\u0012\u00020\u00050'¨\u00068"}, d2 = {"Lcom/shilapi/xcertplay/settings/SettingsWidgets;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "applyTextStyle", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Landroid/widget/TextView;", "context", "Landroid/content/Context;", "theme", "Lcom/shilapi/xcertplay/settings/SettingsTheme;", "bold", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "createCategoryHeader", "title", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "applyLargeSwitchStyle", "switch", "Landroid/widget/Switch;", "thumbOn", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "thumbOff", "trackOn", "trackOff", "opaqueTrack", "switchStates", "Landroid/content/res/ColorStateList;", "on", "off", "createSwitchRow", "Lcom/shilapi/xcertplay/settings/SettingsWidgets$SwitchRowResult;", "label", "description", "checked", "contentDescription", "enabled", "labelSizeSp", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "onChanged", "Lkotlin/Function1;", "createChoiceRow", "Lcom/shilapi/xcertplay/settings/SettingsWidgets$ChoiceRowResult;", "T", "options", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Lkotlin/Pair;", "selected", "onSelected", "(Landroid/content/Context;Ljava/lang/String;Ljava/util/List;Ljava/lang/Object;Lcom/shilapi/xcertplay/settings/SettingsTheme;Lkotlin/jvm/functions/Function1;)Lcom/shilapi/xcertplay/settings/SettingsWidgets$ChoiceRowResult;", "createResolutionSlider", "Lcom/shilapi/xcertplay/settings/SettingsWidgets$ResolutionSliderResult;", "initialPercent", "onPercentChanged", "SwitchRowResult", "ChoiceRowResult", "ResolutionSliderResult", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class SettingsWidgets {
     public static final com.shilapi.xcertplay.settings.SettingsWidgets INSTANCE = new com.shilapi.xcertplay.settings.SettingsWidgets();
@@ -26,7 +25,6 @@ public final class SettingsWidgets {
         }
     }
 
-    /* JADX INFO: compiled from: SettingsWidgets.kt */
     @kotlin.Metadata(d1 = {"\u0000,\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\n\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0000\b\u0086\b\u0018\u00002\u00020\u0001B\u0017\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005¢\u0006\u0004\b\u0006\u0010\u0007J\t\u0010\f\u001a\u00020\u0003HÆ\u0003J\t\u0010\r\u001a\u00020\u0005HÆ\u0003J\u001d\u0010\u000e\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u0005HÆ\u0001J\u0013\u0010\u000f\u001a\u00020\u00102\b\u0010\u0011\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010\u0012\u001a\u00020\u0013HÖ\u0001J\t\u0010\u0014\u001a\u00020\u0015HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\b\u0010\tR\u0011\u0010\u0004\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\n\u0010\u000b¨\u0006\u0016"}, d2 = {"Lcom/shilapi/xcertplay/settings/SettingsWidgets$SwitchRowResult;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "rowView", "Landroid/view/View;", "switch", "Landroid/widget/Switch;", "<init>", "(Landroid/view/View;Landroid/widget/Switch;)V", "getRowView", "()Landroid/view/View;", "getSwitch", "()Landroid/widget/Switch;", "component1", "component2", "copy", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", "hashCode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "toString", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final /* data */ class SwitchRowResult {
         private final android.view.View rowView;
@@ -42,12 +40,10 @@ public final class SettingsWidgets {
             return switchRowResult.copy(view, r2);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final android.view.View getRowView() {
             return this.rowView;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final android.widget.Switch getSwitch() {
             return this.switch;
         }
@@ -93,7 +89,6 @@ public final class SettingsWidgets {
         }
     }
 
-    /* JADX INFO: compiled from: SettingsWidgets.kt */
     @kotlin.Metadata(d1 = {"\u0000.\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\n\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0000\b\u0086\b\u0018\u0000*\u0004\b\u0000\u0010\u00012\u00020\u0002B\u0017\u0012\u0006\u0010\u0003\u001a\u00020\u0004\u0012\u0006\u0010\u0005\u001a\u00020\u0006¢\u0006\u0004\b\u0007\u0010\bJ\t\u0010\r\u001a\u00020\u0004HÆ\u0003J\t\u0010\u000e\u001a\u00020\u0006HÆ\u0003J#\u0010\u000f\u001a\b\u0012\u0004\u0012\u00028\u00000\u00002\b\b\u0002\u0010\u0003\u001a\u00020\u00042\b\b\u0002\u0010\u0005\u001a\u00020\u0006HÆ\u0001J\u0013\u0010\u0010\u001a\u00020\u00112\b\u0010\u0012\u001a\u0004\u0018\u00010\u0002HÖ\u0003J\t\u0010\u0013\u001a\u00020\u0014HÖ\u0001J\t\u0010\u0015\u001a\u00020\u0016HÖ\u0001R\u0011\u0010\u0003\u001a\u00020\u0004¢\u0006\b\n\u0000\u001a\u0004\b\t\u0010\nR\u0011\u0010\u0005\u001a\u00020\u0006¢\u0006\b\n\u0000\u001a\u0004\b\u000b\u0010\f¨\u0006\u0017"}, d2 = {"Lcom/shilapi/xcertplay/settings/SettingsWidgets$ChoiceRowResult;", "T", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "container", "Landroid/view/View;", "radioGroup", "Landroid/widget/RadioGroup;", "<init>", "(Landroid/view/View;Landroid/widget/RadioGroup;)V", "getContainer", "()Landroid/view/View;", "getRadioGroup", "()Landroid/widget/RadioGroup;", "component1", "component2", "copy", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", "hashCode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "toString", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final /* data */ class ChoiceRowResult<T> {
         private final android.view.View container;
@@ -109,12 +104,10 @@ public final class SettingsWidgets {
             return choiceRowResult.copy(view, radioGroup);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final android.view.View getContainer() {
             return this.container;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final android.widget.RadioGroup getRadioGroup() {
             return this.radioGroup;
         }
@@ -160,7 +153,6 @@ public final class SettingsWidgets {
         }
     }
 
-    /* JADX INFO: compiled from: SettingsWidgets.kt */
     @kotlin.Metadata(d1 = {"\u00002\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\r\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0000\b\u0086\b\u0018\u00002\u00020\u0001B\u001f\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\u0006\u0010\u0006\u001a\u00020\u0007¢\u0006\u0004\b\b\u0010\tJ\t\u0010\u0010\u001a\u00020\u0003HÆ\u0003J\t\u0010\u0011\u001a\u00020\u0005HÆ\u0003J\t\u0010\u0012\u001a\u00020\u0007HÆ\u0003J'\u0010\u0013\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u00052\b\b\u0002\u0010\u0006\u001a\u00020\u0007HÆ\u0001J\u0013\u0010\u0014\u001a\u00020\u00152\b\u0010\u0016\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010\u0017\u001a\u00020\u0018HÖ\u0001J\t\u0010\u0019\u001a\u00020\u001aHÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\n\u0010\u000bR\u0011\u0010\u0004\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\f\u0010\rR\u0011\u0010\u0006\u001a\u00020\u0007¢\u0006\b\n\u0000\u001a\u0004\b\u000e\u0010\u000f¨\u0006\u001b"}, d2 = {"Lcom/shilapi/xcertplay/settings/SettingsWidgets$ResolutionSliderResult;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "container", "Landroid/view/View;", "valueTextView", "Landroid/widget/TextView;", "seekBar", "Landroid/widget/SeekBar;", "<init>", "(Landroid/view/View;Landroid/widget/TextView;Landroid/widget/SeekBar;)V", "getContainer", "()Landroid/view/View;", "getValueTextView", "()Landroid/widget/TextView;", "getSeekBar", "()Landroid/widget/SeekBar;", "component1", "component2", "component3", "copy", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", "hashCode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "toString", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final /* data */ class ResolutionSliderResult {
         private final android.view.View container;
@@ -180,17 +172,14 @@ public final class SettingsWidgets {
             return resolutionSliderResult.copy(view, textView, seekBar);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final android.view.View getContainer() {
             return this.container;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final android.widget.TextView getValueTextView() {
             return this.valueTextView;
         }
 
-        /* JADX INFO: renamed from: component3, reason: from getter */
         public final android.widget.SeekBar getSeekBar() {
             return this.seekBar;
         }
@@ -419,13 +408,11 @@ public final class SettingsWidgets {
         return new com.shilapi.xcertplay.settings.SettingsWidgets.SwitchRowResult(linearLayout, r11);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void createSwitchRow$lambda$9$lambda$8(kotlin.jvm.functions.Function1 function1, android.widget.CompoundButton compoundButton, boolean z) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(compoundButton, "<unused var>");
         function1.invoke(java.lang.Boolean.valueOf(z));
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void createSwitchRow$lambda$17(android.widget.Switch r0, android.view.View view) {
         if (r0.isEnabled()) {
             r0.toggle();
@@ -490,7 +477,6 @@ public final class SettingsWidgets {
         return new com.shilapi.xcertplay.settings.SettingsWidgets.ChoiceRowResult<>(linearLayout, radioGroup);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void createChoiceRow$lambda$22(kotlin.jvm.internal.Ref.IntRef intRef, kotlin.jvm.functions.Function1 function1, android.widget.RadioGroup radioGroup, int i) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(radioGroup, "radioGroup");
         if (i == -1) {

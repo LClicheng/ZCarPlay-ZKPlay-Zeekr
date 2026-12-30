@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay;
 
-/* JADX INFO: compiled from: CarButtonImagePicker.kt */
 @kotlin.Metadata(d1 = {"\u0000 \n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0000\u001a9\u0010\u0000\u001a\b\u0012\u0004\u0012\u00020\u00020\u00012\f\u0010\u0003\u001a\b\u0012\u0004\u0012\u00020\u00020\u00042\f\u0010\u0005\u001a\b\u0012\u0004\u0012\u00020\u00020\u00042\b\b\u0002\u0010\u0006\u001a\u00020\u0007H\u0000¢\u0006\u0002\u0010\b\u001a\f\u0010\u0006\u001a\u00020\u0007*\u00020\tH\u0000¨\u0006\n"}, d2 = {"launchCarButtonImagePicker", "Lkotlin/Result;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "openDocument", "Lkotlin/Function0;", "getContent", "documentPickerIsSystem", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "(Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Z)Ljava/lang/Object;", "Landroid/content/Context;", "common"}, k = 2, mv = {2, 2, 0}, xi = 48)
 public final class CarButtonImagePickerKt {
     public static /* synthetic */ java.lang.Object launchCarButtonImagePicker$default(kotlin.jvm.functions.Function0 function0, kotlin.jvm.functions.Function0 function1, boolean z, int i, java.lang.Object obj) {

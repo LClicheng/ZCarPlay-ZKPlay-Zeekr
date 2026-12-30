@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.network;
 
-/* JADX INFO: compiled from: CarHotspotTethering.kt */
 @kotlin.Metadata(d1 = {"\u0000Z\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\t\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u000e\n\u0002\u0010\u0002\n\u0002\b\u0003\n\u0002\u0010\u0003\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\b\u0006\bÆ\u0002\u0018\u00002\u00020\u0001:\u0001'B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u000e\u0010\u0006\u001a\u00020\u00072\u0006\u0010\b\u001a\u00020\tJ\u0006\u0010\n\u001a\u00020\u0007J:\u0010\u000b\u001a\u00020\f2\u0006\u0010\b\u001a\u00020\t2\f\u0010\r\u001a\b\u0012\u0004\u0012\u00020\u00070\u000e2\b\b\u0002\u0010\u000f\u001a\u00020\u00102\u0012\u0010\u0011\u001a\u000e\u0012\u0004\u0012\u00020\u0013\u0012\u0004\u0012\u00020\u00140\u0012J\u0010\u0010\u0015\u001a\u00020\u00132\u0006\u0010\b\u001a\u00020\tH\u0002J\u0015\u0010\u0016\u001a\u00020\u00132\u0006\u0010\u0017\u001a\u00020\u0018H\u0000¢\u0006\u0002\b\u0019J5\u0010\u001a\u001a\n\u0012\u0006\u0012\u0004\u0018\u00010\u00070\u000e2\u000e\u0010\u001b\u001a\n\u0012\u0006\u0012\u0004\u0018\u00010\u00070\u000e2\u000e\u0010\u001c\u001a\n\u0012\u0006\u0012\u0004\u0018\u00010\u00070\u001dH\u0000¢\u0006\u0002\b\u001eJU\u0010\u000b\u001a\u00020\f2\u0006\u0010\u000f\u001a\u00020\u00102\f\u0010\r\u001a\b\u0012\u0004\u0012\u00020\u00070\u000e2\f\u0010\u001f\u001a\b\u0012\u0004\u0012\u00020\u00070\u000e2\u000e\u0010 \u001a\n\u0012\u0006\u0012\u0004\u0018\u00010\u00070\u000e2\u0012\u0010!\u001a\u000e\u0012\u0004\u0012\u00020\"\u0012\u0004\u0012\u00020\u00140\u0012H\u0000¢\u0006\u0002\b#Je\u0010\u000b\u001a\u00020\f2\u0006\u0010\u000f\u001a\u00020\u00102\f\u0010\r\u001a\b\u0012\u0004\u0012\u00020\u00070\u000e2\f\u0010\u001f\u001a\b\u0012\u0004\u0012\u00020\u00070\u000e2\u000e\u0010 \u001a\n\u0012\u0006\u0012\u0004\u0018\u00010\u00070\u000e2\u000e\u0010$\u001a\n\u0012\u0004\u0012\u00020\u0007\u0018\u00010\u000e2\u0012\u0010!\u001a\u000e\u0012\u0004\u0012\u00020\"\u0012\u0004\u0012\u00020\u00140\u0012H\u0000¢\u0006\u0002\b#J`\u0010%\u001a\u00020\f2\u0006\u0010&\u001a\u00020\u00102\f\u0010\r\u001a\b\u0012\u0004\u0012\u00020\u00070\u000e2\f\u0010\u001f\u001a\b\u0012\u0004\u0012\u00020\u00070\u000e2\u000e\u0010 \u001a\n\u0012\u0006\u0012\u0004\u0018\u00010\u00070\u000e2\u000e\u0010$\u001a\n\u0012\u0004\u0012\u00020\u0007\u0018\u00010\u000e2\u0012\u0010!\u001a\u000e\u0012\u0004\u0012\u00020\"\u0012\u0004\u0012\u00020\u00140\u0012H\u0002R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082\u0004¢\u0006\u0002\n\u0000¨\u0006("}, d2 = {"Lcom/shilapi/xcertplay/network/CarHotspotTethering;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "startupLock", "Ljava/util/concurrent/locks/ReentrantLock;", "permitted", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "context", "Landroid/content/Context;", "appStartSupported", "enable", "Lcom/shilapi/xcertplay/network/CarHotspotTethering$Result;", "isCancelled", "Lkotlin/Function0;", "timeoutMillis", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "log", "Lkotlin/Function1;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "shellTetheringHelper", "describe", com.shilapi.xcertplay.MapEmbedService.KEY_ERROR, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "describe$shared", "stateWithAdbObservation", "platformState", "observation", "Ljava/util/concurrent/atomic/AtomicReference;", "stateWithAdbObservation$shared", "canWrite", "isEnabled", "start", "Landroid/os/ResultReceiver;", "enable$shared", "startFallback", "enableUntil", "deadline", "Result", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class CarHotspotTethering {
     public static final com.shilapi.xcertplay.network.CarHotspotTethering INSTANCE = new com.shilapi.xcertplay.network.CarHotspotTethering();
@@ -9,7 +8,6 @@ public final class CarHotspotTethering {
     private CarHotspotTethering() {
     }
 
-    /* JADX INFO: compiled from: CarHotspotTethering.kt */
     @kotlin.Metadata(d1 = {"\u0000\u0012\n\u0002\u0018\u0002\n\u0002\u0010\u0010\n\u0000\n\u0002\u0010\u000e\n\u0002\b\u000b\b\u0086\u0081\u0002\u0018\u00002\b\u0012\u0004\u0012\u00020\u00000\u0001B\u0011\b\u0002\u0012\u0006\u0010\u0002\u001a\u00020\u0003¢\u0006\u0004\b\u0004\u0010\u0005R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0006\u0010\u0007j\u0002\b\bj\u0002\b\tj\u0002\b\nj\u0002\b\u000bj\u0002\b\fj\u0002\b\r¨\u0006\u000e"}, d2 = {"Lcom/shilapi/xcertplay/network/CarHotspotTethering$Result;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "diagnostic", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Ljava/lang/String;ILjava/lang/String;)V", "getDiagnostic", "()Ljava/lang/String;", "READY", "PERMISSION_REQUIRED", "UNSUPPORTED", "FAILED", "TIMED_OUT", "CANCELLED", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public enum Result {
         READY("Car hotspot is on"),
@@ -85,7 +83,6 @@ public final class CarHotspotTethering {
         return resultFpActivateUntil;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit enable$lambda$0(android.content.Context context, kotlin.jvm.functions.Function1 function1, android.os.ResultReceiver resultReceiver) throws java.lang.Exception {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(resultReceiver, "receiver");
         try {
@@ -97,7 +94,6 @@ public final class CarHotspotTethering {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean enable$lambda$6(final long j, final kotlin.jvm.functions.Function0 function0, final android.content.Context context, final kotlin.jvm.functions.Function1 function1, final java.util.concurrent.atomic.AtomicReference atomicReference) {
         final java.util.concurrent.atomic.AtomicReference atomicReference2 = new java.util.concurrent.atomic.AtomicReference();
         return com.shilapi.xcertplay.network.CarHotspotAdbFallback.INSTANCE.bounded$shared(j, function0, new kotlin.jvm.functions.Function0() { // from class: com.shilapi.xcertplay.network.CarHotspotTethering$$ExternalSyntheticLambda5
@@ -111,7 +107,6 @@ public final class CarHotspotTethering {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit enable$lambda$6$lambda$1(java.util.concurrent.atomic.AtomicReference atomicReference) {
         com.shilapi.xcertplay.adb.LocalAdb localAdb = (com.shilapi.xcertplay.adb.LocalAdb) atomicReference.get();
         if (localAdb != null) {
@@ -120,18 +115,6 @@ public final class CarHotspotTethering {
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX WARN: Multi-variable type inference failed */
-    /* JADX WARN: Type inference fix 'apply assigned field type' failed
-    java.lang.UnsupportedOperationException: ArgType.getObject(), call class: class jadx.core.dex.instructions.args.ArgType$PrimitiveArg
-    	at jadx.core.dex.instructions.args.ArgType.getObject(ArgType.java:596)
-    	at jadx.core.dex.attributes.nodes.ClassTypeVarsAttr.getTypeVarsMapFor(ClassTypeVarsAttr.java:35)
-    	at jadx.core.dex.nodes.utils.TypeUtils.replaceClassGenerics(TypeUtils.java:177)
-    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.insertExplicitUseCast(FixTypesVisitor.java:397)
-    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.tryFieldTypeWithNewCasts(FixTypesVisitor.java:359)
-    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.applyFieldType(FixTypesVisitor.java:309)
-    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.visit(FixTypesVisitor.java:94)
-     */
     public static final boolean enable$lambda$6$lambda$5(final android.content.Context context, java.util.concurrent.atomic.AtomicReference atomicReference, kotlin.jvm.functions.Function0 function0, long j, kotlin.jvm.functions.Function1 function1, java.util.concurrent.atomic.AtomicReference atomicReference2) {
         kotlin.jvm.functions.Function1 function2;
         com.shilapi.xcertplay.adb.LocalAdb localAdb = new com.shilapi.xcertplay.adb.LocalAdb(com.shilapi.xcertplay.adb.AdbKeys.INSTANCE.load(context), null, 0, 6, null);
@@ -165,17 +148,14 @@ public final class CarHotspotTethering {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final java.lang.Boolean enable$lambda$6$lambda$5$lambda$4$lambda$2(android.content.Context context) {
         return com.shilapi.xcertplay.network.CarHotspotStatus.INSTANCE.isEnabled(context);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean enable$lambda$7(android.content.Context context) {
         return INSTANCE.permitted(context);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final java.lang.Boolean enable$lambda$8(android.content.Context context) {
         return com.shilapi.xcertplay.network.CarHotspotStatus.INSTANCE.isEnabled(context);
     }
@@ -184,7 +164,6 @@ public final class CarHotspotTethering {
         return com.shilapi.xcertplay.network.CarHotspotStartMain.INSTANCE.command(com.zcplay.shell.runtime.CoreBootLoader.INSTANCE.adbHelperClasspath(context));
     }
 
-    /* JADX WARN: Code duplicated, block: B:14:0x003b  */
     public final java.lang.String describe$shared(java.lang.Throwable error) {
         java.lang.Throwable targetException;
         java.lang.String str;
@@ -210,7 +189,6 @@ public final class CarHotspotTethering {
         return error.getClass().getSimpleName() + " caused by " + str2;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final java.lang.Boolean stateWithAdbObservation$lambda$11(kotlin.jvm.functions.Function0 function0, java.util.concurrent.atomic.AtomicReference atomicReference) {
         java.lang.Boolean bool = (java.lang.Boolean) function0.invoke();
         return bool == null ? (java.lang.Boolean) atomicReference.get() : bool;
@@ -252,18 +230,6 @@ public final class CarHotspotTethering {
         return null;
     }
 
-    /* JADX WARN: Code restructure failed: missing block: B:113:0x016d, code lost:
-    
-        r0 = move-exception;
-     */
-    /* JADX WARN: Code restructure failed: missing block: B:114:0x016e, code lost:
-    
-        com.shilapi.xcertplay.network.CarHotspotTethering.startupLock.unlock();
-     */
-    /* JADX WARN: Code restructure failed: missing block: B:115:0x0173, code lost:
-    
-        throw r0;
-     */
     /*
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument

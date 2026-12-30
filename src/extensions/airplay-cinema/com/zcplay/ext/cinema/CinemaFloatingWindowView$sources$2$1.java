@@ -6,7 +6,6 @@ import kotlin.jvm.functions.Function2;
 import kotlin.jvm.internal.FunctionReferenceImpl;
 import kotlin.jvm.internal.Intrinsics;
 
-/* JADX INFO: compiled from: CinemaFloatingWindowView.kt */
 @Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
 final /* synthetic */ class CinemaFloatingWindowView$sources$2$1 extends FunctionReferenceImpl implements Function2<CinemaChannel, List<? extends CinemaChannel>, Boolean> {
     CinemaFloatingWindowView$sources$2$1(Object obj) {

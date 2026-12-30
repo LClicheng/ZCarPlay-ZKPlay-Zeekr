@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.airplay;
 
-/* JADX INFO: compiled from: AudioStream.kt */
 @kotlin.Metadata(d1 = {"\u0000^\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0012\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u000e\n\u0002\u0010\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\f\u0018\u0000 *2\u00020\u0001:\u0002)*B/\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\b\b\u0002\u0010\u0004\u001a\u00020\u0005\u0012\u0014\b\u0002\u0010\u0006\u001a\u000e\u0012\u0004\u0012\u00020\b\u0012\u0004\u0012\u00020\t0\u0007¢\u0006\u0004\b\n\u0010\u000bJ$\u0010\u001a\u001a\u000e\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u00050\u001b2\u0006\u0010\u001c\u001a\u00020\u001d2\b\b\u0002\u0010\u001e\u001a\u00020\u001fJ\b\u0010 \u001a\u00020\tH\u0016J\u0018\u0010!\u001a\u00020\t2\u0006\u0010\"\u001a\u00020\u00132\u0006\u0010\u001c\u001a\u00020\u001dH\u0002J\u0010\u0010#\u001a\u00020\t2\u0006\u0010\"\u001a\u00020\u0013H\u0002J\u0010\u0010$\u001a\u00020\u00132\u0006\u0010\u001e\u001a\u00020\u001fH\u0002J\u0018\u0010%\u001a\u00020\u00052\u0006\u0010&\u001a\u00020\u00032\u0006\u0010'\u001a\u00020\u0005H\u0002J\f\u0010(\u001a\u00020\b*\u00020\u0003H\u0002R\u000e\u0010\u0002\u001a\u00020\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010\u0006\u001a\u000e\u0012\u0004\u0012\u00020\b\u0012\u0004\u0012\u00020\t0\u0007X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\f\u001a\u00020\rX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u000e\u001a\u00020\u000fX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0010\u001a\u00020\u000fX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0011\u001a\u00020\u000fX\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u0010\u0012\u001a\u0004\u0018\u00010\u0013X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u0014\u001a\u0004\u0018\u00010\u0013X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u0015\u001a\u0004\u0018\u00010\u0016X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u0017\u001a\u0004\u0018\u00010\u0016X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0018\u001a\u00020\u0019X\u0082\u000e¢\u0006\u0002\n\u0000¨\u0006+"}, d2 = {"Lcom/shilapi/xcertplay/airplay/AudioStream;", "Ljava/io/Closeable;", "key", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "streamType", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "onDiagnostic", "Lkotlin/Function1;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "([BILkotlin/jvm/functions/Function1;)V", "closed", "Ljava/util/concurrent/atomic/AtomicBoolean;", "receivedPackets", "Ljava/util/concurrent/atomic/AtomicInteger;", "decryptedPackets", "authenticationFailures", "dataSocket", "Ljava/net/DatagramSocket;", "controlSocket", "dataThread", "Ljava/lang/Thread;", "controlThread", "started", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "listen", "Lkotlin/Pair;", "listener", "Lcom/shilapi/xcertplay/airplay/AudioStream$Listener;", "networkStack", "Lcom/shilapi/xcertplay/airplay/AirPlayNetworkStack;", "close", "runData", "socket", "runControl", "bindAnyPort", "readU32Be", "source", "offset", "toHexString", "Listener", "Companion", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class AudioStream implements java.io.Closeable {
 
@@ -48,7 +47,6 @@ public final class AudioStream implements java.io.Closeable {
     private static final com.shilapi.xcertplay.airplay.AudioStream.Companion Companion = new com.shilapi.xcertplay.airplay.AudioStream.Companion(null);
     private static final byte[] EMPTY_WIRE = new byte[0];
 
-    /* JADX WARN: Multi-variable type inference failed */
     public AudioStream(byte[] bArr, int i, kotlin.jvm.functions.Function1<? super java.lang.String, kotlin.Unit> function1) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(bArr, "key");
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(function1, "onDiagnostic");
@@ -69,13 +67,11 @@ public final class AudioStream implements java.io.Closeable {
         } : function1);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit _init_$lambda$0(java.lang.String str) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, com.shilapi.xcertplay.AppLocale.ITALIAN);
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: compiled from: AudioStream.kt */
     @kotlin.Metadata(d1 = {"\u00000\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\u0002\n\u0000\n\u0002\u0010\b\n\u0002\b\u0002\n\u0002\u0010\u0012\n\u0002\b\u0002\n\u0002\u0010\u000b\n\u0002\b\u0003\n\u0002\u0010\u0003\n\u0002\b\u0002\bf\u0018\u00002\u00020\u0001J\u0010\u0010\u0002\u001a\u00020\u00032\u0006\u0010\u0004\u001a\u00020\u0005H\u0016J\u0018\u0010\u0006\u001a\u00020\u00032\u0006\u0010\u0007\u001a\u00020\b2\u0006\u0010\t\u001a\u00020\u0005H\u0016J\b\u0010\n\u001a\u00020\u000bH\u0016J3\u0010\f\u001a\u00020\u00032\u0006\u0010\r\u001a\u00020\b2\b\u0010\u0007\u001a\u0004\u0018\u00010\b2\b\u0010\t\u001a\u0004\u0018\u00010\u00052\b\u0010\u000e\u001a\u0004\u0018\u00010\u000fH\u0016¢\u0006\u0002\u0010\u0010¨\u0006\u0011À\u0006\u0003"}, d2 = {"Lcom/shilapi/xcertplay/airplay/AudioStream$Listener;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "onStarted", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "firstSample", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "onRtp", "rtp", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "sample", "needsWireOnSuccess", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "onPacket", "wire", com.shilapi.xcertplay.MapEmbedService.KEY_ERROR, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "([B[BLjava/lang/Integer;Ljava/lang/Throwable;)V", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public interface Listener {
         default boolean needsWireOnSuccess() {
@@ -93,7 +89,6 @@ public final class AudioStream implements java.io.Closeable {
         default void onStarted(int firstSample) {
         }
 
-        /* JADX INFO: compiled from: AudioStream.kt */
         @kotlin.Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
         public static final class DefaultImpls {
             @java.lang.Deprecated
@@ -127,8 +122,6 @@ public final class AudioStream implements java.io.Closeable {
         return audioStream.listen(listener, airPlayNetworkStack);
     }
 
-    /* JADX WARN: Bottom block not found for handler: all -> 0x01ca */
-    /* JADX WARN: Code duplicated, block: B:57:0x01a1 A[Catch: all -> 0x01aa, TryCatch #7 {all -> 0x01aa, blocks: (B:55:0x019a, B:57:0x01a1, B:58:0x01a6), top: B:87:0x019a, outer: #6 }] */
     /*
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
@@ -163,29 +156,6 @@ public final class AudioStream implements java.io.Closeable {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX WARN: Multi-variable type inference failed */
-    /* JADX WARN: Type inference failed for: r10v1 */
-    /* JADX WARN: Type inference failed for: r10v10 */
-    /* JADX WARN: Type inference failed for: r10v14 */
-    /* JADX WARN: Type inference failed for: r10v2, types: [boolean] */
-    /* JADX WARN: Type inference failed for: r10v21 */
-    /* JADX WARN: Type inference failed for: r10v24 */
-    /* JADX WARN: Type inference failed for: r10v27 */
-    /* JADX WARN: Type inference failed for: r10v28 */
-    /* JADX WARN: Type inference failed for: r10v29 */
-    /* JADX WARN: Type inference failed for: r10v30 */
-    /* JADX WARN: Type inference failed for: r10v31 */
-    /* JADX WARN: Type inference failed for: r10v4 */
-    /* JADX WARN: Type inference failed for: r10v5 */
-    /* JADX WARN: Type inference failed for: r10v6 */
-    /* JADX WARN: Type inference failed for: r10v7 */
-    /* JADX WARN: Type inference failed for: r10v8 */
-    /* JADX WARN: Type inference failed for: r10v9 */
-    /* JADX WARN: Type inference failed for: r3v16 */
-    /* JADX WARN: Type inference failed for: r3v17 */
-    /* JADX WARN: Type inference failed for: r3v3, types: [com.shilapi.xcertplay.airplay.StreamReceiveStats] */
-    /* JADX WARN: Type inference failed for: r3v5 */
     public final void fpRunPayload(java.net.DatagramSocket datagramSocket, com.shilapi.xcertplay.airplay.AudioStream.Listener listener) throws java.lang.Throwable {
         ?? r10;
         ?? r3;
@@ -385,7 +355,6 @@ public final class AudioStream implements java.io.Closeable {
         streamReceiveStats6.flush(true);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void fpOpRunControl(java.net.DatagramSocket datagramSocket) {
         byte[] bArr = new byte[DATAGRAM_BYTES];
         java.net.DatagramPacket datagramPacket = new java.net.DatagramPacket(bArr, DATAGRAM_BYTES);
@@ -417,14 +386,12 @@ public final class AudioStream implements java.io.Closeable {
         }, 30, (java.lang.Object) null);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final java.lang.CharSequence toHexString$lambda$13(byte b) {
         java.lang.String str = java.lang.String.format("%02x", java.util.Arrays.copyOf(new java.lang.Object[]{java.lang.Integer.valueOf(b & 255)}, 1));
         kotlin.jvm.internal.Intrinsics.checkNotNullExpressionValue(str, "format(...)");
         return str;
     }
 
-    /* JADX INFO: compiled from: AudioStream.kt */
     @kotlin.Metadata(d1 = {"\u0000\"\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\b\n\u0002\b\u0005\n\u0002\u0010\u0012\n\u0002\b\u0005\b\u0082\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003R\u000e\u0010\u0004\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0007X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\u0007X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\t\u001a\u00020\u0007X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\n\u001a\u00020\u0007X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u000b\u001a\u00020\u0007X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\f\u001a\u00020\rX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u000e\u001a\u00020\u0007X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u000f\u001a\u00020\u0007X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0010\u001a\u00020\u0007X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0011\u001a\u00020\u0007X\u0086T¢\u0006\u0002\n\u0000¨\u0006\u0012"}, d2 = {"Lcom/shilapi/xcertplay/airplay/AudioStream$Companion;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "TAG", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "DATAGRAM_BYTES", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "AUDIO_RECEIVE_BUFFER_BYTES", "RTP_HEADER_LEN", "TAG_LEN", "NONCE_LEN", "EMPTY_WIRE", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "TAIL_LEN", "FIRST_PACKET_LOG_COUNT", "PACKET_LOG_INTERVAL", "MAX_CONTROL_BIND_ATTEMPTS", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static final class Companion {
         public /* synthetic */ Companion(kotlin.jvm.internal.DefaultConstructorMarker defaultConstructorMarker) {

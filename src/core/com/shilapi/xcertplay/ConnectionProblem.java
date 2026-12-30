@@ -1,10 +1,8 @@
 package com.shilapi.xcertplay;
 
-/* JADX INFO: compiled from: LastConnectionProblem.kt */
 @kotlin.Metadata(d1 = {"\u0000&\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\bp\u0018\u00002\u00020\u0001:\u0003\b\t\nJ\b\u0010\u0002\u001a\u00020\u0003H\u0017R\u0014\u0010\u0004\u001a\u00020\u00058VX\u0096\u0004¢\u0006\u0006\u001a\u0004\b\u0006\u0010\u0007\u0082\u0001\u0003\u000b\f\r¨\u0006\u000eÀ\u0006\u0003"}, d2 = {"Lcom/shilapi/xcertplay/ConnectionProblem;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "line", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "token", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "getToken", "()Ljava/lang/String;", "Cause", "Startup", "UsbNotListed", "Lcom/shilapi/xcertplay/ConnectionProblem$Cause;", "Lcom/shilapi/xcertplay/ConnectionProblem$Startup;", "Lcom/shilapi/xcertplay/ConnectionProblem$UsbNotListed;", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public interface ConnectionProblem {
 
-    /* JADX INFO: compiled from: LastConnectionProblem.kt */
     @kotlin.Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
     public static final /* synthetic */ class WhenMappings {
         public static final /* synthetic */ int[] $EnumSwitchMapping$0;
@@ -35,7 +33,6 @@ public interface ConnectionProblem {
         }
     }
 
-    /* JADX INFO: compiled from: LastConnectionProblem.kt */
     @kotlin.Metadata(d1 = {"\u0000*\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0007\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0000\b\u0086\b\u0018\u00002\u00020\u0001B\u000f\u0012\u0006\u0010\u0002\u001a\u00020\u0003¢\u0006\u0004\b\u0004\u0010\u0005J\t\u0010\b\u001a\u00020\u0003HÆ\u0003J\u0013\u0010\t\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u0003HÆ\u0001J\u0013\u0010\n\u001a\u00020\u000b2\b\u0010\f\u001a\u0004\u0018\u00010\rHÖ\u0003J\t\u0010\u000e\u001a\u00020\u000fHÖ\u0001J\t\u0010\u0010\u001a\u00020\u0011HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0006\u0010\u0007¨\u0006\u0012"}, d2 = {"Lcom/shilapi/xcertplay/ConnectionProblem$Cause;", "Lcom/shilapi/xcertplay/ConnectionProblem;", "cause", "Lcom/shilapi/xcertplay/orchestration/ConnectionFailureCause;", "<init>", "(Lcom/shilapi/xcertplay/orchestration/ConnectionFailureCause;)V", "getCause", "()Lcom/shilapi/xcertplay/orchestration/ConnectionFailureCause;", "component1", "copy", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "hashCode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "toString", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final /* data */ class Cause implements com.shilapi.xcertplay.ConnectionProblem {
         private final com.shilapi.xcertplay.orchestration.ConnectionFailureCause cause;
@@ -47,7 +44,6 @@ public interface ConnectionProblem {
             return cause.copy(connectionFailureCause);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final com.shilapi.xcertplay.orchestration.ConnectionFailureCause getCause() {
             return this.cause;
         }
@@ -92,7 +88,6 @@ public interface ConnectionProblem {
         }
     }
 
-    /* JADX INFO: compiled from: LastConnectionProblem.kt */
     @kotlin.Metadata(d1 = {"\u0000*\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0007\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0000\b\u0086\b\u0018\u00002\u00020\u0001B\u000f\u0012\u0006\u0010\u0002\u001a\u00020\u0003¢\u0006\u0004\b\u0004\u0010\u0005J\t\u0010\b\u001a\u00020\u0003HÆ\u0003J\u0013\u0010\t\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u0003HÆ\u0001J\u0013\u0010\n\u001a\u00020\u000b2\b\u0010\f\u001a\u0004\u0018\u00010\rHÖ\u0003J\t\u0010\u000e\u001a\u00020\u000fHÖ\u0001J\t\u0010\u0010\u001a\u00020\u0011HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0006\u0010\u0007¨\u0006\u0012"}, d2 = {"Lcom/shilapi/xcertplay/ConnectionProblem$Startup;", "Lcom/shilapi/xcertplay/ConnectionProblem;", "failure", "Lcom/shilapi/xcertplay/network/WirelessStartupFailure;", "<init>", "(Lcom/shilapi/xcertplay/network/WirelessStartupFailure;)V", "getFailure", "()Lcom/shilapi/xcertplay/network/WirelessStartupFailure;", "component1", "copy", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "hashCode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "toString", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final /* data */ class Startup implements com.shilapi.xcertplay.ConnectionProblem {
         private final com.shilapi.xcertplay.network.WirelessStartupFailure failure;
@@ -104,7 +99,6 @@ public interface ConnectionProblem {
             return startup.copy(wirelessStartupFailure);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final com.shilapi.xcertplay.network.WirelessStartupFailure getFailure() {
             return this.failure;
         }
@@ -149,7 +143,6 @@ public interface ConnectionProblem {
         }
     }
 
-    /* JADX INFO: compiled from: LastConnectionProblem.kt */
     @kotlin.Metadata(d1 = {"\u0000$\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0002\b\b\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0000\b\u0086\b\u0018\u00002\u00020\u0001B\u000f\u0012\u0006\u0010\u0002\u001a\u00020\u0003¢\u0006\u0004\b\u0004\u0010\u0005J\t\u0010\b\u001a\u00020\u0003HÆ\u0003J\u0013\u0010\t\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u0003HÆ\u0001J\u0013\u0010\n\u001a\u00020\u00032\b\u0010\u000b\u001a\u0004\u0018\u00010\fHÖ\u0003J\t\u0010\r\u001a\u00020\u000eHÖ\u0001J\t\u0010\u000f\u001a\u00020\u0010HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0006\u0010\u0007¨\u0006\u0011"}, d2 = {"Lcom/shilapi/xcertplay/ConnectionProblem$UsbNotListed;", "Lcom/shilapi/xcertplay/ConnectionProblem;", "otherDevice", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Z)V", "getOtherDevice", "()Z", "component1", "copy", "equals", "other", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "hashCode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "toString", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final /* data */ class UsbNotListed implements com.shilapi.xcertplay.ConnectionProblem {
         private final boolean otherDevice;
@@ -161,7 +154,6 @@ public interface ConnectionProblem {
             return usbNotListed.copy(z);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final boolean getOtherDevice() {
             return this.otherDevice;
         }
@@ -204,7 +196,6 @@ public interface ConnectionProblem {
         }
     }
 
-    /* JADX INFO: compiled from: LastConnectionProblem.kt */
     @kotlin.Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
     public static final class DefaultImpls {
         @java.lang.Deprecated
@@ -218,7 +209,6 @@ public interface ConnectionProblem {
         }
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     default int line() throws kotlin.NoWhenBranchMatchedException {
         if (this instanceof com.shilapi.xcertplay.ConnectionProblem.Cause) {
             return com.shilapi.xcertplay.ConnectionFailureGuidance.INSTANCE.stage(((com.shilapi.xcertplay.ConnectionProblem.Cause) this).getCause());
@@ -245,7 +235,6 @@ public interface ConnectionProblem {
         return com.shilapi.xcertplay.host.R.string.connection_help_bluetooth_unusable;
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     default java.lang.String getToken() throws kotlin.NoWhenBranchMatchedException {
         if (this instanceof com.shilapi.xcertplay.ConnectionProblem.Cause) {
             return "cause:" + ((com.shilapi.xcertplay.ConnectionProblem.Cause) this).getCause().name();

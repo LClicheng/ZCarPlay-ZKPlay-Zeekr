@@ -40,13 +40,11 @@ import kotlin.math.MathKt;
 import kotlin.ranges.RangesKt;
 import kotlin.text.StringsKt;
 
-/* JADX INFO: compiled from: BlindSpotSignalMonitor.kt */
 @Metadata(d1 = {"\u0000«\u0001\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0010\u0002\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\t\n\u0002\b\u0002\n\u0002\u0010\u0007\n\u0002\b\u0006\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0002\b\u0006\n\u0002\u0010\u000e\n\u0002\b\r\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0004*\u0001:\b\u0000\u0018\u0000 Y2\u00020\u0001:\u0001YB-\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\b\u0010\u0004\u001a\u0004\u0018\u00010\u0005\u0012\u0012\u0010\u0006\u001a\u000e\u0012\u0004\u0012\u00020\b\u0012\u0004\u0012\u00020\t0\u0007¢\u0006\u0004\b\n\u0010\u000bJ\u0006\u00101\u001a\u00020\u0013J\u0006\u0010<\u001a\u00020\bJ\u000e\u0010=\u001a\u00020\t2\u0006\u0010>\u001a\u00020?J\u000e\u0010@\u001a\u00020\t2\u0006\u0010A\u001a\u00020?J\u0006\u0010B\u001a\u00020\tJ\b\u0010C\u001a\u000205H\u0002J\u0010\u0010D\u001a\u00020\t2\u0006\u0010E\u001a\u00020FH\u0002J\u0010\u0010G\u001a\u00020\t2\u0006\u0010H\u001a\u00020FH\u0002J\b\u0010I\u001a\u00020\tH\u0002J\u0010\u0010J\u001a\u00020\t2\u0006\u0010K\u001a\u00020&H\u0002J\u0012\u0010L\u001a\u0004\u0018\u00010\b2\u0006\u0010K\u001a\u00020&H\u0002J\u0010\u0010M\u001a\u00020\t2\u0006\u0010K\u001a\u00020&H\u0002J\b\u0010N\u001a\u00020\tH\u0002J\b\u0010O\u001a\u00020\tH\u0002J\u0010\u0010P\u001a\u00020\t2\u0006\u0010Q\u001a\u00020\u0019H\u0002J\u001e\u0010R\u001a\u00020\t2\u0006\u0010S\u001a\u00020T2\f\u0010U\u001a\b\u0012\u0002\b\u0003\u0018\u00010VH\u0002J\u0010\u0010W\u001a\u00020\t2\u0006\u0010X\u001a\u00020\bH\u0002R\u0010\u0010\u0004\u001a\u0004\u0018\u00010\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010\u0006\u001a\u000e\u0012\u0004\u0012\u00020\b\u0012\u0004\u0012\u00020\t0\u0007X\u0082\u0004¢\u0006\u0002\n\u0000R\u0016\u0010\f\u001a\n \r*\u0004\u0018\u00010\u00030\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u000e\u001a\u00020\u000fX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0010\u001a\u00020\u0011X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0012\u001a\u00020\u0013X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0014\u001a\u00020\u0013X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0015\u001a\u00020\u0013X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u0016\u001a\u0004\u0018\u00010\u0017X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u0018\u001a\u0004\u0018\u00010\u0019X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u001a\u001a\u0004\u0018\u00010\u001bX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u001c\u001a\u0004\u0018\u00010\u0001X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u001d\u001a\u0004\u0018\u00010\u001eX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u001f\u001a\u0004\u0018\u00010\u0001X\u0082\u000e¢\u0006\u0002\n\u0000R\u0016\u0010 \u001a\n\u0012\u0004\u0012\u00020\t\u0018\u00010!X\u0082\u000e¢\u0006\u0002\n\u0000R\u0016\u0010\"\u001a\n\u0018\u00010#j\u0004\u0018\u0001`$X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010%\u001a\u00020&X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010'\u001a\u00020&X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010(\u001a\u00020)X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010*\u001a\u00020&X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010+\u001a\u00020)X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010,\u001a\u00020&X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010-\u001a\u00020\u0013X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010.\u001a\u00020&X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010/\u001a\u000200X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u00102\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00103\u001a\u00020&X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00104\u001a\u000205X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u00106\u001a\u000205X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u00107\u001a\u000205X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u00108\u001a\u000205X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u00109\u001a\u00020:X\u0082\u0004¢\u0006\u0004\n\u0002\u0010;¨\u0006Z"}, d2 = {"Lcom/zcplay/ext/blindspot/BlindSpotSignalMonitor;", "", "context", "Landroid/content/Context;", "host", "Lcom/zcplay/plugin/sdk/PluginRuntimeHost;", "onStateChanged", "Lkotlin/Function1;", "Lcom/zcplay/ext/blindspot/BlindSpotLiveState;", "", "<init>", "(Landroid/content/Context;Lcom/zcplay/plugin/sdk/PluginRuntimeHost;Lkotlin/jvm/functions/Function1;)V", "appContext", "kotlin.jvm.PlatformType", "mainHandler", "Landroid/os/Handler;", "stateMachine", "Lcom/zcplay/ext/blindspot/BlindSpotStateMachine;", "started", "", "bound", "observerRegistered", "ioExec", "Ljava/util/concurrent/ExecutorService;", "currentRemoteBinder", "Landroid/os/IBinder;", "activeDeathRecipient", "Landroid/os/IBinder$DeathRecipient;", "pilotProxy", "pilotUnregisterMethod", "Ljava/lang/reflect/Method;", "pilotWatcherProxy", "telemetrySpeedUnsub", "Lkotlin/Function0;", "onDemandTelemetryHandle", "Ljava/lang/AutoCloseable;", "Lkotlin/AutoCloseable;", "boundAtMs", "", "lastPilotCallbackAtMs", "latestTelemetrySpeedKmh", "", "lastTelemetrySpeedAtMs", "latestPilotSpeedKmh", "lastPilotSpeedAtMs", "signalActiveOrPending", "lastActiveSpeedPostAtMs", "activeSpeedSyncPending", "Ljava/util/concurrent/atomic/AtomicBoolean;", "isObserverReady", "lastEmitted", "lastSpeedOnlyEmitAtMs", "activeSpeedSyncRunnable", "Ljava/lang/Runnable;", "tickRunnable", "rebindRunnable", "heartbeatRunnable", "pilotConnection", "com/zcplay/ext/blindspot/BlindSpotSignalMonitor$pilotConnection$1", "Lcom/zcplay/ext/blindspot/BlindSpotSignalMonitor$pilotConnection$1;", "currentState", "updateConfig", "config", "Lcom/zcplay/ext/blindspot/BlindSpotStateConfig;", "start", "initialConfig", "stop", "detachCurrentBindingRunnable", "scheduleCleanRebind", "reason", "", "log", "msg", "subscribeOptionalTelemetrySpeed", "maybeScheduleActiveSpeedSync", "nowMs", "syncCachedSpeedIntoStateMachine", "ensureOnDemandTelemetryIfNeeded", "releaseOnDemandTelemetryIfHeld", "scheduleBindAsync", "initPilotObserverOnWorker", "binder", "writeDefaultReturnValue", "reply", "Landroid/os/Parcel;", "returnType", "Ljava/lang/Class;", "dispatchStateIfNeeded", "next", "Companion", BlindSpotExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class BlindSpotSignalMonitor {
     private static final long ACTIVE_SPEED_POST_MIN_INTERVAL_MS = 150;
     private static final long CONNECT_OBSERVER_TIMEOUT_MS = 8000;
 
-    /* JADX INFO: renamed from: Companion, reason: from kotlin metadata */
     public static final Companion INSTANCE = new Companion(null);
     private static final long HEARTBEAT_CHECK_INTERVAL_MS = 5000;
     private static final long HUD_SPEED_EMIT_MIN_INTERVAL_MS = 400;
@@ -93,7 +91,6 @@ public final class BlindSpotSignalMonitor {
     private volatile Function0<Unit> telemetrySpeedUnsub;
     private final Runnable tickRunnable;
 
-    /* JADX WARN: Multi-variable type inference failed */
     public BlindSpotSignalMonitor(Context context, PluginRuntimeHost pluginRuntimeHost, Function1<? super BlindSpotLiveState, Unit> function1) {
         Intrinsics.checkNotNullParameter(context, "context");
         Intrinsics.checkNotNullParameter(function1, "onStateChanged");
@@ -125,9 +122,6 @@ public final class BlindSpotSignalMonitor {
             }
         };
         this.heartbeatRunnable = new Runnable() { // from class: com.zcplay.ext.blindspot.BlindSpotSignalMonitor$heartbeatRunnable$1
-            /* JADX WARN: Code duplicated, block: B:29:0x0096  */
-            /* JADX WARN: Code duplicated, block: B:38:0x00c5  */
-            /* JADX WARN: Code duplicated, block: B:40:0x00cd  */
             @Override // java.lang.Runnable
             public void run() {
                 if (this.this$0.started) {
@@ -175,7 +169,6 @@ public final class BlindSpotSignalMonitor {
         blindSpotSignalMonitor.fpBootPilotObserverOnWorker(iBinder);
     }
 
-    /* JADX INFO: compiled from: BlindSpotSignalMonitor.kt */
     @Metadata(d1 = {"\u0000<\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0002\b\u0005\n\u0002\u0010\t\n\u0002\b\u0007\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u0002\n\u0002\b\u0004\b\u0086\u0003\u0018\u00002\u00020\u0001:\u0001\u001eB\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J&\u0010\u0016\u001a\u0004\u0018\u00010\u00132\u0006\u0010\u0017\u001a\u00020\u00182\u0012\u0010\u0019\u001a\u000e\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u001b0\u001aH\u0002J\u000e\u0010\u001c\u001a\u00020\u00152\u0006\u0010\u001d\u001a\u00020\u0018R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0007\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\t\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\n\u001a\u00020\u000bX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\f\u001a\u00020\u000bX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\r\u001a\u00020\u000bX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u000e\u001a\u00020\u000bX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u000f\u001a\u00020\u000bX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0010\u001a\u00020\u000bX\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0011\u001a\u00020\u000bX\u0082T¢\u0006\u0002\n\u0000R\u0010\u0010\u0012\u001a\u0004\u0018\u00010\u0013X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0014\u001a\u00020\u0015X\u0082\u000e¢\u0006\u0002\n\u0000¨\u0006\u001f"}, d2 = {"Lcom/zcplay/ext/blindspot/BlindSpotSignalMonitor$Companion;", "", "<init>", "()V", "TAG", "", "PILOT_PKG", "PILOT_SVC", "PILOT_DESC", "PILOT_WATCHER_DESC", "REBIND_BACKOFF_MS", "", "SPEED_FRESH_WINDOW_MS", "ON_DEMAND_TELEMETRY_STALE_MS", "ACTIVE_SPEED_POST_MIN_INTERVAL_MS", "HUD_SPEED_EMIT_MIN_INTERVAL_MS", "HEARTBEAT_CHECK_INTERVAL_MS", "CONNECT_OBSERVER_TIMEOUT_MS", "cachedReflection", "Lcom/zcplay/ext/blindspot/BlindSpotSignalMonitor$Companion$CachedPilotReflection;", "reflectionAttempted", "", "resolveCachedReflection", "appContext", "Landroid/content/Context;", "logFn", "Lkotlin/Function1;", "", "isPilotServiceAvailable", "context", "CachedPilotReflection", BlindSpotExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final class Companion {
         public /* synthetic */ Companion(DefaultConstructorMarker defaultConstructorMarker) {
@@ -185,7 +178,6 @@ public final class BlindSpotSignalMonitor {
         private Companion() {
         }
 
-        /* JADX INFO: compiled from: BlindSpotSignalMonitor.kt */
         @Metadata(d1 = {"\u0000<\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0010\b\n\u0002\b\u0002\n\u0002\u0010$\n\u0002\b\u001b\n\u0002\u0010\u000b\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0000\b\u0082\b\u0018\u00002\u00020\u0001Bg\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\n\u0010\u0006\u001a\u0006\u0012\u0002\b\u00030\u0007\u0012\u0006\u0010\b\u001a\u00020\u0005\u0012\b\u0010\t\u001a\u0004\u0018\u00010\u0005\u0012\b\u0010\n\u001a\u0004\u0018\u00010\u0005\u0012\u0006\u0010\u000b\u001a\u00020\f\u0012\u0006\u0010\r\u001a\u00020\f\u0012\u0016\u0010\u000e\u001a\u0012\u0012\u0004\u0012\u00020\f\u0012\b\u0012\u0006\u0012\u0002\b\u00030\u00070\u000f¢\u0006\u0004\b\u0010\u0010\u0011J\t\u0010 \u001a\u00020\u0003HÆ\u0003J\t\u0010!\u001a\u00020\u0005HÆ\u0003J\r\u0010\"\u001a\u0006\u0012\u0002\b\u00030\u0007HÆ\u0003J\t\u0010#\u001a\u00020\u0005HÆ\u0003J\u000b\u0010$\u001a\u0004\u0018\u00010\u0005HÆ\u0003J\u000b\u0010%\u001a\u0004\u0018\u00010\u0005HÆ\u0003J\t\u0010&\u001a\u00020\fHÆ\u0003J\t\u0010'\u001a\u00020\fHÆ\u0003J\u0019\u0010(\u001a\u0012\u0012\u0004\u0012\u00020\f\u0012\b\u0012\u0006\u0012\u0002\b\u00030\u00070\u000fHÆ\u0003J{\u0010)\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u00052\f\b\u0002\u0010\u0006\u001a\u0006\u0012\u0002\b\u00030\u00072\b\b\u0002\u0010\b\u001a\u00020\u00052\n\b\u0002\u0010\t\u001a\u0004\u0018\u00010\u00052\n\b\u0002\u0010\n\u001a\u0004\u0018\u00010\u00052\b\b\u0002\u0010\u000b\u001a\u00020\f2\b\b\u0002\u0010\r\u001a\u00020\f2\u0018\b\u0002\u0010\u000e\u001a\u0012\u0012\u0004\u0012\u00020\f\u0012\b\u0012\u0006\u0012\u0002\b\u00030\u00070\u000fHÆ\u0001J\u0013\u0010*\u001a\u00020+2\b\u0010,\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010-\u001a\u00020\fHÖ\u0001J\t\u0010.\u001a\u00020/HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0012\u0010\u0013R\u0011\u0010\u0004\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\u0014\u0010\u0015R\u0015\u0010\u0006\u001a\u0006\u0012\u0002\b\u00030\u0007¢\u0006\b\n\u0000\u001a\u0004\b\u0016\u0010\u0017R\u0011\u0010\b\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\u0018\u0010\u0015R\u0013\u0010\t\u001a\u0004\u0018\u00010\u0005¢\u0006\b\n\u0000\u001a\u0004\b\u0019\u0010\u0015R\u0013\u0010\n\u001a\u0004\u0018\u00010\u0005¢\u0006\b\n\u0000\u001a\u0004\b\u001a\u0010\u0015R\u0011\u0010\u000b\u001a\u00020\f¢\u0006\b\n\u0000\u001a\u0004\b\u001b\u0010\u001cR\u0011\u0010\r\u001a\u00020\f¢\u0006\b\n\u0000\u001a\u0004\b\u001d\u0010\u001cR!\u0010\u000e\u001a\u0012\u0012\u0004\u0012\u00020\f\u0012\b\u0012\u0006\u0012\u0002\b\u00030\u00070\u000f¢\u0006\b\n\u0000\u001a\u0004\b\u001e\u0010\u001f¨\u00060"}, d2 = {"Lcom/zcplay/ext/blindspot/BlindSpotSignalMonitor$Companion$CachedPilotReflection;", "", "classLoader", "Ljava/lang/ClassLoader;", "iPilotAsInterface", "Ljava/lang/reflect/Method;", "iWatcher", "Ljava/lang/Class;", "regMethod", "unregMethod", "getSpeedMethod", "txUnityFunc", "", "txCarSpeed", "methodReturnTypes", "", "<init>", "(Ljava/lang/ClassLoader;Ljava/lang/reflect/Method;Ljava/lang/Class;Ljava/lang/reflect/Method;Ljava/lang/reflect/Method;Ljava/lang/reflect/Method;IILjava/util/Map;)V", "getClassLoader", "()Ljava/lang/ClassLoader;", "getIPilotAsInterface", "()Ljava/lang/reflect/Method;", "getIWatcher", "()Ljava/lang/Class;", "getRegMethod", "getUnregMethod", "getGetSpeedMethod", "getTxUnityFunc", "()I", "getTxCarSpeed", "getMethodReturnTypes", "()Ljava/util/Map;", "component1", "component2", "component3", "component4", "component5", "component6", "component7", "component8", "component9", "copy", "equals", "", "other", "hashCode", "toString", "", BlindSpotExtensionPlugin.MODULE_ID}, k = 1, mv = {2, 2, 0}, xi = 48)
         private static final /* data */ class CachedPilotReflection {
             private final ClassLoader classLoader;
@@ -198,7 +190,6 @@ public final class BlindSpotSignalMonitor {
             private final int txUnityFunc;
             private final Method unregMethod;
 
-            /* JADX WARN: Multi-variable type inference failed */
             public static /* synthetic */ CachedPilotReflection copy$default(CachedPilotReflection cachedPilotReflection, ClassLoader classLoader, Method method, Class cls, Method method2, Method method3, Method method4, int i, int i2, Map map, int i3, Object obj) {
                 if ((i3 & 1) != 0) {
                     classLoader = cachedPilotReflection.classLoader;
@@ -236,12 +227,10 @@ public final class BlindSpotSignalMonitor {
                 return cachedPilotReflection.copy(classLoader, method, cls2, method2, method6, method5, i5, i4, map2);
             }
 
-            /* JADX INFO: renamed from: component1, reason: from getter */
             public final ClassLoader getClassLoader() {
                 return this.classLoader;
             }
 
-            /* JADX INFO: renamed from: component2, reason: from getter */
             public final Method getIPilotAsInterface() {
                 return this.iPilotAsInterface;
             }
@@ -250,27 +239,22 @@ public final class BlindSpotSignalMonitor {
                 return this.iWatcher;
             }
 
-            /* JADX INFO: renamed from: component4, reason: from getter */
             public final Method getRegMethod() {
                 return this.regMethod;
             }
 
-            /* JADX INFO: renamed from: component5, reason: from getter */
             public final Method getUnregMethod() {
                 return this.unregMethod;
             }
 
-            /* JADX INFO: renamed from: component6, reason: from getter */
             public final Method getGetSpeedMethod() {
                 return this.getSpeedMethod;
             }
 
-            /* JADX INFO: renamed from: component7, reason: from getter */
             public final int getTxUnityFunc() {
                 return this.txUnityFunc;
             }
 
-            /* JADX INFO: renamed from: component8, reason: from getter */
             public final int getTxCarSpeed() {
                 return this.txCarSpeed;
             }
@@ -311,7 +295,6 @@ public final class BlindSpotSignalMonitor {
                 return "CachedPilotReflection(classLoader=" + this.classLoader + ", iPilotAsInterface=" + this.iPilotAsInterface + ", iWatcher=" + this.iWatcher + ", regMethod=" + this.regMethod + ", unregMethod=" + this.unregMethod + ", getSpeedMethod=" + this.getSpeedMethod + ", txUnityFunc=" + this.txUnityFunc + ", txCarSpeed=" + this.txCarSpeed + ", methodReturnTypes=" + this.methodReturnTypes + ")";
             }
 
-            /* JADX WARN: Multi-variable type inference failed */
             public CachedPilotReflection(ClassLoader classLoader, Method method, Class<?> cls, Method method2, Method method3, Method method4, int i, int i2, Map<Integer, ? extends Class<?>> map) {
                 Intrinsics.checkNotNullParameter(classLoader, "classLoader");
                 Intrinsics.checkNotNullParameter(method, "iPilotAsInterface");
@@ -366,7 +349,6 @@ public final class BlindSpotSignalMonitor {
             }
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
         public final synchronized CachedPilotReflection fpLocateCachedReflection(Context context, Function1<? super String, Unit> function1) {
             CachedPilotReflection cachedPilotReflection;
             CachedPilotReflection cachedPilotReflection2;
@@ -551,7 +533,6 @@ public final class BlindSpotSignalMonitor {
         return this.started && this.observerRegistered;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void activeSpeedSyncRunnable$lambda$1(BlindSpotSignalMonitor blindSpotSignalMonitor) {
         BlindSpotLiveState blindSpotLiveStateFpReconcileCachedVelIntoPhaseMachine;
         blindSpotSignalMonitor.activeSpeedSyncPending.set(false);
@@ -560,7 +541,6 @@ public final class BlindSpotSignalMonitor {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void tickRunnable$lambda$2(BlindSpotSignalMonitor blindSpotSignalMonitor) {
         if (blindSpotSignalMonitor.started) {
             long jElapsedRealtime = SystemClock.elapsedRealtime();
@@ -569,7 +549,6 @@ public final class BlindSpotSignalMonitor {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void rebindRunnable$lambda$3(BlindSpotSignalMonitor blindSpotSignalMonitor) {
         if (!blindSpotSignalMonitor.started || blindSpotSignalMonitor.bound) {
             return;
@@ -577,7 +556,6 @@ public final class BlindSpotSignalMonitor {
         blindSpotSignalMonitor.fpQueueWireAsync();
     }
 
-    /* JADX INFO: renamed from: fpActivePhase, reason: from getter */
     public final BlindSpotLiveState getLastEmitted() {
         return this.lastEmitted;
     }
@@ -592,7 +570,6 @@ public final class BlindSpotSignalMonitor {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void updateConfig$lambda$4(BlindSpotSignalMonitor blindSpotSignalMonitor, BlindSpotStateConfig blindSpotStateConfig) {
         blindSpotSignalMonitor.fpRoutePhaseIfNeeded(blindSpotSignalMonitor.stateMachine.updateConfig(blindSpotStateConfig, SystemClock.elapsedRealtime()));
     }
@@ -629,14 +606,12 @@ public final class BlindSpotSignalMonitor {
         fpQueueWireAsync();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Thread start$lambda$6(Runnable runnable) {
         Thread thread = new Thread(runnable, "zcarplay-blindspot-ipc");
         thread.setDaemon(true);
         return thread;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void start$lambda$7(BlindSpotSignalMonitor blindSpotSignalMonitor, BlindSpotStateConfig blindSpotStateConfig) {
         blindSpotSignalMonitor.fpRoutePhaseIfNeeded(blindSpotSignalMonitor.stateMachine.updateConfig(blindSpotStateConfig, SystemClock.elapsedRealtime()));
         blindSpotSignalMonitor.mainHandler.removeCallbacks(blindSpotSignalMonitor.heartbeatRunnable);
@@ -713,7 +688,6 @@ public final class BlindSpotSignalMonitor {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void stop$lambda$10(BlindSpotSignalMonitor blindSpotSignalMonitor, Runnable runnable, AutoCloseable autoCloseable) {
         Unit unit;
         try {
@@ -732,7 +706,6 @@ public final class BlindSpotSignalMonitor {
         runnable.run();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void stop$lambda$13(BlindSpotSignalMonitor blindSpotSignalMonitor) {
         BlindSpotLiveState blindSpotLiveStateReset = blindSpotSignalMonitor.stateMachine.reset(SystemClock.elapsedRealtime());
         blindSpotSignalMonitor.lastEmitted = blindSpotLiveStateReset;
@@ -763,7 +736,6 @@ public final class BlindSpotSignalMonitor {
         };
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void detachCurrentBindingRunnable$lambda$17(IBinder iBinder, IBinder.DeathRecipient deathRecipient, BlindSpotSignalMonitor blindSpotSignalMonitor, Object obj, Method method, Object obj2, boolean z) {
         if (iBinder != null && deathRecipient != null) {
             try {
@@ -795,7 +767,6 @@ public final class BlindSpotSignalMonitor {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void fpQueueTidyRebind(String str) {
         Object obj;
         if (this.started) {
@@ -825,7 +796,6 @@ public final class BlindSpotSignalMonitor {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void scheduleCleanRebind$lambda$19(BlindSpotSignalMonitor blindSpotSignalMonitor) {
         if (blindSpotSignalMonitor.started) {
             blindSpotSignalMonitor.fpRoutePhaseIfNeeded(blindSpotSignalMonitor.stateMachine.reset(SystemClock.elapsedRealtime()));
@@ -834,12 +804,10 @@ public final class BlindSpotSignalMonitor {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void log(String msg) {
         BlindSpotDiagLog.INSTANCE.i(this.host, TAG, msg);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void fpSubscribeOptionalTelemetryVel() {
         if (this.telemetrySpeedUnsub != null) {
             return;
@@ -863,7 +831,6 @@ public final class BlindSpotSignalMonitor {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final Unit subscribeOptionalTelemetrySpeed$lambda$21$lambda$20(BlindSpotSignalMonitor blindSpotSignalMonitor, float f) {
         if (!blindSpotSignalMonitor.started) {
             return Unit.INSTANCE;
@@ -882,7 +849,6 @@ public final class BlindSpotSignalMonitor {
         return Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void fpMaybeQueueLiveVelReconcile(long j) {
         if (j - this.lastActiveSpeedPostAtMs >= ACTIVE_SPEED_POST_MIN_INTERVAL_MS && this.activeSpeedSyncPending.compareAndSet(false, true)) {
             this.lastActiveSpeedPostAtMs = j;
@@ -890,7 +856,6 @@ public final class BlindSpotSignalMonitor {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final BlindSpotLiveState fpReconcileCachedVelIntoPhaseMachine(long j) {
         ResolvedBlindSpotSpeed resolvedBlindSpotSpeedFpSelectBestSideZoneVel = BlindSpotSignalMonitorKt.fpSelectBestSideZoneVel(this.latestTelemetrySpeedKmh, this.lastTelemetrySpeedAtMs, this.latestPilotSpeedKmh, this.lastPilotSpeedAtMs, j, SPEED_FRESH_WINDOW_MS);
         if (resolvedBlindSpotSpeedFpSelectBestSideZoneVel == null) {
@@ -941,7 +906,6 @@ public final class BlindSpotSignalMonitor {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void ensureOnDemandTelemetryIfNeeded$lambda$25$lambda$24(BlindSpotSignalMonitor blindSpotSignalMonitor, VehicleTelemetryController vehicleTelemetryController) {
         if (blindSpotSignalMonitor.started && blindSpotSignalMonitor.signalActiveOrPending && blindSpotSignalMonitor.onDemandTelemetryHandle == null) {
             try {
@@ -993,7 +957,6 @@ public final class BlindSpotSignalMonitor {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void releaseOnDemandTelemetryIfHeld$lambda$28$lambda$27(BlindSpotSignalMonitor blindSpotSignalMonitor, AutoCloseable autoCloseable) {
         try {
             Result.Companion companion = Result.Companion;
@@ -1018,7 +981,6 @@ public final class BlindSpotSignalMonitor {
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void scheduleBindAsync$lambda$30(BlindSpotSignalMonitor blindSpotSignalMonitor) {
         if (!blindSpotSignalMonitor.started || blindSpotSignalMonitor.bound) {
             return;
@@ -1040,7 +1002,6 @@ public final class BlindSpotSignalMonitor {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void fpBootPilotObserverOnWorker(IBinder iBinder) {
         Throwable th;
         Object obj;
@@ -1145,9 +1106,6 @@ public final class BlindSpotSignalMonitor {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX WARN: Can't fix incorrect switch cases order, some code will duplicate */
-    /* JADX WARN: Failed to restore switch over string. Please report as a decompilation issue */
     public static final Object initPilotObserverOnWorker$lambda$34(BlindSpotSignalMonitor$initPilotObserverOnWorker$watcherBinder$1 blindSpotSignalMonitor$initPilotObserverOnWorker$watcherBinder$1, Object obj, Method method, Object[] objArr) {
         String name = method.getName();
         if (name != null) {
@@ -1177,7 +1135,6 @@ public final class BlindSpotSignalMonitor {
         return null;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void fpEmitBaseReturnVal(Parcel parcel, Class<?> cls) {
         if (cls == null || Intrinsics.areEqual(cls, Void.TYPE)) {
             return;
@@ -1203,7 +1160,6 @@ public final class BlindSpotSignalMonitor {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void fpRoutePhaseIfNeeded(BlindSpotLiveState blindSpotLiveState) {
         long jElapsedRealtime = SystemClock.elapsedRealtime();
         boolean z = false;

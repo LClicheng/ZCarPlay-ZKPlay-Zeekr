@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.update;
 
-/* JADX INFO: compiled from: UpdateViews.kt */
 @kotlin.Metadata(d1 = {"\u0000B\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0002\b\u0005\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\u0010\u0002\n\u0002\b\u0004\n\u0002\u0010\u0007\n\u0000\n\u0002\u0010\b\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\n\b\u0010\u0018\u00002\u00020\u0001Bi\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\u0006\u0010\u0006\u001a\u00020\u0005\u0012\u0006\u0010\u0007\u001a\u00020\u0005\u0012\u0006\u0010\b\u001a\u00020\u0005\u0012\b\b\u0002\u0010\t\u001a\u00020\u0005\u0012\b\b\u0002\u0010\n\u001a\u00020\u000b\u0012\b\b\u0002\u0010\f\u001a\u00020\u000b\u0012\f\u0010\r\u001a\b\u0012\u0004\u0012\u00020\u000f0\u000e\u0012\f\u0010\u0010\u001a\b\u0012\u0004\u0012\u00020\u000f0\u000e¢\u0006\u0004\b\u0011\u0010\u0012J\u0010\u0010\u0015\u001a\u00020\u00162\u0006\u0010\u0017\u001a\u00020\u0016H\u0002J\u0018\u0010!\u001a\u00020\u000f2\u0006\u0010\"\u001a\u00020\u00162\u0006\u0010#\u001a\u00020\u0016H\u0014R\u000e\u0010\b\u001a\u00020\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\t\u001a\u00020\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\f\u001a\u00020\u000bX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0013\u001a\u00020\u0014X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0018\u001a\u00020\u0016X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0019\u001a\u00020\u001aX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u001b\u001a\u00020\u001aX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u001c\u001a\u00020\u0001X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u001d\u001a\u00020\u0001X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u001e\u001a\u00020\u001aX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u001f\u001a\u00020\u001aX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010 \u001a\u00020\u0016X\u0082\u000e¢\u0006\u0002\n\u0000¨\u0006$"}, d2 = {"Lcom/shilapi/xcertplay/update/CarNoticeBanner;", "Landroid/widget/LinearLayout;", "activity", "Landroid/app/Activity;", "headlineText", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "detailText", "secondaryText", "primaryWideText", "primaryCompactText", "night", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "compactScale", "onSecondary", "Lkotlin/Function0;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "onPrimary", "<init>", "(Landroid/app/Activity;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ZZLkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;)V", "density", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "dp", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "n", "ink", "headline", "Landroid/widget/TextView;", "detail", "message", "buttons", "secondary", "primary", "sizing", "onMeasure", "widthMeasureSpec", "heightMeasureSpec", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public class CarNoticeBanner extends android.widget.LinearLayout {
     private final android.widget.LinearLayout buttons;
@@ -20,7 +19,6 @@ public class CarNoticeBanner extends android.widget.LinearLayout {
         this(activity, str, str2, str3, str4, (i & 32) != 0 ? str4 : str5, (i & 64) != 0 ? true : z, (i & 128) != 0 ? activity instanceof com.shilapi.xcertplay.DiPlayActivity : z2, function0, function1);
     }
 
-    /* JADX WARN: Illegal instructions before constructor call */
     public CarNoticeBanner(android.app.Activity activity, java.lang.String str, java.lang.String str2, java.lang.String str3, java.lang.String str4, java.lang.String str5, boolean z, boolean z2, final kotlin.jvm.functions.Function0<kotlin.Unit> function0, final kotlin.jvm.functions.Function0<kotlin.Unit> function1) {
         android.graphics.drawable.GradientDrawable gradientDrawableFpSubCtrl;
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(activity, "activity");
@@ -130,9 +128,6 @@ public class CarNoticeBanner extends android.widget.LinearLayout {
         return kotlin.math.MathKt.roundToInt(n * this.density);
     }
 
-    /* JADX WARN: Code duplicated, block: B:16:0x0056  */
-    /* JADX WARN: Code duplicated, block: B:19:0x0064  */
-    /* JADX WARN: Code duplicated, block: B:20:0x0066  */
     @Override // android.widget.LinearLayout, android.view.View
     protected void onMeasure(int widthMeasureSpec, int heightMeasureSpec) {
         int i;

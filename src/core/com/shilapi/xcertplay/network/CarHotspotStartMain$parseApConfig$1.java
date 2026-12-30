@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.network;
 
-/* JADX INFO: compiled from: CarHotspotStartMain.kt */
 @kotlin.Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
 final /* synthetic */ class CarHotspotStartMain$parseApConfig$1 extends kotlin.jvm.internal.FunctionReferenceImpl implements kotlin.jvm.functions.Function1<java.lang.String, java.lang.String> {
     public static final com.shilapi.xcertplay.network.CarHotspotStartMain$parseApConfig$1 INSTANCE = new com.shilapi.xcertplay.network.CarHotspotStartMain$parseApConfig$1();

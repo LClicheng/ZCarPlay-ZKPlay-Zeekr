@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay.airplay;
 
-/* JADX INFO: compiled from: AirPlayIapTunnelStream.kt */
 @kotlin.Metadata(d1 = {"\u0000\\\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u0012\n\u0002\u0010\t\n\u0002\u0010\u000b\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\b\n\u0002\b\u0002\n\u0002\u0010\u0003\n\u0000\n\u0002\u0010\u000e\n\u0002\b\u0002\n\u0002\u0010\u0002\n\u0002\b\u000b\n\u0002\u0018\u0002\n\u0002\b\u0004\b\u0000\u0018\u0000 )2\u00020\u0001:\u0001)B3\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\u001a\b\u0002\u0010\u0006\u001a\u0014\u0012\u0004\u0012\u00020\b\u0012\u0004\u0012\u00020\t\u0012\u0004\u0012\u00020\n0\u0007¢\u0006\u0004\b\u000b\u0010\fJ\u0006\u0010\u0018\u001a\u00020\u0012J\u0010\u0010\u0019\u001a\u00020\u001a2\u0006\u0010\u001b\u001a\u00020\bH\u0016J\u001a\u0010\u001c\u001a\u0004\u0018\u00010\b2\u0006\u0010\u001d\u001a\u00020\u00122\u0006\u0010\u001e\u001a\u00020\tH\u0016J\b\u0010\u001f\u001a\u00020\u001aH\u0016J\u0010\u0010 \u001a\u00020\u001a2\u0006\u0010!\u001a\u00020\bH\u0002J\u0012\u0010\"\u001a\u00020\n2\b\u0010#\u001a\u0004\u0018\u00010\u0015H\u0002J\b\u0010$\u001a\u00020\u001aH\u0002J\b\u0010%\u001a\u00020&H\u0002J\b\u0010'\u001a\u00020\u0017H\u0002J\u0012\u0010(\u001a\u0004\u0018\u00010\b2\u0006\u0010\u001d\u001a\u00020\u0012H\u0002R\u000e\u0010\u0002\u001a\u00020\u0003X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R \u0010\u0006\u001a\u0014\u0012\u0004\u0012\u00020\b\u0012\u0004\u0012\u00020\t\u0012\u0004\u0012\u00020\n0\u0007X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\r\u001a\u00020\u000eX\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\u000f\u001a\b\u0012\u0004\u0012\u00020\b0\u0010X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0011\u001a\u00020\u0012X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u0013\u001a\u00020\nX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u0014\u001a\u0004\u0018\u00010\u0015X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010\u0016\u001a\u0004\u0018\u00010\u0017X\u0082\u000e¢\u0006\u0002\n\u0000¨\u0006*"}, d2 = {"Lcom/shilapi/xcertplay/airplay/AirPlayIapTunnelStream;", "Lcom/shilapi/xcertplay/transport/BlockingDuplexByteStream;", "session", "Lcom/shilapi/xcertplay/airplay/AirPlaySession;", "tunnel", "Lcom/shilapi/xcertplay/airplay/IapTunnel;", "sendCommand", "Lkotlin/Function2;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Lcom/shilapi/xcertplay/airplay/AirPlaySession;Lcom/shilapi/xcertplay/airplay/IapTunnel;Lkotlin/jvm/functions/Function2;)V", "lock", "Ljava/lang/Object;", "pending", "Ljava/util/ArrayDeque;", "pendingBytes", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "closed", "terminalFailure", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "closeLocation", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "listen", "send", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "data", "recv", "maxBytes", "timeoutMillis", "close", "offer", "bytes", "markFailed", "cause", "throwTerminalFailureLocked", "closedFailureLocked", "Ljava/io/IOException;", "closeCaller", "takePendingLocked", "Companion", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class AirPlayIapTunnelStream implements com.shilapi.xcertplay.transport.BlockingDuplexByteStream {
     private static final com.shilapi.xcertplay.airplay.AirPlayIapTunnelStream.Companion Companion = new com.shilapi.xcertplay.airplay.AirPlayIapTunnelStream.Companion(null);
@@ -27,7 +26,6 @@ public final class AirPlayIapTunnelStream implements com.shilapi.xcertplay.trans
     private java.lang.Throwable terminalFailure;
     private final com.shilapi.xcertplay.airplay.IapTunnel tunnel;
 
-    /* JADX WARN: Multi-variable type inference failed */
     public AirPlayIapTunnelStream(com.shilapi.xcertplay.airplay.AirPlaySession airPlaySession, com.shilapi.xcertplay.airplay.IapTunnel iapTunnel, kotlin.jvm.functions.Function2<? super byte[], ? super java.lang.Long, java.lang.Boolean> function2) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(airPlaySession, "session");
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(iapTunnel, "tunnel");
@@ -47,7 +45,6 @@ public final class AirPlayIapTunnelStream implements com.shilapi.xcertplay.trans
         } : function2);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean _init_$lambda$0(com.shilapi.xcertplay.airplay.AirPlaySession airPlaySession, byte[] bArr, long j) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(bArr, "data");
         return airPlaySession.fpTransmitIapPacket(bArr, j);
@@ -168,7 +165,6 @@ public final class AirPlayIapTunnelStream implements com.shilapi.xcertplay.trans
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final void offer(byte[] bytes) {
         if (bytes.length == 0) {
             return;
@@ -192,7 +188,6 @@ public final class AirPlayIapTunnelStream implements com.shilapi.xcertplay.trans
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public final boolean fpFlagFailed(java.lang.Throwable th) {
         synchronized (this.lock) {
             if (!this.closed && this.terminalFailure == null) {
@@ -239,7 +234,6 @@ public final class AirPlayIapTunnelStream implements com.shilapi.xcertplay.trans
         }, 30, (java.lang.Object) null);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final java.lang.CharSequence closeCaller$lambda$12(java.lang.StackTraceElement stackTraceElement) {
         java.lang.String className = stackTraceElement.getClassName();
         kotlin.jvm.internal.Intrinsics.checkNotNullExpressionValue(className, "getClassName(...)");
@@ -263,7 +257,6 @@ public final class AirPlayIapTunnelStream implements com.shilapi.xcertplay.trans
         return bArrCopyOf;
     }
 
-    /* JADX INFO: compiled from: AirPlayIapTunnelStream.kt */
     @kotlin.Metadata(d1 = {"\u0000\"\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\b\n\u0000\n\u0002\u0010\t\n\u0002\b\u0003\n\u0002\u0010\u0012\n\u0002\b\u0003\b\u0082\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003R\u000e\u0010\u0004\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0007X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\u0007X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\t\u001a\u00020\u0007X\u0086T¢\u0006\u0002\n\u0000R\u0011\u0010\n\u001a\u00020\u000b¢\u0006\b\n\u0000\u001a\u0004\b\f\u0010\r¨\u0006\u000e"}, d2 = {"Lcom/shilapi/xcertplay/airplay/AirPlayIapTunnelStream$Companion;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "MAX_PENDING_BYTES", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "PEER_CONNECT_TIMEOUT_MILLIS", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "EVENT_READY_TIMEOUT_MILLIS", "NANOS_PER_MILLISECOND", "EMPTY", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "getEMPTY", "()[B", "shared"}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static final class Companion {
         public /* synthetic */ Companion(kotlin.jvm.internal.DefaultConstructorMarker defaultConstructorMarker) {

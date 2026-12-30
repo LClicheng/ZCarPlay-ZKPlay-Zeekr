@@ -1,11 +1,9 @@
 package com.shilapi.xcertplay;
 
-/* JADX INFO: compiled from: MapTuning.kt */
 @kotlin.Metadata(d1 = {"\u0000 \n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0002\b\u0002\bÀ\u0002\u0018\u00002\u00020\u0001:\u0001\nB\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0010\u0010\u0004\u001a\u00020\u00052\u0006\u0010\u0006\u001a\u00020\u0007H\u0002J\u000e\u0010\b\u001a\u00020\t2\u0006\u0010\u0006\u001a\u00020\u0007¨\u0006\u000b"}, d2 = {"Lcom/shilapi/xcertplay/MapTuningCopy;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "lang", "Lcom/shilapi/xcertplay/MapTuningCopy$Lang;", "locale", "Ljava/util/Locale;", "widthExpandTitle", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "Lang", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class MapTuningCopy {
     public static final com.shilapi.xcertplay.MapTuningCopy INSTANCE = new com.shilapi.xcertplay.MapTuningCopy();
 
-    /* JADX INFO: compiled from: MapTuning.kt */
     @kotlin.Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0010\u0010\n\u0002\b\u000f\b\u0082\u0081\u0002\u0018\u00002\b\u0012\u0004\u0012\u00020\u00000\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003j\u0002\b\u0004j\u0002\b\u0005j\u0002\b\u0006j\u0002\b\u0007j\u0002\b\bj\u0002\b\tj\u0002\b\nj\u0002\b\u000bj\u0002\b\fj\u0002\b\rj\u0002\b\u000ej\u0002\b\u000f¨\u0006\u0010"}, d2 = {"Lcom/shilapi/xcertplay/MapTuningCopy$Lang;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "(Ljava/lang/String;I)V", "ZH_CN", "ZH_TW", "DE", "JA", "KO", "ES", "IT", "RU", "TR", "UK", "AR", "EN", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     private enum Lang {
         ZH_CN,
@@ -28,7 +26,6 @@ public final class MapTuningCopy {
         }
     }
 
-    /* JADX INFO: compiled from: MapTuning.kt */
     @kotlin.Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
     public static final /* synthetic */ class WhenMappings {
         public static final /* synthetic */ int[] $EnumSwitchMapping$0;
@@ -152,7 +149,6 @@ public final class MapTuningCopy {
         return com.shilapi.xcertplay.MapTuningCopy.Lang.EN;
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     public final java.lang.String fpSpanExpandHeading(java.util.Locale locale) throws kotlin.NoWhenBranchMatchedException {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(locale, "locale");
         switch (com.shilapi.xcertplay.MapTuningCopy.WhenMappings.$EnumSwitchMapping$0[lang(locale).ordinal()]) {

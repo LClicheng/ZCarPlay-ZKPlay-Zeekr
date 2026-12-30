@@ -8,11 +8,9 @@ import kotlin.jvm.internal.Intrinsics;
 import kotlin.math.MathKt;
 import kotlin.ranges.RangesKt;
 
-/* JADX INFO: compiled from: CinemaFloatingWindowView.kt */
 @Metadata(d1 = {"\u0000&\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\b\n\u0002\b\u0007\n\u0002\u0018\u0002\n\u0002\b\n\n\u0002\u0010\u000b\n\u0002\b\u0003\u001a:\u0010\u0000\u001a\u00020\u00012\b\u0010\u0002\u001a\u0004\u0018\u00010\u00032\u0006\u0010\u0004\u001a\u00020\u00052\u0006\u0010\u0006\u001a\u00020\u00052\u0006\u0010\u0007\u001a\u00020\u00052\u0006\u0010\b\u001a\u00020\u00052\u0006\u0010\t\u001a\u00020\u0005H\u0000\u001aP\u0010\n\u001a\u00020\u00012\u0006\u0010\u000b\u001a\u00020\u00012\u0006\u0010\f\u001a\u00020\r2\u0006\u0010\u000e\u001a\u00020\u00052\u0006\u0010\u000f\u001a\u00020\u00052\u0006\u0010\u0004\u001a\u00020\u00052\u0006\u0010\u0006\u001a\u00020\u00052\u0006\u0010\u0007\u001a\u00020\u00052\u0006\u0010\b\u001a\u00020\u00052\u0006\u0010\t\u001a\u00020\u0005H\u0000\u001a8\u0010\u0010\u001a\u00020\u00012\u0006\u0010\u0011\u001a\u00020\u00052\u0006\u0010\u0004\u001a\u00020\u00052\u0006\u0010\u0006\u001a\u00020\u00052\u0006\u0010\u0007\u001a\u00020\u00052\u0006\u0010\b\u001a\u00020\u00052\u0006\u0010\t\u001a\u00020\u0005H\u0000\u001aP\u0010\u0012\u001a\u00020\u00012\u0006\u0010\u0013\u001a\u00020\u00012\u0006\u0010\u0014\u001a\u00020\u00052\u0006\u0010\u0015\u001a\u00020\u00052\u0006\u0010\u0016\u001a\u00020\u00052\u0006\u0010\u0004\u001a\u00020\u00052\u0006\u0010\u0006\u001a\u00020\u00052\u0006\u0010\u0007\u001a\u00020\u00052\u0006\u0010\b\u001a\u00020\u00052\u0006\u0010\t\u001a\u00020\u0005H\u0000\u001a\u0018\u0010\u0017\u001a\u00020\u00182\u0006\u0010\u0019\u001a\u00020\u00052\u0006\u0010\u001a\u001a\u00020\u0005H\u0000¨\u0006\u001b"}, d2 = {"resolveFloatingWindowBounds", "Lcom/zcplay/ext/cinema/ResolvedCinemaWindowRect;", "saved", "Lcom/zcplay/ext/cinema/RememberedCinemaWindowBounds;", "viewportW", "", "viewportH", "minW", "minH", "marginPx", "computeResizedCinemaWindowRect", "startRect", "corner", "Lcom/zcplay/ext/cinema/CinemaResizeCorner;", "dx", "dy", "computePresetCinemaWindowRect", "presetIndex", "computeAspectSnappedWindowRect", "currentRect", "videoW", "videoH", "rotationDegrees", "cinemaCompactControls", "", "windowWidthPx", "wideMinimumPx", AirPlayCinemaExtensionPlugin.MODULE_ID}, k = 2, mv = {2, 2, 0}, xi = 48)
 public final class CinemaFloatingWindowViewKt {
 
-    /* JADX INFO: compiled from: CinemaFloatingWindowView.kt */
     @Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
     public static final /* synthetic */ class WhenMappings {
         public static final /* synthetic */ int[] $EnumSwitchMapping$0;
@@ -58,7 +56,6 @@ public final class CinemaFloatingWindowViewKt {
         return new ResolvedCinemaWindowRect(RangesKt.coerceIn(MathKt.roundToInt(rememberedCinemaWindowBounds.getLeftPx() * viewportWidthPx), iCoerceAtMost, RangesKt.coerceAtLeast((iCoerceAtLeast - iCoerceIn5) - iCoerceAtMost, iCoerceAtMost)), RangesKt.coerceIn(MathKt.roundToInt(rememberedCinemaWindowBounds.getTopPx() * viewportHeightPx), iCoerceAtMost, RangesKt.coerceAtLeast((iCoerceAtLeast2 - iCoerceIn6) - iCoerceAtMost, iCoerceAtMost)), iCoerceIn5, iCoerceIn6);
     }
 
-    /* JADX INFO: Thrown type has an unknown type hierarchy: kotlin.NoWhenBranchMatchedException */
     public static final ResolvedCinemaWindowRect fpDeriveResizedTheaterViewportRect(ResolvedCinemaWindowRect resolvedCinemaWindowRect, CinemaResizeCorner cinemaResizeCorner, int i, int i2, int i3, int i4, int i5, int i6, int i7) throws NoWhenBranchMatchedException {
         Intrinsics.checkNotNullParameter(resolvedCinemaWindowRect, "startRect");
         Intrinsics.checkNotNullParameter(cinemaResizeCorner, "corner");

@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay;
 
-/* JADX INFO: compiled from: AppLocale.kt */
 @kotlin.Metadata(d1 = {"\u0000B\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0002\b\r\n\u0002\u0010 \n\u0002\b\u0007\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0010\u0002\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\bÆ\u0002\u0018\u00002\u00020\u0001:\u0001*B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u000e\u0010\u0019\u001a\u00020\u00052\u0006\u0010\u001a\u001a\u00020\u001bJ\u0015\u0010\u001c\u001a\u00020\u001d2\u0006\u0010\u001a\u001a\u00020\u001bH\u0000¢\u0006\u0002\b\u001eJ\u0016\u0010\u001f\u001a\u00020 2\u0006\u0010\u001a\u001a\u00020\u001b2\u0006\u0010!\u001a\u00020\u0005J\u000e\u0010\"\u001a\u00020\u001b2\u0006\u0010\u001a\u001a\u00020\u001bJ\u000e\u0010#\u001a\u00020\u001d2\u0006\u0010\u001a\u001a\u00020\u001bJ\u000e\u0010$\u001a\u00020 2\u0006\u0010%\u001a\u00020&J\u0016\u0010'\u001a\u00020\u00052\u0006\u0010\u001a\u001a\u00020\u001b2\u0006\u0010!\u001a\u00020\u0005J\u0012\u0010(\u001a\u0004\u0018\u00010)2\u0006\u0010!\u001a\u00020\u0005H\u0002R\u000e\u0010\u0004\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0007\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\t\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\n\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u000b\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\f\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\r\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u000e\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u000f\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0010\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0011\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u0017\u0010\u0012\u001a\b\u0012\u0004\u0012\u00020\u00050\u0013¢\u0006\b\n\u0000\u001a\u0004\b\u0014\u0010\u0015R\u000e\u0010\u0016\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0017\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000R\u000e\u0010\u0018\u001a\u00020\u0005X\u0082T¢\u0006\u0002\n\u0000¨\u0006+"}, d2 = {"Lcom/shilapi/xcertplay/AppLocale;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "SYSTEM", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "ENGLISH", "SIMPLIFIED_CHINESE", "TRADITIONAL_CHINESE", "ARABIC", "RUSSIAN", "SPANISH", "UKRAINIAN", "JAPANESE", "KOREAN", "ITALIAN", "TURKISH", "GERMAN", "ALL", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "getALL", "()Ljava/util/List;", "PREFS", "KEY_LANGUAGE", "KEY_MIGRATED", "preference", "context", "Landroid/content/Context;", "usesGerman", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "usesGerman$common", "save", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "language", "wrap", "enforce", "showPicker", "activity", "Landroid/app/Activity;", "displayName", "locale", "Ljava/util/Locale;", "Api33LocaleManager", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class AppLocale {
     private static final java.lang.String KEY_LANGUAGE = "app_language";
@@ -29,7 +28,6 @@ public final class AppLocale {
         return ALL;
     }
 
-    /* JADX INFO: compiled from: AppLocale.kt */
     @kotlin.Metadata(d1 = {"\u0000 \n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0002\n\u0002\b\u0002\bÃ\u0002\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u000e\u0010\u0004\u001a\u00020\u00052\u0006\u0010\u0006\u001a\u00020\u0007J\u0016\u0010\b\u001a\u00020\t2\u0006\u0010\u0006\u001a\u00020\u00072\u0006\u0010\n\u001a\u00020\u0005¨\u0006\u000b"}, d2 = {"Lcom/shilapi/xcertplay/AppLocale$Api33LocaleManager;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "getApplicationLocales", "Landroid/os/LocaleList;", "context", "Landroid/content/Context;", "setApplicationLocales", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "locales", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static final class Api33LocaleManager {
         public static final com.shilapi.xcertplay.AppLocale.Api33LocaleManager INSTANCE = new com.shilapi.xcertplay.AppLocale.Api33LocaleManager();
@@ -192,7 +190,6 @@ public final class AppLocale {
         }).setNegativeButton(com.shilapi.xcertplay.host.R.string.common_cancel, (android.content.DialogInterface.OnClickListener) null).show();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void showPicker$lambda$6(kotlin.jvm.internal.Ref.IntRef intRef, android.app.Activity activity, android.content.DialogInterface dialogInterface, int i) {
         com.shilapi.xcertplay.AppLocale appLocale = INSTANCE;
         java.lang.String str = ALL.get(intRef.element);
@@ -206,8 +203,6 @@ public final class AppLocale {
         }
     }
 
-    /* JADX WARN: Can't fix incorrect switch cases order, some code will duplicate */
-    /* JADX WARN: Code duplicated, block: B:70:0x00bd A[RETURN] */
     public final java.lang.String displayName(android.content.Context context, java.lang.String language) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(context, "context");
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(language, "language");
@@ -250,7 +245,6 @@ public final class AppLocale {
         }
     }
 
-    /* JADX WARN: Failed to restore switch over string. Please report as a decompilation issue */
     private final java.util.Locale locale(java.lang.String language) {
         switch (language.hashCode()) {
             case 3121:

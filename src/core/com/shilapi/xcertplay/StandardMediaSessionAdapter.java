@@ -1,6 +1,5 @@
 package com.shilapi.xcertplay;
 
-/* JADX INFO: compiled from: StandardMediaSessionAdapter.kt */
 @kotlin.Metadata(d1 = {"\u0000²\u0001\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\b\n\u0002\u0010\u000e\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0002\b\u0005\n\u0002\u0010\t\n\u0002\b\r\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\n\n\u0002\u0010#\n\u0002\b\u0015\n\u0002\u0018\u0002\n\u0002\b\n\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b;\n\u0002\u0018\u0002\n\u0002\b!\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0004\b\u0000\u0018\u0000 Ì\u00012\u00060\u0001j\u0002`\u00022\u00020\u0003:\u0004Ë\u0001Ì\u0001BW\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\u0018\u0010\u0006\u001a\u0014\u0012\u0004\u0012\u00020\b\u0012\u0004\u0012\u00020\t\u0012\u0004\u0012\u00020\n0\u0007\u0012\u0012\u0010\u000b\u001a\u000e\u0012\u0004\u0012\u00020\b\u0012\u0004\u0012\u00020\n0\f\u0012\b\b\u0002\u0010\r\u001a\u00020\b\u0012\u000e\b\u0002\u0010\u000e\u001a\b\u0012\u0004\u0012\u00020\n0\u000f¢\u0006\u0004\b\u0010\u0010\u0011J\u0012\u0010p\u001a\u0004\u0018\u00010-2\u0006\u0010q\u001a\u00020\u001fH\u0002J\b\u0010r\u001a\u00020\nH\u0002J\u000e\u0010s\u001a\u00020\n2\u0006\u0010t\u001a\u00020\u0019J\u000e\u0010u\u001a\u00020\u00192\u0006\u0010v\u001a\u00020\bJ\u0006\u0010w\u001a\u00020\nJ\u000e\u0010x\u001a\u00020\u00192\u0006\u0010y\u001a\u00020\tJ\u000e\u0010z\u001a\u00020\u00192\u0006\u0010y\u001a\u00020\tJ\u0010\u0010{\u001a\u00020\u00192\b\b\u0002\u0010|\u001a\u00020\u0019J/\u0010}\u001a\u00020\u00192\u0006\u0010y\u001a\u00020\t2\b\b\u0002\u0010~\u001a\u00020\u001f2\b\b\u0002\u0010\u007f\u001a\u00020\u00192\t\b\u0002\u0010\u0080\u0001\u001a\u00020\u0019H\u0002J\u0011\u0010\u0081\u0001\u001a\u0004\u0018\u00010\u001fH\u0002¢\u0006\u0003\u0010\u0082\u0001J\t\u0010\u0083\u0001\u001a\u0004\u0018\u00010TJ\u0010\u0010\u0084\u0001\u001a\u00020\u00192\u0007\u0010\u0085\u0001\u001a\u00020TJ,\u0010\u0086\u0001\u001a\u00020\n2\u0007\u0010\u0085\u0001\u001a\u00020T2\t\u0010\u0087\u0001\u001a\u0004\u0018\u00010\u00192\t\b\u0002\u0010\u0088\u0001\u001a\u00020\u0019¢\u0006\u0003\u0010\u0089\u0001J\u0012\u0010\u008a\u0001\u001a\u00020\n2\u0007\u0010\u0085\u0001\u001a\u00020TH\u0002J\t\u0010\u008b\u0001\u001a\u00020\u0019H\u0002J\t\u0010\u008c\u0001\u001a\u00020\u0019H\u0002J\t\u0010\u008d\u0001\u001a\u00020\nH\u0002J\u0007\u0010\u008e\u0001\u001a\u00020\u0019J\t\u0010\u008f\u0001\u001a\u00020\u0019H\u0002J\t\u0010\u0090\u0001\u001a\u00020\u0019H\u0002J\u0010\u0010\u0091\u0001\u001a\u00020\u00192\u0007\u0010\u0092\u0001\u001a\u00020\u001fJ\u001c\u0010\u0093\u0001\u001a\u0004\u0018\u00010\u001f2\u000b\b\u0002\u0010\u0094\u0001\u001a\u0004\u0018\u00010\u001f¢\u0006\u0003\u0010\u0095\u0001J\t\u0010\u0096\u0001\u001a\u00020\u0019H\u0016J\u0007\u0010\u0097\u0001\u001a\u00020\nJ\u0010\u0010\u0098\u0001\u001a\u00020\n2\u0007\u0010\u0099\u0001\u001a\u00020\u0019J(\u0010\u009a\u0001\u001a\u00020\n2\t\b\u0002\u0010\u009b\u0001\u001a\u00020\u00192\t\b\u0002\u0010\u0099\u0001\u001a\u00020\u00192\t\b\u0002\u0010\u009c\u0001\u001a\u00020\u0019J\u0010\u0010\u009d\u0001\u001a\u00020\n2\u0007\u0010\u009e\u0001\u001a\u00020\tJ\u0013\u0010\u009f\u0001\u001a\u00020\u00192\b\u0010 \u0001\u001a\u00030¡\u0001H\u0016J\t\u0010¢\u0001\u001a\u00020\nH\u0016J\t\u0010£\u0001\u001a\u00020\nH\u0002J\t\u0010¤\u0001\u001a\u00020\nH\u0016J\u0011\u0010¥\u0001\u001a\u00020\n2\u0006\u0010t\u001a\u00020\u0019H\u0016J\t\u0010¦\u0001\u001a\u00020\nH\u0002J\u001c\u0010§\u0001\u001a\u0004\u0018\u00010\b2\t\u0010¨\u0001\u001a\u0004\u0018\u00010-H\u0002¢\u0006\u0003\u0010©\u0001J\t\u0010ª\u0001\u001a\u00020\nH\u0002J\t\u0010«\u0001\u001a\u00020\nH\u0002J\u0012\u0010¬\u0001\u001a\u00020\n2\u0007\u0010\u0092\u0001\u001a\u00020\u001fH\u0002J\t\u0010\u00ad\u0001\u001a\u00020\nH\u0002J\u001b\u0010®\u0001\u001a\u00020\n2\u0007\u0010¯\u0001\u001a\u00020\b2\u0007\u0010°\u0001\u001a\u00020\u001fH\u0002J\t\u0010±\u0001\u001a\u00020\nH\u0002J$\u0010²\u0001\u001a\u00020\n2\u0007\u0010\u0092\u0001\u001a\u00020\u001f2\u0007\u0010³\u0001\u001a\u00020\u001f2\u0007\u0010´\u0001\u001a\u00020\u001fH\u0002J\u001b\u0010µ\u0001\u001a\u00020\n2\u0007\u0010¶\u0001\u001a\u00020\u001f2\u0007\u0010°\u0001\u001a\u00020\u001fH\u0002J\u0010\u0010·\u0001\u001a\u00020\n2\u0007\u0010¸\u0001\u001a\u00020\u0019J\u0014\u0010¹\u0001\u001a\u00020\n2\t\b\u0002\u0010º\u0001\u001a\u00020\u0019H\u0002J!\u0010»\u0001\u001a\u00020\n2\t\u0010¼\u0001\u001a\u0004\u0018\u00010\u001f2\u0007\u0010½\u0001\u001a\u00020\u001f¢\u0006\u0003\u0010¾\u0001J\u0019\u0010¿\u0001\u001a\u00020\n2\u0007\u0010À\u0001\u001a\u00020\t2\u0007\u0010Á\u0001\u001a\u00020\tJ\u001d\u0010¿\u0001\u001a\u00020\n2\b\u0010Â\u0001\u001a\u00030Ã\u00012\n\u0010Ä\u0001\u001a\u0005\u0018\u00010Å\u0001J\u0007\u0010Æ\u0001\u001a\u00020\nJ\u0011\u0010Ç\u0001\u001a\u00020\n2\b\u0010È\u0001\u001a\u00030É\u0001J\t\u0010Ê\u0001\u001a\u00020\nH\u0016R \u0010\u0006\u001a\u0014\u0012\u0004\u0012\u00020\b\u0012\u0004\u0012\u00020\t\u0012\u0004\u0012\u00020\n0\u0007X\u0082\u0004¢\u0006\u0002\n\u0000R\u001a\u0010\u000b\u001a\u000e\u0012\u0004\u0012\u00020\b\u0012\u0004\u0012\u00020\n0\fX\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\r\u001a\u00020\bX\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010\u000e\u001a\b\u0012\u0004\u0012\u00020\n0\u000fX\u0082\u0004¢\u0006\u0002\n\u0000R\u0016\u0010\u0012\u001a\n \u0013*\u0004\u0018\u00010\u00050\u0005X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0014\u001a\u00020\u0015X\u0082\u0004¢\u0006\u0002\n\u0000R\u0016\u0010\u0016\u001a\n \u0013*\u0004\u0018\u00010\u00170\u0017X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010\u0018\u001a\u00020\u0019X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u001a\u001a\u00020\u0019X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u001b\u001a\u00020\u0019X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u001c\u001a\u00020\u0019X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u001d\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\u001e\u001a\u00020\u001fX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010 \u001a\u00020\u0019X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010!\u001a\u00020\u001fX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\"\u001a\u00020\u0019X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010#\u001a\u00020\u0019X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010$\u001a\u00020\u0019X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010%\u001a\u00020\u001fX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010&\u001a\u00020\u001fX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010'\u001a\u00020\u001fX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010(\u001a\u00020\u0019X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010)\u001a\u00020\u0019X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010*\u001a\u00020\u0019X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010+\u001a\u00020\u0019X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010,\u001a\u0004\u0018\u00010-X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010.\u001a\u00020\u001fX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010/\u001a\u00020\u0019X\u0082\u000e¢\u0006\u0002\n\u0000R\u001e\u00100\u001a\u0012\u0012\u0004\u0012\u00020201j\b\u0012\u0004\u0012\u000202`3X\u0082\u0004¢\u0006\u0002\n\u0000R\u0010\u00104\u001a\u0004\u0018\u00010-X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00105\u001a\u00020\u001fX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00106\u001a\u00020\u0019X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00107\u001a\u00020\u0019X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00108\u001a\u00020\u0019X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u00109\u001a\u00020\u0019X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010:\u001a\u00020\u0019X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010;\u001a\u00020\u0019X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010<\u001a\u0004\u0018\u00010-X\u0082\u000e¢\u0006\u0002\n\u0000R\u0014\u0010=\u001a\b\u0012\u0004\u0012\u00020-0>X\u0082\u0004¢\u0006\u0002\n\u0000R\u000e\u0010?\u001a\u00020\u0019X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010@\u001a\u00020\u0019X\u0082\u000e¢\u0006\u0002\n\u0000R\u0012\u0010A\u001a\u0004\u0018\u00010\u001fX\u0082\u000e¢\u0006\u0004\n\u0002\u0010BR\u0012\u0010C\u001a\u0004\u0018\u00010\u001fX\u0082\u000e¢\u0006\u0004\n\u0002\u0010BR\u000e\u0010D\u001a\u00020\u0019X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010E\u001a\u00020\u001fX\u0082\u000e¢\u0006\u0002\n\u0000R\"\u0010F\u001a\n\u0012\u0004\u0012\u00020\u0019\u0018\u00010\u000fX\u0080\u000e¢\u0006\u000e\n\u0000\u001a\u0004\bG\u0010H\"\u0004\bI\u0010JR\u000e\u0010K\u001a\u00020\u0019X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010L\u001a\u00020\u0019X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010M\u001a\u0004\u0018\u000102X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010N\u001a\u0004\u0018\u000102X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010O\u001a\u00020\bX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010P\u001a\u00020\u0019X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010Q\u001a\u00020\u0019X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010R\u001a\u00020\u0019X\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010S\u001a\u0004\u0018\u00010TX\u0082\u000e¢\u0006\u0002\n\u0000R\u0012\u0010U\u001a\u0004\u0018\u00010\u0019X\u0082\u000e¢\u0006\u0004\n\u0002\u0010VR\u000e\u0010W\u001a\u00020\u0019X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010X\u001a\u00020\u001fX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010Y\u001a\u00020\u0019X\u0082\u000e¢\u0006\u0002\n\u0000R\u0012\u0010Z\u001a\u0004\u0018\u00010\u001fX\u0082\u000e¢\u0006\u0004\n\u0002\u0010BR\u000e\u0010[\u001a\u00020\u0019X\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010\\\u001a\u00020\u001fX\u0082\u000e¢\u0006\u0002\n\u0000R\u000e\u0010]\u001a\u00020\u001fX\u0082\u000e¢\u0006\u0002\n\u0000R\u0010\u0010^\u001a\u0004\u0018\u00010_X\u0082\u000e¢\u0006\u0002\n\u0000R\u0014\u0010`\u001a\u00020aX\u0080\u0004¢\u0006\b\n\u0000\u001a\u0004\bb\u0010cR\u0014\u0010d\u001a\u00020eX\u0080\u0004¢\u0006\b\n\u0000\u001a\u0004\bf\u0010gR\u000e\u0010h\u001a\u00020\u0019X\u0082\u0004¢\u0006\u0002\n\u0000R\u0014\u0010i\u001a\u00020\u00198@X\u0080\u0004¢\u0006\u0006\u001a\u0004\bj\u0010kR\"\u0010m\u001a\u0004\u0018\u00010-2\b\u0010l\u001a\u0004\u0018\u00010-@BX\u0080\u000e¢\u0006\b\n\u0000\u001a\u0004\bn\u0010o¨\u0006Í\u0001"}, d2 = {"Lcom/shilapi/xcertplay/StandardMediaSessionAdapter;", "Ljava/lang/AutoCloseable;", "Lkotlin/AutoCloseable;", "Lcom/shilapi/xcertplay/media/NavigationFocusOwner;", "context", "Landroid/content/Context;", "command", "Lkotlin/Function2;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "focusChanged", "Lkotlin/Function1;", "sourceType", "onVoiceMediaResume", "Lkotlin/Function0;", "<init>", "(Landroid/content/Context;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function1;ILkotlin/jvm/functions/Function0;)V", "app", "kotlin.jvm.PlatformType", "main", "Landroid/os/Handler;", "audio", "Landroid/media/AudioManager;", "closed", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "focusHeld", "interrupted", "ducked", "lastFocusChange", "lastFocusChangeAt", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "priorityVoiceActive", "priorityVoicePreparingUntil", "priorityVoiceRecoveryPending", "voiceEndedDuringPendingLoss", "permanentLossPending", "revision", "focusRequestId", "nextFocusRequestId", "navigationActive", "navigationRequesting", "musicRequesting", "navigationEndPending", "cachedNavigationRequest", "Lcom/shilapi/xcertplay/compat/AudioFocusRequestCompat;", "cachedNavigationRequestId", "navigationFocusHeld", "navigationRestoreTasks", "Ljava/util/ArrayList;", "Ljava/lang/Runnable;", "Lkotlin/collections/ArrayList;", "retainedMusicRequest", "retainedMusicId", "retainedMusicWasHeld", "retainedMusicInvalidated", "retainedMusicWasPlaying", "mediaPcmActive", "retainedMediaPcmActive", "resumeMediaAfterNavigation", "delayedPreviousRequest", "registeredFocusRequests", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "playing", "bufferedPhonePaused", "mediaHandoffStartedAt", "Ljava/lang/Long;", "mediaHandoffExpiresAt", "mediaHandoffRequireConfirmedSelf", "mediaHandoffId", "systemVoiceOrCallActiveOverrideForTest", "getSystemVoiceOrCallActiveOverrideForTest$common", "()Lkotlin/jvm/functions/Function0;", "setSystemVoiceOrCallActiveOverrideForTest$common", "(Lkotlin/jvm/functions/Function0;)V", "mediaHandoffRecoveryUsed", "postHandoffRecoveryUsed", "postHandoffRecoveryTask", "transientLossRecoveryTask", "transientLossRecoveryAttempts", "requestingHandoffRecovery", "requestingTransientWatchdog", "restoringAfterNavigation", "handoffLoss", "Lcom/shilapi/xcertplay/StandardMediaSessionAdapter$MusicHandoffLoss;", "handoffOwner", "Ljava/lang/Boolean;", "handoffOwnerConfirmed", "focusLossDeadline", "sourceCheckRequired", "focusPauseRevision", "musicLeaseWasPaused", "position", "updatedAt", "metadata", "Landroid/support/v4/media/MediaMetadataCompat;", "mediaButtonPendingIntent", "Landroid/app/PendingIntent;", "getMediaButtonPendingIntent$common", "()Landroid/app/PendingIntent;", "session", "Landroid/support/v4/media/session/MediaSessionCompat;", "getSession$common", "()Landroid/support/v4/media/session/MediaSessionCompat;", "focusEnabled", "navigationFocusSupported", "getNavigationFocusSupported$common", "()Z", "value", "focusRequest", "getFocusRequest$common", "()Lcom/shilapi/xcertplay/compat/AudioFocusRequestCompat;", "newFocusRequest", "id", "syncAudioCoexistenceBridge", "onMediaPcmActivity", "active", "onBufferedMediaRate", "rate", "onExplicitPause", "onBufferedMediaTransition", "reason", "onAudioTrackReleasing", "onMediaPlaybackStarting", "firstPcm", "startMusicHandoff", "windowMillis", "requireConfirmedSelf", "replaceConsumed", "currentMusicHandoff", "()Ljava/lang/Long;", "pendingMusicHandoffLoss", "isMusicHandoffLossCurrent", "loss", "confirmMusicHandoffOwner", "ownsSource", "confirmed", "(Lcom/shilapi/xcertplay/StandardMediaSessionAdapter$MusicHandoffLoss;Ljava/lang/Boolean;Z)V", "tryRecoverMusicHandoff", "isSystemVoiceOrCallActive", "musicBlockedByVoice", "cancelDelayedMusicRequest", "canDispatchFocusPause", "voiceOwnsPause", "staleDeferredNavigationEnd", "isPhoneResumeCheckCurrent", "expectedRevision", "onPhoneResume", "verifiedRevision", "(Ljava/lang/Long;)Ljava/lang/Long;", "isNavigationFocusActive", "onPhoneResumeWithoutVendorCheck", "requestFocusFromPlay", "newPlayback", "requestFocus", "explicitResume", "recoverInterruptedPlayback", "recoverMutedMusic", "source", "beginNavigationFocus", "attributes", "Landroid/media/AudioAttributes;", "endNavigationFocus", "restoreMusicAfterNavigation", "onPriorityVoicePreparing", "onPriorityVoiceChanged", "abandonNavigationFocus", "abandonFocusRequest", "request", "(Lcom/shilapi/xcertplay/compat/AudioFocusRequestCompat;)Ljava/lang/Integer;", "cancelNavigationRestoreRetries", "cancelTransientLossRecovery", "scheduleTransientLossRecovery", "scheduleNavigationRestoreRetries", "onFocusChanged", "change", "requestId", "cancelPostHandoffRecovery", "schedulePostHandoffRecovery", "handoffId", "delayMillis", "finishFocusLoss", "eventRevision", "setPlayingState", "isPlaying", "publishSourceStatus", "connected", "updatePosition", "millis", "timestamp", "(Ljava/lang/Long;J)V", "updateMetadata", "title", "artist", "info", "Lcom/shilapi/xcertplay/media/CarPlayNowPlaying;", "artwork", "Landroid/graphics/Bitmap;", "refresh", "handleMediaButton", "intent", "Landroid/content/Intent;", "close", "MusicHandoffLoss", "Companion", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public final class StandardMediaSessionAdapter implements java.lang.AutoCloseable, com.shilapi.xcertplay.media.NavigationFocusOwner {
 
@@ -107,8 +106,6 @@ public final class StandardMediaSessionAdapter implements java.lang.AutoCloseabl
     private static final com.shilapi.xcertplay.StandardMediaSessionAdapter.Companion Companion = new com.shilapi.xcertplay.StandardMediaSessionAdapter.Companion(null);
     private static final long[] TRANSIENT_LOSS_RECOVERY_DELAYS_MS = {com.shilapi.xcertplay.LrcParser.MIN_SPAN_MILLIS, com.shilapi.xcertplay.transport.BluetoothLinkCheck.SILENCE_MILLIS, 24000};
 
-    /* JADX WARN: Code duplicated, block: B:11:0x00d9  */
-    /* JADX WARN: Multi-variable type inference failed */
     public StandardMediaSessionAdapter(android.content.Context context, kotlin.jvm.functions.Function2<? super java.lang.Integer, ? super java.lang.String, kotlin.Unit> function2, kotlin.jvm.functions.Function1<? super java.lang.Integer, kotlin.Unit> function1, int i, kotlin.jvm.functions.Function0<kotlin.Unit> function0) {
         boolean z;
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(context, "context");
@@ -186,7 +183,6 @@ public final class StandardMediaSessionAdapter implements java.lang.AutoCloseabl
         this.systemVoiceOrCallActiveOverrideForTest = function0;
     }
 
-    /* JADX INFO: compiled from: StandardMediaSessionAdapter.kt */
     @kotlin.Metadata(d1 = {"\u0000&\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\t\n\u0002\b\r\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0000\b\u0080\b\u0018\u00002\u00020\u0001B\u001f\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0003\u0012\u0006\u0010\u0005\u001a\u00020\u0003¢\u0006\u0004\b\u0006\u0010\u0007J\t\u0010\f\u001a\u00020\u0003HÆ\u0003J\t\u0010\r\u001a\u00020\u0003HÆ\u0003J\t\u0010\u000e\u001a\u00020\u0003HÆ\u0003J'\u0010\u000f\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u00032\b\b\u0002\u0010\u0005\u001a\u00020\u0003HÆ\u0001J\u0013\u0010\u0010\u001a\u00020\u00112\b\u0010\u0012\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010\u0013\u001a\u00020\u0014HÖ\u0001J\t\u0010\u0015\u001a\u00020\u0016HÖ\u0001R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\b\u0010\tR\u0011\u0010\u0004\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\n\u0010\tR\u0011\u0010\u0005\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u000b\u0010\t¨\u0006\u0017"}, d2 = {"Lcom/shilapi/xcertplay/StandardMediaSessionAdapter$MusicHandoffLoss;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "revision", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "requestId", "handoffId", "<init>", "(JJJ)V", "getRevision", "()J", "getRequestId", "getHandoffId", "component1", "component2", "component3", "copy", "equals", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "other", "hashCode", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "toString", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     public static final /* data */ class MusicHandoffLoss {
         private final long handoffId;
@@ -208,17 +204,14 @@ public final class StandardMediaSessionAdapter implements java.lang.AutoCloseabl
             return musicHandoffLoss.copy(j4, j5, j3);
         }
 
-        /* JADX INFO: renamed from: component1, reason: from getter */
         public final long getRevision() {
             return this.revision;
         }
 
-        /* JADX INFO: renamed from: component2, reason: from getter */
         public final long getRequestId() {
             return this.requestId;
         }
 
-        /* JADX INFO: renamed from: component3, reason: from getter */
         public final long getHandoffId() {
             return this.handoffId;
         }
@@ -265,24 +258,20 @@ public final class StandardMediaSessionAdapter implements java.lang.AutoCloseabl
         }
     }
 
-    /* JADX INFO: renamed from: getMediaButtonPendingIntent$common, reason: from getter */
     public final android.app.PendingIntent getMediaButtonPendingIntent() {
         return this.mediaButtonPendingIntent;
     }
 
-    /* JADX INFO: renamed from: getSession$common, reason: from getter */
     public final android.support.v4.media.session.MediaSessionCompat getSession() {
         return this.session;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit session$lambda$4$lambda$1(java.lang.String str) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, com.shilapi.xcertplay.AppLocale.ITALIAN);
         com.shilapi.xcertplay.WheelKeyLog.note$default(com.shilapi.xcertplay.WheelKeyLog.INSTANCE, "media key " + str + " not used by CarPlay", 0L, 2, (java.lang.Object) null);
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final boolean session$lambda$4$lambda$2(com.shilapi.xcertplay.StandardMediaSessionAdapter standardMediaSessionAdapter, java.lang.String str, android.os.Bundle bundle) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, "action");
         if (standardMediaSessionAdapter.closed) {
@@ -299,7 +288,6 @@ public final class StandardMediaSessionAdapter implements java.lang.AutoCloseabl
         return true;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final kotlin.Unit session$lambda$4$lambda$3(com.shilapi.xcertplay.StandardMediaSessionAdapter standardMediaSessionAdapter, int i, java.lang.String str) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(str, "source");
         if (!standardMediaSessionAdapter.closed) {
@@ -308,12 +296,10 @@ public final class StandardMediaSessionAdapter implements java.lang.AutoCloseabl
         return kotlin.Unit.INSTANCE;
     }
 
-    /* JADX INFO: renamed from: getNavigationFocusSupported$common, reason: from getter */
     public final boolean getFocusEnabled() {
         return this.focusEnabled;
     }
 
-    /* JADX INFO: renamed from: getFocusRequest$common, reason: from getter */
     public final com.shilapi.xcertplay.compat.AudioFocusRequestCompat getFocusRequest() {
         return this.focusRequest;
     }
@@ -341,7 +327,6 @@ public final class StandardMediaSessionAdapter implements java.lang.AutoCloseabl
         com.shilapi.xcertplay.CarPlayAudioCoexistenceBridge.carPlayPriorityVoiceActive = !this.closed && this.priorityVoiceActive;
     }
 
-    /* JADX WARN: Code duplicated, block: B:9:0x000b  */
     public final synchronized void onMediaPcmActivity(boolean active) {
         boolean z;
         if (active) {
@@ -378,7 +363,6 @@ public final class StandardMediaSessionAdapter implements java.lang.AutoCloseabl
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void onMediaPcmActivity$lambda$7(com.shilapi.xcertplay.StandardMediaSessionAdapter standardMediaSessionAdapter, com.shilapi.xcertplay.StandardMediaSessionAdapter.MusicHandoffLoss musicHandoffLoss) {
         synchronized (standardMediaSessionAdapter) {
             standardMediaSessionAdapter.fpAttemptRestoreTrackHandoff(musicHandoffLoss);
@@ -506,13 +490,6 @@ public final class StandardMediaSessionAdapter implements java.lang.AutoCloseabl
         return standardMediaSessionAdapter.onMediaPlaybackStarting(z);
     }
 
-    /*  JADX ERROR: JadxRuntimeException in pass: RegionMakerVisitor
-        jadx.core.utils.exceptions.JadxRuntimeException: Can't find top splitter block for handler:B:37:0x0048
-        	at jadx.core.utils.BlockUtils.getTopSplitterForHandler(BlockUtils.java:1478)
-        	at jadx.core.dex.visitors.regions.maker.ExcHandlersRegionMaker.collectHandlerRegions(ExcHandlersRegionMaker.java:53)
-        	at jadx.core.dex.visitors.regions.maker.ExcHandlersRegionMaker.process(ExcHandlersRegionMaker.java:38)
-        	at jadx.core.dex.visitors.regions.RegionMakerVisitor.visit(RegionMakerVisitor.java:27)
-        */
     public final synchronized boolean onMediaPlaybackStarting(boolean r10) {
         /*
             r9 = this;
@@ -690,7 +667,6 @@ public final class StandardMediaSessionAdapter implements java.lang.AutoCloseabl
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void confirmMusicHandoffOwner$lambda$11(com.shilapi.xcertplay.StandardMediaSessionAdapter standardMediaSessionAdapter, com.shilapi.xcertplay.StandardMediaSessionAdapter.MusicHandoffLoss musicHandoffLoss, java.lang.Boolean bool, boolean z) {
         synchronized (standardMediaSessionAdapter) {
             if (standardMediaSessionAdapter.fpVerifyTrackHandoffLossActive(musicHandoffLoss)) {
@@ -832,7 +808,6 @@ public final class StandardMediaSessionAdapter implements java.lang.AutoCloseabl
         });
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void cancelDelayedMusicRequest$lambda$17(com.shilapi.xcertplay.StandardMediaSessionAdapter standardMediaSessionAdapter, com.shilapi.xcertplay.compat.AudioFocusRequestCompat audioFocusRequestCompat, com.shilapi.xcertplay.compat.AudioFocusRequestCompat audioFocusRequestCompat2) {
         synchronized (standardMediaSessionAdapter) {
             standardMediaSessionAdapter.fpAbandonSelReq(audioFocusRequestCompat);
@@ -841,7 +816,6 @@ public final class StandardMediaSessionAdapter implements java.lang.AutoCloseabl
         }
     }
 
-    /* JADX WARN: Code duplicated, block: B:19:0x0028  */
     public final synchronized boolean fpCanRouteSelHold() {
         boolean z;
         if (this.closed) {
@@ -924,7 +898,6 @@ public final class StandardMediaSessionAdapter implements java.lang.AutoCloseabl
         return this.navigationActive && !this.navigationEndPending;
     }
 
-    /* JADX WARN: Bottom block not found for handler: all -> 0x004f */
     /*
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
@@ -1143,7 +1116,6 @@ public final class StandardMediaSessionAdapter implements java.lang.AutoCloseabl
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void requestFocus$lambda$20(com.shilapi.xcertplay.StandardMediaSessionAdapter standardMediaSessionAdapter, long j) {
         java.lang.Integer num;
         synchronized (standardMediaSessionAdapter) {
@@ -1161,7 +1133,6 @@ public final class StandardMediaSessionAdapter implements java.lang.AutoCloseabl
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void requestFocus$lambda$22(com.shilapi.xcertplay.StandardMediaSessionAdapter standardMediaSessionAdapter, long j) {
         boolean z;
         synchronized (standardMediaSessionAdapter) {
@@ -1320,7 +1291,6 @@ public final class StandardMediaSessionAdapter implements java.lang.AutoCloseabl
         return false;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void beginNavigationFocus$lambda$27(com.shilapi.xcertplay.StandardMediaSessionAdapter standardMediaSessionAdapter, long j) {
         boolean z;
         synchronized (standardMediaSessionAdapter) {
@@ -1476,7 +1446,6 @@ public final class StandardMediaSessionAdapter implements java.lang.AutoCloseabl
         com.shilapi.xcertplay.MediaIntegrationDiagnostics.record$default(com.shilapi.xcertplay.MediaIntegrationDiagnostics.INSTANCE, "navigation-focus", "end released without media PCM or music", null, 4, null);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void restoreMusicAfterNavigation$lambda$29(com.shilapi.xcertplay.StandardMediaSessionAdapter standardMediaSessionAdapter, long j) {
         boolean z;
         synchronized (standardMediaSessionAdapter) {
@@ -1487,7 +1456,6 @@ public final class StandardMediaSessionAdapter implements java.lang.AutoCloseabl
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void restoreMusicAfterNavigation$lambda$32(com.shilapi.xcertplay.StandardMediaSessionAdapter standardMediaSessionAdapter, long j) {
         boolean z;
         synchronized (standardMediaSessionAdapter) {
@@ -1504,7 +1472,6 @@ public final class StandardMediaSessionAdapter implements java.lang.AutoCloseabl
         }
     }
 
-    /* JADX WARN: Code duplicated, block: B:76:0x00eb  */
     public synchronized void onPriorityVoiceChanged(boolean active) throws java.lang.Throwable {
         java.lang.Throwable th;
         try {
@@ -1601,7 +1568,6 @@ public final class StandardMediaSessionAdapter implements java.lang.AutoCloseabl
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void onPriorityVoiceChanged$lambda$34(com.shilapi.xcertplay.StandardMediaSessionAdapter standardMediaSessionAdapter, long j) {
         boolean z;
         synchronized (standardMediaSessionAdapter) {
@@ -1612,7 +1578,6 @@ public final class StandardMediaSessionAdapter implements java.lang.AutoCloseabl
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void onPriorityVoiceChanged$lambda$37(com.shilapi.xcertplay.StandardMediaSessionAdapter standardMediaSessionAdapter, long j) {
         boolean z;
         synchronized (standardMediaSessionAdapter) {
@@ -1692,7 +1657,6 @@ public final class StandardMediaSessionAdapter implements java.lang.AutoCloseabl
         this.main.postDelayed(runnable2, j2);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void scheduleTransientLossRecovery$lambda$44(com.shilapi.xcertplay.StandardMediaSessionAdapter standardMediaSessionAdapter, long j, int i) {
         synchronized (standardMediaSessionAdapter) {
             if (standardMediaSessionAdapter.transientLossRecoveryTask != null && !standardMediaSessionAdapter.closed && standardMediaSessionAdapter.revision == j) {
@@ -1773,7 +1737,6 @@ public final class StandardMediaSessionAdapter implements java.lang.AutoCloseabl
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void scheduleNavigationRestoreRetries$lambda$46(com.shilapi.xcertplay.StandardMediaSessionAdapter standardMediaSessionAdapter, long j, com.shilapi.xcertplay.compat.AudioFocusRequestCompat audioFocusRequestCompat, long j2) {
         synchronized (standardMediaSessionAdapter) {
             if (!standardMediaSessionAdapter.closed && ((standardMediaSessionAdapter.playing || standardMediaSessionAdapter.mediaPcmActive || standardMediaSessionAdapter.resumeMediaAfterNavigation) && !standardMediaSessionAdapter.navigationRequesting && !standardMediaSessionAdapter.navigationActive && !standardMediaSessionAdapter.focusHeld && !standardMediaSessionAdapter.interrupted && !standardMediaSessionAdapter.permanentLossPending && !standardMediaSessionAdapter.sourceCheckRequired && standardMediaSessionAdapter.revision == j && standardMediaSessionAdapter.focusRequest == audioFocusRequestCompat)) {
@@ -1784,9 +1747,6 @@ public final class StandardMediaSessionAdapter implements java.lang.AutoCloseabl
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX WARN: Code duplicated, block: B:122:0x01f0  */
-    /* JADX WARN: Code duplicated, block: B:138:0x0235  */
     public final void onFocusChanged(int change, long requestId) {
         java.lang.Boolean bool;
         com.shilapi.xcertplay.StandardMediaSessionAdapter.MusicHandoffLoss musicHandoffLoss;
@@ -1953,7 +1913,6 @@ public final class StandardMediaSessionAdapter implements java.lang.AutoCloseabl
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void onFocusChanged$lambda$51$lambda$48(com.shilapi.xcertplay.StandardMediaSessionAdapter standardMediaSessionAdapter) {
         synchronized (standardMediaSessionAdapter) {
             if (standardMediaSessionAdapter.navigationEndPending && !standardMediaSessionAdapter.closed) {
@@ -1996,7 +1955,6 @@ public final class StandardMediaSessionAdapter implements java.lang.AutoCloseabl
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
     public static final void schedulePostHandoffRecovery$lambda$60$lambda$59(com.shilapi.xcertplay.StandardMediaSessionAdapter standardMediaSessionAdapter, long j, long j2) {
         boolean z;
         synchronized (standardMediaSessionAdapter) {
@@ -2014,8 +1972,6 @@ public final class StandardMediaSessionAdapter implements java.lang.AutoCloseabl
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX WARN: Code duplicated, block: B:78:0x012f  */
     public final void fpFinishSelLoss(final long j, final long j2) throws java.lang.Throwable {
         java.lang.String str;
         java.lang.String str2;
@@ -2191,7 +2147,6 @@ public final class StandardMediaSessionAdapter implements java.lang.AutoCloseabl
         androidx.media.session.MediaButtonReceiver.handleIntent(this.session, intent);
     }
 
-    /* JADX INFO: compiled from: StandardMediaSessionAdapter.kt */
     @kotlin.Metadata(d1 = {"\u0000*\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\t\n\u0002\b\u000b\n\u0002\u0010\u0016\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\b\n\u0002\b\u0004\b\u0082\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0015\u0010\u0014\u001a\u00020\u00152\b\u0010\u0016\u001a\u0004\u0018\u00010\u0017¢\u0006\u0002\u0010\u0018J\u000e\u0010\u0019\u001a\u00020\u00152\u0006\u0010\u001a\u001a\u00020\u0017R\u000e\u0010\u0004\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0007\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\t\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\n\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u000b\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\f\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\r\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u000e\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u000f\u001a\u00020\u0005X\u0086T¢\u0006\u0002\n\u0000R\u0011\u0010\u0010\u001a\u00020\u0011¢\u0006\b\n\u0000\u001a\u0004\b\u0012\u0010\u0013¨\u0006\u001b"}, d2 = {"Lcom/shilapi/xcertplay/StandardMediaSessionAdapter$Companion;", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "<init>", "()V", "LOSS_CONFIRM_MILLIS", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "LATE_HANDOFF_MAX_MILLIS", "OWNER_CONFIRM_GRACE_MILLIS", "HANDOFF_OWNER_CONFIRM_MAX_MILLIS", "VOICE_SETUP_GRACE_MILLIS", "MUSIC_HANDOFF_WINDOW_MILLIS", "TRACK_RELEASE_HANDOFF_WINDOW_MILLIS", "POST_HANDOFF_SETTLE_MARGIN_MILLIS", "POST_HANDOFF_MIN_DELAY_MILLIS", "MUTED_RECOVERY_MILLIS", "TRANSIENT_LOSS_RECOVERY_MIN_MUTED_MS", "TRANSIENT_LOSS_RECOVERY_DELAYS_MS", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "getTRANSIENT_LOSS_RECOVERY_DELAYS_MS", "()[J", "focusResult", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "result", com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO, "(Ljava/lang/Integer;)Ljava/lang/String;", "focusEvent", "change", "common"}, k = 1, mv = {2, 2, 0}, xi = 48)
     private static final class Companion {
         public /* synthetic */ Companion(kotlin.jvm.internal.DefaultConstructorMarker defaultConstructorMarker) {
