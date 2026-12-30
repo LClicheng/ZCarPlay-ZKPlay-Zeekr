@@ -19,17 +19,17 @@
   </p>
 
   <p>
-    <a href="https://gitlab.com/oox0241/ZCarPlay-ZKPlay-Zeekr/-/starrers">
-      <img src="https://img.shields.io/gitlab/stars/oox0241/ZCarPlay-ZKPlay-Zeekr?style=flat-square&logo=gitlab&label=Stars" alt="GitLab Stars" />
+    <a href="https://github.com/oox0241-sketch/ZCarPlay-ZKPlay-Zeekr/stargazers">
+      <img src="https://img.shields.io/github/stars/oox0241-sketch/ZCarPlay-ZKPlay-Zeekr?style=flat-square&logo=github&label=Stars" alt="GitHub Stars" />
     </a>
-    <a href="https://gitlab.com/oox0241/ZCarPlay-ZKPlay-Zeekr/-/forks">
-      <img src="https://img.shields.io/gitlab/forks/oox0241/ZCarPlay-ZKPlay-Zeekr?style=flat-square&logo=gitlab&label=Forks" alt="GitLab Forks" />
+    <a href="https://github.com/oox0241-sketch/ZCarPlay-ZKPlay-Zeekr/forks">
+      <img src="https://img.shields.io/github/forks/oox0241-sketch/ZCarPlay-ZKPlay-Zeekr?style=flat-square&logo=github&label=Forks" alt="GitHub Forks" />
     </a>
-    <a href="https://gitlab.com/oox0241/ZCarPlay-ZKPlay-Zeekr/-/tags">
-      <img src="https://img.shields.io/gitlab/v/tag/oox0241/ZCarPlay-ZKPlay-Zeekr?style=flat-square&logo=gitlab&label=Version&color=16A34A" alt="Latest Tag" />
+    <a href="https://github.com/oox0241-sketch/ZCarPlay-ZKPlay-Zeekr/tags">
+      <img src="https://img.shields.io/github/v/tag/oox0241-sketch/ZCarPlay-ZKPlay-Zeekr?style=flat-square&logo=github&label=Version&color=16A34A" alt="Latest Tag" />
     </a>
-    <a href="https://gitlab.com/oox0241/ZCarPlay-ZKPlay-Zeekr/-/commits/main">
-      <img src="https://img.shields.io/gitlab/last-commit/oox0241/ZCarPlay-ZKPlay-Zeekr?style=flat-square&label=Last%20Commit" alt="Last Commit" />
+    <a href="https://github.com/oox0241-sketch/ZCarPlay-ZKPlay-Zeekr/commits/main">
+      <img src="https://img.shields.io/github/last-commit/oox0241-sketch/ZCarPlay-ZKPlay-Zeekr?style=flat-square&label=Last%20Commit" alt="Last Commit" />
     </a>
   </p>
 
