@@ -18,8 +18,11 @@
   - `NcmUsbBridge.readChunk()` 在 `requestWait()` 偶发返回 `null` 时加锁复位 `readQueued = false`、摘除旧 `readRequest = null` 并校验 `checkOpenLocked()`，锁外安全 `cancel()`/`close()` 回收旧 `UsbRequest`（避免 Android 12 对未出队对象重复 `queue()` 抛出 `IllegalStateException`），允许最多 2 次瞬态重建自恢复后再判定设备断连（成功读回后清零计数）。
 - **扩展诊断日志 `detachBuffer` 降噪过滤（`zcplay-core 1328`）**：
   - `FreePlayAnalytics.fpIsRelevantLogcatLine()` 将过滤规则由 `detachBuffer: slot ` 扩展为 `detachBuffer: `，一并过滤 `BufferQueueProducer detachBuffer: BufferQueue has no connected producer` 高频噪音。
+- **设置页顶栏与「关于」页新增官网入口（`zcplay-core 1329`，CarPlay 投屏零改动）**：
+  - 在设置页顶栏（`DiPlayActivity.fpPrefsTop`）紧邻标题右侧新增低干扰极光半透明胶囊 `官网 zeekrplay.cyou`（自动适配昼夜主题），搜索展开、窄分屏（`< 500dp`）及非宽屏扩展页自动避让，不影响返回/搜索/昼夜/导入按钮；
+  - 在「关于」页卡片内同步新增 `官方网站：https://zeekrplay.cyou` 入口，点击尝试拉起浏览器（无默认浏览器时自动回退复制剪贴板并给出准确中文提示，长按亦可直接复制）；`CarPlayHostActivity` / `SameTaskCarPlayHostActivity` 投屏界面保持零改动。
 - **全量校验门禁**：
-  - 17 个 DEX 全量 158,891 个方法静态寄存器流校验（含每类末尾方法与本次 6 处改动方法）、异常表与锁释放配对核查、15 项 ECDSA 签名与内部 SHA-256、APK v3 签名、69 项静态资源完整性及既有 JVM 单测全部通过。
+  - 17 个 DEX 全量 158,897 个方法静态寄存器流校验（含每类末尾方法与本次全部改动方法）、异常表与锁释放配对核查、15 项 ECDSA 签名与内部 SHA-256、APK v3 签名、69 项静态资源完整性及既有 JVM 单测全部通过。
 
 ## v1.0.12 (`versionCode = 10012`)
 

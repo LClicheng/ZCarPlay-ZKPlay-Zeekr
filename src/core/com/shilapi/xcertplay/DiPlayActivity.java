@@ -3259,6 +3259,7 @@ public final class DiPlayActivity extends androidx.activity.ComponentActivity im
             settingButtonFpAddonsTopCtrl2.setTag("zcplay-ext-local-import");
             settingButtonFpAddonsTopCtrl2.setEnabled(!diPlayActivity.apacImportRunning);
             linearLayoutRow.addView(settingButtonFpAddonsTopCtrl2, new android.widget.LinearLayout.LayoutParams(-2, iDp));
+            com.freeplay.analytics.FeedbackDialogController.fpAttachSettingsTopWebsiteBadge(diPlayActivity, linearLayoutRow, diPlayActivity.appNight, z, diPlayActivity.settingsSearchExpanded);
             return linearLayoutRow;
         }
         if (diPlayActivity.settingsSearchExpanded) {
@@ -3345,6 +3346,7 @@ public final class DiPlayActivity extends androidx.activity.ComponentActivity im
             kotlin.Unit unit8 = kotlin.Unit.INSTANCE;
             linearLayoutRow.addView(imageButton, layoutParams10);
         }
+        com.freeplay.analytics.FeedbackDialogController.fpAttachSettingsTopWebsiteBadge(diPlayActivity, linearLayoutRow, diPlayActivity.appNight, z, diPlayActivity.settingsSearchExpanded);
         return linearLayoutRow;
     }
 

@@ -2,13 +2,18 @@ package com.freeplay.analytics;
 
 import android.app.Activity;
 import android.app.Dialog;
+import android.content.ClipData;
+import android.content.ClipboardManager;
 import android.content.Context;
+import android.content.Intent;
 import android.content.res.Configuration;
 import android.graphics.Color;
 import android.graphics.Typeface;
 import android.graphics.drawable.GradientDrawable;
+import android.net.Uri;
 import android.text.Editable;
 import android.text.InputFilter;
+import android.text.TextUtils;
 import android.text.TextWatcher;
 import android.util.TypedValue;
 import android.view.Gravity;
@@ -37,6 +42,10 @@ import java.util.Set;
  * - 提交后直连 FreePlay 专属域名（四级优选加速），断网自动转入高优先级离线队列补传。
  */
 public final class FeedbackDialogController {
+    /** ZCarPlay 官方站点地址与紧凑展示域名。 */
+    public static final String OFFICIAL_WEBSITE_URL = "https://zeekrplay.cyou";
+    public static final String OFFICIAL_WEBSITE_DISPLAY = "zeekrplay.cyou";
+
     private static final String[] TAG_PRESETS = new String[] {
             "CarPlay连接",
             "音频/杜比/环绕",
@@ -103,6 +112,155 @@ public final class FeedbackDialogController {
         }
     }
 
+    /**
+     * 在设置页顶栏（DiPlayActivity.fpPrefsTop）紧邻标题右侧挂载低干扰的官网胶囊入口；
+     * 仅出现在设置页与主控设置顶栏，不触碰 CarPlay 投屏界面；搜索展开或超窄分屏自动避让，不影响任何操作按钮。
+     */
+    public static void fpAttachSettingsTopWebsiteBadge(
+            Activity activity,
+            LinearLayout headerRow,
+            boolean dark,
+            boolean compact,
+            boolean searchExpanded) {
+        if (activity == null || headerRow == null || searchExpanded) {
+            return;
+        }
+        try {
+            if (headerRow.findViewWithTag("fp_settings_top_website_badge") != null) {
+                return;
+            }
+            Configuration cfg = activity.getResources().getConfiguration();
+            int widthDp = cfg != null ? cfg.screenWidthDp : 0;
+            float fontScale = cfg != null ? cfg.fontScale : 1.0f;
+
+            // 扩展管理页顶栏已包含「远程导入」「本地导入」双宽按钮，仅宽屏且常规字号时附带官网胶囊
+            boolean isExtensionsTopBar =
+                    headerRow.findViewWithTag("zcplay-ext-remote-import") != null
+                            || headerRow.findViewWithTag("zcplay-ext-local-import") != null;
+            if (isExtensionsTopBar && (compact || widthDp < 960 || fontScale > 1.15f)) {
+                return;
+            }
+            // 超窄屏及强制完整布局下的窄横屏直接避让，保证返回/搜索/昼夜按钮不被挤压
+            if (widthDp > 0 && widthDp < 500) {
+                return;
+            }
+
+            // 定位带 weight > 0 的标题/面包屑节点，插在其紧邻右侧，自然对齐右侧工具区
+            int titleIdx = -1;
+            int childCount = headerRow.getChildCount();
+            for (int i = 0; i < childCount; i++) {
+                View child = headerRow.getChildAt(i);
+                ViewGroup.LayoutParams rawLp = child != null ? child.getLayoutParams() : null;
+                if (rawLp instanceof LinearLayout.LayoutParams
+                        && ((LinearLayout.LayoutParams) rawLp).weight > 0f) {
+                    titleIdx = i;
+                    break;
+                }
+            }
+            if (titleIdx < 0) {
+                return;
+            }
+
+            String label;
+            float textSp;
+            int padH;
+            int heightDp;
+            int marginStartDp;
+            int marginEndDp;
+            if (!compact && (widthDp == 0 || widthDp >= 780) && fontScale <= 1.15f) {
+                label = "官网 " + OFFICIAL_WEBSITE_DISPLAY;
+                textSp = 13.5f;
+                padH = 14;
+                heightDp = 40;
+                marginStartDp = 8;
+                marginEndDp = 12;
+            } else if (widthDp >= 560 && fontScale <= 1.2f) {
+                label = OFFICIAL_WEBSITE_DISPLAY;
+                textSp = 12.5f;
+                padH = 11;
+                heightDp = compact ? 36 : 40;
+                marginStartDp = 6;
+                marginEndDp = 8;
+            } else {
+                label = "官网";
+                textSp = 12.5f;
+                padH = 10;
+                heightDp = compact ? 36 : 40;
+                marginStartDp = 6;
+                marginEndDp = 8;
+            }
+
+            int pillFill = dark ? 0x1A38E8C6 : 0x140D9488;
+            int pillStroke = dark ? 0x4A38E8C6 : 0x400D9488;
+            int pillText = dark ? 0xFF7AF5DE : 0xFF0F766E;
+
+            TextView badge = new TextView(activity);
+            badge.setTag("fp_settings_top_website_badge");
+            badge.setContentDescription("ZCarPlay 官网 " + OFFICIAL_WEBSITE_DISPLAY);
+            badge.setText(label);
+            badge.setTextSize(TypedValue.COMPLEX_UNIT_SP, textSp);
+            badge.setTypeface(Typeface.DEFAULT_BOLD);
+            badge.setTextColor(pillText);
+            badge.setGravity(Gravity.CENTER);
+            badge.setSingleLine(true);
+            badge.setEllipsize(TextUtils.TruncateAt.END);
+            badge.setPadding(fpDp(activity, padH), 0, fpDp(activity, padH), 0);
+            badge.setBackground(fpRoundedBox(activity, pillFill, pillStroke, 14));
+            badge.setClickable(true);
+            badge.setFocusable(true);
+            badge.setOnClickListener(new OpenWebsiteClickListener(activity));
+            badge.setOnLongClickListener(new CopyWebsiteLongClickListener(activity));
+
+            LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(
+                    ViewGroup.LayoutParams.WRAP_CONTENT, fpDp(activity, heightDp));
+            lp.setMarginStart(fpDp(activity, marginStartDp));
+            lp.setMarginEnd(fpDp(activity, marginEndDp));
+            headerRow.addView(badge, titleIdx + 1, lp);
+        } catch (Throwable ignored) {
+        }
+    }
+
+    /** 尝试拉起浏览器访问 ZCarPlay 官网；车机无浏览器或受限时自动复制网址并提示。 */
+    public static void fpOpenOfficialWebsite(Activity activity) {
+        if (activity == null || activity.isFinishing() || activity.isDestroyed()) {
+            return;
+        }
+        try {
+            Intent intent = new Intent(Intent.ACTION_VIEW, Uri.parse(OFFICIAL_WEBSITE_URL));
+            intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
+            activity.startActivity(intent);
+        } catch (Throwable ignored) {
+            fpCopyOfficialWebsite(activity.getApplicationContext());
+        }
+    }
+
+    /** 复制 ZCarPlay 官方网址到剪贴板并弹出中文提示；受限时提示手动访问。 */
+    public static void fpCopyOfficialWebsite(Context ctx) {
+        if (ctx == null) {
+            return;
+        }
+        Context app = ctx.getApplicationContext();
+        if (app == null) {
+            app = ctx;
+        }
+        boolean copied = false;
+        try {
+            ClipboardManager cm = (ClipboardManager) app.getSystemService(Context.CLIPBOARD_SERVICE);
+            if (cm != null) {
+                cm.setPrimaryClip(ClipData.newPlainText("ZCarPlay Official Website", OFFICIAL_WEBSITE_URL));
+                copied = true;
+            }
+        } catch (Throwable ignored) {
+        }
+        try {
+            String msg = copied
+                    ? ("已复制官网地址：" + OFFICIAL_WEBSITE_URL)
+                    : ("无法复制，请手动访问：" + OFFICIAL_WEBSITE_URL);
+            Toast.makeText(app, msg, Toast.LENGTH_LONG).show();
+        } catch (Throwable ignored) {
+        }
+    }
+
     /** 在「关于」页首张卡片内补充清晰的 FreePlay 全量内置扩展状态说明，替代原有无效的在线更新开关组。 */
     public static void fpPopulateCleanAboutCard(Activity activity, LinearLayout card, boolean dark) {
         if (activity == null || card == null) {
@@ -142,6 +300,32 @@ public final class FeedbackDialogController {
             note.setLineSpacing(fpDp(activity, 3), 1.0f);
             card.addView(note);
 
+            if (card.findViewWithTag("fp_about_website_btn") == null) {
+                int siteFill = dark ? 0x1A1E2B3D : 0x0E0F172A;
+                int siteStroke = dark ? 0x4538E8C6 : 0x3A0D9488;
+                TextView websiteBtn = new TextView(activity);
+                websiteBtn.setTag("fp_about_website_btn");
+                websiteBtn.setContentDescription("fp_about_website_btn");
+                websiteBtn.setText("官方网站：" + OFFICIAL_WEBSITE_URL);
+                websiteBtn.setTextSize(TypedValue.COMPLEX_UNIT_SP, 14.5f);
+                websiteBtn.setTypeface(Typeface.DEFAULT_BOLD);
+                websiteBtn.setTextColor(badgeText);
+                websiteBtn.setGravity(Gravity.CENTER);
+                websiteBtn.setSingleLine(true);
+                websiteBtn.setEllipsize(TextUtils.TruncateAt.END);
+                websiteBtn.setMinHeight(fpDp(activity, 44));
+                websiteBtn.setPadding(fpDp(activity, 16), fpDp(activity, 9), fpDp(activity, 16), fpDp(activity, 9));
+                websiteBtn.setBackground(fpRoundedBox(activity, siteFill, siteStroke, 12));
+                websiteBtn.setClickable(true);
+                websiteBtn.setFocusable(true);
+                websiteBtn.setOnClickListener(new OpenWebsiteClickListener(activity));
+                websiteBtn.setOnLongClickListener(new CopyWebsiteLongClickListener(activity));
+                LinearLayout.LayoutParams wLp = new LinearLayout.LayoutParams(
+                        ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT);
+                wLp.topMargin = fpDp(activity, 14);
+                card.addView(websiteBtn, wLp);
+            }
+
             if (AnalyticsConfig.fpIsUpdateEnabled()) {
                 TextView checkUpdateBtn = new TextView(activity);
                 checkUpdateBtn.setTag("fp_check_update_btn");
@@ -159,7 +343,7 @@ public final class FeedbackDialogController {
                 checkUpdateBtn.setOnClickListener(new CheckUpdateClickListener(activity, dark));
                 LinearLayout.LayoutParams uLp = new LinearLayout.LayoutParams(
                         ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT);
-                uLp.topMargin = fpDp(activity, 14);
+                uLp.topMargin = fpDp(activity, 10);
                 card.addView(checkUpdateBtn, uLp);
             }
         } catch (Throwable ignored) {
@@ -640,6 +824,41 @@ public final class FeedbackDialogController {
             if (act != null && !act.isFinishing() && !act.isDestroyed()) {
                 AppUpdateController.fpCheckManually(act, dark);
             }
+        }
+    }
+
+    private static final class OpenWebsiteClickListener implements View.OnClickListener {
+        private final WeakReference<Activity> activityRef;
+
+        OpenWebsiteClickListener(Activity activity) {
+            this.activityRef = new WeakReference<Activity>(activity);
+        }
+
+        @Override
+        public void onClick(View v) {
+            Activity act = activityRef.get();
+            if (act != null && !act.isFinishing() && !act.isDestroyed()) {
+                fpOpenOfficialWebsite(act);
+            }
+        }
+    }
+
+    private static final class CopyWebsiteLongClickListener implements View.OnLongClickListener {
+        private final WeakReference<Context> appRef;
+
+        CopyWebsiteLongClickListener(Context ctx) {
+            Context app = ctx != null ? ctx.getApplicationContext() : null;
+            this.appRef = new WeakReference<Context>(app != null ? app : ctx);
+        }
+
+        @Override
+        public boolean onLongClick(View v) {
+            Context app = appRef.get();
+            if (app != null) {
+                fpCopyOfficialWebsite(app);
+                return true;
+            }
+            return false;
         }
     }
 
