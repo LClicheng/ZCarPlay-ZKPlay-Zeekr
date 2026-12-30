@@ -140,8 +140,9 @@ public final class BlindSpotCalibrationDialog {
         final Ref.ObjectRef objectRef5 = new Ref.ObjectRef();
         final Ref.ObjectRef objectRef6 = new Ref.ObjectRef();
         DisplayMetrics displayMetrics = activity.getResources().getDisplayMetrics();
-        int i3 = displayMetrics.widthPixels;
-        final int i4 = displayMetrics.heightPixels;
+        int[] liveSize = BlindSpotSplitHelper.fpLiveWindowSize(activity);
+        int i3 = liveSize[0];
+        final int i4 = liveSize[1];
         float f2 = i3;
         boolean z3 = f2 / RangesKt.coerceAtLeast(displayMetrics.density, 0.75f) >= 720.0f && i3 > i4;
         LinearLayout linearLayout = new LinearLayout(activity2);
@@ -889,6 +890,7 @@ public final class BlindSpotCalibrationDialog {
         });
         currentDialog = dialog;
         dialog.show();
+        BlindSpotSplitHelper.fpAttachDialogResize(activity, dialog, 0.9f, 0.94f, 0, 0.88f);
         openModalInternal$syncStageAndUi(booleanRef32, textViewOpenModalInternal$makeSegmentButton, booleanRef35, textView35, textView36, z16, intRef13, textView37, booleanRef30, booleanRef29, booleanRef31, textView43, r44, r48, linearLayout21, textView42, arrayList9, arrayList10, r1, textView44, seekBar9, textView41, seekBar7, textView40, intRef14, intRef15, textView39, booleanRef34, booleanRef33, textView38, objectRef27, blindSpotStageView5, objectRef25, activity, pluginRuntimeHost, objectRef26, objectRef28, objectRef12, objectRef10, blindSpotUiScaler2, z17, zFpPullPresentLensLabels, true);
     }
 

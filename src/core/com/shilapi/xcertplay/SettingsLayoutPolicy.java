@@ -38,7 +38,7 @@ public final class SettingsLayoutPolicy {
     }
 
     public final boolean isExpanded(int widthDp, int heightDp, float fontScale) {
-        return ((float) widthDp) >= ((float) EXPANDED_MIN_WIDTH_DP) * kotlin.ranges.RangesKt.coerceAtLeast(fontScale, 1.0f) && heightDp >= 400;
+        return SplitScreenPolicy.fpIsExpanded(widthDp, heightDp, fontScale);
     }
 
     public final boolean fpOverviewHoldsTwoColumns(int i, float f) {

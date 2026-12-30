@@ -1,5 +1,23 @@
 # Changelog
 
+## v1.0.9 (`versionCode = 10009`)
+
+### 极氪 8295 全屏 / 三分之二屏 / 三分之一屏实时分屏适配与缩放修复
+- **核心缩放与分屏断点修复（`zcplay-core 1324`）**：
+  - 新增纯 JVM 策略工具 `SplitScreenPolicy` 与视图助手 `SplitScreenHelper`，修复 `InterfaceSize.scale$common()` 整数除法（`smallestWidthDp / 720`）导致 `2560×1464` / `1700×1464` 档位从 `1.0x` 骤跳至 `2.0x` 并触发 `Activity.recreate()` 的严重缺陷；改为连续浮点缩放并统一将自动模式上限收口为 `1.5x`，同时在横屏宽窗口（`>= 960dp`）追加 `>= 880dp` 等效宽度保护，确保 `160dpi` 与 `240dpi` 下三分之二屏（`1650–1750 × 1260–1464`）均维持展开双栏且同高度下不大于全屏；
+  - 修复 `InterfaceSize.configurationChange$common()` 在 Activity 已覆盖 `densityDpi` 时未将系统回调 dp 尺寸换算回系统密度的振荡反馈环（消除 `240 -> 198 -> 240` 反复重建）；
+  - `SettingsLayoutPolicy.isExpanded()` 增加窄竖条三分之一屏保护（`heightDp > widthDp && widthDp < 960` 时强制收敛为紧凑单栏可滚动布局），即便用户手动锁死 `100%` 缩放，三分之一屏（`780–900 × 1260–1464`）也不会误保留侧边导航栏挤压正文；
+  - 移除 `DiPlayActivity` 扩展商店试用横幅与扩展卡片网格中两处硬编码 `isInMultiWindowMode()` 单栏强制分支，使三分之二屏按可用宽度自适应多列排版；
+  - `ZCarPlayDashboard.HeroActionsRow` 在窄屏双按钮（连接 + 断开）宽度不足时自动切换为纵向全宽堆叠，防止 `singleLine` 裁切或挤出视野；
+  - `AuroraDialogBuilder.fpMakeDialogButton()` 补齐 `TruncateAt.END` 省略保护，`FolderUiScaler.resolveScale()` 改用实时 `decorView` 窗口尺寸并收口自动缩放上限至 `1.5x`。
+- **内置扩展分屏实时重排与弹窗动态缩放**：
+  - `ext-car-dsp-eq`（`20405`）：声学调音台双栏/顶栏断点由 `760dp` 上调至 `1040dp`（轮廓行 `540dp → 620dp`），确保三分之二屏保持舒适双栏而三分之一屏切换为单栏紧凑堆叠；补齐 `onConfigurationChanged()` / `onMultiWindowModeChanged()` 实时重排；
+  - `ext-airplay-cinema`（`10206`）：`CinemaTheme` 与 `CinemaUiScaler` 改为读取实时 `decorView` 尺寸并统一收口自动缩放至 `1.5x`（含 `240dpi` 横屏宽窗口保护）；`CinemaStageActivityDelegate` 接入布局变化监听与延迟 `post` 刷新（避免配置回调期间读取旧 `decorView` 尺寸，销毁时安全解绑并增加 `isFinishing/isDestroyed` 守卫），分屏切换无损重建待机层（保持 `TextureView`/`Surface` 与播放不断流），窄屏主操作按钮纵向全宽堆叠，顶部 HUD 控制条清理内层背景/内边距并外包 `HorizontalScrollView` 防止三分之一屏按钮裁切；
+  - `ext-blind-spot`（`10025`）、`ext-megaphone`（`10005`）、`ext-streaming-mirror`（`20111`）：统一改为实时 `decorView` 窗口尺寸并走统一 `fpAutoScale`（上限 `1.5x` 含 `240dpi` 宽窗口保护）；为补盲实时调校、HUD 调校与车外喊话扬声器选择弹窗补齐无泄漏 `OnLayoutChangeListener` 动态缩放（随宿主窗口分离自动注销）。
+- **Manifest 与单测校验**：
+  - `AndroidManifest.xml` 为主界面、`PluginHostActivity`、`PluginSecondaryDisplay*Activity`、`CarPlayHostActivity`、`SameTaskCarPlayHostActivity`、`StreamingMirrorActivity` 与 `CarPlayVideoActivity` 补齐 `layoutDirection|fontScale` `configChanges`，并为 `CarPlayVideoActivity` 补齐 `resizeableActivity="true"`；
+  - 新增 `src/core/tests/SplitScreenLayoutTests.java`（135 项断言，覆盖 `160dpi` / `240dpi` 下全屏、7 组三分之二屏、三分之一屏的缩放一致性、防单栏误判、往返无震荡、断点、按钮堆叠、CarPlay 宽高比匹配与弹窗边界）及既有 `AnalyticsPolicyTests`（118 项断言）全部通过。
+
 ## v1.0.8 (`versionCode = 10008`)
 
 ### 四路深度体检与实车线上日志修复（稳定性 / 编解码内存 / 脱敏合规）

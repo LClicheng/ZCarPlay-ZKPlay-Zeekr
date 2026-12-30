@@ -2210,37 +2210,21 @@ public final class ZCarPlayDashboard extends android.widget.LinearLayout {
             int iDp = zcplayDashboard.dp((zcplayDashboard.wide || this.this$0.showHeroArt) ? 12 : 10);
             if (this.this$0.getConnectButton().getVisibility() == 0 && this.this$0.getDisconnectButton().getVisibility() == 0) {
                 int iCoerceAtLeast = android.view.View.MeasureSpec.getMode(widthMeasureSpec) == 0 ? Integer.MAX_VALUE : kotlin.ranges.RangesKt.coerceAtLeast((android.view.View.MeasureSpec.getSize(widthMeasureSpec) - getPaddingLeft()) - getPaddingRight(), 0);
-                int iMakeMeasureSpec = android.view.View.MeasureSpec.makeMeasureSpec(0, 0);
-                this.this$0.getConnectButton().measure(iMakeMeasureSpec, iMakeMeasureSpec);
-                this.this$0.getDisconnectButton().measure(iMakeMeasureSpec, iMakeMeasureSpec);
-                int iCoerceAtLeast2 = iCoerceAtLeast != Integer.MAX_VALUE ? kotlin.ranges.RangesKt.coerceAtLeast((iCoerceAtLeast - iDp) / 2, 0) : Integer.MAX_VALUE;
-                if (this.this$0.wide || this.this$0.showHeroArt) {
-                    iCoerceAtLeast2 = kotlin.ranges.RangesKt.coerceAtMost(java.lang.Math.max(this.this$0.getConnectButton().getMeasuredWidth(), java.lang.Math.max(this.this$0.getDisconnectButton().getMeasuredWidth(), this.this$0.dp(com.shilapi.xcertplay.settings.ZCarPlayDashboard.HERO_ACTION_MIN_WIDTH_DP))), iCoerceAtLeast2);
-                }
-                int iMax = java.lang.Math.max(this.this$0.getConnectButton().getMeasuredHeight(), java.lang.Math.max(this.this$0.getDisconnectButton().getMeasuredHeight(), this.this$0.dp(52)));
-                android.view.ViewGroup.LayoutParams layoutParams = this.this$0.getConnectButton().getLayoutParams();
-                kotlin.jvm.internal.Intrinsics.checkNotNull(layoutParams, "null cannot be cast to non-null type android.widget.LinearLayout.LayoutParams");
-                android.widget.LinearLayout.LayoutParams layoutParams2 = (android.widget.LinearLayout.LayoutParams) layoutParams;
-                layoutParams2.width = iCoerceAtLeast2;
-                layoutParams2.height = iMax;
-                layoutParams2.weight = 0.0f;
-                layoutParams2.setMarginStart(0);
-                android.view.ViewGroup.LayoutParams layoutParams3 = this.this$0.getDisconnectButton().getLayoutParams();
-                kotlin.jvm.internal.Intrinsics.checkNotNull(layoutParams3, "null cannot be cast to non-null type android.widget.LinearLayout.LayoutParams");
-                android.widget.LinearLayout.LayoutParams layoutParams4 = (android.widget.LinearLayout.LayoutParams) layoutParams3;
-                layoutParams4.width = iCoerceAtLeast2;
-                layoutParams4.height = iMax;
-                layoutParams4.weight = 0.0f;
-                layoutParams4.setMarginStart(iDp);
+                com.shilapi.xcertplay.SplitScreenHelper.fpLayoutTwoHeroButtons(
+                        this,
+                        this.this$0.getConnectButton(),
+                        this.this$0.getDisconnectButton(),
+                        iCoerceAtLeast,
+                        iDp,
+                        this.this$0.wide || this.this$0.showHeroArt,
+                        this.this$0.dp(com.shilapi.xcertplay.settings.ZCarPlayDashboard.HERO_ACTION_MIN_WIDTH_DP),
+                        this.this$0.dp(52));
             } else {
-                android.view.ViewGroup.LayoutParams layoutParams5 = this.this$0.getConnectButton().getLayoutParams();
-                kotlin.jvm.internal.Intrinsics.checkNotNull(layoutParams5, "null cannot be cast to non-null type android.widget.LinearLayout.LayoutParams");
-                android.widget.LinearLayout.LayoutParams layoutParams6 = (android.widget.LinearLayout.LayoutParams) layoutParams5;
-                com.shilapi.xcertplay.settings.ZCarPlayDashboard zcplayDashboard2 = this.this$0;
-                layoutParams6.width = (zcplayDashboard2.wide || zcplayDashboard2.showHeroArt) ? -2 : -1;
-                layoutParams6.height = zcplayDashboard2.dp(52);
-                layoutParams6.weight = 0.0f;
-                layoutParams6.setMarginStart(0);
+                com.shilapi.xcertplay.SplitScreenHelper.fpLayoutSingleHeroButton(
+                        this,
+                        this.this$0.getConnectButton(),
+                        this.this$0.wide || this.this$0.showHeroArt,
+                        this.this$0.dp(52));
             }
             super.onMeasure(widthMeasureSpec, heightMeasureSpec);
         }

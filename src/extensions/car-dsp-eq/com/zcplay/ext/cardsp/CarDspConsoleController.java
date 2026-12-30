@@ -322,7 +322,7 @@ public final class CarDspConsoleController {
         }
         this.lastViewportW = iIntValue;
         this.lastViewportH = iIntValue2;
-        int i = iIntValue >= dp(760) ? 1 : 0;
+        int i = iIntValue >= dp(1040) ? 1 : 0;
         LinearLayout linearLayout2 = new LinearLayout(this.activity);
         linearLayout2.setOrientation(i ^ 1);
         this.workspaceLayout = linearLayout2;
@@ -408,6 +408,13 @@ public final class CarDspConsoleController {
     /* JADX WARN: Type inference failed for: r1v0 */
     /* JADX WARN: Type inference failed for: r1v1, types: [boolean, int] */
     /* JADX WARN: Type inference failed for: r1v19 */
+    public final void fpOnViewportChanged() {
+        int[] sz = CarDspViewportHelper.fpLiveWindowSize(this.activity);
+        if (sz[0] > 0 && sz[1] > 0) {
+            fpCommitResponsiveGrid(sz[0], sz[1], false);
+        }
+    }
+
     public final void fpCommitResponsiveGrid(int i, int i2, boolean z) {
         LinearLayout.LayoutParams layoutParams;
         LinearLayout.LayoutParams layoutParams2;
@@ -420,8 +427,8 @@ public final class CarDspConsoleController {
         int iDp2;
         this.lastViewportW = i;
         this.lastViewportH = i2;
-        boolean z2 = i >= dp(760) ? 1 : 0;
-        ?? r1 = i >= dp(540) ? 0 : 1;
+        boolean z2 = i >= dp(1040) ? 1 : 0;
+        ?? r1 = i >= dp(620) ? 0 : 1;
         if (!Intrinsics.areEqual(this.lastAppliedWide, Boolean.valueOf(z2)) || !Intrinsics.areEqual(this.lastAppliedCompact, Boolean.valueOf((boolean) r1))) {
             this.lastAppliedWide = Boolean.valueOf(z2);
             this.lastAppliedCompact = Boolean.valueOf((boolean) r1);

@@ -9,7 +9,7 @@
 
   <p>
     <img src="https://img.shields.io/badge/Platform-Android%2010%2B%20Head%20Unit-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Platform" />
-    <img src="https://img.shields.io/badge/App-ZCarPlay%20v1.0.8-0D9488?style=flat-square" alt="App Version" />
+    <img src="https://img.shields.io/badge/App-ZCarPlay%20v1.0.9-0D9488?style=flat-square" alt="App Version" />
     <img src="https://img.shields.io/badge/Extensions-10%20Built--in-2563EB?style=flat-square" alt="Extensions" />
     <img src="https://img.shields.io/badge/UI-Aurora%20Liquid%20Carbon-16A34A?style=flat-square" alt="Aurora UI" />
   </p>
@@ -39,11 +39,11 @@
     </a>
     &nbsp;
     <a href="https://zeekrplay.cyou/latest.apk">
-      <img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20CDN%20%E7%9B%B4%E9%93%BE%E4%B8%8B%E8%BD%BD-ZCarPlay%20v1.0.8-16A34A?style=for-the-badge&logo=android&logoColor=white" alt="直接下载最新 APK" />
+      <img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20CDN%20%E7%9B%B4%E9%93%BE%E4%B8%8B%E8%BD%BD-ZCarPlay%20v1.0.9-16A34A?style=for-the-badge&logo=android&logoColor=white" alt="直接下载最新 APK" />
     </a>
     &nbsp;
-    <a href="https://gitlab.com/oox0241/ZCarPlay-ZKPlay-Zeekr/-/raw/main/ZCarPlay-v1.0.8.apk?inline=false">
-      <img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20GitLab%20%E5%A4%87%E7%94%A8%E4%B8%8B%E8%BD%BD-v1.0.8-2563EB?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab 备用直链下载" />
+    <a href="https://gitlab.com/oox0241/ZCarPlay-ZKPlay-Zeekr/-/raw/main/ZCarPlay-v1.0.9.apk?inline=false">
+      <img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20GitLab%20%E5%A4%87%E7%94%A8%E4%B8%8B%E8%BD%BD-v1.0.9-2563EB?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab 备用直链下载" />
     </a>
   </p>
 
@@ -134,8 +134,8 @@
 ### 第一步：获取安装包
 
 - **官方网站（推荐，含全球 CDN 加速）**：👉 [**https://zeekrplay.cyou**](https://zeekrplay.cyou/)（永久最新包直链：[`latest.apk`](https://zeekrplay.cyou/latest.apk)）
-- **GitLab 备用一键直链下载**：👉 [**点击直接下载 `ZCarPlay-v1.0.8.apk`**](https://gitlab.com/oox0241/ZCarPlay-ZKPlay-Zeekr/-/raw/main/ZCarPlay-v1.0.8.apk?inline=false)
-- **查看发布版本与标签记录**：前往本仓库 [**Tags / 版本发布页**](https://gitlab.com/oox0241/ZCarPlay-ZKPlay-Zeekr/-/tags)（或直接使用仓库根目录的 [`ZCarPlay-v1.0.8.apk`](./ZCarPlay-v1.0.8.apk)）
+- **GitLab 备用一键直链下载**：👉 [**点击直接下载 `ZCarPlay-v1.0.9.apk`**](https://gitlab.com/oox0241/ZCarPlay-ZKPlay-Zeekr/-/raw/main/ZCarPlay-v1.0.9.apk?inline=false)
+- **查看发布版本与标签记录**：前往本仓库 [**Tags / 版本发布页**](https://gitlab.com/oox0241/ZCarPlay-ZKPlay-Zeekr/-/tags)（或直接使用仓库根目录的 [`ZCarPlay-v1.0.9.apk`](./ZCarPlay-v1.0.9.apk)）
 
 > 💡 后续有新版本发布时，应用内会提示前往官方网站 **[https://zeekrplay.cyou](https://zeekrplay.cyou/)** 获取最新安装包（不在应用内静默下载或强制安装）。
 
@@ -154,18 +154,18 @@
 >
 > **Windows 用户复制发送给 AI：**
 > ```text
-> 我是 Windows 电脑，想把极氪车机软件 ZCarPlay-v1.0.8.apk 安装到我的极氪车机上。我已经从官网 https://zeekrplay.cyou/ 下载了 ZCarPlay-v1.0.8.apk 和免装环境的便携包 ZEELoad-Windows-x64.zip（解压后有 ZEELoad.bat、sideload.bat、selftest.bat 和 使用教程-Windows.md）。请你一步步指导我操作（或直接帮我执行）：1）检查完整解压路径；2）临时关闭 Windows Defender 防火墙（域/专用/公用）以及代理软件的 TUN 模式；3）打开 Windows 移动热点并让极氪车机连上；4）以管理员权限运行 ZEELoad.bat 选择透明重定向模式并加载 ZCarPlay-v1.0.8.apk；5）指导我在车机应用商店点开任意已装应用触发「更新」完成替换安装，并在安装结束后提醒我恢复防火墙。
+> 我是 Windows 电脑，想把极氪车机软件 ZCarPlay-v1.0.9.apk 安装到我的极氪车机上。我已经从官网 https://zeekrplay.cyou/ 下载了 ZCarPlay-v1.0.9.apk 和免装环境的便携包 ZEELoad-Windows-x64.zip（解压后有 ZEELoad.bat、sideload.bat、selftest.bat 和 使用教程-Windows.md）。请你一步步指导我操作（或直接帮我执行）：1）检查完整解压路径；2）临时关闭 Windows Defender 防火墙（域/专用/公用）以及代理软件的 TUN 模式；3）打开 Windows 移动热点并让极氪车机连上；4）以管理员权限运行 ZEELoad.bat 选择透明重定向模式并加载 ZCarPlay-v1.0.9.apk；5）指导我在车机应用商店点开任意已装应用触发「更新」完成替换安装，并在安装结束后提醒我恢复防火墙。
 > ```
 >
 > **macOS 用户复制发送给 AI：**
 > ```text
-> 我是 macOS 电脑，想把极氪车机软件 ZCarPlay-v1.0.8.apk 安装到我的极氪车机上。我已经从官网 https://zeekrplay.cyou/ 下载了 ZCarPlay-v1.0.8.apk 和 ZEELoad-macOS.zip（解压后有 一键侧载安装.command、检查环境.command、停止并恢复.command 和 使用教程-macOS.md）。请你一步步带我操作（能自动执行的命令直接帮我跑）：1）解除下载目录的 quarantine 隔离属性；2）检查/创建 Python 3.12+ 虚拟环境并安装 mitmproxy>=12.3；3）确认电脑通过有线网口或 iPhone USB 联网，指导我在「系统设置 → 通用 → 共享 → 互联网共享」开启 Wi-Fi 热点并关闭防火墙与代理 TUN 模式；4）运行 一键侧载安装.command 载入 ZCarPlay-v1.0.8.apk；5）指导我在车机应用商店触发更新完成安装，最后运行 停止并恢复.command 清理 pf 规则。
+> 我是 macOS 电脑，想把极氪车机软件 ZCarPlay-v1.0.9.apk 安装到我的极氪车机上。我已经从官网 https://zeekrplay.cyou/ 下载了 ZCarPlay-v1.0.9.apk 和 ZEELoad-macOS.zip（解压后有 一键侧载安装.command、检查环境.command、停止并恢复.command 和 使用教程-macOS.md）。请你一步步带我操作（能自动执行的命令直接帮我跑）：1）解除下载目录的 quarantine 隔离属性；2）检查/创建 Python 3.12+ 虚拟环境并安装 mitmproxy>=12.3；3）确认电脑通过有线网口或 iPhone USB 联网，指导我在「系统设置 → 通用 → 共享 → 互联网共享」开启 Wi-Fi 热点并关闭防火墙与代理 TUN 模式；4）运行 一键侧载安装.command 载入 ZCarPlay-v1.0.9.apk；5）指导我在车机应用商店触发更新完成安装，最后运行 停止并恢复.command 清理 pf 规则。
 > ```
 
 #### 方式 B：已开启车机 ADB 的进阶用户
 
 ```bash
-adb install -r ZCarPlay-v1.0.8.apk
+adb install -r ZCarPlay-v1.0.9.apk
 ```
 
 ---
@@ -185,7 +185,7 @@ ZCarPlay/
 ├── assets/
 │   ├── banner.svg                    # 项目矢量头图
 │   └── icon.png                      # ZCarPlay 应用图标（512px）
-├── ZCarPlay-v1.0.8.apk               # 全扩展整合成品安装包（14.89 MB）
+├── ZCarPlay-v1.0.9.apk               # 全扩展整合成品安装包（14.81 MB）
 ├── SHA256SUMS.txt                    # 安装包 SHA-256 校验清单
 ├── CHANGELOG.md                      # 版本变更记录
 ├── README.md                         # 项目文档
@@ -201,9 +201,9 @@ ZCarPlay/
 ## ❓ 常见问题
 
 <details>
-<summary><b>Q1：从旧版本升级到 ZCarPlay v1.0.8 需要卸载吗？</b></summary>
+<summary><b>Q1：从旧版本升级到 ZCarPlay v1.0.9 需要卸载吗？</b></summary>
 
-不需要。`ZCarPlay v1.0.8` 延续原正式版签名，旧版本直接覆盖安装即可升级为全新 `ZCarPlay` 图标与界面；少量个性化偏好（如手动热点 IP、仪表导航、通话路由、转向补盲等）首次升级后按需重新确认一次即可。若此前装过其他签名版本导致安装冲突，请先卸载后再安装。
+不需要。`ZCarPlay v1.0.9` 延续原正式版签名，旧版本直接覆盖安装即可升级为全新 `ZCarPlay` 图标与界面；少量个性化偏好（如手动热点 IP、仪表导航、通话路由、转向补盲等）首次升级后按需重新确认一次即可。若此前装过其他签名版本导致安装冲突，请先卸载后再安装。
 </details>
 
 <details>

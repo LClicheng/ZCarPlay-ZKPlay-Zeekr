@@ -69,14 +69,10 @@ public final class FolderUiScaler {
                 obj = 0;
             }
             int iIntValue = ((java.lang.Number) obj).intValue();
-            float fMin = java.lang.Math.min(displayMetrics.widthPixels, displayMetrics.heightPixels) / fCoerceAtLeast;
             if (kotlin.collections.CollectionsKt.listOf(new java.lang.Integer[]{100, java.lang.Integer.valueOf(com.shilapi.xcertplay.MapTuning.DEFAULT_ZOOM), 150, 200}).contains(java.lang.Integer.valueOf(iIntValue))) {
                 return kotlin.ranges.RangesKt.coerceIn(iIntValue / 100.0f, 1.0f, 1.85f);
             }
-            if (fMin <= com.shilapi.xcertplay.FolderUiScaler.AUTO_SMALLEST_WIDTH_DP) {
-                return 1.0f;
-            }
-            return kotlin.ranges.RangesKt.coerceIn(fMin / com.shilapi.xcertplay.FolderUiScaler.AUTO_SMALLEST_WIDTH_DP, 1.0f, 1.85f);
+            return SplitScreenHelper.fpAutoScale(activity, fCoerceAtLeast);
         }
     }
 }

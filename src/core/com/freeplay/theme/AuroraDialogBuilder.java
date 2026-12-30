@@ -733,6 +733,7 @@ public final class AuroraDialogBuilder extends AlertDialog.Builder {
         btn.setText(label);
         btn.setAllCaps(false);
         btn.setSingleLine(true);
+        btn.setEllipsize(android.text.TextUtils.TruncateAt.END);
         btn.setTextSize(TypedValue.COMPLEX_UNIT_SP, 15f);
         btn.setTypeface(Typeface.DEFAULT_BOLD);
         btn.setGravity(Gravity.CENTER);

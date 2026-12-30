@@ -42,6 +42,7 @@ public final class CarDspConsoleActivityDelegate implements ActivityDelegate {
 
     public void onConfigurationChanged(Configuration configuration) {
         super.onConfigurationChanged(configuration);
+        this.controller.fpOnViewportChanged();
     }
 
     public boolean onKeyDown(int i, KeyEvent keyEvent) {
@@ -50,6 +51,7 @@ public final class CarDspConsoleActivityDelegate implements ActivityDelegate {
 
     public void onMultiWindowModeChanged(boolean z, Configuration configuration) {
         super.onMultiWindowModeChanged(z, configuration);
+        this.controller.fpOnViewportChanged();
     }
 
     public void onNewIntent(Intent intent) {

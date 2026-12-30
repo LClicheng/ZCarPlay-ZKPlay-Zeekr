@@ -162,14 +162,10 @@ public final class MegaphoneTheme {
             obj = 0;
         }
         int iIntValue = ((Number) obj).intValue();
-        float fMin = Math.min(displayMetrics.widthPixels, displayMetrics.heightPixels) / fCoerceAtLeast;
         if (CollectionsKt.listOf(new Integer[]{100, 125, 150, 200}).contains(Integer.valueOf(iIntValue))) {
             return iIntValue / 100.0f;
         }
-        if (fMin <= AUTO_SMALLEST_WIDTH_DP) {
-            return 1.0f;
-        }
-        return RangesKt.coerceIn(fMin / AUTO_SMALLEST_WIDTH_DP, 1.0f, 2.15f);
+        return MegaphoneSplitHelper.fpAutoScale(activity, fCoerceAtLeast);
     }
 
     public static /* synthetic */ Drawable glassCard$default(MegaphoneTheme megaphoneTheme, MegaphoneUiScaler megaphoneUiScaler, boolean z, int i, int i2, Object obj) {

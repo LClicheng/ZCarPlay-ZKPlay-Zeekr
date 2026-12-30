@@ -45,6 +45,6 @@ public final class CinemaUiScaler {
     }
 
     public final int fpSurfaceSpanEffectiveDp() {
-        return MathKt.roundToInt(this.context.getResources().getDisplayMetrics().widthPixels / (getBaseDensity() * this.scale));
+        return MathKt.roundToInt(CinemaSplitScreenHelper.fpLiveWidthPx(this.context) / (getBaseDensity() * this.scale));
     }
 }

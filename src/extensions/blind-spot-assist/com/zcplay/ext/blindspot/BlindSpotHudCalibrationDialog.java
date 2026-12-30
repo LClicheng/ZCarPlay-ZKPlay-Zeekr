@@ -356,6 +356,7 @@ public final class BlindSpotHudCalibrationDialog extends Dialog {
             window.addFlags(130);
             window.setLayout(Math.min(MathKt.roundToInt(iIntValue * 0.96f), dp(1240)), MathKt.roundToInt(iIntValue2 * 0.94f));
         }
+        BlindSpotSplitHelper.fpAttachDialogResize(this.activity, this, 0.96f, 0.96f, 1240, 0.94f);
         update(getFrame());
         waiting$default(this, null, 1, null);
     }

@@ -78,9 +78,9 @@ public final class MegaphoneSpeakerDialog {
         final LinkedHashSet linkedHashSet = new LinkedHashSet(MegaphonePrefs.INSTANCE.fpPullSpeakers(activity2));
         final Ref.BooleanRef booleanRef = new Ref.BooleanRef();
         final Ref.BooleanRef booleanRef2 = new Ref.BooleanRef();
-        DisplayMetrics displayMetrics = activity.getResources().getDisplayMetrics();
-        int iCoerceAtLeast = RangesKt.coerceAtLeast(displayMetrics.widthPixels, 320);
-        int iCoerceAtLeast2 = RangesKt.coerceAtLeast(displayMetrics.heightPixels, 240);
+        int[] liveSize = MegaphoneSplitHelper.fpLiveWindowSize(activity);
+        int iCoerceAtLeast = RangesKt.coerceAtLeast(liveSize[0], 320);
+        int iCoerceAtLeast2 = RangesKt.coerceAtLeast(liveSize[1], 240);
         float f = iCoerceAtLeast;
         int iCoerceAtLeast3 = RangesKt.coerceAtLeast(MathKt.roundToInt(0.9f * f), 200);
         final int iCoerceIn = RangesKt.coerceIn(MathKt.roundToInt(f * 0.66f), Math.min(megaphoneUiScaler.dp(340), iCoerceAtLeast3), iCoerceAtLeast3);
@@ -191,6 +191,7 @@ public final class MegaphoneSpeakerDialog {
             Result.Companion companion = Result.Companion;
             MegaphoneSpeakerDialog megaphoneSpeakerDialog = this;
             dialog.show();
+            MegaphoneSplitHelper.fpAttachSpeakerDialogResize(activity, dialog, megaphoneUiScaler.dp(340));
             Result.constructor-impl(Unit.INSTANCE);
         } catch (Throwable th) {
             Result.Companion companion2 = Result.Companion;

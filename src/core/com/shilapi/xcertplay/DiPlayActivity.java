@@ -17114,9 +17114,8 @@ public final class DiPlayActivity extends androidx.activity.ComponentActivity im
         }
         java.lang.String str11 = str5;
         int iFpPrefsContentSpanDp = fpPrefsContentSpanDp();
-        boolean zIsInMultiWindowMode = isInMultiWindowMode();
         float fCoerceIn = kotlin.ranges.RangesKt.coerceIn(getResources().getConfiguration().fontScale, 1.0f, 1.4f);
-        int i = (zIsInMultiWindowMode || iFpPrefsContentSpanDp < kotlin.math.MathKt.roundToInt(((float) 560) * fCoerceIn)) ? 1 : 0;
+        int i = iFpPrefsContentSpanDp < kotlin.math.MathKt.roundToInt(((float) 560) * fCoerceIn) ? 1 : 0;
         com.shilapi.xcertplay.DiPlayActivity.StoreHeading storeHeading = new com.shilapi.xcertplay.DiPlayActivity.StoreHeading(context, dp(8), dp(6));
         if (!zIsEmpty) {
             str6 = fpFetchGermanUi() ? "Testaktion" : z ? "限时免费体验" : "Limited-time trial";
@@ -17739,10 +17738,9 @@ public final class DiPlayActivity extends androidx.activity.ComponentActivity im
         java.util.ArrayList arrayList9 = arrayList8;
         java.util.List listPlus = kotlin.collections.CollectionsKt.plus(this.extensionStoreItems, arrayList9);
         int iFpPrefsContentSpanDp = fpPrefsContentSpanDp();
-        boolean zIsInMultiWindowMode = isInMultiWindowMode();
         int iDp = dp(kotlin.math.MathKt.roundToInt(128 * kotlin.ranges.RangesKt.coerceIn(getResources().getConfiguration().fontScale, 1.0f, 1.35f)));
         int iDp2 = dp(kotlin.math.MathKt.roundToInt(48 * kotlin.ranges.RangesKt.coerceIn(getResources().getConfiguration().fontScale, 1.0f, 1.4f)));
-        boolean z26 = zIsInMultiWindowMode || dp(iFpPrefsContentSpanDp) < (iDp * 2) + dp(com.shilapi.xcertplay.hotspot.HotspotAutoFillPanel.SHORT_WIDE);
+        boolean z26 = dp(iFpPrefsContentSpanDp) < (iDp * 2) + dp(com.shilapi.xcertplay.hotspot.HotspotAutoFillPanel.SHORT_WIDE);
         boolean z27 = dp(iFpPrefsContentSpanDp) < iDp + dp(235);
         if (!this.extensionStoreItems.isEmpty() || arrayList9.isEmpty()) {
             i3 = iFpPrefsContentSpanDp;

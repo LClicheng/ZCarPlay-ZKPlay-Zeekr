@@ -88,14 +88,10 @@ public final class BlindSpotUiTheme {
             obj = 0;
         }
         int iIntValue = ((Number) obj).intValue();
-        float fMin = Math.min(displayMetrics.widthPixels, displayMetrics.heightPixels) / fCoerceAtLeast;
         if (CollectionsKt.listOf(new Integer[]{100, 125, 150, 200}).contains(Integer.valueOf(iIntValue))) {
             return iIntValue / 100.0f;
         }
-        if (fMin <= AUTO_SMALLEST_WIDTH_DP) {
-            return 1.0f;
-        }
-        return RangesKt.coerceIn(fMin / AUTO_SMALLEST_WIDTH_DP, 1.0f, 1.85f);
+        return BlindSpotSplitHelper.fpAutoScale(activity, fCoerceAtLeast);
     }
 
     public final Drawable glassCard(BlindSpotUiScaler scaler, boolean night, int radiusDp) {

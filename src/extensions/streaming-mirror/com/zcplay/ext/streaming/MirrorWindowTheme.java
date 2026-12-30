@@ -152,14 +152,10 @@ public final class MirrorWindowTheme {
             obj = 0;
         }
         int iIntValue = ((Number) obj).intValue();
-        float fMin = Math.min(displayMetrics.widthPixels, displayMetrics.heightPixels) / fCoerceAtLeast;
         if (CollectionsKt.listOf(new Integer[]{100, 125, 150, 200}).contains(Integer.valueOf(iIntValue))) {
             return iIntValue / 100.0f;
         }
-        if (fMin <= AUTO_SMALLEST_WIDTH_DP) {
-            return 1.0f;
-        }
-        return RangesKt.coerceIn(fMin / AUTO_SMALLEST_WIDTH_DP, 1.0f, 2.15f);
+        return MirrorSplitHelper.fpAutoScale(activity, fCoerceAtLeast);
     }
 
     public final Drawable glassCard(MirrorUiScaler scaler, boolean night, int radiusDp) {

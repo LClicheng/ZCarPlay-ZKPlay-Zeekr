@@ -11,13 +11,7 @@ public final class InterfaceSize {
     private static final java.util.List<java.lang.Integer> CHOICES = kotlin.collections.CollectionsKt.listOf(new java.lang.Integer[]{0, 100, java.lang.Integer.valueOf(com.shilapi.xcertplay.MapTuning.DEFAULT_ZOOM), 150, 200});
 
     public final float scale$common(int choice, int smallestWidthDp) {
-        if (choice != 0) {
-            return choice / 100.0f;
-        }
-        if (smallestWidthDp <= 720) {
-            return 1.0f;
-        }
-        return smallestWidthDp / 720;
+        return SplitScreenPolicy.fpComputeScale(choice, smallestWidthDp);
     }
 
     private InterfaceSize() {
@@ -49,7 +43,11 @@ public final class InterfaceSize {
 
     public final android.content.res.Configuration override$common(android.content.res.Configuration base, int choice) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(base, "base");
-        float fScale$common = scale$common(choice, base.smallestScreenWidthDp);
+        float fScale$common = SplitScreenPolicy.fpComputeScale(
+                choice,
+                base.smallestScreenWidthDp,
+                base.screenWidthDp,
+                base.screenHeightDp);
         if (fScale$common == 1.0f) {
             return null;
         }
@@ -88,6 +86,15 @@ public final class InterfaceSize {
     public final android.content.res.Configuration configurationChange$common(android.content.res.Configuration reported, int systemDensityDpi, int choice) {
         kotlin.jvm.internal.Intrinsics.checkNotNullParameter(reported, "reported");
         android.content.res.Configuration configuration = new android.content.res.Configuration(reported);
+        int[] rescaled = SplitScreenPolicy.fpRescaleDpToSystemDensity(
+                reported.screenWidthDp,
+                reported.screenHeightDp,
+                reported.smallestScreenWidthDp,
+                reported.densityDpi,
+                systemDensityDpi);
+        configuration.screenWidthDp = rescaled[0];
+        configuration.screenHeightDp = rescaled[1];
+        configuration.smallestScreenWidthDp = rescaled[2];
         configuration.densityDpi = systemDensityDpi;
         return override$common(configuration, choice);
     }
