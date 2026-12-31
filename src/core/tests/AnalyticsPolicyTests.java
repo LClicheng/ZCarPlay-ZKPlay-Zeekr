@@ -362,6 +362,32 @@ public final class AnalyticsPolicyTests {
         check(!((Boolean) logFilter.invoke(null, "12-30 23:01:00.004 W/Adreno-GSL_RPC(20031): cache warmup")),
                 "Adreno-GSL_RPC 常规非故障日志应继续过滤");
 
+        // 19. v1.0.18 回归：更新接口 UA/Header 清洗、APK 签名证书 SHA-256 前缀与跨签名卸载提示字段兼容
+        checkEq("ZCarPlay/1.0.18 (vc=10018)",
+                AnalyticsPolicy.fpBuildReleaseUserAgent("1.0.18", 10018L),
+                "标准版本更新 UA 应命中 ZCarPlay/ 前缀并携带 versionCode");
+        checkEq("ZCarPlay/1.0.18_beta (vc=10018)",
+                AnalyticsPolicy.fpBuildReleaseUserAgent("1.0.18 beta\r\nX-Inject:1", 10018L),
+                "UA 清洗应截断非法换行注入并规范空格");
+        check(!AnalyticsPolicy.fpBuildReleaseUserAgent("1.0\r\nEvil: 1", 10018L).contains("\r")
+                && !AnalyticsPolicy.fpBuildReleaseUserAgent("1.0\r\nEvil: 1", 10018L).contains("\n"),
+                "UA 绝不能包含 CR/LF");
+        checkEq("ZCarPlay/1.0", AnalyticsPolicy.fpBuildReleaseUserAgent("   ", 0L), "空版本号应安全回退 ZCarPlay/1.0");
+        checkEq("2cf24dba5fb0a30e",
+                AnalyticsPolicy.fpSha256HexPrefix("hello".getBytes(StandardCharsets.UTF_8), 16),
+                "SHA-256 前 16 位十六进制计算应准确");
+        checkEq("", AnalyticsPolicy.fpSha256HexPrefix(null, 16), "空字节数组应安全返回空串");
+        checkEq("", AnalyticsPolicy.fpSha256HexPrefix(new byte[0], 16), "零长度字节数组应安全返回空串");
+        checkEq("abc123", AnalyticsPolicy.fpSanitizeHeaderValue("  abc\r\n123\u0000  ", 32), "请求头值清洗应剥离换行与 NUL");
+        check(!relOk.getBoolean("uninstall_required") && "".equals(relOk.getString("install_hint")),
+                "老清单缺省 uninstall_required/install_hint 时应安全默认 false 与空串");
+        String relUninstall = validRel.replace("\"force\":false}",
+                "\"force\":false,\"uninstall_required\":true,\"install_hint\":\"请先卸载旧版再前往官网安装\"}");
+        JSONObject parsedUninstall = AnalyticsPolicy.fpParseReleaseManifest(relUninstall, 1318L, "release.example.com");
+        check(parsedUninstall != null && parsedUninstall.getBoolean("uninstall_required")
+                        && "请先卸载旧版再前往官网安装".equals(parsedUninstall.getString("install_hint")),
+                "新清单应正确解析 uninstall_required 与 install_hint");
+
         System.out.println("全部埋点策略 JVM 单元测试通过：共 " + passed + " 项断言");
     }
 }

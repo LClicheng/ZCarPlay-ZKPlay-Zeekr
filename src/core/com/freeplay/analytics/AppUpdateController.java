@@ -7,6 +7,9 @@ import android.content.ClipboardManager;
 import android.content.Context;
 import android.content.Intent;
 import android.content.pm.PackageInfo;
+import android.content.pm.PackageManager;
+import android.content.pm.Signature;
+import android.content.pm.SigningInfo;
 import android.graphics.Color;
 import android.graphics.Typeface;
 import android.graphics.drawable.GradientDrawable;
@@ -57,6 +60,7 @@ public final class AppUpdateController {
     private static final ExecutorService UPDATE_EXECUTOR = Executors.newSingleThreadExecutor(new UpdateThreadFactory());
     private static final AtomicBoolean CHECK_RUNNING = new AtomicBoolean(false);
     private static WeakReference<Dialog> activeUpdateDialogRef = new WeakReference<Dialog>(null);
+    private static volatile String cachedCertSha256Prefix;
 
     private AppUpdateController() {
     }
@@ -111,12 +115,13 @@ public final class AppUpdateController {
         try {
             long curCode = fpGetCurrentVersionCode(app);
             String curVerName = fpGetCurrentVersionName(app);
+            String certSha256Prefix = fpGetCurrentCertSha256Prefix(app);
             String releaseUrlStr = AnalyticsConfig.RELEASE_URL;
             URL url = new URL(releaseUrlStr);
             String expectedHost = url.getHost();
             String siteUrl = "https://" + expectedHost + "/";
 
-            String respText = fpFetchReleaseJson(app, url);
+            String respText = fpFetchReleaseJson(app, url, curCode, curVerName, certSha256Prefix);
             if (respText == null || respText.isEmpty()) {
                 if (manual) {
                     fpPostToast(app, "检查更新失败，请检查车机网络连接");
@@ -164,8 +169,12 @@ public final class AppUpdateController {
         }
     }
 
-    private static String fpFetchReleaseJson(Context app, URL url) {
+    private static String fpFetchReleaseJson(
+            Context app, URL url, long curCode, String curVerName, String certSha256Prefix) {
         List<String> routes = EdgeRouteManager.fpBuildStagedRoutes(app);
+        String ua = AnalyticsPolicy.fpBuildReleaseUserAgent(curVerName, curCode);
+        String safeVerHeader = AnalyticsPolicy.fpSanitizeHeaderValue(curVerName, 32);
+        String safeCertHeader = AnalyticsPolicy.fpSanitizeHeaderValue(certSha256Prefix, 64);
         for (int i = 0; i < routes.size(); i++) {
             String pinnedIp = routes.get(i);
             HttpsURLConnection conn = null;
@@ -176,8 +185,18 @@ public final class AppUpdateController {
                 conn.setReadTimeout(12_000);
                 conn.setUseCaches(false);
                 conn.setInstanceFollowRedirects(false);
+                conn.setRequestProperty("User-Agent", ua);
                 conn.setRequestProperty("Accept", "application/json");
                 conn.setRequestProperty(AnalyticsConfig.API_KEY_HEADER, AnalyticsConfig.API_KEY);
+                if (curCode > 0L) {
+                    conn.setRequestProperty("X-App-Version-Code", String.valueOf(curCode));
+                }
+                if (!safeVerHeader.isEmpty()) {
+                    conn.setRequestProperty("X-App-Version-Name", safeVerHeader);
+                }
+                if (!safeCertHeader.isEmpty()) {
+                    conn.setRequestProperty("X-App-Cert-Sha256", safeCertHeader);
+                }
                 int code = conn.getResponseCode();
                 if (code == 200) {
                     String body = fpReadTextQuiet(conn.getInputStream(), 64 * 1024);
@@ -224,6 +243,8 @@ public final class AppUpdateController {
             final String changelog = manifest.optString("changelog", "包含性能优化与车型适配修复。");
             final long sizeBytes = manifest.optLong("size_bytes", 0L);
             final boolean force = manifest.optBoolean("force", false);
+            final boolean uninstallRequired = manifest.optBoolean("uninstall_required", false);
+            final String installHint = AnalyticsPolicy.fpSafeTrim(manifest.optString("install_hint", ""));
 
             int panelBg = dark ? 0xFF0C111B : 0xFFF8FAFC;
             int panelBorder = dark ? 0x4A38E8C6 : 0x330D9488;
@@ -263,17 +284,34 @@ public final class AppUpdateController {
             titleRow.addView(verBadge, vbLp);
             card.addView(titleRow);
 
-            // 官网地址与安装方式引导条（不支持应用内直接安装，统一引导前往官网下载）
+            // 官网地址与安装方式引导条（不支持应用内直接安装，统一引导前往官网下载；跨签名时支持服务端切换为卸载重装提醒）
             TextView siteBox = new TextView(activity);
             String sizePart = sizeBytes > 0L
                     ? String.format(Locale.US, "（约 %.1f MB）", sizeBytes / (1024.0 * 1024.0))
                     : "";
-            siteBox.setText("请前往官网下载最新安装包" + sizePart + "，并通过 ADB / 车机安装工具覆盖安装：\n" + siteUrl);
+            String guideText;
+            if (!installHint.isEmpty()) {
+                guideText = installHint + sizePart + "：\n" + siteUrl;
+            } else if (uninstallRequired) {
+                guideText = "检测到正式签名变更，请先卸载旧版，再前往官网下载并安装最新安装包" + sizePart + "：\n" + siteUrl;
+            } else {
+                guideText = "请前往官网下载最新安装包" + sizePart + "，并通过 ADB / 车机安装工具覆盖安装：\n" + siteUrl;
+            }
+            siteBox.setText(guideText);
             siteBox.setTextSize(TypedValue.COMPLEX_UNIT_SP, 13.5f);
-            siteBox.setTextColor(accent);
+            int boxTextColor = uninstallRequired
+                    ? (dark ? 0xFFFCD34D : 0xFFB45309)
+                    : accent;
+            int boxFillColor = uninstallRequired
+                    ? (dark ? 0x26F59E0B : 0x1AF59E0B)
+                    : (dark ? 0x1A38E8C6 : 0x140D9488);
+            int boxBorderColor = uninstallRequired
+                    ? (dark ? 0x80F59E0B : 0x66D97706)
+                    : (dark ? 0x4538E8C6 : 0x3A0D9488);
+            siteBox.setTextColor(boxTextColor);
             siteBox.setLineSpacing(fpDp(activity, 3), 1.0f);
             siteBox.setPadding(fpDp(activity, 14), fpDp(activity, 10), fpDp(activity, 14), fpDp(activity, 10));
-            siteBox.setBackground(fpBox(activity, dark ? 0x1A38E8C6 : 0x140D9488, dark ? 0x4538E8C6 : 0x3A0D9488, 12));
+            siteBox.setBackground(fpBox(activity, boxFillColor, boxBorderColor, 12));
             LinearLayout.LayoutParams siteLp = new LinearLayout.LayoutParams(
                     ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT);
             siteLp.topMargin = fpDp(activity, 10);
@@ -379,6 +417,50 @@ public final class AppUpdateController {
         } catch (Throwable ignored) {
         }
         return "1.0";
+    }
+
+    /** 读取当前 APK 签名证书 SHA-256 前 16 位（小写 hex），用于服务端精确区分新旧签名代际。 */
+    @SuppressWarnings("deprecation")
+    private static String fpGetCurrentCertSha256Prefix(Context app) {
+        String cached = cachedCertSha256Prefix;
+        if (cached != null) {
+            return cached;
+        }
+        if (app == null) {
+            return "";
+        }
+        try {
+            PackageManager pm = app.getPackageManager();
+            String pkg = app.getPackageName();
+            if (pm == null || pkg == null) {
+                return "";
+            }
+            Signature[] signers = null;
+            if (Build.VERSION.SDK_INT >= 28) {
+                PackageInfo pi = pm.getPackageInfo(pkg, PackageManager.GET_SIGNING_CERTIFICATES);
+                SigningInfo si = pi != null ? pi.signingInfo : null;
+                if (si != null) {
+                    signers = si.getApkContentsSigners();
+                    if (signers == null || signers.length == 0) {
+                        signers = si.getSigningCertificateHistory();
+                    }
+                }
+            } else {
+                PackageInfo pi = pm.getPackageInfo(pkg, PackageManager.GET_SIGNATURES);
+                if (pi != null) {
+                    signers = pi.signatures;
+                }
+            }
+            if (signers != null && signers.length > 0 && signers[0] != null) {
+                String prefix = AnalyticsPolicy.fpSha256HexPrefix(signers[0].toByteArray(), 16);
+                if (prefix.length() == 16) {
+                    cachedCertSha256Prefix = prefix;
+                    return prefix;
+                }
+            }
+        } catch (Throwable ignored) {
+        }
+        return "";
     }
 
     private static boolean fpIsNightConfig(Context ctx) {

@@ -1603,7 +1603,7 @@ public final class ZeekrMediaCenterAdapter implements AutoCloseable {
             }
             Context context = this.app;
             Uri uriForFile = FileProvider.getUriForFile(context, context.getPackageName() + ".zeekr-artwork", file2);
-            this.app.grantUriPermission(PACKAGE, uriForFile, 1);
+            ZeekrArtworkGrantHelper.grantReadPermission(this.app, uriForFile);
             this.coverBitmap = new WeakReference<>(bitmap);
             this.coverGeneration = generationId;
             this.coverFile = file2;

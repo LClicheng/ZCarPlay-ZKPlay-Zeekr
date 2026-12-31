@@ -929,11 +929,81 @@ public final class AnalyticsPolicy {
             out.put("sha256", sha256);
             out.put("size_bytes", sizeBytes);
             out.put("force", obj.optBoolean("force", false));
+            out.put("uninstall_required", obj.optBoolean("uninstall_required", false));
+            out.put("install_hint", fpTrimChars(fpSafeTrim(obj.optString("install_hint", "")), 200));
             out.put("has_update", remoteCode > currentVersionCode);
             return out;
         } catch (Throwable ignored) {
             return null;
         }
+    }
+
+    /** 计算原始字节数组的 SHA-256 小写十六进制前缀（用于上报 APK 签名证书指纹前缀）。 */
+    public static String fpSha256HexPrefix(byte[] rawBytes, int maxHexChars) {
+        if (rawBytes == null || rawBytes.length == 0 || maxHexChars <= 0) {
+            return "";
+        }
+        try {
+            MessageDigest md = MessageDigest.getInstance("SHA-256");
+            byte[] digest = md.digest(rawBytes);
+            int limit = Math.min(maxHexChars, digest.length * 2);
+            char[] hexChars = "0123456789abcdef".toCharArray();
+            StringBuilder sb = new StringBuilder(limit);
+            for (int i = 0; i < digest.length && sb.length() < limit; i++) {
+                int v = digest[i] & 0xFF;
+                sb.append(hexChars[v >>> 4]);
+                if (sb.length() < limit) {
+                    sb.append(hexChars[v & 0x0F]);
+                }
+            }
+            return sb.toString();
+        } catch (Throwable ignored) {
+            return "";
+        }
+    }
+
+    /** 清洗用于 HTTP 请求头的短文本（仅保留可打印 ASCII，拒绝 CR/LF 与非法控制符）。 */
+    public static String fpSanitizeHeaderValue(String raw, int maxLen) {
+        if (raw == null || maxLen <= 0) {
+            return "";
+        }
+        String trimmed = raw.trim();
+        StringBuilder sb = new StringBuilder(Math.min(trimmed.length(), maxLen));
+        for (int i = 0; i < trimmed.length() && sb.length() < maxLen; i++) {
+            char c = trimmed.charAt(i);
+            if (c >= 0x20 && c <= 0x7E) {
+                sb.append(c);
+            }
+        }
+        return sb.toString().trim();
+    }
+
+    /** 构造专属更新接口 User-Agent（命中服务端 ZCarPlay/ 白名单并附带版本号信息）。 */
+    public static String fpBuildReleaseUserAgent(String versionName, long versionCode) {
+        String raw = fpSafeTrim(versionName);
+        StringBuilder sb = new StringBuilder(32);
+        for (int i = 0; i < raw.length() && sb.length() < 32; i++) {
+            char c = raw.charAt(i);
+            boolean ok = (c >= '0' && c <= '9')
+                    || (c >= 'A' && c <= 'Z')
+                    || (c >= 'a' && c <= 'z')
+                    || c == '.' || c == '-' || c == '_' || c == '+';
+            if (ok) {
+                sb.append(c);
+            } else if (c == ' ') {
+                sb.append('_');
+            } else if (c == '\r' || c == '\n') {
+                break;
+            }
+        }
+        String cleanVer = sb.toString();
+        if (cleanVer.isEmpty()) {
+            cleanVer = "1.0";
+        }
+        if (versionCode > 0L) {
+            return "ZCarPlay/" + cleanVer + " (vc=" + versionCode + ")";
+        }
+        return "ZCarPlay/" + cleanVer;
     }
 
     public static String fpSafeTrim(String s) {
