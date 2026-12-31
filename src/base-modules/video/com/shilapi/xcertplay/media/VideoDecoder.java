@@ -1858,6 +1858,7 @@ public final class VideoDecoder implements Closeable {
                                 this.outputSurface = null;
                                 fpReconcileVisualWorkerPriority(false);
                                 releaseDecoder();
+                                fpCloseParkingIfUnused();
                                 Unit unit = Unit.INSTANCE;
                             }
                         } else {
@@ -1867,6 +1868,7 @@ public final class VideoDecoder implements Closeable {
                             this.outputSurface = null;
                             fpReconcileVisualWorkerPriority(false);
                             releaseDecoder();
+                            fpCloseParkingIfUnused();
                             DiagnosticLog.i(TAG, "video decoder detached from surface");
                         }
                     }
@@ -1881,6 +1883,7 @@ public final class VideoDecoder implements Closeable {
                 this.outputSurface = null;
                 fpReconcileVisualWorkerPriority(false);
                 releaseDecoder();
+                fpCloseParkingIfUnused();
                 throw e2;
             }
         }
@@ -1908,6 +1911,7 @@ public final class VideoDecoder implements Closeable {
             if (surface == null) {
                 fpReconcileVisualWorkerPriority(false);
                 releaseDecoder();
+                fpCloseParkingIfUnused();
                 this.queue.fpDiscardActiveChain();
                 DiagnosticLog.i(TAG, "video decoder detached from surface");
                 return;
@@ -1969,7 +1973,7 @@ public final class VideoDecoder implements Closeable {
             return;
         }
         Surface target = this.outputSurface;
-        if (target != null && target != current.getSurface()) {
+        if (target == null || target != current.getSurface()) {
             this.parking = null;
             try {
                 current.close();

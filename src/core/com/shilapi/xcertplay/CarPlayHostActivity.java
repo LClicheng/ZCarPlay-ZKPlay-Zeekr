@@ -3651,8 +3651,10 @@ public class CarPlayHostActivity extends androidx.activity.ComponentActivity {
             sessionLogFile3.close();
         }
         this.sessionLog = null;
-        this.airPlayCommandExecutor.shutdown();
-        this.teardownExecutor.shutdown();
+        if (!com.shilapi.xcertplay.CarPlayBackgroundSession.INSTANCE.isOwner(this)) {
+            this.airPlayCommandExecutor.shutdown();
+            this.teardownExecutor.shutdown();
+        }
         super.onDestroy();
     }
 
@@ -10607,7 +10609,7 @@ public class CarPlayHostActivity extends androidx.activity.ComponentActivity {
             appendLog("THEME_DIAGNOSTIC request source=" + source.getLabel() + " applied=" + (z ? "dark" : "light") + " sessionActive=false");
             return;
         }
-        this.airPlayCommandExecutor.execute(new java.lang.Runnable() { // from class: com.shilapi.xcertplay.CarPlayHostActivity$$ExternalSyntheticLambda14
+        com.shilapi.xcertplay.CarPlayExecutorGuard.safeExecute(this.airPlayCommandExecutor, new java.lang.Runnable() { // from class: com.shilapi.xcertplay.CarPlayHostActivity$$ExternalSyntheticLambda14
             @Override // java.lang.Runnable
             public final void run() throws java.io.IOException {
                 com.shilapi.xcertplay.CarPlayHostActivity.syncAirPlayDarkMode$lambda$585(airPlaySession, z, this, source);
@@ -11330,12 +11332,12 @@ public class CarPlayHostActivity extends androidx.activity.ComponentActivity {
         fpPurgeHandsetCornerMask();
         fpDiscardFinalImg();
         final com.shilapi.xcertplay.SessionLogFile sessionLogFile = this.sessionLog;
-        this.teardownExecutor.execute(new java.lang.Runnable() { // from class: com.shilapi.xcertplay.CarPlayHostActivity$$ExternalSyntheticLambda112
+        com.shilapi.xcertplay.CarPlayExecutorGuard.executeOrFallbackThread(this.teardownExecutor, new java.lang.Runnable() { // from class: com.shilapi.xcertplay.CarPlayHostActivity$$ExternalSyntheticLambda112
             @Override // java.lang.Runnable
             public final void run() {
                 com.shilapi.xcertplay.CarPlayHostActivity.restartCarPlay$lambda$610(carPlayController, sessionLogFile, i, androidMediaSink, this);
             }
-        });
+        }, "carplay-restart-fallback");
     }
 
     public static final void restartCarPlay$lambda$610(com.shilapi.xcertplay.orchestration.CarPlayController carPlayController, com.shilapi.xcertplay.SessionLogFile sessionLogFile, final int i, com.shilapi.xcertplay.media.AndroidMediaSink androidMediaSink, final com.shilapi.xcertplay.CarPlayHostActivity carPlayHostActivity) {
@@ -11654,12 +11656,12 @@ public class CarPlayHostActivity extends androidx.activity.ComponentActivity {
         this.sessionDisplay = null;
         fpDiscardFinalImg();
         com.shilapi.xcertplay.DiagnosticLog.i("xcertplay-usb", "shutdown reason=" + reason + " terminateProcess=" + terminateProcess);
-        this.teardownExecutor.execute(new java.lang.Runnable() { // from class: com.shilapi.xcertplay.CarPlayHostActivity$$ExternalSyntheticLambda152
+        com.shilapi.xcertplay.CarPlayExecutorGuard.executeOrFallbackThread(this.teardownExecutor, new java.lang.Runnable() { // from class: com.shilapi.xcertplay.CarPlayHostActivity$$ExternalSyntheticLambda152
             @Override // java.lang.Runnable
             public final void run() {
                 com.shilapi.xcertplay.CarPlayHostActivity.shutdown$lambda$625(carPlayController, androidMediaSink, this, terminateProcess, completion);
             }
-        });
+        }, "carplay-teardown-fallback");
     }
 
     public static final void shutdown$lambda$625(com.shilapi.xcertplay.orchestration.CarPlayController carPlayController, com.shilapi.xcertplay.media.AndroidMediaSink androidMediaSink, com.shilapi.xcertplay.CarPlayHostActivity carPlayHostActivity, boolean z, final kotlin.jvm.functions.Function0 function0) {

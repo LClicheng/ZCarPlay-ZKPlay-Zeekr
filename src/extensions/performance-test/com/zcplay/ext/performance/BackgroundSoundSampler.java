@@ -164,6 +164,7 @@ public final class BackgroundSoundSampler implements AutoCloseable, ServiceConne
     public void onServiceDisconnected(ComponentName name) {
         Intrinsics.checkNotNullParameter(name, "name");
         this.service = null;
+        this.throttle.reset();
         if (this.closed.get()) {
             return;
         }
@@ -212,11 +213,18 @@ public final class BackgroundSoundSampler implements AutoCloseable, ServiceConne
         }
         double dFpOpNowSeconds = SamplingKt.fpOpNowSeconds();
         long jElapsedRealtime = SystemClock.elapsedRealtime();
-        if (this.throttle.shouldSkipPoll(jElapsedRealtime, this.lastGear == GearState.PARK, this.prevSpeed)) {
+        int pollAction = this.throttle.pollAction(jElapsedRealtime, this.lastGear == GearState.PARK, this.prevSpeed);
+        if (pollAction == PerfSamplerThrottle.ACTION_SKIP) {
             return;
         }
-        int i = this.tick;
-        this.tick = i + 1;
+        int i;
+        if (pollAction == PerfSamplerThrottle.ACTION_WAKE_FULL) {
+            i = 0;
+            this.tick = 1;
+        } else {
+            i = this.tick;
+            this.tick = i + 1;
+        }
         boolean zBooleanValue = ((Boolean) this.fractionalPedalsProvider.invoke()).booleanValue();
         Float f2 = TrackSensor.INSTANCE.read(iBinder, TrackSensor.THROTTLE);
         Double dValueOf = f2 != null ? Double.valueOf(f2.floatValue()) : null;
@@ -227,6 +235,7 @@ public final class BackgroundSoundSampler implements AutoCloseable, ServiceConne
         if (!this.thValid) {
             dFpCanonPedalPercent = null;
         }
+        this.throttle.recordThrottle(dFpCanonPedalPercent);
         if (!this.closed.get()) {
             Function3<Long, Double, Double, Unit> function3 = this.onPedals;
             Long lValueOf = Long.valueOf(jElapsedRealtime);

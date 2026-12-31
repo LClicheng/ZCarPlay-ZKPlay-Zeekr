@@ -57,9 +57,13 @@ public final class ZCarPlayComponentFactory extends AppComponentFactory {
             }
             Class<?> clsResolveExtensionClass = PluginRegistry.INSTANCE.resolveExtensionClass(className);
             if (clsResolveExtensionClass != null) {
-                Object objNewInstance = clsResolveExtensionClass.getDeclaredConstructor(new Class[0]).newInstance(new Object[0]);
-                Intrinsics.checkNotNull(objNewInstance, "null cannot be cast to non-null type android.app.Activity");
-                return (Activity) objNewInstance;
+                try {
+                    Object objNewInstance = clsResolveExtensionClass.getDeclaredConstructor(new Class[0]).newInstance(new Object[0]);
+                    Intrinsics.checkNotNull(objNewInstance, "null cannot be cast to non-null type android.app.Activity");
+                    return (Activity) objNewInstance;
+                } catch (Throwable th) {
+                    Log.e("ZCarPlayShell", "extension activity instantiate failed", th);
+                }
             }
             return new MissingExtensionStubActivity();
         }
@@ -89,9 +93,14 @@ public final class ZCarPlayComponentFactory extends AppComponentFactory {
             }
             Class<?> clsResolveExtensionClass2 = PluginRegistry.INSTANCE.resolveExtensionClass(className);
             if (clsResolveExtensionClass2 != null) {
-                Object objNewInstance2 = clsResolveExtensionClass2.getDeclaredConstructor(new Class[0]).newInstance(new Object[0]);
-                Intrinsics.checkNotNull(objNewInstance2, "null cannot be cast to non-null type android.app.Activity");
-                coreBootstrapActivityM511constructorimpl = (Activity) objNewInstance2;
+                try {
+                    Object objNewInstance2 = clsResolveExtensionClass2.getDeclaredConstructor(new Class[0]).newInstance(new Object[0]);
+                    Intrinsics.checkNotNull(objNewInstance2, "null cannot be cast to non-null type android.app.Activity");
+                    coreBootstrapActivityM511constructorimpl = (Activity) objNewInstance2;
+                } catch (Throwable th3) {
+                    Log.e("ZCarPlayShell", "fallback extension activity instantiate failed", th3);
+                    coreBootstrapActivityM511constructorimpl = new CoreBootstrapActivity();
+                }
             } else {
                 coreBootstrapActivityM511constructorimpl = new CoreBootstrapActivity();
             }
@@ -115,9 +124,13 @@ public final class ZCarPlayComponentFactory extends AppComponentFactory {
             }
             Class<?> clsResolveExtensionClass = PluginRegistry.INSTANCE.resolveExtensionClass(className);
             if (clsResolveExtensionClass != null) {
-                Object objNewInstance = clsResolveExtensionClass.getDeclaredConstructor(new Class[0]).newInstance(new Object[0]);
-                Intrinsics.checkNotNull(objNewInstance, "null cannot be cast to non-null type android.app.Service");
-                return (Service) objNewInstance;
+                try {
+                    Object objNewInstance = clsResolveExtensionClass.getDeclaredConstructor(new Class[0]).newInstance(new Object[0]);
+                    Intrinsics.checkNotNull(objNewInstance, "null cannot be cast to non-null type android.app.Service");
+                    return (Service) objNewInstance;
+                } catch (Throwable th) {
+                    Log.e("ZCarPlayShell", "extension service instantiate failed", th);
+                }
             }
             return new NoOpShellService();
         }

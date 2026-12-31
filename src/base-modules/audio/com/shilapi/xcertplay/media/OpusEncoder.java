@@ -52,11 +52,18 @@ public final class OpusEncoder implements MicrophoneOpusEncoder {
             mediaFormatCreateAudioFormat.setInteger("max-input-size", MAX_INPUT_BYTES);
             Intrinsics.checkNotNullExpressionValue(mediaFormatCreateAudioFormat, "apply(...)");
             MediaCodec mediaCodecCreateEncoderByType = MediaCodec.createEncoderByType("audio/opus");
+            mediaCodec = mediaCodecCreateEncoderByType;
             mediaCodecCreateEncoderByType.configure(mediaFormatCreateAudioFormat, (Surface) null, (MediaCrypto) null, 1);
             mediaCodecCreateEncoderByType.start();
             DiagnosticLog.i("xcertplay-usb", "Opus microphone encoder started bitrate=" + i);
-            mediaCodec = mediaCodecCreateEncoderByType;
         } catch (Exception e) {
+            if (mediaCodec != null) {
+                try {
+                    mediaCodec.release();
+                } catch (Exception unused) {
+                }
+                mediaCodec = null;
+            }
             DiagnosticLog.w("xcertplay-usb", "Opus microphone encoder unavailable", e);
         }
         this.codec = mediaCodec;

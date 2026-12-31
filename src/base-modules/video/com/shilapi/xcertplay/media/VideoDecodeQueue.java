@@ -133,7 +133,11 @@ public final class VideoDecodeQueue {
             if (job instanceof VideoJob.Frame) {
                 if (this.queuedFrames >= this.maxFrames || this.queuedBytes + ((long) ((VideoJob.Frame) job).fpFetchNalus().length) > this.maxBytes) {
                     fpOpDiscardFramesLocked();
-                    this.jobs.addLast(VideoJob.Resync.INSTANCE);
+                    if (this.jobs.isEmpty() || (this.jobs.peekFirst() instanceof VideoJob.DetachSurface)) {
+                        this.jobs.addLast(VideoJob.Resync.INSTANCE);
+                    } else {
+                        this.jobs.addFirst(VideoJob.Resync.INSTANCE);
+                    }
                 }
                 if (((VideoJob.Frame) job).fpFetchNalus().length > this.maxBytes) {
                     this.notEmpty.signal();

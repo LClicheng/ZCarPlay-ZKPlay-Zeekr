@@ -10,7 +10,7 @@ import java.util.concurrent.ConcurrentHashMap;
 
 /**
  * AirPlay 影院局域网直投辅助类：
- * 1. /cast/* 控制接口常量时间令牌校验与前端页面令牌注入；
+ * 1. /cast/sources 持久化片源导入接口的常量时间令牌校验；
  * 2. 上传前可用磁盘空间预检（保留 512 MiB 安全余量，防写满车机分区）；
  * 3. 活跃上传与当前播放文件保护，防止并发清理误删正在写入或播放的视频。
  */
@@ -102,28 +102,5 @@ public final class CinemaGuardHelper {
     public static void clearUploadStateForStop() {
         ACTIVE_UPLOADS.clear();
         lastCompletedUpload = null;
-    }
-
-    public static String patchWebCastHtml(String html) {
-        if (html == null || html.isEmpty()) {
-            return html;
-        }
-        String tokenInit = "<script>\n"
-                + "const _zcCastToken=(new URLSearchParams(location.hash.slice(1)).get('import')||'');\n"
-                + "function _zcAuthHdr(extra){return Object.assign({'X-Cinema-Import':_zcCastToken},extra||{});}\n";
-        String out = html.replace("<script>\n", tokenInit);
-        out = out.replace(
-                "fetch('/cast/status')",
-                "fetch('/cast/status',{headers:_zcAuthHdr()})");
-        out = out.replace(
-                "fetch('/cast/displays',{cache:'no-store'})",
-                "fetch('/cast/displays',{cache:'no-store',headers:_zcAuthHdr()})");
-        out = out.replace(
-                "headers:{'Content-Type':'application/x-www-form-urlencoded'}",
-                "headers:_zcAuthHdr({'Content-Type':'application/x-www-form-urlencoded'})");
-        out = out.replace(
-                "xhr.setRequestHeader('Content-Type',f.type||'application/octet-stream');",
-                "xhr.setRequestHeader('Content-Type',f.type||'application/octet-stream');if(_zcCastToken){xhr.setRequestHeader('X-Cinema-Import',_zcCastToken);}");
-        return out;
     }
 }

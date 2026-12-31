@@ -91,9 +91,14 @@ public final class CarPlayVideo implements com.shilapi.xcertplay.orchestration.C
         pendingSeekMillis = null;
         playing = false;
         streaming = false;
-        pendingUrls.clear();
+        com.shilapi.xcertplay.CarPlayExecutorGuard.completeAndClearPendingUrls(pendingUrls);
         main.removeCallbacksAndMessages(null);
         expected.fpAssignVisualSink(null);
+        com.shilapi.xcertplay.CarPlayVideoActivity activeActivity = activity;
+        if (activeActivity != null) {
+            activity = null;
+            com.shilapi.xcertplay.CarPlayVideoCloser.finishOnMain(main, activeActivity);
+        }
     }
 
     public static final void onVideoAllowedChanged$lambda$2() {

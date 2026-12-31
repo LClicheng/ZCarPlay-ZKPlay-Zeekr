@@ -1657,18 +1657,24 @@ public final class WifiP2pGroupManager implements com.shilapi.xcertplay.network.
             wifiP2pGroupManager.diagnostic.invoke("Wi-Fi P2P cleanup skipped=another_app_owns_group");
             countDownLatch.countDown();
         } else {
-            wifiP2pGroupManager.p2pManager.removeGroup(channel, new android.net.wifi.p2p.WifiP2pManager.ActionListener() { // from class: com.shilapi.xcertplay.network.WifiP2pGroupManager$removeGroup$1$1
-                @Override // android.net.wifi.p2p.WifiP2pManager.ActionListener
-                public void onSuccess() {
-                    countDownLatch.countDown();
-                }
+            try {
+                wifiP2pGroupManager.p2pManager.removeGroup(channel, new android.net.wifi.p2p.WifiP2pManager.ActionListener() { // from class: com.shilapi.xcertplay.network.WifiP2pGroupManager$removeGroup$1$1
+                    @Override // android.net.wifi.p2p.WifiP2pManager.ActionListener
+                    public void onSuccess() {
+                        countDownLatch.countDown();
+                    }
 
-                @Override // android.net.wifi.p2p.WifiP2pManager.ActionListener
-                public void onFailure(int reason) {
-                    wifiP2pGroupManager.diagnostic.invoke("Wi-Fi P2P remove rejected code=" + reason + " reason=" + wifiP2pGroupManager.fpOpFailureReason(reason));
-                    countDownLatch.countDown();
-                }
-            });
+                    @Override // android.net.wifi.p2p.WifiP2pManager.ActionListener
+                    public void onFailure(int reason) {
+                        wifiP2pGroupManager.diagnostic.invoke("Wi-Fi P2P remove rejected code=" + reason + " reason=" + wifiP2pGroupManager.fpOpFailureReason(reason));
+                        countDownLatch.countDown();
+                    }
+                });
+            } catch (java.lang.RuntimeException e) {
+                com.shilapi.xcertplay.DiagnosticLog.w("xcertplay-usb", "Wi-Fi P2P removeGroup threw", e);
+                wifiP2pGroupManager.diagnostic.invoke("Wi-Fi P2P removeGroup failed");
+                countDownLatch.countDown();
+            }
         }
     }
 

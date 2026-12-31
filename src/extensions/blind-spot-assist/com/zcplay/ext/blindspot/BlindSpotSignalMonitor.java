@@ -1002,7 +1002,9 @@ public final class BlindSpotSignalMonitor {
             }
         } catch (Throwable th) {
             blindSpotSignalMonitor.bound = false;
-            blindSpotSignalMonitor.log("Passive turn-signal bind skipped: " + th.getClass().getSimpleName());
+            if (blindSpotSignalMonitor.bindBackoff.recordFailure(SystemClock.elapsedRealtime())) {
+                blindSpotSignalMonitor.log("Passive turn-signal bind skipped: " + th.getClass().getSimpleName());
+            }
         }
     }
 
