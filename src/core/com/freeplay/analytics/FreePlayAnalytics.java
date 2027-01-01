@@ -476,7 +476,7 @@ public final class FreePlayAnalytics {
                 boolean wasActive;
                 boolean hadFirstFrame;
                 long durSec = 0L;
-                boolean suppressTeardownSocketClosed = false;
+                String suppressedTag = null;
                 synchronized (SESSION_STATS_LOCK) {
                     wasActive = currentSessionActiveMs > 0L;
                     hadFirstFrame = currentSessionFirstFrameReported;
@@ -484,19 +484,16 @@ public final class FreePlayAnalytics {
                         durSec = Math.max(0L, (now - currentSessionActiveMs) / 1000L);
                         totalConnectedDurationSec += durSec;
                         lastTransportErrorClosedSessionElapsedMs = now;
-                    } else if (lastNormalEndElapsedMs > 0L
-                            && now >= lastNormalEndElapsedMs
-                            && (now - lastNormalEndElapsedMs) <= TEARDOWN_RACE_WINDOW_MS
-                            && fpIsSocketClosedError(safeErr)) {
-                        suppressTeardownSocketClosed = true;
+                    } else {
+                        suppressedTag = fpClassifyNonActiveTransportError(safeErr, now, lastNormalEndElapsedMs);
                     }
                     currentSessionActiveMs = 0L;
                     currentSessionStartMs = 0L;
                     currentSessionFirstFrameReported = false;
                 }
-                if (suppressTeardownSocketClosed) {
-                    lastSessionState = "ended";
-                    fpRecordBreadcrumb("teardown_socket_closed");
+                if (suppressedTag != null) {
+                    lastSessionState = "idle_socket_closed".equals(suppressedTag) ? "idle" : "ended";
+                    fpRecordBreadcrumb(suppressedTag);
                     return;
                 }
                 SESSION_ERROR_COUNT.incrementAndGet();
@@ -529,6 +526,45 @@ public final class FreePlayAnalytics {
     /** 判断错误摘要是否为底层断连导致的 Socket closed 尾随异常。 */
     public static boolean fpIsSocketClosedError(String msg) {
         return msg != null && "socket closed".equalsIgnoreCase(msg.trim());
+    }
+
+    /** 判断错误摘要是否为有线 USB NCM 拔线/关闭导致的预期断连异常。 */
+    public static boolean fpIsWiredDisconnectError(String msg) {
+        if (msg == null) {
+            return false;
+        }
+        String lower = msg.trim().toLowerCase(Locale.US);
+        return lower.startsWith("android could not queue the ncm read request")
+                || lower.startsWith("android could not initialize the ncm read request")
+                || lower.startsWith("android returned no ncm read request")
+                || lower.startsWith("ncm bridge is closed")
+                || lower.startsWith("ncm read failed");
+    }
+
+    /**
+     * 对无活跃 CarPlay 会话时的 transport_error 做分类去重：
+     * - 正常结束 3 秒窗口内的 Socket closed -> "teardown_socket_closed"
+     * - 正常结束 3 秒窗口内的有线 NCM 断连 -> "teardown_usb_disconnect"
+     * - 无活跃会话的空闲监听 Socket closed -> "idle_socket_closed"
+     * - 其他真实异常返回 null，正常记录 carplay_error。
+     */
+    public static String fpClassifyNonActiveTransportError(
+            String safeErr,
+            long nowElapsedMs,
+            long lastNormalEndMs) {
+        boolean inTeardownWindow = lastNormalEndMs > 0L
+                && nowElapsedMs >= lastNormalEndMs
+                && (nowElapsedMs - lastNormalEndMs) <= TEARDOWN_RACE_WINDOW_MS;
+        if (inTeardownWindow && fpIsSocketClosedError(safeErr)) {
+            return "teardown_socket_closed";
+        }
+        if (inTeardownWindow && fpIsWiredDisconnectError(safeErr)) {
+            return "teardown_usb_disconnect";
+        }
+        if (fpIsSocketClosedError(safeErr)) {
+            return "idle_socket_closed";
+        }
+        return null;
     }
 
     private static void fpRegisterLifecycleCallbacks(Context app) {
@@ -1113,7 +1149,8 @@ public final class FreePlayAnalytics {
                 || (line.contains("CCodec") && (line.contains("block-align2:0")
                         || line.contains("requested max input size")))
                 || line.contains("requestLayout() improperly called")
-                || line.contains("SLF4J:")) {
+                || line.contains("SLF4J:")
+                || line.contains("lwIP assert: sizeof(struct ip6_reass_helper)")) {
             return false;
         }
         if (line.contains("FreePlay") || line.contains("ZCarPlay") || line.contains("xcertplay")

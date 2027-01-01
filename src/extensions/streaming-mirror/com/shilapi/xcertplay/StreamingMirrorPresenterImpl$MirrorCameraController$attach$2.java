@@ -49,7 +49,7 @@ public final class StreamingMirrorPresenterImpl$MirrorCameraController$attach$2 
         this.this$0.getCamHandler().removeCallbacks(this.this$0.reopenRunnable);
         Handler camHandler = this.this$0.getCamHandler();
         final StreamingMirrorPresenterImpl.MirrorCameraController mirrorCameraController = this.this$0;
-        camHandler.post(new Runnable() { // from class: com.shilapi.xcertplay.StreamingMirrorPresenterImpl$MirrorCameraController$attach$2$$ExternalSyntheticLambda1
+        MirrorRuntimeGuard.postReleaseAndAwaitBrief(camHandler, new Runnable() { // from class: com.shilapi.xcertplay.StreamingMirrorPresenterImpl$MirrorCameraController$attach$2$$ExternalSyntheticLambda1
             @Override // java.lang.Runnable
             public final void run() {
                 StreamingMirrorPresenterImpl.MirrorCameraController.access$closeCameraLocked(mirrorCameraController);

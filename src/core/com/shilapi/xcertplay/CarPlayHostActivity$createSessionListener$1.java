@@ -268,18 +268,31 @@ public final class CarPlayHostActivity$createSessionListener$1 implements com.sh
         if (i != carPlayHostActivity.restartGeneration || carPlayHostActivity.startupRetryStopped) {
             return;
         }
-        com.zcplay.plugin.sdk.PluginRegistry pluginRegistry = com.zcplay.plugin.sdk.PluginRegistry.INSTANCE;
-        java.lang.String strFpFetchConnectedNodeTag = com.shilapi.xcertplay.CarPlayBackgroundSession.INSTANCE.fpFetchConnectedNodeTag();
-        if (strFpFetchConnectedNodeTag == null) {
-            strFpFetchConnectedNodeTag = com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO;
+        boolean hasActiveSession = carPlayHostActivity.activeAirPlaySession != null;
+        if (com.shilapi.xcertplay.network.VpnTransportGuard.shouldSuppressDuplicateHostError(str, hasActiveSession, carPlayHostActivity.reconnectScheduled, carPlayHostActivity.menuOpen, carPlayHostActivity.recoveryPendingAfterMenu)) {
+            carPlayHostActivity.appendLog("Ignoring trailing transport disconnect during active reconnect");
+            return;
         }
-        pluginRegistry.dispatchSessionEvent(new com.zcplay.plugin.sdk.SessionLifecycleEvent("transport_error", strFpFetchConnectedNodeTag, str));
+        boolean idleSocketClosed = com.shilapi.xcertplay.network.VpnTransportGuard.isIdleSocketClosed(str, hasActiveSession);
+        if (!idleSocketClosed) {
+            com.zcplay.plugin.sdk.PluginRegistry pluginRegistry = com.zcplay.plugin.sdk.PluginRegistry.INSTANCE;
+            java.lang.String strFpFetchConnectedNodeTag = com.shilapi.xcertplay.CarPlayBackgroundSession.INSTANCE.fpFetchConnectedNodeTag();
+            if (strFpFetchConnectedNodeTag == null) {
+                strFpFetchConnectedNodeTag = com.shilapi.xcertplay.media.HotUpdateExtensions.ID_AUTO;
+            }
+            pluginRegistry.dispatchSessionEvent(new com.zcplay.plugin.sdk.SessionLifecycleEvent("transport_error", strFpFetchConnectedNodeTag, str));
+        }
         carPlayHostActivity.callPopupSessionReady = false;
         carPlayHostActivity.startupRetryBudget.disconnected();
         carPlayHostActivity.instrumentNavigation.stop();
         if (!carPlayHostActivity.menuOpen) {
             carPlayHostActivity.activeScreenStreamTypes.clear();
             com.shilapi.xcertplay.ClusterActivityOutput.INSTANCE.fpAssignStreamLive(false);
+            if (idleSocketClosed) {
+                carPlayHostActivity.appendLog("Idle AirPlay listener closed; restarting listener");
+                com.shilapi.xcertplay.CarPlayHostActivity.reconnectAfterLoss$default(carPlayHostActivity, "AirPlay listener closed", null, null, null, 14, null);
+                return;
+            }
             carPlayHostActivity.fpAssignConnStage(com.shilapi.xcertplay.host.R.string.transport_error_reconnecting);
             carPlayHostActivity.appendLog("CarPlay transport error: " + str + "; reconnecting from scratch");
             java.lang.StringBuilder sb = new java.lang.StringBuilder("CarPlay transport error: ");

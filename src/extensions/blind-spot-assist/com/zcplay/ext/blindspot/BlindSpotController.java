@@ -65,7 +65,7 @@ public final class BlindSpotController {
     public static final String ACTION_KEEP_ALIVE = "com.zcplay.ext.blindspot.KEEP_ALIVE";
     private static final long CONFIG_REFRESH_DEBOUNCE_MS = 220;
     private static final long LEGACY_MIRROR_COVER_DISMISS_MS = 280;
-    private static final long MIRROR_FIRST_FRAME_TIMEOUT_MS = 520;
+    private static final long MIRROR_FIRST_FRAME_TIMEOUT_MS = 1000;
     private static final long MIRROR_HANDOFF_OPEN_FALLBACK_MS = 450;
     private static final long MIRROR_RESTORE_DELAY_MS = 60;
     private static final long MIRROR_YIELD_SETTLE_MS = 80;

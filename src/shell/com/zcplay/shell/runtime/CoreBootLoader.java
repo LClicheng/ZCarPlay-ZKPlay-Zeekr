@@ -1531,7 +1531,10 @@ public final class CoreBootLoader {
                                 }
                                 trialHandles.remove(str2);
                                 PluginRegistry.INSTANCE.clearTrialLimit(str2);
-                                map2.put(str2, loadedModuleHandleLoadChecked$shell_runtime);
+                                LoadedModuleHandle prevInstalled = map2.put(str2, loadedModuleHandleLoadChecked$shell_runtime);
+                                if (prevInstalled != null && prevInstalled != loadedModuleHandleLoadChecked$shell_runtime) {
+                                    PluginHostRuntimeGuard.retainRetiredModuleHandle(prevInstalled);
+                                }
                                 extensionNames.put(str2, TuplesKt.to(extensionIdentityIdentify$shell_runtime.getName(), extensionIdentityIdentify$shell_runtime.getNameEn()));
                                 lastExtensionRestoreErrors.remove(str2);
                                 if (str3 != null) {
@@ -1551,7 +1554,10 @@ public final class CoreBootLoader {
                                 }
                                 PluginRegistry.INSTANCE.unregisterPlugin(str2);
                                 map = activeExtensions;
-                                map.remove(str2);
+                                LoadedModuleHandle rolledBack = map.remove(str2);
+                                if (rolledBack != null && rolledBack != loadedModuleHandle) {
+                                    PluginHostRuntimeGuard.retainRetiredModuleHandle(rolledBack);
+                                }
                                 if (loadedModuleHandle != null) {
                                     Result.Companion companion8 = Result.INSTANCE;
                                     fpInstantiateAndEnrollMod(loadedModuleHandle, pluginRuntimeHost);
@@ -2195,6 +2201,7 @@ public final class CoreBootLoader {
         extensionNames.remove(extensionId);
         PluginRegistry.INSTANCE.unregisterPlugin(extensionId);
         LoadedModuleHandle loadedModuleHandleRemove = activeExtensions.remove(extensionId);
+        PluginHostRuntimeGuard.retainRetiredModuleHandle(loadedModuleHandleRemove);
         EncryptedExtensionVault.INSTANCE.removeVaultEntry(EncryptedExtensionVault.INSTANCE.vaultRootDir(context), extensionId);
         try {
             Result.Companion companion = Result.INSTANCE;
@@ -2493,6 +2500,7 @@ public final class CoreBootLoader {
             Map<String, LoadedModuleHandle> map = activeExtensions;
             if (map.get(id) == loadedModuleHandleRemove) {
                 map.remove(id);
+                PluginHostRuntimeGuard.retainRetiredModuleHandle(loadedModuleHandleRemove);
                 PluginRegistry.INSTANCE.unregisterPlugin(id);
             }
         }
@@ -2505,7 +2513,10 @@ public final class CoreBootLoader {
             throw new IllegalArgumentException("extension-identity-mismatch".toString());
         }
         PluginRegistry.INSTANCE.registerPlugin(zkExtensionPluginFpInstantiateMod, loadedModuleHandle.getClassLoader(), pluginRuntimeHost, loadedModuleHandle.getNativeLibDir(), loadedModuleHandle.getAssetsDir());
-        activeExtensions.put(zkExtensionPluginFpInstantiateMod.getMeta().getExtensionId(), loadedModuleHandle);
+        LoadedModuleHandle prevHandle = activeExtensions.put(zkExtensionPluginFpInstantiateMod.getMeta().getExtensionId(), loadedModuleHandle);
+        if (prevHandle != null && prevHandle != loadedModuleHandle) {
+            PluginHostRuntimeGuard.retainRetiredModuleHandle(prevHandle);
+        }
         return zkExtensionPluginFpInstantiateMod.getMeta().getExtensionId();
     }
 

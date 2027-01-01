@@ -2656,7 +2656,7 @@ public final class StreamingMirrorPresenterImpl {
                 Result.Companion companion = Result.Companion;
                 MirrorCameraController mirrorCameraController = this;
                 if (cameraCaptureSession != null) {
-                    cameraCaptureSession.close();
+                    MirrorRuntimeGuard.stopAndCloseCaptureSession(cameraCaptureSession);
                     unit3 = Unit.INSTANCE;
                 } else {
                     unit3 = null;
@@ -2717,10 +2717,11 @@ public final class StreamingMirrorPresenterImpl {
             this.suspendedForHandoff = false;
             this.pendingFirstFrameCallback = null;
             this.activeSurfaceTexture = null;
+            MirrorRuntimeGuard.resetMissingCamera(this);
             this.cameraSequence.incrementAndGet();
             getCamHandler().removeCallbacks(this.watchdogTick);
             getCamHandler().removeCallbacks(this.reopenRunnable);
-            getCamHandler().post(new Runnable() { // from class: com.shilapi.xcertplay.StreamingMirrorPresenterImpl$MirrorCameraController$$ExternalSyntheticLambda4
+            MirrorRuntimeGuard.postReleaseAndAwaitBrief(getCamHandler(), new Runnable() { // from class: com.shilapi.xcertplay.StreamingMirrorPresenterImpl$MirrorCameraController$$ExternalSyntheticLambda4
                 @Override // java.lang.Runnable
                 public final void run() {
                     StreamingMirrorPresenterImpl.MirrorCameraController.release$lambda$30(this.f$0, onReleased);

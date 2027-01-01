@@ -2,7 +2,11 @@ package com.shilapi.xcertplay.media;
 
 import android.media.MediaCodecInfo;
 import android.media.MediaCodecList;
+import android.os.Build;
 import android.os.SystemClock;
+import java.util.ArrayList;
+import java.util.Collections;
+import java.util.List;
 import java.util.WeakHashMap;
 import java.util.concurrent.atomic.AtomicBoolean;
 
@@ -12,9 +16,12 @@ import java.util.concurrent.atomic.AtomicBoolean;
  *    新播报 onDuck / 焦点释放 / 关闭时立即清零冷却，保证首帧响应零延迟。
  * 2. 缓存平台 Opus 编解码器可用性，缺失或初始化失败后同进程直接走软件 Opus，
  *    避免每次导航播报与语音交互重复触发 MediaCodec-JNI 析构告警与初始化卡顿。
+ * 3. 过滤超出设备声明声道能力的高阶多声道探测（>12ch 如 9.1.4 / 9.1.6），避免无意义触发 AudioTrack 报错，
+ *    同时保持 2.0 / 5.1 / 7.1 / 7.1.4（<=12ch）全量探测逻辑不变。
  */
 public final class AudioRuntimeGuard {
     public static final long NAV_FOCUS_RETRY_COOLDOWN_MS = 500L;
+    public static final int MAX_STANDARD_PROBE_CHANNELS = 12;
     private static final String MIME_OPUS = "audio/opus";
 
     private static final Object NAV_LOCK = new Object();
@@ -123,6 +130,59 @@ public final class AudioRuntimeGuard {
      */
     public static boolean shouldTryPlatformCodec(boolean cachedUnavailable, boolean hasPlatformCodec) {
         return !cachedUnavailable && hasPlatformCodec;
+    }
+
+    /** 计算系统输出设备声明的最大声道数（按 channelMask 置位数取最大值）。 */
+    public static int maxDeviceMaskChannels(List<Integer> deviceMasks) {
+        if (deviceMasks == null || deviceMasks.isEmpty()) {
+            return 0;
+        }
+        int max = 0;
+        for (int i = 0; i < deviceMasks.size(); i++) {
+            Integer mask = deviceMasks.get(i);
+            if (mask == null) {
+                continue;
+            }
+            int bits = Integer.bitCount(mask.intValue());
+            if (bits > max) {
+                max = bits;
+            }
+        }
+        return max;
+    }
+
+    /**
+     * 判断指定声道数布局是否值得发起 AudioTrack 探测：
+     * - <= 12 声道（含立体声、5.1、7.1、7.1.4）始终保留原有探测行为；
+     * - > 12 声道（如 14ch 9.1.4、16ch 9.1.6）仅在 Android 12L+(API 32+) 且系统输出设备明确声明对应声道数时才探测。
+     */
+    public static boolean shouldProbeChannelCount(int channels, int maxDeviceMaskChannels, int sdkInt) {
+        if (channels <= 0) {
+            return false;
+        }
+        if (channels <= MAX_STANDARD_PROBE_CHANNELS) {
+            return true;
+        }
+        return sdkInt >= 32 && maxDeviceMaskChannels >= channels;
+    }
+
+    /** 过滤 AudioOutputCapabilities 探测候选列表，避免在 12 声道上限设备上探测 14ch/16ch 触发 AudioTrack 报错。 */
+    public static List<AudioOutputCapabilities.Layout> filterProbeLayouts(
+            List<AudioOutputCapabilities.Layout> candidates,
+            List<Integer> deviceMasks) {
+        if (candidates == null || candidates.isEmpty()) {
+            return Collections.emptyList();
+        }
+        int maxDevChannels = maxDeviceMaskChannels(deviceMasks);
+        int sdkInt = Build.VERSION.SDK_INT;
+        ArrayList<AudioOutputCapabilities.Layout> out = new ArrayList<>(candidates.size());
+        for (int i = 0; i < candidates.size(); i++) {
+            AudioOutputCapabilities.Layout layout = candidates.get(i);
+            if (layout != null && shouldProbeChannelCount(layout.getChannels(), maxDevChannels, sdkInt)) {
+                out.add(layout);
+            }
+        }
+        return out;
     }
 
     private static boolean scanPlatformSupportsOpus(boolean encoder) {

@@ -998,7 +998,7 @@ public final class AudioOutputCapabilities {
             }
             Object obj4 = null;
             ArrayList arrayList3 = new ArrayList();
-            for (Layout layout : INSTANCE.candidates(arrayList2)) {
+            for (Layout layout : AudioRuntimeGuard.filterProbeLayouts(INSTANCE.candidates(arrayList2), arrayList2)) {
                 if (!activeTracks.isEmpty()) {
                     function1.invoke("Audio capability: probe deferred during playback");
                     probing.set(false);

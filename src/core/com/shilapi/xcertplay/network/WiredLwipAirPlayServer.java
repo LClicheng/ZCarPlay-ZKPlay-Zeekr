@@ -651,14 +651,20 @@ public final class WiredLwipAirPlayServer implements java.io.Closeable {
     }
 
     public static final void onTransportError$lambda$17(com.shilapi.xcertplay.network.WiredLwipAirPlayServer wiredLwipAirPlayServer, com.shilapi.xcertplay.airplay.AirPlaySessionListener airPlaySessionListener, java.lang.String str, int i) {
+        boolean hadActiveSessions;
         synchronized (wiredLwipAirPlayServer) {
             if (i != wiredLwipAirPlayServer.attachGeneration) {
                 return;
             }
+            hadActiveSessions = com.shilapi.xcertplay.network.VpnTransportGuard.hasAnySession(wiredLwipAirPlayServer.sessionsLock, wiredLwipAirPlayServer.sessions);
             wiredLwipAirPlayServer.fpDropLocked();
             kotlin.Unit unit = kotlin.Unit.INSTANCE;
-            kotlin.jvm.internal.Intrinsics.checkNotNull(str);
+        }
+        kotlin.jvm.internal.Intrinsics.checkNotNull(str);
+        if (!com.shilapi.xcertplay.network.VpnTransportGuard.shouldSuppressWiredTransportErrorOnTeardown(str, hadActiveSessions)) {
             airPlaySessionListener.onTransportError(str);
+        } else {
+            com.shilapi.xcertplay.DiagnosticLog.i("xcertplay-usb", "Suppressed redundant wired NCM transport error after active session teardown");
         }
     }
 

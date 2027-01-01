@@ -984,6 +984,7 @@ public final class ZeekrMediaCenterAdapter implements AutoCloseable {
         if (!zBindService) {
             fail$default(zeekrMediaCenterAdapter, "bind-refused", null, 2, null);
         }
+        ZeekrArtworkGrantHelper.grantExistingCovers(zeekrMediaCenterAdapter.app, zeekrMediaCenterAdapter.getDirectory());
         return Unit.INSTANCE;
     }
 
@@ -1567,6 +1568,7 @@ public final class ZeekrMediaCenterAdapter implements AutoCloseable {
                 uri = null;
             }
             if (uri != null) {
+                ZeekrArtworkGrantHelper.grantReadPermission(this.app, uri);
                 return uri;
             }
         }
@@ -1620,7 +1622,7 @@ public final class ZeekrMediaCenterAdapter implements AutoCloseable {
                 public final int compare(T t, T t2) {
                     return ComparisonsKt.compareValues(Long.valueOf(((File) t2).lastModified()), Long.valueOf(((File) t).lastModified()));
                 }
-            })) != null && (listDrop = CollectionsKt.drop(listSortedWith, 7)) != null) {
+            })) != null && (listDrop = CollectionsKt.drop(listSortedWith, 32)) != null) {
                 for (File file3 : listDrop) {
                     try {
                         Result.Companion companion = Result.Companion;

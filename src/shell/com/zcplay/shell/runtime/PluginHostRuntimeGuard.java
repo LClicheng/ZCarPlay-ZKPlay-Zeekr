@@ -10,7 +10,10 @@ import android.os.Handler;
 import android.os.Looper;
 import android.util.Log;
 import com.zcplay.plugin.sdk.PluginRegistry;
+import com.zcplay.shell.api.LoadedModuleHandle;
 import java.lang.ref.WeakReference;
+import java.util.ArrayDeque;
+import java.util.Iterator;
 import java.util.LinkedHashMap;
 import java.util.Map;
 import kotlin.Unit;
@@ -38,8 +41,11 @@ public final class PluginHostRuntimeGuard {
     public static final int FGS_MICROPHONE = 0x80;
     public static final int PRIVILEGED_FGS_MASK = FGS_MEDIA_PLAYBACK | FGS_LOCATION | FGS_CAMERA | FGS_MICROPHONE;
     public static final int TRANSIENT_GUARD_NOTIF_ID = 0x5a4b5001;
+    public static final int MAX_RETIRED_LOADERS = 32;
     private static final String TRANSIENT_CHANNEL_ID = "zcplay_plugin_service_guard";
     private static final String TAG = "ZCarPlayShell";
+    private static final Object RETIRED_LOADERS_LOCK = new Object();
+    private static final ArrayDeque<ClassLoader> RETIRED_LOADERS = new ArrayDeque<>(MAX_RETIRED_LOADERS + 1);
 
     /**
      * 纯逻辑前台服务类型追踪器（独立可测，不依赖 Android 运行时）。
@@ -412,6 +418,65 @@ public final class PluginHostRuntimeGuard {
         try {
             PluginRegistry.INSTANCE.removeChangeListener(listener);
         } catch (Throwable ignored) {
+        }
+    }
+
+    /**
+     * 扩展热禁用或热更新替换后，在有界池内保留已退役的 InMemoryDexClassLoader 引用，
+     * 避免 ART 在仍有类表/UI 回调残留时于 FinalizerDaemon 触发 DexFile.finalize() AssertionError。
+     */
+    public static void retainRetiredModuleHandle(LoadedModuleHandle handle) {
+        if (handle == null) {
+            return;
+        }
+        try {
+            retainRetiredClassLoader(handle.getClassLoader());
+        } catch (Throwable ignored) {
+        }
+    }
+
+    public static void retainRetiredClassLoader(ClassLoader classLoader) {
+        if (classLoader == null) {
+            return;
+        }
+        synchronized (RETIRED_LOADERS_LOCK) {
+            Iterator<ClassLoader> it = RETIRED_LOADERS.iterator();
+            while (it.hasNext()) {
+                if (it.next() == classLoader) {
+                    it.remove();
+                    break;
+                }
+            }
+            while (RETIRED_LOADERS.size() >= MAX_RETIRED_LOADERS) {
+                RETIRED_LOADERS.pollFirst();
+            }
+            RETIRED_LOADERS.offerLast(classLoader);
+        }
+    }
+
+    public static int getRetiredLoaderCountForTests() {
+        synchronized (RETIRED_LOADERS_LOCK) {
+            return RETIRED_LOADERS.size();
+        }
+    }
+
+    public static boolean containsRetiredLoaderForTests(ClassLoader classLoader) {
+        if (classLoader == null) {
+            return false;
+        }
+        synchronized (RETIRED_LOADERS_LOCK) {
+            for (ClassLoader cl : RETIRED_LOADERS) {
+                if (cl == classLoader) {
+                    return true;
+                }
+            }
+            return false;
+        }
+    }
+
+    public static void clearRetiredLoadersForTests() {
+        synchronized (RETIRED_LOADERS_LOCK) {
+            RETIRED_LOADERS.clear();
         }
     }
 }

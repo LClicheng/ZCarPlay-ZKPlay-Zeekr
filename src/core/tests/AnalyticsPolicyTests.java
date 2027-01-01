@@ -388,6 +388,34 @@ public final class AnalyticsPolicyTests {
                         && "请先卸载旧版再前往官网安装".equals(parsedUninstall.getString("install_hint")),
                 "新清单应正确解析 uninstall_required 与 install_hint");
 
+        // 20. v1.0.21 回归：空闲监听 Socket closed / 有线 USB NCM 断连尾随去重 + lwIP 1Hz 信息行降噪
+        Class<?> analyticsCls = Class.forName("com.freeplay.analytics.FreePlayAnalytics");
+        java.lang.reflect.Method isWiredErr = analyticsCls.getDeclaredMethod("fpIsWiredDisconnectError", String.class);
+        java.lang.reflect.Method classifyNonActive = analyticsCls.getDeclaredMethod(
+                "fpClassifyNonActiveTransportError", String.class, long.class, long.class);
+        check((Boolean) isWiredErr.invoke(null,
+                "Android could not queue the NCM read request (api=32 endpoint=0x88 firstBytes=32768 fallbackBytes=2048)"),
+                "应识别有线 NCM 读取入队失败文案");
+        check((Boolean) isWiredErr.invoke(null, "NCM bridge is closed"), "应识别 NCM bridge is closed");
+        check(!((Boolean) isWiredErr.invoke(null, "AirPlay TLS handshake failed")), "非有线 NCM 异常不得误识别");
+        checkEq("idle_socket_closed", classifyNonActive.invoke(null, "Socket closed", 20_000L, 0L),
+                "无活跃会话且无正常结束记录时的 Socket closed 应归类为空闲监听关闭");
+        checkEq("teardown_socket_closed", classifyNonActive.invoke(null, "Socket closed", 12_000L, 10_000L),
+                "正常结束 3 秒窗口内的 Socket closed 应归类为 teardown_socket_closed");
+        checkEq("teardown_usb_disconnect",
+                classifyNonActive.invoke(null, "Android could not queue the NCM read request (api=32)", 12_000L, 10_000L),
+                "正常结束 3 秒窗口内的有线 NCM 断连应归类为 teardown_usb_disconnect");
+        check(classifyNonActive.invoke(null, "Android could not queue the NCM read request (api=32)", 20_000L, 10_000L) == null,
+                "超出结束窗口的有线 NCM 异常不得被静默忽略");
+        check(classifyNonActive.invoke(null, "AirPlay RTSP timeout", 11_000L, 10_000L) == null,
+                "真实协议异常不得被忽略");
+        check(!((Boolean) logFilter.invoke(null,
+                "01-01 18:49:49.001 I/xcertplay-lwip(20031): lwIP assert: sizeof(struct ip6_reass_helper) <= PBUF_POOL_BUFSIZE")),
+                "应过滤高频 lwIP ip6_reass_helper 常规信息行");
+        check((Boolean) logFilter.invoke(null,
+                "01-01 18:49:51.001 E/xcertplay-usb(20031): Android could not queue the NCM read request"),
+                "不得误滤真实 USB 传输异常日志");
+
         System.out.println("全部埋点策略 JVM 单元测试通过：共 " + passed + " 项断言");
     }
 }
