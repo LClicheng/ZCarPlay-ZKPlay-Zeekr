@@ -188,6 +188,7 @@ final class DefaultShellPluginRuntimeHost implements PluginRuntimeHost {
             getApplicationContext().startService(fpComposeModSvcAct(extensionId, action, extras));
             objM511constructorimpl = Result.m511constructorimpl(true);
         } catch (Throwable th) {
+            PluginHostRuntimeGuard.logServiceHostFailure("startPluginService", extensionId, th);
             Result.Companion companion2 = Result.INSTANCE;
             objM511constructorimpl = Result.m511constructorimpl(ResultKt.createFailure(th));
         }
@@ -214,6 +215,7 @@ final class DefaultShellPluginRuntimeHost implements PluginRuntimeHost {
             }
             objM511constructorimpl = Result.m511constructorimpl(true);
         } catch (Throwable th) {
+            PluginHostRuntimeGuard.logServiceHostFailure("startPluginForegroundService", extensionId, th);
             Result.Companion companion2 = Result.INSTANCE;
             objM511constructorimpl = Result.m511constructorimpl(ResultKt.createFailure(th));
         }
@@ -240,6 +242,7 @@ final class DefaultShellPluginRuntimeHost implements PluginRuntimeHost {
             getApplicationContext().startService(intent);
             objM511constructorimpl = Result.m511constructorimpl(true);
         } catch (Throwable th) {
+            PluginHostRuntimeGuard.logServiceHostFailure("stopPluginService", extensionId, th);
             Result.Companion companion2 = Result.INSTANCE;
             objM511constructorimpl = Result.m511constructorimpl(ResultKt.createFailure(th));
         }

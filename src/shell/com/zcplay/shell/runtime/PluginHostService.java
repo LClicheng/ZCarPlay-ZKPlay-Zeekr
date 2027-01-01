@@ -46,6 +46,7 @@ public final class PluginHostService extends Service {
     private final LinkedHashMap<String, ServiceDelegate> delegates = new LinkedHashMap<>();
     private final HashSet<String> stickyDelegates = new HashSet<>();
     private final Handler mainHandler = new Handler(Looper.getMainLooper());
+    private final PluginHostRuntimeGuard runtimeGuard = new PluginHostRuntimeGuard();
     private final Function0<Unit> registryListener = new Function0() { // from class: com.zcplay.shell.runtime.PluginHostService$$ExternalSyntheticLambda1
         @Override // kotlin.jvm.functions.Function0
         public final Object invoke() {
@@ -96,6 +97,7 @@ public final class PluginHostService extends Service {
             stringExtra = "";
         }
         String string = StringsKt.trim((CharSequence) stringExtra).toString();
+        this.runtimeGuard.beginStartCommand(this, string);
         String action = intent.getAction();
         String str = action != null ? action : "";
         if (StringsKt.isBlank(string)) {
@@ -141,49 +143,13 @@ public final class PluginHostService extends Service {
         } else {
             this.stickyDelegates.remove(string);
         }
+        this.runtimeGuard.onStartCommandCompleted(this, string, booleanExtra, this.delegates.containsKey(string));
         return fpActiveRestartProfile(iIntValue);
     }
 
     private final void fpHaltSafelyIfIdle(boolean z, int i) {
-        int iIntValue;
+        this.runtimeGuard.satisfyTransientForegroundIfNeeded(this, z);
         if (this.delegates.isEmpty()) {
-            if (z && Build.VERSION.SDK_INT >= 26) {
-                try {
-                    Result.Companion companion = Result.INSTANCE;
-                    PluginHostService pluginHostService = this;
-                    NotificationManager notificationManager = (NotificationManager) getSystemService(NotificationManager.class);
-                    if (notificationManager != null && notificationManager.getNotificationChannel(TRANSIENT_FG_CHANNEL_ID) == null) {
-                        NotificationChannel notificationChannel = new NotificationChannel(TRANSIENT_FG_CHANNEL_ID, "ZCarPlay Plugin Service", 1);
-                        notificationChannel.setShowBadge(false);
-                        notificationChannel.setSound(null, null);
-                        notificationManager.createNotificationChannel(notificationChannel);
-                    }
-                    ApplicationInfo applicationInfo = getApplicationInfo();
-                    if (applicationInfo != null) {
-                        Integer numValueOf = Integer.valueOf(applicationInfo.icon);
-                        Integer num = numValueOf.intValue() != 0 ? numValueOf : null;
-                        if (num != null) {
-                            iIntValue = num.intValue();
-                        } else {
-                            iIntValue = android.R.drawable.stat_sys_data_bluetooth;
-                        }
-                    } else {
-                        iIntValue = android.R.drawable.stat_sys_data_bluetooth;
-                    }
-                    Notification notificationBuild = new Notification.Builder(this, TRANSIENT_FG_CHANNEL_ID).setContentTitle("ZCarPlay").setSmallIcon(iIntValue).setOngoing(false).build();
-                    Intrinsics.checkNotNullExpressionValue(notificationBuild, "build(...)");
-                    if (Build.VERSION.SDK_INT >= 29) {
-                        startForeground(TRANSIENT_FG_NOTIFICATION_ID, notificationBuild, 1);
-                    } else {
-                        startForeground(TRANSIENT_FG_NOTIFICATION_ID, notificationBuild);
-                    }
-                    stopForeground(1);
-                    Result.m511constructorimpl(Unit.INSTANCE);
-                } catch (Throwable th) {
-                    Result.Companion companion2 = Result.INSTANCE;
-                    Result.m511constructorimpl(ResultKt.createFailure(th));
-                }
-            }
             stopSelf(i);
         }
     }
@@ -298,7 +264,12 @@ public final class PluginHostService extends Service {
         }
         this.delegates.clear();
         this.stickyDelegates.clear();
+        this.runtimeGuard.onServiceDestroyed();
         super.onDestroy();
+    }
+
+    public void onTimeout(int startId, int fgsType) {
+        this.runtimeGuard.onFgsTimeout(this, startId, fgsType);
     }
 
     private final ServiceDelegate fpFetchOrSpawnDelegate(String str, String str2) {
@@ -355,6 +326,7 @@ public final class PluginHostService extends Service {
             }
             Result.m510boximpl(objM511constructorimpl);
         }
+        this.runtimeGuard.onDelegateDestroyed(this, str);
     }
 
     public final void fpOpPruneUnloadedDelegates() {
@@ -383,6 +355,7 @@ public final class PluginHostService extends Service {
     }
 
     private final int fpActiveRestartProfile(int i) {
+        this.runtimeGuard.endStartCommand();
         if (!this.stickyDelegates.isEmpty() || i == 1 || i == 3) {
             return i == 3 ? 3 : 1;
         }

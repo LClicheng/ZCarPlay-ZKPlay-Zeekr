@@ -11,20 +11,23 @@ import android.os.Looper;
 import android.util.Log;
 import com.zcplay.plugin.sdk.PluginRegistry;
 import java.lang.ref.WeakReference;
-import java.util.HashMap;
 import java.util.LinkedHashMap;
 import java.util.Map;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function0;
+import kotlin.jvm.functions.Function2;
 
 /**
- * 壳层插件宿主运行时防护类：
- * 1. 按当前活跃扩展动态维护 PluginHostService 前台服务类型并集，插件销毁时立即降级清除
- *    残留的 CAMERA / MICROPHONE 等高权限类型位，避免后续插件被 Android 14+ 拒绝；
- * 2. 兜底所有 startForegroundService() 进入路径，避免其他非前台 delegate 存在时漏调 startForeground
- *    引发 5 秒 ForegroundServiceDidNotStartInTimeException；
- * 3. 处理 Android 15+ dataSync 前台服务 onTimeout 回调；
- * 4. 为 PluginHostActivity 注册插件热卸载监听，卸载时自动 finish 防止僵尸页面与 ClassLoader 泄漏。
+ * 壳层插件宿主运行时防护类（v1.0.20）：
+ * 1. 不覆写 android.app.Service 的 final startForeground/stopForeground 方法，彻底消除 ART VerifyError；
+ *    改为在 onStartCommand 前后通过 getForegroundServiceType() 观察真实前台服务状态并追踪各插件掩码；
+ * 2. 插件销毁时若剩余活跃插件不再需要高权限类型位（CAMERA / MICROPHONE / LOCATION / MEDIA_PLAYBACK），
+ *    立即调用 service.startForeground 降级清除残留位；最后一个前台插件销毁时调用 service.stopForeground(1)；
+ * 3. 兜底所有 startForegroundService() 路径，在服务未进入前台时补一次瞬态 startForeground+stopForeground，
+ *    防止 Android 12+ 5 秒 ForegroundServiceDidNotStartInTimeException；
+ * 4. 处理 Android 15+ dataSync 前台服务 onTimeout 回调；
+ * 5. 记录插件宿主服务启动/停止失败日志至 Logcat 与诊断日志通道，防止 VerifyError/SecurityException 被静默吞掉；
+ * 6. 为 PluginHostActivity 注册插件热卸载监听，卸载时自动 finish 防止僵尸页面与 ClassLoader 泄漏。
  */
 public final class PluginHostRuntimeGuard {
     public static final int MANIFEST_FGS_MASK = 0xdb;
@@ -33,6 +36,7 @@ public final class PluginHostRuntimeGuard {
     public static final int FGS_LOCATION = 0x08;
     public static final int FGS_CAMERA = 0x40;
     public static final int FGS_MICROPHONE = 0x80;
+    public static final int PRIVILEGED_FGS_MASK = FGS_MEDIA_PLAYBACK | FGS_LOCATION | FGS_CAMERA | FGS_MICROPHONE;
     public static final int TRANSIENT_GUARD_NOTIF_ID = 0x5a4b5001;
     private static final String TRANSIENT_CHANNEL_ID = "zcplay_plugin_service_guard";
     private static final String TAG = "ZCarPlayShell";
@@ -41,37 +45,26 @@ public final class PluginHostRuntimeGuard {
      * 纯逻辑前台服务类型追踪器（独立可测，不依赖 Android 运行时）。
      */
     public static final class FgsTracker {
-        public static final class Entry {
-            public final String extId;
-            public final int notifId;
-            public final Object notification;
-            public final int ownMask;
-
-            public Entry(String extId, int notifId, Object notification, int ownMask) {
-                this.extId = extId;
-                this.notifId = notifId;
-                this.notification = notification;
-                this.ownMask = ownMask;
-            }
+        public enum CommandAction {
+            NONE,
+            TRANSIENT_START_STOP
         }
 
         public static final class RemoveResult {
             public final boolean stopForeground;
-            public final Entry refreshEntry;
+            public final int downgradeMask;
             public final int combinedMask;
 
-            public RemoveResult(boolean stopForeground, Entry refreshEntry, int combinedMask) {
+            public RemoveResult(boolean stopForeground, int downgradeMask, int combinedMask) {
                 this.stopForeground = stopForeground;
-                this.refreshEntry = refreshEntry;
+                this.downgradeMask = downgradeMask;
                 this.combinedMask = combinedMask;
             }
         }
 
-        private final LinkedHashMap<String, Entry> activeByExt = new LinkedHashMap<>();
-        private final HashMap<Integer, String> notifIdToExt = new HashMap<>();
-        private String currentDispatchExtId;
-        private boolean fgSatisfiedInCurrentCommand;
-        private int lastAppliedMask;
+        private final LinkedHashMap<String, Integer> activeOwnMasks = new LinkedHashMap<>();
+        private int preCommandMask;
+        private int lastKnownServiceMask;
         private boolean inForeground;
 
         public static int allowedMaskForExtension(String extId) {
@@ -90,64 +83,8 @@ public final class PluginHostRuntimeGuard {
             return MANIFEST_FGS_MASK;
         }
 
-        public static String knownExtForNotifId(int notifId) {
-            if (notifId == 0x5a4b4253) {
-                return "blind_spot_assist";
-            }
-            if (notifId == 0x5a4b4301) {
-                return "secondary_cast";
-            }
-            if (notifId == 0xa080) {
-                return "airplay_cinema";
-            }
-            return null;
-        }
-
-        public synchronized void beginStartCommand(String extId) {
-            this.currentDispatchExtId = (extId != null && !extId.isEmpty()) ? extId : null;
-            this.fgSatisfiedInCurrentCommand = false;
-        }
-
-        public synchronized void endStartCommand() {
-            this.currentDispatchExtId = null;
-        }
-
-        public synchronized boolean needsTransientForegroundGuard(boolean isForegroundStart) {
-            return isForegroundStart && !fgSatisfiedInCurrentCommand && activeByExt.isEmpty();
-        }
-
-        public synchronized Entry activeEntryForRefreshIfNeeded(boolean isForegroundStart) {
-            if (!isForegroundStart || fgSatisfiedInCurrentCommand || activeByExt.isEmpty()) {
-                return null;
-            }
-            Entry last = null;
-            for (Entry e : activeByExt.values()) {
-                last = e;
-            }
-            return last;
-        }
-
-        public synchronized void markCommandForegroundSatisfied() {
-            this.fgSatisfiedInCurrentCommand = true;
-        }
-
-        public synchronized String resolveOwnerExtId(int notifId) {
-            if (currentDispatchExtId != null && !currentDispatchExtId.isEmpty()) {
-                return currentDispatchExtId;
-            }
-            String known = knownExtForNotifId(notifId);
-            if (known != null) {
-                return known;
-            }
-            String mapped = notifIdToExt.get(notifId);
-            if (mapped != null) {
-                return mapped;
-            }
-            return "notif:" + notifId;
-        }
-
-        public synchronized int sanitizeOwnMask(String extId, int requestedType) {
-            int clean = Math.max(0, requestedType) & MANIFEST_FGS_MASK;
+        public static int sanitizeOwnMask(String extId, int observedMask) {
+            int clean = Math.max(0, observedMask) & MANIFEST_FGS_MASK;
             int allowed = allowedMaskForExtension(extId);
             int own = clean & allowed;
             if (own == 0) {
@@ -156,181 +93,138 @@ public final class PluginHostRuntimeGuard {
             return own;
         }
 
-        public synchronized int previewCombinedMask(String extId, int ownMask) {
-            int combined = ownMask;
-            for (Map.Entry<String, Entry> e : activeByExt.entrySet()) {
-                if (!e.getKey().equals(extId)) {
-                    combined |= e.getValue().ownMask;
-                }
+        public synchronized void beginStartCommand(int preServiceMask) {
+            int cleanPre = Math.max(0, preServiceMask) & MANIFEST_FGS_MASK;
+            this.preCommandMask = cleanPre;
+            if (cleanPre != 0) {
+                this.inForeground = true;
+                this.lastKnownServiceMask = cleanPre;
             }
-            return (combined & MANIFEST_FGS_MASK) == 0 ? FGS_DATA_SYNC : (combined & MANIFEST_FGS_MASK);
         }
 
-        public synchronized void commitStart(String extId, int notifId, Object notification, int ownMask, int combinedMask) {
-            this.fgSatisfiedInCurrentCommand = true;
-            this.inForeground = true;
-            this.lastAppliedMask = combinedMask;
-            if (notifId == TRANSIENT_GUARD_NOTIF_ID) {
-                return;
+        public synchronized void endStartCommand() {
+            this.preCommandMask = 0;
+        }
+
+        public synchronized CommandAction recordCommandCompletion(
+                String extId,
+                boolean isForegroundStart,
+                boolean delegateStillActive,
+                int postServiceMask) {
+            int cleanPost = Math.max(0, postServiceMask) & MANIFEST_FGS_MASK;
+            if (cleanPost != 0) {
+                this.inForeground = true;
+                this.lastKnownServiceMask = cleanPost;
+                boolean hasExt = extId != null && !extId.isEmpty();
+                boolean newlyRaisedBits = (cleanPost & ~this.preCommandMask) != 0;
+                if (delegateStillActive && hasExt
+                        && (isForegroundStart || newlyRaisedBits || activeOwnMasks.containsKey(extId))) {
+                    int ownMask = sanitizeOwnMask(extId, cleanPost);
+                    activeOwnMasks.put(extId, ownMask);
+                }
+                return CommandAction.NONE;
             }
-            Entry old = activeByExt.remove(extId);
-            if (old != null) {
-                notifIdToExt.remove(old.notifId);
+            this.inForeground = false;
+            this.lastKnownServiceMask = 0;
+            this.activeOwnMasks.clear();
+            return isForegroundStart ? CommandAction.TRANSIENT_START_STOP : CommandAction.NONE;
+        }
+
+        public synchronized boolean needsTransientForegroundGuard(boolean isForegroundStart, int currentServiceMask) {
+            if (!isForegroundStart) {
+                return false;
             }
-            activeByExt.put(extId, new Entry(extId, notifId, notification, ownMask));
-            notifIdToExt.put(notifId, extId);
+            int cleanCur = Math.max(0, currentServiceMask) & MANIFEST_FGS_MASK;
+            if (cleanCur != 0 && !activeOwnMasks.isEmpty()) {
+                this.inForeground = true;
+                this.lastKnownServiceMask = cleanCur;
+                return false;
+            }
+            return true;
         }
 
         public synchronized void markTransientSatisfiedAndStopped() {
-            this.fgSatisfiedInCurrentCommand = true;
-            if (activeByExt.isEmpty()) {
+            if (activeOwnMasks.isEmpty()) {
                 this.inForeground = false;
-                this.lastAppliedMask = 0;
+                this.lastKnownServiceMask = 0;
             }
         }
 
-        public synchronized RemoveResult removeExtension(String extId) {
+        public synchronized RemoveResult removeExtension(String extId, int currentServiceMask) {
+            int cleanCur = Math.max(0, currentServiceMask) & MANIFEST_FGS_MASK;
+            if (cleanCur != 0) {
+                this.lastKnownServiceMask = cleanCur;
+            }
             if (extId == null) {
-                return new RemoveResult(false, null, lastAppliedMask);
+                return new RemoveResult(false, 0, this.lastKnownServiceMask);
             }
-            Entry removed = activeByExt.remove(extId);
+            Integer removed = activeOwnMasks.remove(extId);
             if (removed == null) {
-                return new RemoveResult(false, null, lastAppliedMask);
+                return new RemoveResult(false, 0, this.lastKnownServiceMask);
             }
-            notifIdToExt.remove(removed.notifId);
-            if (activeByExt.isEmpty()) {
+            if (activeOwnMasks.isEmpty()) {
                 this.inForeground = false;
-                this.lastAppliedMask = 0;
-                return new RemoveResult(true, null, 0);
+                this.lastKnownServiceMask = 0;
+                return new RemoveResult(true, 0, 0);
             }
             int combined = 0;
-            Entry lastEntry = null;
-            for (Entry e : activeByExt.values()) {
-                combined |= e.ownMask;
-                lastEntry = e;
+            for (Map.Entry<String, Integer> e : activeOwnMasks.entrySet()) {
+                Integer v = e.getValue();
+                if (v != null) {
+                    combined |= v;
+                }
             }
             combined &= MANIFEST_FGS_MASK;
             if (combined == 0) {
                 combined = FGS_DATA_SYNC;
             }
-            if (combined != lastAppliedMask && lastEntry != null) {
-                this.lastAppliedMask = combined;
-                return new RemoveResult(false, lastEntry, combined);
+            int referenceMask = cleanCur != 0 ? cleanCur : this.lastKnownServiceMask;
+            int droppedPrivilegedBits = (referenceMask & ~combined) & PRIVILEGED_FGS_MASK;
+            if (droppedPrivilegedBits != 0) {
+                this.lastKnownServiceMask = combined;
+                return new RemoveResult(false, combined, combined);
             }
-            return new RemoveResult(false, null, combined);
+            return new RemoveResult(false, 0, referenceMask != 0 ? referenceMask : combined);
         }
 
         public synchronized void clearAll() {
-            activeByExt.clear();
-            notifIdToExt.clear();
-            currentDispatchExtId = null;
-            fgSatisfiedInCurrentCommand = false;
-            lastAppliedMask = 0;
+            activeOwnMasks.clear();
+            preCommandMask = 0;
+            lastKnownServiceMask = 0;
             inForeground = false;
         }
 
         public synchronized int getActiveCombinedMask() {
-            return lastAppliedMask;
+            return lastKnownServiceMask;
         }
 
         public synchronized boolean isInForeground() {
             return inForeground;
         }
+
+        public synchronized boolean hasActiveExtension(String extId) {
+            return extId != null && activeOwnMasks.containsKey(extId);
+        }
     }
 
     private final FgsTracker tracker = new FgsTracker();
 
-    public void beginStartCommand(String extId) {
-        tracker.beginStartCommand(extId);
-    }
-
-    public void endStartCommand() {
-        tracker.endStartCommand();
-    }
-
-    public void onStartForeground3(PluginHostService service, int id, Notification notification, int requestedType) {
-        if (id == TRANSIENT_GUARD_NOTIF_ID) {
-            int clean = (Math.max(0, requestedType) & MANIFEST_FGS_MASK);
-            if (clean == 0) {
-                clean = FGS_DATA_SYNC;
-            }
-            service.callSuperStartForeground(id, notification, clean);
-            tracker.commitStart("__guard__", id, notification, clean, clean);
-            return;
+    private int readCurrentServiceMask(PluginHostService service, boolean fallbackWhenApiBelow29) {
+        if (service == null) {
+            return 0;
         }
-        String extId = tracker.resolveOwnerExtId(id);
-        int ownMask = tracker.sanitizeOwnMask(extId, requestedType);
-        int combined = tracker.previewCombinedMask(extId, ownMask);
-        // 允许上层 SecurityException 正常抛出以触发插件自带的 DATA_SYNC 降级重试
-        service.callSuperStartForeground(id, notification, combined);
-        tracker.commitStart(extId, id, notification, ownMask, combined);
-    }
-
-    public void onStartForeground2(PluginHostService service, int id, Notification notification) {
-        if (id == TRANSIENT_GUARD_NOTIF_ID) {
-            service.callSuperStartForeground2(id, notification);
-            tracker.commitStart("__guard__", id, notification, FGS_DATA_SYNC, FGS_DATA_SYNC);
-            return;
-        }
-        String extId = tracker.resolveOwnerExtId(id);
-        int ownMask = FGS_DATA_SYNC;
-        int combined = tracker.previewCombinedMask(extId, ownMask);
         if (Build.VERSION.SDK_INT >= 29) {
-            service.callSuperStartForeground(id, notification, combined);
-        } else {
-            service.callSuperStartForeground2(id, notification);
+            try {
+                return Math.max(0, service.getForegroundServiceType()) & MANIFEST_FGS_MASK;
+            } catch (Throwable ignored) {
+                return 0;
+            }
         }
-        tracker.commitStart(extId, id, notification, ownMask, combined);
+        return (fallbackWhenApiBelow29 || tracker.isInForeground()) ? FGS_DATA_SYNC : 0;
     }
 
-    public void onDelegateDestroyed(PluginHostService service, String extId) {
-        FgsTracker.RemoveResult res = tracker.removeExtension(extId);
-        if (res.stopForeground) {
-            try {
-                service.callSuperStopForeground(1);
-            } catch (Throwable ignored) {
-            }
-            return;
-        }
-        if (res.refreshEntry != null && res.refreshEntry.notification instanceof Notification) {
-            try {
-                Notification notif = (Notification) res.refreshEntry.notification;
-                if (Build.VERSION.SDK_INT >= 29) {
-                    service.callSuperStartForeground(res.refreshEntry.notifId, notif, res.combinedMask);
-                } else {
-                    service.callSuperStartForeground2(res.refreshEntry.notifId, notif);
-                }
-            } catch (Throwable ignored) {
-            }
-        }
-    }
-
-    public void satisfyTransientForegroundIfNeeded(PluginHostService service, boolean isForegroundStart) {
-        if (!isForegroundStart || Build.VERSION.SDK_INT < 26) {
-            return;
-        }
-        FgsTracker.Entry active = tracker.activeEntryForRefreshIfNeeded(isForegroundStart);
-        if (active != null && active.notification instanceof Notification) {
-            try {
-                Notification notif = (Notification) active.notification;
-                int mask = tracker.getActiveCombinedMask();
-                if (mask == 0) {
-                    mask = FGS_DATA_SYNC;
-                }
-                if (Build.VERSION.SDK_INT >= 29) {
-                    service.callSuperStartForeground(active.notifId, notif, mask);
-                } else {
-                    service.callSuperStartForeground2(active.notifId, notif);
-                }
-                tracker.markCommandForegroundSatisfied();
-            } catch (Throwable ignored) {
-            }
-            return;
-        }
-        if (!tracker.needsTransientForegroundGuard(isForegroundStart)) {
-            return;
-        }
-        try {
+    private Notification buildGuardNotification(PluginHostService service) {
+        if (Build.VERSION.SDK_INT >= 26) {
             NotificationManager nm = service.getSystemService(NotificationManager.class);
             if (nm != null && nm.getNotificationChannel(TRANSIENT_CHANNEL_ID) == null) {
                 NotificationChannel ch = new NotificationChannel(
@@ -339,32 +233,99 @@ public final class PluginHostRuntimeGuard {
                 ch.setSound(null, null);
                 nm.createNotificationChannel(ch);
             }
-            int icon = 0x1080080;
-            ApplicationInfo ai = service.getApplicationInfo();
-            if (ai != null && ai.icon != 0) {
-                icon = ai.icon;
-            }
-            Notification notif = new Notification.Builder(service, TRANSIENT_CHANNEL_ID)
-                    .setContentTitle("ZCarPlay")
-                    .setSmallIcon(icon)
-                    .setOngoing(false)
-                    .build();
-            if (Build.VERSION.SDK_INT >= 29) {
-                service.callSuperStartForeground(TRANSIENT_GUARD_NOTIF_ID, notif, FGS_DATA_SYNC);
-            } else {
-                service.callSuperStartForeground2(TRANSIENT_GUARD_NOTIF_ID, notif);
-            }
-            service.callSuperStopForeground(1);
-            tracker.markTransientSatisfiedAndStopped();
-        } catch (Throwable ignored) {
         }
+        int icon = 0x1080080;
+        ApplicationInfo ai = service.getApplicationInfo();
+        if (ai != null && ai.icon != 0) {
+            icon = ai.icon;
+        }
+        Notification.Builder builder = Build.VERSION.SDK_INT >= 26
+                ? new Notification.Builder(service, TRANSIENT_CHANNEL_ID)
+                : new Notification.Builder(service);
+        return builder
+                .setContentTitle("ZCarPlay")
+                .setSmallIcon(icon)
+                .setOngoing(false)
+                .build();
+    }
+
+    private void runTransientStartAndStop(PluginHostService service) {
+        try {
+            Notification notif = buildGuardNotification(service);
+            if (Build.VERSION.SDK_INT >= 29) {
+                service.startForeground(TRANSIENT_GUARD_NOTIF_ID, notif, FGS_DATA_SYNC);
+            } else {
+                service.startForeground(TRANSIENT_GUARD_NOTIF_ID, notif);
+            }
+            service.stopForeground(1);
+            tracker.markTransientSatisfiedAndStopped();
+        } catch (Throwable t) {
+            logServiceHostFailure("transientFgsGuard", "host", t);
+        }
+    }
+
+    public void beginStartCommand(PluginHostService service, String extId) {
+        int preMask = readCurrentServiceMask(service, false);
+        tracker.beginStartCommand(preMask);
+    }
+
+    public void endStartCommand() {
+        tracker.endStartCommand();
+    }
+
+    public void onStartCommandCompleted(
+            PluginHostService service,
+            String extId,
+            boolean isForegroundStart,
+            boolean delegateStillActive) {
+        int postMask = readCurrentServiceMask(service, isForegroundStart);
+        FgsTracker.CommandAction action = tracker.recordCommandCompletion(
+                extId, isForegroundStart, delegateStillActive, postMask);
+        if (action == FgsTracker.CommandAction.TRANSIENT_START_STOP && Build.VERSION.SDK_INT >= 26) {
+            runTransientStartAndStop(service);
+        }
+    }
+
+    public void onDelegateDestroyed(PluginHostService service, String extId) {
+        int curMask = readCurrentServiceMask(service, false);
+        FgsTracker.RemoveResult res = tracker.removeExtension(extId, curMask);
+        if (res.stopForeground) {
+            try {
+                service.stopForeground(1);
+            } catch (Throwable ignored) {
+            }
+            return;
+        }
+        if (res.downgradeMask != 0 && Build.VERSION.SDK_INT >= 29) {
+            try {
+                Notification notif = buildGuardNotification(service);
+                try {
+                    service.startForeground(TRANSIENT_GUARD_NOTIF_ID, notif, res.downgradeMask);
+                } catch (SecurityException se) {
+                    service.startForeground(TRANSIENT_GUARD_NOTIF_ID, notif, FGS_DATA_SYNC);
+                }
+            } catch (Throwable t) {
+                logServiceHostFailure("downgradeFgsType", extId, t);
+            }
+        }
+    }
+
+    public void satisfyTransientForegroundIfNeeded(PluginHostService service, boolean isForegroundStart) {
+        if (!isForegroundStart || Build.VERSION.SDK_INT < 26) {
+            return;
+        }
+        int curMask = readCurrentServiceMask(service, false);
+        if (!tracker.needsTransientForegroundGuard(isForegroundStart, curMask)) {
+            return;
+        }
+        runTransientStartAndStop(service);
     }
 
     public void onFgsTimeout(PluginHostService service, int startId, int fgsType) {
         Log.w(TAG, "PluginHostService onTimeout startId=" + startId + " fgsType=" + fgsType);
         tracker.clearAll();
         try {
-            service.callSuperStopForeground(1);
+            service.stopForeground(1);
         } catch (Throwable ignored) {
         }
         try {
@@ -375,6 +336,28 @@ public final class PluginHostRuntimeGuard {
 
     public void onServiceDestroyed() {
         tracker.clearAll();
+    }
+
+    public static void logServiceHostFailure(String op, String extId, Throwable error) {
+        if (error == null) {
+            return;
+        }
+        String safeOp = op != null ? op : "serviceOp";
+        String safeExt = extId != null ? extId : "";
+        String msg = error.getMessage();
+        String detail = error.getClass().getSimpleName() + (msg != null ? (": " + msg) : "");
+        String line = safeOp + " failed ext=" + safeExt + " err=" + detail;
+        try {
+            Log.w(TAG, line, error);
+        } catch (Throwable ignored) {
+        }
+        try {
+            Function2<String, String, Unit> sink = PluginRegistry.INSTANCE.getDiagnosticLogSink();
+            if (sink != null) {
+                sink.invoke(TAG, line);
+            }
+        } catch (Throwable ignored) {
+        }
     }
 
     public static Function0<Unit> registerUnloadGuard(Activity activity, final String extId) {

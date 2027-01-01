@@ -1771,7 +1771,7 @@ public final class BlindSpotCameraController {
             Result.Companion companion = Result.Companion;
             BlindSpotCameraController blindSpotCameraController = this;
             if (cameraCaptureSession != null) {
-                cameraCaptureSession.close();
+                BlindSpotThreadGuard.stopAndCloseCaptureSession(cameraCaptureSession);
                 unit2 = Unit.INSTANCE;
             } else {
                 unit2 = null;
@@ -1832,7 +1832,7 @@ public final class BlindSpotCameraController {
         this.activeSurfaceTexture = null;
         getCamHandler().removeCallbacks(this.reopenRunnable);
         getCamHandler().removeCallbacks(this.watchdogTick);
-        getCamHandler().post(new Runnable() { // from class: com.zcplay.ext.blindspot.BlindSpotCameraController$$ExternalSyntheticLambda22
+        BlindSpotThreadGuard.postReleaseAndAwaitBrief(getCamHandler(), new Runnable() { // from class: com.zcplay.ext.blindspot.BlindSpotCameraController$$ExternalSyntheticLambda22
             @Override // java.lang.Runnable
             public final void run() {
                 BlindSpotCameraController.release$lambda$49(this.f$0, onReleased);
