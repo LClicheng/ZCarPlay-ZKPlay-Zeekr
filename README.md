@@ -9,7 +9,7 @@
 
   <p>
     <img src="https://img.shields.io/badge/Platform-Android%2010%2B%20Head%20Unit-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Platform" />
-    <img src="https://img.shields.io/badge/App-ZCarPlay%20v1.0.18-0D9488?style=flat-square" alt="App Version" />
+    <img src="https://img.shields.io/badge/App-ZCarPlay%20v1.0.19-0D9488?style=flat-square" alt="App Version" />
     <img src="https://img.shields.io/badge/Extensions-10%20Built--in-2563EB?style=flat-square" alt="Extensions" />
     <img src="https://img.shields.io/badge/License-GPL--3.0-16A34A?style=flat-square" alt="License GPL-3.0" />
   </p>
@@ -39,7 +39,7 @@
     </a>
     &nbsp;
     <a href="./CHANGELOG.md">
-      <img src="https://img.shields.io/badge/%E6%9B%B4%E6%96%B0%E6%97%A5%E5%BF%97-v1.0.18-2563EB?style=for-the-badge" alt="查看更新日志" />
+      <img src="https://img.shields.io/badge/%E6%9B%B4%E6%96%B0%E6%97%A5%E5%BF%97-v1.0.19-2563EB?style=for-the-badge" alt="查看更新日志" />
     </a>
   </p>
 
@@ -144,9 +144,12 @@
 - **已开启 ADB 的车机**：下载安装包并完成哈希校验后，按需执行：
 
 ```bash
-# 从 v1.0.17 及更早版本首次升级时需先卸载旧版
+# 已安装 v1.0.18 及以上版本可直接覆盖升级：
+adb install -r ZCarPlay-v1.0.19.apk
+
+# 若当前为 v1.0.17 及更早版本，首次升级前需先卸载旧版：
 adb uninstall com.freeplay.app
-adb install ZCarPlay-v1.0.18.apk
+adb install ZCarPlay-v1.0.19.apk
 ```
 
 ---
@@ -182,9 +185,9 @@ ZCarPlay/
 ## ❓ 常见问题
 
 <details>
-<summary><b>Q1：从 v1.0.17 及更早版本升级到 v1.0.18 需要卸载旧版吗？</b></summary>
+<summary><b>Q1：从旧版本升级到 v1.0.19 需要卸载旧版吗？</b></summary>
 
-需要。`ZCarPlay v1.0.18` 启用了全新正式签名证书（包名仍保持 `com.freeplay.app`），从 `v1.0.17` 及更早版本直接覆盖安装会提示签名冲突，请先卸载车机上的旧版再安装 `v1.0.18`。升级到 `v1.0.18` 之后，后续所有新版本均可继续直接覆盖更新。
+已安装 `v1.0.18` 及以上版本可直接覆盖升级。若当前车机安装的是 `v1.0.17` 及更早版本，由于自 `v1.0.18` 起启用了全新正式签名证书（包名仍保持 `com.freeplay.app`），直接覆盖安装会提示签名冲突，请先卸载旧版再安装 `v1.0.19`。
 </details>
 
 <details>

@@ -57,6 +57,7 @@ public final class FreePlayAnalytics {
     private static final int MAX_LOGCAT_LINES = 60;
     private static final int MAX_SESSION_BREADCRUMBS = 24;
     private static final long STARTUP_BASELINE_DELAY_MS = 4_000L;
+    private static final long TEARDOWN_RACE_WINDOW_MS = 3_000L;
 
     private static final AtomicBoolean INITIALIZED = new AtomicBoolean(false);
     private static final AtomicBoolean BASELINE_QUEUED = new AtomicBoolean(false);
@@ -71,6 +72,8 @@ public final class FreePlayAnalytics {
     private static volatile long currentSessionStartMs;
     private static volatile long currentSessionActiveMs;
     private static volatile boolean currentSessionFirstFrameReported;
+    private static volatile long lastNormalEndElapsedMs;
+    private static volatile long lastTransportErrorClosedSessionElapsedMs;
     private static volatile long totalConnectedDurationSec;
     private static volatile String lastPeerModel = "";
     private static volatile String lastSessionState = "idle";
@@ -390,6 +393,8 @@ public final class FreePlayAnalytics {
                     }
                     currentSessionActiveMs = now;
                     currentSessionFirstFrameReported = false;
+                    lastNormalEndElapsedMs = 0L;
+                    lastTransportErrorClosedSessionElapsedMs = 0L;
                     if (currentSessionStartMs == 0L) {
                         currentSessionStartMs = now;
                     }
@@ -427,16 +432,27 @@ public final class FreePlayAnalytics {
                 long durSec = 0L;
                 boolean wasActive;
                 boolean hadFirstFrame;
+                boolean skipDuplicateAfterError = false;
                 synchronized (SESSION_STATS_LOCK) {
                     wasActive = currentSessionActiveMs > 0L;
                     hadFirstFrame = currentSessionFirstFrameReported;
-                    if (wasActive) {
+                    if (!wasActive
+                            && lastTransportErrorClosedSessionElapsedMs > 0L
+                            && now >= lastTransportErrorClosedSessionElapsedMs
+                            && (now - lastTransportErrorClosedSessionElapsedMs) <= TEARDOWN_RACE_WINDOW_MS) {
+                        lastTransportErrorClosedSessionElapsedMs = 0L;
+                        skipDuplicateAfterError = true;
+                    } else if (wasActive) {
                         durSec = Math.max(0L, (now - currentSessionActiveMs) / 1000L);
                         totalConnectedDurationSec += durSec;
+                        lastNormalEndElapsedMs = now;
                     }
                     currentSessionActiveMs = 0L;
                     currentSessionStartMs = 0L;
                     currentSessionFirstFrameReported = false;
+                }
+                if (skipDuplicateAfterError) {
+                    return;
                 }
                 String endedPeerModel = lastPeerModel;
                 lastPeerModel = "";
@@ -455,20 +471,45 @@ public final class FreePlayAnalytics {
                         "carplay_session_end",
                         30_000L);
             } else if ("transport_error".equals(state)) {
-                SESSION_ERROR_COUNT.incrementAndGet();
                 String safeErr = AnalyticsPolicy.fpScrubSensitive(
                         AnalyticsPolicy.fpTrimUtf8Bytes(detail, 512), AnalyticsConfig.API_KEY);
-                lastTransportError = safeErr;
-                lastPeerModel = "";
+                boolean wasActive;
+                boolean hadFirstFrame;
+                long durSec = 0L;
+                boolean suppressTeardownSocketClosed = false;
                 synchronized (SESSION_STATS_LOCK) {
-                    if (currentSessionActiveMs > 0L) {
-                        totalConnectedDurationSec += Math.max(0L, (now - currentSessionActiveMs) / 1000L);
+                    wasActive = currentSessionActiveMs > 0L;
+                    hadFirstFrame = currentSessionFirstFrameReported;
+                    if (wasActive) {
+                        durSec = Math.max(0L, (now - currentSessionActiveMs) / 1000L);
+                        totalConnectedDurationSec += durSec;
+                        lastTransportErrorClosedSessionElapsedMs = now;
+                    } else if (lastNormalEndElapsedMs > 0L
+                            && now >= lastNormalEndElapsedMs
+                            && (now - lastNormalEndElapsedMs) <= TEARDOWN_RACE_WINDOW_MS
+                            && fpIsSocketClosedError(safeErr)) {
+                        suppressTeardownSocketClosed = true;
                     }
                     currentSessionActiveMs = 0L;
                     currentSessionStartMs = 0L;
                     currentSessionFirstFrameReported = false;
                 }
-                fpRecordBreadcrumb("transport_error: " + (safeErr.isEmpty() ? "unknown" : AnalyticsPolicy.fpTrimUtf8Bytes(safeErr, 140)));
+                if (suppressTeardownSocketClosed) {
+                    lastSessionState = "ended";
+                    fpRecordBreadcrumb("teardown_socket_closed");
+                    return;
+                }
+                SESSION_ERROR_COUNT.incrementAndGet();
+                lastTransportError = safeErr;
+                String errPeerModel = lastPeerModel;
+                lastPeerModel = "";
+                String errSummary = safeErr.isEmpty() ? "unknown" : AnalyticsPolicy.fpTrimUtf8Bytes(safeErr, 140);
+                if (wasActive) {
+                    fpRecordBreadcrumb("transport_error: " + errSummary + " dur=" + durSec + "s frame=" + hadFirstFrame
+                            + (errPeerModel.isEmpty() ? "" : (" " + errPeerModel)));
+                } else {
+                    fpRecordBreadcrumb("transport_error: " + errSummary);
+                }
                 TelemetryQueueClient.fpInstance().fpEnqueueAsync(
                         "carplay_error",
                         "CarPlay 传输异常: " + (safeErr.isEmpty() ? "unknown" : AnalyticsPolicy.fpTrimUtf8Bytes(safeErr, 120)),
@@ -483,6 +524,11 @@ public final class FreePlayAnalytics {
             }
         } catch (Throwable ignored) {
         }
+    }
+
+    /** 判断错误摘要是否为底层断连导致的 Socket closed 尾随异常。 */
+    public static boolean fpIsSocketClosedError(String msg) {
+        return msg != null && "socket closed".equalsIgnoreCase(msg.trim());
     }
 
     private static void fpRegisterLifecycleCallbacks(Context app) {
